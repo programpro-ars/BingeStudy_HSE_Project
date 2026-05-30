@@ -1,0 +1,2439 @@
+{
+  "id": "mcat-prep",
+  "translations": {
+    "en": {
+      "name": "MCAT Prep",
+      "description": "Master the biology, chemistry, physics, psychology, and critical reasoning skills tested on the MCAT exam"
+    },
+    "ru": {
+      "name": "Подготовка к MCAT",
+      "description": "Освойте биологию, химию, физику, психологию и критическое мышление для экзамена MCAT"
+    },
+    "zh": {
+      "name": "MCAT备考",
+      "description": "掌握MCAT考试中测试的生物学、化学、物理、心理学和批判性推理技能"
+    },
+    "es": {
+      "name": "Preparación para el MCAT",
+      "description": "Domine las habilidades de biología, química, física, psicología y razonamiento crítico evaluadas en el examen MCAT"
+    },
+    "de": {
+      "name": "MCAT-Vorbereitung",
+      "description": "Beherrschen Sie die Biologie, Chemie, Physik, Psychologie und das kritische Denken, die im MCAT-Examen geprüft werden"
+    },
+    "fr": {
+      "name": "Préparation au MCAT",
+      "description": "Préparez-vous efficacement au MCAT en révisant les sciences biologiques, physiques, le raisonnement critique et les sciences comportementales"
+    },
+    "ja": {
+      "name": "MCAT対策",
+      "description": "MCAT試験で出題される生物学、化学、物理学、心理学、批判的推論のスキルを習得する"
+    },
+    "cs": {
+      "name": "Příprava na MCAT",
+      "description": "Komplexní příprava na zkoušku MCAT pokrývající biologii, chemii, fyziku, psychologii a kritické myšlení"
+    },
+    "hi": {
+      "name": "MCAT तैयारी",
+      "description": "MCAT परीक्षा में परीक्षित जीव विज्ञान, रसायन विज्ञान, भौतिकी, मनोविज्ञान और आलोचनात्मक तर्क कौशल में निपुणता प्राप्त करें"
+    },
+    "ar": {
+      "name": "التحضير لامتحان MCAT",
+      "description": "أتقن مهارات الأحياء والكيمياء والفيزياء وعلم النفس والتفكير النقدي المطلوبة في امتحان MCAT"
+    }
+  },
+  "category": "Exams",
+  "iconEmoji": "⚕️",
+  "iconImage": "assets/roadmaps/icons/mcat-prep.png",
+  "estimatedHours": 90,
+  "difficulty": "Advanced",
+  "tags": [
+    "MCAT",
+    "medical school",
+    "biology",
+    "chemistry",
+    "physics",
+    "psychology",
+    "pre-med",
+    "AAMC",
+    "test prep"
+  ],
+  "sections": [
+    {
+      "id": "mcat-overview",
+      "translations": {
+        "en": {
+          "name": "Test Overview & Format",
+          "description": "Understand the MCAT structure, four sections, scoring system, and content distribution"
+        },
+        "ru": {
+          "name": "Обзор и формат теста",
+          "description": "Разберитесь в структуре MCAT, четырёх секциях и системе оценок"
+        },
+        "zh": {
+          "name": "考试概览与格式",
+          "description": "了解MCAT结构、四个部分、评分系统和内容分布"
+        },
+        "es": {
+          "name": "Descripción general y formato del examen",
+          "description": "Comprenda la estructura del MCAT, sus cuatro secciones, el sistema de puntuación y la distribución de contenidos"
+        },
+        "de": {
+          "name": "Testübersicht und Format",
+          "description": "Verstehen Sie den Aufbau des MCAT, seine vier Sektionen, das Bewertungssystem und die inhaltliche Gewichtung"
+        },
+        "fr": {
+          "name": "Présentation et format de l'examen",
+          "description": "Comprenez la structure, le format de notation et les stratégies pour aborder le MCAT"
+        },
+        "ja": {
+          "name": "試験の概要と形式",
+          "description": "MCATの構成、4つのセクション、スコアリングシステム、出題範囲を理解する"
+        },
+        "cs": {
+          "name": "Přehled testu a formát",
+          "description": "Pochopte strukturu, bodování a strategii zkoušky MCAT"
+        },
+        "hi": {
+          "name": "परीक्षा अवलोकन और प्रारूप",
+          "description": "MCAT की संरचना, चार खंडों, अंकन प्रणाली और विषय-वस्तु वितरण को समझें"
+        },
+        "ar": {
+          "name": "نظرة عامة على الامتحان وشكله",
+          "description": "افهم بنية MCAT وأقسامه الأربعة ونظام التقييم وتوزيع المحتوى"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "mcat-format-scoring",
+          "translations": {
+            "en": {
+              "name": "MCAT Format & Scoring",
+              "description": "Learn the four MCAT sections, 472-528 scoring scale, passage-based format, and content area percentages",
+              "keyConcepts": [
+                "four sections overview",
+                "472-528 scoring scale",
+                "Chem/Phys section",
+                "CARS section",
+                "Bio/Biochem section",
+                "Psych/Soc section",
+                "passage-based questions"
+              ]
+            },
+            "ru": {
+              "name": "Формат и оценка MCAT",
+              "description": "Изучите четыре секции MCAT, шкалу 472-528 и процентное распределение тем",
+              "keyConcepts": [
+                "обзор четырёх секций",
+                "шкала оценок 472–528",
+                "секция химии/физики",
+                "секция CARS",
+                "секция биологии/биохимии",
+                "секция психологии/социологии",
+                "вопросы на основе текстов"
+              ]
+            },
+            "zh": {
+              "name": "MCAT格式与评分",
+              "description": "了解四个MCAT部分、472-528评分、篇章式格式和内容比例",
+              "keyConcepts": [
+                "四个部分概述",
+                "472-528评分量表",
+                "化学/物理部分",
+                "CARS部分",
+                "生物/生化部分",
+                "心理/社会部分",
+                "基于文章的题目"
+              ]
+            },
+            "es": {
+              "name": "Formato y puntuación del MCAT",
+              "description": "Conozca las cuatro secciones del MCAT, la escala de puntuación 472-528, el formato basado en pasajes y los porcentajes de contenido",
+              "keyConcepts": [
+                "descripción de las cuatro secciones",
+                "escala de puntuación 472-528",
+                "sección de Química/Física",
+                "sección CARS",
+                "sección de Biología/Bioquímica",
+                "sección de Psicología/Sociología",
+                "preguntas basadas en pasajes"
+              ]
+            },
+            "de": {
+              "name": "MCAT-Format und Bewertung",
+              "description": "Lernen Sie die vier MCAT-Sektionen, die Bewertungsskala von 472 bis 528, das textbasierte Format und die Inhaltsgewichtung kennen",
+              "keyConcepts": [
+                "Überblick über vier Sektionen",
+                "Bewertungsskala 472–528",
+                "Chemie/Physik-Sektion",
+                "CARS-Sektion",
+                "Bio/Biochemie-Sektion",
+                "Psychologie/Soziologie-Sektion",
+                "textbasierte Fragen"
+              ]
+            },
+            "fr": {
+              "name": "Format et notation du MCAT",
+              "description": "Découvrez les quatre sections du MCAT, le système de notation et les stratégies de gestion du temps",
+              "keyConcepts": [
+                "aperçu des quatre sections",
+                "échelle de notation 472-528",
+                "section Chimie/Physique",
+                "section CARS",
+                "section Bio/Biochimie",
+                "section Psycho/Socio",
+                "questions basées sur des passages"
+              ]
+            },
+            "ja": {
+              "name": "MCAT の形式と採点",
+              "description": "MCATの4セクション、472-528のスコア体系、パッセージ形式の問題構成と各分野の出題比率を学ぶ",
+              "keyConcepts": [
+                "4セクションの概要",
+                "472-528スコア体系",
+                "化学/物理セクション",
+                "CARSセクション",
+                "生物/生化学セクション",
+                "心理/社会セクション",
+                "文章ベースの問題"
+              ]
+            },
+            "cs": {
+              "name": "Formát a bodování MCAT",
+              "description": "Naučte se strukturu zkoušky MCAT, bodovací systém a časové rozložení jednotlivých sekcí",
+              "keyConcepts": [
+                "přehled čtyř sekcí",
+                "bodová stupnice 472–528",
+                "sekce chemie/fyziky",
+                "sekce CARS",
+                "sekce biologie/biochemie",
+                "sekce psychologie/sociologie",
+                "otázky založené na textu"
+              ]
+            },
+            "hi": {
+              "name": "MCAT प्रारूप और अंकन",
+              "description": "MCAT के चार खंड, 472-528 अंकन पैमाना, अनुच्छेद-आधारित प्रारूप और विषय-वस्तु क्षेत्र प्रतिशत सीखें",
+              "keyConcepts": [
+                "चार खंडों का अवलोकन",
+                "472-528 अंकन पैमाना",
+                "रसायन/भौतिकी खंड",
+                "CARS खंड",
+                "जीव/जैवरसायन खंड",
+                "मनो/समाज खंड",
+                "अनुच्छेद-आधारित प्रश्न"
+              ]
+            },
+            "ar": {
+              "name": "شكل MCAT ونظام التقييم",
+              "description": "تعرّف على أقسام MCAT الأربعة ومقياس التقييم 472-528 والشكل القائم على النصوص ونسب المحتوى",
+              "keyConcepts": [
+                "نظرة عامة على الأقسام الأربعة",
+                "مقياس التقييم 472-528",
+                "قسم الكيمياء/الفيزياء",
+                "قسم CARS",
+                "قسم الأحياء/الكيمياء الحيوية",
+                "قسم علم النفس/الاجتماع",
+                "أسئلة قائمة على النصوص"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "four sections overview",
+            "472-528 scoring scale",
+            "Chem/Phys section",
+            "CARS section",
+            "Bio/Biochem section",
+            "Psych/Soc section",
+            "passage-based questions"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "mcat-biology",
+      "translations": {
+        "en": {
+          "name": "Biology & Biochemistry",
+          "description": "Master the biology and biochemistry content that forms the foundation of the Biological and Biochemical Foundations section"
+        },
+        "ru": {
+          "name": "Биология и биохимия",
+          "description": "Освойте биологию и биохимию — основу секции биологических и биохимических основ"
+        },
+        "zh": {
+          "name": "生物学与生物化学",
+          "description": "掌握构成生物与生化基础部分的生物学和生物化学内容"
+        },
+        "es": {
+          "name": "Biología y bioquímica",
+          "description": "Domine los contenidos de biología y bioquímica que constituyen la base de la sección de Fundamentos Biológicos y Bioquímicos"
+        },
+        "de": {
+          "name": "Biologie und Biochemie",
+          "description": "Beherrschen Sie die biologischen und biochemischen Inhalte, die die Grundlage der Sektion Biologische und Biochemische Grundlagen bilden"
+        },
+        "fr": {
+          "name": "Biologie et biochimie",
+          "description": "Révisez les concepts fondamentaux de biologie cellulaire, biochimie, génétique et systèmes organiques"
+        },
+        "ja": {
+          "name": "生物学と生化学",
+          "description": "生物学・生化学基礎セクションの土台となる生物学と生化学の内容を習得する"
+        },
+        "cs": {
+          "name": "Biologie a biochemie",
+          "description": "Opakujte základní koncepty buněčné biologie, biochemie, genetiky a lidských orgánových soustav pro sekci MCAT"
+        },
+        "hi": {
+          "name": "जीव विज्ञान और जैव रसायन",
+          "description": "जैविक और जैव रासायनिक नींव खंड का आधार बनने वाली जीव विज्ञान और जैव रसायन विषय-वस्तु में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الأحياء والكيمياء الحيوية",
+          "description": "أتقن محتوى الأحياء والكيمياء الحيوية الذي يُشكّل أساس قسم الأسس البيولوجية والكيميائية الحيوية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "mcat-cell-biology",
+          "translations": {
+            "en": {
+              "name": "Cell Biology & Molecular Biology",
+              "description": "Master cell structure, organelles, cell cycle, DNA replication, transcription, translation, and gene regulation",
+              "keyConcepts": [
+                "cell membrane structure",
+                "organelle functions",
+                "cell cycle and mitosis",
+                "DNA replication",
+                "transcription and mRNA processing",
+                "translation and protein synthesis",
+                "gene regulation and epigenetics"
+              ]
+            },
+            "ru": {
+              "name": "Клеточная и молекулярная биология",
+              "description": "Освойте строение клетки, органеллы, клеточный цикл, репликацию ДНК, транскрипцию, трансляцию",
+              "keyConcepts": [
+                "строение клеточной мембраны",
+                "функции органелл",
+                "клеточный цикл и митоз",
+                "репликация ДНК",
+                "транскрипция и процессинг мРНК",
+                "трансляция и синтез белка",
+                "регуляция генов и эпигенетика"
+              ]
+            },
+            "zh": {
+              "name": "细胞与分子生物学",
+              "description": "掌握细胞结构、细胞器、细胞周期、DNA复制、转录、翻译和基因调控",
+              "keyConcepts": [
+                "细胞膜结构",
+                "细胞器功能",
+                "细胞周期与有丝分裂",
+                "DNA复制",
+                "转录与mRNA加工",
+                "翻译与蛋白质合成",
+                "基因调控与表观遗传学"
+              ]
+            },
+            "es": {
+              "name": "Biología celular y molecular",
+              "description": "Domine la estructura celular, los orgánulos, el ciclo celular, la replicación del ADN, la transcripción, la traducción y la regulación génica",
+              "keyConcepts": [
+                "estructura de la membrana celular",
+                "funciones de los orgánulos",
+                "ciclo celular y mitosis",
+                "replicación del ADN",
+                "transcripción y procesamiento del ARNm",
+                "traducción y síntesis de proteínas",
+                "regulación génica y epigenética"
+              ]
+            },
+            "de": {
+              "name": "Zell- und Molekularbiologie",
+              "description": "Beherrschen Sie Zellstruktur, Organellen, Zellzyklus, DNA-Replikation, Transkription, Translation und Genregulation",
+              "keyConcepts": [
+                "Zellmembranstruktur",
+                "Organellenfunktionen",
+                "Zellzyklus und Mitose",
+                "DNA-Replikation",
+                "Transkription und mRNA-Verarbeitung",
+                "Translation und Proteinsynthese",
+                "Genregulation und Epigenetik"
+              ]
+            },
+            "fr": {
+              "name": "Biologie cellulaire et moléculaire",
+              "description": "Étudiez la structure cellulaire, la réplication de l'ADN, la transcription et la traduction",
+              "keyConcepts": [
+                "structure de la membrane cellulaire",
+                "fonctions des organites",
+                "cycle cellulaire et mitose",
+                "réplication de l'ADN",
+                "transcription et maturation de l'ARNm",
+                "traduction et synthèse protéique",
+                "régulation génique et épigénétique"
+              ]
+            },
+            "ja": {
+              "name": "細胞生物学と分子生物学",
+              "description": "細胞の構造、オルガネラ、細胞周期、DNA複製、転写、翻訳、遺伝子調節を習得する",
+              "keyConcepts": [
+                "細胞膜の構造",
+                "細胞小器官の機能",
+                "細胞周期と有糸分裂",
+                "DNA複製",
+                "転写とmRNAプロセシング",
+                "翻訳とタンパク質合成",
+                "遺伝子調節とエピジェネティクス"
+              ]
+            },
+            "cs": {
+              "name": "Buněčná a molekulární biologie",
+              "description": "Studujte strukturu a funkci buněk, buněčný cyklus, replikaci DNA a genovou expresi",
+              "keyConcepts": [
+                "struktura buněčné membrány",
+                "funkce organel",
+                "buněčný cyklus a mitóza",
+                "replikace DNA",
+                "transkripce a úprava mRNA",
+                "translace a syntéza bílkovin",
+                "regulace genů a epigenetika"
+              ]
+            },
+            "hi": {
+              "name": "कोशिका जीव विज्ञान और आणविक जीव विज्ञान",
+              "description": "कोशिका संरचना, अंगक, कोशिका चक्र, DNA प्रतिकृति, प्रतिलेखन, अनुवाद और जीन नियमन में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "कोशिका झिल्ली संरचना",
+                "अंगकों के कार्य",
+                "कोशिका चक्र और समसूत्री विभाजन",
+                "DNA प्रतिकृति",
+                "अनुलेखन और mRNA प्रसंस्करण",
+                "अनुवाद और प्रोटीन संश्लेषण",
+                "जीन विनियमन और एपिजेनेटिक्स"
+              ]
+            },
+            "ar": {
+              "name": "علم الأحياء الخلوي والجزيئي",
+              "description": "أتقن بنية الخلية والعضيّات ودورة الخلية وتضاعف الحمض النووي والنسخ والترجمة وتنظيم الجينات",
+              "keyConcepts": [
+                "بنية الغشاء الخلوي",
+                "وظائف العضيات",
+                "دورة الخلية والانقسام المتساوي",
+                "تضاعف الحمض النووي",
+                "النسخ ومعالجة الرنا المرسال",
+                "الترجمة وتصنيع البروتين",
+                "تنظيم الجينات وعلم التخلّق"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "cell membrane structure",
+            "organelle functions",
+            "cell cycle and mitosis",
+            "DNA replication",
+            "transcription and mRNA processing",
+            "translation and protein synthesis",
+            "gene regulation and epigenetics"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "mcat-biochemistry",
+          "translations": {
+            "en": {
+              "name": "Biochemistry & Metabolism",
+              "description": "Master amino acids, protein structure, enzymes, metabolic pathways including glycolysis, Krebs cycle, and oxidative phosphorylation",
+              "keyConcepts": [
+                "amino acid properties and classification",
+                "protein structure levels",
+                "enzyme kinetics and Michaelis-Menten",
+                "glycolysis steps and regulation",
+                "citric acid cycle",
+                "electron transport chain and ATP yield",
+                "fatty acid oxidation"
+              ]
+            },
+            "ru": {
+              "name": "Биохимия и метаболизм",
+              "description": "Освойте аминокислоты, белки, ферменты, гликолиз, цикл Кребса и окислительное фосфорилирование",
+              "keyConcepts": [
+                "свойства и классификация аминокислот",
+                "уровни структуры белка",
+                "кинетика ферментов и уравнение Михаэлиса-Ментен",
+                "этапы и регуляция гликолиза",
+                "цикл лимонной кислоты",
+                "электрон-транспортная цепь и выход АТФ",
+                "окисление жирных кислот"
+              ]
+            },
+            "zh": {
+              "name": "生物化学与代谢",
+              "description": "掌握氨基酸、蛋白质结构、酶、糖酵解、克雷布斯循环和氧化磷酸化等代谢途径",
+              "keyConcepts": [
+                "氨基酸性质与分类",
+                "蛋白质结构层次",
+                "酶动力学与米氏方程",
+                "糖酵解步骤与调控",
+                "柠檬酸循环",
+                "电子传递链与ATP产量",
+                "脂肪酸氧化"
+              ]
+            },
+            "es": {
+              "name": "Bioquímica y metabolismo",
+              "description": "Domine los aminoácidos, la estructura proteica, las enzimas y las rutas metabólicas incluyendo glucólisis, ciclo de Krebs y fosforilación oxidativa",
+              "keyConcepts": [
+                "propiedades y clasificación de aminoácidos",
+                "niveles de estructura proteica",
+                "cinética enzimática y Michaelis-Menten",
+                "pasos y regulación de la glucólisis",
+                "ciclo del ácido cítrico",
+                "cadena de transporte de electrones y rendimiento de ATP",
+                "oxidación de ácidos grasos"
+              ]
+            },
+            "de": {
+              "name": "Biochemie und Stoffwechsel",
+              "description": "Beherrschen Sie Aminosäuren, Proteinstruktur, Enzyme, Glykolyse, Citratzyklus und oxidative Phosphorylierung",
+              "keyConcepts": [
+                "Aminosäure-Eigenschaften und Klassifikation",
+                "Proteinstrukturebenen",
+                "Enzymkinetik und Michaelis-Menten",
+                "Glykolyse-Schritte und Regulation",
+                "Citratzyklus",
+                "Elektronentransportkette und ATP-Ausbeute",
+                "Fettsäureoxidation"
+              ]
+            },
+            "fr": {
+              "name": "Biochimie et métabolisme",
+              "description": "Révisez les voies métaboliques, les enzymes, les acides aminés et la bioénergétique",
+              "keyConcepts": [
+                "propriétés et classification des acides aminés",
+                "niveaux de structure des protéines",
+                "cinétique enzymatique et Michaelis-Menten",
+                "étapes et régulation de la glycolyse",
+                "cycle de l'acide citrique",
+                "chaîne de transport d'électrons et rendement en ATP",
+                "oxydation des acides gras"
+              ]
+            },
+            "ja": {
+              "name": "生化学と代謝",
+              "description": "アミノ酸、タンパク質構造、酵素、解糖、クレブス回路、酸化的リン酸化を含む代謝経路を習得する",
+              "keyConcepts": [
+                "アミノ酸の性質と分類",
+                "タンパク質の構造レベル",
+                "酵素反応速度論とミカエリス・メンテン",
+                "解糖系のステップと調節",
+                "クエン酸回路",
+                "電子伝達系とATP収量",
+                "脂肪酸酸化"
+              ]
+            },
+            "cs": {
+              "name": "Biochemie a metabolismus",
+              "description": "Opakujte aminokyseliny, proteiny, enzymy, metabolické dráhy a bioenergetiku",
+              "keyConcepts": [
+                "vlastnosti a klasifikace aminokyselin",
+                "úrovně struktury bílkovin",
+                "enzymová kinetika a Michaelis-Mentenová rovnice",
+                "kroky a regulace glykolýzy",
+                "citrátový cyklus",
+                "elektronový transportní řetězec a výtěžek ATP",
+                "oxidace mastných kyselin"
+              ]
+            },
+            "hi": {
+              "name": "जैव रसायन और उपापचय",
+              "description": "अमीनो अम्ल, प्रोटीन संरचना, एंज़ाइम, ग्लाइकोलिसिस, क्रेब्स चक्र और ऑक्सीडेटिव फ़ॉस्फ़ोरिलेशन सहित उपापचय मार्गों में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "अमीनो अम्ल गुण और वर्गीकरण",
+                "प्रोटीन संरचना स्तर",
+                "एंजाइम गतिकी और माइकेलिस-मेंटन",
+                "ग्लाइकोलिसिस चरण और विनियमन",
+                "साइट्रिक अम्ल चक्र",
+                "इलेक्ट्रॉन परिवहन श्रृंखला और ATP उत्पादन",
+                "वसा अम्ल ऑक्सीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الكيمياء الحيوية والأيض",
+              "description": "أتقن الأحماض الأمينية وبنية البروتينات والإنزيمات ومسارات الأيض بما في ذلك التحلل السكري ودورة كريبس والفسفرة التأكسدية",
+              "keyConcepts": [
+                "خصائص وتصنيف الأحماض الأمينية",
+                "مستويات بنية البروتين",
+                "حركية الإنزيمات ومعادلة ميكايليس-مينتن",
+                "خطوات وتنظيم التحلل السكري",
+                "دورة حمض الستريك",
+                "سلسلة نقل الإلكترون وإنتاج ATP",
+                "أكسدة الأحماض الدهنية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "amino acid properties and classification",
+            "protein structure levels",
+            "enzyme kinetics and Michaelis-Menten",
+            "glycolysis steps and regulation",
+            "citric acid cycle",
+            "electron transport chain and ATP yield",
+            "fatty acid oxidation"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "mcat-genetics-evolution",
+          "translations": {
+            "en": {
+              "name": "Genetics & Evolution",
+              "description": "Master Mendelian and population genetics, meiosis, inheritance patterns, Hardy-Weinberg equilibrium, and natural selection",
+              "keyConcepts": [
+                "Mendelian inheritance",
+                "meiosis and crossing over",
+                "Punnett squares and probability",
+                "linked genes and recombination",
+                "Hardy-Weinberg equilibrium",
+                "natural selection mechanisms",
+                "genetic drift and gene flow"
+              ]
+            },
+            "ru": {
+              "name": "Генетика и эволюция",
+              "description": "Освойте менделевскую и популяционную генетику, мейоз, наследование и естественный отбор",
+              "keyConcepts": [
+                "менделевское наследование",
+                "мейоз и кроссинговер",
+                "решётки Пеннета и вероятность",
+                "сцепленные гены и рекомбинация",
+                "равновесие Харди-Вайнберга",
+                "механизмы естественного отбора",
+                "генетический дрейф и поток генов"
+              ]
+            },
+            "zh": {
+              "name": "遗传学与进化",
+              "description": "掌握孟德尔遗传学、群体遗传学、减数分裂、遗传模式、哈代-温伯格平衡和自然选择",
+              "keyConcepts": [
+                "孟德尔遗传",
+                "减数分裂与交叉互换",
+                "庞尼特方格与概率",
+                "连锁基因与重组",
+                "哈迪-温伯格平衡",
+                "自然选择机制",
+                "遗传漂变与基因流"
+              ]
+            },
+            "es": {
+              "name": "Genética y evolución",
+              "description": "Domine la genética mendeliana y de poblaciones, la meiosis, los patrones de herencia, el equilibrio de Hardy-Weinberg y la selección natural",
+              "keyConcepts": [
+                "herencia mendeliana",
+                "meiosis y entrecruzamiento",
+                "cuadros de Punnett y probabilidad",
+                "genes ligados y recombinación",
+                "equilibrio de Hardy-Weinberg",
+                "mecanismos de selección natural",
+                "deriva genética y flujo génico"
+              ]
+            },
+            "de": {
+              "name": "Genetik und Evolution",
+              "description": "Beherrschen Sie Mendelsche und Populationsgenetik, Meiose, Vererbungsmuster, Hardy-Weinberg-Gleichgewicht und natürliche Selektion",
+              "keyConcepts": [
+                "Mendelsche Vererbung",
+                "Meiose und Crossing-over",
+                "Punnett-Quadrate und Wahrscheinlichkeit",
+                "gekoppelte Gene und Rekombination",
+                "Hardy-Weinberg-Gleichgewicht",
+                "Mechanismen der natürlichen Selektion",
+                "Gendrift und Genfluss"
+              ]
+            },
+            "fr": {
+              "name": "Génétique et évolution",
+              "description": "Maîtrisez la génétique mendélienne, la génétique des populations et les mécanismes de l'évolution",
+              "keyConcepts": [
+                "hérédité mendélienne",
+                "méiose et crossing-over",
+                "tableaux de Punnett et probabilité",
+                "gènes liés et recombinaison",
+                "équilibre de Hardy-Weinberg",
+                "mécanismes de sélection naturelle",
+                "dérive génétique et flux de gènes"
+              ]
+            },
+            "ja": {
+              "name": "遺伝学と進化",
+              "description": "メンデル遺伝学と集団遺伝学、減数分裂、遺伝パターン、ハーディ・ワインベルグ平衡、自然選択を習得する",
+              "keyConcepts": [
+                "メンデル遺伝",
+                "減数分裂と乗換え",
+                "パネットの方形と確率",
+                "連鎖遺伝子と組換え",
+                "ハーディ・ワインベルグ平衡",
+                "自然選択のメカニズム",
+                "遺伝的浮動と遺伝子流動"
+              ]
+            },
+            "cs": {
+              "name": "Genetika a evoluce",
+              "description": "Studujte Mendelovu genetiku, molekulární genetiku, evoluční principy a populační genetiku",
+              "keyConcepts": [
+                "mendelovská dědičnost",
+                "meióza a crossing-over",
+                "Punnettovy čtverce a pravděpodobnost",
+                "vázané geny a rekombinace",
+                "Hardy-Weinbergova rovnováha",
+                "mechanismy přirozeného výběru",
+                "genetický drift a tok genů"
+              ]
+            },
+            "hi": {
+              "name": "आनुवंशिकी और विकास",
+              "description": "मेंडलीय और जनसंख्या आनुवंशिकी, अर्धसूत्री विभाजन, वंशागति प्रतिमान, हार्डी-वाइनबर्ग साम्यावस्था और प्राकृतिक चयन में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "मेंडल का आनुवंशिकता नियम",
+                "अर्धसूत्री विभाजन और क्रॉसिंग ओवर",
+                "पनेट वर्ग और प्रायिकता",
+                "सहलग्न जीन और पुनर्संयोजन",
+                "हार्डी-वाइनबर्ग संतुलन",
+                "प्राकृतिक चयन की क्रियाविधि",
+                "आनुवंशिक विचलन और जीन प्रवाह"
+              ]
+            },
+            "ar": {
+              "name": "علم الوراثة والتطور",
+              "description": "أتقن الوراثة المندلية ووراثة الجماعات والانقسام المنصّف وأنماط الوراثة وتوازن هاردي-واينبرغ والانتقاء الطبيعي",
+              "keyConcepts": [
+                "الوراثة المندلية",
+                "الانقسام المنصّف والعبور",
+                "مربعات بانيت والاحتمالات",
+                "الجينات المرتبطة والتأشيب",
+                "توازن هاردي-واينبرغ",
+                "آليات الانتقاء الطبيعي",
+                "الانحراف الوراثي وتدفق الجينات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Mendelian inheritance",
+            "meiosis and crossing over",
+            "Punnett squares and probability",
+            "linked genes and recombination",
+            "Hardy-Weinberg equilibrium",
+            "natural selection mechanisms",
+            "genetic drift and gene flow"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "mcat-organ-systems",
+          "translations": {
+            "en": {
+              "name": "Human Organ Systems",
+              "description": "Master the major organ systems: cardiovascular, respiratory, nervous, endocrine, immune, renal, digestive, and musculoskeletal",
+              "keyConcepts": [
+                "cardiovascular system and blood flow",
+                "gas exchange in lungs",
+                "nervous system and action potentials",
+                "hormones and endocrine glands",
+                "immune system innate and adaptive",
+                "kidney filtration and nephron",
+                "digestive enzymes and absorption",
+                "muscle contraction mechanism"
+              ]
+            },
+            "ru": {
+              "name": "Системы органов человека",
+              "description": "Освойте основные системы органов: сердечно-сосудистую, дыхательную, нервную, эндокринную, иммунную",
+              "keyConcepts": [
+                "сердечно-сосудистая система и кровоток",
+                "газообмен в лёгких",
+                "нервная система и потенциалы действия",
+                "гормоны и эндокринные железы",
+                "врождённый и адаптивный иммунитет",
+                "почечная фильтрация и нефрон",
+                "пищеварительные ферменты и всасывание",
+                "механизм мышечного сокращения"
+              ]
+            },
+            "zh": {
+              "name": "人体器官系统",
+              "description": "掌握主要器官系统：心血管、呼吸、神经、内分泌、免疫、肾脏、消化和骨骼肌肉系统",
+              "keyConcepts": [
+                "心血管系统与血液循环",
+                "肺部气体交换",
+                "神经系统与动作电位",
+                "激素与内分泌腺",
+                "先天性与适应性免疫",
+                "肾脏过滤与肾单位",
+                "消化酶与吸收",
+                "肌肉收缩机制"
+              ]
+            },
+            "es": {
+              "name": "Sistemas de órganos humanos",
+              "description": "Domine los principales sistemas de órganos: cardiovascular, respiratorio, nervioso, endocrino, inmunitario, renal, digestivo y musculoesquelético",
+              "keyConcepts": [
+                "sistema cardiovascular y flujo sanguíneo",
+                "intercambio gaseoso pulmonar",
+                "sistema nervioso y potenciales de acción",
+                "hormonas y glándulas endocrinas",
+                "sistema inmune innato y adaptativo",
+                "filtración renal y nefrona",
+                "enzimas digestivas y absorción",
+                "mecanismo de contracción muscular"
+              ]
+            },
+            "de": {
+              "name": "Organsysteme des Menschen",
+              "description": "Beherrschen Sie die wichtigsten Organsysteme: Herz-Kreislauf, Atmung, Nervensystem, Hormonsystem, Immunsystem, Nieren, Verdauung und Bewegungsapparat",
+              "keyConcepts": [
+                "Herz-Kreislauf-System und Blutfluss",
+                "Gasaustausch in der Lunge",
+                "Nervensystem und Aktionspotenziale",
+                "Hormone und endokrine Drüsen",
+                "angeborenes und adaptives Immunsystem",
+                "Nierenfiltration und Nephron",
+                "Verdauungsenzyme und Absorption",
+                "Muskelkontraktionsmechanismus"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes organiques humains",
+              "description": "Révisez l'anatomie et la physiologie des principaux systèmes organiques du corps humain",
+              "keyConcepts": [
+                "système cardiovasculaire et circulation sanguine",
+                "échanges gazeux pulmonaires",
+                "système nerveux et potentiels d'action",
+                "hormones et glandes endocrines",
+                "immunité innée et adaptative",
+                "filtration rénale et néphron",
+                "enzymes digestives et absorption",
+                "mécanisme de contraction musculaire"
+              ]
+            },
+            "ja": {
+              "name": "人体の器官系",
+              "description": "心血管系、呼吸器系、神経系、内分泌系、免疫系、腎臓系、消化器系、筋骨格系を習得する",
+              "keyConcepts": [
+                "心血管系と血流",
+                "肺でのガス交換",
+                "神経系と活動電位",
+                "ホルモンと内分泌腺",
+                "自然免疫と適応免疫",
+                "腎濾過とネフロン",
+                "消化酵素と吸収",
+                "筋収縮のメカニズム"
+              ]
+            },
+            "cs": {
+              "name": "Lidské orgánové soustavy",
+              "description": "Opakujte anatomii a fyziologii hlavních orgánových soustav lidského těla",
+              "keyConcepts": [
+                "kardiovaskulární systém a krevní oběh",
+                "výměna plynů v plicích",
+                "nervový systém a akční potenciály",
+                "hormony a endokrinní žlázy",
+                "vrozená a adaptivní imunita",
+                "ledvinová filtrace a nefron",
+                "trávicí enzymy a vstřebávání",
+                "mechanismus svalové kontrakce"
+              ]
+            },
+            "hi": {
+              "name": "मानव अंग तंत्र",
+              "description": "प्रमुख अंग तंत्रों में निपुणता प्राप्त करें: हृदय-वाहिका, श्वसन, तंत्रिका, अंतःस्रावी, प्रतिरक्षा, वृक्कीय, पाचन और कंकाल-पेशी",
+              "keyConcepts": [
+                "हृदय प्रणाली और रक्त प्रवाह",
+                "फेफड़ों में गैस विनिमय",
+                "तंत्रिका तंत्र और सक्रिय विभव",
+                "हार्मोन और अंतःस्रावी ग्रंथियाँ",
+                "जन्मजात और अनुकूली प्रतिरक्षा",
+                "वृक्क निस्यंदन और नेफ्रॉन",
+                "पाचक एंजाइम और अवशोषण",
+                "पेशी संकुचन तंत्र"
+              ]
+            },
+            "ar": {
+              "name": "أجهزة الجسم البشري",
+              "description": "أتقن أجهزة الجسم الرئيسية: الدوري والتنفسي والعصبي والصمّاوي والمناعي والكلوي والهضمي والعضلي الهيكلي",
+              "keyConcepts": [
+                "الجهاز القلبي الوعائي وتدفق الدم",
+                "تبادل الغازات في الرئتين",
+                "الجهاز العصبي وجهد الفعل",
+                "الهرمونات والغدد الصماء",
+                "المناعة الفطرية والتكيفية",
+                "الترشيح الكلوي والنفرون",
+                "الإنزيمات الهاضمة والامتصاص",
+                "آلية انقباض العضلات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "cardiovascular system and blood flow",
+            "gas exchange in lungs",
+            "nervous system and action potentials",
+            "hormones and endocrine glands",
+            "immune system innate and adaptive",
+            "kidney filtration and nephron",
+            "digestive enzymes and absorption",
+            "muscle contraction mechanism"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "mcat-chemistry",
+      "translations": {
+        "en": {
+          "name": "General & Organic Chemistry",
+          "description": "Master the general chemistry and organic chemistry concepts tested across multiple MCAT sections"
+        },
+        "ru": {
+          "name": "Общая и органическая химия",
+          "description": "Освойте концепции общей и органической химии, проверяемые в нескольких секциях MCAT"
+        },
+        "zh": {
+          "name": "普通化学与有机化学",
+          "description": "掌握MCAT多个部分测试的普通化学和有机化学概念"
+        },
+        "es": {
+          "name": "Química general y orgánica",
+          "description": "Domine los conceptos de química general y orgánica evaluados en múltiples secciones del MCAT"
+        },
+        "de": {
+          "name": "Allgemeine und organische Chemie",
+          "description": "Beherrschen Sie die Konzepte der allgemeinen und organischen Chemie, die in mehreren MCAT-Sektionen geprüft werden"
+        },
+        "fr": {
+          "name": "Chimie générale et organique",
+          "description": "Renforcez vos connaissances en chimie générale et organique pour le MCAT"
+        },
+        "ja": {
+          "name": "一般化学と有機化学",
+          "description": "MCATの複数セクションで出題される一般化学と有機化学の概念を習得する"
+        },
+        "cs": {
+          "name": "Obecná a organická chemie",
+          "description": "Osvojte si klíčové koncepty obecné a organické chemie testované v sekci MCAT"
+        },
+        "hi": {
+          "name": "सामान्य और कार्बनिक रसायन",
+          "description": "MCAT के कई खंडों में परीक्षित सामान्य रसायन और कार्बनिक रसायन अवधारणाओं में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الكيمياء العامة والعضوية",
+          "description": "أتقن مفاهيم الكيمياء العامة والعضوية المطروحة في أقسام MCAT المتعددة"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "mcat-gen-chem",
+          "translations": {
+            "en": {
+              "name": "General Chemistry",
+              "description": "Master atomic structure, bonding, stoichiometry, thermodynamics, kinetics, equilibrium, acids-bases, and electrochemistry",
+              "keyConcepts": [
+                "atomic structure and periodic trends",
+                "ionic and covalent bonding",
+                "stoichiometry and limiting reagents",
+                "thermodynamics enthalpy entropy Gibbs",
+                "reaction kinetics and rate laws",
+                "chemical equilibrium and Le Chatelier",
+                "acid-base chemistry and pH",
+                "electrochemistry and redox"
+              ]
+            },
+            "ru": {
+              "name": "Общая химия",
+              "description": "Освойте атомную структуру, связи, стехиометрию, термодинамику, кинетику, равновесие и электрохимию",
+              "keyConcepts": [
+                "строение атома и периодические закономерности",
+                "ионная и ковалентная связь",
+                "стехиометрия и лимитирующие реагенты",
+                "термодинамика: энтальпия, энтропия, Гиббс",
+                "кинетика реакций и законы скорости",
+                "химическое равновесие и принцип Ле Шателье",
+                "кислотно-основная химия и pH",
+                "электрохимия и окислительно-восстановительные реакции"
+              ]
+            },
+            "zh": {
+              "name": "普通化学",
+              "description": "掌握原子结构、化学键、化学计量、热力学、动力学、平衡、酸碱和电化学",
+              "keyConcepts": [
+                "原子结构与周期趋势",
+                "离子键与共价键",
+                "化学计量学与限量试剂",
+                "热力学：焓、熵与吉布斯自由能",
+                "反应动力学与速率定律",
+                "化学平衡与勒夏特列原理",
+                "酸碱化学与pH",
+                "电化学与氧化还原"
+              ]
+            },
+            "es": {
+              "name": "Química general",
+              "description": "Domine la estructura atómica, los enlaces, la estequiometría, la termodinámica, la cinética, el equilibrio, los ácidos y bases, y la electroquímica",
+              "keyConcepts": [
+                "estructura atómica y tendencias periódicas",
+                "enlace iónico y covalente",
+                "estequiometría y reactivos limitantes",
+                "termodinámica: entalpía, entropía y Gibbs",
+                "cinética de reacciones y leyes de velocidad",
+                "equilibrio químico y Le Chatelier",
+                "química ácido-base y pH",
+                "electroquímica y reacciones redox"
+              ]
+            },
+            "de": {
+              "name": "Allgemeine Chemie",
+              "description": "Beherrschen Sie Atomstruktur, Bindungen, Stöchiometrie, Thermodynamik, Kinetik, Gleichgewicht, Säure-Base-Chemie und Elektrochemie",
+              "keyConcepts": [
+                "Atombau und periodische Trends",
+                "Ionen- und kovalente Bindung",
+                "Stöchiometrie und limitierende Reagenzien",
+                "Thermodynamik: Enthalpie, Entropie, Gibbs",
+                "Reaktionskinetik und Geschwindigkeitsgesetze",
+                "chemisches Gleichgewicht und Le Chatelier",
+                "Säure-Base-Chemie und pH-Wert",
+                "Elektrochemie und Redoxreaktionen"
+              ]
+            },
+            "fr": {
+              "name": "Chimie générale",
+              "description": "Révisez la stœchiométrie, l'équilibre chimique, la cinétique, la thermodynamique et l'électrochimie",
+              "keyConcepts": [
+                "structure atomique et tendances périodiques",
+                "liaison ionique et covalente",
+                "stœchiométrie et réactifs limitants",
+                "thermodynamique : enthalpie, entropie, Gibbs",
+                "cinétique chimique et lois de vitesse",
+                "équilibre chimique et Le Chatelier",
+                "chimie acido-basique et pH",
+                "électrochimie et réactions redox"
+              ]
+            },
+            "ja": {
+              "name": "一般化学",
+              "description": "原子構造、化学結合、化学量論、熱力学、反応速度論、化学平衡、酸塩基、電気化学を習得する",
+              "keyConcepts": [
+                "原子構造と周期的傾向",
+                "イオン結合と共有結合",
+                "化学量論と制限試薬",
+                "熱力学：エンタルピー・エントロピー・ギブズ",
+                "反応速度論と速度法則",
+                "化学平衡とルシャトリエの原理",
+                "酸塩基化学とpH",
+                "電気化学と酸化還元"
+              ]
+            },
+            "cs": {
+              "name": "Obecná chemie",
+              "description": "Opakujte atomovou strukturu, chemické vazby, termodynamiku, kinetiku, rovnováhu a acidobazické reakce",
+              "keyConcepts": [
+                "struktura atomu a periodické trendy",
+                "iontová a kovalentní vazba",
+                "stechiometrie a limitující činidla",
+                "termodynamika: enthalpie, entropie, Gibbs",
+                "reakční kinetika a rychlostní zákony",
+                "chemická rovnováha a Le Chatelierův princip",
+                "acidobazická chemie a pH",
+                "elektrochemie a redoxní reakce"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य रसायन विज्ञान",
+              "description": "परमाणु संरचना, बंधन, रससमीकरणमिति, ऊष्मागतिकी, गतिकी, साम्यावस्था, अम्ल-क्षार और विद्युत रसायन में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "परमाणु संरचना और आवर्त प्रवृत्तियाँ",
+                "आयनिक और सहसंयोजक बंधन",
+                "रससमीकरणमिति और सीमांत अभिकर्मक",
+                "ऊष्मागतिकी: एन्थैल्पी, एन्ट्रॉपी, गिब्स",
+                "अभिक्रिया गतिकी और दर नियम",
+                "रासायनिक साम्यावस्था और ले शातेलिए",
+                "अम्ल-क्षार रसायन और pH",
+                "विद्युतरसायन और रेडॉक्स"
+              ]
+            },
+            "ar": {
+              "name": "الكيمياء العامة",
+              "description": "أتقن البنية الذرية والروابط والكيمياء المتكافئة والديناميكا الحرارية والحركية والتوازن والأحماض والقواعد والكيمياء الكهربائية",
+              "keyConcepts": [
+                "بنية الذرة والاتجاهات الدورية",
+                "الرابطة الأيونية والتساهمية",
+                "قياس اتحاد العناصر والكواشف المحددة",
+                "الديناميكا الحرارية: المحتوى الحراري والإنتروبيا وجيبس",
+                "حركية التفاعل وقوانين السرعة",
+                "التوازن الكيميائي ومبدأ لوشاتلييه",
+                "كيمياء الأحماض والقواعد ودرجة الحموضة",
+                "الكيمياء الكهربائية والأكسدة والاختزال"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "atomic structure and periodic trends",
+            "ionic and covalent bonding",
+            "stoichiometry and limiting reagents",
+            "thermodynamics enthalpy entropy Gibbs",
+            "reaction kinetics and rate laws",
+            "chemical equilibrium and Le Chatelier",
+            "acid-base chemistry and pH",
+            "electrochemistry and redox"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "mcat-organic-chem",
+          "translations": {
+            "en": {
+              "name": "Organic Chemistry",
+              "description": "Master functional groups, reaction mechanisms, stereochemistry, and the major organic reactions tested on the MCAT",
+              "keyConcepts": [
+                "functional groups identification",
+                "SN1 SN2 E1 E2 mechanisms",
+                "stereochemistry R/S and chirality",
+                "carbonyl chemistry",
+                "carboxylic acid derivatives",
+                "aromatic chemistry basics",
+                "lab techniques separation and purification"
+              ]
+            },
+            "ru": {
+              "name": "Органическая химия",
+              "description": "Освойте функциональные группы, механизмы реакций, стереохимию и основные реакции",
+              "keyConcepts": [
+                "идентификация функциональных групп",
+                "механизмы SN1, SN2, E1, E2",
+                "стереохимия: R/S-конфигурация и хиральность",
+                "химия карбонильных соединений",
+                "производные карбоновых кислот",
+                "основы ароматической химии",
+                "лабораторные методы разделения и очистки"
+              ]
+            },
+            "zh": {
+              "name": "有机化学",
+              "description": "掌握官能团、反应机理、立体化学和MCAT考试的主要有机反应",
+              "keyConcepts": [
+                "官能团识别",
+                "SN1、SN2、E1、E2反应机理",
+                "立体化学：R/S构型与手性",
+                "羰基化学",
+                "羧酸衍生物",
+                "芳香化学基础",
+                "实验技术：分离与纯化"
+              ]
+            },
+            "es": {
+              "name": "Química orgánica",
+              "description": "Domine los grupos funcionales, los mecanismos de reacción, la estereoquímica y las principales reacciones orgánicas evaluadas en el MCAT",
+              "keyConcepts": [
+                "identificación de grupos funcionales",
+                "mecanismos SN1, SN2, E1, E2",
+                "estereoquímica: configuración R/S y quiralidad",
+                "química del carbonilo",
+                "derivados de ácidos carboxílicos",
+                "fundamentos de química aromática",
+                "técnicas de laboratorio: separación y purificación"
+              ]
+            },
+            "de": {
+              "name": "Organische Chemie",
+              "description": "Beherrschen Sie funktionelle Gruppen, Reaktionsmechanismen, Stereochemie und die wichtigsten organischen Reaktionen des MCAT",
+              "keyConcepts": [
+                "Funktionelle Gruppen erkennen",
+                "SN1-, SN2-, E1-, E2-Mechanismen",
+                "Stereochemie: R/S-Konfiguration und Chiralität",
+                "Carbonylchemie",
+                "Carbonsäurederivate",
+                "Grundlagen der aromatischen Chemie",
+                "Labortechniken: Trennung und Reinigung"
+              ]
+            },
+            "fr": {
+              "name": "Chimie organique",
+              "description": "Étudiez les groupes fonctionnels, les mécanismes réactionnels et la stéréochimie",
+              "keyConcepts": [
+                "identification des groupes fonctionnels",
+                "mécanismes SN1, SN2, E1, E2",
+                "stéréochimie : configuration R/S et chiralité",
+                "chimie du carbonyle",
+                "dérivés d'acides carboxyliques",
+                "bases de la chimie aromatique",
+                "techniques de laboratoire : séparation et purification"
+              ]
+            },
+            "ja": {
+              "name": "有機化学",
+              "description": "官能基、反応メカニズム、立体化学、MCATで出題される主要な有機反応を習得する",
+              "keyConcepts": [
+                "官能基の識別",
+                "SN1・SN2・E1・E2反応機構",
+                "立体化学：R/S配置とキラリティー",
+                "カルボニル化学",
+                "カルボン酸誘導体",
+                "芳香族化学の基礎",
+                "実験技術：分離と精製"
+              ]
+            },
+            "cs": {
+              "name": "Organická chemie",
+              "description": "Studujte funkční skupiny, reakční mechanismy, stereochemii a spektroskopii v kontextu MCAT",
+              "keyConcepts": [
+                "identifikace funkčních skupin",
+                "mechanismy SN1, SN2, E1, E2",
+                "stereochemie: R/S konfigurace a chiralita",
+                "karbonylová chemie",
+                "deriváty karboxylových kyselin",
+                "základy aromatické chemie",
+                "laboratorní techniky: separace a čištění"
+              ]
+            },
+            "hi": {
+              "name": "कार्बनिक रसायन विज्ञान",
+              "description": "क्रियात्मक समूहों, अभिक्रिया तंत्रों, त्रिविम रसायन और MCAT में परीक्षित प्रमुख कार्बनिक अभिक्रियाओं में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "क्रियात्मक समूहों की पहचान",
+                "SN1, SN2, E1, E2 क्रियाविधियाँ",
+                "त्रिविम रसायन: R/S विन्यास और काइरैलिटी",
+                "कार्बोनिल रसायन",
+                "कार्बोक्सिलिक अम्ल व्युत्पन्न",
+                "ऐरोमैटिक रसायन की मूल बातें",
+                "प्रयोगशाला तकनीक: पृथक्करण और शुद्धिकरण"
+              ]
+            },
+            "ar": {
+              "name": "الكيمياء العضوية",
+              "description": "أتقن المجموعات الوظيفية وآليات التفاعل والكيمياء الفراغية والتفاعلات العضوية الرئيسية في MCAT",
+              "keyConcepts": [
+                "تحديد المجموعات الوظيفية",
+                "آليات SN1 وSN2 وE1 وE2",
+                "الكيمياء الفراغية: تكوين R/S والكيرالية",
+                "كيمياء الكربونيل",
+                "مشتقات الأحماض الكربوكسيلية",
+                "أساسيات الكيمياء العطرية",
+                "تقنيات المختبر: الفصل والتنقية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "functional groups identification",
+            "SN1 SN2 E1 E2 mechanisms",
+            "stereochemistry R/S and chirality",
+            "carbonyl chemistry",
+            "carboxylic acid derivatives",
+            "aromatic chemistry basics",
+            "lab techniques separation and purification"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "mcat-physics",
+      "translations": {
+        "en": {
+          "name": "Physics",
+          "description": "Master the physics concepts tested on the Chemical and Physical Foundations section of the MCAT"
+        },
+        "ru": {
+          "name": "Физика",
+          "description": "Освойте физику для секции химических и физических основ MCAT"
+        },
+        "zh": {
+          "name": "物理学",
+          "description": "掌握MCAT化学与物理基础部分测试的物理学概念"
+        },
+        "es": {
+          "name": "Física",
+          "description": "Domine los conceptos de física evaluados en la sección de Fundamentos Químicos y Físicos del MCAT"
+        },
+        "de": {
+          "name": "Physik",
+          "description": "Beherrschen Sie die physikalischen Konzepte, die in der Sektion Chemische und Physikalische Grundlagen des MCAT geprüft werden"
+        },
+        "fr": {
+          "name": "Physique",
+          "description": "Révisez les concepts de physique testés au MCAT : mécanique, fluides, électricité et optique"
+        },
+        "ja": {
+          "name": "物理学",
+          "description": "MCATの化学・物理基礎セクションで出題される物理学の概念を習得する"
+        },
+        "cs": {
+          "name": "Fyzika",
+          "description": "Opakujte fyzikální koncepty testované na MCAT včetně mechaniky, tekutin, elektřiny a vlnění"
+        },
+        "hi": {
+          "name": "भौतिक विज्ञान",
+          "description": "MCAT के रासायनिक और भौतिक नींव खंड में परीक्षित भौतिकी अवधारणाओं में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الفيزياء",
+          "description": "أتقن مفاهيم الفيزياء المطروحة في قسم الأسس الكيميائية والفيزيائية من MCAT"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "mcat-mechanics-fluids",
+          "translations": {
+            "en": {
+              "name": "Mechanics & Fluids",
+              "description": "Master kinematics, forces, work-energy, momentum, and fluid mechanics including Bernoulli's principle",
+              "keyConcepts": [
+                "kinematics equations",
+                "Newton's laws",
+                "work-energy theorem",
+                "conservation of energy",
+                "momentum and collisions",
+                "pressure and Pascal's law",
+                "Bernoulli's equation",
+                "buoyancy and Archimedes"
+              ]
+            },
+            "ru": {
+              "name": "Механика и жидкости",
+              "description": "Освойте кинематику, силы, работу-энергию, импульс и механику жидкостей",
+              "keyConcepts": [
+                "уравнения кинематики",
+                "законы Ньютона",
+                "теорема работа-энергия",
+                "закон сохранения энергии",
+                "импульс и столкновения",
+                "давление и закон Паскаля",
+                "уравнение Бернулли",
+                "выталкивающая сила и закон Архимеда"
+              ]
+            },
+            "zh": {
+              "name": "力学与流体",
+              "description": "掌握运动学、力、功-能量、动量和流体力学（包括伯努利原理）",
+              "keyConcepts": [
+                "运动学方程",
+                "牛顿定律",
+                "功能定理",
+                "能量守恒",
+                "动量与碰撞",
+                "压强与帕斯卡定律",
+                "伯努利方程",
+                "浮力与阿基米德原理"
+              ]
+            },
+            "es": {
+              "name": "Mecánica y fluidos",
+              "description": "Domine la cinemática, las fuerzas, el trabajo y la energía, la cantidad de movimiento y la mecánica de fluidos, incluyendo el principio de Bernoulli",
+              "keyConcepts": [
+                "ecuaciones de cinemática",
+                "leyes de Newton",
+                "teorema trabajo-energía",
+                "conservación de la energía",
+                "momento lineal y colisiones",
+                "presión y ley de Pascal",
+                "ecuación de Bernoulli",
+                "flotabilidad y principio de Arquímedes"
+              ]
+            },
+            "de": {
+              "name": "Mechanik und Fluide",
+              "description": "Beherrschen Sie Kinematik, Kräfte, Arbeit und Energie, Impuls sowie Fluidmechanik einschließlich des Bernoulli-Prinzips",
+              "keyConcepts": [
+                "Kinematik-Gleichungen",
+                "Newtonsche Gesetze",
+                "Arbeit-Energie-Theorem",
+                "Energieerhaltung",
+                "Impuls und Stöße",
+                "Druck und Pascalsches Gesetz",
+                "Bernoulli-Gleichung",
+                "Auftrieb und Archimedisches Prinzip"
+              ]
+            },
+            "fr": {
+              "name": "Mécanique et fluides",
+              "description": "Maîtrisez la cinématique, les forces, l'énergie, le travail et la mécanique des fluides",
+              "keyConcepts": [
+                "équations de cinématique",
+                "lois de Newton",
+                "théorème de l'énergie cinétique",
+                "conservation de l'énergie",
+                "quantité de mouvement et collisions",
+                "pression et loi de Pascal",
+                "équation de Bernoulli",
+                "poussée d'Archimède"
+              ]
+            },
+            "ja": {
+              "name": "力学と流体",
+              "description": "運動学、力、仕事とエネルギー、運動量、ベルヌーイの原理を含む流体力学を習得する",
+              "keyConcepts": [
+                "運動学の方程式",
+                "ニュートンの法則",
+                "仕事-エネルギー定理",
+                "エネルギー保存則",
+                "運動量と衝突",
+                "圧力とパスカルの原理",
+                "ベルヌーイの式",
+                "浮力とアルキメデスの原理"
+              ]
+            },
+            "cs": {
+              "name": "Mechanika a tekutiny",
+              "description": "Studujte kinematiku, Newtonovy zákony, energii, hybnost a mechaniku tekutin pro MCAT",
+              "keyConcepts": [
+                "kinematické rovnice",
+                "Newtonovy zákony",
+                "věta o práci a energii",
+                "zákon zachování energie",
+                "hybnost a srážky",
+                "tlak a Pascalův zákon",
+                "Bernoulliho rovnice",
+                "vztlak a Archimédův zákon"
+              ]
+            },
+            "hi": {
+              "name": "यांत्रिकी और तरल पदार्थ",
+              "description": "गतिकी, बल, कार्य-ऊर्जा, संवेग और बर्नूली सिद्धांत सहित तरल यांत्रिकी में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "गतिकी समीकरण",
+                "न्यूटन के नियम",
+                "कार्य-ऊर्जा प्रमेय",
+                "ऊर्जा संरक्षण",
+                "संवेग और टक्कर",
+                "दाब और पास्कल का नियम",
+                "बर्नूली का समीकरण",
+                "उत्प्लावकता और आर्किमिडीज़ का सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "الميكانيكا والموائع",
+              "description": "أتقن الحركية والقوى والشغل-الطاقة وكمية الحركة وميكانيكا الموائع بما في ذلك مبدأ برنولي",
+              "keyConcepts": [
+                "معادلات الحركة",
+                "قوانين نيوتن",
+                "نظرية الشغل والطاقة",
+                "حفظ الطاقة",
+                "الزخم والتصادمات",
+                "الضغط وقانون باسكال",
+                "معادلة برنولي",
+                "الطفو ومبدأ أرخميدس"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "kinematics equations",
+            "Newton's laws",
+            "work-energy theorem",
+            "conservation of energy",
+            "momentum and collisions",
+            "pressure and Pascal's law",
+            "Bernoulli's equation",
+            "buoyancy and Archimedes"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "mcat-electricity-waves",
+          "translations": {
+            "en": {
+              "name": "Electricity, Magnetism & Waves",
+              "description": "Master circuits, electrostatics, magnetism, sound waves, light, and optics as tested on the MCAT",
+              "keyConcepts": [
+                "Coulomb's law and electric fields",
+                "circuit analysis Ohm's law",
+                "resistors in series and parallel",
+                "capacitors",
+                "magnetic fields and forces",
+                "wave properties frequency wavelength",
+                "sound and Doppler effect",
+                "reflection refraction and lenses"
+              ]
+            },
+            "ru": {
+              "name": "Электричество, магнетизм и волны",
+              "description": "Освойте цепи, электростатику, магнетизм, звуковые волны, свет и оптику",
+              "keyConcepts": [
+                "закон Кулона и электрические поля",
+                "анализ цепей и закон Ома",
+                "последовательное и параллельное соединение резисторов",
+                "конденсаторы",
+                "магнитные поля и силы",
+                "свойства волн: частота и длина волны",
+                "звук и эффект Доплера",
+                "отражение, преломление и линзы"
+              ]
+            },
+            "zh": {
+              "name": "电学、磁学与波动",
+              "description": "掌握MCAT中测试的电路、静电、磁学、声波、光和光学",
+              "keyConcepts": [
+                "库仑定律与电场",
+                "电路分析与欧姆定律",
+                "串联和并联电阻",
+                "电容器",
+                "磁场与磁力",
+                "波的性质：频率与波长",
+                "声音与多普勒效应",
+                "反射、折射与透镜"
+              ]
+            },
+            "es": {
+              "name": "Electricidad, magnetismo y ondas",
+              "description": "Domine circuitos, electrostática, magnetismo, ondas sonoras, luz y óptica tal como se evalúan en el MCAT",
+              "keyConcepts": [
+                "ley de Coulomb y campos eléctricos",
+                "análisis de circuitos y ley de Ohm",
+                "resistencias en serie y en paralelo",
+                "condensadores",
+                "campos magnéticos y fuerzas",
+                "propiedades de onda: frecuencia y longitud",
+                "sonido y efecto Doppler",
+                "reflexión, refracción y lentes"
+              ]
+            },
+            "de": {
+              "name": "Elektrizität, Magnetismus und Wellen",
+              "description": "Beherrschen Sie Schaltkreise, Elektrostatik, Magnetismus, Schallwellen, Licht und Optik gemäß dem MCAT-Prüfungsstoff",
+              "keyConcepts": [
+                "Coulombsches Gesetz und elektrische Felder",
+                "Schaltungsanalyse und Ohmsches Gesetz",
+                "Reihen- und Parallelschaltung von Widerständen",
+                "Kondensatoren",
+                "Magnetfelder und Kräfte",
+                "Welleneigenschaften: Frequenz und Wellenlänge",
+                "Schall und Dopplereffekt",
+                "Reflexion, Brechung und Linsen"
+              ]
+            },
+            "fr": {
+              "name": "Électricité, magnétisme et ondes",
+              "description": "Révisez les circuits électriques, les champs magnétiques, les ondes et l'optique",
+              "keyConcepts": [
+                "loi de Coulomb et champs électriques",
+                "analyse de circuits et loi d'Ohm",
+                "résistances en série et en parallèle",
+                "condensateurs",
+                "champs magnétiques et forces",
+                "propriétés des ondes : fréquence et longueur d'onde",
+                "son et effet Doppler",
+                "réflexion, réfraction et lentilles"
+              ]
+            },
+            "ja": {
+              "name": "電気・磁気・波動",
+              "description": "回路、静電気、磁気、音波、光、光学をMCATの出題範囲に沿って習得する",
+              "keyConcepts": [
+                "クーロンの法則と電場",
+                "回路解析とオームの法則",
+                "直列・並列抵抗",
+                "コンデンサー",
+                "磁場と磁力",
+                "波の性質：周波数と波長",
+                "音とドップラー効果",
+                "反射・屈折とレンズ"
+              ]
+            },
+            "cs": {
+              "name": "Elektřina, magnetismus a vlnění",
+              "description": "Opakujte elektrické obvody, elektromagnetismus, optiku a zvukové vlny",
+              "keyConcepts": [
+                "Coulombův zákon a elektrická pole",
+                "analýza obvodů a Ohmův zákon",
+                "rezistory v sérii a paralelně",
+                "kondenzátory",
+                "magnetická pole a síly",
+                "vlastnosti vln: frekvence a vlnová délka",
+                "zvuk a Dopplerův jev",
+                "odraz, lom a čočky"
+              ]
+            },
+            "hi": {
+              "name": "विद्युत, चुंबकत्व और तरंगें",
+              "description": "MCAT में परीक्षित परिपथ, स्थिरवैद्युतिकी, चुंबकत्व, ध्वनि तरंगें, प्रकाश और प्रकाशिकी में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "कूलम्ब का नियम और विद्युत क्षेत्र",
+                "परिपथ विश्लेषण और ओम का नियम",
+                "श्रेणी और समानांतर प्रतिरोधक",
+                "संधारित्र",
+                "चुंबकीय क्षेत्र और बल",
+                "तरंग गुण: आवृत्ति और तरंगदैर्ध्य",
+                "ध्वनि और डॉप्लर प्रभाव",
+                "परावर्तन, अपवर्तन और लेंस"
+              ]
+            },
+            "ar": {
+              "name": "الكهرباء والمغناطيسية والموجات",
+              "description": "أتقن الدوائر والكهرباء الساكنة والمغناطيسية والموجات الصوتية والضوء والبصريات كما تُختبر في MCAT",
+              "keyConcepts": [
+                "قانون كولوم والحقول الكهربائية",
+                "تحليل الدوائر وقانون أوم",
+                "المقاومات على التوالي والتوازي",
+                "المكثفات",
+                "المجالات المغناطيسية والقوى",
+                "خصائص الموجات: التردد والطول الموجي",
+                "الصوت وتأثير دوبلر",
+                "الانعكاس والانكسار والعدسات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "Coulomb's law and electric fields",
+            "circuit analysis Ohm's law",
+            "resistors in series and parallel",
+            "capacitors",
+            "magnetic fields and forces",
+            "wave properties frequency wavelength",
+            "sound and Doppler effect",
+            "reflection refraction and lenses"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "mcat-psych-soc",
+      "translations": {
+        "en": {
+          "name": "Psychology & Sociology",
+          "description": "Master the behavioral and social science concepts tested on the Psychological, Social, and Biological Foundations section"
+        },
+        "ru": {
+          "name": "Психология и социология",
+          "description": "Освойте поведенческие и социальные науки для секции психологических и социальных основ"
+        },
+        "zh": {
+          "name": "心理学与社会学",
+          "description": "掌握心理、社会和生物基础部分测试的行为与社会科学概念"
+        },
+        "es": {
+          "name": "Psicología y sociología",
+          "description": "Domine los conceptos de ciencias del comportamiento y sociales evaluados en la sección de Fundamentos Psicológicos, Sociales y Biológicos"
+        },
+        "de": {
+          "name": "Psychologie und Soziologie",
+          "description": "Beherrschen Sie die verhaltens- und sozialwissenschaftlichen Konzepte der Sektion Psychologische, Soziale und Biologische Grundlagen"
+        },
+        "fr": {
+          "name": "Psychologie et sociologie",
+          "description": "Préparez la section sciences comportementales et sociales du MCAT"
+        },
+        "ja": {
+          "name": "心理学と社会学",
+          "description": "心理・社会・生物基礎セクションで出題される行動科学・社会科学の概念を習得する"
+        },
+        "cs": {
+          "name": "Psychologie a sociologie",
+          "description": "Studujte psychologické a sociologické koncepty testované v sekci psychologie/sociologie MCAT"
+        },
+        "hi": {
+          "name": "मनोविज्ञान और समाजशास्त्र",
+          "description": "मनोवैज्ञानिक, सामाजिक और जैविक नींव खंड में परीक्षित व्यवहारिक और सामाजिक विज्ञान अवधारणाओं में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "علم النفس وعلم الاجتماع",
+          "description": "أتقن مفاهيم العلوم السلوكية والاجتماعية المطروحة في قسم الأسس النفسية والاجتماعية والبيولوجية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "mcat-psychology",
+          "translations": {
+            "en": {
+              "name": "Psychology Foundations",
+              "description": "Master sensation, perception, learning, memory, cognition, development, motivation, personality, and psychological disorders",
+              "keyConcepts": [
+                "sensation and perception processes",
+                "classical and operant conditioning",
+                "memory encoding storage retrieval",
+                "cognitive development Piaget",
+                "emotion theories James-Lange Schachter",
+                "psychological disorders DSM categories",
+                "motivation and Maslow hierarchy",
+                "personality theories"
+              ]
+            },
+            "ru": {
+              "name": "Основы психологии",
+              "description": "Освойте ощущение, восприятие, обучение, память, когнитивные процессы, развитие и расстройства",
+              "keyConcepts": [
+                "процессы ощущения и восприятия",
+                "классическое и оперантное обусловливание",
+                "кодирование, хранение и извлечение памяти",
+                "когнитивное развитие по Пиаже",
+                "теории эмоций: Джеймс-Ланге, Шехтер",
+                "психологические расстройства: категории DSM",
+                "мотивация и иерархия Маслоу",
+                "теории личности"
+              ]
+            },
+            "zh": {
+              "name": "心理学基础",
+              "description": "掌握感觉、知觉、学习、记忆、认知、发展、动机、人格和心理障碍",
+              "keyConcepts": [
+                "感觉与知觉过程",
+                "经典条件反射与操作性条件反射",
+                "记忆编码、存储与提取",
+                "皮亚杰认知发展理论",
+                "情绪理论：詹姆斯-兰格、沙赫特",
+                "心理障碍与DSM分类",
+                "动机与马斯洛需求层次",
+                "人格理论"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de psicología",
+              "description": "Domine sensación, percepción, aprendizaje, memoria, cognición, desarrollo, motivación, personalidad y trastornos psicológicos",
+              "keyConcepts": [
+                "procesos de sensación y percepción",
+                "condicionamiento clásico y operante",
+                "codificación, almacenamiento y recuperación de memoria",
+                "desarrollo cognitivo de Piaget",
+                "teorías de la emoción: James-Lange, Schachter",
+                "trastornos psicológicos y categorías del DSM",
+                "motivación y jerarquía de Maslow",
+                "teorías de la personalidad"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Psychologie",
+              "description": "Beherrschen Sie Wahrnehmung, Lernen, Gedächtnis, Kognition, Entwicklung, Motivation, Persönlichkeit und psychische Störungen",
+              "keyConcepts": [
+                "Empfindungs- und Wahrnehmungsprozesse",
+                "klassische und operante Konditionierung",
+                "Gedächtniskodierung, -speicherung und -abruf",
+                "kognitive Entwicklung nach Piaget",
+                "Emotionstheorien: James-Lange, Schachter",
+                "psychische Störungen und DSM-Kategorien",
+                "Motivation und Maslow-Hierarchie",
+                "Persönlichkeitstheorien"
+              ]
+            },
+            "fr": {
+              "name": "Fondements de psychologie",
+              "description": "Révisez les théories psychologiques clés : apprentissage, cognition, développement et troubles mentaux",
+              "keyConcepts": [
+                "processus de sensation et de perception",
+                "conditionnement classique et opérant",
+                "encodage, stockage et récupération de la mémoire",
+                "développement cognitif selon Piaget",
+                "théories des émotions : James-Lange, Schachter",
+                "troubles psychologiques et catégories du DSM",
+                "motivation et hiérarchie de Maslow",
+                "théories de la personnalité"
+              ]
+            },
+            "ja": {
+              "name": "心理学の基礎",
+              "description": "感覚、知覚、学習、記憶、認知、発達、動機づけ、人格、心理的障害を習得する",
+              "keyConcepts": [
+                "感覚と知覚の過程",
+                "古典的条件づけとオペラント条件づけ",
+                "記憶の符号化・貯蔵・検索",
+                "ピアジェの認知発達理論",
+                "情動理論：ジェームズ-ランゲ、シャクター",
+                "精神障害とDSM分類",
+                "動機づけとマズローの欲求段階説",
+                "パーソナリティ理論"
+              ]
+            },
+            "cs": {
+              "name": "Základy psychologie",
+              "description": "Opakujte vnímání, učení, paměť, motivaci, osobnost a psychologické poruchy",
+              "keyConcepts": [
+                "procesy vnímání a percepce",
+                "klasické a operantní podmiňování",
+                "kódování, uchovávání a vybavování paměti",
+                "kognitivní vývoj podle Piageta",
+                "teorie emocí: James-Lange, Schachter",
+                "psychické poruchy a kategorie DSM",
+                "motivace a Maslowova hierarchie",
+                "teorie osobnosti"
+              ]
+            },
+            "hi": {
+              "name": "मनोविज्ञान की नींव",
+              "description": "संवेदना, प्रत्यक्षण, अधिगम, स्मृति, संज्ञान, विकास, अभिप्रेरणा, व्यक्तित्व और मनोवैज्ञानिक विकारों में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "संवेदन और प्रत्यक्षीकरण प्रक्रियाएँ",
+                "शास्त्रीय और क्रियाप्रसूत अनुबंधन",
+                "स्मृति कूटलेखन, भंडारण और पुनर्प्राप्ति",
+                "पियाजे का संज्ञानात्मक विकास",
+                "संवेग सिद्धांत: जेम्स-लैंग, शेक्टर",
+                "मानसिक विकार और DSM वर्गीकरण",
+                "अभिप्रेरणा और मैस्लो का सोपान",
+                "व्यक्तित्व सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "أسس علم النفس",
+              "description": "أتقن الإحساس والإدراك والتعلّم والذاكرة والمعرفة والنمو والدافعية والشخصية والاضطرابات النفسية",
+              "keyConcepts": [
+                "عمليات الإحساس والإدراك",
+                "التكيّف الكلاسيكي والإجرائي",
+                "ترميز الذاكرة وتخزينها واسترجاعها",
+                "التطور المعرفي عند بياجيه",
+                "نظريات الانفعال: جيمس-لانغ وشاختر",
+                "الاضطرابات النفسية وتصنيفات DSM",
+                "الدافعية وهرم ماسلو",
+                "نظريات الشخصية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "sensation and perception processes",
+            "classical and operant conditioning",
+            "memory encoding storage retrieval",
+            "cognitive development Piaget",
+            "emotion theories James-Lange Schachter",
+            "psychological disorders DSM categories",
+            "motivation and Maslow hierarchy",
+            "personality theories"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "mcat-sociology",
+          "translations": {
+            "en": {
+              "name": "Sociology Foundations",
+              "description": "Master social structure, demographics, stratification, culture, socialization, deviance, and health disparities",
+              "keyConcepts": [
+                "social institutions and structure",
+                "social stratification and inequality",
+                "race ethnicity and discrimination",
+                "culture and socialization",
+                "deviance and social control",
+                "health disparities",
+                "demographic shifts",
+                "social constructionism"
+              ]
+            },
+            "ru": {
+              "name": "Основы социологии",
+              "description": "Освойте социальную структуру, демографию, стратификацию, культуру и неравенство в здоровье",
+              "keyConcepts": [
+                "социальные институты и структура",
+                "социальная стратификация и неравенство",
+                "раса, этничность и дискриминация",
+                "культура и социализация",
+                "девиация и социальный контроль",
+                "неравенство в здравоохранении",
+                "демографические сдвиги",
+                "социальный конструкционизм"
+              ]
+            },
+            "zh": {
+              "name": "社会学基础",
+              "description": "掌握社会结构、人口统计、分层、文化、社会化、偏差和健康差异",
+              "keyConcepts": [
+                "社会制度与结构",
+                "社会分层与不平等",
+                "种族、民族与歧视",
+                "文化与社会化",
+                "越轨行为与社会控制",
+                "健康差异",
+                "人口结构变化",
+                "社会建构主义"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de sociología",
+              "description": "Domine estructura social, demografía, estratificación, cultura, socialización, desviación y desigualdades en salud",
+              "keyConcepts": [
+                "instituciones y estructura social",
+                "estratificación social y desigualdad",
+                "raza, etnicidad y discriminación",
+                "cultura y socialización",
+                "desviación y control social",
+                "disparidades en salud",
+                "cambios demográficos",
+                "construccionismo social"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Soziologie",
+              "description": "Beherrschen Sie Sozialstruktur, Demografie, Schichtung, Kultur, Sozialisation, Abweichung und gesundheitliche Ungleichheiten",
+              "keyConcepts": [
+                "soziale Institutionen und Struktur",
+                "soziale Schichtung und Ungleichheit",
+                "Rasse, Ethnizität und Diskriminierung",
+                "Kultur und Sozialisation",
+                "Devianz und soziale Kontrolle",
+                "gesundheitliche Ungleichheiten",
+                "demografischer Wandel",
+                "Sozialkonstruktionismus"
+              ]
+            },
+            "fr": {
+              "name": "Fondements de sociologie",
+              "description": "Étudiez les concepts sociologiques : stratification, institutions sociales, culture et déviance",
+              "keyConcepts": [
+                "institutions et structure sociales",
+                "stratification sociale et inégalités",
+                "race, ethnicité et discrimination",
+                "culture et socialisation",
+                "déviance et contrôle social",
+                "disparités de santé",
+                "évolutions démographiques",
+                "constructionnisme social"
+              ]
+            },
+            "ja": {
+              "name": "社会学の基礎",
+              "description": "社会構造、人口統計、社会階層、文化、社会化、逸脱、健康格差を習得する",
+              "keyConcepts": [
+                "社会制度と構造",
+                "社会的階層化と不平等",
+                "人種・民族と差別",
+                "文化と社会化",
+                "逸脱と社会統制",
+                "健康格差",
+                "人口動態の変化",
+                "社会構成主義"
+              ]
+            },
+            "cs": {
+              "name": "Základy sociologie",
+              "description": "Studujte sociální struktury, skupinovou dynamiku, sociální nerovnost a socializaci",
+              "keyConcepts": [
+                "sociální instituce a struktura",
+                "sociální stratifikace a nerovnost",
+                "rasa, etnicita a diskriminace",
+                "kultura a socializace",
+                "deviace a sociální kontrola",
+                "zdravotní nerovnosti",
+                "demografické změny",
+                "sociální konstruktivismus"
+              ]
+            },
+            "hi": {
+              "name": "समाजशास्त्र की नींव",
+              "description": "सामाजिक संरचना, जनसांख्यिकी, स्तरीकरण, संस्कृति, समाजीकरण, विचलन और स्वास्थ्य असमानताओं में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "सामाजिक संस्थाएँ और संरचना",
+                "सामाजिक स्तरीकरण और असमानता",
+                "नस्ल, जातीयता और भेदभाव",
+                "संस्कृति और समाजीकरण",
+                "विचलन और सामाजिक नियंत्रण",
+                "स्वास्थ्य असमानताएँ",
+                "जनसांख्यिकीय बदलाव",
+                "सामाजिक निर्माणवाद"
+              ]
+            },
+            "ar": {
+              "name": "أسس علم الاجتماع",
+              "description": "أتقن البنية الاجتماعية والديموغرافيا والتراتب الاجتماعي والثقافة والتنشئة الاجتماعية والانحراف والفوارق الصحية",
+              "keyConcepts": [
+                "المؤسسات والبنية الاجتماعية",
+                "التراتبية الاجتماعية وعدم المساواة",
+                "العرق والإثنية والتمييز",
+                "الثقافة والتنشئة الاجتماعية",
+                "الانحراف والضبط الاجتماعي",
+                "التفاوتات الصحية",
+                "التحولات الديموغرافية",
+                "البنائية الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "social institutions and structure",
+            "social stratification and inequality",
+            "race ethnicity and discrimination",
+            "culture and socialization",
+            "deviance and social control",
+            "health disparities",
+            "demographic shifts",
+            "social constructionism"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "mcat-research-methods",
+          "translations": {
+            "en": {
+              "name": "Research Methods & Statistics",
+              "description": "Understand experimental design, variables, bias, statistical significance, and ethical considerations in research",
+              "keyConcepts": [
+                "independent and dependent variables",
+                "control groups and randomization",
+                "types of bias",
+                "correlation vs causation",
+                "p-values and statistical significance",
+                "reliability and validity",
+                "ethical principles in research"
+              ]
+            },
+            "ru": {
+              "name": "Методы исследования и статистика",
+              "description": "Поймите дизайн экспериментов, переменные, ошибки, значимость и этику исследований",
+              "keyConcepts": [
+                "независимые и зависимые переменные",
+                "контрольные группы и рандомизация",
+                "типы систематических ошибок",
+                "корреляция и причинность",
+                "p-значения и статистическая значимость",
+                "надёжность и валидность",
+                "этические принципы исследований"
+              ]
+            },
+            "zh": {
+              "name": "研究方法与统计",
+              "description": "理解实验设计、变量、偏差、统计显著性和研究伦理",
+              "keyConcepts": [
+                "自变量与因变量",
+                "对照组与随机化",
+                "偏差类型",
+                "相关性与因果关系",
+                "p值与统计显著性",
+                "信度与效度",
+                "研究伦理原则"
+              ]
+            },
+            "es": {
+              "name": "Métodos de investigación y estadística",
+              "description": "Comprenda el diseño experimental, las variables, el sesgo, la significancia estadística y las consideraciones éticas en la investigación",
+              "keyConcepts": [
+                "variables independientes y dependientes",
+                "grupos de control y aleatorización",
+                "tipos de sesgo",
+                "correlación frente a causalidad",
+                "valores p y significancia estadística",
+                "fiabilidad y validez",
+                "principios éticos en investigación"
+              ]
+            },
+            "de": {
+              "name": "Forschungsmethoden und Statistik",
+              "description": "Verstehen Sie Versuchsplanung, Variablen, Verzerrungen, statistische Signifikanz und ethische Aspekte der Forschung",
+              "keyConcepts": [
+                "unabhängige und abhängige Variablen",
+                "Kontrollgruppen und Randomisierung",
+                "Arten von Verzerrungen",
+                "Korrelation vs. Kausalität",
+                "p-Werte und statistische Signifikanz",
+                "Reliabilität und Validität",
+                "ethische Forschungsprinzipien"
+              ]
+            },
+            "fr": {
+              "name": "Méthodes de recherche et statistiques",
+              "description": "Maîtrisez les méthodologies de recherche et l'analyse statistique de base requises pour le MCAT",
+              "keyConcepts": [
+                "variables indépendantes et dépendantes",
+                "groupes de contrôle et randomisation",
+                "types de biais",
+                "corrélation et causalité",
+                "valeurs p et significativité statistique",
+                "fidélité et validité",
+                "principes éthiques en recherche"
+              ]
+            },
+            "ja": {
+              "name": "研究方法と統計",
+              "description": "実験計画、変数、バイアス、統計的有意性、研究倫理を理解する",
+              "keyConcepts": [
+                "独立変数と従属変数",
+                "対照群とランダム化",
+                "バイアスの種類",
+                "相関と因果関係",
+                "p値と統計的有意性",
+                "信頼性と妥当性",
+                "研究倫理の原則"
+              ]
+            },
+            "cs": {
+              "name": "Výzkumné metody a statistika",
+              "description": "Pochopte experimentální design, statistickou analýzu a etiku výzkumu v kontextu MCAT",
+              "keyConcepts": [
+                "nezávislé a závislé proměnné",
+                "kontrolní skupiny a randomizace",
+                "typy zkreslení",
+                "korelace vs. kauzalita",
+                "p-hodnoty a statistická významnost",
+                "reliabilita a validita",
+                "etické principy výzkumu"
+              ]
+            },
+            "hi": {
+              "name": "शोध विधियाँ और सांख्यिकी",
+              "description": "प्रायोगिक डिज़ाइन, चर, पूर्वाग्रह, सांख्यिकीय सार्थकता और शोध में नैतिक विचारों को समझें",
+              "keyConcepts": [
+                "स्वतंत्र और आश्रित चर",
+                "नियंत्रण समूह और यादृच्छिकीकरण",
+                "पूर्वाग्रह के प्रकार",
+                "सहसंबंध बनाम कार्यकारणता",
+                "p-मान और सांख्यिकीय महत्व",
+                "विश्वसनीयता और वैधता",
+                "शोध में नैतिक सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "مناهج البحث والإحصاء",
+              "description": "افهم التصميم التجريبي والمتغيرات والتحيز والدلالة الإحصائية والاعتبارات الأخلاقية في البحث",
+              "keyConcepts": [
+                "المتغيرات المستقلة والتابعة",
+                "مجموعات الضبط والتوزيع العشوائي",
+                "أنواع التحيز",
+                "الارتباط مقابل السببية",
+                "القيمة الاحتمالية والدلالة الإحصائية",
+                "الموثوقية والصلاحية",
+                "المبادئ الأخلاقية في البحث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "independent and dependent variables",
+            "control groups and randomization",
+            "types of bias",
+            "correlation vs causation",
+            "p-values and statistical significance",
+            "reliability and validity",
+            "ethical principles in research"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "mcat-cars",
+      "translations": {
+        "en": {
+          "name": "Critical Analysis & Reasoning (CARS)",
+          "description": "Develop the critical reading and reasoning skills tested in the CARS section using humanities and social science passages"
+        },
+        "ru": {
+          "name": "Критический анализ и рассуждение (CARS)",
+          "description": "Развивайте навыки критического чтения и рассуждения для секции CARS"
+        },
+        "zh": {
+          "name": "批判性分析与推理 (CARS)",
+          "description": "利用人文和社会科学文章培养CARS部分测试的批判性阅读和推理技能"
+        },
+        "es": {
+          "name": "Análisis crítico y razonamiento (CARS)",
+          "description": "Desarrolle las habilidades de lectura crítica y razonamiento evaluadas en la sección CARS mediante pasajes de humanidades y ciencias sociales"
+        },
+        "de": {
+          "name": "Kritische Analyse und Argumentation (CARS)",
+          "description": "Entwickeln Sie die kritischen Lese- und Argumentationsfähigkeiten, die in der CARS-Sektion anhand von geistes- und sozialwissenschaftlichen Texten geprüft werden"
+        },
+        "fr": {
+          "name": "Analyse critique et raisonnement (CARS)",
+          "description": "Développez vos compétences en analyse de textes et en raisonnement critique pour la section CARS"
+        },
+        "ja": {
+          "name": "批判的分析と推論 (CARS)",
+          "description": "人文科学・社会科学の文章を用いて、CARSセクションで求められる批判的読解力と推論力を養う"
+        },
+        "cs": {
+          "name": "Kritická analýza a uvažování (CARS)",
+          "description": "Rozvíjejte dovednosti porozumění textu a kritického uvažování pro sekci CARS zkoušky MCAT"
+        },
+        "hi": {
+          "name": "आलोचनात्मक विश्लेषण और तर्क (CARS)",
+          "description": "मानविकी और सामाजिक विज्ञान अनुच्छेदों का उपयोग करके CARS खंड में परीक्षित आलोचनात्मक पठन और तर्क कौशल विकसित करें"
+        },
+        "ar": {
+          "name": "التحليل النقدي والاستدلال (CARS)",
+          "description": "طوّر مهارات القراءة النقدية والاستدلال المطلوبة في قسم CARS باستخدام نصوص العلوم الإنسانية والاجتماعية"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "mcat-cars-comprehension",
+          "translations": {
+            "en": {
+              "name": "Passage Comprehension & Analysis",
+              "description": "Learn to quickly comprehend, outline, and analyze dense humanities passages about philosophy, ethics, art, and culture",
+              "keyConcepts": [
+                "main thesis identification",
+                "author's tone and attitude",
+                "passage outlining technique",
+                "argument structure analysis",
+                "identifying assumptions",
+                "distinguishing claims from evidence"
+              ]
+            },
+            "ru": {
+              "name": "Понимание и анализ текстов",
+              "description": "Научитесь быстро понимать и анализировать сложные гуманитарные тексты",
+              "keyConcepts": [
+                "определение основного тезиса",
+                "тон и позиция автора",
+                "техника составления плана отрывка",
+                "анализ структуры аргументации",
+                "выявление предположений",
+                "отличие утверждений от доказательств"
+              ]
+            },
+            "zh": {
+              "name": "文章理解与分析",
+              "description": "学习快速理解、概述和分析关于哲学、伦理、艺术和文化的密集人文文章",
+              "keyConcepts": [
+                "识别主旨论点",
+                "作者的语气和态度",
+                "文章大纲技巧",
+                "论证结构分析",
+                "识别假设前提",
+                "区分主张与证据"
+              ]
+            },
+            "es": {
+              "name": "Comprensión y análisis de pasajes",
+              "description": "Aprenda a comprender, esquematizar y analizar rápidamente pasajes densos de humanidades sobre filosofía, ética, arte y cultura",
+              "keyConcepts": [
+                "identificación de la tesis principal",
+                "tono y actitud del autor",
+                "técnica de esquematización del pasaje",
+                "análisis de la estructura argumentativa",
+                "identificación de supuestos",
+                "distinción entre afirmaciones y evidencia"
+              ]
+            },
+            "de": {
+              "name": "Textverständnis und Analyse",
+              "description": "Lernen Sie, dichte geisteswissenschaftliche Texte über Philosophie, Ethik, Kunst und Kultur schnell zu erfassen, zu gliedern und zu analysieren",
+              "keyConcepts": [
+                "Identifikation der Hauptthese",
+                "Ton und Haltung des Autors",
+                "Gliederungstechnik für Textpassagen",
+                "Analyse der Argumentationsstruktur",
+                "Erkennen von Annahmen",
+                "Unterscheidung von Behauptungen und Belegen"
+              ]
+            },
+            "fr": {
+              "name": "Compréhension et analyse de passages",
+              "description": "Améliorez vos stratégies de lecture et d'analyse de passages complexes en sciences humaines et sociales",
+              "keyConcepts": [
+                "identification de la thèse principale",
+                "ton et attitude de l'auteur",
+                "technique de plan du passage",
+                "analyse de la structure argumentative",
+                "identification des hypothèses",
+                "distinction entre affirmations et preuves"
+              ]
+            },
+            "ja": {
+              "name": "文章の読解と分析",
+              "description": "哲学、倫理、芸術、文化に関する高密度の人文科学文章を素早く理解・要約・分析する力を養う",
+              "keyConcepts": [
+                "主要論旨の特定",
+                "著者の語調と態度",
+                "文章のアウトライン技法",
+                "論証構造の分析",
+                "前提の特定",
+                "主張と根拠の区別"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění a analýza pasáží",
+              "description": "Naučte se efektivně číst a analyzovat komplexní pasáže z humanitních a společenskovědních textů",
+              "keyConcepts": [
+                "identifikace hlavní teze",
+                "tón a postoj autora",
+                "technika osnovy pasáže",
+                "analýza struktury argumentace",
+                "identifikace předpokladů",
+                "rozlišení tvrzení a důkazů"
+              ]
+            },
+            "hi": {
+              "name": "अनुच्छेद बोध और विश्लेषण",
+              "description": "दर्शन, नैतिकता, कला और संस्कृति के बारे में सघन मानविकी अनुच्छेदों को शीघ्र समझना, रूपरेखा बनाना और विश्लेषण करना सीखें",
+              "keyConcepts": [
+                "मुख्य थीसिस की पहचान",
+                "लेखक का स्वर और दृष्टिकोण",
+                "अनुच्छेद रूपरेखा तकनीक",
+                "तर्क संरचना विश्लेषण",
+                "पूर्वधारणाओं की पहचान",
+                "दावों को प्रमाणों से अलग करना"
+              ]
+            },
+            "ar": {
+              "name": "فهم النصوص وتحليلها",
+              "description": "تعلّم كيفية فهم النصوص الإنسانية الكثيفة حول الفلسفة والأخلاق والفن والثقافة وتلخيصها وتحليلها بسرعة",
+              "keyConcepts": [
+                "تحديد الأطروحة الرئيسية",
+                "نبرة المؤلف وموقفه",
+                "تقنية تلخيص النص",
+                "تحليل بنية الحجة",
+                "تحديد الافتراضات",
+                "التمييز بين الادعاءات والأدلة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "main thesis identification",
+            "author's tone and attitude",
+            "passage outlining technique",
+            "argument structure analysis",
+            "identifying assumptions",
+            "distinguishing claims from evidence"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "mcat-cars-reasoning",
+          "translations": {
+            "en": {
+              "name": "Reasoning & Application",
+              "description": "Master reasoning beyond the text: applying passage arguments to new scenarios, strengthening/weakening claims, and resolving ambiguity",
+              "keyConcepts": [
+                "applying arguments to new contexts",
+                "strengthening and weakening arguments",
+                "resolving apparent contradictions",
+                "author's implicit assumptions",
+                "analogical reasoning",
+                "evaluating competing claims"
+              ]
+            },
+            "ru": {
+              "name": "Рассуждение и применение",
+              "description": "Освойте рассуждение за пределами текста: применение аргументов к новым ситуациям, усиление/ослабление утверждений",
+              "keyConcepts": [
+                "применение аргументов к новым контекстам",
+                "усиление и ослабление аргументов",
+                "разрешение кажущихся противоречий",
+                "неявные допущения автора",
+                "аналогическое рассуждение",
+                "оценка конкурирующих утверждений"
+              ]
+            },
+            "zh": {
+              "name": "推理与应用",
+              "description": "掌握超越文本的推理：将论点应用于新场景、加强/削弱主张和解决歧义",
+              "keyConcepts": [
+                "将论证应用于新情境",
+                "加强和削弱论证",
+                "解决表面矛盾",
+                "作者的隐含假设",
+                "类比推理",
+                "评估竞争性主张"
+              ]
+            },
+            "es": {
+              "name": "Razonamiento y aplicación",
+              "description": "Domine el razonamiento más allá del texto: aplicar argumentos del pasaje a nuevos escenarios, fortalecer/debilitar afirmaciones y resolver ambigüedades",
+              "keyConcepts": [
+                "aplicación de argumentos a nuevos contextos",
+                "fortalecimiento y debilitamiento de argumentos",
+                "resolución de contradicciones aparentes",
+                "supuestos implícitos del autor",
+                "razonamiento analógico",
+                "evaluación de afirmaciones contrapuestas"
+              ]
+            },
+            "de": {
+              "name": "Schlussfolgern und Anwenden",
+              "description": "Beherrschen Sie das Schlussfolgern über den Text hinaus: Argumente auf neue Szenarien anwenden, Behauptungen stärken und entkräften und Mehrdeutigkeiten auflösen",
+              "keyConcepts": [
+                "Argumente auf neue Kontexte anwenden",
+                "Argumente stärken und schwächen",
+                "scheinbare Widersprüche auflösen",
+                "implizite Annahmen des Autors",
+                "analoges Denken",
+                "konkurrierende Behauptungen bewerten"
+              ]
+            },
+            "fr": {
+              "name": "Raisonnement et application",
+              "description": "Développez vos capacités de raisonnement logique et d'application des concepts aux questions du MCAT",
+              "keyConcepts": [
+                "appliquer des arguments à de nouveaux contextes",
+                "renforcer et affaiblir des arguments",
+                "résoudre des contradictions apparentes",
+                "hypothèses implicites de l'auteur",
+                "raisonnement par analogie",
+                "évaluer des thèses concurrentes"
+              ]
+            },
+            "ja": {
+              "name": "推論と応用",
+              "description": "テキストを超えた推論を習得する：文章の論点を新たな状況に適用し、主張を強化・弱体化させ、曖昧さを解決する",
+              "keyConcepts": [
+                "新しい文脈への論証の適用",
+                "論証の強化と弱化",
+                "見かけの矛盾の解消",
+                "著者の暗黙の前提",
+                "類推的推論",
+                "競合する主張の評価"
+              ]
+            },
+            "cs": {
+              "name": "Uvažování a aplikace",
+              "description": "Rozvíjejte schopnost kritického uvažování, vyvozování závěrů a aplikace argumentů na nové kontexty",
+              "keyConcepts": [
+                "aplikace argumentů na nové kontexty",
+                "posilování a oslabování argumentů",
+                "řešení zdánlivých rozporů",
+                "implicitní předpoklady autora",
+                "analogické uvažování",
+                "hodnocení konkurenčních tvrzení"
+              ]
+            },
+            "hi": {
+              "name": "तर्क और अनुप्रयोग",
+              "description": "पाठ से परे तर्क में निपुणता प्राप्त करें: अनुच्छेद तर्कों को नए परिदृश्यों पर लागू करना, दावों को मज़बूत/कमज़ोर करना, और अस्पष्टता का समाधान करना",
+              "keyConcepts": [
+                "नए संदर्भों में तर्कों का अनुप्रयोग",
+                "तर्कों को मजबूत और कमजोर करना",
+                "स्पष्ट विरोधाभासों का समाधान",
+                "लेखक की निहित पूर्वधारणाएँ",
+                "सादृश्य तर्क",
+                "प्रतिस्पर्धी दावों का मूल्यांकन"
+              ]
+            },
+            "ar": {
+              "name": "الاستدلال والتطبيق",
+              "description": "أتقن الاستدلال فيما وراء النص: تطبيق حجج النص على سيناريوهات جديدة وتقوية/إضعاف الادعاءات وحل الغموض",
+              "keyConcepts": [
+                "تطبيق الحجج على سياقات جديدة",
+                "تعزيز الحجج وإضعافها",
+                "حل التناقضات الظاهرية",
+                "افتراضات المؤلف الضمنية",
+                "الاستدلال بالقياس",
+                "تقييم الادعاءات المتنافسة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "applying arguments to new contexts",
+            "strengthening and weakening arguments",
+            "resolving apparent contradictions",
+            "author's implicit assumptions",
+            "analogical reasoning",
+            "evaluating competing claims"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

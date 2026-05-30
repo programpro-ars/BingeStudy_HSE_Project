@@ -1,0 +1,3776 @@
+{
+  "id": "introduction-to-biology",
+  "translations": {
+    "en": {
+      "name": "Introduction to Biology",
+      "description": "Explore the fundamental principles of life, from cellular processes to ecosystems, following a standard university biology curriculum"
+    },
+    "ru": {
+      "name": "Введение в биологию",
+      "description": "Изучите фундаментальные принципы жизни, от клеточных процессов до экосистем, по стандартной университетской программе биологии"
+    },
+    "zh": {
+      "name": "生物学导论",
+      "description": "探索生命的基本原理，从细胞过程到生态系统，遵循标准大学生物学课程"
+    },
+    "es": {
+      "name": "Introducción a la biología",
+      "description": "Explore los principios fundamentales de la vida, desde los procesos celulares hasta los ecosistemas, siguiendo un programa universitario estándar de biología"
+    },
+    "de": {
+      "name": "Einführung in die Biologie",
+      "description": "Erkunden Sie die grundlegenden Prinzipien des Lebens, von zellulären Prozessen bis zu Ökosystemen, nach einem standardmäßigen universitären Biologielehrplan"
+    },
+    "fr": {
+      "name": "Introduction à la biologie",
+      "description": "Explorez les principes fondamentaux du vivant, des processus cellulaires aux écosystèmes, en suivant un programme universitaire standard de biologie"
+    },
+    "ja": {
+      "name": "生物学入門",
+      "description": "細胞プロセスから生態系まで、標準的な大学生物学カリキュラムに沿って生命の基本原理を探る"
+    },
+    "cs": {
+      "name": "Úvod do biologie",
+      "description": "Prozkoumejte základní principy biologie od chemie života přes buněčnou biologii a genetiku až po ekologii"
+    },
+    "hi": {
+      "name": "जीवविज्ञान का परिचय",
+      "description": "कोशिकाओं, आनुवंशिकी, विकास, पारिस्थितिकी और मानव शरीर विज्ञान सहित जीवन के मूलभूत सिद्धांतों का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مقدمة في علم الأحياء",
+      "description": "استكشاف المبادئ الأساسية للحياة من العمليات الخلوية إلى الأنظمة البيئية وفقاً لمنهج جامعي معياري في علم الأحياء"
+    }
+  },
+  "category": "Science",
+  "iconEmoji": "🧬",
+  "iconImage": "assets/roadmaps/icons/introduction-to-biology.png",
+  "estimatedHours": 50,
+  "difficulty": "Beginner",
+  "tags": [
+    "biology",
+    "cells",
+    "genetics",
+    "evolution",
+    "ecology",
+    "anatomy",
+    "science",
+    "life science"
+  ],
+  "sections": [
+    {
+      "id": "chemistry-of-life",
+      "translations": {
+        "en": {
+          "name": "Chemistry of Life",
+          "description": "Understand the chemical foundations that underpin all living systems"
+        },
+        "ru": {
+          "name": "Химия жизни",
+          "description": "Изучите химические основы, лежащие в фундаменте всех живых систем"
+        },
+        "zh": {
+          "name": "生命化学",
+          "description": "理解所有生命系统的化学基础"
+        },
+        "es": {
+          "name": "Química de la vida",
+          "description": "Comprenda los fundamentos químicos que sustentan todos los sistemas vivos"
+        },
+        "de": {
+          "name": "Chemie des Lebens",
+          "description": "Verstehen Sie die chemischen Grundlagen, die allen lebenden Systemen zugrunde liegen"
+        },
+        "fr": {
+          "name": "La chimie du vivant",
+          "description": "Découvrez les éléments chimiques, les liaisons, l'eau, les macromolécules et les enzymes qui constituent la base de la vie"
+        },
+        "ja": {
+          "name": "生命の化学",
+          "description": "すべての生命体の基盤となる化学的原理を理解する"
+        },
+        "cs": {
+          "name": "Chemie života",
+          "description": "Pochopte chemické základy živých organismů: atomy, molekuly, vodu a biologické makromolekuly"
+        },
+        "hi": {
+          "name": "जीवन का विज्ञान",
+          "description": "जीवन की विशेषताओं, वैज्ञानिक विधि और जीवविज्ञान की शाखाओं का परिचय"
+        },
+        "ar": {
+          "name": "كيمياء الحياة",
+          "description": "فهم الأسس الكيميائية التي تقوم عليها جميع الأنظمة الحية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "water-carbon",
+          "translations": {
+            "en": {
+              "name": "Water & Carbon Chemistry",
+              "description": "Learn the unique properties of water and the versatility of carbon in biological molecules",
+              "keyConcepts": [
+                "water properties",
+                "hydrogen bonds",
+                "pH and buffers",
+                "carbon bonding",
+                "functional groups"
+              ]
+            },
+            "ru": {
+              "name": "Химия воды и углерода",
+              "description": "Изучите уникальные свойства воды и универсальность углерода в биологических молекулах",
+              "keyConcepts": [
+                "свойства воды",
+                "водородные связи",
+                "pH и буферы",
+                "углеродные связи",
+                "функциональные группы"
+              ]
+            },
+            "zh": {
+              "name": "水与碳的化学",
+              "description": "学习水的独特性质以及碳在生物分子中的多功能性",
+              "keyConcepts": [
+                "水的性质",
+                "氢键",
+                "pH与缓冲液",
+                "碳键合",
+                "官能团"
+              ]
+            },
+            "es": {
+              "name": "Química del agua y el carbono",
+              "description": "Aprenda las propiedades únicas del agua y la versatilidad del carbono en las moléculas biológicas",
+              "keyConcepts": [
+                "propiedades del agua",
+                "enlaces de hidrógeno",
+                "pH y tampones",
+                "enlace del carbono",
+                "grupos funcionales"
+              ]
+            },
+            "de": {
+              "name": "Wasser- und Kohlenstoffchemie",
+              "description": "Lernen Sie die einzigartigen Eigenschaften des Wassers und die Vielseitigkeit des Kohlenstoffs in biologischen Molekülen",
+              "keyConcepts": [
+                "Eigenschaften des Wassers",
+                "Wasserstoffbrücken",
+                "pH und Puffer",
+                "Kohlenstoffbindungen",
+                "funktionelle Gruppen"
+              ]
+            },
+            "fr": {
+              "name": "L'eau et le carbone",
+              "description": "Comprenez les propriétés uniques de l'eau et la chimie du carbone qui rendent la vie possible",
+              "keyConcepts": [
+                "propriétés de l'eau",
+                "liaisons hydrogène",
+                "pH et tampons",
+                "liaisons du carbone",
+                "groupes fonctionnels"
+              ]
+            },
+            "ja": {
+              "name": "水と炭素の化学",
+              "description": "水の独特な性質と生体分子における炭素の多様性を学ぶ",
+              "keyConcepts": [
+                "水の性質",
+                "水素結合",
+                "pHと緩衝液",
+                "炭素の結合",
+                "官能基"
+              ]
+            },
+            "cs": {
+              "name": "Voda a chemie uhlíku",
+              "description": "Pochopte jedinečné vlastnosti vody a všestrannost uhlíku v biologických molekulách",
+              "keyConcepts": [
+                "vlastnosti vody",
+                "vodíkové vazby",
+                "pH a pufry",
+                "vazby uhlíku",
+                "funkční skupiny"
+              ]
+            },
+            "hi": {
+              "name": "जीवविज्ञान क्या है?",
+              "description": "जीवविज्ञान का दायरा, शाखाएँ और जीवन का अध्ययन करने का महत्व",
+              "keyConcepts": [
+                "जल के गुण",
+                "हाइड्रोजन बंध",
+                "pH और बफर",
+                "कार्बन बंधन",
+                "क्रियात्मक समूह"
+              ]
+            },
+            "ar": {
+              "name": "الماء والكربون",
+              "description": "فهم خصائص الماء الفريدة وكيمياء الكربون كأساس للجزيئات العضوية",
+              "keyConcepts": [
+                "خصائص الماء",
+                "الروابط الهيدروجينية",
+                "الأس الهيدروجيني والمحاليل المنظمة",
+                "روابط الكربون",
+                "المجموعات الوظيفية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "water properties",
+            "hydrogen bonds",
+            "pH and buffers",
+            "carbon bonding",
+            "functional groups"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "macromolecules",
+          "translations": {
+            "en": {
+              "name": "Macromolecules",
+              "description": "Explore the four major classes of biological macromolecules and their roles in life",
+              "keyConcepts": [
+                "proteins",
+                "carbohydrates",
+                "lipids",
+                "nucleic acids",
+                "monomers and polymers",
+                "dehydration synthesis"
+              ]
+            },
+            "ru": {
+              "name": "Макромолекулы",
+              "description": "Изучите четыре основных класса биологических макромолекул и их роль в живых организмах",
+              "keyConcepts": [
+                "белки",
+                "углеводы",
+                "липиды",
+                "нуклеиновые кислоты",
+                "мономеры и полимеры",
+                "дегидратационный синтез"
+              ]
+            },
+            "zh": {
+              "name": "生物大分子",
+              "description": "探索四大类生物大分子及其在生命中的作用",
+              "keyConcepts": [
+                "蛋白质",
+                "碳水化合物",
+                "脂质",
+                "核酸",
+                "单体与聚合物",
+                "脱水合成"
+              ]
+            },
+            "es": {
+              "name": "Macromoléculas",
+              "description": "Explore las cuatro clases principales de macromoléculas biológicas y sus funciones en la vida",
+              "keyConcepts": [
+                "proteínas",
+                "carbohidratos",
+                "lípidos",
+                "ácidos nucleicos",
+                "monómeros y polímeros",
+                "síntesis por deshidratación"
+              ]
+            },
+            "de": {
+              "name": "Makromoleküle",
+              "description": "Erkunden Sie die vier Hauptklassen biologischer Makromoleküle und ihre Funktionen im Leben",
+              "keyConcepts": [
+                "Proteine",
+                "Kohlenhydrate",
+                "Lipide",
+                "Nukleinsäuren",
+                "Monomere und Polymere",
+                "Dehydratisierungssynthese"
+              ]
+            },
+            "fr": {
+              "name": "Macromolécules",
+              "description": "Étudiez les quatre grandes classes de macromolécules : glucides, lipides, protéines et acides nucléiques",
+              "keyConcepts": [
+                "protéines",
+                "glucides",
+                "lipides",
+                "acides nucléiques",
+                "monomères et polymères",
+                "synthèse par déshydratation"
+              ]
+            },
+            "ja": {
+              "name": "生体高分子",
+              "description": "四大生体高分子（タンパク質、糖質、脂質、核酸）の種類と生命における役割を探る",
+              "keyConcepts": [
+                "タンパク質",
+                "炭水化物",
+                "脂質",
+                "核酸",
+                "モノマーとポリマー",
+                "脱水縮合"
+              ]
+            },
+            "cs": {
+              "name": "Makromolekuly",
+              "description": "Prozkoumejte čtyři hlavní třídy biologických makromolekul a jejich úlohu v živých organismech",
+              "keyConcepts": [
+                "bílkoviny",
+                "sacharidy",
+                "lipidy",
+                "nukleové kyseliny",
+                "monomery a polymery",
+                "dehydratační syntéza"
+              ]
+            },
+            "hi": {
+              "name": "जीवन की विशेषताएँ",
+              "description": "जीवित जीवों को परिभाषित करने वाली प्रमुख विशेषताएँ",
+              "keyConcepts": [
+                "प्रोटीन",
+                "कार्बोहाइड्रेट",
+                "लिपिड",
+                "न्यूक्लिक अम्ल",
+                "मोनोमर और पॉलिमर",
+                "निर्जलीकरण संश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "الجزيئات الضخمة",
+              "description": "دراسة الكربوهيدرات والدهون والبروتينات والأحماض النووية وبنيتها ووظائفها",
+              "keyConcepts": [
+                "البروتينات",
+                "الكربوهيدرات",
+                "الدهون",
+                "الأحماض النووية",
+                "المونومرات والبوليمرات",
+                "التخليق بنزع الماء"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "proteins",
+            "carbohydrates",
+            "lipids",
+            "nucleic acids",
+            "monomers and polymers",
+            "dehydration synthesis"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "enzymes",
+          "translations": {
+            "en": {
+              "name": "Enzymes",
+              "description": "Understand how enzymes catalyze biochemical reactions and regulate metabolism",
+              "keyConcepts": [
+                "enzyme structure",
+                "active site",
+                "substrate specificity",
+                "factors affecting enzyme activity",
+                "inhibitors"
+              ]
+            },
+            "ru": {
+              "name": "Ферменты",
+              "description": "Поймите, как ферменты катализируют биохимические реакции и регулируют метаболизм",
+              "keyConcepts": [
+                "структура ферментов",
+                "активный центр",
+                "субстратная специфичность",
+                "факторы активности ферментов",
+                "ингибиторы"
+              ]
+            },
+            "zh": {
+              "name": "酶",
+              "description": "理解酶如何催化生化反应并调节代谢",
+              "keyConcepts": [
+                "酶结构",
+                "活性位点",
+                "底物专一性",
+                "影响酶活性的因素",
+                "抑制剂"
+              ]
+            },
+            "es": {
+              "name": "Enzimas",
+              "description": "Comprenda cómo las enzimas catalizan las reacciones bioquímicas y regulan el metabolismo",
+              "keyConcepts": [
+                "estructura enzimática",
+                "sitio activo",
+                "especificidad del sustrato",
+                "factores que afectan la actividad enzimática",
+                "inhibidores"
+              ]
+            },
+            "de": {
+              "name": "Enzyme",
+              "description": "Verstehen Sie, wie Enzyme biochemische Reaktionen katalysieren und den Stoffwechsel regulieren",
+              "keyConcepts": [
+                "Enzymstruktur",
+                "aktives Zentrum",
+                "Substratspezifität",
+                "Einflussfaktoren auf Enzymaktivität",
+                "Inhibitoren"
+              ]
+            },
+            "fr": {
+              "name": "Enzymes",
+              "description": "Apprenez comment les enzymes catalysent les réactions biochimiques, la spécificité enzyme-substrat et les facteurs affectant l'activité enzymatique",
+              "keyConcepts": [
+                "structure enzymatique",
+                "site actif",
+                "spécificité du substrat",
+                "facteurs affectant l'activité enzymatique",
+                "inhibiteurs"
+              ]
+            },
+            "ja": {
+              "name": "酵素",
+              "description": "酵素が生化学反応を触媒し代謝を調節する仕組みを理解する",
+              "keyConcepts": [
+                "酵素の構造",
+                "活性部位",
+                "基質特異性",
+                "酵素活性に影響する因子",
+                "阻害剤"
+              ]
+            },
+            "cs": {
+              "name": "Enzymy",
+              "description": "Pochopte, jak enzymy katalyzují biochemické reakce a regulují metabolismus",
+              "keyConcepts": [
+                "struktura enzymů",
+                "aktivní místo",
+                "substrátová specifita",
+                "faktory ovlivňující enzymovou aktivitu",
+                "inhibitory"
+              ]
+            },
+            "hi": {
+              "name": "वैज्ञानिक विधि",
+              "description": "परिकल्पना, प्रयोग, प्रेक्षण और जीवविज्ञान में वैज्ञानिक विधि",
+              "keyConcepts": [
+                "एंजाइम संरचना",
+                "सक्रिय स्थल",
+                "सब्सट्रेट विशिष्टता",
+                "एंजाइम गतिविधि को प्रभावित करने वाले कारक",
+                "अवरोधक"
+              ]
+            },
+            "ar": {
+              "name": "الإنزيمات",
+              "description": "فهم دور الإنزيمات كعوامل حفازة حيوية وطاقة التنشيط وحركية التفاعلات الإنزيمية",
+              "keyConcepts": [
+                "بنية الإنزيم",
+                "الموقع النشط",
+                "نوعية الركيزة",
+                "عوامل تؤثر على نشاط الإنزيم",
+                "المثبطات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "enzyme structure",
+            "active site",
+            "substrate specificity",
+            "factors affecting enzyme activity",
+            "inhibitors"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "cell-biology",
+      "translations": {
+        "en": {
+          "name": "Cell Biology",
+          "description": "Study the structure, function, and communication of the fundamental unit of life"
+        },
+        "ru": {
+          "name": "Клеточная биология",
+          "description": "Изучите строение, функции и коммуникацию фундаментальной единицы жизни"
+        },
+        "zh": {
+          "name": "细胞生物学",
+          "description": "研究生命基本单位的结构、功能和通讯"
+        },
+        "es": {
+          "name": "Biología celular",
+          "description": "Estudie la estructura, la función y la comunicación de la unidad fundamental de la vida"
+        },
+        "de": {
+          "name": "Zellbiologie",
+          "description": "Untersuchen Sie Aufbau, Funktion und Kommunikation der grundlegenden Einheit des Lebens"
+        },
+        "fr": {
+          "name": "Biologie cellulaire",
+          "description": "Explorez la structure et les fonctions des cellules, les membranes, la division cellulaire et la communication cellulaire"
+        },
+        "ja": {
+          "name": "細胞生物学",
+          "description": "生命の基本単位である細胞の構造、機能、コミュニケーションを学ぶ"
+        },
+        "cs": {
+          "name": "Buněčná biologie",
+          "description": "Prozkoumejte strukturu a funkci buněk, buněčné organely a buněčné dělení"
+        },
+        "hi": {
+          "name": "कोशिका जीवविज्ञान",
+          "description": "कोशिका संरचना, अंगक, कोशिका विभाजन और कोशिकीय प्रक्रियाओं का अध्ययन करें"
+        },
+        "ar": {
+          "name": "بيولوجيا الخلية",
+          "description": "استكشاف بنية الخلايا ووظائفها من الأغشية إلى العضيّات والانقسام والتواصل الخلوي"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "cell-structure",
+          "translations": {
+            "en": {
+              "name": "Cell Structure",
+              "description": "Learn about prokaryotic and eukaryotic cell organization and their organelles",
+              "keyConcepts": [
+                "prokaryotic cells",
+                "eukaryotic cells",
+                "organelles",
+                "nucleus",
+                "mitochondria",
+                "endoplasmic reticulum"
+              ]
+            },
+            "ru": {
+              "name": "Строение клетки",
+              "description": "Изучите организацию прокариотических и эукариотических клеток и их органеллы",
+              "keyConcepts": [
+                "прокариотические клетки",
+                "эукариотические клетки",
+                "органеллы",
+                "ядро",
+                "митохондрии",
+                "эндоплазматический ретикулум"
+              ]
+            },
+            "zh": {
+              "name": "细胞结构",
+              "description": "学习原核细胞和真核细胞的组织结构及其细胞器",
+              "keyConcepts": [
+                "原核细胞",
+                "真核细胞",
+                "细胞器",
+                "细胞核",
+                "线粒体",
+                "内质网"
+              ]
+            },
+            "es": {
+              "name": "Estructura celular",
+              "description": "Aprenda sobre la organización de las células procariotas y eucariotas y sus organelos",
+              "keyConcepts": [
+                "células procariotas",
+                "células eucariotas",
+                "orgánulos",
+                "núcleo",
+                "mitocondrias",
+                "retículo endoplásmico"
+              ]
+            },
+            "de": {
+              "name": "Zellaufbau",
+              "description": "Lernen Sie die Organisation prokaryotischer und eukaryotischer Zellen und ihre Organellen kennen",
+              "keyConcepts": [
+                "prokaryotische Zellen",
+                "eukaryotische Zellen",
+                "Organellen",
+                "Zellkern",
+                "Mitochondrien",
+                "endoplasmatisches Retikulum"
+              ]
+            },
+            "fr": {
+              "name": "Structure cellulaire",
+              "description": "Étudiez les organites des cellules animales et végétales, y compris le noyau, les mitochondries et les ribosomes",
+              "keyConcepts": [
+                "cellules procaryotes",
+                "cellules eucaryotes",
+                "organites",
+                "noyau",
+                "mitochondries",
+                "réticulum endoplasmique"
+              ]
+            },
+            "ja": {
+              "name": "細胞の構造",
+              "description": "原核細胞と真核細胞の組織構造とそれぞれの細胞小器官を学ぶ",
+              "keyConcepts": [
+                "原核細胞",
+                "真核細胞",
+                "細胞小器官",
+                "核",
+                "ミトコンドリア",
+                "小胞体"
+              ]
+            },
+            "cs": {
+              "name": "Buněčná struktura",
+              "description": "Seznamte se s organizací prokaryotických a eukaryotických buněk a jejich organelami",
+              "keyConcepts": [
+                "prokaryotické buňky",
+                "eukaryotické buňky",
+                "organely",
+                "jádro",
+                "mitochondrie",
+                "endoplazmatické retikulum"
+              ]
+            },
+            "hi": {
+              "name": "कोशिका सिद्धांत और प्रकार",
+              "description": "कोशिका सिद्धांत, प्रोकैरियोटिक और यूकैरियोटिक कोशिकाएँ",
+              "keyConcepts": [
+                "प्रोकैरियोटिक कोशिकाएँ",
+                "यूकैरियोटिक कोशिकाएँ",
+                "कोशिकांग",
+                "केंद्रक",
+                "माइटोकॉन्ड्रिया",
+                "अंतर्द्रव्यी जालिका"
+              ]
+            },
+            "ar": {
+              "name": "بنية الخلية",
+              "description": "مقارنة الخلايا بدائية وحقيقية النواة ودراسة عضيّاتها ووظائفها",
+              "keyConcepts": [
+                "الخلايا بدائية النواة",
+                "الخلايا حقيقية النواة",
+                "العضيات",
+                "النواة",
+                "الميتوكوندريا",
+                "الشبكة الإندوبلازمية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "prokaryotic cells",
+            "eukaryotic cells",
+            "organelles",
+            "nucleus",
+            "mitochondria",
+            "endoplasmic reticulum"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "membrane-transport",
+          "translations": {
+            "en": {
+              "name": "Membrane Transport",
+              "description": "Discover how substances move across the cell membrane through passive and active mechanisms",
+              "keyConcepts": [
+                "passive transport",
+                "active transport",
+                "osmosis",
+                "diffusion",
+                "endocytosis",
+                "exocytosis"
+              ]
+            },
+            "ru": {
+              "name": "Мембранный транспорт",
+              "description": "Узнайте, как вещества перемещаются через клеточную мембрану посредством пассивных и активных механизмов",
+              "keyConcepts": [
+                "пассивный транспорт",
+                "активный транспорт",
+                "осмос",
+                "диффузия",
+                "эндоцитоз",
+                "экзоцитоз"
+              ]
+            },
+            "zh": {
+              "name": "膜运输",
+              "description": "了解物质如何通过被动和主动机制穿过细胞膜",
+              "keyConcepts": [
+                "被动运输",
+                "主动运输",
+                "渗透",
+                "扩散",
+                "内吞",
+                "外排"
+              ]
+            },
+            "es": {
+              "name": "Transporte de membrana",
+              "description": "Descubra cómo las sustancias se mueven a través de la membrana celular mediante mecanismos pasivos y activos",
+              "keyConcepts": [
+                "transporte pasivo",
+                "transporte activo",
+                "ósmosis",
+                "difusión",
+                "endocitosis",
+                "exocitosis"
+              ]
+            },
+            "de": {
+              "name": "Membrantransport",
+              "description": "Entdecken Sie, wie Stoffe durch passive und aktive Mechanismen die Zellmembran durchqueren",
+              "keyConcepts": [
+                "passiver Transport",
+                "aktiver Transport",
+                "Osmose",
+                "Diffusion",
+                "Endozytose",
+                "Exozytose"
+              ]
+            },
+            "fr": {
+              "name": "Transport membranaire",
+              "description": "Comprenez la membrane plasmique, la diffusion, l'osmose, le transport actif et l'endocytose",
+              "keyConcepts": [
+                "transport passif",
+                "transport actif",
+                "osmose",
+                "diffusion",
+                "endocytose",
+                "exocytose"
+              ]
+            },
+            "ja": {
+              "name": "膜輸送",
+              "description": "物質が受動輸送と能動輸送のメカニズムを通じて細胞膜を通過する仕組みを理解する",
+              "keyConcepts": [
+                "受動輸送",
+                "能動輸送",
+                "浸透",
+                "拡散",
+                "エンドサイトーシス",
+                "エキソサイトーシス"
+              ]
+            },
+            "cs": {
+              "name": "Buněčná membrána a transport",
+              "description": "Pochopte stavbu buněčné membrány, difuzi, osmózu a aktivní transport",
+              "keyConcepts": [
+                "pasivní transport",
+                "aktivní transport",
+                "osmóza",
+                "difuze",
+                "endocytóza",
+                "exocytóza"
+              ]
+            },
+            "hi": {
+              "name": "कोशिका अंगक",
+              "description": "नाभिक, माइटोकॉन्ड्रिया, राइबोसोम और अन्य अंगकों की संरचना और कार्य",
+              "keyConcepts": [
+                "निष्क्रिय परिवहन",
+                "सक्रिय परिवहन",
+                "परासरण",
+                "विसरण",
+                "एंडोसाइटोसिस",
+                "एक्सोसाइटोसिस"
+              ]
+            },
+            "ar": {
+              "name": "الغشاء الخلوي والنقل",
+              "description": "فهم بنية الغشاء والنقل السلبي والفعّال والتناضح والإخراج والإدخال الخلوي",
+              "keyConcepts": [
+                "النقل السلبي",
+                "النقل النشط",
+                "التناضح",
+                "الانتشار",
+                "الالتقام",
+                "الإخراج الخلوي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "passive transport",
+            "active transport",
+            "osmosis",
+            "diffusion",
+            "endocytosis",
+            "exocytosis"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "cell-division",
+          "translations": {
+            "en": {
+              "name": "Cell Division",
+              "description": "Learn how cells reproduce through mitosis and meiosis and the regulation of the cell cycle",
+              "keyConcepts": [
+                "mitosis",
+                "meiosis",
+                "cell cycle",
+                "interphase",
+                "cytokinesis",
+                "chromosomes"
+              ]
+            },
+            "ru": {
+              "name": "Деление клетки",
+              "description": "Изучите, как клетки размножаются путём митоза и мейоза и регуляцию клеточного цикла",
+              "keyConcepts": [
+                "митоз",
+                "мейоз",
+                "клеточный цикл",
+                "интерфаза",
+                "цитокинез",
+                "хромосомы"
+              ]
+            },
+            "zh": {
+              "name": "细胞分裂",
+              "description": "学习细胞如何通过有丝分裂和减数分裂进行增殖以及细胞周期的调控",
+              "keyConcepts": [
+                "有丝分裂",
+                "减数分裂",
+                "细胞周期",
+                "间期",
+                "胞质分裂",
+                "染色体"
+              ]
+            },
+            "es": {
+              "name": "División celular",
+              "description": "Aprenda cómo las células se reproducen mediante mitosis y meiosis y la regulación del ciclo celular",
+              "keyConcepts": [
+                "mitosis",
+                "meiosis",
+                "ciclo celular",
+                "interfase",
+                "citocinesis",
+                "cromosomas"
+              ]
+            },
+            "de": {
+              "name": "Zellteilung",
+              "description": "Lernen Sie, wie sich Zellen durch Mitose und Meiose vermehren und wie der Zellzyklus reguliert wird",
+              "keyConcepts": [
+                "Mitose",
+                "Meiose",
+                "Zellzyklus",
+                "Interphase",
+                "Zytokinese",
+                "Chromosomen"
+              ]
+            },
+            "fr": {
+              "name": "Division cellulaire",
+              "description": "Apprenez les phases du cycle cellulaire, la mitose, la cytocinèse et la régulation de la division cellulaire",
+              "keyConcepts": [
+                "mitose",
+                "méiose",
+                "cycle cellulaire",
+                "interphase",
+                "cytocinèse",
+                "chromosomes"
+              ]
+            },
+            "ja": {
+              "name": "細胞分裂",
+              "description": "有糸分裂と減数分裂による細胞の増殖と細胞周期の調節を学ぶ",
+              "keyConcepts": [
+                "有糸分裂",
+                "減数分裂",
+                "細胞周期",
+                "間期",
+                "細胞質分裂",
+                "染色体"
+              ]
+            },
+            "cs": {
+              "name": "Buněčné dělení",
+              "description": "Naučte se fáze mitózy a meiózy, buněčný cyklus a jeho regulaci",
+              "keyConcepts": [
+                "mitóza",
+                "meióza",
+                "buněčný cyklus",
+                "interfáze",
+                "cytokineze",
+                "chromozomy"
+              ]
+            },
+            "hi": {
+              "name": "कोशिका झिल्ली और परिवहन",
+              "description": "कोशिका झिल्ली की संरचना, विसरण, परासरण और सक्रिय परिवहन",
+              "keyConcepts": [
+                "समसूत्री विभाजन",
+                "अर्धसूत्री विभाजन",
+                "कोशिका चक्र",
+                "अंतरावस्था",
+                "कोशिकाद्रव्य विभाजन",
+                "गुणसूत्र"
+              ]
+            },
+            "ar": {
+              "name": "الانقسام الخلوي",
+              "description": "دراسة دورة الخلية والانقسام المتساوي والانقسام المنصف وتنظيم الانقسام",
+              "keyConcepts": [
+                "الانقسام المتساوي",
+                "الانقسام المنصف",
+                "دورة الخلية",
+                "الطور البيني",
+                "انقسام السيتوبلازم",
+                "الكروموسومات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "mitosis",
+            "meiosis",
+            "cell cycle",
+            "interphase",
+            "cytokinesis",
+            "chromosomes"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "cell-communication",
+          "translations": {
+            "en": {
+              "name": "Cell Communication",
+              "description": "Explore how cells send, receive, and respond to chemical signals",
+              "keyConcepts": [
+                "signal transduction",
+                "receptors",
+                "ligands",
+                "second messengers",
+                "feedback loops"
+              ]
+            },
+            "ru": {
+              "name": "Межклеточная коммуникация",
+              "description": "Изучите, как клетки отправляют, получают и реагируют на химические сигналы",
+              "keyConcepts": [
+                "передача сигнала",
+                "рецепторы",
+                "лиганды",
+                "вторичные мессенджеры",
+                "петли обратной связи"
+              ]
+            },
+            "zh": {
+              "name": "细胞通讯",
+              "description": "探索细胞如何发送、接收和响应化学信号",
+              "keyConcepts": [
+                "信号转导",
+                "受体",
+                "配体",
+                "第二信使",
+                "反馈回路"
+              ]
+            },
+            "es": {
+              "name": "Comunicación celular",
+              "description": "Explore cómo las células envían, reciben y responden a señales químicas",
+              "keyConcepts": [
+                "transducción de señales",
+                "receptores",
+                "ligandos",
+                "segundos mensajeros",
+                "bucles de retroalimentación"
+              ]
+            },
+            "de": {
+              "name": "Zellkommunikation",
+              "description": "Erkunden Sie, wie Zellen chemische Signale senden, empfangen und darauf reagieren",
+              "keyConcepts": [
+                "Signaltransduktion",
+                "Rezeptoren",
+                "Liganden",
+                "sekundäre Botenstoffe",
+                "Rückkopplungsschleifen"
+              ]
+            },
+            "fr": {
+              "name": "Communication cellulaire",
+              "description": "Découvrez la signalisation cellulaire, les récepteurs, les voies de transduction du signal et les réponses cellulaires",
+              "keyConcepts": [
+                "transduction du signal",
+                "récepteurs",
+                "ligands",
+                "seconds messagers",
+                "boucles de rétroaction"
+              ]
+            },
+            "ja": {
+              "name": "細胞間コミュニケーション",
+              "description": "細胞が化学シグナルを送受信し応答する仕組みを探る",
+              "keyConcepts": [
+                "シグナル伝達",
+                "受容体",
+                "リガンド",
+                "セカンドメッセンジャー",
+                "フィードバックループ"
+              ]
+            },
+            "cs": {
+              "name": "Buněčná komunikace",
+              "description": "Prozkoumejte, jak buňky vysílají, přijímají a reagují na chemické signály",
+              "keyConcepts": [
+                "transdukce signálu",
+                "receptory",
+                "ligandy",
+                "druzí poslové",
+                "zpětnovazební smyčky"
+              ]
+            },
+            "hi": {
+              "name": "कोशिका विभाजन",
+              "description": "समसूत्री विभाजन, अर्धसूत्री विभाजन और कोशिका चक्र",
+              "keyConcepts": [
+                "संकेत पारगमन",
+                "ग्राहक",
+                "लाइगैंड",
+                "द्वितीय संदेशवाहक",
+                "प्रतिपुष्टि पाश"
+              ]
+            },
+            "ar": {
+              "name": "التواصل الخلوي",
+              "description": "فهم إشارات الخلايا ومسارات نقل الإشارة والاستجابات الخلوية",
+              "keyConcepts": [
+                "نقل الإشارة",
+                "المستقبلات",
+                "الروابط",
+                "الرسل الثانوية",
+                "حلقات التغذية الراجعة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "signal transduction",
+            "receptors",
+            "ligands",
+            "second messengers",
+            "feedback loops"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "energy-metabolism",
+      "translations": {
+        "en": {
+          "name": "Energy & Metabolism",
+          "description": "Understand how cells capture, store, and utilize energy to sustain life"
+        },
+        "ru": {
+          "name": "Энергия и метаболизм",
+          "description": "Поймите, как клетки захватывают, запасают и используют энергию для поддержания жизни"
+        },
+        "zh": {
+          "name": "能量与代谢",
+          "description": "理解细胞如何捕获、储存和利用能量来维持生命"
+        },
+        "es": {
+          "name": "Energía y metabolismo",
+          "description": "Comprenda cómo las células capturan, almacenan y utilizan energía para sostener la vida"
+        },
+        "de": {
+          "name": "Energie und Stoffwechsel",
+          "description": "Verstehen Sie, wie Zellen Energie aufnehmen, speichern und nutzen, um das Leben aufrechtzuerhalten"
+        },
+        "fr": {
+          "name": "Énergie et métabolisme",
+          "description": "Étudiez les processus de transformation de l'énergie dans les cellules : respiration cellulaire, photosynthèse et métabolisme"
+        },
+        "ja": {
+          "name": "エネルギーと代謝",
+          "description": "細胞がエネルギーを獲得・貯蔵・利用して生命を維持する仕組みを理解する"
+        },
+        "cs": {
+          "name": "Energie a metabolismus",
+          "description": "Pochopte buněčné dýchání, fotosyntézu a tok energie v živých systémech"
+        },
+        "hi": {
+          "name": "आनुवंशिकी और आणविक जीवविज्ञान",
+          "description": "DNA, जीन, वंशागति और आनुवंशिक अभिव्यक्ति के सिद्धांतों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الطاقة والأيض",
+          "description": "فهم كيفية حصول الخلايا على الطاقة واستخدامها من خلال التنفس الخلوي والتمثيل الضوئي"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "cellular-respiration",
+          "translations": {
+            "en": {
+              "name": "Cellular Respiration",
+              "description": "Learn how cells break down glucose to produce ATP through aerobic and anaerobic pathways",
+              "keyConcepts": [
+                "glycolysis",
+                "Krebs cycle",
+                "electron transport chain",
+                "ATP",
+                "aerobic vs anaerobic",
+                "oxidative phosphorylation"
+              ]
+            },
+            "ru": {
+              "name": "Клеточное дыхание",
+              "description": "Изучите, как клетки расщепляют глюкозу для производства АТФ через аэробные и анаэробные пути",
+              "keyConcepts": [
+                "гликолиз",
+                "цикл Кребса",
+                "электрон-транспортная цепь",
+                "АТФ",
+                "аэробный и анаэробный",
+                "окислительное фосфорилирование"
+              ]
+            },
+            "zh": {
+              "name": "细胞呼吸",
+              "description": "学习细胞如何通过有氧和无氧途径分解葡萄糖以产生ATP",
+              "keyConcepts": [
+                "糖酵解",
+                "克雷布斯循环",
+                "电子传递链",
+                "ATP",
+                "有氧与无氧",
+                "氧化磷酸化"
+              ]
+            },
+            "es": {
+              "name": "Respiración celular",
+              "description": "Aprenda cómo las células descomponen la glucosa para producir ATP a través de vías aeróbicas y anaeróbicas",
+              "keyConcepts": [
+                "glucólisis",
+                "ciclo de Krebs",
+                "cadena de transporte de electrones",
+                "ATP",
+                "aeróbico vs anaeróbico",
+                "fosforilación oxidativa"
+              ]
+            },
+            "de": {
+              "name": "Zellatmung",
+              "description": "Lernen Sie, wie Zellen Glucose über aerobe und anaerobe Stoffwechselwege zu ATP abbauen",
+              "keyConcepts": [
+                "Glykolyse",
+                "Krebs-Zyklus",
+                "Elektronentransportkette",
+                "ATP",
+                "aerob vs anaerob",
+                "oxidative Phosphorylierung"
+              ]
+            },
+            "fr": {
+              "name": "Respiration cellulaire",
+              "description": "Comprenez la glycolyse, le cycle de Krebs et la chaîne de transport d'électrons dans la production d'ATP",
+              "keyConcepts": [
+                "glycolyse",
+                "cycle de Krebs",
+                "chaîne de transport d'électrons",
+                "ATP",
+                "aérobie vs anaérobie",
+                "phosphorylation oxydative"
+              ]
+            },
+            "ja": {
+              "name": "細胞呼吸",
+              "description": "好気的および嫌気的経路を通じてグルコースを分解しATPを産生する過程を学ぶ",
+              "keyConcepts": [
+                "解糖系",
+                "クレブス回路",
+                "電子伝達系",
+                "ATP",
+                "好気性と嫌気性",
+                "酸化的リン酸化"
+              ]
+            },
+            "cs": {
+              "name": "Buněčné dýchání",
+              "description": "Pochopte glykolýzu, Krebsův cyklus a oxidativní fosforylaci při tvorbě ATP",
+              "keyConcepts": [
+                "glykolýza",
+                "Krebsův cyklus",
+                "elektronový transportní řetězec",
+                "ATP",
+                "aerobní vs anaerobní",
+                "oxidační fosforylace"
+              ]
+            },
+            "hi": {
+              "name": "DNA और RNA",
+              "description": "DNA और RNA की संरचना, प्रतिकृति और कार्य",
+              "keyConcepts": [
+                "ग्लाइकोलिसिस",
+                "क्रेब्स चक्र",
+                "इलेक्ट्रॉन परिवहन श्रृंखला",
+                "ATP",
+                "वायवीय बनाम अवायवीय",
+                "ऑक्सीकारी फॉस्फोरिलीकरण"
+              ]
+            },
+            "ar": {
+              "name": "التنفس الخلوي",
+              "description": "دراسة مراحل التنفس الخلوي: التحلل السكري ودورة كربس وسلسلة نقل الإلكترون",
+              "keyConcepts": [
+                "تحلل الجلوكوز",
+                "دورة كريبس",
+                "سلسلة نقل الإلكترون",
+                "ATP",
+                "هوائي مقابل لاهوائي",
+                "الفسفرة التأكسدية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "glycolysis",
+            "Krebs cycle",
+            "electron transport chain",
+            "ATP",
+            "aerobic vs anaerobic",
+            "oxidative phosphorylation"
+          ],
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "photosynthesis",
+          "translations": {
+            "en": {
+              "name": "Photosynthesis",
+              "description": "Understand how plants convert light energy into chemical energy through the light reactions and Calvin cycle",
+              "keyConcepts": [
+                "light reactions",
+                "Calvin cycle",
+                "chloroplast",
+                "chlorophyll",
+                "carbon fixation",
+                "photosystems"
+              ]
+            },
+            "ru": {
+              "name": "Фотосинтез",
+              "description": "Поймите, как растения преобразуют световую энергию в химическую через световые реакции и цикл Кальвина",
+              "keyConcepts": [
+                "световые реакции",
+                "цикл Кальвина",
+                "хлоропласт",
+                "хлорофилл",
+                "фиксация углерода",
+                "фотосистемы"
+              ]
+            },
+            "zh": {
+              "name": "光合作用",
+              "description": "理解植物如何通过光反应和卡尔文循环将光能转化为化学能",
+              "keyConcepts": [
+                "光反应",
+                "卡尔文循环",
+                "叶绿体",
+                "叶绿素",
+                "碳固定",
+                "光系统"
+              ]
+            },
+            "es": {
+              "name": "Fotosíntesis",
+              "description": "Comprenda cómo las plantas convierten la energía luminosa en energía química mediante las reacciones luminosas y el ciclo de Calvin",
+              "keyConcepts": [
+                "reacciones lumínicas",
+                "ciclo de Calvin",
+                "cloroplasto",
+                "clorofila",
+                "fijación de carbono",
+                "fotosistemas"
+              ]
+            },
+            "de": {
+              "name": "Photosynthese",
+              "description": "Verstehen Sie, wie Pflanzen Lichtenergie durch die Lichtreaktionen und den Calvin-Zyklus in chemische Energie umwandeln",
+              "keyConcepts": [
+                "Lichtreaktionen",
+                "Calvin-Zyklus",
+                "Chloroplast",
+                "Chlorophyll",
+                "Kohlenstofffixierung",
+                "Photosysteme"
+              ]
+            },
+            "fr": {
+              "name": "Photosynthèse",
+              "description": "Étudiez les réactions lumineuses et le cycle de Calvin qui convertissent l'énergie solaire en glucose",
+              "keyConcepts": [
+                "réactions lumineuses",
+                "cycle de Calvin",
+                "chloroplaste",
+                "chlorophylle",
+                "fixation du carbone",
+                "photosystèmes"
+              ]
+            },
+            "ja": {
+              "name": "光合成",
+              "description": "植物が光反応とカルビン回路を通じて光エネルギーを化学エネルギーに変換する仕組みを理解する",
+              "keyConcepts": [
+                "光化学反応",
+                "カルビン回路",
+                "葉緑体",
+                "クロロフィル",
+                "炭素固定",
+                "光化学系"
+              ]
+            },
+            "cs": {
+              "name": "Fotosyntéza",
+              "description": "Prozkoumejte světelné reakce a Calvinův cyklus při přeměně světelné energie na chemickou",
+              "keyConcepts": [
+                "světelné reakce",
+                "Calvinův cyklus",
+                "chloroplast",
+                "chlorofyl",
+                "fixace uhlíku",
+                "fotosystémy"
+              ]
+            },
+            "hi": {
+              "name": "मेंडल की आनुवंशिकी",
+              "description": "मेंडल के नियम, प्रभावी और अप्रभावी लक्षण, पनेट वर्ग",
+              "keyConcepts": [
+                "प्रकाश अभिक्रियाएँ",
+                "कैल्विन चक्र",
+                "हरित लवक",
+                "पर्णहरित",
+                "कार्बन स्थिरीकरण",
+                "प्रकाश तंत्र"
+              ]
+            },
+            "ar": {
+              "name": "التمثيل الضوئي",
+              "description": "فهم تفاعلات الضوء ودورة كالفن وأهمية التمثيل الضوئي للحياة على الأرض",
+              "keyConcepts": [
+                "التفاعلات الضوئية",
+                "دورة كالفن",
+                "البلاستيدات الخضراء",
+                "الكلوروفيل",
+                "تثبيت الكربون",
+                "الأنظمة الضوئية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "light reactions",
+            "Calvin cycle",
+            "chloroplast",
+            "chlorophyll",
+            "carbon fixation",
+            "photosystems"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "metabolism-overview",
+          "translations": {
+            "en": {
+              "name": "Metabolism Overview",
+              "description": "Explore the principles of energy transformation and metabolic pathway regulation in cells",
+              "keyConcepts": [
+                "anabolism",
+                "catabolism",
+                "metabolic pathways",
+                "energy coupling",
+                "thermodynamics"
+              ]
+            },
+            "ru": {
+              "name": "Обзор метаболизма",
+              "description": "Изучите принципы преобразования энергии и регуляции метаболических путей в клетках",
+              "keyConcepts": [
+                "анаболизм",
+                "катаболизм",
+                "метаболические пути",
+                "энергетическое сопряжение",
+                "термодинамика"
+              ]
+            },
+            "zh": {
+              "name": "代谢概述",
+              "description": "探索细胞中能量转化和代谢途径调控的原理",
+              "keyConcepts": [
+                "合成代谢",
+                "分解代谢",
+                "代谢途径",
+                "能量偶联",
+                "热力学"
+              ]
+            },
+            "es": {
+              "name": "Panorama del metabolismo",
+              "description": "Explore los principios de la transformación de energía y la regulación de las vías metabólicas en las células",
+              "keyConcepts": [
+                "anabolismo",
+                "catabolismo",
+                "rutas metabólicas",
+                "acoplamiento energético",
+                "termodinámica"
+              ]
+            },
+            "de": {
+              "name": "Stoffwechselüberblick",
+              "description": "Erkunden Sie die Prinzipien der Energieumwandlung und der Regulation von Stoffwechselwegen in Zellen",
+              "keyConcepts": [
+                "Anabolismus",
+                "Katabolismus",
+                "Stoffwechselwege",
+                "Energiekopplung",
+                "Thermodynamik"
+              ]
+            },
+            "fr": {
+              "name": "Vue d'ensemble du métabolisme",
+              "description": "Explorez les liens entre catabolisme et anabolisme, les voies métaboliques et la régulation du métabolisme",
+              "keyConcepts": [
+                "anabolisme",
+                "catabolisme",
+                "voies métaboliques",
+                "couplage énergétique",
+                "thermodynamique"
+              ]
+            },
+            "ja": {
+              "name": "代謝の概要",
+              "description": "エネルギー変換の原理と細胞における代謝経路の調節を探る",
+              "keyConcepts": [
+                "同化",
+                "異化",
+                "代謝経路",
+                "エネルギー共役",
+                "熱力学"
+              ]
+            },
+            "cs": {
+              "name": "Přehled metabolismu",
+              "description": "Prozkoumejte principy přeměny energie a regulaci metabolických drah v buňkách",
+              "keyConcepts": [
+                "anabolismus",
+                "katabolismus",
+                "metabolické dráhy",
+                "energetická vazba",
+                "termodynamika"
+              ]
+            },
+            "hi": {
+              "name": "जीन अभिव्यक्ति",
+              "description": "ट्रांसक्रिप्शन, ट्रांसलेशन और प्रोटीन संश्लेषण",
+              "keyConcepts": [
+                "उपचय",
+                "अपचय",
+                "उपापचयी मार्ग",
+                "ऊर्जा युग्मन",
+                "ऊष्मागतिकी"
+              ]
+            },
+            "ar": {
+              "name": "نظرة عامة على الأيض",
+              "description": "فهم مسارات البناء والهدم وتنظيم الأيض وترابط المسارات الأيضية",
+              "keyConcepts": [
+                "البناء",
+                "الهدم",
+                "المسارات الأيضية",
+                "اقتران الطاقة",
+                "الديناميكا الحرارية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "anabolism",
+            "catabolism",
+            "metabolic pathways",
+            "energy coupling",
+            "thermodynamics"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "genetics",
+      "translations": {
+        "en": {
+          "name": "Genetics",
+          "description": "Study heredity, gene expression, and the molecular basis of inheritance"
+        },
+        "ru": {
+          "name": "Генетика",
+          "description": "Изучите наследственность, экспрессию генов и молекулярные основы наследования"
+        },
+        "zh": {
+          "name": "遗传学",
+          "description": "研究遗传、基因表达和遗传的分子基础"
+        },
+        "es": {
+          "name": "Genética",
+          "description": "Estudie la herencia, la expresión génica y las bases moleculares de la herencia"
+        },
+        "de": {
+          "name": "Genetik",
+          "description": "Untersuchen Sie Vererbung, Genexpression und die molekularen Grundlagen der Erblichkeit"
+        },
+        "fr": {
+          "name": "Génétique",
+          "description": "Explorez la structure de l'ADN, la réplication, l'expression génétique, l'hérédité mendélienne et la régulation des gènes"
+        },
+        "ja": {
+          "name": "遺伝学",
+          "description": "遺伝、遺伝子発現、遺伝の分子基盤を学ぶ"
+        },
+        "cs": {
+          "name": "Genetika",
+          "description": "Osvojte si Mendelovy zákony, strukturu DNA, genovou expresi a základy biotechnologií"
+        },
+        "hi": {
+          "name": "विकास और जैव विविधता",
+          "description": "विकास के सिद्धांत, प्राकृतिक चयन और जीवन की विविधता का अध्ययन करें"
+        },
+        "ar": {
+          "name": "علم الوراثة",
+          "description": "دراسة الوراثة من بنية الحمض النووي إلى أنماط التوارث المندلية وتنظيم التعبير الجيني"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "dna-replication",
+          "translations": {
+            "en": {
+              "name": "DNA Structure & Replication",
+              "description": "Learn the structure of DNA and how it is faithfully copied before cell division",
+              "keyConcepts": [
+                "DNA double helix",
+                "base pairing",
+                "semiconservative replication",
+                "DNA polymerase",
+                "Okazaki fragments"
+              ]
+            },
+            "ru": {
+              "name": "Структура и репликация ДНК",
+              "description": "Изучите структуру ДНК и механизм её точного копирования перед делением клетки",
+              "keyConcepts": [
+                "двойная спираль ДНК",
+                "комплементарное спаривание оснований",
+                "полуконсервативная репликация",
+                "ДНК-полимераза",
+                "фрагменты Оказаки"
+              ]
+            },
+            "zh": {
+              "name": "DNA结构与复制",
+              "description": "学习DNA的结构以及细胞分裂前DNA如何被精确复制",
+              "keyConcepts": [
+                "DNA双螺旋",
+                "碱基配对",
+                "半保留复制",
+                "DNA聚合酶",
+                "冈崎片段"
+              ]
+            },
+            "es": {
+              "name": "Estructura y replicación del ADN",
+              "description": "Aprenda la estructura del ADN y cómo se copia fielmente antes de la división celular",
+              "keyConcepts": [
+                "doble hélice del ADN",
+                "apareamiento de bases",
+                "replicación semiconservativa",
+                "ADN polimerasa",
+                "fragmentos de Okazaki"
+              ]
+            },
+            "de": {
+              "name": "DNA-Struktur und Replikation",
+              "description": "Lernen Sie den Aufbau der DNA und den Mechanismus ihrer originalgetreuen Vervielfältigung vor der Zellteilung",
+              "keyConcepts": [
+                "DNA-Doppelhelix",
+                "Basenpaarung",
+                "semikonservative Replikation",
+                "DNA-Polymerase",
+                "Okazaki-Fragmente"
+              ]
+            },
+            "fr": {
+              "name": "ADN et réplication",
+              "description": "Étudiez la structure en double hélice de l'ADN, le processus de réplication semi-conservative et la correction des erreurs",
+              "keyConcepts": [
+                "double hélice d'ADN",
+                "appariement des bases",
+                "réplication semi-conservative",
+                "ADN polymérase",
+                "fragments d'Okazaki"
+              ]
+            },
+            "ja": {
+              "name": "DNAの構造と複製",
+              "description": "DNAの構造と細胞分裂前の正確な複製の仕組みを学ぶ",
+              "keyConcepts": [
+                "DNA二重らせん",
+                "塩基対",
+                "半保存的複製",
+                "DNAポリメラーゼ",
+                "岡崎フラグメント"
+              ]
+            },
+            "cs": {
+              "name": "Struktura a replikace DNA",
+              "description": "Pochopte stavbu DNA a jak je věrně kopírována před buněčným dělením",
+              "keyConcepts": [
+                "dvoušroubovice DNA",
+                "párování bází",
+                "semikonzervativní replikace",
+                "DNA polymeráza",
+                "Okazakiho fragmenty"
+              ]
+            },
+            "hi": {
+              "name": "विकास का सिद्धांत",
+              "description": "डार्विन का प्राकृतिक चयन सिद्धांत और विकास के प्रमाण",
+              "keyConcepts": [
+                "DNA दोहरी कुंडली",
+                "क्षार युग्मन",
+                "अर्ध-संरक्षी प्रतिकृति",
+                "DNA पॉलिमरेज़",
+                "ओकाज़ाकी खंड"
+              ]
+            },
+            "ar": {
+              "name": "تضاعف الحمض النووي",
+              "description": "فهم بنية اللولب المزدوج وآلية التضاعف نصف المحافظ وتصحيح الأخطاء",
+              "keyConcepts": [
+                "اللولب المزدوج للحمض النووي",
+                "اقتران القواعد",
+                "التضاعف شبه المحافظ",
+                "بوليميراز الحمض النووي",
+                "شدف أوكازاكي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "DNA double helix",
+            "base pairing",
+            "semiconservative replication",
+            "DNA polymerase",
+            "Okazaki fragments"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "gene-expression",
+          "translations": {
+            "en": {
+              "name": "Gene Expression",
+              "description": "Understand how genetic information flows from DNA to RNA to protein",
+              "keyConcepts": [
+                "transcription",
+                "translation",
+                "mRNA",
+                "tRNA",
+                "ribosomes",
+                "codons",
+                "central dogma"
+              ]
+            },
+            "ru": {
+              "name": "Экспрессия генов",
+              "description": "Поймите, как генетическая информация передаётся от ДНК к РНК и далее к белку",
+              "keyConcepts": [
+                "транскрипция",
+                "трансляция",
+                "мРНК",
+                "тРНК",
+                "рибосомы",
+                "кодоны",
+                "центральная догма"
+              ]
+            },
+            "zh": {
+              "name": "基因表达",
+              "description": "理解遗传信息如何从DNA流向RNA再到蛋白质",
+              "keyConcepts": [
+                "转录",
+                "翻译",
+                "mRNA",
+                "tRNA",
+                "核糖体",
+                "密码子",
+                "中心法则"
+              ]
+            },
+            "es": {
+              "name": "Expresión génica",
+              "description": "Comprenda cómo la información genética fluye del ADN al ARN y de ahí a las proteínas",
+              "keyConcepts": [
+                "transcripción",
+                "traducción",
+                "ARNm",
+                "ARNt",
+                "ribosomas",
+                "codones",
+                "dogma central"
+              ]
+            },
+            "de": {
+              "name": "Genexpression",
+              "description": "Verstehen Sie den Informationsfluss von der DNA über die RNA zum Protein",
+              "keyConcepts": [
+                "Transkription",
+                "Translation",
+                "mRNA",
+                "tRNA",
+                "Ribosomen",
+                "Codons",
+                "zentrales Dogma"
+              ]
+            },
+            "fr": {
+              "name": "Expression génétique",
+              "description": "Comprenez la transcription, la traduction, le code génétique et le flux de l'information génétique",
+              "keyConcepts": [
+                "transcription",
+                "traduction",
+                "ARNm",
+                "ARNt",
+                "ribosomes",
+                "codons",
+                "dogme central"
+              ]
+            },
+            "ja": {
+              "name": "遺伝子発現",
+              "description": "DNAからRNAを経てタンパク質へと遺伝情報が流れる過程を理解する",
+              "keyConcepts": [
+                "転写",
+                "翻訳",
+                "mRNA",
+                "tRNA",
+                "リボソーム",
+                "コドン",
+                "セントラルドグマ"
+              ]
+            },
+            "cs": {
+              "name": "Genová exprese",
+              "description": "Prozkoumejte transkripci, translaci a regulaci genové exprese",
+              "keyConcepts": [
+                "transkripce",
+                "translace",
+                "mRNA",
+                "tRNA",
+                "ribozomy",
+                "kodóny",
+                "centrální dogma"
+              ]
+            },
+            "hi": {
+              "name": "जाति उद्भव",
+              "description": "प्रजातियों का निर्माण, प्रजनन अलगाव और अनुकूली विकिरण",
+              "keyConcepts": [
+                "प्रतिलिपिकरण",
+                "अनुवाद",
+                "mRNA",
+                "tRNA",
+                "राइबोसोम",
+                "कोडॉन",
+                "केंद्रीय सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "التعبير الجيني",
+              "description": "دراسة النسخ والترجمة والعقيدة المركزية لعلم الأحياء الجزيئي",
+              "keyConcepts": [
+                "النسخ",
+                "الترجمة",
+                "الرنا المرسال",
+                "الرنا الناقل",
+                "الريبوسومات",
+                "الكودونات",
+                "العقيدة المركزية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "transcription",
+            "translation",
+            "mRNA",
+            "tRNA",
+            "ribosomes",
+            "codons",
+            "central dogma"
+          ],
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "mendelian-genetics",
+          "translations": {
+            "en": {
+              "name": "Mendelian Genetics",
+              "description": "Learn the foundational laws of inheritance discovered by Gregor Mendel",
+              "keyConcepts": [
+                "dominant and recessive",
+                "Punnett squares",
+                "genotype vs phenotype",
+                "law of segregation",
+                "law of independent assortment"
+              ]
+            },
+            "ru": {
+              "name": "Генетика Менделя",
+              "description": "Изучите основополагающие законы наследственности, открытые Грегором Менделем",
+              "keyConcepts": [
+                "доминантные и рецессивные",
+                "решётки Пеннета",
+                "генотип и фенотип",
+                "закон расщепления",
+                "закон независимого комбинирования"
+              ]
+            },
+            "zh": {
+              "name": "孟德尔遗传学",
+              "description": "学习格雷戈尔·孟德尔发现的基本遗传定律",
+              "keyConcepts": [
+                "显性与隐性",
+                "棋盘格",
+                "基因型与表现型",
+                "分离定律",
+                "自由组合定律"
+              ]
+            },
+            "es": {
+              "name": "Genética mendeliana",
+              "description": "Aprenda las leyes fundamentales de la herencia descubiertas por Gregor Mendel",
+              "keyConcepts": [
+                "dominante y recesivo",
+                "cuadros de Punnett",
+                "genotipo vs fenotipo",
+                "ley de segregación",
+                "ley de distribución independiente"
+              ]
+            },
+            "de": {
+              "name": "Mendelsche Genetik",
+              "description": "Lernen Sie die grundlegenden Vererbungsgesetze, die Gregor Mendel entdeckt hat",
+              "keyConcepts": [
+                "dominant und rezessiv",
+                "Punnett-Quadrate",
+                "Genotyp vs Phänotyp",
+                "Spaltungsgesetz",
+                "Gesetz der unabhängigen Verteilung"
+              ]
+            },
+            "fr": {
+              "name": "Génétique mendélienne",
+              "description": "Apprenez les lois de Mendel, les croisements monohybrides et dihybrides, les tableaux de Punnett et les arbres généalogiques",
+              "keyConcepts": [
+                "dominant et récessif",
+                "carrés de Punnett",
+                "génotype vs phénotype",
+                "loi de ségrégation",
+                "loi d'assortiment indépendant"
+              ]
+            },
+            "ja": {
+              "name": "メンデル遺伝学",
+              "description": "グレゴール・メンデルが発見した遺伝の基本法則を学ぶ",
+              "keyConcepts": [
+                "優性と劣性",
+                "パネットの方形",
+                "遺伝子型と表現型",
+                "分離の法則",
+                "独立の法則"
+              ]
+            },
+            "cs": {
+              "name": "Mendelova genetika",
+              "description": "Osvojte si Mendelovy zákony dědičnosti, křížení, dominanci a Punnettovy čtverce",
+              "keyConcepts": [
+                "dominantní a recesivní",
+                "Punnettovy čtverce",
+                "genotyp vs fenotyp",
+                "zákon segregace",
+                "zákon nezávislé kombinace"
+              ]
+            },
+            "hi": {
+              "name": "जीवन का वर्गीकरण",
+              "description": "वर्गीकरण प्रणाली, जगत और जातिवृत्तीय वृक्ष",
+              "keyConcepts": [
+                "प्रभावी और अप्रभावी",
+                "पनेट वर्ग",
+                "जीनोटाइप बनाम फीनोटाइप",
+                "पृथक्करण का नियम",
+                "स्वतंत्र अपव्यूहन का नियम"
+              ]
+            },
+            "ar": {
+              "name": "الوراثة المندلية",
+              "description": "فهم قوانين مندل والسيادة والتنوع الجيني ومربعات بانيت",
+              "keyConcepts": [
+                "السائد والمتنحي",
+                "مربعات بانيت",
+                "النمط الجيني مقابل النمط الظاهري",
+                "قانون الانعزال",
+                "قانون التوزيع المستقل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "dominant and recessive",
+            "Punnett squares",
+            "genotype vs phenotype",
+            "law of segregation",
+            "law of independent assortment"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "gene-regulation",
+          "translations": {
+            "en": {
+              "name": "Gene Regulation",
+              "description": "Explore how gene expression is controlled and the consequences of genetic mutations",
+              "keyConcepts": [
+                "gene regulation",
+                "operons",
+                "epigenetics",
+                "mutations",
+                "genetic disorders"
+              ]
+            },
+            "ru": {
+              "name": "Регуляция генов",
+              "description": "Изучите, как контролируется экспрессия генов и к каким последствиям приводят генетические мутации",
+              "keyConcepts": [
+                "регуляция генов",
+                "опероны",
+                "эпигенетика",
+                "мутации",
+                "генетические заболевания"
+              ]
+            },
+            "zh": {
+              "name": "基因调控",
+              "description": "探索基因表达如何被调控以及基因突变的后果",
+              "keyConcepts": [
+                "基因调控",
+                "操纵子",
+                "表观遗传学",
+                "突变",
+                "遗传疾病"
+              ]
+            },
+            "es": {
+              "name": "Regulación génica",
+              "description": "Explore cómo se controla la expresión génica y las consecuencias de las mutaciones genéticas",
+              "keyConcepts": [
+                "regulación génica",
+                "operones",
+                "epigenética",
+                "mutaciones",
+                "trastornos genéticos"
+              ]
+            },
+            "de": {
+              "name": "Genregulation",
+              "description": "Erforschen Sie, wie die Genexpression gesteuert wird und welche Folgen genetische Mutationen haben",
+              "keyConcepts": [
+                "Genregulation",
+                "Operons",
+                "Epigenetik",
+                "Mutationen",
+                "genetische Störungen"
+              ]
+            },
+            "fr": {
+              "name": "Régulation des gènes",
+              "description": "Explorez les mécanismes de régulation de l'expression génétique, l'épigénétique et les applications biotechnologiques",
+              "keyConcepts": [
+                "régulation génique",
+                "opérons",
+                "épigénétique",
+                "mutations",
+                "maladies génétiques"
+              ]
+            },
+            "ja": {
+              "name": "遺伝子調節",
+              "description": "遺伝子発現の制御メカニズムと遺伝子変異の影響を探る",
+              "keyConcepts": [
+                "遺伝子調節",
+                "オペロン",
+                "エピジェネティクス",
+                "突然変異",
+                "遺伝性疾患"
+              ]
+            },
+            "cs": {
+              "name": "Regulace genové exprese",
+              "description": "Prozkoumejte, jak je řízena genová exprese a jaké jsou důsledky genetických mutací",
+              "keyConcepts": [
+                "regulace genů",
+                "operony",
+                "epigenetika",
+                "mutace",
+                "genetické poruchy"
+              ]
+            },
+            "hi": {
+              "name": "विकासवादी आनुवंशिकी",
+              "description": "जनसंख्या आनुवंशिकी, जीन प्रवाह, उत्परिवर्तन और आनुवंशिक बहाव",
+              "keyConcepts": [
+                "जीन नियमन",
+                "ऑपेरॉन",
+                "एपिजेनेटिक्स",
+                "उत्परिवर्तन",
+                "आनुवंशिक विकार"
+              ]
+            },
+            "ar": {
+              "name": "تنظيم الجينات",
+              "description": "دراسة آليات تنظيم التعبير الجيني والطفرات وتأثيراتها",
+              "keyConcepts": [
+                "تنظيم الجينات",
+                "الأوبرونات",
+                "علم التخلق",
+                "الطفرات",
+                "الاضطرابات الوراثية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "gene regulation",
+            "operons",
+            "epigenetics",
+            "mutations",
+            "genetic disorders"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "evolution",
+      "translations": {
+        "en": {
+          "name": "Evolution",
+          "description": "Examine the mechanisms driving evolutionary change and the diversity of life"
+        },
+        "ru": {
+          "name": "Эволюция",
+          "description": "Изучите механизмы, движущие эволюционные изменения и разнообразие жизни"
+        },
+        "zh": {
+          "name": "进化",
+          "description": "研究驱动进化变化和生命多样性的机制"
+        },
+        "es": {
+          "name": "Evolución",
+          "description": "Examine los mecanismos que impulsan el cambio evolutivo y la diversidad de la vida"
+        },
+        "de": {
+          "name": "Evolution",
+          "description": "Untersuchen Sie die Mechanismen, die den evolutionären Wandel und die Vielfalt des Lebens antreiben"
+        },
+        "fr": {
+          "name": "Évolution",
+          "description": "Comprenez les mécanismes de l'évolution, les preuves de l'ascendance commune et la formation de nouvelles espèces"
+        },
+        "ja": {
+          "name": "進化",
+          "description": "進化的変化を推進するメカニズムと生命の多様性を理解する"
+        },
+        "cs": {
+          "name": "Evoluce",
+          "description": "Prozkoumejte mechanismy evoluce: přirozený výběr, adaptaci, speciaci a fylogenezi"
+        },
+        "hi": {
+          "name": "शरीर विज्ञान और शरीर रचना",
+          "description": "मानव शरीर की प्रमुख प्रणालियों की संरचना और कार्य का अध्ययन करें"
+        },
+        "ar": {
+          "name": "التطور",
+          "description": "فهم نظرية التطور بالانتقاء الطبيعي والأدلة عليها وآليات التنوع البيولوجي"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "natural-selection",
+          "translations": {
+            "en": {
+              "name": "Natural Selection",
+              "description": "Learn how Darwin's theory of natural selection drives adaptation and evolution",
+              "keyConcepts": [
+                "Darwin",
+                "natural selection",
+                "fitness",
+                "adaptation",
+                "variation",
+                "survival of the fittest"
+              ]
+            },
+            "ru": {
+              "name": "Естественный отбор",
+              "description": "Изучите, как теория естественного отбора Дарвина обуславливает адаптацию и эволюцию",
+              "keyConcepts": [
+                "Дарвин",
+                "естественный отбор",
+                "приспособленность",
+                "адаптация",
+                "изменчивость",
+                "выживание наиболее приспособленных"
+              ]
+            },
+            "zh": {
+              "name": "自然选择",
+              "description": "学习达尔文的自然选择理论如何驱动适应和进化",
+              "keyConcepts": [
+                "达尔文",
+                "自然选择",
+                "适合度",
+                "适应",
+                "变异",
+                "适者生存"
+              ]
+            },
+            "es": {
+              "name": "Selección natural",
+              "description": "Aprenda cómo la teoría de la selección natural de Darwin impulsa la adaptación y la evolución",
+              "keyConcepts": [
+                "Darwin",
+                "selección natural",
+                "aptitud",
+                "adaptación",
+                "variación",
+                "supervivencia del más apto"
+              ]
+            },
+            "de": {
+              "name": "Natürliche Selektion",
+              "description": "Lernen Sie, wie Darwins Theorie der natürlichen Selektion Anpassung und Evolution vorantreibt",
+              "keyConcepts": [
+                "Darwin",
+                "natürliche Selektion",
+                "Fitness",
+                "Anpassung",
+                "Variation",
+                "Überleben der Bestangepassten"
+              ]
+            },
+            "fr": {
+              "name": "Sélection naturelle",
+              "description": "Étudiez la théorie de Darwin, la sélection naturelle, l'adaptation et les différents types de sélection",
+              "keyConcepts": [
+                "Darwin",
+                "sélection naturelle",
+                "valeur sélective",
+                "adaptation",
+                "variation",
+                "survie du plus apte"
+              ]
+            },
+            "ja": {
+              "name": "自然選択",
+              "description": "ダーウィンの自然選択説が適応と進化を推進する仕組みを学ぶ",
+              "keyConcepts": [
+                "ダーウィン",
+                "自然選択",
+                "適応度",
+                "適応",
+                "変異",
+                "適者生存"
+              ]
+            },
+            "cs": {
+              "name": "Přirozený výběr",
+              "description": "Pochopte Darwinovu teorii přirozeného výběru, adaptace a reprodukční zdatnost",
+              "keyConcepts": [
+                "Darwin",
+                "přírodní výběr",
+                "fitness",
+                "adaptace",
+                "variabilita",
+                "přežití nejschopnějších"
+              ]
+            },
+            "hi": {
+              "name": "पाचन और पोषण",
+              "description": "पाचन तंत्र, पोषक तत्वों का अवशोषण और चयापचय",
+              "keyConcepts": [
+                "डार्विन",
+                "प्राकृतिक चयन",
+                "योग्यता",
+                "अनुकूलन",
+                "विभिन्नता",
+                "योग्यतम की उत्तरजीविता"
+              ]
+            },
+            "ar": {
+              "name": "الانتقاء الطبيعي",
+              "description": "فهم نظرية داروين وآليات الانتقاء الطبيعي والتكيُّف والصلاحية",
+              "keyConcepts": [
+                "داروين",
+                "الانتخاب الطبيعي",
+                "اللياقة",
+                "التكيف",
+                "التنوع",
+                "البقاء للأصلح"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "Darwin",
+            "natural selection",
+            "fitness",
+            "adaptation",
+            "variation",
+            "survival of the fittest"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "evidence-evolution",
+          "translations": {
+            "en": {
+              "name": "Evidence for Evolution",
+              "description": "Examine the multiple lines of evidence that support the theory of evolution",
+              "keyConcepts": [
+                "fossil record",
+                "homologous structures",
+                "biogeography",
+                "molecular evidence",
+                "vestigial structures"
+              ]
+            },
+            "ru": {
+              "name": "Доказательства эволюции",
+              "description": "Рассмотрите многочисленные линии доказательств, подтверждающих теорию эволюции",
+              "keyConcepts": [
+                "палеонтологическая летопись",
+                "гомологичные структуры",
+                "биогеография",
+                "молекулярные свидетельства",
+                "рудиментарные структуры"
+              ]
+            },
+            "zh": {
+              "name": "进化的证据",
+              "description": "研究支持进化论的多条证据线索",
+              "keyConcepts": [
+                "化石记录",
+                "同源结构",
+                "生物地理学",
+                "分子证据",
+                "痕迹结构"
+              ]
+            },
+            "es": {
+              "name": "Evidencias de la evolución",
+              "description": "Examine las múltiples líneas de evidencia que respaldan la teoría de la evolución",
+              "keyConcepts": [
+                "registro fósil",
+                "estructuras homólogas",
+                "biogeografía",
+                "evidencia molecular",
+                "estructuras vestigiales"
+              ]
+            },
+            "de": {
+              "name": "Belege für die Evolution",
+              "description": "Untersuchen Sie die vielfältigen Belege, die die Evolutionstheorie stützen",
+              "keyConcepts": [
+                "Fossilbericht",
+                "homologe Strukturen",
+                "Biogeographie",
+                "molekulare Belege",
+                "rudimentäre Strukturen"
+              ]
+            },
+            "fr": {
+              "name": "Preuves de l'évolution",
+              "description": "Explorez les fossiles, l'anatomie comparée, la biogéographie et les preuves moléculaires de l'évolution",
+              "keyConcepts": [
+                "registre fossile",
+                "structures homologues",
+                "biogéographie",
+                "preuves moléculaires",
+                "structures vestigiales"
+              ]
+            },
+            "ja": {
+              "name": "進化の証拠",
+              "description": "進化論を支持する複数の証拠の系統を検討する",
+              "keyConcepts": [
+                "化石記録",
+                "相同構造",
+                "生物地理学",
+                "分子的証拠",
+                "痕跡器官"
+              ]
+            },
+            "cs": {
+              "name": "Důkazy evoluce",
+              "description": "Prozkoumejte mnohostranné důkazy podporující teorii evoluce",
+              "keyConcepts": [
+                "fosilní záznam",
+                "homologické struktury",
+                "biogeografie",
+                "molekulární důkazy",
+                "rudimentární struktury"
+              ]
+            },
+            "hi": {
+              "name": "श्वसन और परिसंचरण",
+              "description": "श्वसन तंत्र, हृदय, रक्त वाहिकाएँ और गैस विनिमय",
+              "keyConcepts": [
+                "जीवाश्म अभिलेख",
+                "समजात संरचनाएँ",
+                "जैव भूगोल",
+                "आणविक साक्ष्य",
+                "अवशेषी संरचनाएँ"
+              ]
+            },
+            "ar": {
+              "name": "أدلة التطور",
+              "description": "دراسة أدلة التطور من السجل الأحفوري والتشريح المقارن والبيولوجيا الجزيئية",
+              "keyConcepts": [
+                "السجل الأحفوري",
+                "التراكيب المتماثلة",
+                "الجغرافيا الحيوية",
+                "الأدلة الجزيئية",
+                "التراكيب الأثرية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "fossil record",
+            "homologous structures",
+            "biogeography",
+            "molecular evidence",
+            "vestigial structures"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "speciation",
+          "translations": {
+            "en": {
+              "name": "Speciation",
+              "description": "Understand how new species arise through reproductive isolation and divergence",
+              "keyConcepts": [
+                "speciation",
+                "reproductive isolation",
+                "allopatric speciation",
+                "sympatric speciation",
+                "adaptive radiation"
+              ]
+            },
+            "ru": {
+              "name": "Видообразование",
+              "description": "Поймите, как новые виды возникают путём репродуктивной изоляции и дивергенции",
+              "keyConcepts": [
+                "видообразование",
+                "репродуктивная изоляция",
+                "аллопатрическое видообразование",
+                "симпатрическое видообразование",
+                "адаптивная радиация"
+              ]
+            },
+            "zh": {
+              "name": "物种形成",
+              "description": "理解新物种如何通过生殖隔离和分化而产生",
+              "keyConcepts": [
+                "物种形成",
+                "生殖隔离",
+                "异域物种形成",
+                "同域物种形成",
+                "适应辐射"
+              ]
+            },
+            "es": {
+              "name": "Especiación",
+              "description": "Comprenda cómo surgen nuevas especies mediante el aislamiento reproductivo y la divergencia",
+              "keyConcepts": [
+                "especiación",
+                "aislamiento reproductivo",
+                "especiación alopátrica",
+                "especiación simpátrica",
+                "radiación adaptativa"
+              ]
+            },
+            "de": {
+              "name": "Artbildung",
+              "description": "Verstehen Sie, wie durch reproduktive Isolation und Divergenz neue Arten entstehen",
+              "keyConcepts": [
+                "Artbildung",
+                "reproduktive Isolation",
+                "allopatrische Artbildung",
+                "sympatrische Artbildung",
+                "adaptive Radiation"
+              ]
+            },
+            "fr": {
+              "name": "Spéciation",
+              "description": "Comprenez la spéciation allopatrique et sympatrique, les barrières reproductrices et la formation de nouvelles espèces",
+              "keyConcepts": [
+                "spéciation",
+                "isolement reproductif",
+                "spéciation allopatrique",
+                "spéciation sympatrique",
+                "radiation adaptative"
+              ]
+            },
+            "ja": {
+              "name": "種分化",
+              "description": "生殖的隔離と分岐によって新たな種がどのように生じるかを理解する",
+              "keyConcepts": [
+                "種分化",
+                "生殖的隔離",
+                "異所的種分化",
+                "同所的種分化",
+                "適応放散"
+              ]
+            },
+            "cs": {
+              "name": "Speciace",
+              "description": "Pochopte, jak vznikají nové druhy reprodukční izolací a divergencí",
+              "keyConcepts": [
+                "speciace",
+                "reprodukční izolace",
+                "alopatrická speciace",
+                "sympatrická speciace",
+                "adaptivní radiace"
+              ]
+            },
+            "hi": {
+              "name": "तंत्रिका तंत्र",
+              "description": "मस्तिष्क, मेरुरज्जु, तंत्रिकाएँ और संवेदी अंग",
+              "keyConcepts": [
+                "जातिउद्भवन",
+                "प्रजनन पृथक्करण",
+                "भिन्नदेशी जातिउद्भवन",
+                "समदेशी जातिउद्भवन",
+                "अनुकूली विकिरण"
+              ]
+            },
+            "ar": {
+              "name": "التنوُّع النوعي",
+              "description": "دراسة آليات تكوُّن الأنواع الجديدة والعزل الجغرافي والتناسلي",
+              "keyConcepts": [
+                "الانتواع",
+                "العزل التكاثري",
+                "الانتواع الموطني",
+                "الانتواع المتماثل",
+                "الإشعاع التكيفي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "speciation",
+            "reproductive isolation",
+            "allopatric speciation",
+            "sympatric speciation",
+            "adaptive radiation"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "population-genetics",
+          "translations": {
+            "en": {
+              "name": "Population Genetics",
+              "description": "Study how allele frequencies change in populations and the forces that drive microevolution",
+              "keyConcepts": [
+                "Hardy-Weinberg equilibrium",
+                "genetic drift",
+                "gene flow",
+                "allele frequency",
+                "bottleneck effect"
+              ]
+            },
+            "ru": {
+              "name": "Популяционная генетика",
+              "description": "Изучите, как частоты аллелей изменяются в популяциях и какие силы движут микроэволюцией",
+              "keyConcepts": [
+                "равновесие Харди–Вайнберга",
+                "генетический дрейф",
+                "поток генов",
+                "частота аллелей",
+                "эффект бутылочного горлышка"
+              ]
+            },
+            "zh": {
+              "name": "群体遗传学",
+              "description": "研究种群中等位基因频率如何变化以及驱动微进化的力量",
+              "keyConcepts": [
+                "哈迪-温伯格平衡",
+                "遗传漂变",
+                "基因流",
+                "等位基因频率",
+                "瓶颈效应"
+              ]
+            },
+            "es": {
+              "name": "Genética de poblaciones",
+              "description": "Estudie cómo cambian las frecuencias alélicas en las poblaciones y las fuerzas que impulsan la microevolución",
+              "keyConcepts": [
+                "equilibrio Hardy-Weinberg",
+                "deriva genética",
+                "flujo génico",
+                "frecuencia alélica",
+                "efecto de cuello de botella"
+              ]
+            },
+            "de": {
+              "name": "Populationsgenetik",
+              "description": "Untersuchen Sie, wie sich Allelfrequenzen in Populationen verändern und welche Kräfte die Mikroevolution antreiben",
+              "keyConcepts": [
+                "Hardy-Weinberg-Gleichgewicht",
+                "Gendrift",
+                "Genfluss",
+                "Allelfrequenz",
+                "Flaschenhalseffekt"
+              ]
+            },
+            "fr": {
+              "name": "Génétique des populations",
+              "description": "Apprenez l'équilibre de Hardy-Weinberg, la dérive génétique, le flux de gènes et les mécanismes d'évolution des populations",
+              "keyConcepts": [
+                "équilibre de Hardy-Weinberg",
+                "dérive génétique",
+                "flux génique",
+                "fréquence allélique",
+                "effet de goulet d'étranglement"
+              ]
+            },
+            "ja": {
+              "name": "集団遺伝学",
+              "description": "集団における対立遺伝子頻度の変化と小進化を推進する力を学ぶ",
+              "keyConcepts": [
+                "ハーディ・ワインベルグ平衡",
+                "遺伝的浮動",
+                "遺伝子流動",
+                "対立遺伝子頻度",
+                "ボトルネック効果"
+              ]
+            },
+            "cs": {
+              "name": "Populační genetika",
+              "description": "Studujte, jak se mění frekvence alel v populacích a síly, které pohánějí mikroevoluci",
+              "keyConcepts": [
+                "Hardy-Weinbergova rovnováha",
+                "genetický drift",
+                "tok genů",
+                "frekvence alel",
+                "efekt hrdla lahve"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिरक्षा प्रणाली",
+              "description": "जन्मजात और अनुकूली प्रतिरक्षा, प्रतिरक्षी और टीकाकरण",
+              "keyConcepts": [
+                "हार्डी-वाइनबर्ग संतुलन",
+                "आनुवंशिक विचलन",
+                "जीन प्रवाह",
+                "एलील आवृत्ति",
+                "बोतलनेक प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "الوراثة السكانية",
+              "description": "فهم قانون هاردي-واينبرغ والانحراف الوراثي وتدفق الجينات والطفرات",
+              "keyConcepts": [
+                "توازن هاردي-واينبرغ",
+                "الانحراف الوراثي",
+                "التدفق الجيني",
+                "تردد الأليل",
+                "تأثير عنق الزجاجة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "Hardy-Weinberg equilibrium",
+            "genetic drift",
+            "gene flow",
+            "allele frequency",
+            "bottleneck effect"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "ecology",
+      "translations": {
+        "en": {
+          "name": "Ecology",
+          "description": "Investigate the interactions among organisms and between organisms and their environments"
+        },
+        "ru": {
+          "name": "Экология",
+          "description": "Исследуйте взаимодействия между организмами и между организмами и средой их обитания"
+        },
+        "zh": {
+          "name": "生态学",
+          "description": "研究生物之间以及生物与环境之间的相互作用"
+        },
+        "es": {
+          "name": "Ecología",
+          "description": "Investigue las interacciones entre organismos y entre los organismos y sus ambientes"
+        },
+        "de": {
+          "name": "Ökologie",
+          "description": "Erforschen Sie die Wechselwirkungen zwischen Organismen und zwischen Organismen und ihrer Umwelt"
+        },
+        "fr": {
+          "name": "Écologie",
+          "description": "Étudiez les interactions entre les organismes et leur environnement, des populations aux écosystèmes et à la biodiversité"
+        },
+        "ja": {
+          "name": "生態学",
+          "description": "生物間および生物と環境の間の相互作用を研究する"
+        },
+        "cs": {
+          "name": "Ekologie",
+          "description": "Pochopte ekologické interakce, populační dynamiku, ekosystémy a ochranu přírody"
+        },
+        "hi": {
+          "name": "पारिस्थितिकी और पर्यावरण",
+          "description": "पारिस्थितिकी तंत्र, जनसंख्या गतिकी और पर्यावरणीय चुनौतियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "علم البيئة",
+          "description": "دراسة العلاقات بين الكائنات الحية وبيئاتها من الأفراد إلى المحيط الحيوي"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "ecosystems",
+          "translations": {
+            "en": {
+              "name": "Ecosystems",
+              "description": "Learn how energy flows and nutrients cycle through ecosystems",
+              "keyConcepts": [
+                "producers",
+                "consumers",
+                "decomposers",
+                "food webs",
+                "energy flow",
+                "trophic levels"
+              ]
+            },
+            "ru": {
+              "name": "Экосистемы",
+              "description": "Изучите, как энергия протекает и питательные вещества циркулируют в экосистемах",
+              "keyConcepts": [
+                "продуценты",
+                "консументы",
+                "редуценты",
+                "пищевые сети",
+                "поток энергии",
+                "трофические уровни"
+              ]
+            },
+            "zh": {
+              "name": "生态系统",
+              "description": "学习能量如何流动以及营养物质如何在生态系统中循环",
+              "keyConcepts": [
+                "生产者",
+                "消费者",
+                "分解者",
+                "食物网",
+                "能量流动",
+                "营养级"
+              ]
+            },
+            "es": {
+              "name": "Ecosistemas",
+              "description": "Aprenda cómo fluye la energía y cómo circulan los nutrientes a través de los ecosistemas",
+              "keyConcepts": [
+                "productores",
+                "consumidores",
+                "descomponedores",
+                "redes tróficas",
+                "flujo de energía",
+                "niveles tróficos"
+              ]
+            },
+            "de": {
+              "name": "Ökosysteme",
+              "description": "Lernen Sie, wie Energie fließt und Nährstoffe in Ökosystemen zirkulieren",
+              "keyConcepts": [
+                "Produzenten",
+                "Konsumenten",
+                "Destruenten",
+                "Nahrungsnetze",
+                "Energiefluss",
+                "trophische Ebenen"
+              ]
+            },
+            "fr": {
+              "name": "Écosystèmes",
+              "description": "Explorez les flux d'énergie, les cycles biogéochimiques et le fonctionnement des écosystèmes",
+              "keyConcepts": [
+                "producteurs",
+                "consommateurs",
+                "décomposeurs",
+                "réseaux trophiques",
+                "flux d'énergie",
+                "niveaux trophiques"
+              ]
+            },
+            "ja": {
+              "name": "生態系",
+              "description": "生態系におけるエネルギーの流れと栄養素の循環を学ぶ",
+              "keyConcepts": [
+                "生産者",
+                "消費者",
+                "分解者",
+                "食物網",
+                "エネルギーの流れ",
+                "栄養段階"
+              ]
+            },
+            "cs": {
+              "name": "Ekosystémy",
+              "description": "Pochopte, jak energie proudí a živiny kolují ekosystémy",
+              "keyConcepts": [
+                "producenti",
+                "konzumenti",
+                "rozkladači",
+                "potravní sítě",
+                "tok energie",
+                "trofické úrovně"
+              ]
+            },
+            "hi": {
+              "name": "पारिस्थितिकी तंत्र और ऊर्जा",
+              "description": "खाद्य श्रृंखला, खाद्य जाल और ऊर्जा प्रवाह",
+              "keyConcepts": [
+                "उत्पादक",
+                "उपभोक्ता",
+                "अपघटक",
+                "खाद्य जाल",
+                "ऊर्जा प्रवाह",
+                "पोषण स्तर"
+              ]
+            },
+            "ar": {
+              "name": "الأنظمة البيئية",
+              "description": "فهم تدفق الطاقة والدورات البيوجيوكيميائية وخصائص الأنظمة البيئية المختلفة",
+              "keyConcepts": [
+                "المنتجون",
+                "المستهلكون",
+                "المحللون",
+                "شبكات الغذاء",
+                "تدفق الطاقة",
+                "المستويات الغذائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "producers",
+            "consumers",
+            "decomposers",
+            "food webs",
+            "energy flow",
+            "trophic levels"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "population-ecology",
+          "translations": {
+            "en": {
+              "name": "Population Ecology",
+              "description": "Explore the factors that influence population size, density, and growth patterns",
+              "keyConcepts": [
+                "population growth",
+                "carrying capacity",
+                "r and K selection",
+                "logistic growth",
+                "exponential growth"
+              ]
+            },
+            "ru": {
+              "name": "Экология популяций",
+              "description": "Изучите факторы, влияющие на размер, плотность и закономерности роста популяций",
+              "keyConcepts": [
+                "рост популяции",
+                "ёмкость среды",
+                "r- и K-стратегии",
+                "логистический рост",
+                "экспоненциальный рост"
+              ]
+            },
+            "zh": {
+              "name": "种群生态学",
+              "description": "探索影响种群大小、密度和增长模式的因素",
+              "keyConcepts": [
+                "种群增长",
+                "环境容纳量",
+                "r和K选择",
+                "逻辑斯谛增长",
+                "指数增长"
+              ]
+            },
+            "es": {
+              "name": "Ecología de poblaciones",
+              "description": "Explore los factores que influyen en el tamaño, la densidad y los patrones de crecimiento de las poblaciones",
+              "keyConcepts": [
+                "crecimiento poblacional",
+                "capacidad de carga",
+                "selección r y K",
+                "crecimiento logístico",
+                "crecimiento exponencial"
+              ]
+            },
+            "de": {
+              "name": "Populationsökologie",
+              "description": "Erkunden Sie die Faktoren, die Populationsgröße, -dichte und Wachstumsmuster beeinflussen",
+              "keyConcepts": [
+                "Populationswachstum",
+                "Kapazitätsgrenze",
+                "r- und K-Selektion",
+                "logistisches Wachstum",
+                "exponentielles Wachstum"
+              ]
+            },
+            "fr": {
+              "name": "Écologie des populations",
+              "description": "Apprenez la croissance des populations, la capacité de charge et les interactions prédateur-proie",
+              "keyConcepts": [
+                "croissance démographique",
+                "capacité de charge",
+                "sélection r et K",
+                "croissance logistique",
+                "croissance exponentielle"
+              ]
+            },
+            "ja": {
+              "name": "個体群生態学",
+              "description": "個体群の大きさ、密度、成長パターンに影響する要因を探る",
+              "keyConcepts": [
+                "個体群の成長",
+                "環境収容力",
+                "r選択とK選択",
+                "ロジスティック成長",
+                "指数関数的成長"
+              ]
+            },
+            "cs": {
+              "name": "Populační ekologie",
+              "description": "Prozkoumejte růst populací, nosnou kapacitu, mezidruhové interakce a populační dynamiku",
+              "keyConcepts": [
+                "populační růst",
+                "nosná kapacita",
+                "r a K selekce",
+                "logistický růst",
+                "exponenciální růst"
+              ]
+            },
+            "hi": {
+              "name": "जनसंख्या पारिस्थितिकी",
+              "description": "जनसंख्या वृद्धि, वहन क्षमता और जनसंख्या नियंत्रण",
+              "keyConcepts": [
+                "जनसंख्या वृद्धि",
+                "वहन क्षमता",
+                "r और K चयन",
+                "लॉजिस्टिक वृद्धि",
+                "घातीय वृद्धि"
+              ]
+            },
+            "ar": {
+              "name": "بيئة الجماعات",
+              "description": "فهم نمو الجماعات والقدرة الاستيعابية والعوامل المعتمدة وغير المعتمدة على الكثافة",
+              "keyConcepts": [
+                "النمو السكاني",
+                "السعة الاستيعابية",
+                "انتخاب r و K",
+                "النمو اللوجستي",
+                "النمو الأسي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "population growth",
+            "carrying capacity",
+            "r and K selection",
+            "logistic growth",
+            "exponential growth"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "community-interactions",
+          "translations": {
+            "en": {
+              "name": "Community Interactions",
+              "description": "Study the ecological relationships between species within biological communities",
+              "keyConcepts": [
+                "competition",
+                "predation",
+                "symbiosis",
+                "mutualism",
+                "parasitism",
+                "commensalism"
+              ]
+            },
+            "ru": {
+              "name": "Взаимодействия в сообществах",
+              "description": "Изучите экологические взаимоотношения между видами в биологических сообществах",
+              "keyConcepts": [
+                "конкуренция",
+                "хищничество",
+                "симбиоз",
+                "мутуализм",
+                "паразитизм",
+                "комменсализм"
+              ]
+            },
+            "zh": {
+              "name": "群落相互作用",
+              "description": "研究生物群落中物种之间的生态关系",
+              "keyConcepts": [
+                "竞争",
+                "捕食",
+                "共生",
+                "互利共生",
+                "寄生",
+                "偏利共生"
+              ]
+            },
+            "es": {
+              "name": "Interacciones comunitarias",
+              "description": "Estudie las relaciones ecológicas entre especies dentro de las comunidades biológicas",
+              "keyConcepts": [
+                "competencia",
+                "depredación",
+                "simbiosis",
+                "mutualismo",
+                "parasitismo",
+                "comensalismo"
+              ]
+            },
+            "de": {
+              "name": "Wechselwirkungen in Lebensgemeinschaften",
+              "description": "Untersuchen Sie die ökologischen Beziehungen zwischen Arten innerhalb biologischer Gemeinschaften",
+              "keyConcepts": [
+                "Konkurrenz",
+                "Prädation",
+                "Symbiose",
+                "Mutualismus",
+                "Parasitismus",
+                "Kommensalismus"
+              ]
+            },
+            "fr": {
+              "name": "Interactions communautaires",
+              "description": "Étudiez les interactions interspécifiques, la compétition, le mutualisme, le parasitisme et la succession écologique",
+              "keyConcepts": [
+                "compétition",
+                "prédation",
+                "symbiose",
+                "mutualisme",
+                "parasitisme",
+                "commensalisme"
+              ]
+            },
+            "ja": {
+              "name": "群集の相互作用",
+              "description": "生物群集における種間の生態学的関係を研究する",
+              "keyConcepts": [
+                "競争",
+                "捕食",
+                "共生",
+                "相利共生",
+                "寄生",
+                "片利共生"
+              ]
+            },
+            "cs": {
+              "name": "Společenstevní interakce",
+              "description": "Studujte ekologické vztahy mezi druhy v rámci biologických společenstev",
+              "keyConcepts": [
+                "kompetice",
+                "predace",
+                "symbióza",
+                "mutualismus",
+                "parazitismus",
+                "komenzalismus"
+              ]
+            },
+            "hi": {
+              "name": "जैव विविधता और संरक्षण",
+              "description": "जैव विविधता का महत्व, विलुप्ति और संरक्षण रणनीतियाँ",
+              "keyConcepts": [
+                "प्रतिस्पर्धा",
+                "परभक्षण",
+                "सहजीवन",
+                "सहोपकारिता",
+                "परजीवीवाद",
+                "सहभोजिता"
+              ]
+            },
+            "ar": {
+              "name": "تفاعلات المجتمعات",
+              "description": "دراسة التفاعلات بين الأنواع كالافتراس والتنافس والتعايش والتعاقب البيئي",
+              "keyConcepts": [
+                "التنافس",
+                "الافتراس",
+                "التكافل",
+                "التبادل المنفعي",
+                "التطفل",
+                "التعايش"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "competition",
+            "predation",
+            "symbiosis",
+            "mutualism",
+            "parasitism",
+            "commensalism"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "biodiversity",
+          "translations": {
+            "en": {
+              "name": "Biodiversity & Conservation",
+              "description": "Understand the importance of biodiversity and the challenges of conservation biology",
+              "keyConcepts": [
+                "biodiversity",
+                "habitat loss",
+                "invasive species",
+                "conservation biology",
+                "extinction"
+              ]
+            },
+            "ru": {
+              "name": "Биоразнообразие и охрана природы",
+              "description": "Поймите значение биоразнообразия и задачи природоохранной биологии",
+              "keyConcepts": [
+                "биоразнообразие",
+                "утрата среды обитания",
+                "инвазивные виды",
+                "природоохранная биология",
+                "вымирание"
+              ]
+            },
+            "zh": {
+              "name": "生物多样性与保护",
+              "description": "理解生物多样性的重要性和保护生物学面临的挑战",
+              "keyConcepts": [
+                "生物多样性",
+                "栖息地丧失",
+                "入侵物种",
+                "保护生物学",
+                "灭绝"
+              ]
+            },
+            "es": {
+              "name": "Biodiversidad y conservación",
+              "description": "Comprenda la importancia de la biodiversidad y los desafíos de la biología de la conservación",
+              "keyConcepts": [
+                "biodiversidad",
+                "pérdida de hábitat",
+                "especies invasoras",
+                "biología de la conservación",
+                "extinción"
+              ]
+            },
+            "de": {
+              "name": "Biodiversität und Naturschutz",
+              "description": "Verstehen Sie die Bedeutung der Biodiversität und die Herausforderungen des Naturschutzes",
+              "keyConcepts": [
+                "Biodiversität",
+                "Lebensraumverlust",
+                "invasive Arten",
+                "Naturschutzbiologie",
+                "Aussterben"
+              ]
+            },
+            "fr": {
+              "name": "Biodiversité",
+              "description": "Comprenez les menaces pour la biodiversité, la conservation et les enjeux environnementaux contemporains",
+              "keyConcepts": [
+                "biodiversité",
+                "perte d'habitat",
+                "espèces envahissantes",
+                "biologie de la conservation",
+                "extinction"
+              ]
+            },
+            "ja": {
+              "name": "生物多様性と保全",
+              "description": "生物多様性の重要性と保全生物学の課題を理解する",
+              "keyConcepts": [
+                "生物多様性",
+                "生息地の喪失",
+                "侵入種",
+                "保全生物学",
+                "絶滅"
+              ]
+            },
+            "cs": {
+              "name": "Biodiverzita a ochrana přírody",
+              "description": "Pochopte význam biodiverzity a výzvy ochranářské biologie",
+              "keyConcepts": [
+                "biodiverzita",
+                "ztráta stanovišť",
+                "invazní druhy",
+                "ochranářská biologie",
+                "vymírání"
+              ]
+            },
+            "hi": {
+              "name": "जैव विविधता और संरक्षण",
+              "description": "जैव विविधता के महत्व और संरक्षण जीवविज्ञान की चुनौतियों को समझें",
+              "keyConcepts": [
+                "जैव विविधता",
+                "आवास हानि",
+                "आक्रामक प्रजातियाँ",
+                "संरक्षण जीवविज्ञान",
+                "विलोपन"
+              ]
+            },
+            "ar": {
+              "name": "التنوع الحيوي",
+              "description": "فهم أهمية التنوع الحيوي والتهديدات التي يواجهها واستراتيجيات المحافظة عليه",
+              "keyConcepts": [
+                "التنوع الحيوي",
+                "فقدان الموائل",
+                "الأنواع الغازية",
+                "علم أحياء الصون",
+                "الانقراض"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "biodiversity",
+            "habitat loss",
+            "invasive species",
+            "conservation biology",
+            "extinction"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "human-body-systems",
+      "translations": {
+        "en": {
+          "name": "Human Body Systems",
+          "description": "Explore the major organ systems that maintain homeostasis in the human body"
+        },
+        "ru": {
+          "name": "Системы организма человека",
+          "description": "Изучите основные системы органов, поддерживающие гомеостаз в организме человека"
+        },
+        "zh": {
+          "name": "人体系统",
+          "description": "探索维持人体稳态的主要器官系统"
+        },
+        "es": {
+          "name": "Sistemas del cuerpo humano",
+          "description": "Explore los principales sistemas de órganos que mantienen la homeostasis en el cuerpo humano"
+        },
+        "de": {
+          "name": "Organsysteme des Menschen",
+          "description": "Erkunden Sie die wichtigsten Organsysteme, die die Homöostase im menschlichen Körper aufrechterhalten"
+        },
+        "fr": {
+          "name": "Systèmes du corps humain",
+          "description": "Découvrez les principaux systèmes du corps humain, leurs fonctions et les bases de l'anatomie et de la physiologie"
+        },
+        "ja": {
+          "name": "人体の器官系",
+          "description": "人体の恒常性を維持する主要な器官系を探る"
+        },
+        "cs": {
+          "name": "Soustavy lidského těla",
+          "description": "Seznamte se s hlavními orgánovými soustavami a jejich funkcemi v lidském těle"
+        },
+        "hi": {
+          "name": "जैवरसायन और चयापचय",
+          "description": "जैविक अणुओं, एंजाइमों और चयापचय मार्गों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "أجهزة الجسم البشري",
+          "description": "دراسة أجهزة الجسم البشري الرئيسية ووظائفها وتكاملها"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "circulatory-respiratory",
+          "translations": {
+            "en": {
+              "name": "Circulatory & Respiratory Systems",
+              "description": "Learn how the heart, blood vessels, and lungs work together to transport gases and nutrients",
+              "keyConcepts": [
+                "heart structure",
+                "blood circulation",
+                "gas exchange",
+                "lungs",
+                "hemoglobin",
+                "blood pressure"
+              ]
+            },
+            "ru": {
+              "name": "Кровеносная и дыхательная системы",
+              "description": "Изучите, как сердце, кровеносные сосуды и лёгкие совместно обеспечивают транспорт газов и питательных веществ",
+              "keyConcepts": [
+                "строение сердца",
+                "кровообращение",
+                "газообмен",
+                "лёгкие",
+                "гемоглобин",
+                "артериальное давление"
+              ]
+            },
+            "zh": {
+              "name": "循环系统与呼吸系统",
+              "description": "学习心脏、血管和肺如何协同工作以运输气体和营养物质",
+              "keyConcepts": [
+                "心脏结构",
+                "血液循环",
+                "气体交换",
+                "肺",
+                "血红蛋白",
+                "血压"
+              ]
+            },
+            "es": {
+              "name": "Sistemas circulatorio y respiratorio",
+              "description": "Aprenda cómo el corazón, los vasos sanguíneos y los pulmones trabajan juntos para transportar gases y nutrientes",
+              "keyConcepts": [
+                "estructura del corazón",
+                "circulación sanguínea",
+                "intercambio gaseoso",
+                "pulmones",
+                "hemoglobina",
+                "presión arterial"
+              ]
+            },
+            "de": {
+              "name": "Herz-Kreislauf- und Atmungssystem",
+              "description": "Lernen Sie, wie Herz, Blutgefäße und Lunge zusammenarbeiten, um Gase und Nährstoffe zu transportieren",
+              "keyConcepts": [
+                "Herzstruktur",
+                "Blutkreislauf",
+                "Gasaustausch",
+                "Lungen",
+                "Hämoglobin",
+                "Blutdruck"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes circulatoire et respiratoire",
+              "description": "Étudiez le cœur, les vaisseaux sanguins, les poumons et les échanges gazeux dans le corps humain",
+              "keyConcepts": [
+                "structure du cœur",
+                "circulation sanguine",
+                "échanges gazeux",
+                "poumons",
+                "hémoglobine",
+                "pression artérielle"
+              ]
+            },
+            "ja": {
+              "name": "循環器系と呼吸器系",
+              "description": "心臓、血管、肺が協力してガスと栄養素を運搬する仕組みを学ぶ",
+              "keyConcepts": [
+                "心臓の構造",
+                "血液循環",
+                "ガス交換",
+                "肺",
+                "ヘモグロビン",
+                "血圧"
+              ]
+            },
+            "cs": {
+              "name": "Oběhová a dýchací soustava",
+              "description": "Pochopte stavbu a funkci srdce, cév, plic a výměnu plynů",
+              "keyConcepts": [
+                "stavba srdce",
+                "krevní oběh",
+                "výměna plynů",
+                "plíce",
+                "hemoglobin",
+                "krevní tlak"
+              ]
+            },
+            "hi": {
+              "name": "जैविक अणु",
+              "description": "कार्बोहाइड्रेट, लिपिड, प्रोटीन और न्यूक्लिक अम्ल",
+              "keyConcepts": [
+                "हृदय संरचना",
+                "रक्त परिसंचरण",
+                "गैस विनिमय",
+                "फेफड़े",
+                "हीमोग्लोबिन",
+                "रक्तचाप"
+              ]
+            },
+            "ar": {
+              "name": "الجهازان الدوري والتنفسي",
+              "description": "دراسة القلب والأوعية الدموية وتبادل الغازات وآليات التنفس",
+              "keyConcepts": [
+                "بنية القلب",
+                "الدورة الدموية",
+                "تبادل الغازات",
+                "الرئتان",
+                "الهيموغلوبين",
+                "ضغط الدم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "heart structure",
+            "blood circulation",
+            "gas exchange",
+            "lungs",
+            "hemoglobin",
+            "blood pressure"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "nervous-system-bio",
+          "translations": {
+            "en": {
+              "name": "Nervous System",
+              "description": "Explore how neurons transmit signals and how the brain coordinates body functions",
+              "keyConcepts": [
+                "neurons",
+                "action potential",
+                "synapse",
+                "brain regions",
+                "reflex arc",
+                "neurotransmitters"
+              ]
+            },
+            "ru": {
+              "name": "Нервная система",
+              "description": "Изучите, как нейроны передают сигналы и как мозг координирует функции организма",
+              "keyConcepts": [
+                "нейроны",
+                "потенциал действия",
+                "синапс",
+                "области мозга",
+                "рефлекторная дуга",
+                "нейромедиаторы"
+              ]
+            },
+            "zh": {
+              "name": "神经系统",
+              "description": "探索神经元如何传递信号以及大脑如何协调身体功能",
+              "keyConcepts": [
+                "神经元",
+                "动作电位",
+                "突触",
+                "脑区",
+                "反射弧",
+                "神经递质"
+              ]
+            },
+            "es": {
+              "name": "Sistema nervioso",
+              "description": "Explore cómo las neuronas transmiten señales y cómo el cerebro coordina las funciones corporales",
+              "keyConcepts": [
+                "neuronas",
+                "potencial de acción",
+                "sinapsis",
+                "regiones cerebrales",
+                "arco reflejo",
+                "neurotransmisores"
+              ]
+            },
+            "de": {
+              "name": "Nervensystem",
+              "description": "Erforschen Sie, wie Neuronen Signale übertragen und wie das Gehirn die Körperfunktionen koordiniert",
+              "keyConcepts": [
+                "Neuronen",
+                "Aktionspotenzial",
+                "Synapse",
+                "Hirnregionen",
+                "Reflexbogen",
+                "Neurotransmitter"
+              ]
+            },
+            "fr": {
+              "name": "Système nerveux",
+              "description": "Comprenez les neurones, les synapses, le cerveau et le fonctionnement du système nerveux central et périphérique",
+              "keyConcepts": [
+                "neurones",
+                "potentiel d'action",
+                "synapse",
+                "régions cérébrales",
+                "arc réflexe",
+                "neurotransmetteurs"
+              ]
+            },
+            "ja": {
+              "name": "神経系",
+              "description": "ニューロンのシグナル伝達と脳による身体機能の調整を探る",
+              "keyConcepts": [
+                "ニューロン",
+                "活動電位",
+                "シナプス",
+                "脳の領域",
+                "反射弓",
+                "神経伝達物質"
+              ]
+            },
+            "cs": {
+              "name": "Nervová soustava",
+              "description": "Prozkoumejte, jak neurony přenášejí signály a jak mozek koordinuje funkce těla",
+              "keyConcepts": [
+                "neurony",
+                "akční potenciál",
+                "synapse",
+                "oblasti mozku",
+                "reflexní oblouk",
+                "neurotransmitery"
+              ]
+            },
+            "hi": {
+              "name": "एंजाइम",
+              "description": "एंजाइम की संरचना, कार्य, गतिकी और नियमन",
+              "keyConcepts": [
+                "न्यूरॉन",
+                "ऐक्शन पोटेंशियल",
+                "सिनैप्स",
+                "मस्तिष्क क्षेत्र",
+                "प्रतिवर्ती चाप",
+                "तंत्रिका संप्रेषक"
+              ]
+            },
+            "ar": {
+              "name": "الجهاز العصبي",
+              "description": "فهم الخلايا العصبية والنقل العصبي وبنية الدماغ والجهاز العصبي المركزي والمحيطي",
+              "keyConcepts": [
+                "العصبونات",
+                "جهد الفعل",
+                "المشبك",
+                "مناطق الدماغ",
+                "القوس الانعكاسية",
+                "النواقل العصبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "neurons",
+            "action potential",
+            "synapse",
+            "brain regions",
+            "reflex arc",
+            "neurotransmitters"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "immune-system",
+          "translations": {
+            "en": {
+              "name": "Immune System",
+              "description": "Understand how the body defends itself against pathogens through innate and adaptive immunity",
+              "keyConcepts": [
+                "innate immunity",
+                "adaptive immunity",
+                "antibodies",
+                "T cells",
+                "B cells",
+                "vaccines"
+              ]
+            },
+            "ru": {
+              "name": "Иммунная система",
+              "description": "Поймите, как организм защищается от патогенов с помощью врождённого и приобретённого иммунитета",
+              "keyConcepts": [
+                "врождённый иммунитет",
+                "адаптивный иммунитет",
+                "антитела",
+                "Т-клетки",
+                "В-клетки",
+                "вакцины"
+              ]
+            },
+            "zh": {
+              "name": "免疫系统",
+              "description": "理解身体如何通过先天免疫和适应性免疫抵御病原体",
+              "keyConcepts": [
+                "先天免疫",
+                "适应性免疫",
+                "抗体",
+                "T细胞",
+                "B细胞",
+                "疫苗"
+              ]
+            },
+            "es": {
+              "name": "Sistema inmunitario",
+              "description": "Comprenda cómo el cuerpo se defiende contra los patógenos mediante la inmunidad innata y adaptativa",
+              "keyConcepts": [
+                "inmunidad innata",
+                "inmunidad adaptativa",
+                "anticuerpos",
+                "células T",
+                "células B",
+                "vacunas"
+              ]
+            },
+            "de": {
+              "name": "Immunsystem",
+              "description": "Verstehen Sie, wie der Körper sich durch angeborene und erworbene Immunität gegen Krankheitserreger verteidigt",
+              "keyConcepts": [
+                "angeborene Immunität",
+                "adaptive Immunität",
+                "Antikörper",
+                "T-Zellen",
+                "B-Zellen",
+                "Impfstoffe"
+              ]
+            },
+            "fr": {
+              "name": "Système immunitaire",
+              "description": "Apprenez l'immunité innée et adaptative, les anticorps, la vaccination et les troubles du système immunitaire",
+              "keyConcepts": [
+                "immunité innée",
+                "immunité adaptative",
+                "anticorps",
+                "lymphocytes T",
+                "lymphocytes B",
+                "vaccins"
+              ]
+            },
+            "ja": {
+              "name": "免疫系",
+              "description": "自然免疫と適応免疫を通じて体が病原体から身を守る仕組みを理解する",
+              "keyConcepts": [
+                "自然免疫",
+                "適応免疫",
+                "抗体",
+                "T細胞",
+                "B細胞",
+                "ワクチン"
+              ]
+            },
+            "cs": {
+              "name": "Imunitní systém",
+              "description": "Prozkoumejte vrozené a adaptivní imunitní reakce, protilátky a očkování",
+              "keyConcepts": [
+                "vrozená imunita",
+                "adaptivní imunita",
+                "protilátky",
+                "T-buňky",
+                "B-buňky",
+                "vakcíny"
+              ]
+            },
+            "hi": {
+              "name": "कोशिकीय श्वसन",
+              "description": "ग्लाइकोलिसिस, क्रेब्स चक्र और ऑक्सीडेटिव फ़ॉस्फ़ोरिलेशन",
+              "keyConcepts": [
+                "जन्मजात प्रतिरक्षा",
+                "अनुकूली प्रतिरक्षा",
+                "प्रतिरक्षी",
+                "T कोशिकाएँ",
+                "B कोशिकाएँ",
+                "टीके"
+              ]
+            },
+            "ar": {
+              "name": "الجهاز المناعي",
+              "description": "فهم المناعة الفطرية والتكيُّفية والأجسام المضادة والتطعيم",
+              "keyConcepts": [
+                "المناعة الفطرية",
+                "المناعة التكيفية",
+                "الأجسام المضادة",
+                "الخلايا التائية",
+                "الخلايا البائية",
+                "اللقاحات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "innate immunity",
+            "adaptive immunity",
+            "antibodies",
+            "T cells",
+            "B cells",
+            "vaccines"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "endocrine-digestive",
+          "translations": {
+            "en": {
+              "name": "Endocrine & Digestive Systems",
+              "description": "Learn how hormones regulate body functions and how the digestive system processes nutrients",
+              "keyConcepts": [
+                "hormones",
+                "feedback loops",
+                "digestive enzymes",
+                "absorption",
+                "homeostasis"
+              ]
+            },
+            "ru": {
+              "name": "Эндокринная и пищеварительная системы",
+              "description": "Изучите, как гормоны регулируют функции организма и как пищеварительная система перерабатывает питательные вещества",
+              "keyConcepts": [
+                "гормоны",
+                "петли обратной связи",
+                "пищеварительные ферменты",
+                "всасывание",
+                "гомеостаз"
+              ]
+            },
+            "zh": {
+              "name": "内分泌系统与消化系统",
+              "description": "学习激素如何调节身体功能以及消化系统如何处理营养物质",
+              "keyConcepts": [
+                "激素",
+                "反馈回路",
+                "消化酶",
+                "吸收",
+                "稳态"
+              ]
+            },
+            "es": {
+              "name": "Sistemas endocrino y digestivo",
+              "description": "Aprenda cómo las hormonas regulan las funciones corporales y cómo el sistema digestivo procesa los nutrientes",
+              "keyConcepts": [
+                "hormonas",
+                "bucles de retroalimentación",
+                "enzimas digestivas",
+                "absorción",
+                "homeostasis"
+              ]
+            },
+            "de": {
+              "name": "Hormon- und Verdauungssystem",
+              "description": "Lernen Sie, wie Hormone Körperfunktionen regulieren und wie das Verdauungssystem Nährstoffe verarbeitet",
+              "keyConcepts": [
+                "Hormone",
+                "Rückkopplungsschleifen",
+                "Verdauungsenzyme",
+                "Absorption",
+                "Homöostase"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes endocrinien et digestif",
+              "description": "Étudiez les hormones, les glandes endocrines, la digestion et l'absorption des nutriments",
+              "keyConcepts": [
+                "hormones",
+                "boucles de rétroaction",
+                "enzymes digestives",
+                "absorption",
+                "homéostasie"
+              ]
+            },
+            "ja": {
+              "name": "内分泌系と消化器系",
+              "description": "ホルモンによる体の機能調節と消化器系の栄養素処理の仕組みを学ぶ",
+              "keyConcepts": [
+                "ホルモン",
+                "フィードバックループ",
+                "消化酵素",
+                "吸収",
+                "恒常性"
+              ]
+            },
+            "cs": {
+              "name": "Endokrinní a trávicí soustava",
+              "description": "Pochopte, jak hormony regulují tělesné funkce a jak trávicí soustava zpracovává živiny",
+              "keyConcepts": [
+                "hormony",
+                "zpětnovazební smyčky",
+                "trávicí enzymy",
+                "vstřebávání",
+                "homeostáze"
+              ]
+            },
+            "hi": {
+              "name": "प्रकाश संश्लेषण",
+              "description": "प्रकाश अभिक्रियाएँ, कैल्विन चक्र और प्रकाश संश्लेषण का महत्व",
+              "keyConcepts": [
+                "हार्मोन",
+                "प्रतिपुष्टि पाश",
+                "पाचक एंजाइम",
+                "अवशोषण",
+                "समस्थिति"
+              ]
+            },
+            "ar": {
+              "name": "الجهازان الغدي والهضمي",
+              "description": "دراسة الغدد الصماء والهرمونات ومراحل الهضم وامتصاص المغذيات",
+              "keyConcepts": [
+                "الهرمونات",
+                "حلقات التغذية الراجعة",
+                "الإنزيمات الهاضمة",
+                "الامتصاص",
+                "الاستتباب"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "hormones",
+            "feedback loops",
+            "digestive enzymes",
+            "absorption",
+            "homeostasis"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3901 @@
+{
+  "id": "japanese-for-beginners",
+  "translations": {
+    "en": {
+      "name": "Japanese for Beginners",
+      "description": "Build a solid foundation in Japanese language skills, from writing systems and grammar to everyday conversation, following a standard first-semester university curriculum"
+    },
+    "ru": {
+      "name": "Японский для начинающих",
+      "description": "Заложите прочную основу владения японским языком — от систем письма и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+    },
+    "zh": {
+      "name": "日语入门",
+      "description": "建立扎实的日语基础，从书写系统和语法到日常会话，遵循标准大学第一学期课程体系"
+    },
+    "es": {
+      "name": "Japonés para principiantes",
+      "description": "Construya una base sólida en el idioma japonés, desde los sistemas de escritura y la gramática hasta la conversación cotidiana, siguiendo un currículo universitario estándar de primer semestre"
+    },
+    "de": {
+      "name": "Japanisch für Anfänger",
+      "description": "Bauen Sie eine solide Grundlage in der japanischen Sprache auf, von den Schriftsystemen und der Grammatik bis zur Alltagskonversation, angelehnt an ein universitäres Anfängercurriculum"
+    },
+    "fr": {
+      "name": "Japonais pour débutants",
+      "description": "Apprenez les bases du japonais : systèmes d'écriture, grammaire fondamentale, vocabulaire essentiel et expressions de la vie quotidienne"
+    },
+    "ja": {
+      "name": "初級日本語",
+      "description": "文字体系と文法から日常会話まで、大学初年度の標準的なカリキュラムに沿って日本語の基礎力を築く"
+    },
+    "cs": {
+      "name": "Japonština pro začátečníky",
+      "description": "Vybudujte si pevný základ japonského jazyka, od písemných systémů a gramatiky po každodenní konverzaci, podle standardního univerzitního kurikula prvního semestru"
+    },
+    "hi": {
+      "name": "शुरुआती लोगों के लिए जापानी",
+      "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार, लेखन प्रणालियों और व्याकरण से लेकर दैनिक वार्तालाप तक, जापानी भाषा कौशल में एक ठोस नींव बनाएँ"
+    },
+    "ar": {
+      "name": "اللغة اليابانية للمبتدئين",
+      "description": "ابنِ أساسًا متينًا في مهارات اللغة اليابانية، من أنظمة الكتابة والقواعد إلى المحادثة اليومية، وفق منهج جامعي معياري للفصل الأول"
+    }
+  },
+  "category": "Languages",
+  "iconEmoji": "🇯🇵",
+  "iconImage": "assets/roadmaps/icons/japanese-for-beginners.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "japanese",
+    "language learning",
+    "hiragana",
+    "katakana",
+    "grammar",
+    "vocabulary",
+    "kanji",
+    "beginner"
+  ],
+  "sections": [
+    {
+      "id": "hiragana-and-basic-sounds",
+      "translations": {
+        "en": {
+          "name": "Hiragana & Basic Sounds",
+          "description": "Master the hiragana writing system and the foundational sounds of Japanese, including vowels, consonants, and special combinations"
+        },
+        "ru": {
+          "name": "Хирагана и основные звуки",
+          "description": "Освойте систему письма хирагана и базовые звуки японского языка, включая гласные, согласные и специальные сочетания"
+        },
+        "zh": {
+          "name": "平假名与基本发音",
+          "description": "掌握平假名书写系统和日语基础发音，包括元音、辅音和特殊组合"
+        },
+        "es": {
+          "name": "Hiragana y sonidos básicos",
+          "description": "Domine el sistema de escritura hiragana y los sonidos fundamentales del japonés, incluyendo vocales, consonantes y combinaciones especiales"
+        },
+        "de": {
+          "name": "Hiragana und Grundlaute",
+          "description": "Beherrschen Sie das Hiragana-Schriftsystem und die grundlegenden Laute des Japanischen, einschließlich Vokale, Konsonanten und besonderer Kombinationen"
+        },
+        "fr": {
+          "name": "Hiragana et sons de base",
+          "description": "Maîtrisez le syllabaire hiragana et les sons fondamentaux de la langue japonaise"
+        },
+        "ja": {
+          "name": "ひらがなと基本的な音",
+          "description": "日本語の基本文字であるひらがなの読み書きと発音体系を学ぶ"
+        },
+        "cs": {
+          "name": "Hiragana a základní zvuky",
+          "description": "Osvojte si písmo hiragana a základní zvuky japonštiny, včetně samohlásek, souhlásek a speciálních kombinací"
+        },
+        "hi": {
+          "name": "हिरागाना और मूल ध्वनियाँ",
+          "description": "हिरागाना लेखन प्रणाली और जापानी की आधारभूत ध्वनियों में निपुणता प्राप्त करें, जिसमें स्वर, व्यंजन और विशेष संयोजन शामिल हैं"
+        },
+        "ar": {
+          "name": "الهيراغانا والأصوات الأساسية",
+          "description": "أتقن نظام كتابة الهيراغانا والأصوات التأسيسية في اللغة اليابانية، بما في ذلك حروف العلة والساكنة والتركيبات الخاصة"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "japanese-writing-systems-overview",
+          "translations": {
+            "en": {
+              "name": "Japanese Writing Systems Overview",
+              "description": "Understand the three Japanese writing systems — hiragana, katakana, and kanji — and their distinct roles in the language",
+              "keyConcepts": [
+                "Hiragana for native words",
+                "Katakana for foreign words",
+                "Kanji for meaning-based characters",
+                "Romaji transliteration"
+              ]
+            },
+            "ru": {
+              "name": "Обзор систем письма японского языка",
+              "description": "Разберитесь в трёх системах письма японского языка — хирагана, катакана и кандзи — и их различных ролях в языке",
+              "keyConcepts": [
+                "Хирагана для исконных слов",
+                "Катакана для иностранных слов",
+                "Кандзи — иероглифы со значением",
+                "Ромадзи — латинская транслитерация"
+              ]
+            },
+            "zh": {
+              "name": "日语书写系统概述",
+              "description": "了解日语的三种书写系统——平假名、片假名和汉字——及其在语言中的不同作用",
+              "keyConcepts": [
+                "平假名用于本土词汇",
+                "片假名用于外来词",
+                "汉字表意文字",
+                "罗马字转写"
+              ]
+            },
+            "es": {
+              "name": "Panorama de los sistemas de escritura japoneses",
+              "description": "Comprenda los tres sistemas de escritura del japonés —hiragana, katakana y kanji— y sus funciones distintas en el idioma",
+              "keyConcepts": [
+                "Hiragana para palabras nativas",
+                "Katakana para palabras extranjeras",
+                "Kanji para caracteres de significado",
+                "Romaji como transliteración"
+              ]
+            },
+            "de": {
+              "name": "Überblick über die japanischen Schriftsysteme",
+              "description": "Lernen Sie die drei japanischen Schriftsysteme kennen — Hiragana, Katakana und Kanji — und verstehen Sie ihre unterschiedlichen Verwendungszwecke im modernen Japanisch",
+              "keyConcepts": [
+                "Hiragana für einheimische Wörter",
+                "Katakana für Fremdwörter",
+                "Kanji als Bedeutungszeichen",
+                "Romaji-Transliteration"
+              ]
+            },
+            "fr": {
+              "name": "Aperçu des systèmes d'écriture japonais",
+              "description": "Découvrez les trois systèmes d'écriture japonais — hiragana, katakana et kanji — et leurs usages respectifs",
+              "keyConcepts": [
+                "Hiragana pour les mots natifs",
+                "Katakana pour les mots étrangers",
+                "Kanji pour les caractères sémantiques",
+                "Translittération romaji"
+              ]
+            },
+            "ja": {
+              "name": "日本語の文字体系の概要",
+              "description": "ひらがな、カタカナ、漢字の三つの文字体系の役割と関係を理解する",
+              "keyConcepts": [
+                "固有語のひらがな",
+                "外来語のカタカナ",
+                "意味を表す漢字",
+                "ローマ字表記"
+              ]
+            },
+            "cs": {
+              "name": "Přehled japonských písemných systémů",
+              "description": "Pochopte tři japonské písemné systémy — hiraganu, katakanu a kandži — a jejich odlišné role v jazyce",
+              "keyConcepts": [
+                "Hiragana pro domácí slova",
+                "Katakana pro cizí slova",
+                "Kandži pro znakové písmo",
+                "Rómadži jako přepis do latinky"
+              ]
+            },
+            "hi": {
+              "name": "जापानी लेखन प्रणालियों का अवलोकन",
+              "description": "तीन जापानी लेखन प्रणालियों — हिरागाना, कटाकाना और कांजी — और भाषा में उनकी विशिष्ट भूमिकाओं को समझें",
+              "keyConcepts": [
+                "मूल शब्दों के लिए हिरागाना",
+                "विदेशी शब्दों के लिए काताकाना",
+                "अर्थ-आधारित काँजी अक्षर",
+                "रोमाजी लिप्यंतरण"
+              ]
+            },
+            "ar": {
+              "name": "نظرة عامة على أنظمة الكتابة اليابانية",
+              "description": "تعرّف على أنظمة الكتابة الثلاثة — الهيراغانا والكاتاكانا والكانجي — ودور كل منها في اللغة اليابانية",
+              "keyConcepts": [
+                "هيراغانا للكلمات اليابانية",
+                "كاتاكانا للكلمات الأجنبية",
+                "كانجي للأحرف الدلالية",
+                "روماجي للنقل الحرفي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hiragana for native words",
+            "Katakana for foreign words",
+            "Kanji for meaning-based characters",
+            "Romaji transliteration"
+          ]
+        },
+        {
+          "id": "hiragana-vowels-and-k-s-rows",
+          "translations": {
+            "en": {
+              "name": "Hiragana: Vowels & K/S Rows",
+              "description": "Learn the first 15 hiragana characters covering the vowel row (a, i, u, e, o), K-row, and S-row",
+              "keyConcepts": [
+                "Five vowels (あいうえお)",
+                "K-row (かきくけこ)",
+                "S-row (さしすせそ)",
+                "Stroke order basics"
+              ]
+            },
+            "ru": {
+              "name": "Хирагана: гласные и ряды К/С",
+              "description": "Выучите первые 15 символов хираганы, охватывающих ряд гласных (a, i, u, e, o), ряд K и ряд S",
+              "keyConcepts": [
+                "Пять гласных (あいうえお)",
+                "Ряд К (かきくけこ)",
+                "Ряд С (さしすせそ)",
+                "Основы порядка черт"
+              ]
+            },
+            "zh": {
+              "name": "平假名：元音行与K/S行",
+              "description": "学习前15个平假名字符，涵盖元音行（a, i, u, e, o）、K行和S行",
+              "keyConcepts": [
+                "五个元音（あいうえお）",
+                "K行（かきくけこ）",
+                "S行（さしすせそ）",
+                "笔画顺序基础"
+              ]
+            },
+            "es": {
+              "name": "Hiragana: vocales y filas K/S",
+              "description": "Aprenda los primeros 15 caracteres hiragana que abarcan la fila de vocales (a, i, u, e, o), la fila K y la fila S",
+              "keyConcepts": [
+                "Cinco vocales (あいうえお)",
+                "Fila K (かきくけこ)",
+                "Fila S (さしすせそ)",
+                "Orden de trazos básico"
+              ]
+            },
+            "de": {
+              "name": "Hiragana: Vokale und K/S-Reihen",
+              "description": "Erlernen Sie die fünf Vokalzeichen sowie die Ka- und Sa-Reihen des Hiragana und üben Sie deren korrekte Aussprache und Schreibung",
+              "keyConcepts": [
+                "Fünf Vokale (あいうえお)",
+                "K-Reihe (かきくけこ)",
+                "S-Reihe (さしすせそ)",
+                "Grundlagen der Strichreihenfolge"
+              ]
+            },
+            "fr": {
+              "name": "Hiragana : voyelles et lignes K/S",
+              "description": "Apprenez les voyelles de base et les caractères hiragana des lignes K et S",
+              "keyConcepts": [
+                "Cinq voyelles (あいうえお)",
+                "Rangée K (かきくけこ)",
+                "Rangée S (さしすせそ)",
+                "Ordre des traits de base"
+              ]
+            },
+            "ja": {
+              "name": "ひらがな：母音とか行・さ行",
+              "description": "あ・い・う・え・おの母音とか行・さ行のひらがなの読み書きを習得する",
+              "keyConcepts": [
+                "五つの母音（あいうえお）",
+                "か行（かきくけこ）",
+                "さ行（さしすせそ）",
+                "筆順の基本"
+              ]
+            },
+            "cs": {
+              "name": "Hiragana: samohlásky a řady K/S",
+              "description": "Naučte se prvních 15 znaků hiragany pokrývajících řadu samohlásek (a, i, u, e, o), řadu K a řadu S",
+              "keyConcepts": [
+                "Pět samohlásek (あいうえお)",
+                "Řada K (かきくけこ)",
+                "Řada S (さしすせそ)",
+                "Základy pořadí tahů"
+              ]
+            },
+            "hi": {
+              "name": "हिरागाना: स्वर और K/S पंक्तियाँ",
+              "description": "स्वर पंक्ति (a, i, u, e, o), K-पंक्ति और S-पंक्ति को कवर करने वाले पहले 15 हिरागाना अक्षर सीखें",
+              "keyConcepts": [
+                "पाँच स्वर (あいうえお)",
+                "K-पंक्ति (かきくけこ)",
+                "S-पंक्ति (さしすせそ)",
+                "स्ट्रोक क्रम की मूल बातें"
+              ]
+            },
+            "ar": {
+              "name": "الهيراغانا: حروف العلة وصفوف K/S",
+              "description": "تعلّم أحرف الهيراغانا الأساسية: أحرف العلة الخمسة (あいうえお) وصفوف الكاف والسين",
+              "keyConcepts": [
+                "خمسة حروف علة (あいうえお)",
+                "صف K (かきくけこ)",
+                "صف S (さしすせそ)",
+                "أساسيات ترتيب الخطوط"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Five vowels (あいうえお)",
+            "K-row (かきくけこ)",
+            "S-row (さしすせそ)",
+            "Stroke order basics"
+          ]
+        },
+        {
+          "id": "hiragana-t-n-h-m-rows",
+          "translations": {
+            "en": {
+              "name": "Hiragana: T/N/H/M Rows",
+              "description": "Continue learning hiragana with the T-row, N-row, H-row, and M-row characters",
+              "keyConcepts": [
+                "T-row (たちつてと)",
+                "N-row (なにぬねの)",
+                "H-row (はひふへほ)",
+                "M-row (まみむめも)"
+              ]
+            },
+            "ru": {
+              "name": "Хирагана: ряды Т/Н/Х/М",
+              "description": "Продолжите изучение хираганы с символами рядов T, N, H и M",
+              "keyConcepts": [
+                "Ряд Т (たちつてと)",
+                "Ряд Н (なにぬねの)",
+                "Ряд Х (はひふへほ)",
+                "Ряд М (まみむめも)"
+              ]
+            },
+            "zh": {
+              "name": "平假名：T/N/H/M行",
+              "description": "继续学习平假名的T行、N行、H行和M行字符",
+              "keyConcepts": [
+                "T行（たちつてと）",
+                "N行（なにぬねの）",
+                "H行（はひふへほ）",
+                "M行（まみむめも）"
+              ]
+            },
+            "es": {
+              "name": "Hiragana: filas T/N/H/M",
+              "description": "Continúe aprendiendo hiragana con los caracteres de las filas T, N, H y M",
+              "keyConcepts": [
+                "Fila T (たちつてと)",
+                "Fila N (なにぬねの)",
+                "Fila H (はひふへほ)",
+                "Fila M (まみむめも)"
+              ]
+            },
+            "de": {
+              "name": "Hiragana: T/N/H/M-Reihen",
+              "description": "Beherrschen Sie die Ta-, Na-, Ha- und Ma-Reihen des Hiragana und erweitern Sie Ihren Zeichensatz für das Lesen einfacher Wörter",
+              "keyConcepts": [
+                "T-Reihe (たちつてと)",
+                "N-Reihe (なにぬねの)",
+                "H-Reihe (はひふへほ)",
+                "M-Reihe (まみむめも)"
+              ]
+            },
+            "fr": {
+              "name": "Hiragana : lignes T/N/H/M",
+              "description": "Poursuivez l'apprentissage des hiragana avec les lignes T, N, H et M",
+              "keyConcepts": [
+                "Rangée T (たちつてと)",
+                "Rangée N (なにぬねの)",
+                "Rangée H (はひふへほ)",
+                "Rangée M (まみむめも)"
+              ]
+            },
+            "ja": {
+              "name": "ひらがな：た行・な行・は行・ま行",
+              "description": "た行・な行・は行・ま行のひらがなの読み書きを習得する",
+              "keyConcepts": [
+                "た行（たちつてと）",
+                "な行（なにぬねの）",
+                "は行（はひふへほ）",
+                "ま行（まみむめも）"
+              ]
+            },
+            "cs": {
+              "name": "Hiragana: řady T/N/H/M",
+              "description": "Pokračujte v učení hiragany se znaky řad T, N, H a M",
+              "keyConcepts": [
+                "Řada T (たちつてと)",
+                "Řada N (なにぬねの)",
+                "Řada H (はひふへほ)",
+                "Řada M (まみむめも)"
+              ]
+            },
+            "hi": {
+              "name": "हिरागाना: T/N/H/M पंक्तियाँ",
+              "description": "T-पंक्ति, N-पंक्ति, H-पंक्ति और M-पंक्ति के अक्षरों के साथ हिरागाना सीखना जारी रखें",
+              "keyConcepts": [
+                "T-पंक्ति (たちつてと)",
+                "N-पंक्ति (なにぬねの)",
+                "H-पंक्ति (はひふへほ)",
+                "M-पंक्ति (まみむめも)"
+              ]
+            },
+            "ar": {
+              "name": "الهيراغانا: صفوف T/N/H/M",
+              "description": "إتقان صفوف التاء والنون والهاء والميم في نظام الهيراغانا مع التدرب على الكتابة والقراءة",
+              "keyConcepts": [
+                "صف T (たちつてと)",
+                "صف N (なにぬねの)",
+                "صف H (はひふへほ)",
+                "صف M (まみむめも)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "T-row (たちつてと)",
+            "N-row (なにぬねの)",
+            "H-row (はひふへほ)",
+            "M-row (まみむめも)"
+          ]
+        },
+        {
+          "id": "hiragana-y-r-w-n-rows",
+          "translations": {
+            "en": {
+              "name": "Hiragana: Y/R/W/N Rows",
+              "description": "Complete the basic hiragana chart with the Y-row, R-row, W-row, and the standalone character ん (n)",
+              "keyConcepts": [
+                "Y-row (やゆよ)",
+                "R-row (らりるれろ)",
+                "W-row (わを)",
+                "Standalone ん (n)"
+              ]
+            },
+            "ru": {
+              "name": "Хирагана: ряды Я/Р/В/Н",
+              "description": "Завершите базовую таблицу хираганы рядами Y, R, W и отдельным символом ん (n)",
+              "keyConcepts": [
+                "Ряд Я (やゆよ)",
+                "Ряд Р (らりるれろ)",
+                "Ряд В (わを)",
+                "Отдельный знак ん (н)"
+              ]
+            },
+            "zh": {
+              "name": "平假名：Y/R/W/N行",
+              "description": "完成平假名基本表，学习Y行、R行、W行和独立字符ん（n）",
+              "keyConcepts": [
+                "Y行（やゆよ）",
+                "R行（らりるれろ）",
+                "W行（わを）",
+                "独立的ん（n）"
+              ]
+            },
+            "es": {
+              "name": "Hiragana: filas Y/R/W/N",
+              "description": "Complete la tabla básica de hiragana con las filas Y, R, W y el carácter independiente ん (n)",
+              "keyConcepts": [
+                "Fila Y (やゆよ)",
+                "Fila R (らりるれろ)",
+                "Fila W (わを)",
+                "ん independiente (n)"
+              ]
+            },
+            "de": {
+              "name": "Hiragana: Y/R/W/N-Reihen",
+              "description": "Vervollständigen Sie Ihr Hiragana-Repertoire mit den Ya-, Ra-, Wa-Reihen und dem silbischen N (ん)",
+              "keyConcepts": [
+                "Y-Reihe (やゆよ)",
+                "R-Reihe (らりるれろ)",
+                "W-Reihe (わを)",
+                "Einzelnes ん (n)"
+              ]
+            },
+            "fr": {
+              "name": "Hiragana : lignes Y/R/W/N",
+              "description": "Complétez votre connaissance des hiragana avec les lignes Y, R, W et le N final",
+              "keyConcepts": [
+                "Rangée Y (やゆよ)",
+                "Rangée R (らりるれろ)",
+                "Rangée W (わを)",
+                "ん autonome (n)"
+              ]
+            },
+            "ja": {
+              "name": "ひらがな：や行・ら行・わ行・ん",
+              "description": "や行・ら行・わ行・「ん」のひらがなの読み書きを習得する",
+              "keyConcepts": [
+                "や行（やゆよ）",
+                "ら行（らりるれろ）",
+                "わ行（わを）",
+                "撥音ん"
+              ]
+            },
+            "cs": {
+              "name": "Hiragana: řady Y/R/W/N",
+              "description": "Dokončete základní tabulku hiragany s řadami Y, R, W a samostatným znakem ん (n)",
+              "keyConcepts": [
+                "Řada Y (やゆよ)",
+                "Řada R (らりるれろ)",
+                "Řada W (わを)",
+                "Samostatné ん (n)"
+              ]
+            },
+            "hi": {
+              "name": "हिरागाना: Y/R/W/N पंक्तियाँ",
+              "description": "Y-पंक्ति, R-पंक्ति, W-पंक्ति और स्वतंत्र अक्षर ん (n) के साथ मूल हिरागाना चार्ट पूरा करें",
+              "keyConcepts": [
+                "Y-पंक्ति (やゆよ)",
+                "R-पंक्ति (らりるれろ)",
+                "W-पंक्ति (わを)",
+                "स्वतंत्र ん (n)"
+              ]
+            },
+            "ar": {
+              "name": "الهيراغانا: صفوف Y/R/W/N",
+              "description": "إكمال جدول الهيراغانا بتعلّم صفوف الياء والراء والواو وحرف ن المستقل",
+              "keyConcepts": [
+                "صف Y (やゆよ)",
+                "صف R (らりるれろ)",
+                "صف W (わを)",
+                "الحرف المستقل ん (n)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Y-row (やゆよ)",
+            "R-row (らりるれろ)",
+            "W-row (わを)",
+            "Standalone ん (n)"
+          ]
+        },
+        {
+          "id": "dakuten-handakuten-and-combinations",
+          "translations": {
+            "en": {
+              "name": "Dakuten, Handakuten & Combinations",
+              "description": "Learn voiced and semi-voiced variations using dakuten and handakuten marks, plus combination characters (yōon)",
+              "keyConcepts": [
+                "Dakuten (゛) voiced sounds",
+                "Handakuten (゜) semi-voiced sounds",
+                "Yōon combination characters",
+                "Long vowels and double consonants"
+              ]
+            },
+            "ru": {
+              "name": "Дакутэн, хандакутэн и комбинации",
+              "description": "Изучите звонкие и полузвонкие варианты с помощью знаков дакутэн и хандакутэн, а также комбинированные символы (ёон)",
+              "keyConcepts": [
+                "Дакутэн (゛) — звонкие звуки",
+                "Хандакутэн (゜) — полузвонкие звуки",
+                "Ёон — комбинированные знаки",
+                "Долгие гласные и удвоенные согласные"
+              ]
+            },
+            "zh": {
+              "name": "浊音、半浊音与拗音",
+              "description": "学习使用浊点和半浊点标记的浊音和半浊音变化，以及拗音组合",
+              "keyConcepts": [
+                "浊音符号（゛）浊音",
+                "半浊音符号（゜）半浊音",
+                "拗音组合字符",
+                "长元音和双辅音"
+              ]
+            },
+            "es": {
+              "name": "Dakuten, handakuten y combinaciones",
+              "description": "Aprenda las variaciones sonoras y semisonoras usando las marcas dakuten y handakuten, más los caracteres de combinación (yōon)",
+              "keyConcepts": [
+                "Dakuten (゛) sonidos sonoros",
+                "Handakuten (゜) sonidos semi-sonoros",
+                "Caracteres combinados yōon",
+                "Vocales largas y consonantes dobles"
+              ]
+            },
+            "de": {
+              "name": "Dakuten, Handakuten und Kombinationen",
+              "description": "Lernen Sie die stimmhaften und halbstimmhaften Zeichen sowie die Kombinations-Kana (yōon), die das japanische Lautsystem vervollständigen",
+              "keyConcepts": [
+                "Dakuten (゛) stimmhafte Laute",
+                "Handakuten (゜) halbstimmhafte Laute",
+                "Yōon-Kombinationszeichen",
+                "Langvokale und Doppelkonsonanten"
+              ]
+            },
+            "fr": {
+              "name": "Dakuten, handakuten et combinaisons",
+              "description": "Apprenez les signes diacritiques dakuten et handakuten ainsi que les combinaisons de caractères",
+              "keyConcepts": [
+                "Dakuten (゛) sons voisés",
+                "Handakuten (゜) sons semi-voisés",
+                "Caractères combinés yōon",
+                "Voyelles longues et consonnes doubles"
+              ]
+            },
+            "ja": {
+              "name": "濁点・半濁点と組み合わせ",
+              "description": "濁音（が・ざ・だ・ば行）、半濁音（ぱ行）、拗音（きゃ・しゃ等）を学ぶ",
+              "keyConcepts": [
+                "濁点（゛）濁音",
+                "半濁点（゜）半濁音",
+                "拗音の組み合わせ",
+                "長母音と促音"
+              ]
+            },
+            "cs": {
+              "name": "Dakuten, handakuten a kombinace",
+              "description": "Naučte se znělé a poloznělé varianty pomocí značek dakuten a handakuten a kombinační znaky (jóon)",
+              "keyConcepts": [
+                "Dakuten (゛) znělé hlásky",
+                "Handakuten (゜) poloznělé hlásky",
+                "Kombinované znaky jóon",
+                "Dlouhé samohlásky a zdvojené souhlásky"
+              ]
+            },
+            "hi": {
+              "name": "दाकुतेन, हंदाकुतेन और संयोजन",
+              "description": "दाकुतेन और हंदाकुतेन चिह्नों का उपयोग करके घोष और अर्ध-घोष भिन्नताएँ सीखें, साथ ही संयोजन अक्षर (योओन) भी",
+              "keyConcepts": [
+                "दाकुतेन (゛) घोष ध्वनि",
+                "हंदाकुतेन (゜) अर्ध-घोष ध्वनि",
+                "योओन संयोजी अक्षर",
+                "दीर्घ स्वर और द्वित्व व्यंजन"
+              ]
+            },
+            "ar": {
+              "name": "الداكوتن والهانداكوتن والمقاطع المركبة",
+              "description": "تعلّم علامات التصويت (゛و゜) التي تغيّر نطق الحروف، والمقاطع المركبة (يون) كـ きゃ وしゅ",
+              "keyConcepts": [
+                "داكوتن (゛) أصوات مجهورة",
+                "هانداكوتن (゜) أصوات شبه مجهورة",
+                "أحرف يوأون المركبة",
+                "حروف علة طويلة وحروف ساكنة مزدوجة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Dakuten (゛) voiced sounds",
+            "Handakuten (゜) semi-voiced sounds",
+            "Yōon combination characters",
+            "Long vowels and double consonants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "katakana-and-loan-words",
+      "translations": {
+        "en": {
+          "name": "Katakana & Loan Words",
+          "description": "Master the katakana writing system used for foreign words, onomatopoeia, and emphasis in Japanese"
+        },
+        "ru": {
+          "name": "Катакана и заимствованные слова",
+          "description": "Освойте систему письма катакана, используемую для иностранных слов, звукоподражаний и выделения в японском языке"
+        },
+        "zh": {
+          "name": "片假名与外来词",
+          "description": "掌握用于外来词、拟声词和日语中强调表达的片假名书写系统"
+        },
+        "es": {
+          "name": "Katakana y palabras prestadas",
+          "description": "Domine el sistema de escritura katakana, utilizado para palabras extranjeras, onomatopeyas y énfasis en japonés"
+        },
+        "de": {
+          "name": "Katakana und Lehnwörter",
+          "description": "Erlernen Sie das Katakana-Schriftsystem, das hauptsächlich für Fremdwörter, Ländernamen und lautmalerische Ausdrücke verwendet wird"
+        },
+        "fr": {
+          "name": "Katakana et mots d'emprunt",
+          "description": "Maîtrisez le syllabaire katakana utilisé principalement pour les mots d'origine étrangère"
+        },
+        "ja": {
+          "name": "カタカナと外来語",
+          "description": "外来語や擬音語に使われるカタカナの読み書きを学ぶ"
+        },
+        "cs": {
+          "name": "Katakana a přejatá slova",
+          "description": "Osvojte si písmo katakana používané pro cizí slova, zvukomalebná slova a zdůraznění v japonštině"
+        },
+        "hi": {
+          "name": "कटाकाना और उधार शब्द",
+          "description": "जापानी में विदेशी शब्दों, ध्वन्यनुकरण और बल-प्रदर्शन के लिए उपयोग की जाने वाली कटाकाना लेखन प्रणाली में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الكاتاكانا والكلمات المستعارة",
+          "description": "تعلّم نظام الكاتاكانا المستخدم لكتابة الكلمات المستعارة من اللغات الأجنبية والأسماء والمصطلحات التقنية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "katakana-characters-part-one",
+          "translations": {
+            "en": {
+              "name": "Katakana Characters: Part 1",
+              "description": "Learn the first half of the katakana chart including vowels, K, S, T, and N rows",
+              "keyConcepts": [
+                "Katakana vowels (アイウエオ)",
+                "K-row (カキクケコ)",
+                "S-row and T-row katakana",
+                "Distinguishing similar katakana shapes"
+              ]
+            },
+            "ru": {
+              "name": "Символы катаканы: часть 1",
+              "description": "Выучите первую половину таблицы катаканы, включая гласные и ряды K, S, T и N",
+              "keyConcepts": [
+                "Гласные катаканы (アイウエオ)",
+                "Ряд К (カキクケコ)",
+                "Ряды С и Т катаканы",
+                "Различение похожих знаков катаканы"
+              ]
+            },
+            "zh": {
+              "name": "片假名字符：第一部分",
+              "description": "学习片假名表的前半部分，包括元音行、K行、S行、T行和N行",
+              "keyConcepts": [
+                "片假名元音（アイウエオ）",
+                "K行（カキクケコ）",
+                "S行和T行片假名",
+                "区分形似片假名"
+              ]
+            },
+            "es": {
+              "name": "Caracteres katakana: parte 1",
+              "description": "Aprenda la primera mitad de la tabla katakana, incluyendo vocales y las filas K, S, T y N",
+              "keyConcepts": [
+                "Vocales katakana (アイウエオ)",
+                "Fila K (カキクケコ)",
+                "Filas S y T de katakana",
+                "Distinguir formas similares de katakana"
+              ]
+            },
+            "de": {
+              "name": "Katakana-Zeichen: Teil 1",
+              "description": "Erlernen Sie die erste Hälfte der Katakana-Zeichen, von den Vokalen über die K- und S-Reihe bis zur H- und M-Reihe",
+              "keyConcepts": [
+                "Katakana-Vokale (アイウエオ)",
+                "K-Reihe (カキクケコ)",
+                "S-Reihe und T-Reihe Katakana",
+                "Unterscheidung ähnlicher Katakana-Formen"
+              ]
+            },
+            "fr": {
+              "name": "Caractères katakana : partie 1",
+              "description": "Apprenez la première moitié des caractères katakana et leur prononciation",
+              "keyConcepts": [
+                "Voyelles katakana (アイウエオ)",
+                "Rangée K (カキクケコ)",
+                "Rangées S et T katakana",
+                "Distinguer les formes katakana similaires"
+              ]
+            },
+            "ja": {
+              "name": "カタカナ文字（前半）",
+              "description": "ア行からナ行までのカタカナの読み方と書き方を習得する",
+              "keyConcepts": [
+                "カタカナの母音（アイウエオ）",
+                "カ行（カキクケコ）",
+                "サ行・タ行のカタカナ",
+                "形が似たカタカナの区別"
+              ]
+            },
+            "cs": {
+              "name": "Znaky katakany: 1. část",
+              "description": "Naučte se první polovinu tabulky katakany včetně samohlásek a řad K, S, T a N",
+              "keyConcepts": [
+                "Samohlásky katakany (アイウエオ)",
+                "Řada K (カキクケコ)",
+                "Řady S a T katakany",
+                "Rozlišení podobných tvarů katakany"
+              ]
+            },
+            "hi": {
+              "name": "कटाकाना अक्षर: भाग 1",
+              "description": "स्वर, K, S, T और N पंक्तियों सहित कटाकाना चार्ट का पहला आधा भाग सीखें",
+              "keyConcepts": [
+                "काताकाना स्वर (アイウエオ)",
+                "K-पंक्ति (カキクケコ)",
+                "S-पंक्ति और T-पंक्ति काताकाना",
+                "समान काताकाना आकारों में भेद"
+              ]
+            },
+            "ar": {
+              "name": "أحرف الكاتاكانا: الجزء الأول",
+              "description": "تعلّم النصف الأول من أحرف الكاتاكانا مع التركيز على التمييز بينها وبين نظيراتها في الهيراغانا",
+              "keyConcepts": [
+                "حروف العلة كاتاكانا (アイウエオ)",
+                "صف K (カキクケコ)",
+                "صفا S وT كاتاكانا",
+                "التمييز بين أشكال كاتاكانا المتشابهة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Katakana vowels (アイウエオ)",
+            "K-row (カキクケコ)",
+            "S-row and T-row katakana",
+            "Distinguishing similar katakana shapes"
+          ]
+        },
+        {
+          "id": "katakana-characters-part-two",
+          "translations": {
+            "en": {
+              "name": "Katakana Characters: Part 2",
+              "description": "Complete the katakana chart with H, M, Y, R, W rows and special marks for voiced and long sounds",
+              "keyConcepts": [
+                "H-row and M-row katakana",
+                "Y-row, R-row, W-row katakana",
+                "Long vowel mark (ー)",
+                "Dakuten and handakuten in katakana"
+              ]
+            },
+            "ru": {
+              "name": "Символы катаканы: часть 2",
+              "description": "Завершите таблицу катаканы рядами H, M, Y, R, W и специальными знаками для звонких и долгих звуков",
+              "keyConcepts": [
+                "Ряды Х и М катаканы",
+                "Ряды Я, Р, В катаканы",
+                "Знак долгой гласной (ー)",
+                "Дакутэн и хандакутэн в катакане"
+              ]
+            },
+            "zh": {
+              "name": "片假名字符：第二部分",
+              "description": "完成片假名表的H、M、Y、R、W行，以及浊音和长音的特殊标记",
+              "keyConcepts": [
+                "H行和M行片假名",
+                "Y行、R行、W行片假名",
+                "长音符号（ー）",
+                "片假名的浊音和半浊音"
+              ]
+            },
+            "es": {
+              "name": "Caracteres katakana: parte 2",
+              "description": "Complete la tabla katakana con las filas H, M, Y, R, W y marcas especiales para sonidos sonoros y largos",
+              "keyConcepts": [
+                "Filas H y M de katakana",
+                "Filas Y, R, W de katakana",
+                "Marca de vocal larga (ー)",
+                "Dakuten y handakuten en katakana"
+              ]
+            },
+            "de": {
+              "name": "Katakana-Zeichen: Teil 2",
+              "description": "Vervollständigen Sie Ihr Katakana-Repertoire mit den verbleibenden Reihen und speziellen Zeichen für Fremdwortanpassungen",
+              "keyConcepts": [
+                "H- und M-Reihe Katakana",
+                "Y-, R-, W-Reihe Katakana",
+                "Langvokalzeichen (ー)",
+                "Dakuten und Handakuten im Katakana"
+              ]
+            },
+            "fr": {
+              "name": "Caractères katakana : partie 2",
+              "description": "Complétez votre apprentissage des caractères katakana",
+              "keyConcepts": [
+                "Rangées H et M katakana",
+                "Rangées Y, R, W katakana",
+                "Marque de voyelle longue (ー)",
+                "Dakuten et handakuten en katakana"
+              ]
+            },
+            "ja": {
+              "name": "カタカナ文字（後半）",
+              "description": "ハ行からン行までのカタカナの読み方と書き方を習得する",
+              "keyConcepts": [
+                "ハ行・マ行のカタカナ",
+                "ヤ行・ラ行・ワ行のカタカナ",
+                "長音記号（ー）",
+                "カタカナの濁点と半濁点"
+              ]
+            },
+            "cs": {
+              "name": "Znaky katakany: 2. část",
+              "description": "Dokončete tabulku katakany s řadami H, M, Y, R, W a speciálními značkami pro znělé a dlouhé zvuky",
+              "keyConcepts": [
+                "Řady H a M katakany",
+                "Řady Y, R, W katakany",
+                "Značka dlouhé samohlásky (ー)",
+                "Dakuten a handakuten v katakaně"
+              ]
+            },
+            "hi": {
+              "name": "कटाकाना अक्षर: भाग 2",
+              "description": "H, M, Y, R, W पंक्तियों और घोष तथा दीर्घ ध्वनियों के लिए विशेष चिह्नों के साथ कटाकाना चार्ट पूरा करें",
+              "keyConcepts": [
+                "H-पंक्ति और M-पंक्ति काताकाना",
+                "Y-पंक्ति, R-पंक्ति, W-पंक्ति काताकाना",
+                "दीर्घ स्वर चिह्न (ー)",
+                "काताकाना में दाकुतेन और हंदाकुतेन"
+              ]
+            },
+            "ar": {
+              "name": "أحرف الكاتاكانا: الجزء الثاني",
+              "description": "إكمال تعلّم جميع أحرف الكاتاكانا والتدرب على القراءة والكتابة السريعة",
+              "keyConcepts": [
+                "صفا H وM كاتاكانا",
+                "صفوف Y وR وW كاتاكانا",
+                "علامة حرف العلة الطويل (ー)",
+                "داكوتن وهانداكوتن في كاتاكانا"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "H-row and M-row katakana",
+            "Y-row, R-row, W-row katakana",
+            "Long vowel mark (ー)",
+            "Dakuten and handakuten in katakana"
+          ]
+        },
+        {
+          "id": "reading-katakana-loan-words",
+          "translations": {
+            "en": {
+              "name": "Reading Katakana Loan Words",
+              "description": "Practice reading common English and other foreign loan words written in katakana and understand their adapted pronunciation",
+              "keyConcepts": [
+                "Common English loan words (コーヒー, テレビ)",
+                "Food-related katakana words",
+                "Technology-related katakana words",
+                "Pronunciation adaptation rules"
+              ]
+            },
+            "ru": {
+              "name": "Чтение заимствованных слов катаканой",
+              "description": "Практикуйте чтение распространённых английских и других иностранных заимствований, записанных катаканой, и поймите их адаптированное произношение",
+              "keyConcepts": [
+                "Распространённые заимствования из английского (コーヒー, テレビ)",
+                "Катакана в кулинарной лексике",
+                "Катакана в технологической лексике",
+                "Правила адаптации произношения"
+              ]
+            },
+            "zh": {
+              "name": "阅读片假名外来词",
+              "description": "练习阅读用片假名书写的常见英语和其他外来词，理解其改编后的发音",
+              "keyConcepts": [
+                "常见英语外来词（コーヒー、テレビ）",
+                "食物相关片假名词汇",
+                "科技相关片假名词汇",
+                "发音适配规则"
+              ]
+            },
+            "es": {
+              "name": "Lectura de palabras prestadas en katakana",
+              "description": "Practique la lectura de palabras prestadas comunes del inglés y otros idiomas escritas en katakana y comprenda su pronunciación adaptada",
+              "keyConcepts": [
+                "Préstamos comunes del inglés (コーヒー, テレビ)",
+                "Palabras katakana de comida",
+                "Palabras katakana de tecnología",
+                "Reglas de adaptación de pronunciación"
+              ]
+            },
+            "de": {
+              "name": "Katakana-Lehnwörter lesen",
+              "description": "Üben Sie das Lesen gängiger Lehnwörter aus dem Englischen und anderen Sprachen, die im japanischen Alltag häufig vorkommen",
+              "keyConcepts": [
+                "Häufige englische Lehnwörter (コーヒー, テレビ)",
+                "Katakana-Wörter für Essen",
+                "Katakana-Wörter für Technologie",
+                "Regeln zur Aussprachenanpassung"
+              ]
+            },
+            "fr": {
+              "name": "Lire les mots d'emprunt en katakana",
+              "description": "Pratiquez la lecture de mots étrangers transcrits en katakana",
+              "keyConcepts": [
+                "Emprunts anglais courants (コーヒー, テレビ)",
+                "Mots katakana alimentaires",
+                "Mots katakana technologiques",
+                "Règles d'adaptation de la prononciation"
+              ]
+            },
+            "ja": {
+              "name": "カタカナの外来語を読む",
+              "description": "英語やその他の言語から取り入れられた外来語をカタカナで読み書きする",
+              "keyConcepts": [
+                "よく使う英語からの借用語（コーヒー、テレビ）",
+                "食べ物のカタカナ語",
+                "テクノロジーのカタカナ語",
+                "発音適応のルール"
+              ]
+            },
+            "cs": {
+              "name": "Čtení přejatých slov v katakaně",
+              "description": "Procvičte si čtení běžných anglických a jiných cizojazyčných přejatých slov zapsaných v katakaně a pochopte jejich upravenou výslovnost",
+              "keyConcepts": [
+                "Běžné anglické přejímky (コーヒー, テレビ)",
+                "Katakanová slova o jídle",
+                "Katakanová slova o technologii",
+                "Pravidla přizpůsobení výslovnosti"
+              ]
+            },
+            "hi": {
+              "name": "कटाकाना उधार शब्द पढ़ना",
+              "description": "कटाकाना में लिखे सामान्य अंग्रेज़ी और अन्य विदेशी उधार शब्दों को पढ़ने का अभ्यास करें और उनके अनुकूलित उच्चारण को समझें",
+              "keyConcepts": [
+                "सामान्य अंग्रेज़ी उधार शब्द (コーヒー, テレビ)",
+                "खाद्य-संबंधी काताकाना शब्द",
+                "प्रौद्योगिकी-संबंधी काताकाना शब्द",
+                "उच्चारण अनुकूलन नियम"
+              ]
+            },
+            "ar": {
+              "name": "قراءة الكلمات المستعارة بالكاتاكانا",
+              "description": "التدرب على قراءة وفهم الكلمات المستعارة المكتوبة بالكاتاكانا في الحياة اليومية",
+              "keyConcepts": [
+                "كلمات إنجليزية مستعارة شائعة (コーヒー، テレビ)",
+                "كلمات كاتاكانا متعلقة بالطعام",
+                "كلمات كاتاكانا متعلقة بالتكنولوجيا",
+                "قواعد تكييف النطق"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Common English loan words (コーヒー, テレビ)",
+            "Food-related katakana words",
+            "Technology-related katakana words",
+            "Pronunciation adaptation rules"
+          ]
+        },
+        {
+          "id": "writing-your-name-in-katakana",
+          "translations": {
+            "en": {
+              "name": "Writing Your Name in Katakana",
+              "description": "Learn the rules for converting foreign names into katakana and practice writing your own name and common proper nouns",
+              "keyConcepts": [
+                "Name conversion rules",
+                "Sound approximation strategies",
+                "Country names in katakana",
+                "Common foreign proper nouns"
+              ]
+            },
+            "ru": {
+              "name": "Написание имени катаканой",
+              "description": "Изучите правила перевода иностранных имён в катакану и практикуйте написание своего имени и распространённых имён собственных",
+              "keyConcepts": [
+                "Правила перевода имён",
+                "Стратегии звуковой аппроксимации",
+                "Названия стран на катакане",
+                "Распространённые иностранные имена собственные"
+              ]
+            },
+            "zh": {
+              "name": "用片假名书写你的名字",
+              "description": "学习将外国名字转换为片假名的规则，练习书写自己的名字和常见专有名词",
+              "keyConcepts": [
+                "姓名转写规则",
+                "音近策略",
+                "国名的片假名写法",
+                "常见外国专有名词"
+              ]
+            },
+            "es": {
+              "name": "Escribir su nombre en katakana",
+              "description": "Aprenda las reglas para convertir nombres extranjeros a katakana y practique escribir su propio nombre y nombres propios comunes",
+              "keyConcepts": [
+                "Reglas de conversión de nombres",
+                "Estrategias de aproximación fonética",
+                "Nombres de países en katakana",
+                "Sustantivos propios extranjeros comunes"
+              ]
+            },
+            "de": {
+              "name": "Den eigenen Namen in Katakana schreiben",
+              "description": "Lernen Sie die Regeln zur Übertragung ausländischer Namen ins Katakana und schreiben Sie Ihren eigenen Namen korrekt auf Japanisch",
+              "keyConcepts": [
+                "Regeln zur Namensumwandlung",
+                "Strategien der Lautanpassung",
+                "Ländernamen in Katakana",
+                "Häufige ausländische Eigennamen"
+              ]
+            },
+            "fr": {
+              "name": "Écrire son nom en katakana",
+              "description": "Apprenez à transcrire votre nom et d'autres mots étrangers en katakana",
+              "keyConcepts": [
+                "Règles de conversion des noms",
+                "Stratégies d'approximation phonétique",
+                "Noms de pays en katakana",
+                "Noms propres étrangers courants"
+              ]
+            },
+            "ja": {
+              "name": "カタカナで名前を書く",
+              "description": "外国人の名前をカタカナで表記する方法を練習する",
+              "keyConcepts": [
+                "名前の変換ルール",
+                "音の近似方法",
+                "国名のカタカナ表記",
+                "よく使う外国の固有名詞"
+              ]
+            },
+            "cs": {
+              "name": "Psaní jména v katakaně",
+              "description": "Naučte se pravidla pro převod cizích jmen do katakany a procvičte si psaní vlastního jména a běžných vlastních jmen",
+              "keyConcepts": [
+                "Pravidla převodu jmen",
+                "Strategie zvukové aproximace",
+                "Názvy zemí v katakaně",
+                "Běžná cizí vlastní jména"
+              ]
+            },
+            "hi": {
+              "name": "कटाकाना में अपना नाम लिखना",
+              "description": "विदेशी नामों को कटाकाना में बदलने के नियम सीखें और अपना नाम तथा सामान्य व्यक्तिवाचक संज्ञाएँ लिखने का अभ्यास करें",
+              "keyConcepts": [
+                "नाम रूपांतरण नियम",
+                "ध्वनि सन्निकटन रणनीतियाँ",
+                "काताकाना में देशों के नाम",
+                "सामान्य विदेशी व्यक्तिवाचक संज्ञाएँ"
+              ]
+            },
+            "ar": {
+              "name": "كتابة اسمك بالكاتاكانا",
+              "description": "تعلّم كيفية تحويل الأسماء الأجنبية إلى الكاتاكانا وفق قواعد النقل الصوتي الياباني",
+              "keyConcepts": [
+                "قواعد تحويل الأسماء",
+                "استراتيجيات تقريب الأصوات",
+                "أسماء الدول بالكاتاكانا",
+                "أسماء العلم الأجنبية الشائعة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Name conversion rules",
+            "Sound approximation strategies",
+            "Country names in katakana",
+            "Common foreign proper nouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-grammar-and-particles",
+      "translations": {
+        "en": {
+          "name": "Basic Grammar & Particles",
+          "description": "Learn the foundational Japanese sentence structure and the particle system that defines grammatical relationships between words"
+        },
+        "ru": {
+          "name": "Базовая грамматика и частицы",
+          "description": "Изучите базовую структуру японского предложения и систему частиц, определяющих грамматические отношения между словами"
+        },
+        "zh": {
+          "name": "基础语法与助词",
+          "description": "学习日语基本句子结构以及定义词语间语法关系的助词系统"
+        },
+        "es": {
+          "name": "Gramática básica y partículas",
+          "description": "Aprenda la estructura fundamental de la oración japonesa y el sistema de partículas que define las relaciones gramaticales entre palabras"
+        },
+        "de": {
+          "name": "Grundgrammatik und Partikeln",
+          "description": "Verstehen Sie die japanische SOV-Satzstruktur und erlernen Sie die wichtigsten Partikeln, die die grammatischen Beziehungen im Satz kennzeichnen"
+        },
+        "fr": {
+          "name": "Grammaire de base et particules",
+          "description": "Découvrez la structure des phrases japonaises et les particules grammaticales essentielles"
+        },
+        "ja": {
+          "name": "基本文法と助詞",
+          "description": "日本語のSOV語順、主要な助詞、「です」による丁寧表現を学ぶ"
+        },
+        "cs": {
+          "name": "Základní gramatika a partikule",
+          "description": "Naučte se základní strukturu japonské věty a systém partikulí, který definuje gramatické vztahy mezi slovy"
+        },
+        "hi": {
+          "name": "मूल व्याकरण और कारक चिह्न",
+          "description": "जापानी वाक्य संरचना की नींव और शब्दों के बीच व्याकरणिक संबंधों को परिभाषित करने वाली कारक चिह्न प्रणाली सीखें"
+        },
+        "ar": {
+          "name": "القواعد الأساسية وحروف العطف",
+          "description": "تعلّم بنية الجملة اليابانية الأساسية وحروف العطف (الجسيمات) التي تحدد العلاقات النحوية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "basic-sentence-structure",
+          "translations": {
+            "en": {
+              "name": "Basic Sentence Structure (SOV)",
+              "description": "Understand the Japanese Subject-Object-Verb word order and how it differs fundamentally from English sentence structure",
+              "keyConcepts": [
+                "SOV word order",
+                "Verb-final rule",
+                "Topic-comment structure",
+                "Omitting understood subjects"
+              ]
+            },
+            "ru": {
+              "name": "Базовая структура предложения (SOV)",
+              "description": "Разберитесь в японском порядке слов «подлежащее — дополнение — сказуемое» и его принципиальном отличии от английского",
+              "keyConcepts": [
+                "Порядок слов SOV",
+                "Правило конечного глагола",
+                "Структура тема-комментарий",
+                "Опущение подразумеваемого подлежащего"
+              ]
+            },
+            "zh": {
+              "name": "基本句子结构（SOV）",
+              "description": "理解日语的主语-宾语-动词语序以及它与英语句子结构的根本区别",
+              "keyConcepts": [
+                "SOV语序",
+                "动词居末规则",
+                "主题-评论结构",
+                "省略已知主语"
+              ]
+            },
+            "es": {
+              "name": "Estructura básica de la oración (SOV)",
+              "description": "Comprenda el orden de palabras japonés sujeto-objeto-verbo y cómo difiere fundamentalmente de la estructura oracional del español",
+              "keyConcepts": [
+                "Orden SOV",
+                "Regla del verbo final",
+                "Estructura tema-comentario",
+                "Omisión del sujeto sobreentendido"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Satzstruktur (SOV)",
+              "description": "Verstehen Sie die SOV-Wortstellung des Japanischen und wie sie sich grundlegend von der deutschen Satzstruktur unterscheidet",
+              "keyConcepts": [
+                "SOV-Wortstellung",
+                "Verb-Endstellung",
+                "Thema-Kommentar-Struktur",
+                "Auslassen des verstandenen Subjekts"
+              ]
+            },
+            "fr": {
+              "name": "Structure de phrase de base (SOV)",
+              "description": "Comprenez l'ordre sujet-objet-verbe et construisez vos premières phrases en japonais",
+              "keyConcepts": [
+                "Ordre des mots SOV",
+                "Règle du verbe final",
+                "Structure thème-commentaire",
+                "Omission du sujet implicite"
+              ]
+            },
+            "ja": {
+              "name": "基本文の構造（SOV）",
+              "description": "日本語の主語-目的語-動詞の語順と基本的な文の作り方を学ぶ",
+              "keyConcepts": [
+                "SOV語順",
+                "述語文末の原則",
+                "主題-解説構造",
+                "自明な主語の省略"
+              ]
+            },
+            "cs": {
+              "name": "Základní struktura věty (SOV)",
+              "description": "Pochopte japonský slovosled podmět-předmět-přísudek a jak se zásadně liší od české větné struktury",
+              "keyConcepts": [
+                "Pořadí slov SOV",
+                "Pravidlo slovesa na konci",
+                "Struktura téma-komentář",
+                "Vynechání zřejmého podmětu"
+              ]
+            },
+            "hi": {
+              "name": "मूल वाक्य संरचना (SOV)",
+              "description": "जापानी कर्ता-कर्म-क्रिया शब्द क्रम को समझें और यह अंग्रेज़ी वाक्य संरचना से मूलभूत रूप से कैसे भिन्न है",
+              "keyConcepts": [
+                "SOV शब्द क्रम",
+                "क्रिया-अंतिम नियम",
+                "विषय-टिप्पणी संरचना",
+                "ज्ञात कर्ता का लोप"
+              ]
+            },
+            "ar": {
+              "name": "بنية الجملة الأساسية (فاعل-مفعول-فعل)",
+              "description": "فهم ترتيب الكلمات في الجملة اليابانية: الفاعل ثم المفعول ثم الفعل، وكيف يختلف عن العربية والإنجليزية",
+              "keyConcepts": [
+                "ترتيب الكلمات SOV",
+                "قاعدة الفعل في النهاية",
+                "بنية الموضوع والتعليق",
+                "حذف الفاعل المفهوم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "SOV word order",
+            "Verb-final rule",
+            "Topic-comment structure",
+            "Omitting understood subjects"
+          ]
+        },
+        {
+          "id": "particles-wa-and-ga",
+          "translations": {
+            "en": {
+              "name": "Particles は (wa) & が (ga)",
+              "description": "Master the topic marker は and the subject marker が, understanding when to use each in different contexts",
+              "keyConcepts": [
+                "は as topic marker",
+                "が as subject marker",
+                "Wa vs. ga distinction",
+                "Contrast and emphasis uses"
+              ]
+            },
+            "ru": {
+              "name": "Частицы は (wa) и が (ga)",
+              "description": "Освойте маркер темы は и маркер подлежащего が, понимая, когда использовать каждый в различных контекстах",
+              "keyConcepts": [
+                "は как маркер темы",
+                "が как маркер подлежащего",
+                "Различие は и が",
+                "Контраст и выделение"
+              ]
+            },
+            "zh": {
+              "name": "助词は（wa）与が（ga）",
+              "description": "掌握主题标记は和主语标记が，理解在不同语境中何时使用",
+              "keyConcepts": [
+                "は作为主题标记",
+                "が作为主语标记",
+                "は和が的区别",
+                "对比和强调用法"
+              ]
+            },
+            "es": {
+              "name": "Partículas は (wa) y が (ga)",
+              "description": "Domine el marcador de tema は y el marcador de sujeto が, comprendiendo cuándo usar cada uno en diferentes contextos",
+              "keyConcepts": [
+                "は como marcador de tema",
+                "が como marcador de sujeto",
+                "Distinción entre wa y ga",
+                "Usos de contraste y énfasis"
+              ]
+            },
+            "de": {
+              "name": "Partikeln は (wa) und が (ga)",
+              "description": "Verstehen Sie die beiden wichtigsten japanischen Partikeln: は als Themapartikel und が als Subjektpartikel und deren unterschiedliche Funktionen",
+              "keyConcepts": [
+                "は als Themamarker",
+                "が als Subjektmarker",
+                "Unterschied wa vs. ga",
+                "Kontrast- und Betonungsverwendung"
+              ]
+            },
+            "fr": {
+              "name": "Particules は (wa) et が (ga)",
+              "description": "Maîtrisez l'utilisation des particules は et が pour marquer le thème et le sujet",
+              "keyConcepts": [
+                "は comme marqueur de thème",
+                "が comme marqueur de sujet",
+                "Distinction wa vs. ga",
+                "Usages de contraste et d'emphase"
+              ]
+            },
+            "ja": {
+              "name": "助詞「は」と「が」",
+              "description": "主題を示す「は」と主語を示す「が」の違いと使い分けを学ぶ",
+              "keyConcepts": [
+                "主題の「は」",
+                "主語の「が」",
+                "「は」と「が」の違い",
+                "対比と強調の用法"
+              ]
+            },
+            "cs": {
+              "name": "Partikule は (wa) a が (ga)",
+              "description": "Osvojte si značku tématu は a značku podmětu が a pochopte, kdy použít kterou v různých kontextech",
+              "keyConcepts": [
+                "は jako značka tématu",
+                "が jako značka podmětu",
+                "Rozdíl wa vs. ga",
+                "Použití pro kontrast a důraz"
+              ]
+            },
+            "hi": {
+              "name": "कारक चिह्न は (wa) और が (ga)",
+              "description": "विषय चिह्न は और कर्ता चिह्न が में निपुणता प्राप्त करें, विभिन्न संदर्भों में प्रत्येक का उपयोग कब करना है यह समझें",
+              "keyConcepts": [
+                "は विषय चिह्न के रूप में",
+                "が कर्ता चिह्न के रूप में",
+                "Wa बनाम ga का भेद",
+                "विरोध और बलाघात प्रयोग"
+              ]
+            },
+            "ar": {
+              "name": "الجسيمان は (وا) و が (غا)",
+              "description": "فهم الفرق الدقيق بين جسيم الموضوع は وجسيم الفاعل が واستخدام كل منهما في السياق المناسب",
+              "keyConcepts": [
+                "は كعلامة للموضوع",
+                "が كعلامة للفاعل",
+                "التمييز بين wa وga",
+                "استخدامات التباين والتأكيد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "は as topic marker",
+            "が as subject marker",
+            "Wa vs. ga distinction",
+            "Contrast and emphasis uses"
+          ]
+        },
+        {
+          "id": "particles-wo-ni-de-e",
+          "translations": {
+            "en": {
+              "name": "Particles を (wo), に (ni), で (de) & へ (e)",
+              "description": "Learn the essential object and location particles that mark direct objects, destinations, locations of action, and direction",
+              "keyConcepts": [
+                "を for direct objects",
+                "に for destination and time",
+                "で for location of action",
+                "へ for direction"
+              ]
+            },
+            "ru": {
+              "name": "Частицы を (wo), に (ni), で (de) и へ (e)",
+              "description": "Изучите основные частицы объекта и местоположения, обозначающие прямое дополнение, направление, место действия и направление движения",
+              "keyConcepts": [
+                "を для прямых дополнений",
+                "に для места назначения и времени",
+                "で для места действия",
+                "へ для направления"
+              ]
+            },
+            "zh": {
+              "name": "助词を（wo）、に（ni）、で（de）和へ（e）",
+              "description": "学习标记直接宾语、目的地、动作地点和方向的基本宾语和地点助词",
+              "keyConcepts": [
+                "を表示直接宾语",
+                "に表示目的地和时间",
+                "で表示动作地点",
+                "へ表示方向"
+              ]
+            },
+            "es": {
+              "name": "Partículas を (wo), に (ni), で (de) y へ (e)",
+              "description": "Aprenda las partículas esenciales de objeto y ubicación que marcan objetos directos, destinos, lugares de acción y dirección",
+              "keyConcepts": [
+                "を para objetos directos",
+                "に para destino y tiempo",
+                "で para lugar de acción",
+                "へ para dirección"
+              ]
+            },
+            "de": {
+              "name": "Partikeln を (wo), に (ni), で (de) und へ (e)",
+              "description": "Beherrschen Sie die Partikeln für direktes Objekt, Richtung, Ort der Handlung und Ziel, die für die Bildung vollständiger Sätze unerlässlich sind",
+              "keyConcepts": [
+                "を für direkte Objekte",
+                "に für Ziel und Zeit",
+                "で für Handlungsort",
+                "へ für Richtung"
+              ]
+            },
+            "fr": {
+              "name": "Particules を (wo), に (ni), で (de) et へ (e)",
+              "description": "Apprenez les particules marquant l'objet direct, la destination, le lieu d'action et la direction",
+              "keyConcepts": [
+                "を pour les objets directs",
+                "に pour la destination et le temps",
+                "で pour le lieu d'action",
+                "へ pour la direction"
+              ]
+            },
+            "ja": {
+              "name": "助詞「を」「に」「で」「へ」",
+              "description": "目的格・場所・手段・方向を示す助詞の使い方を学ぶ",
+              "keyConcepts": [
+                "目的語の「を」",
+                "到達点・時間の「に」",
+                "動作場所の「で」",
+                "方向の「へ」"
+              ]
+            },
+            "cs": {
+              "name": "Partikule を (wo), に (ni), で (de) a へ (e)",
+              "description": "Naučte se základní partikule předmětu a místa, které označují přímý předmět, cíl, místo děje a směr",
+              "keyConcepts": [
+                "を pro přímé předměty",
+                "に pro cíl a čas",
+                "で pro místo děje",
+                "へ pro směr"
+              ]
+            },
+            "hi": {
+              "name": "कारक चिह्न を (wo), に (ni), で (de) और へ (e)",
+              "description": "आवश्यक कर्म और स्थान कारक चिह्न सीखें जो प्रत्यक्ष कर्म, गंतव्य, क्रिया के स्थान और दिशा को चिह्नित करते हैं",
+              "keyConcepts": [
+                "を प्रत्यक्ष कर्म के लिए",
+                "に गंतव्य और समय के लिए",
+                "で क्रिया-स्थल के लिए",
+                "へ दिशा के लिए"
+              ]
+            },
+            "ar": {
+              "name": "الجسيمات を (وو) و に (ني) و で (دي) و へ (إي)",
+              "description": "تعلّم جسيمات المفعول به والمكان والأداة والاتجاه وكيفية استخدامها بشكل صحيح في الجمل",
+              "keyConcepts": [
+                "を للمفعول به المباشر",
+                "に للوجهة والوقت",
+                "で لمكان الحدث",
+                "へ للاتجاه"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "を for direct objects",
+            "に for destination and time",
+            "で for location of action",
+            "へ for direction"
+          ]
+        },
+        {
+          "id": "particles-no-mo-ka",
+          "translations": {
+            "en": {
+              "name": "Particles の (no), も (mo) & か (ka)",
+              "description": "Learn the possessive particle の, the inclusive particle も (also/too), and the question particle か",
+              "keyConcepts": [
+                "の for possession and connection",
+                "も meaning also/too",
+                "か for forming questions",
+                "Combining particles"
+              ]
+            },
+            "ru": {
+              "name": "Частицы の (no), も (mo) и か (ka)",
+              "description": "Изучите притяжательную частицу の, включающую частицу も (тоже/также) и вопросительную частицу か",
+              "keyConcepts": [
+                "の для притяжания и связи",
+                "も в значении «тоже»",
+                "か для вопросов",
+                "Комбинирование частиц"
+              ]
+            },
+            "zh": {
+              "name": "助词の（no）、も（mo）和か（ka）",
+              "description": "学习领属助词の、包含助词も（也/还）和疑问助词か",
+              "keyConcepts": [
+                "の表示所属和连接",
+                "も表示「也」",
+                "か用于构成疑问句",
+                "助词的组合"
+              ]
+            },
+            "es": {
+              "name": "Partículas の (no), も (mo) y か (ka)",
+              "description": "Aprenda la partícula posesiva の, la partícula inclusiva も (también) y la partícula interrogativa か",
+              "keyConcepts": [
+                "の para posesión y conexión",
+                "も con significado de también",
+                "か para formar preguntas",
+                "Combinación de partículas"
+              ]
+            },
+            "de": {
+              "name": "Partikeln の (no), も (mo) und か (ka)",
+              "description": "Erlernen Sie die Besitzpartikel の, die Partikel も (auch) und die Fragepartikel か und erweitern Sie damit Ihre Ausdrucksmöglichkeiten",
+              "keyConcepts": [
+                "の für Besitz und Verbindung",
+                "も für auch/ebenfalls",
+                "か zur Fragebildung",
+                "Kombination von Partikeln"
+              ]
+            },
+            "fr": {
+              "name": "Particules の (no), も (mo) et か (ka)",
+              "description": "Utilisez les particules de possession, d'inclusion et d'interrogation dans vos phrases",
+              "keyConcepts": [
+                "の pour la possession et la connexion",
+                "も signifiant aussi",
+                "か pour former des questions",
+                "Combinaison de particules"
+              ]
+            },
+            "ja": {
+              "name": "助詞「の」「も」「か」",
+              "description": "所有・同類・疑問を示す助詞の使い方を学ぶ",
+              "keyConcepts": [
+                "所有・接続の「の」",
+                "「も」（〜も）の用法",
+                "疑問の「か」",
+                "助詞の組み合わせ"
+              ]
+            },
+            "cs": {
+              "name": "Partikule の (no), も (mo) a か (ka)",
+              "description": "Naučte se přivlastňovací partikuli の, inkluzivní partikuli も (také) a tázací partikuli か",
+              "keyConcepts": [
+                "の pro přivlastnění a spojení",
+                "も ve významu také",
+                "か pro tvoření otázek",
+                "Kombinace částic"
+              ]
+            },
+            "hi": {
+              "name": "कारक चिह्न の (no), も (mo) और か (ka)",
+              "description": "संबंध कारक の, समावेशी कारक も (भी) और प्रश्नवाचक कारक か सीखें",
+              "keyConcepts": [
+                "の अधिकार और संबंध के लिए",
+                "も अर्थात् भी",
+                "か प्रश्न बनाने के लिए",
+                "कणों का संयोजन"
+              ]
+            },
+            "ar": {
+              "name": "الجسيمات の (نو) و も (مو) و か (كا)",
+              "description": "تعلّم جسيم الملكية の وجسيم الإضافة も وجسيم الاستفهام か واستخداماتها المتنوعة",
+              "keyConcepts": [
+                "の للملكية والربط",
+                "も بمعنى أيضًا",
+                "か لتكوين الأسئلة",
+                "دمج الجسيمات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "の for possession and connection",
+            "も meaning also/too",
+            "か for forming questions",
+            "Combining particles"
+          ]
+        },
+        {
+          "id": "desu-and-polite-speech",
+          "translations": {
+            "en": {
+              "name": "です (desu) & Polite Speech",
+              "description": "Master the copula です and the polite ます form as the foundation of the Japanese politeness system",
+              "keyConcepts": [
+                "です copula usage",
+                "ます polite verb form",
+                "Casual vs. polite register",
+                "ではありません negative copula"
+              ]
+            },
+            "ru": {
+              "name": "です (desu) и вежливая речь",
+              "description": "Освойте связку です и вежливую форму ます как основу системы вежливости японского языка",
+              "keyConcepts": [
+                "Связка です",
+                "Вежливая форма глагола ます",
+                "Неформальный и вежливый регистры",
+                "Отрицательная связка ではありません"
+              ]
+            },
+            "zh": {
+              "name": "です（desu）与礼貌用语",
+              "description": "掌握系词です和礼貌形式ます，作为日语敬语系统的基础",
+              "keyConcepts": [
+                "です系词用法",
+                "ます礼貌动词形式",
+                "随意与礼貌语域",
+                "ではありません否定系词"
+              ]
+            },
+            "es": {
+              "name": "です (desu) y habla formal",
+              "description": "Domine la cópula です y la forma cortés ます como fundamento del sistema de cortesía del japonés",
+              "keyConcepts": [
+                "Uso de la cópula です",
+                "Forma verbal cortés ます",
+                "Registro casual vs. cortés",
+                "Cópula negativa ではありません"
+              ]
+            },
+            "de": {
+              "name": "です (desu) und höfliche Sprache",
+              "description": "Beherrschen Sie die Kopula です und die Grundlagen der höflichen Sprachebene, die im japanischen Alltag als Standard gilt",
+              "keyConcepts": [
+                "です als Kopula",
+                "ます Höflichkeitsform des Verbs",
+                "Umgangs- vs. Höflichkeitsregister",
+                "Negative Kopula ではありません"
+              ]
+            },
+            "fr": {
+              "name": "です (desu) et langage poli",
+              "description": "Découvrez les niveaux de politesse en japonais et l'utilisation de です et ます",
+              "keyConcepts": [
+                "Usage de la copule です",
+                "Forme polie du verbe ます",
+                "Registre familier vs. poli",
+                "Copule négative ではありません"
+              ]
+            },
+            "ja": {
+              "name": "「です」と丁寧語",
+              "description": "丁寧な文末表現「です」「ます」の使い方と丁寧語の基礎を学ぶ",
+              "keyConcepts": [
+                "です の用法",
+                "丁寧語の「ます」形",
+                "くだけた表現と丁寧な表現",
+                "否定の「ではありません」"
+              ]
+            },
+            "cs": {
+              "name": "です (desu) a zdvořilý jazyk",
+              "description": "Osvojte si sponu です a zdvořilý tvar ます jako základ japonského systému zdvořilosti",
+              "keyConcepts": [
+                "Spona です",
+                "Zdvořilá forma slovesa ます",
+                "Neformální vs. zdvořilý rejstřík",
+                "Záporná spona ではありません"
+              ]
+            },
+            "hi": {
+              "name": "です (desu) और विनम्र भाषा",
+              "description": "जापानी विनम्रता प्रणाली की नींव के रूप में संयोजक です और विनम्र ます रूप में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "です कड़ी-क्रिया प्रयोग",
+                "ます विनम्र क्रिया रूप",
+                "सामान्य बनाम विनम्र शैली",
+                "ではありません नकारात्मक कड़ी-क्रिया"
+              ]
+            },
+            "ar": {
+              "name": "です (ديسو) والكلام المؤدب",
+              "description": "فهم مستويات الأدب في اللغة اليابانية واستخدام です وます للتحدث بأسلوب مؤدب ورسمي",
+              "keyConcepts": [
+                "استخدام الرابطة です",
+                "صيغة الفعل المهذبة ます",
+                "السجل العادي مقابل المهذب",
+                "الرابطة المنفية ではありません"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "です copula usage",
+            "ます polite verb form",
+            "Casual vs. polite register",
+            "ではありません negative copula"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-introduction-and-daily-phrases",
+      "translations": {
+        "en": {
+          "name": "Self-Introduction & Daily Phrases",
+          "description": "Learn to introduce yourself, exchange personal information, and use essential phrases for everyday Japanese communication"
+        },
+        "ru": {
+          "name": "Самопредставление и повседневные фразы",
+          "description": "Научитесь представляться, обмениваться личной информацией и использовать необходимые фразы для повседневного общения на японском"
+        },
+        "zh": {
+          "name": "自我介绍与日常短语",
+          "description": "学习自我介绍、交换个人信息以及日常日语交流中的基本短语"
+        },
+        "es": {
+          "name": "Autopresentación y frases cotidianas",
+          "description": "Aprenda a presentarse, intercambiar información personal y utilizar frases esenciales para la comunicación diaria en japonés"
+        },
+        "de": {
+          "name": "Selbstvorstellung und Alltagsphrasen",
+          "description": "Lernen Sie die wichtigsten Redewendungen für Selbstvorstellungen, Begrüßungen und alltägliche Situationen auf Japanisch"
+        },
+        "fr": {
+          "name": "Présentation de soi et phrases du quotidien",
+          "description": "Apprenez à vous présenter et à utiliser les expressions essentielles de la vie quotidienne en japonais"
+        },
+        "ja": {
+          "name": "自己紹介と日常表現",
+          "description": "自己紹介、挨拶、日常的なコミュニケーションに必要な表現を学ぶ"
+        },
+        "cs": {
+          "name": "Představení se a každodenní fráze",
+          "description": "Naučte se představit se, vyměnit osobní informace a používat základní fráze pro každodenní komunikaci v japonštině"
+        },
+        "hi": {
+          "name": "आत्म-परिचय और दैनिक वाक्यांश",
+          "description": "अपना परिचय देना, व्यक्तिगत जानकारी का आदान-प्रदान करना और दैनिक जापानी संवाद के लिए आवश्यक वाक्यांशों का उपयोग करना सीखें"
+        },
+        "ar": {
+          "name": "التعريف بالنفس والعبارات اليومية",
+          "description": "تعلّم كيفية تقديم نفسك باليابانية والتحيات والعبارات الأساسية المستخدمة في الحياة اليومية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "jikoshoukai-self-introduction",
+          "translations": {
+            "en": {
+              "name": "自己紹介 (Jikoshōkai): Self-Introduction",
+              "description": "Learn the standard Japanese self-introduction format including name, nationality, occupation, and hobbies",
+              "keyConcepts": [
+                "はじめまして greeting",
+                "Stating name (…と申します)",
+                "Nationality and occupation phrases",
+                "よろしくお願いします closing"
+              ]
+            },
+            "ru": {
+              "name": "自己紹介 (дзикосё:кай): самопредставление",
+              "description": "Изучите стандартный формат японского самопредставления, включая имя, национальность, профессию и увлечения",
+              "keyConcepts": [
+                "Приветствие はじめまして",
+                "Представление имени (…と申します)",
+                "Фразы о национальности и профессии",
+                "Завершение よろしくお願いします"
+              ]
+            },
+            "zh": {
+              "name": "自己紹介（自我介绍）",
+              "description": "学习标准日语自我介绍格式，包括姓名、国籍、职业和爱好",
+              "keyConcepts": [
+                "はじめまして问候语",
+                "自报姓名（…と申します）",
+                "国籍和职业表达",
+                "よろしくお願いします收尾语"
+              ]
+            },
+            "es": {
+              "name": "自己紹介 (Jikoshōkai): autopresentación",
+              "description": "Aprenda el formato estándar de autopresentación japonesa, incluyendo nombre, nacionalidad, ocupación y pasatiempos",
+              "keyConcepts": [
+                "Saludo はじめまして",
+                "Presentar el nombre (…と申します)",
+                "Frases de nacionalidad y ocupación",
+                "Cierre よろしくお願いします"
+              ]
+            },
+            "de": {
+              "name": "自己紹介 (Jikoshōkai): Selbstvorstellung",
+              "description": "Beherrschen Sie die formale Selbstvorstellung auf Japanisch und lernen Sie, Ihren Namen, Ihre Herkunft und Ihren Beruf angemessen vorzustellen",
+              "keyConcepts": [
+                "Begrüßung はじめまして",
+                "Namensnennung (…と申します)",
+                "Nationalitäts- und Berufsangaben",
+                "Abschluss よろしくお願いします"
+              ]
+            },
+            "fr": {
+              "name": "自己紹介 (Jikoshōkai) : se présenter",
+              "description": "Préparez et pratiquez une présentation de soi complète en japonais",
+              "keyConcepts": [
+                "Salutation はじめまして",
+                "Donner son nom (…と申します)",
+                "Phrases de nationalité et profession",
+                "Formule finale よろしくお願いします"
+              ]
+            },
+            "ja": {
+              "name": "自己紹介（じこしょうかい）",
+              "description": "名前・出身地・職業を含む日本語での自己紹介の仕方を練習する",
+              "keyConcepts": [
+                "はじめましての挨拶",
+                "名前の言い方（…と申します）",
+                "国籍・職業のフレーズ",
+                "よろしくお願いしますの締め"
+              ]
+            },
+            "cs": {
+              "name": "自己紹介 (Džikošókai): představení se",
+              "description": "Naučte se standardní formát japonského představení včetně jména, národnosti, povolání a koníčků",
+              "keyConcepts": [
+                "Pozdrav はじめまして",
+                "Sdělení jména (…と申します)",
+                "Fráze o národnosti a povolání",
+                "Závěr よろしくお願いします"
+              ]
+            },
+            "hi": {
+              "name": "自己紹介 (जिकोशोउकाइ): आत्म-परिचय",
+              "description": "नाम, राष्ट्रीयता, व्यवसाय और शौक सहित मानक जापानी आत्म-परिचय प्रारूप सीखें",
+              "keyConcepts": [
+                "はじめまして अभिवादन",
+                "नाम बताना (…と申します)",
+                "राष्ट्रीयता और पेशे के वाक्यांश",
+                "よろしくお願いします समापन"
+              ]
+            },
+            "ar": {
+              "name": "自己紹介 (جيكوشوكاي): التعريف بالنفس",
+              "description": "تعلّم نمط التعريف بالنفس الياباني التقليدي بما في ذلك الاسم والجنسية والمهنة والهوايات",
+              "keyConcepts": [
+                "تحية はじめまして",
+                "ذكر الاسم (…と申します)",
+                "عبارات الجنسية والمهنة",
+                "الختام よろしくお願いします"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "はじめまして greeting",
+            "Stating name (…と申します)",
+            "Nationality and occupation phrases",
+            "よろしくお願いします closing"
+          ]
+        },
+        {
+          "id": "greetings-and-daily-expressions",
+          "translations": {
+            "en": {
+              "name": "Greetings & Daily Expressions",
+              "description": "Master essential Japanese greetings, farewells, and everyday polite expressions used in daily life",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます and ごちそうさま",
+                "すみません and ありがとうございます",
+                "Entering and leaving (おじゃまします, 行ってきます)"
+              ]
+            },
+            "ru": {
+              "name": "Приветствия и повседневные выражения",
+              "description": "Освойте основные японские приветствия, прощания и повседневные вежливые выражения",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます и ごちそうさま",
+                "すみません и ありがとうございます",
+                "Приход и уход (おじゃまします, 行ってきます)"
+              ]
+            },
+            "zh": {
+              "name": "问候与日常用语",
+              "description": "掌握日常生活中使用的基本日语问候语、告别语和礼貌用语",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます和ごちそうさま",
+                "すみません和ありがとうございます",
+                "进出场合（おじゃまします、行ってきます）"
+              ]
+            },
+            "es": {
+              "name": "Saludos y expresiones cotidianas",
+              "description": "Domine los saludos japoneses esenciales, las despedidas y las expresiones de cortesía usadas en la vida diaria",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます y ごちそうさま",
+                "すみません y ありがとうございます",
+                "Al entrar y salir (おじゃまします, 行ってきます)"
+              ]
+            },
+            "de": {
+              "name": "Begrüßungen und Alltagsausdrücke",
+              "description": "Erlernen Sie die wichtigsten japanischen Begrüßungen, Höflichkeitsfloskeln und Abschiedsformeln für den täglichen Gebrauch",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます und ごちそうさま",
+                "すみません und ありがとうございます",
+                "Betreten und Verlassen (おじゃまします, 行ってきます)"
+              ]
+            },
+            "fr": {
+              "name": "Salutations et expressions quotidiennes",
+              "description": "Maîtrisez les salutations et les expressions courantes pour les situations de tous les jours",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます et ごちそうさま",
+                "すみません et ありがとうございます",
+                "Entrer et sortir (おじゃまします, 行ってきます)"
+              ]
+            },
+            "ja": {
+              "name": "挨拶と日常表現",
+              "description": "「おはようございます」「ありがとう」など日常的な挨拶と表現を学ぶ",
+              "keyConcepts": [
+                "おはようございます・こんにちは・こんばんは",
+                "いただきます・ごちそうさま",
+                "すみません・ありがとうございます",
+                "出入りの表現（おじゃまします、行ってきます）"
+              ]
+            },
+            "cs": {
+              "name": "Pozdravy a každodenní výrazy",
+              "description": "Osvojte si základní japonské pozdravy, rozloučení a každodenní zdvořilostní výrazy používané v běžném životě",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます a ごちそうさま",
+                "すみません a ありがとうございます",
+                "Příchod a odchod (おじゃまします, 行ってきます)"
+              ]
+            },
+            "hi": {
+              "name": "अभिवादन और दैनिक अभिव्यक्तियाँ",
+              "description": "दैनिक जीवन में उपयोग होने वाले आवश्यक जापानी अभिवादन, विदाई और रोज़मर्रा के विनम्र वाक्यांशों में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます और ごちそうさま",
+                "すみません और ありがとうございます",
+                "आगमन और प्रस्थान (おじゃまします, 行ってきます)"
+              ]
+            },
+            "ar": {
+              "name": "التحيات والتعبيرات اليومية",
+              "description": "إتقان التحيات اليابانية الأساسية والعبارات اليومية المستخدمة في المواقف الاجتماعية المختلفة",
+              "keyConcepts": [
+                "おはようございます、こんにちは、こんばんは",
+                "いただきます وごちそうさま",
+                "すみません وありがとうございます",
+                "الدخول والخروج (おじゃまします، 行ってきます)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "おはようございます、こんにちは、こんばんは",
+            "いただきます and ごちそうさま",
+            "すみません and ありがとうございます",
+            "Entering and leaving (おじゃまします, 行ってきます)"
+          ]
+        },
+        {
+          "id": "asking-about-others",
+          "translations": {
+            "en": {
+              "name": "Asking About Others",
+              "description": "Learn to ask and answer questions about someone's name, age, nationality, occupation, and interests",
+              "keyConcepts": [
+                "何 (nani/nan) question word",
+                "どこ (doko) for where",
+                "Occupation vocabulary",
+                "Hobby and interest expressions"
+              ]
+            },
+            "ru": {
+              "name": "Вопросы о других людях",
+              "description": "Научитесь задавать и отвечать на вопросы об имени, возрасте, национальности, профессии и интересах собеседника",
+              "keyConcepts": [
+                "Вопросительное слово 何 (нани/нан)",
+                "どこ (доко) — где",
+                "Лексика профессий",
+                "Выражения хобби и интересов"
+              ]
+            },
+            "zh": {
+              "name": "询问他人信息",
+              "description": "学习询问和回答关于他人姓名、年龄、国籍、职业和兴趣的问题",
+              "keyConcepts": [
+                "疑问词何（nani/nan）",
+                "どこ（doko）表示「哪里」",
+                "职业词汇",
+                "爱好和兴趣表达"
+              ]
+            },
+            "es": {
+              "name": "Preguntar sobre otros",
+              "description": "Aprenda a hacer y responder preguntas sobre el nombre, la edad, la nacionalidad, la ocupación y los intereses de alguien",
+              "keyConcepts": [
+                "Palabra interrogativa 何 (nani/nan)",
+                "どこ (doko) para dónde",
+                "Vocabulario de ocupaciones",
+                "Expresiones de pasatiempos e intereses"
+              ]
+            },
+            "de": {
+              "name": "Nach anderen fragen",
+              "description": "Üben Sie, höflich Fragen über andere Personen zu stellen — Name, Herkunft, Beruf und Interessen",
+              "keyConcepts": [
+                "Fragewort 何 (nani/nan)",
+                "どこ (doko) für wo",
+                "Berufsvokabular",
+                "Ausdrücke für Hobbys und Interessen"
+              ]
+            },
+            "fr": {
+              "name": "Poser des questions sur les autres",
+              "description": "Apprenez à poser des questions polies sur l'identité, l'origine et les centres d'intérêt de vos interlocuteurs",
+              "keyConcepts": [
+                "Mot interrogatif 何 (nani/nan)",
+                "どこ (doko) pour où",
+                "Vocabulaire des métiers",
+                "Expressions de loisirs et centres d'intérêt"
+              ]
+            },
+            "ja": {
+              "name": "相手について尋ねる",
+              "description": "相手の名前、出身、趣味などを尋ねる質問の仕方を練習する",
+              "keyConcepts": [
+                "疑問詞「何」（なに/なん）",
+                "「どこ」で場所を聞く",
+                "職業の語彙",
+                "趣味・興味の表現"
+              ]
+            },
+            "cs": {
+              "name": "Dotazy na ostatní",
+              "description": "Naučte se klást a odpovídat na otázky o jménu, věku, národnosti, povolání a zájmech někoho",
+              "keyConcepts": [
+                "Tázací slovo 何 (nani/nan)",
+                "どこ (doko) pro kde",
+                "Slovní zásoba povolání",
+                "Výrazy pro koníčky a zájmy"
+              ]
+            },
+            "hi": {
+              "name": "दूसरों के बारे में पूछना",
+              "description": "किसी के नाम, उम्र, राष्ट्रीयता, व्यवसाय और रुचियों के बारे में प्रश्न पूछना और उत्तर देना सीखें",
+              "keyConcepts": [
+                "प्रश्नवाचक शब्द 何 (nani/nan)",
+                "どこ (doko) 'कहाँ' के लिए",
+                "व्यवसाय शब्दावली",
+                "शौक और रुचि अभिव्यक्ति"
+              ]
+            },
+            "ar": {
+              "name": "السؤال عن الآخرين",
+              "description": "تعلّم كيفية طرح الأسئلة باليابانية للتعرف على الآخرين واهتماماتهم وخلفياتهم",
+              "keyConcepts": [
+                "كلمة الاستفهام 何 (nani/nan)",
+                "どこ (doko) للسؤال عن المكان",
+                "مفردات المهن",
+                "تعبيرات الهوايات والاهتمامات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "何 (nani/nan) question word",
+            "どこ (doko) for where",
+            "Occupation vocabulary",
+            "Hobby and interest expressions"
+          ]
+        },
+        {
+          "id": "classroom-and-survival-phrases",
+          "translations": {
+            "en": {
+              "name": "Classroom & Survival Phrases",
+              "description": "Learn essential phrases for the classroom, asking for help, clarification, and handling basic everyday situations",
+              "keyConcepts": [
+                "もう一度お願いします (please repeat)",
+                "わかりません (I don't understand)",
+                "…は日本語で何ですか (What is... in Japanese?)",
+                "Basic request patterns"
+              ]
+            },
+            "ru": {
+              "name": "Фразы для класса и ситуации выживания",
+              "description": "Выучите необходимые фразы для учебной аудитории, просьбы о помощи, уточнения и решения базовых повседневных ситуаций",
+              "keyConcepts": [
+                "もう一度お願いします (повторите, пожалуйста)",
+                "わかりません (я не понимаю)",
+                "…は日本語で何ですか (Как будет... по-японски?)",
+                "Базовые конструкции просьб"
+              ]
+            },
+            "zh": {
+              "name": "课堂用语与生存短语",
+              "description": "学习课堂必备短语、请求帮助、澄清以及处理基本日常情境的用语",
+              "keyConcepts": [
+                "もう一度お願いします（请再说一次）",
+                "わかりません（我不明白）",
+                "…は日本語で何ですか（…用日语怎么说？）",
+                "基本请求句型"
+              ]
+            },
+            "es": {
+              "name": "Frases para el aula y de supervivencia",
+              "description": "Aprenda frases esenciales para el aula, pedir ayuda, aclarar dudas y manejar situaciones cotidianas básicas",
+              "keyConcepts": [
+                "もう一度お願いします (por favor repita)",
+                "わかりません (no entiendo)",
+                "…は日本語で何ですか (¿Cómo se dice... en japonés?)",
+                "Patrones básicos de solicitud"
+              ]
+            },
+            "de": {
+              "name": "Unterrichts- und Überlebensphrasen",
+              "description": "Erlernen Sie nützliche Redewendungen für den Unterricht und unverzichtbare Alltagsphrasen für die Verständigung in Japan",
+              "keyConcepts": [
+                "もう一度お願いします (bitte wiederholen)",
+                "わかりません (ich verstehe nicht)",
+                "…は日本語で何ですか (Was heißt... auf Japanisch?)",
+                "Grundlegende Bitte-Muster"
+              ]
+            },
+            "fr": {
+              "name": "Phrases de classe et de survie",
+              "description": "Découvrez les expressions utiles pour la salle de classe et les situations de communication essentielles",
+              "keyConcepts": [
+                "もう一度お願いします (veuillez répéter)",
+                "わかりません (je ne comprends pas)",
+                "…は日本語で何ですか (Comment dit-on... en japonais ?)",
+                "Schémas de demande de base"
+              ]
+            },
+            "ja": {
+              "name": "教室とサバイバル表現",
+              "description": "授業中に使う表現や日本での日常生活に必要な基本フレーズを学ぶ",
+              "keyConcepts": [
+                "もう一度お願いします（繰り返し依頼）",
+                "わかりません（理解できない時）",
+                "…は日本語で何ですか（日本語での言い方）",
+                "基本的なお願いのパターン"
+              ]
+            },
+            "cs": {
+              "name": "Fráze pro třídu a přežití",
+              "description": "Naučte se základní fráze pro výuku, žádost o pomoc, vysvětlení a zvládání základních každodenních situací",
+              "keyConcepts": [
+                "もう一度お願いします (prosím zopakujte)",
+                "わかりません (nerozumím)",
+                "…は日本語で何ですか (Jak se řekne... japonsky?)",
+                "Základní vzory žádostí"
+              ]
+            },
+            "hi": {
+              "name": "कक्षा और आवश्यक वाक्यांश",
+              "description": "कक्षा, सहायता माँगने, स्पष्टीकरण और बुनियादी दैनिक स्थितियों को संभालने के लिए आवश्यक वाक्यांश सीखें",
+              "keyConcepts": [
+                "もう一度お願いします (कृपया दोहराएँ)",
+                "わかりません (मुझे समझ नहीं आया)",
+                "…は日本語で何ですか (…जापानी में क्या है?)",
+                "बुनियादी अनुरोध प्रतिरूप"
+              ]
+            },
+            "ar": {
+              "name": "عبارات الفصل الدراسي والبقاء",
+              "description": "تعلّم العبارات الضرورية للتواصل في الفصل الدراسي والمواقف الطارئة في اليابان",
+              "keyConcepts": [
+                "もう一度お願いします (أعد من فضلك)",
+                "わかりません (لا أفهم)",
+                "…は日本語で何ですか (ما هو... بالياباني؟)",
+                "أنماط الطلب الأساسية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "もう一度お願いします (please repeat)",
+            "わかりません (I don't understand)",
+            "…は日本語で何ですか (What is... in Japanese?)",
+            "Basic request patterns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-and-adjectives",
+      "translations": {
+        "en": {
+          "name": "Verbs & Adjectives",
+          "description": "Master Japanese verb conjugation patterns and the two adjective systems to express actions, states, and descriptions"
+        },
+        "ru": {
+          "name": "Глаголы и прилагательные",
+          "description": "Освойте модели спряжения японских глаголов и две системы прилагательных для выражения действий, состояний и описаний"
+        },
+        "zh": {
+          "name": "动词与形容词",
+          "description": "掌握日语动词变位规律和两类形容词系统，以表达动作、状态和描述"
+        },
+        "es": {
+          "name": "Verbos y adjetivos",
+          "description": "Domine los patrones de conjugación verbal del japonés y los dos sistemas de adjetivos para expresar acciones, estados y descripciones"
+        },
+        "de": {
+          "name": "Verben und Adjektive",
+          "description": "Erlernen Sie die japanischen Verbgruppen, die höfliche Konjugation und die beiden Adjektivklassen des Japanischen"
+        },
+        "fr": {
+          "name": "Verbes et adjectifs",
+          "description": "Apprenez à conjuguer les verbes et à utiliser les adjectifs en japonais"
+        },
+        "ja": {
+          "name": "動詞と形容詞",
+          "description": "動詞のグループ分けと活用、形容詞の種類と基本的な接続を学ぶ"
+        },
+        "cs": {
+          "name": "Slovesa a přídavná jména",
+          "description": "Osvojte si vzory časování japonských sloves a dva systémy přídavných jmen pro vyjádření dějů, stavů a popisů"
+        },
+        "hi": {
+          "name": "क्रियाएँ और विशेषण",
+          "description": "जापानी क्रिया रूपांतरण प्रतिमानों और क्रियाओं, अवस्थाओं और विवरणों को व्यक्त करने के लिए दो विशेषण प्रणालियों में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الأفعال والصفات",
+          "description": "تعلّم تصنيفات الأفعال اليابانية وتصريفاتها الأساسية وأنواع الصفات واستخداماتها"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "verb-groups-and-masu-form",
+          "translations": {
+            "en": {
+              "name": "Verb Groups & ます Form",
+              "description": "Understand the three Japanese verb groups (godan, ichidan, irregular) and learn to conjugate them in the polite ます form",
+              "keyConcepts": [
+                "Group 1 (godan/u-verbs)",
+                "Group 2 (ichidan/ru-verbs)",
+                "Group 3 (する and 来る)",
+                "ます form conjugation"
+              ]
+            },
+            "ru": {
+              "name": "Группы глаголов и форма ます",
+              "description": "Разберитесь в трёх группах японских глаголов (годан, итидан, неправильные) и научитесь спрягать их в вежливой форме ます",
+              "keyConcepts": [
+                "Группа 1 (годан/глаголы на -у)",
+                "Группа 2 (итидан/глаголы на -ру)",
+                "Группа 3 (する и 来る)",
+                "Спряжение в форме ます"
+              ]
+            },
+            "zh": {
+              "name": "动词分组与ます形",
+              "description": "理解日语三类动词（五段、一段、不规则）并学习将它们变为礼貌形式ます",
+              "keyConcepts": [
+                "第一类动词（五段/u动词）",
+                "第二类动词（一段/ru动词）",
+                "第三类动词（する和来る）",
+                "ます形变位"
+              ]
+            },
+            "es": {
+              "name": "Grupos verbales y forma ます",
+              "description": "Comprenda los tres grupos de verbos japoneses (godan, ichidan, irregulares) y aprenda a conjugarlos en la forma cortés ます",
+              "keyConcepts": [
+                "Grupo 1 (godan/verbos en -u)",
+                "Grupo 2 (ichidan/verbos en -ru)",
+                "Grupo 3 (する y 来る)",
+                "Conjugación en forma ます"
+              ]
+            },
+            "de": {
+              "name": "Verbgruppen und ます-Form",
+              "description": "Unterscheiden Sie die drei japanischen Verbgruppen und erlernen Sie die höfliche ます-Form als Standardkonjugation für die Alltagskommunikation",
+              "keyConcepts": [
+                "Gruppe 1 (Godan/U-Verben)",
+                "Gruppe 2 (Ichidan/Ru-Verben)",
+                "Gruppe 3 (する und 来る)",
+                "Konjugation der ます-Form"
+              ]
+            },
+            "fr": {
+              "name": "Groupes de verbes et forme ます",
+              "description": "Classifiez les verbes japonais en trois groupes et conjuguez-les à la forme polie ます",
+              "keyConcepts": [
+                "Groupe 1 (godan/verbes en -u)",
+                "Groupe 2 (ichidan/verbes en -ru)",
+                "Groupe 3 (する et 来る)",
+                "Conjugaison de la forme ます"
+              ]
+            },
+            "ja": {
+              "name": "動詞のグループとます形",
+              "description": "五段動詞・一段動詞・不規則動詞の分類と、ます形への活用を学ぶ",
+              "keyConcepts": [
+                "第1グループ（五段動詞）",
+                "第2グループ（一段動詞）",
+                "第3グループ（する・来る）",
+                "ます形の活用"
+              ]
+            },
+            "cs": {
+              "name": "Skupiny sloves a tvar ます",
+              "description": "Pochopte tři skupiny japonských sloves (godan, ičidan, nepravidelná) a naučte se je časovat ve zdvořilém tvaru ます",
+              "keyConcepts": [
+                "Skupina 1 (godan/u-slovesa)",
+                "Skupina 2 (ičidan/ru-slovesa)",
+                "Skupina 3 (する a 来る)",
+                "Časování tvaru ます"
+              ]
+            },
+            "hi": {
+              "name": "क्रिया समूह और ます रूप",
+              "description": "तीन जापानी क्रिया समूहों (गोदान, इचिदान, अनियमित) को समझें और विनम्र ます रूप में उनका रूपांतरण करना सीखें",
+              "keyConcepts": [
+                "समूह 1 (गोदान/u-क्रियाएँ)",
+                "समूह 2 (इचिदान/ru-क्रियाएँ)",
+                "समूह 3 (する और 来る)",
+                "ます रूप रूपांतरण"
+              ]
+            },
+            "ar": {
+              "name": "مجموعات الأفعال وصيغة ます",
+              "description": "فهم تصنيف الأفعال اليابانية إلى ثلاث مجموعات وتصريفها في الصيغة المؤدبة (ます)",
+              "keyConcepts": [
+                "المجموعة 1 (غودان/أفعال u)",
+                "المجموعة 2 (إتشيدان/أفعال ru)",
+                "المجموعة 3 (する و来る)",
+                "تصريف صيغة ます"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Group 1 (godan/u-verbs)",
+            "Group 2 (ichidan/ru-verbs)",
+            "Group 3 (する and 来る)",
+            "ます form conjugation"
+          ]
+        },
+        {
+          "id": "verb-tenses-past-and-negative",
+          "translations": {
+            "en": {
+              "name": "Verb Tenses: Past & Negative",
+              "description": "Learn to express past actions and negative statements using ました, ませんでした, and ません forms",
+              "keyConcepts": [
+                "Past polite (ました)",
+                "Negative polite (ません)",
+                "Past negative (ませんでした)",
+                "Time expressions with verbs"
+              ]
+            },
+            "ru": {
+              "name": "Времена глаголов: прошедшее и отрицание",
+              "description": "Научитесь выражать прошедшие действия и отрицательные высказывания с помощью форм ました, ませんでした и ません",
+              "keyConcepts": [
+                "Прошедшее вежливое (ました)",
+                "Отрицание вежливое (ません)",
+                "Прошедшее отрицание (ませんでした)",
+                "Временны́е выражения с глаголами"
+              ]
+            },
+            "zh": {
+              "name": "动词时态：过去式与否定式",
+              "description": "学习使用ました、ませんでした和ません形式来表达过去的动作和否定句",
+              "keyConcepts": [
+                "过去礼貌形（ました）",
+                "否定礼貌形（ません）",
+                "过去否定形（ませんでした）",
+                "与动词搭配的时间表达"
+              ]
+            },
+            "es": {
+              "name": "Tiempos verbales: pasado y negativo",
+              "description": "Aprenda a expresar acciones pasadas y enunciados negativos usando las formas ました, ませんでした y ません",
+              "keyConcepts": [
+                "Pasado cortés (ました)",
+                "Negativo cortés (ません)",
+                "Pasado negativo (ませんでした)",
+                "Expresiones temporales con verbos"
+              ]
+            },
+            "de": {
+              "name": "Verbzeiten: Vergangenheit und Verneinung",
+              "description": "Konjugieren Sie Verben in der höflichen Vergangenheitsform und Verneinung und kombinieren Sie diese zu verneinter Vergangenheit",
+              "keyConcepts": [
+                "Höfliche Vergangenheit (ました)",
+                "Höfliche Verneinung (ません)",
+                "Vergangenheitsverneinung (ませんでした)",
+                "Zeitausdrücke mit Verben"
+              ]
+            },
+            "fr": {
+              "name": "Temps verbaux : passé et négatif",
+              "description": "Formez les temps passé et négatif des verbes en forme polie",
+              "keyConcepts": [
+                "Passé poli (ました)",
+                "Négatif poli (ません)",
+                "Passé négatif (ませんでした)",
+                "Expressions de temps avec les verbes"
+              ]
+            },
+            "ja": {
+              "name": "動詞の時制：過去形と否定形",
+              "description": "動詞の過去形（ました）と否定形（ません）の作り方を習得する",
+              "keyConcepts": [
+                "丁寧な過去形（ました）",
+                "丁寧な否定形（ません）",
+                "過去否定形（ませんでした）",
+                "動詞と時の表現"
+              ]
+            },
+            "cs": {
+              "name": "Slovesné časy: minulý a záporný",
+              "description": "Naučte se vyjadřovat minulé děje a záporné výroky pomocí tvarů ました, ませんでした a ません",
+              "keyConcepts": [
+                "Zdvořilý minulý čas (ました)",
+                "Zdvořilý zápor (ません)",
+                "Minulý zápor (ませんでした)",
+                "Časové výrazy se slovesy"
+              ]
+            },
+            "hi": {
+              "name": "क्रिया काल: भूत और नकारात्मक",
+              "description": "ました, ませんでした और ません रूपों का उपयोग करके भूतकालीन क्रियाओं और नकारात्मक कथनों को व्यक्त करना सीखें",
+              "keyConcepts": [
+                "विनम्र भूतकाल (ました)",
+                "विनम्र नकारात्मक (ません)",
+                "भूत नकारात्मक (ませんでした)",
+                "क्रियाओं के साथ काल अभिव्यक्ति"
+              ]
+            },
+            "ar": {
+              "name": "أزمنة الأفعال: الماضي والنفي",
+              "description": "تعلّم تصريف الأفعال في الزمن الماضي وصيغ النفي في الأسلوبين المؤدب وغير الرسمي",
+              "keyConcepts": [
+                "الماضي المهذب (ました)",
+                "النفي المهذب (ません)",
+                "الماضي المنفي (ませんでした)",
+                "تعبيرات الزمن مع الأفعال"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Past polite (ました)",
+            "Negative polite (ません)",
+            "Past negative (ませんでした)",
+            "Time expressions with verbs"
+          ]
+        },
+        {
+          "id": "i-adjectives",
+          "translations": {
+            "en": {
+              "name": "い-Adjectives",
+              "description": "Master い-adjectives including their conjugation for past tense, negative, and past negative forms",
+              "keyConcepts": [
+                "い-adjective basic form",
+                "Negative (〜くない)",
+                "Past (〜かった)",
+                "Common い-adjectives (おおきい, たかい, おいしい)"
+              ]
+            },
+            "ru": {
+              "name": "Прилагательные на い",
+              "description": "Освойте прилагательные на い, включая их спряжение в прошедшем времени, отрицательной и прошедшей отрицательной формах",
+              "keyConcepts": [
+                "Основная форма い-прилагательных",
+                "Отрицание (〜くない)",
+                "Прошедшее время (〜かった)",
+                "Распространённые い-прилагательные (おおきい, たかい, おいしい)"
+              ]
+            },
+            "zh": {
+              "name": "い形容词",
+              "description": "掌握い形容词及其过去式、否定式和过去否定式的变化形式",
+              "keyConcepts": [
+                "い形容词基本形",
+                "否定形（〜くない）",
+                "过去形（〜かった）",
+                "常见い形容词（おおきい、たかい、おいしい）"
+              ]
+            },
+            "es": {
+              "name": "Adjetivos い",
+              "description": "Domine los adjetivos い, incluyendo su conjugación en pasado, negativo y pasado negativo",
+              "keyConcepts": [
+                "Forma básica de adjetivos い",
+                "Negativo (〜くない)",
+                "Pasado (〜かった)",
+                "Adjetivos い comunes (おおきい, たかい, おいしい)"
+              ]
+            },
+            "de": {
+              "name": "い-Adjektive",
+              "description": "Erlernen Sie die Konjugation der い-Adjektive in Gegenwart, Vergangenheit und Verneinung und ihren Gebrauch als Attribut und Prädikat",
+              "keyConcepts": [
+                "Grundform der い-Adjektive",
+                "Verneinung (〜くない)",
+                "Vergangenheit (〜かった)",
+                "Häufige い-Adjektive (おおきい, たかい, おいしい)"
+              ]
+            },
+            "fr": {
+              "name": "Adjectifs en い",
+              "description": "Apprenez à utiliser et conjuguer les adjectifs en い dans des phrases descriptives",
+              "keyConcepts": [
+                "Forme de base des adjectifs い",
+                "Négatif (〜くない)",
+                "Passé (〜かった)",
+                "Adjectifs い courants (おおきい, たかい, おいしい)"
+              ]
+            },
+            "ja": {
+              "name": "い形容詞",
+              "description": "い形容詞の活用パターン（過去形・否定形・名詞修飾）を学ぶ",
+              "keyConcepts": [
+                "い形容詞の基本形",
+                "否定形（〜くない）",
+                "過去形（〜かった）",
+                "よく使うい形容詞（おおきい、たかい、おいしい）"
+              ]
+            },
+            "cs": {
+              "name": "Přídavná jména い",
+              "description": "Osvojte si přídavná jména い včetně jejich časování v minulém čase, záporu a minulém záporu",
+              "keyConcepts": [
+                "Základní tvar い-přídavných jmen",
+                "Zápor (〜くない)",
+                "Minulý čas (〜かった)",
+                "Běžná い-přídavná jména (おおきい, たかい, おいしい)"
+              ]
+            },
+            "hi": {
+              "name": "い-विशेषण",
+              "description": "い-विशेषणों में निपुणता प्राप्त करें, जिसमें भूतकाल, नकारात्मक और भूत नकारात्मक रूपों के लिए उनका रूपांतरण शामिल है",
+              "keyConcepts": [
+                "い-विशेषण मूल रूप",
+                "नकारात्मक (〜くない)",
+                "भूतकाल (〜かった)",
+                "सामान्य い-विशेषण (おおきい, たかい, おいしい)"
+              ]
+            },
+            "ar": {
+              "name": "صفات い (إي)",
+              "description": "تعلّم صفات い اليابانية وتصريفاتها في الزمن الماضي والنفي واستخدامها لوصف الأسماء",
+              "keyConcepts": [
+                "الشكل الأساسي لصفات い",
+                "النفي (〜くない)",
+                "الماضي (〜かった)",
+                "صفات い شائعة (おおきい، たかい، おいしい)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "い-adjective basic form",
+            "Negative (〜くない)",
+            "Past (〜かった)",
+            "Common い-adjectives (おおきい, たかい, おいしい)"
+          ]
+        },
+        {
+          "id": "na-adjectives",
+          "translations": {
+            "en": {
+              "name": "な-Adjectives",
+              "description": "Learn な-adjectives and how they differ from い-adjectives in conjugation and usage patterns",
+              "keyConcepts": [
+                "な-adjective with nouns (きれいな)",
+                "Conjugation with です",
+                "Negative and past forms",
+                "Common な-adjectives (しずか, べんり, すき)"
+              ]
+            },
+            "ru": {
+              "name": "Прилагательные на な",
+              "description": "Изучите прилагательные на な и их отличия от прилагательных на い в спряжении и употреблении",
+              "keyConcepts": [
+                "な-прилагательное с существительными (きれいな)",
+                "Спряжение с です",
+                "Отрицательная и прошедшая формы",
+                "Распространённые な-прилагательные (しずか, べんり, すき)"
+              ]
+            },
+            "zh": {
+              "name": "な形容词",
+              "description": "学习な形容词以及它们在变化和使用上与い形容词的区别",
+              "keyConcepts": [
+                "な形容词修饰名词（きれいな）",
+                "与です的变位",
+                "否定和过去形",
+                "常见な形容词（しずか、べんり、すき）"
+              ]
+            },
+            "es": {
+              "name": "Adjetivos な",
+              "description": "Aprenda los adjetivos な y en qué se diferencian de los adjetivos い en conjugación y patrones de uso",
+              "keyConcepts": [
+                "Adjetivo な con sustantivos (きれいな)",
+                "Conjugación con です",
+                "Formas negativa y pasada",
+                "Adjetivos な comunes (しずか, べんり, すき)"
+              ]
+            },
+            "de": {
+              "name": "な-Adjektive",
+              "description": "Beherrschen Sie die な-Adjektive, ihre Konjugation und die Unterschiede zu い-Adjektiven in verschiedenen grammatischen Kontexten",
+              "keyConcepts": [
+                "な-Adjektiv mit Nomen (きれいな)",
+                "Konjugation mit です",
+                "Verneinungs- und Vergangenheitsformen",
+                "Häufige な-Adjektive (しずか, べんり, すき)"
+              ]
+            },
+            "fr": {
+              "name": "Adjectifs en な",
+              "description": "Maîtrisez l'utilisation des adjectifs en な et leurs différences avec les adjectifs en い",
+              "keyConcepts": [
+                "Adjectif な avec noms (きれいな)",
+                "Conjugaison avec です",
+                "Formes négative et passée",
+                "Adjectifs な courants (しずか, べんり, すき)"
+              ]
+            },
+            "ja": {
+              "name": "な形容詞",
+              "description": "な形容詞の活用パターンと名詞修飾の方法を学ぶ",
+              "keyConcepts": [
+                "な形容詞の名詞修飾（きれいな）",
+                "ですとの活用",
+                "否定形と過去形",
+                "よく使うな形容詞（しずか、べんり、すき）"
+              ]
+            },
+            "cs": {
+              "name": "Přídavná jména な",
+              "description": "Naučte se přídavná jména な a jak se liší od přídavných jmen い v časování a vzorcích použití",
+              "keyConcepts": [
+                "な-přídavné jméno s podst. jmény (きれいな)",
+                "Časování s です",
+                "Záporné a minulé tvary",
+                "Běžná な-přídavná jména (しずか, べんり, すき)"
+              ]
+            },
+            "hi": {
+              "name": "な-विशेषण",
+              "description": "な-विशेषण सीखें और जानें कि वे रूपांतरण और उपयोग प्रतिमानों में い-विशेषणों से कैसे भिन्न हैं",
+              "keyConcepts": [
+                "な-विशेषण संज्ञाओं के साथ (きれいな)",
+                "です के साथ रूपांतरण",
+                "नकारात्मक और भूतकालिक रूप",
+                "सामान्य な-विशेषण (しずか, べんり, すき)"
+              ]
+            },
+            "ar": {
+              "name": "صفات な (نا)",
+              "description": "تعلّم صفات な وكيف تختلف عن صفات い في التصريف والاستخدام النحوي",
+              "keyConcepts": [
+                "صفات な مع الأسماء (きれいな)",
+                "التصريف مع です",
+                "صيغ النفي والماضي",
+                "صفات な شائعة (しずか، べんり، すき)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "な-adjective with nouns (きれいな)",
+            "Conjugation with です",
+            "Negative and past forms",
+            "Common な-adjectives (しずか, べんり, すき)"
+          ]
+        },
+        {
+          "id": "expressing-likes-dislikes-and-wants",
+          "translations": {
+            "en": {
+              "name": "Expressing Likes, Dislikes & Wants",
+              "description": "Learn to express preferences and desires using すき, きらい, ほしい, and the たい verb form",
+              "keyConcepts": [
+                "すき and きらい (like/dislike)",
+                "ほしい (want something)",
+                "〜たい (want to do)",
+                "Degree expressions (とても, あまり)"
+              ]
+            },
+            "ru": {
+              "name": "Выражение симпатий, антипатий и желаний",
+              "description": "Научитесь выражать предпочтения и желания с помощью すき, きらい, ほしい и глагольной формы たい",
+              "keyConcepts": [
+                "すき и きらい (нравится/не нравится)",
+                "ほしい (хотеть что-то)",
+                "〜たい (хотеть сделать)",
+                "Степени (とても, あまり)"
+              ]
+            },
+            "zh": {
+              "name": "表达喜好与愿望",
+              "description": "学习使用すき、きらい、ほしい和たい动词形式来表达偏好和愿望",
+              "keyConcepts": [
+                "すき和きらい（喜欢/不喜欢）",
+                "ほしい（想要某物）",
+                "〜たい（想做某事）",
+                "程度表达（とても、あまり）"
+              ]
+            },
+            "es": {
+              "name": "Expresar gustos, disgustos y deseos",
+              "description": "Aprenda a expresar preferencias y deseos usando すき, きらい, ほしい y la forma verbal たい",
+              "keyConcepts": [
+                "すき y きらい (gustar/no gustar)",
+                "ほしい (querer algo)",
+                "〜たい (querer hacer)",
+                "Expresiones de grado (とても, あまり)"
+              ]
+            },
+            "de": {
+              "name": "Vorlieben, Abneigungen und Wünsche ausdrücken",
+              "description": "Lernen Sie, mit 好き (suki), 嫌い (kirai) und たい (tai) persönliche Vorlieben und Wünsche auf Japanisch auszudrücken",
+              "keyConcepts": [
+                "すき und きらい (mögen/nicht mögen)",
+                "ほしい (etwas wollen)",
+                "〜たい (etwas tun wollen)",
+                "Gradausdrücke (とても, あまり)"
+              ]
+            },
+            "fr": {
+              "name": "Exprimer ses goûts et ses envies",
+              "description": "Apprenez à exprimer ce que vous aimez, n'aimez pas et souhaitez en japonais",
+              "keyConcepts": [
+                "すき et きらい (aimer/ne pas aimer)",
+                "ほしい (vouloir quelque chose)",
+                "〜たい (vouloir faire)",
+                "Expressions de degré (とても, あまり)"
+              ]
+            },
+            "ja": {
+              "name": "好き嫌いと希望の表現",
+              "description": "「好き」「嫌い」「～たい」「ほしい」などの表現を学ぶ",
+              "keyConcepts": [
+                "すき・きらい（好き嫌い）",
+                "ほしい（物がほしい）",
+                "〜たい（したい）",
+                "程度の表現（とても、あまり）"
+              ]
+            },
+            "cs": {
+              "name": "Vyjadřování obliby, neobliby a přání",
+              "description": "Naučte se vyjadřovat preference a přání pomocí すき, きらい, ほしい a slovesného tvaru たい",
+              "keyConcepts": [
+                "すき a きらい (mít rád/nemít rád)",
+                "ほしい (chtít něco)",
+                "〜たい (chtít dělat)",
+                "Výrazy míry (とても, あまり)"
+              ]
+            },
+            "hi": {
+              "name": "पसंद, नापसंद और इच्छाएँ व्यक्त करना",
+              "description": "すき, きらい, ほしい और たい क्रिया रूप का उपयोग करके पसंद और इच्छाओं को व्यक्त करना सीखें",
+              "keyConcepts": [
+                "すき और きらい (पसंद/नापसंद)",
+                "ほしい (कुछ चाहना)",
+                "〜たい (करना चाहना)",
+                "मात्रा अभिव्यक्ति (とても, あまり)"
+              ]
+            },
+            "ar": {
+              "name": "التعبير عن الإعجاب والكراهية والرغبات",
+              "description": "تعلّم التعبير عن المشاعر والتفضيلات باستخدام 好き و 嫌い و ほしい و たい",
+              "keyConcepts": [
+                "すき وきらい (يعجب/لا يعجب)",
+                "ほしい (يريد شيئًا)",
+                "〜たい (يريد أن يفعل)",
+                "تعبيرات الدرجة (とても، あまり)"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "すき and きらい (like/dislike)",
+            "ほしい (want something)",
+            "〜たい (want to do)",
+            "Degree expressions (とても, あまり)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-time-and-shopping",
+      "translations": {
+        "en": {
+          "name": "Numbers, Time & Shopping",
+          "description": "Master the Japanese number system, counters, telling time, and essential vocabulary for shopping and transactions"
+        },
+        "ru": {
+          "name": "Числа, время и покупки",
+          "description": "Освойте японскую систему чисел, счётные суффиксы, определение времени и необходимую лексику для покупок и сделок"
+        },
+        "zh": {
+          "name": "数字、时间与购物",
+          "description": "掌握日语数字系统、量词、报时方式以及购物和交易的基本词汇"
+        },
+        "es": {
+          "name": "Números, hora y compras",
+          "description": "Domine el sistema numérico japonés, los contadores, la expresión de la hora y el vocabulario esencial para compras y transacciones"
+        },
+        "de": {
+          "name": "Zahlen, Uhrzeit und Einkaufen",
+          "description": "Beherrschen Sie das japanische Zahlensystem, Uhrzeitangaben, Datumsformulierungen und die praktische Sprache fürs Einkaufen"
+        },
+        "fr": {
+          "name": "Nombres, heure et achats",
+          "description": "Maîtrisez les nombres, les expressions de temps et le vocabulaire des achats en japonais"
+        },
+        "ja": {
+          "name": "数字・時間・買い物",
+          "description": "日本語の数字、助数詞、時間表現、買い物の会話を学ぶ"
+        },
+        "cs": {
+          "name": "Čísla, čas a nakupování",
+          "description": "Osvojte si japonský číselný systém, číselné klasifikátory, udávání času a základní slovní zásobu pro nakupování"
+        },
+        "hi": {
+          "name": "संख्याएँ, समय और खरीदारी",
+          "description": "जापानी संख्या प्रणाली, गणक, समय बताना और खरीदारी तथा लेनदेन के लिए आवश्यक शब्दावली में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "الأرقام والوقت والتسوق",
+          "description": "تعلّم نظام الأرقام الياباني وطريقة قراءة الوقت والتواريخ والعبارات المستخدمة في التسوق"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "japanese-numbers-and-counting",
+          "translations": {
+            "en": {
+              "name": "Japanese Numbers & Counting",
+              "description": "Learn Japanese numbers from 1 to 10,000, including both the native Japanese and Sino-Japanese number systems",
+              "keyConcepts": [
+                "Numbers 1–10 (いち, に, さん...)",
+                "Numbers 11–100",
+                "Hundreds and thousands",
+                "Native Japanese counting (ひとつ, ふたつ...)"
+              ]
+            },
+            "ru": {
+              "name": "Японские числа и счёт",
+              "description": "Выучите японские числа от 1 до 10 000, включая исконно японскую и китайско-японскую системы счисления",
+              "keyConcepts": [
+                "Числа 1–10 (いち, に, さん...)",
+                "Числа 11–100",
+                "Сотни и тысячи",
+                "Японский счёт (ひとつ, ふたつ...)"
+              ]
+            },
+            "zh": {
+              "name": "日语数字与计数",
+              "description": "学习日语1到10000的数字，包括和语数字和汉语数字两套系统",
+              "keyConcepts": [
+                "数字1-10（いち、に、さん…）",
+                "数字11-100",
+                "百和千",
+                "日语固有计数（ひとつ、ふたつ…）"
+              ]
+            },
+            "es": {
+              "name": "Números y conteo en japonés",
+              "description": "Aprenda los números japoneses del 1 al 10 000, incluyendo los sistemas numéricos nativos japonés y sino-japonés",
+              "keyConcepts": [
+                "Números 1–10 (いち, に, さん...)",
+                "Números 11–100",
+                "Centenas y miles",
+                "Conteo japonés nativo (ひとつ, ふたつ...)"
+              ]
+            },
+            "de": {
+              "name": "Japanische Zahlen und Zählen",
+              "description": "Erlernen Sie die zwei japanischen Zahlensysteme — das sino-japanische und das native — und deren unterschiedliche Verwendung",
+              "keyConcepts": [
+                "Zahlen 1–10 (いち, に, さん...)",
+                "Zahlen 11–100",
+                "Hunderter und Tausender",
+                "Japanisches Zählen (ひとつ, ふたつ...)"
+              ]
+            },
+            "fr": {
+              "name": "Nombres et comptage en japonais",
+              "description": "Apprenez les systèmes de numération japonais et les nombres de base",
+              "keyConcepts": [
+                "Nombres 1–10 (いち, に, さん...)",
+                "Nombres 11–100",
+                "Centaines et milliers",
+                "Comptage japonais natif (ひとつ, ふたつ...)"
+              ]
+            },
+            "ja": {
+              "name": "日本語の数字と数え方",
+              "description": "一から万までの数字と日本語の数え方の体系を学ぶ",
+              "keyConcepts": [
+                "数字1〜10（いち、に、さん…）",
+                "数字11〜100",
+                "百と千",
+                "和語の数え方（ひとつ、ふたつ…）"
+              ]
+            },
+            "cs": {
+              "name": "Japonská čísla a počítání",
+              "description": "Naučte se japonská čísla od 1 do 10 000, včetně původního japonského a čínsko-japonského číselného systému",
+              "keyConcepts": [
+                "Čísla 1–10 (いち, に, さん...)",
+                "Čísla 11–100",
+                "Stovky a tisíce",
+                "Japonské počítání (ひとつ, ふたつ...)"
+              ]
+            },
+            "hi": {
+              "name": "जापानी संख्याएँ और गिनती",
+              "description": "1 से 10,000 तक जापानी संख्याएँ सीखें, जिसमें मूल जापानी और चीनी-जापानी दोनों संख्या प्रणालियाँ शामिल हैं",
+              "keyConcepts": [
+                "संख्याएँ 1–10 (いち, に, さん...)",
+                "संख्याएँ 11–100",
+                "सैकड़े और हज़ार",
+                "जापानी मूल गिनती (ひとつ, ふたつ...)"
+              ]
+            },
+            "ar": {
+              "name": "الأرقام والعدّ باليابانية",
+              "description": "تعلّم نظامي العدّ الياباني (الياباني الأصلي والصيني) واستخداماتهما المختلفة",
+              "keyConcepts": [
+                "الأعداد 1-10 (いち، に、さん...)",
+                "الأعداد 11-100",
+                "المئات والآلاف",
+                "العد الياباني الأصلي (ひとつ، ふたつ...)"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Numbers 1–10 (いち, に, さん...)",
+            "Numbers 11–100",
+            "Hundreds and thousands",
+            "Native Japanese counting (ひとつ, ふたつ...)"
+          ]
+        },
+        {
+          "id": "counters-and-classifiers",
+          "translations": {
+            "en": {
+              "name": "Counters & Classifiers",
+              "description": "Learn essential Japanese counters for people, flat objects, long objects, small items, and general counting",
+              "keyConcepts": [
+                "人 (にん/り) for people",
+                "枚 (まい) for flat objects",
+                "本 (ほん) for long objects",
+                "つ counter for general items"
+              ]
+            },
+            "ru": {
+              "name": "Счётные слова и классификаторы",
+              "description": "Изучите основные японские счётные суффиксы для людей, плоских предметов, длинных предметов, мелких вещей и общего счёта",
+              "keyConcepts": [
+                "人 (нин/ри) для людей",
+                "枚 (май) для плоских предметов",
+                "本 (хон) для длинных предметов",
+                "Счётный суффикс つ для общих предметов"
+              ]
+            },
+            "zh": {
+              "name": "量词与分类词",
+              "description": "学习日语中用于人、扁平物体、细长物体、小物品和一般计数的基本量词",
+              "keyConcepts": [
+                "人（にん/り）用于人",
+                "枚（まい）用于扁平物品",
+                "本（ほん）用于长形物品",
+                "つ用于一般物品的量词"
+              ]
+            },
+            "es": {
+              "name": "Contadores y clasificadores",
+              "description": "Aprenda los contadores japoneses esenciales para personas, objetos planos, objetos largos, artículos pequeños y conteo general",
+              "keyConcepts": [
+                "人 (にん/り) para personas",
+                "枚 (まい) para objetos planos",
+                "本 (ほん) para objetos largos",
+                "Clasificador つ para objetos generales"
+              ]
+            },
+            "de": {
+              "name": "Zählwörter und Klassifikatoren",
+              "description": "Verstehen Sie das japanische Zählwortsystem und erlernen Sie die häufigsten Klassifikatoren für Personen, Tiere, flache und zylindrische Gegenstände",
+              "keyConcepts": [
+                "人 (にん/り) für Personen",
+                "枚 (まい) für flache Objekte",
+                "本 (ほん) für lange Objekte",
+                "つ-Zählwort für allgemeine Gegenstände"
+              ]
+            },
+            "fr": {
+              "name": "Compteurs et classificateurs",
+              "description": "Découvrez le système des compteurs japonais utilisés pour dénombrer différents types d'objets",
+              "keyConcepts": [
+                "人 (にん/り) pour les personnes",
+                "枚 (まい) pour les objets plats",
+                "本 (ほん) pour les objets longs",
+                "Classificateur つ pour les objets généraux"
+              ]
+            },
+            "ja": {
+              "name": "助数詞",
+              "description": "～個、～人、～本、～枚など、ものを数える際に使う助数詞を学ぶ",
+              "keyConcepts": [
+                "人（にん/り）人を数える",
+                "枚（まい）薄いものを数える",
+                "本（ほん）長いものを数える",
+                "つの助数詞（一般的なもの）"
+              ]
+            },
+            "cs": {
+              "name": "Číselné klasifikátory",
+              "description": "Naučte se základní japonské klasifikátory pro lidi, ploché předměty, podlouhlé předměty, malé věci a obecné počítání",
+              "keyConcepts": [
+                "人 (にん/り) pro lidi",
+                "枚 (まい) pro ploché předměty",
+                "本 (ほん) pro dlouhé předměty",
+                "Počitadlo つ pro obecné předměty"
+              ]
+            },
+            "hi": {
+              "name": "गणक और वर्गीकारक",
+              "description": "लोगों, चपटी वस्तुओं, लंबी वस्तुओं, छोटी वस्तुओं और सामान्य गिनती के लिए आवश्यक जापानी गणक सीखें",
+              "keyConcepts": [
+                "人 (にん/री) लोगों के लिए",
+                "枚 (まい) चपटी वस्तुओं के लिए",
+                "本 (ほん) लंबी वस्तुओं के लिए",
+                "つ सामान्य वस्तुओं का गणक"
+              ]
+            },
+            "ar": {
+              "name": "كلمات العدّ والمصنّفات",
+              "description": "تعلّم كلمات العدّ اليابانية المستخدمة لعدّ أنواع مختلفة من الأشياء والأشخاص والحيوانات",
+              "keyConcepts": [
+                "人 (にん/り) للأشخاص",
+                "枚 (まい) للأشياء المسطحة",
+                "本 (ほん) للأشياء الطويلة",
+                "عدّاد つ للأشياء العامة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "人 (にん/り) for people",
+            "枚 (まい) for flat objects",
+            "本 (ほん) for long objects",
+            "つ counter for general items"
+          ]
+        },
+        {
+          "id": "telling-time-and-dates",
+          "translations": {
+            "en": {
+              "name": "Telling Time & Dates",
+              "description": "Learn to tell time, express dates, days of the week, and months using Japanese time-related vocabulary and structures",
+              "keyConcepts": [
+                "時 (じ) for hours and 分 (ふん) for minutes",
+                "Days of the week (月曜日〜日曜日)",
+                "Months (一月〜十二月)",
+                "Date counting (ついたち, ふつか...)"
+              ]
+            },
+            "ru": {
+              "name": "Определение времени и даты",
+              "description": "Научитесь определять время, выражать даты, дни недели и месяцы, используя японскую лексику и конструкции, связанные со временем",
+              "keyConcepts": [
+                "時 (дзи) для часов и 分 (фун) для минут",
+                "Дни недели (月曜日〜日曜日)",
+                "Месяцы (一月〜十二月)",
+                "Счёт дат (ついたち, ふつか...)"
+              ]
+            },
+            "zh": {
+              "name": "报时与日期",
+              "description": "学习使用日语时间相关词汇和结构来报时、表达日期、星期和月份",
+              "keyConcepts": [
+                "時（じ）表示小时，分（ふん）表示分钟",
+                "星期（月曜日〜日曜日）",
+                "月份（一月〜十二月）",
+                "日期计数（ついたち、ふつか…）"
+              ]
+            },
+            "es": {
+              "name": "Decir la hora y las fechas",
+              "description": "Aprenda a decir la hora, expresar fechas, días de la semana y meses usando vocabulario y estructuras japonesas relacionadas con el tiempo",
+              "keyConcepts": [
+                "時 (じ) para horas y 分 (ふん) para minutos",
+                "Días de la semana (月曜日〜日曜日)",
+                "Meses (一月〜十二月)",
+                "Conteo de fechas (ついたち, ふつか...)"
+              ]
+            },
+            "de": {
+              "name": "Uhrzeit und Datumsangaben",
+              "description": "Geben Sie Uhrzeiten, Wochentage, Monate und Daten auf Japanisch an und verwenden Sie Zeitangaben in vollständigen Sätzen",
+              "keyConcepts": [
+                "時 (じ) für Stunden und 分 (ふん) für Minuten",
+                "Wochentage (月曜日〜日曜日)",
+                "Monate (一月〜十二月)",
+                "Datumszählung (ついたち, ふつか...)"
+              ]
+            },
+            "fr": {
+              "name": "Dire l'heure et les dates",
+              "description": "Apprenez à exprimer l'heure, les jours de la semaine, les mois et les dates en japonais",
+              "keyConcepts": [
+                "時 (じ) pour les heures et 分 (ふん) pour les minutes",
+                "Jours de la semaine (月曜日〜日曜日)",
+                "Mois (一月〜十二月)",
+                "Comptage des dates (ついたち, ふつか...)"
+              ]
+            },
+            "ja": {
+              "name": "時間と日付の言い方",
+              "description": "時刻、曜日、月、日付の言い方を練習する",
+              "keyConcepts": [
+                "時（じ）と分（ふん）の時刻表現",
+                "曜日（月曜日〜日曜日）",
+                "月名（一月〜十二月）",
+                "日付の数え方（ついたち、ふつか…）"
+              ]
+            },
+            "cs": {
+              "name": "Udávání času a dat",
+              "description": "Naučte se udávat čas, vyjadřovat data, dny v týdnu a měsíce pomocí japonské slovní zásoby a struktur pro čas",
+              "keyConcepts": [
+                "時 (じ) pro hodiny a 分 (ふん) pro minuty",
+                "Dny v týdnu (月曜日〜日曜日)",
+                "Měsíce (一月〜十二月)",
+                "Počítání dat (ついたち, ふつか...)"
+              ]
+            },
+            "hi": {
+              "name": "समय और तिथियाँ बताना",
+              "description": "जापानी समय-संबंधी शब्दावली और संरचनाओं का उपयोग करके समय बताना, तिथियाँ, सप्ताह के दिन और महीने व्यक्त करना सीखें",
+              "keyConcepts": [
+                "時 (じ) घंटे और 分 (ふん) मिनट के लिए",
+                "सप्ताह के दिन (月曜日〜日曜日)",
+                "महीने (一月〜十二月)",
+                "तिथि गणना (ついたち, ふつか...)"
+              ]
+            },
+            "ar": {
+              "name": "قراءة الوقت والتواريخ",
+              "description": "تعلّم كيفية قراءة الساعة وأيام الأسبوع والأشهر والتواريخ باللغة اليابانية",
+              "keyConcepts": [
+                "時 (じ) للساعات و分 (ふん) للدقائق",
+                "أيام الأسبوع (月曜日〜日曜日)",
+                "الأشهر (一月〜十二月)",
+                "عد التواريخ (ついたち، ふつか...)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "時 (じ) for hours and 分 (ふん) for minutes",
+            "Days of the week (月曜日〜日曜日)",
+            "Months (一月〜十二月)",
+            "Date counting (ついたち, ふつか...)"
+          ]
+        },
+        {
+          "id": "shopping-and-transactions",
+          "translations": {
+            "en": {
+              "name": "Shopping & Transactions",
+              "description": "Learn essential phrases for shopping in Japan, including asking prices, making purchases, and handling money",
+              "keyConcepts": [
+                "いくらですか (How much is it?)",
+                "これ/それ/あれ demonstratives",
+                "ください (please give me)",
+                "Japanese currency and payment phrases"
+              ]
+            },
+            "ru": {
+              "name": "Покупки и сделки",
+              "description": "Изучите необходимые фразы для покупок в Японии, включая вопросы о цене, совершение покупок и обращение с деньгами",
+              "keyConcepts": [
+                "いくらですか (Сколько стоит?)",
+                "Указательные слова これ/それ/あれ",
+                "ください (пожалуйста, дайте)",
+                "Японская валюта и фразы при оплате"
+              ]
+            },
+            "zh": {
+              "name": "购物与交易",
+              "description": "学习在日本购物的基本短语，包括询问价格、购买商品和处理钱款",
+              "keyConcepts": [
+                "いくらですか（多少钱？）",
+                "これ/それ/あれ指示代词",
+                "ください（请给我）",
+                "日本货币和付款用语"
+              ]
+            },
+            "es": {
+              "name": "Compras y transacciones",
+              "description": "Aprenda frases esenciales para comprar en Japón, incluyendo preguntar precios, hacer compras y manejar dinero",
+              "keyConcepts": [
+                "いくらですか (¿Cuánto cuesta?)",
+                "Demostrativos これ/それ/あれ",
+                "ください (por favor, déme)",
+                "Moneda japonesa y frases de pago"
+              ]
+            },
+            "de": {
+              "name": "Einkaufen und Bezahlen",
+              "description": "Erlernen Sie praktische Redewendungen und Wortschatz für das Einkaufen, Fragen nach Preisen und Bezahlen in Japan",
+              "keyConcepts": [
+                "いくらですか (Wie viel kostet es?)",
+                "Demonstrativpronomen これ/それ/あれ",
+                "ください (bitte geben Sie mir)",
+                "Japanische Währung und Zahlungsausdrücke"
+              ]
+            },
+            "fr": {
+              "name": "Achats et transactions",
+              "description": "Pratiquez le vocabulaire et les expressions nécessaires pour faire des achats en japonais",
+              "keyConcepts": [
+                "いくらですか (Combien ça coûte ?)",
+                "Démonstratifs これ/それ/あれ",
+                "ください (donnez-moi s'il vous plaît)",
+                "Monnaie japonaise et expressions de paiement"
+              ]
+            },
+            "ja": {
+              "name": "買い物と取引",
+              "description": "店での値段の尋ね方、注文の仕方、支払いの表現を学ぶ",
+              "keyConcepts": [
+                "いくらですか（値段を聞く）",
+                "指示語 これ/それ/あれ",
+                "ください（お願いする）",
+                "日本の通貨と支払い表現"
+              ]
+            },
+            "cs": {
+              "name": "Nakupování a transakce",
+              "description": "Naučte se základní fráze pro nakupování v Japonsku, včetně dotazů na cenu, nákupu a zacházení s penězi",
+              "keyConcepts": [
+                "いくらですか (Kolik to stojí?)",
+                "Ukazovací zájmena これ/それ/あれ",
+                "ください (prosím dejte mi)",
+                "Japonská měna a platební fráze"
+              ]
+            },
+            "hi": {
+              "name": "खरीदारी और लेनदेन",
+              "description": "जापान में खरीदारी के लिए आवश्यक वाक्यांश सीखें, जिसमें मूल्य पूछना, खरीदारी करना और पैसों का लेनदेन शामिल है",
+              "keyConcepts": [
+                "いくらですか (कितना है?)",
+                "これ/それ/あれ निर्देशक सर्वनाम",
+                "ください (कृपया दीजिए)",
+                "जापानी मुद्रा और भुगतान वाक्यांश"
+              ]
+            },
+            "ar": {
+              "name": "التسوق والمعاملات",
+              "description": "تعلّم العبارات والمفردات اللازمة للتسوق والشراء والتعامل المالي في اليابان",
+              "keyConcepts": [
+                "いくらですか (كم الثمن؟)",
+                "أسماء الإشارة これ/それ/あれ",
+                "ください (أعطني من فضلك)",
+                "العملة اليابانية وعبارات الدفع"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "いくらですか (How much is it?)",
+            "これ/それ/あれ demonstratives",
+            "ください (please give me)",
+            "Japanese currency and payment phrases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-practice-and-culture",
+      "translations": {
+        "en": {
+          "name": "Reading Practice & Culture",
+          "description": "Develop reading skills with basic kanji, explore Japanese cultural concepts, and consolidate all learned material through review"
+        },
+        "ru": {
+          "name": "Практика чтения и культура",
+          "description": "Развивайте навыки чтения с базовыми кандзи, исследуйте японские культурные концепции и закрепите весь изученный материал через повторение"
+        },
+        "zh": {
+          "name": "阅读练习与文化",
+          "description": "通过基础汉字培养阅读技能，探索日本文化概念，并通过复习巩固所有已学内容"
+        },
+        "es": {
+          "name": "Práctica de lectura y cultura",
+          "description": "Desarrolle habilidades de lectura con kanji básico, explore conceptos culturales japoneses y consolide todo el material aprendido mediante repaso"
+        },
+        "de": {
+          "name": "Leseübungen und Kultur",
+          "description": "Verbinden Sie Ihre Sprach- und Schriftkenntnisse mit kulturellem Verständnis durch erste Kanji-Einführung, einfache Lesetexte und japanische Kulturkonzepte"
+        },
+        "fr": {
+          "name": "Pratique de lecture et culture",
+          "description": "Développez vos compétences en lecture et découvrez les aspects essentiels de la culture japonaise"
+        },
+        "ja": {
+          "name": "読解練習と文化",
+          "description": "漢字の導入、簡単な文章の読解、日本文化の理解を深める"
+        },
+        "cs": {
+          "name": "Čtení a japonská kultura",
+          "description": "Rozvíjejte čtenářské dovednosti se základními kandži, prozkoumejte japonské kulturní koncepty a upevněte veškerý naučený materiál opakováním"
+        },
+        "hi": {
+          "name": "पठन अभ्यास और संस्कृति",
+          "description": "मूल कांजी के साथ पठन कौशल विकसित करें, जापानी सांस्कृतिक अवधारणाओं का अन्वेषण करें, और समीक्षा के माध्यम से सभी सीखी गई सामग्री को समेकित करें"
+        },
+        "ar": {
+          "name": "تدريب القراءة والثقافة",
+          "description": "ممارسة القراءة بالنصوص اليابانية البسيطة واكتساب فهم أعمق للثقافة اليابانية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "introduction-to-kanji",
+          "translations": {
+            "en": {
+              "name": "Introduction to Kanji",
+              "description": "Learn the first essential kanji characters, their readings (on'yomi and kun'yomi), and basic radicals for understanding structure",
+              "keyConcepts": [
+                "Basic radicals (人, 日, 月, 木)",
+                "On'yomi vs. kun'yomi readings",
+                "First 10-15 essential kanji",
+                "Kanji stroke order principles"
+              ]
+            },
+            "ru": {
+              "name": "Введение в кандзи",
+              "description": "Выучите первые необходимые иероглифы кандзи, их чтения (онъёми и кунъёми) и базовые ключи для понимания структуры",
+              "keyConcepts": [
+                "Основные ключи (人, 日, 月, 木)",
+                "Чтения он'ёми и кун'ёми",
+                "Первые 10–15 основных кандзи",
+                "Принципы порядка черт кандзи"
+              ]
+            },
+            "zh": {
+              "name": "汉字入门",
+              "description": "学习最初的基础汉字、它们的读法（音读和训读）以及用于理解结构的基本部首",
+              "keyConcepts": [
+                "基本部首（人、日、月、木）",
+                "音读与训读",
+                "最初10-15个基本汉字",
+                "汉字笔画顺序原则"
+              ]
+            },
+            "es": {
+              "name": "Introducción al kanji",
+              "description": "Aprenda los primeros caracteres kanji esenciales, sus lecturas (on'yomi y kun'yomi) y los radicales básicos para comprender la estructura",
+              "keyConcepts": [
+                "Radicales básicos (人, 日, 月, 木)",
+                "Lecturas on'yomi vs. kun'yomi",
+                "Primeros 10-15 kanji esenciales",
+                "Principios del orden de trazos de kanji"
+              ]
+            },
+            "de": {
+              "name": "Einführung in Kanji",
+              "description": "Lernen Sie die Grundlagen des Kanji-Systems kennen, einschließlich Radikale, Strichreihenfolge und die ersten grundlegenden Schriftzeichen",
+              "keyConcepts": [
+                "Grundlegende Radikale (人, 日, 月, 木)",
+                "On'yomi- vs. Kun'yomi-Lesungen",
+                "Erste 10–15 grundlegende Kanji",
+                "Prinzipien der Kanji-Strichreihenfolge"
+              ]
+            },
+            "fr": {
+              "name": "Introduction aux kanji",
+              "description": "Découvrez les principes des kanji et apprenez les caractères les plus courants",
+              "keyConcepts": [
+                "Radicaux de base (人, 日, 月, 木)",
+                "Lectures on'yomi vs. kun'yomi",
+                "10 à 15 premiers kanji essentiels",
+                "Principes de l'ordre des traits des kanji"
+              ]
+            },
+            "ja": {
+              "name": "漢字入門",
+              "description": "漢字の成り立ち、部首の役割、基本的な漢字の読み書きを学ぶ",
+              "keyConcepts": [
+                "基本部首（人・日・月・木）",
+                "音読みと訓読み",
+                "最初に覚える漢字10〜15字",
+                "漢字の筆順の原則"
+              ]
+            },
+            "cs": {
+              "name": "Úvod do kandži",
+              "description": "Naučte se první nezbytné znaky kandži, jejich čtení (on'jomi a kun'jomi) a základní radikály pro pochopení struktury",
+              "keyConcepts": [
+                "Základní radikály (人, 日, 月, 木)",
+                "Čtení on'jomi vs. kun'jomi",
+                "Prvních 10–15 základních kandži",
+                "Zásady pořadí tahů kandži"
+              ]
+            },
+            "hi": {
+              "name": "कांजी का परिचय",
+              "description": "पहले आवश्यक कांजी अक्षर, उनके पठन (ओन्योमि और कुन्योमि), और संरचना समझने के लिए मूल मूलक सीखें",
+              "keyConcepts": [
+                "मूल मूलक (人, 日, 月, 木)",
+                "ओन्योमि बनाम कुन्योमि पठन",
+                "पहले 10-15 आवश्यक काँजी",
+                "काँजी स्ट्रोक क्रम सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "مقدمة في الكانجي",
+              "description": "تعلّم أساسيات نظام الكانجي بما في ذلك الجذور والقراءات المتعددة وأهم الرموز للمبتدئين",
+              "keyConcepts": [
+                "الجذور الأساسية (人، 日، 月، 木)",
+                "قراءة أون-يومي مقابل كون-يومي",
+                "أول 10-15 كانجي أساسية",
+                "مبادئ ترتيب خطوط الكانجي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Basic radicals (人, 日, 月, 木)",
+            "On'yomi vs. kun'yomi readings",
+            "First 10-15 essential kanji",
+            "Kanji stroke order principles"
+          ]
+        },
+        {
+          "id": "reading-simple-texts",
+          "translations": {
+            "en": {
+              "name": "Reading Simple Texts",
+              "description": "Practice reading short passages that combine hiragana, katakana, and basic kanji, building reading fluency and comprehension",
+              "keyConcepts": [
+                "Mixed script reading",
+                "Context clues for comprehension",
+                "Furigana reading aid",
+                "Short self-introduction texts"
+              ]
+            },
+            "ru": {
+              "name": "Чтение простых текстов",
+              "description": "Практикуйте чтение коротких текстов, сочетающих хирагану, катакану и базовые кандзи, развивая беглость и понимание при чтении",
+              "keyConcepts": [
+                "Чтение смешанных письменностей",
+                "Контекстные подсказки для понимания",
+                "Фуригана как помощь при чтении",
+                "Короткие тексты-самопрезентации"
+              ]
+            },
+            "zh": {
+              "name": "阅读简单文本",
+              "description": "练习阅读结合平假名、片假名和基础汉字的短文，提高阅读流利度和理解力",
+              "keyConcepts": [
+                "混合字体阅读",
+                "理解的语境线索",
+                "振假名阅读辅助",
+                "简短自我介绍文本"
+              ]
+            },
+            "es": {
+              "name": "Lectura de textos simples",
+              "description": "Practique la lectura de pasajes cortos que combinan hiragana, katakana y kanji básico, desarrollando fluidez y comprensión lectora",
+              "keyConcepts": [
+                "Lectura de escritura mixta",
+                "Pistas contextuales para comprensión",
+                "Furigana como ayuda de lectura",
+                "Textos cortos de autopresentación"
+              ]
+            },
+            "de": {
+              "name": "Einfache Texte lesen",
+              "description": "Lesen Sie einfache japanische Texte, die Hiragana, Katakana und grundlegende Kanji kombinieren, und erweitern Sie Ihr Leseverständnis",
+              "keyConcepts": [
+                "Lesen gemischter Schriften",
+                "Kontexthinweise zum Verständnis",
+                "Furigana als Lesehilfe",
+                "Kurze Selbstvorstellungstexte"
+              ]
+            },
+            "fr": {
+              "name": "Lire des textes simples",
+              "description": "Pratiquez la lecture de textes simples en japonais en utilisant hiragana, katakana et kanji de base",
+              "keyConcepts": [
+                "Lecture d'écriture mixte",
+                "Indices contextuels de compréhension",
+                "Aide à la lecture par furigana",
+                "Courts textes d'auto-présentation"
+              ]
+            },
+            "ja": {
+              "name": "簡単な文章を読む",
+              "description": "ひらがな、カタカナ、基本漢字を使った短い文章を読む練習をする",
+              "keyConcepts": [
+                "混合表記の読解",
+                "文脈からの読み取り",
+                "ふりがなを活用した読み方",
+                "短い自己紹介文"
+              ]
+            },
+            "cs": {
+              "name": "Čtení jednoduchých textů",
+              "description": "Procvičte si čtení krátkých pasáží kombinujících hiraganu, katakanu a základní kandži k budování plynulosti a porozumění",
+              "keyConcepts": [
+                "Čtení smíšeného písma",
+                "Kontextové nápovědy pro porozumění",
+                "Furigana jako čtecí pomůcka",
+                "Krátké texty sebepředstavení"
+              ]
+            },
+            "hi": {
+              "name": "सरल पाठ पढ़ना",
+              "description": "हिरागाना, कटाकाना और मूल कांजी को मिलाकर छोटे अनुच्छेद पढ़ने का अभ्यास करें, पठन प्रवाह और बोध का निर्माण करें",
+              "keyConcepts": [
+                "मिश्रित लिपि पठन",
+                "समझ के लिए संदर्भ संकेत",
+                "फ़ुरिगाना पठन सहायता",
+                "लघु आत्म-परिचय पाठ"
+              ]
+            },
+            "ar": {
+              "name": "قراءة النصوص البسيطة",
+              "description": "التدرب على قراءة وفهم نصوص يابانية بسيطة تجمع بين الهيراغانا والكاتاكانا والكانجي الأساسي",
+              "keyConcepts": [
+                "قراءة النصوص المختلطة",
+                "أدلة السياق للفهم",
+                "فوريغانا كمساعد للقراءة",
+                "نصوص تعريف شخصي قصيرة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Mixed script reading",
+            "Context clues for comprehension",
+            "Furigana reading aid",
+            "Short self-introduction texts"
+          ]
+        },
+        {
+          "id": "japanese-cultural-concepts",
+          "translations": {
+            "en": {
+              "name": "Japanese Cultural Concepts",
+              "description": "Explore key cultural concepts that shape Japanese communication, including uchi/soto, keigo levels, and seasonal awareness",
+              "keyConcepts": [
+                "Uchi/soto (in-group/out-group)",
+                "Keigo politeness levels overview",
+                "Seasonal greetings and customs",
+                "Gift-giving and social norms"
+              ]
+            },
+            "ru": {
+              "name": "Японские культурные концепции",
+              "description": "Исследуйте ключевые культурные концепции, формирующие японское общение, включая ути/сото, уровни кэйго и сезонное восприятие",
+              "keyConcepts": [
+                "Ути/сото (свои/чужие)",
+                "Обзор уровней вежливости кэйго",
+                "Сезонные приветствия и обычаи",
+                "Дарение подарков и социальные нормы"
+              ]
+            },
+            "zh": {
+              "name": "日本文化概念",
+              "description": "探索塑造日语交流方式的关键文化概念，包括内/外意识、敬语层次和季节意识",
+              "keyConcepts": [
+                "内/外（自己人/外人）",
+                "敬语礼貌等级概述",
+                "季节问候与习俗",
+                "送礼与社会规范"
+              ]
+            },
+            "es": {
+              "name": "Conceptos culturales japoneses",
+              "description": "Explore conceptos culturales clave que configuran la comunicación japonesa, incluyendo uchi/soto, los niveles de keigo y la conciencia estacional",
+              "keyConcepts": [
+                "Uchi/soto (grupo interno/externo)",
+                "Niveles de cortesía keigo",
+                "Saludos estacionales y costumbres",
+                "Obsequios y normas sociales"
+              ]
+            },
+            "de": {
+              "name": "Japanische Kulturkonzepte",
+              "description": "Entdecken Sie wesentliche japanische Kulturkonzepte wie Höflichkeit, Gruppenharmonie und jahreszeitliches Bewusstsein, die die Sprache durchdringen",
+              "keyConcepts": [
+                "Uchi/Soto (Innengruppe/Außengruppe)",
+                "Überblick über Keigo-Höflichkeitsstufen",
+                "Saisonale Grüße und Bräuche",
+                "Geschenke und soziale Normen"
+              ]
+            },
+            "fr": {
+              "name": "Concepts culturels japonais",
+              "description": "Découvrez les concepts culturels clés qui enrichissent la compréhension de la langue japonaise",
+              "keyConcepts": [
+                "Uchi/soto (groupe interne/externe)",
+                "Aperçu des niveaux de politesse keigo",
+                "Salutations saisonnières et coutumes",
+                "Cadeaux et normes sociales"
+              ]
+            },
+            "ja": {
+              "name": "日本の文化的概念",
+              "description": "「わび」「さび」「おもてなし」など、日本文化の重要な概念を理解する",
+              "keyConcepts": [
+                "ウチ/ソト（内集団/外集団）",
+                "敬語の概要",
+                "季節の挨拶と慣習",
+                "贈答文化と社会規範"
+              ]
+            },
+            "cs": {
+              "name": "Japonské kulturní koncepty",
+              "description": "Prozkoumejte klíčové kulturní koncepty, které formují japonskou komunikaci, včetně uči/soto, úrovní keigo a sezónního povědomí",
+              "keyConcepts": [
+                "Uči/soto (vnitřní/vnější skupina)",
+                "Přehled úrovní zdvořilosti keigo",
+                "Sezónní pozdravy a zvyky",
+                "Dárcovství a společenské normy"
+              ]
+            },
+            "hi": {
+              "name": "जापानी सांस्कृतिक अवधारणाएँ",
+              "description": "उची/सोतो, केइगो स्तर और ऋतु संबंधी जागरूकता सहित जापानी संचार को आकार देने वाली प्रमुख सांस्कृतिक अवधारणाओं का अन्वेषण करें",
+              "keyConcepts": [
+                "उची/सोतो (अपना समूह/बाहरी समूह)",
+                "केइगो विनम्रता स्तर अवलोकन",
+                "मौसमी अभिवादन और रीति-रिवाज़",
+                "उपहार देना और सामाजिक मानदंड"
+              ]
+            },
+            "ar": {
+              "name": "المفاهيم الثقافية اليابانية",
+              "description": "فهم المفاهيم الثقافية الأساسية كاحترام التراتبية والتواضع والانسجام الجماعي وتأثيرها على اللغة",
+              "keyConcepts": [
+                "أوتشي/سوتو (المجموعة الداخلية/الخارجية)",
+                "نظرة عامة على مستويات التأدب كيغو",
+                "التحيات الموسمية والعادات",
+                "تقديم الهدايا والأعراف الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Uchi/soto (in-group/out-group)",
+            "Keigo politeness levels overview",
+            "Seasonal greetings and customs",
+            "Gift-giving and social norms"
+          ]
+        },
+        {
+          "id": "comprehensive-review-and-practice",
+          "translations": {
+            "en": {
+              "name": "Comprehensive Review & Practice",
+              "description": "Consolidate all grammar, vocabulary, and writing skills from the course through integrated review exercises and conversation scenarios",
+              "keyConcepts": [
+                "Grammar review across all topics",
+                "Hiragana and katakana fluency check",
+                "Integrated conversation practice",
+                "Self-assessment and next steps"
+              ]
+            },
+            "ru": {
+              "name": "Комплексное повторение и практика",
+              "description": "Закрепите всю грамматику, лексику и навыки письма курса с помощью комплексных повторительных упражнений и разговорных сценариев",
+              "keyConcepts": [
+                "Повторение грамматики по всем темам",
+                "Проверка беглости хираганы и катаканы",
+                "Комплексная разговорная практика",
+                "Самооценка и дальнейшие шаги"
+              ]
+            },
+            "zh": {
+              "name": "综合复习与练习",
+              "description": "通过综合复习练习和会话场景巩固课程中的所有语法、词汇和书写技能",
+              "keyConcepts": [
+                "所有主题语法复习",
+                "平假名和片假名流利度检测",
+                "综合会话练习",
+                "自我评估与下一步"
+              ]
+            },
+            "es": {
+              "name": "Repaso integral y práctica",
+              "description": "Consolide toda la gramática, el vocabulario y las habilidades de escritura del curso mediante ejercicios de repaso integrados y escenarios de conversación",
+              "keyConcepts": [
+                "Repaso gramatical de todos los temas",
+                "Verificación de fluidez en hiragana y katakana",
+                "Práctica de conversación integrada",
+                "Autoevaluación y próximos pasos"
+              ]
+            },
+            "de": {
+              "name": "Umfassende Wiederholung und Übung",
+              "description": "Festigen Sie alle erlernten Fähigkeiten in einer umfassenden Wiederholung mit integrierten Lese-, Schreib- und Konversationsübungen",
+              "keyConcepts": [
+                "Grammatikwiederholung aller Themen",
+                "Hiragana- und Katakana-Flüssigkeitscheck",
+                "Integrierte Konversationsübung",
+                "Selbsteinschätzung und nächste Schritte"
+              ]
+            },
+            "fr": {
+              "name": "Révision complète et pratique",
+              "description": "Consolidez vos connaissances à travers des exercices de révision couvrant tous les sujets abordés",
+              "keyConcepts": [
+                "Révision grammaticale de tous les sujets",
+                "Vérification de la maîtrise hiragana et katakana",
+                "Pratique conversationnelle intégrée",
+                "Auto-évaluation et prochaines étapes"
+              ]
+            },
+            "ja": {
+              "name": "総合復習と練習",
+              "description": "学んだ文法、語彙、文化知識を統合した総合的な復習を行う",
+              "keyConcepts": [
+                "全トピックの文法復習",
+                "ひらがな・カタカナの習熟度チェック",
+                "総合会話練習",
+                "自己評価と次のステップ"
+              ]
+            },
+            "cs": {
+              "name": "Komplexní opakování a procvičování",
+              "description": "Upevněte veškerou gramatiku, slovní zásobu a písemné dovednosti z kurzu prostřednictvím integrovaných opakujících cvičení a konverzačních scénářů",
+              "keyConcepts": [
+                "Opakování gramatiky ze všech témat",
+                "Kontrola plynulosti hiragany a katakany",
+                "Integrovaný konverzační nácvik",
+                "Sebehodnocení a další kroky"
+              ]
+            },
+            "hi": {
+              "name": "व्यापक समीक्षा और अभ्यास",
+              "description": "एकीकृत समीक्षा अभ्यासों और वार्तालाप परिदृश्यों के माध्यम से पाठ्यक्रम की सभी व्याकरण, शब्दावली और लेखन कौशल को समेकित करें",
+              "keyConcepts": [
+                "सभी विषयों की व्याकरण समीक्षा",
+                "हिरागाना और काताकाना प्रवाहिता जाँच",
+                "समेकित वार्तालाप अभ्यास",
+                "आत्म-मूल्यांकन और अगले कदम"
+              ]
+            },
+            "ar": {
+              "name": "مراجعة شاملة وتدريب",
+              "description": "مراجعة شاملة لجميع ما تمّ تعلّمه مع تمارين تطبيقية متكاملة لتعزيز المهارات",
+              "keyConcepts": [
+                "مراجعة القواعد عبر جميع المواضيع",
+                "اختبار الطلاقة في هيراغانا وكاتاكانا",
+                "ممارسة محادثة متكاملة",
+                "تقييم ذاتي والخطوات التالية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Grammar review across all topics",
+            "Hiragana and katakana fluency check",
+            "Integrated conversation practice",
+            "Self-assessment and next steps"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4117 @@
+{
+  "id": "calculus-i",
+  "translations": {
+    "en": {
+      "name": "Calculus I",
+      "description": "Master limits, derivatives, and integrals following a standard university single-variable calculus curriculum"
+    },
+    "ru": {
+      "name": "Математический анализ I",
+      "description": "Освойте пределы, производные и интегралы по стандартной университетской программе"
+    },
+    "zh": {
+      "name": "微积分 I",
+      "description": "掌握极限、导数和积分，遵循标准大学单变量微积分课程"
+    },
+    "es": {
+      "name": "Cálculo I",
+      "description": "Domine límites, derivadas e integrales siguiendo un programa universitario estándar de cálculo en una variable"
+    },
+    "de": {
+      "name": "Analysis I",
+      "description": "Beherrschen Sie Grenzwerte, Ableitungen und Integrale nach dem Lehrplan eines universitären Einführungskurses in die Analysis einer Veränderlichen"
+    },
+    "fr": {
+      "name": "Calcul différentiel et intégral I",
+      "description": "Maîtrisez le calcul à une variable, des limites et de la continuité aux dérivées et intégrales, en suivant un programme standard de première année universitaire de mathématiques"
+    },
+    "ja": {
+      "name": "微積分 I",
+      "description": "標準的な大学一変数微積分カリキュラムに沿って、極限・導関数・積分を体系的に習得する"
+    },
+    "cs": {
+      "name": "Matematická analýza I",
+      "description": "Osvojte si limity, derivace a integrály v souladu se standardním univerzitním kurzem analýzy funkcí jedné proměnné"
+    },
+    "hi": {
+      "name": "कलन I",
+      "description": "मानक विश्वविद्यालय एकल-चर कलन पाठ्यक्रम के अनुसार सीमाओं, अवकलजों और समाकलों में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "التفاضل والتكامل ١",
+      "description": "أتقن النهايات والمشتقات والتكاملات وفقاً لمنهج جامعي معياري في التفاضل والتكامل أحادي المتغير"
+    }
+  },
+  "category": "Mathematics",
+  "iconEmoji": "∫",
+  "iconImage": "assets/roadmaps/icons/calculus-i.png",
+  "estimatedHours": 55,
+  "difficulty": "Intermediate",
+  "tags": [
+    "calculus",
+    "mathematics",
+    "derivatives",
+    "integrals",
+    "limits",
+    "math",
+    "STEM"
+  ],
+  "sections": [
+    {
+      "id": "limits-continuity",
+      "translations": {
+        "en": {
+          "name": "Limits & Continuity",
+          "description": "Develop a rigorous understanding of limits, continuity, and the foundational concepts underlying all of calculus"
+        },
+        "ru": {
+          "name": "Пределы и непрерывность",
+          "description": "Сформируйте строгое понимание пределов, непрерывности и фундаментальных концепций, лежащих в основе всего математического анализа"
+        },
+        "zh": {
+          "name": "极限与连续性",
+          "description": "建立对极限、连续性以及微积分所有基础概念的严格理解"
+        },
+        "es": {
+          "name": "Límites y continuidad",
+          "description": "Desarrolle una comprensión rigurosa de los límites, la continuidad y los conceptos fundamentales que sustentan todo el cálculo"
+        },
+        "de": {
+          "name": "Grenzwerte und Stetigkeit",
+          "description": "Entwickeln Sie ein rigoroses Verständnis von Grenzwerten, Stetigkeit und den grundlegenden Konzepten, auf denen die gesamte Analysis aufbaut"
+        },
+        "fr": {
+          "name": "Limites et continuité",
+          "description": "Les fondements du calcul : le comportement des fonctions à l'approche d'une valeur, la notion formelle de limite et les conditions de continuité"
+        },
+        "ja": {
+          "name": "極限と連続性",
+          "description": "微積分の基礎をなす極限の厳密な理解と関数の連続性の概念を身につける"
+        },
+        "cs": {
+          "name": "Limity a spojitost",
+          "description": "Vybudujte si rigorózní porozumění limitám, spojitosti a základním pojmům, na nichž stojí celá matematická analýza"
+        },
+        "hi": {
+          "name": "सीमाएँ और सातत्य",
+          "description": "सीमाओं, सातत्य और कलन की सभी आधारभूत अवधारणाओं की सख्त समझ विकसित करें"
+        },
+        "ar": {
+          "name": "النهايات والاتصال",
+          "description": "ابنِ أساساً متيناً في مفهوم النهايات وقوانينها والاتصال والسلوك التقاربي للدوال"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "intro-limits",
+          "translations": {
+            "en": {
+              "name": "Introduction to Limits",
+              "description": "Understand what it means for a function to approach a value and learn to evaluate limits graphically and numerically",
+              "keyConcepts": [
+                "limit definition",
+                "approaching a value",
+                "one-sided limits",
+                "limit notation",
+                "graphical limits"
+              ]
+            },
+            "ru": {
+              "name": "Введение в пределы",
+              "description": "Поймите, что означает стремление функции к значению, и научитесь вычислять пределы графически и численно",
+              "keyConcepts": [
+                "определение предела",
+                "приближение к значению",
+                "односторонние пределы",
+                "запись предела",
+                "графическое определение предела"
+              ]
+            },
+            "zh": {
+              "name": "极限简介",
+              "description": "理解函数趋近于某个值的含义，学习通过图形和数值方法求极限",
+              "keyConcepts": [
+                "极限的定义",
+                "趋近于某值",
+                "单侧极限",
+                "极限符号",
+                "图形求极限"
+              ]
+            },
+            "es": {
+              "name": "Introducción a los límites",
+              "description": "Comprenda qué significa que una función se aproxime a un valor y aprenda a evaluar límites gráfica y numéricamente",
+              "keyConcepts": [
+                "definición de límite",
+                "aproximación a un valor",
+                "límites unilaterales",
+                "notación de límites",
+                "límites gráficos"
+              ]
+            },
+            "de": {
+              "name": "Einführung in Grenzwerte",
+              "description": "Verstehen Sie, was es bedeutet, wenn eine Funktion sich einem Wert annähert, und lernen Sie, Grenzwerte grafisch und numerisch zu bestimmen",
+              "keyConcepts": [
+                "Definition des Grenzwerts",
+                "Annäherung an einen Wert",
+                "einseitige Grenzwerte",
+                "Grenzwertschreibweise",
+                "grafische Grenzwerte"
+              ]
+            },
+            "fr": {
+              "name": "Le concept de limite",
+              "description": "Introduction intuitive aux limites comme description du comportement d'une fonction lorsque la variable d'entrée s'approche d'une valeur donnée",
+              "keyConcepts": [
+                "définition de la limite",
+                "approche d'une valeur",
+                "limites à gauche et à droite",
+                "notation des limites",
+                "limites graphiques"
+              ]
+            },
+            "ja": {
+              "name": "極限の直観的理解",
+              "description": "関数の極限の概念をグラフや数表を用いて直観的に理解する",
+              "keyConcepts": [
+                "極限の定義",
+                "ある値への接近",
+                "片側極限",
+                "極限の記法",
+                "グラフによる極限"
+              ]
+            },
+            "cs": {
+              "name": "Úvod do limit",
+              "description": "Pochopte, co znamená, že se funkce blíží k určité hodnotě, a naučte se vyhodnocovat limity graficky a numericky",
+              "keyConcepts": [
+                "definice limity",
+                "přiblížení k hodnotě",
+                "jednostranné limity",
+                "zápis limity",
+                "grafické limity"
+              ]
+            },
+            "hi": {
+              "name": "सीमाओं का परिचय",
+              "description": "किसी फलन का मान के निकट पहुँचने का अर्थ समझें और ग्राफ़ तथा संख्यात्मक विधियों से सीमाओं का मूल्यांकन करें",
+              "keyConcepts": [
+                "सीमा की परिभाषा",
+                "किसी मान की ओर पहुँचना",
+                "एकपक्षीय सीमाएँ",
+                "सीमा संकेतन",
+                "आलेखीय सीमाएँ"
+              ]
+            },
+            "ar": {
+              "name": "مقدمة في النهايات",
+              "description": "تعرّف على مفهوم النهاية بوصفه حجر الأساس في التفاضل والتكامل، وافهم النهايات أحادية الجانب ووجود النهاية.",
+              "keyConcepts": [
+                "تعريف النهاية",
+                "الاقتراب من قيمة",
+                "النهايات من جانب واحد",
+                "ترميز النهايات",
+                "النهايات بيانياً"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "limit definition",
+            "approaching a value",
+            "one-sided limits",
+            "limit notation",
+            "graphical limits"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "limit-laws",
+          "translations": {
+            "en": {
+              "name": "Limit Laws & Computation",
+              "description": "Master the algebraic laws of limits and techniques for computing limits by direct substitution and manipulation",
+              "keyConcepts": [
+                "sum law",
+                "product law",
+                "quotient law",
+                "direct substitution",
+                "algebraic manipulation"
+              ]
+            },
+            "ru": {
+              "name": "Законы пределов и вычисления",
+              "description": "Освойте алгебраические законы пределов и методы вычисления пределов подстановкой и алгебраическими преобразованиями",
+              "keyConcepts": [
+                "закон суммы",
+                "закон произведения",
+                "закон частного",
+                "прямая подстановка",
+                "алгебраические преобразования"
+              ]
+            },
+            "zh": {
+              "name": "极限运算法则",
+              "description": "掌握极限的代数运算法则以及通过直接代入和代数化简求极限的技巧",
+              "keyConcepts": [
+                "求和法则",
+                "乘积法则",
+                "商法则",
+                "直接代入",
+                "代数化简"
+              ]
+            },
+            "es": {
+              "name": "Leyes y cálculo de límites",
+              "description": "Domine las leyes algebraicas de los límites y las técnicas para calcularlos mediante sustitución directa y manipulación algebraica",
+              "keyConcepts": [
+                "ley de la suma",
+                "ley del producto",
+                "ley del cociente",
+                "sustitución directa",
+                "manipulación algebraica"
+              ]
+            },
+            "de": {
+              "name": "Grenzwertregeln und Berechnung",
+              "description": "Beherrschen Sie die algebraischen Grenzwertregeln und Techniken zur Berechnung von Grenzwerten durch direkte Substitution und Umformung",
+              "keyConcepts": [
+                "Summenregel",
+                "Produktregel",
+                "Quotientenregel",
+                "direkte Substitution",
+                "algebraische Umformung"
+              ]
+            },
+            "fr": {
+              "name": "Lois sur les limites et calcul",
+              "description": "Les propriétés algébriques des limites — somme, produit, quotient — et les techniques d'évaluation par substitution, factorisation et rationalisation",
+              "keyConcepts": [
+                "loi de la somme",
+                "loi du produit",
+                "loi du quotient",
+                "substitution directe",
+                "manipulation algébrique"
+              ]
+            },
+            "ja": {
+              "name": "極限の計算法則",
+              "description": "極限の四則演算法則や代入法、因数分解法など基本的な計算技法を学ぶ",
+              "keyConcepts": [
+                "和の法則",
+                "積の法則",
+                "商の法則",
+                "直接代入",
+                "代数的変形"
+              ]
+            },
+            "cs": {
+              "name": "Pravidla pro limity a výpočty",
+              "description": "Osvojte si algebraická pravidla pro limity a techniky výpočtu limit přímou substitucí a algebraickými úpravami",
+              "keyConcepts": [
+                "pravidlo součtu",
+                "pravidlo součinu",
+                "pravidlo podílu",
+                "přímá substituce",
+                "algebraická úprava"
+              ]
+            },
+            "hi": {
+              "name": "सीमा के नियम और गणना",
+              "description": "सीमाओं के बीजगणितीय नियमों और प्रत्यक्ष प्रतिस्थापन द्वारा सीमा गणना की तकनीकों में महारत हासिल करें",
+              "keyConcepts": [
+                "योग नियम",
+                "गुणनफल नियम",
+                "भागफल नियम",
+                "प्रत्यक्ष प्रतिस्थापन",
+                "बीजगणितीय संशोधन"
+              ]
+            },
+            "ar": {
+              "name": "قوانين النهايات وحسابها",
+              "description": "طبّق قوانين النهايات لحساب النهايات جبرياً بما في ذلك نهايات المقادير كثيرة الحدود والنسبية والجذرية.",
+              "keyConcepts": [
+                "قانون المجموع",
+                "قانون الجداء",
+                "قانون القسمة",
+                "التعويض المباشر",
+                "التلاعب الجبري"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "sum law",
+            "product law",
+            "quotient law",
+            "direct substitution",
+            "algebraic manipulation"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "squeeze-theorem",
+          "translations": {
+            "en": {
+              "name": "Squeeze Theorem & Special Limits",
+              "description": "Apply the Squeeze Theorem and evaluate important special limits including sin(x)/x and indeterminate forms",
+              "keyConcepts": [
+                "squeeze theorem",
+                "sin(x)/x limit",
+                "indeterminate forms",
+                "limits involving infinity",
+                "(1-cos(x))/x limit"
+              ]
+            },
+            "ru": {
+              "name": "Теорема о сжатии и специальные пределы",
+              "description": "Применяйте теорему о сжатии и вычисляйте важные специальные пределы, включая sin(x)/x и неопределённые формы",
+              "keyConcepts": [
+                "теорема о зажатой функции",
+                "предел sin(x)/x",
+                "неопределённые формы",
+                "пределы с бесконечностью",
+                "предел (1-cos(x))/x"
+              ]
+            },
+            "zh": {
+              "name": "夹逼定理与特殊极限",
+              "description": "应用夹逼定理，计算重要的特殊极限，包括 sin(x)/x 和不定型",
+              "keyConcepts": [
+                "夹逼定理",
+                "sin(x)/x的极限",
+                "不定式",
+                "含无穷的极限",
+                "(1-cos(x))/x的极限"
+              ]
+            },
+            "es": {
+              "name": "Teorema del emparedado y límites especiales",
+              "description": "Aplique el teorema del emparedado y evalúe límites especiales importantes como sin(x)/x y formas indeterminadas",
+              "keyConcepts": [
+                "teorema del sándwich",
+                "límite de sin(x)/x",
+                "formas indeterminadas",
+                "límites con infinito",
+                "límite de (1-cos(x))/x"
+              ]
+            },
+            "de": {
+              "name": "Einschließungssatz und spezielle Grenzwerte",
+              "description": "Wenden Sie den Einschließungssatz an und berechnen Sie wichtige spezielle Grenzwerte wie sin(x)/x und unbestimmte Ausdrücke",
+              "keyConcepts": [
+                "Einschnürungssatz",
+                "Grenzwert von sin(x)/x",
+                "unbestimmte Formen",
+                "Grenzwerte mit Unendlich",
+                "Grenzwert von (1-cos(x))/x"
+              ]
+            },
+            "fr": {
+              "name": "Limites faisant intervenir l'infini",
+              "description": "Les limites lorsque x tend vers l'infini ou lorsque la fonction tend vers l'infini, les asymptotes horizontales et verticales et le comportement à l'extrémité",
+              "keyConcepts": [
+                "théorème des gendarmes",
+                "limite de sin(x)/x",
+                "formes indéterminées",
+                "limites à l'infini",
+                "limite de (1-cos(x))/x"
+              ]
+            },
+            "ja": {
+              "name": "はさみうちの原理",
+              "description": "はさみうちの定理を用いて極限を求める方法を理解し応用する",
+              "keyConcepts": [
+                "はさみうちの定理",
+                "sin(x)/xの極限",
+                "不定形",
+                "無限大を含む極限",
+                "(1-cos(x))/xの極限"
+              ]
+            },
+            "cs": {
+              "name": "Věta o sevření a speciální limity",
+              "description": "Aplikujte větu o sevření a vyhodnoťte důležité speciální limity včetně sin(x)/x a neurčitých výrazů",
+              "keyConcepts": [
+                "věta o dvou policajtech",
+                "limita sin(x)/x",
+                "neurčité výrazy",
+                "limity s nekonečnem",
+                "limita (1-cos(x))/x"
+              ]
+            },
+            "hi": {
+              "name": "सैंडविच प्रमेय और विशेष सीमाएँ",
+              "description": "सैंडविच प्रमेय लागू करें और sin(x)/x तथा अनिश्चित रूपों सहित महत्वपूर्ण विशेष सीमाओं का मूल्यांकन करें",
+              "keyConcepts": [
+                "सैंडविच प्रमेय",
+                "sin(x)/x की सीमा",
+                "अनिर्धारित रूप",
+                "अनंत वाली सीमाएँ",
+                "(1-cos(x))/x की सीमा"
+              ]
+            },
+            "ar": {
+              "name": "نظرية الحصر والنهايات الخاصة",
+              "description": "استخدم نظرية الحصر لحساب النهايات واستكشف النهايات المثلثية الأساسية مثل sin(x)/x.",
+              "keyConcepts": [
+                "نظرية الحصر",
+                "نهاية sin(x)/x",
+                "الأشكال غير المحددة",
+                "النهايات عند اللانهاية",
+                "نهاية (1-cos(x))/x"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "squeeze theorem",
+            "sin(x)/x limit",
+            "indeterminate forms",
+            "limits involving infinity",
+            "(1-cos(x))/x limit"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "continuity",
+          "translations": {
+            "en": {
+              "name": "Continuity",
+              "description": "Define continuity at a point and on an interval, classify discontinuities, and apply the Intermediate Value Theorem",
+              "keyConcepts": [
+                "continuous function",
+                "types of discontinuity",
+                "intermediate value theorem",
+                "continuity rules",
+                "removable discontinuity"
+              ]
+            },
+            "ru": {
+              "name": "Непрерывность",
+              "description": "Определите непрерывность в точке и на интервале, классифицируйте разрывы и применяйте теорему о промежуточном значении",
+              "keyConcepts": [
+                "непрерывная функция",
+                "типы разрывов",
+                "теорема о промежуточном значении",
+                "правила непрерывности",
+                "устранимый разрыв"
+              ]
+            },
+            "zh": {
+              "name": "连续性",
+              "description": "定义点连续性和区间连续性，分类间断点类型，并应用介值定理",
+              "keyConcepts": [
+                "连续函数",
+                "间断点类型",
+                "介值定理",
+                "连续性法则",
+                "可去间断点"
+              ]
+            },
+            "es": {
+              "name": "Continuidad",
+              "description": "Defina la continuidad en un punto y en un intervalo, clasifique las discontinuidades y aplique el teorema del valor intermedio",
+              "keyConcepts": [
+                "función continua",
+                "tipos de discontinuidad",
+                "teorema del valor intermedio",
+                "reglas de continuidad",
+                "discontinuidad removible"
+              ]
+            },
+            "de": {
+              "name": "Stetigkeit",
+              "description": "Definieren Sie Stetigkeit in einem Punkt und auf einem Intervall, klassifizieren Sie Unstetigkeiten und wenden Sie den Zwischenwertsatz an",
+              "keyConcepts": [
+                "stetige Funktion",
+                "Unstetigkeitsarten",
+                "Zwischenwertsatz",
+                "Stetigkeitsregeln",
+                "hebbare Unstetigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Continuité et ses conséquences",
+              "description": "La définition de la continuité en un point et sur un intervalle, les types de discontinuités et le théorème des valeurs intermédiaires",
+              "keyConcepts": [
+                "fonction continue",
+                "types de discontinuité",
+                "théorème des valeurs intermédiaires",
+                "règles de continuité",
+                "discontinuité éliminable"
+              ]
+            },
+            "ja": {
+              "name": "連続性",
+              "description": "関数の連続性の定義、連続関数の性質、中間値の定理を学ぶ",
+              "keyConcepts": [
+                "連続関数",
+                "不連続の種類",
+                "中間値の定理",
+                "連続性の規則",
+                "除去可能な不連続"
+              ]
+            },
+            "cs": {
+              "name": "Spojitost",
+              "description": "Definujte spojitost v bodě a na intervalu, klasifikujte nespojitosti a aplikujte větu o střední hodnotě",
+              "keyConcepts": [
+                "spojitá funkce",
+                "typy nespojitosti",
+                "věta o střední hodnotě",
+                "pravidla spojitosti",
+                "odstranitelná nespojitost"
+              ]
+            },
+            "hi": {
+              "name": "सातत्य",
+              "description": "बिंदु और अंतराल पर सातत्य की परिभाषा दें, असातत्य का वर्गीकरण करें और मध्यमान प्रमेय लागू करें",
+              "keyConcepts": [
+                "सतत फलन",
+                "असातत्य के प्रकार",
+                "मध्यवर्ती मान प्रमेय",
+                "सातत्य के नियम",
+                "निवार्य असातत्य"
+              ]
+            },
+            "ar": {
+              "name": "الاتصال",
+              "description": "عرّف الاتصال عند نقطة وعلى فترة، وصنّف أنواع عدم الاتصال وطبّق نظرية القيمة الوسيطة.",
+              "keyConcepts": [
+                "الدالة المتصلة",
+                "أنواع عدم الاتصال",
+                "نظرية القيمة المتوسطة",
+                "قواعد الاتصال",
+                "عدم اتصال قابل للإزالة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "continuous function",
+            "types of discontinuity",
+            "intermediate value theorem",
+            "continuity rules",
+            "removable discontinuity"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "limits-infinity",
+          "translations": {
+            "en": {
+              "name": "Limits at Infinity",
+              "description": "Analyze end behavior of functions, determine horizontal and vertical asymptotes, and evaluate limits at infinity",
+              "keyConcepts": [
+                "horizontal asymptotes",
+                "end behavior",
+                "dominant terms",
+                "limits at infinity",
+                "vertical asymptotes"
+              ]
+            },
+            "ru": {
+              "name": "Пределы на бесконечности",
+              "description": "Анализируйте поведение функций на бесконечности, определяйте горизонтальные и вертикальные асимптоты",
+              "keyConcepts": [
+                "горизонтальные асимптоты",
+                "поведение на бесконечности",
+                "доминирующие члены",
+                "пределы на бесконечности",
+                "вертикальные асимптоты"
+              ]
+            },
+            "zh": {
+              "name": "无穷远处的极限",
+              "description": "分析函数的末端行为，确定水平渐近线和垂直渐近线，计算无穷远处的极限",
+              "keyConcepts": [
+                "水平渐近线",
+                "端部行为",
+                "主导项",
+                "趋于无穷的极限",
+                "垂直渐近线"
+              ]
+            },
+            "es": {
+              "name": "Límites en el infinito",
+              "description": "Analice el comportamiento asintótico de funciones, determine asíntotas horizontales y verticales, y evalúe límites en el infinito",
+              "keyConcepts": [
+                "asíntotas horizontales",
+                "comportamiento en los extremos",
+                "términos dominantes",
+                "límites en el infinito",
+                "asíntotas verticales"
+              ]
+            },
+            "de": {
+              "name": "Grenzwerte im Unendlichen",
+              "description": "Analysieren Sie das Verhalten von Funktionen für große Argumente, bestimmen Sie horizontale und vertikale Asymptoten und berechnen Sie Grenzwerte im Unendlichen",
+              "keyConcepts": [
+                "waagerechte Asymptoten",
+                "Verhalten im Unendlichen",
+                "dominierende Terme",
+                "Grenzwerte im Unendlichen",
+                "senkrechte Asymptoten"
+              ]
+            },
+            "fr": {
+              "name": "La définition epsilon-delta",
+              "description": "La définition rigoureuse de la limite utilisant epsilon et delta, et la construction de preuves formelles d'énoncés de limites",
+              "keyConcepts": [
+                "asymptotes horizontales",
+                "comportement à l'infini",
+                "termes dominants",
+                "limites à l'infini",
+                "asymptotes verticales"
+              ]
+            },
+            "ja": {
+              "name": "無限大の極限",
+              "description": "無限大における極限と水平漸近線の概念を理解する",
+              "keyConcepts": [
+                "水平漸近線",
+                "端の振る舞い",
+                "支配的な項",
+                "無限大での極限",
+                "垂直漸近線"
+              ]
+            },
+            "cs": {
+              "name": "Limity v nekonečnu",
+              "description": "Analyzujte chování funkcí v nekonečnu, určete vodorovné a svislé asymptoty a vyhodnoťte limity v nekonečnu",
+              "keyConcepts": [
+                "vodorovné asymptoty",
+                "chování v nekonečnu",
+                "dominantní členy",
+                "limity v nekonečnu",
+                "svislé asymptoty"
+              ]
+            },
+            "hi": {
+              "name": "अनंत पर सीमाएँ",
+              "description": "फलनों के अंतिम व्यवहार का विश्लेषण करें, क्षैतिज और ऊर्ध्वाधर अनंतस्पर्शी निर्धारित करें",
+              "keyConcepts": [
+                "क्षैतिज अनंतस्पर्शी",
+                "अंतिम व्यवहार",
+                "प्रभावी पद",
+                "अनंत पर सीमाएँ",
+                "ऊर्ध्वाधर अनंतस्पर्शी"
+              ]
+            },
+            "ar": {
+              "name": "النهايات عند اللانهاية",
+              "description": "حلّل سلوك الدوال عندما يقترب المتغير من اللانهاية واحسب خطوط التقارب الأفقية والمائلة.",
+              "keyConcepts": [
+                "خطوط التقارب الأفقية",
+                "السلوك الطرفي",
+                "الحدود المهيمنة",
+                "النهايات عند اللانهاية",
+                "خطوط التقارب الرأسية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "horizontal asymptotes",
+            "end behavior",
+            "dominant terms",
+            "limits at infinity",
+            "vertical asymptotes"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "derivatives",
+      "translations": {
+        "en": {
+          "name": "Derivatives",
+          "description": "Learn the definition, rules, and techniques of differentiation for computing derivatives of various functions"
+        },
+        "ru": {
+          "name": "Производные",
+          "description": "Изучите определение, правила и методы дифференцирования для вычисления производных различных функций"
+        },
+        "zh": {
+          "name": "导数",
+          "description": "学习求导的定义、法则和技巧，计算各类函数的导数"
+        },
+        "es": {
+          "name": "Derivadas",
+          "description": "Aprenda la definición, las reglas y las técnicas de diferenciación para calcular derivadas de diversas funciones"
+        },
+        "de": {
+          "name": "Ableitungen",
+          "description": "Lernen Sie Definition, Regeln und Techniken des Differenzierens zur Berechnung von Ableitungen verschiedener Funktionstypen"
+        },
+        "fr": {
+          "name": "Introduction aux dérivées",
+          "description": "La dérivée comme taux de variation instantané et pente de la tangente, avec les règles fondamentales de dérivation"
+        },
+        "ja": {
+          "name": "導関数",
+          "description": "微分の基本定義から各種微分法則まで、導関数の計算と意味を体系的に学ぶ"
+        },
+        "cs": {
+          "name": "Derivace",
+          "description": "Naučte se definici, pravidla a techniky derivování pro výpočet derivací různých funkcí"
+        },
+        "hi": {
+          "name": "अवकलज",
+          "description": "विभिन्न फलनों के अवकलज की गणना के लिए अवकलन की परिभाषा, नियम और तकनीकें सीखें"
+        },
+        "ar": {
+          "name": "المشتقات",
+          "description": "أتقن مفهوم المشتقة وتعريفها وقواعد الاشتقاق الأساسية والمتقدمة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "derivative-definition",
+          "translations": {
+            "en": {
+              "name": "Definition of the Derivative",
+              "description": "Understand the derivative as the limit of the difference quotient, interpret it as a tangent line slope and instantaneous rate of change",
+              "keyConcepts": [
+                "difference quotient",
+                "derivative as limit",
+                "tangent line",
+                "instantaneous rate of change",
+                "differentiability"
+              ]
+            },
+            "ru": {
+              "name": "Определение производной",
+              "description": "Поймите производную как предел разностного отношения, интерпретируйте её как наклон касательной и мгновенную скорость изменения",
+              "keyConcepts": [
+                "разностное частное",
+                "производная как предел",
+                "касательная",
+                "мгновенная скорость изменения",
+                "дифференцируемость"
+              ]
+            },
+            "zh": {
+              "name": "导数的定义",
+              "description": "理解导数作为差商极限的定义，将其解释为切线斜率和瞬时变化率",
+              "keyConcepts": [
+                "差商",
+                "导数的极限定义",
+                "切线",
+                "瞬时变化率",
+                "可微性"
+              ]
+            },
+            "es": {
+              "name": "Definición de la derivada",
+              "description": "Comprenda la derivada como el límite del cociente de diferencias, e interprétela como la pendiente de la recta tangente y la tasa instantánea de cambio",
+              "keyConcepts": [
+                "cociente de diferencias",
+                "derivada como límite",
+                "recta tangente",
+                "tasa instantánea de cambio",
+                "diferenciabilidad"
+              ]
+            },
+            "de": {
+              "name": "Definition der Ableitung",
+              "description": "Verstehen Sie die Ableitung als Grenzwert des Differenzenquotienten und interpretieren Sie sie als Tangentensteigung und momentane Änderungsrate",
+              "keyConcepts": [
+                "Differenzenquotient",
+                "Ableitung als Grenzwert",
+                "Tangente",
+                "momentane Änderungsrate",
+                "Differenzierbarkeit"
+              ]
+            },
+            "fr": {
+              "name": "Le problème de la tangente",
+              "description": "Le passage des pentes de sécantes à la pente de la tangente comme motivation de la définition de la dérivée à la limite",
+              "keyConcepts": [
+                "taux d'accroissement",
+                "dérivée comme limite",
+                "droite tangente",
+                "taux de variation instantané",
+                "dérivabilité"
+              ]
+            },
+            "ja": {
+              "name": "導関数の定義",
+              "description": "極限を用いた導関数の定義と、接線の傾きおよび瞬間変化率としての意味を理解する",
+              "keyConcepts": [
+                "差分商",
+                "極限としての導関数",
+                "接線",
+                "瞬間変化率",
+                "微分可能性"
+              ]
+            },
+            "cs": {
+              "name": "Definice derivace",
+              "description": "Pochopte derivaci jako limitu podílu diferencí, interpretujte ji jako směrnici tečny a okamžitou rychlost změny",
+              "keyConcepts": [
+                "diferenční podíl",
+                "derivace jako limita",
+                "tečna",
+                "okamžitá rychlost změny",
+                "diferencovatelnost"
+              ]
+            },
+            "hi": {
+              "name": "अवकलज की परिभाषा",
+              "description": "अवकलज को अंतर भागफल की सीमा के रूप में समझें और इसे स्पर्श रेखा के ढाल और तात्कालिक परिवर्तन दर के रूप में व्याख्या करें",
+              "keyConcepts": [
+                "अंतर भागफल",
+                "सीमा के रूप में अवकलज",
+                "स्पर्श रेखा",
+                "तात्कालिक परिवर्तन दर",
+                "अवकलनीयता"
+              ]
+            },
+            "ar": {
+              "name": "تعريف المشتقة",
+              "description": "افهم المشتقة كنهاية نسبة الفرق وفسّرها هندسياً كميل المماس وفيزيائياً كمعدل تغير لحظي.",
+              "keyConcepts": [
+                "حاصل القسمة الفرقي",
+                "المشتقة كنهاية",
+                "خط المماس",
+                "معدل التغير اللحظي",
+                "قابلية الاشتقاق"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "difference quotient",
+            "derivative as limit",
+            "tangent line",
+            "instantaneous rate of change",
+            "differentiability"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "differentiation-rules",
+          "translations": {
+            "en": {
+              "name": "Differentiation Rules",
+              "description": "Master the power rule, product rule, quotient rule, and other fundamental differentiation formulas",
+              "keyConcepts": [
+                "power rule",
+                "product rule",
+                "quotient rule",
+                "constant rule",
+                "sum rule"
+              ]
+            },
+            "ru": {
+              "name": "Правила дифференцирования",
+              "description": "Освойте правило степени, правило произведения, правило частного и другие основные формулы дифференцирования",
+              "keyConcepts": [
+                "правило степени",
+                "правило произведения",
+                "правило частного",
+                "правило константы",
+                "правило суммы"
+              ]
+            },
+            "zh": {
+              "name": "求导法则",
+              "description": "掌握幂法则、乘法法则、除法法则及其他基本求导公式",
+              "keyConcepts": [
+                "幂法则",
+                "乘积法则",
+                "商法则",
+                "常数法则",
+                "求和法则"
+              ]
+            },
+            "es": {
+              "name": "Reglas de derivación",
+              "description": "Domine la regla de la potencia, la regla del producto, la regla del cociente y otras fórmulas fundamentales de derivación",
+              "keyConcepts": [
+                "regla de la potencia",
+                "regla del producto",
+                "regla del cociente",
+                "regla de la constante",
+                "regla de la suma"
+              ]
+            },
+            "de": {
+              "name": "Ableitungsregeln",
+              "description": "Beherrschen Sie die Potenz-, Produkt-, Quotienten- und weitere grundlegende Differentiationsregeln",
+              "keyConcepts": [
+                "Potenzregel",
+                "Produktregel",
+                "Quotientenregel",
+                "Konstantenregel",
+                "Summenregel"
+              ]
+            },
+            "fr": {
+              "name": "La dérivée comme fonction",
+              "description": "La définition de la dérivée par la limite du taux d'accroissement et l'interprétation de f'(x) comme fonction donnant les pentes instantanées",
+              "keyConcepts": [
+                "règle de la puissance",
+                "règle du produit",
+                "règle du quotient",
+                "règle de la constante",
+                "règle de la somme"
+              ]
+            },
+            "ja": {
+              "name": "微分の基本公式",
+              "description": "べき乗の微分、定数倍、和と差の微分公式を学び活用する",
+              "keyConcepts": [
+                "べき乗の公式",
+                "積の微分法",
+                "商の微分法",
+                "定数の微分法",
+                "和の微分法"
+              ]
+            },
+            "cs": {
+              "name": "Pravidla derivování",
+              "description": "Osvojte si pravidlo pro mocniny, součin, podíl a další základní vzorce derivování",
+              "keyConcepts": [
+                "pravidlo mocniny",
+                "pravidlo součinu",
+                "pravidlo podílu",
+                "pravidlo konstanty",
+                "pravidlo součtu"
+              ]
+            },
+            "hi": {
+              "name": "अवकलन के नियम",
+              "description": "घात नियम, गुणन नियम, भागफल नियम और अन्य मूलभूत अवकलन सूत्रों में महारत हासिल करें",
+              "keyConcepts": [
+                "घात नियम",
+                "गुणनफल नियम",
+                "भागफल नियम",
+                "अचर नियम",
+                "योग नियम"
+              ]
+            },
+            "ar": {
+              "name": "قواعد الاشتقاق",
+              "description": "طبّق قاعدة القوة وقاعدة الضرب وقاعدة القسمة لاشتقاق الدوال كثيرة الحدود والنسبية.",
+              "keyConcepts": [
+                "قاعدة القوة",
+                "قاعدة الجداء",
+                "قاعدة القسمة",
+                "قاعدة الثابت",
+                "قاعدة المجموع"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "power rule",
+            "product rule",
+            "quotient rule",
+            "constant rule",
+            "sum rule"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "chain-rule",
+          "translations": {
+            "en": {
+              "name": "Chain Rule",
+              "description": "Differentiate composite functions using the chain rule by identifying inner and outer functions",
+              "keyConcepts": [
+                "chain rule",
+                "composite functions",
+                "inner and outer functions",
+                "nested derivatives",
+                "chain rule with multiple layers"
+              ]
+            },
+            "ru": {
+              "name": "Правило цепочки",
+              "description": "Дифференцируйте сложные функции с помощью правила цепочки, определяя внутреннюю и внешнюю функции",
+              "keyConcepts": [
+                "правило цепочки",
+                "композиция функций",
+                "внутренняя и внешняя функции",
+                "вложенные производные",
+                "цепное правило с несколькими уровнями"
+              ]
+            },
+            "zh": {
+              "name": "链式法则",
+              "description": "通过识别内层函数和外层函数，使用链式法则对复合函数求导",
+              "keyConcepts": [
+                "链式法则",
+                "复合函数",
+                "内函数与外函数",
+                "嵌套求导",
+                "多层链式法则"
+              ]
+            },
+            "es": {
+              "name": "Regla de la cadena",
+              "description": "Derive funciones compuestas usando la regla de la cadena, identificando las funciones interna y externa",
+              "keyConcepts": [
+                "regla de la cadena",
+                "funciones compuestas",
+                "funciones interna y externa",
+                "derivadas anidadas",
+                "regla de la cadena con múltiples capas"
+              ]
+            },
+            "de": {
+              "name": "Kettenregel",
+              "description": "Differenzieren Sie zusammengesetzte Funktionen mithilfe der Kettenregel durch Identifikation von innerer und äußerer Funktion",
+              "keyConcepts": [
+                "Kettenregel",
+                "zusammengesetzte Funktionen",
+                "innere und äußere Funktion",
+                "geschachtelte Ableitungen",
+                "Kettenregel mit mehreren Stufen"
+              ]
+            },
+            "fr": {
+              "name": "Règles de base de dérivation",
+              "description": "La règle des puissances, la règle du facteur constant et les règles de somme et différence pour calculer rapidement les dérivées sans recourir à la définition par la limite",
+              "keyConcepts": [
+                "règle de la chaîne",
+                "fonctions composées",
+                "fonctions interne et externe",
+                "dérivées imbriquées",
+                "règle de la chaîne à plusieurs niveaux"
+              ]
+            },
+            "ja": {
+              "name": "積の微分と商の微分",
+              "description": "積の微分法則と商の微分法則を理解し、複合的な関数の微分に適用する",
+              "keyConcepts": [
+                "連鎖律",
+                "合成関数",
+                "内側と外側の関数",
+                "入れ子の微分",
+                "多重連鎖律"
+              ]
+            },
+            "cs": {
+              "name": "Řetězové pravidlo",
+              "description": "Derivujte složené funkce pomocí řetězového pravidla identifikací vnitřní a vnější funkce",
+              "keyConcepts": [
+                "řetízkové pravidlo",
+                "složené funkce",
+                "vnitřní a vnější funkce",
+                "vnořené derivace",
+                "řetízkové pravidlo s více vrstvami"
+              ]
+            },
+            "hi": {
+              "name": "श्रृंखला नियम",
+              "description": "आंतरिक और बाहरी फलनों की पहचान करके श्रृंखला नियम से संयुक्त फलनों का अवकलन करें",
+              "keyConcepts": [
+                "शृंखला नियम",
+                "संयुक्त फलन",
+                "आंतरिक और बाह्य फलन",
+                "नेस्टेड अवकलज",
+                "बहुस्तरीय शृंखला नियम"
+              ]
+            },
+            "ar": {
+              "name": "قاعدة السلسلة",
+              "description": "أتقن قاعدة السلسلة لاشتقاق الدوال المركبة وطبّقها على تشكيلات متنوعة من الدوال.",
+              "keyConcepts": [
+                "قاعدة السلسلة",
+                "الدوال المركّبة",
+                "الدالة الداخلية والخارجية",
+                "المشتقات المتداخلة",
+                "قاعدة السلسلة متعددة الطبقات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "chain rule",
+            "composite functions",
+            "inner and outer functions",
+            "nested derivatives",
+            "chain rule with multiple layers"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "implicit-diff",
+          "translations": {
+            "en": {
+              "name": "Implicit Differentiation",
+              "description": "Differentiate equations not explicitly solved for y using implicit differentiation techniques",
+              "keyConcepts": [
+                "implicit differentiation",
+                "implicit equations",
+                "dy/dx from implicit form",
+                "related curves",
+                "tangent lines to implicit curves"
+              ]
+            },
+            "ru": {
+              "name": "Неявное дифференцирование",
+              "description": "Дифференцируйте уравнения, не разрешённые явно относительно y, с помощью неявного дифференцирования",
+              "keyConcepts": [
+                "неявное дифференцирование",
+                "неявные уравнения",
+                "dy/dx из неявной формы",
+                "связанные кривые",
+                "касательные к неявным кривым"
+              ]
+            },
+            "zh": {
+              "name": "隐函数求导",
+              "description": "使用隐函数微分法对未显式解出 y 的方程进行求导",
+              "keyConcepts": [
+                "隐函数微分",
+                "隐式方程",
+                "从隐式形式求dy/dx",
+                "相关曲线",
+                "隐式曲线的切线"
+              ]
+            },
+            "es": {
+              "name": "Derivación implícita",
+              "description": "Derive ecuaciones que no están resueltas explícitamente para y mediante técnicas de derivación implícita",
+              "keyConcepts": [
+                "diferenciación implícita",
+                "ecuaciones implícitas",
+                "dy/dx en forma implícita",
+                "curvas relacionadas",
+                "rectas tangentes a curvas implícitas"
+              ]
+            },
+            "de": {
+              "name": "Implizites Differenzieren",
+              "description": "Differenzieren Sie Gleichungen, die nicht explizit nach y aufgelöst sind, mithilfe der impliziten Differentiation",
+              "keyConcepts": [
+                "implizites Differenzieren",
+                "implizite Gleichungen",
+                "dy/dx aus impliziter Form",
+                "verwandte Kurven",
+                "Tangenten an implizite Kurven"
+              ]
+            },
+            "fr": {
+              "name": "Dérivées des fonctions trigonométriques",
+              "description": "Les dérivées de sin x, cos x, tan x et les autres fonctions trigonométriques, établies à partir de la définition par la limite et d'identités fondamentales",
+              "keyConcepts": [
+                "différentiation implicite",
+                "équations implicites",
+                "dy/dx sous forme implicite",
+                "courbes liées",
+                "tangentes aux courbes implicites"
+              ]
+            },
+            "ja": {
+              "name": "合成関数の微分（連鎖律）",
+              "description": "合成関数の微分に不可欠な連鎖律を学び、多段階の微分を実行する",
+              "keyConcepts": [
+                "陰関数の微分",
+                "陰関数方程式",
+                "陰関数形からのdy/dx",
+                "関連する曲線",
+                "陰関数曲線の接線"
+              ]
+            },
+            "cs": {
+              "name": "Implicitní derivování",
+              "description": "Derivujte rovnice, které nejsou explicitně vyřešeny pro y, technikami implicitního derivování",
+              "keyConcepts": [
+                "implicitní derivování",
+                "implicitní rovnice",
+                "dy/dx z implicitního tvaru",
+                "související křivky",
+                "tečny k implicitním křivkám"
+              ]
+            },
+            "hi": {
+              "name": "अस्पष्ट अवकलन",
+              "description": "अस्पष्ट अवकलन तकनीकों का उपयोग करके y के लिए स्पष्ट रूप से हल न किए गए समीकरणों का अवकलन करें",
+              "keyConcepts": [
+                "अंतर्निहित अवकलन",
+                "अंतर्निहित समीकरण",
+                "अंतर्निहित रूप से dy/dx",
+                "संबंधित वक्र",
+                "अंतर्निहित वक्रों की स्पर्श रेखाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الاشتقاق الضمني",
+              "description": "استخدم الاشتقاق الضمني لإيجاد مشتقات العلاقات المحددة ضمنياً والمنحنيات غير القابلة للتمثيل كدوال صريحة.",
+              "keyConcepts": [
+                "الاشتقاق الضمني",
+                "المعادلات الضمنية",
+                "dy/dx من الصيغة الضمنية",
+                "المنحنيات المرتبطة",
+                "خطوط المماس للمنحنيات الضمنية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "implicit differentiation",
+            "implicit equations",
+            "dy/dx from implicit form",
+            "related curves",
+            "tangent lines to implicit curves"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "special-derivatives",
+          "translations": {
+            "en": {
+              "name": "Derivatives of Special Functions",
+              "description": "Compute derivatives of trigonometric, exponential, logarithmic, and inverse trigonometric functions",
+              "keyConcepts": [
+                "trigonometric derivatives",
+                "exponential derivatives",
+                "logarithmic differentiation",
+                "inverse trig derivatives",
+                "derivative of e^x and ln(x)"
+              ]
+            },
+            "ru": {
+              "name": "Производные специальных функций",
+              "description": "Вычисляйте производные тригонометрических, показательных, логарифмических и обратных тригонометрических функций",
+              "keyConcepts": [
+                "производные тригонометрических функций",
+                "производные показательных функций",
+                "логарифмическое дифференцирование",
+                "производные обратных тригонометрических функций",
+                "производные e^x и ln(x)"
+              ]
+            },
+            "zh": {
+              "name": "特殊函数的导数",
+              "description": "计算三角函数、指数函数、对数函数和反三角函数的导数",
+              "keyConcepts": [
+                "三角函数的导数",
+                "指数函数的导数",
+                "对数微分法",
+                "反三角函数的导数",
+                "e^x和ln(x)的导数"
+              ]
+            },
+            "es": {
+              "name": "Derivadas de funciones especiales",
+              "description": "Calcule derivadas de funciones trigonométricas, exponenciales, logarítmicas y trigonométricas inversas",
+              "keyConcepts": [
+                "derivadas trigonométricas",
+                "derivadas exponenciales",
+                "diferenciación logarítmica",
+                "derivadas trigonométricas inversas",
+                "derivada de e^x y ln(x)"
+              ]
+            },
+            "de": {
+              "name": "Ableitungen spezieller Funktionen",
+              "description": "Berechnen Sie Ableitungen trigonometrischer, exponentieller, logarithmischer und arkusfunktionaler Ausdrücke",
+              "keyConcepts": [
+                "Ableitungen trigonometrischer Funktionen",
+                "Ableitungen von Exponentialfunktionen",
+                "logarithmisches Differenzieren",
+                "Ableitungen der Arkusfunktionen",
+                "Ableitung von e^x und ln(x)"
+              ]
+            },
+            "fr": {
+              "name": "Taux de variation",
+              "description": "L'interprétation de la dérivée comme taux de variation dans des applications concrètes : vitesse, accélération et autres grandeurs physiques",
+              "keyConcepts": [
+                "dérivées trigonométriques",
+                "dérivées exponentielles",
+                "différentiation logarithmique",
+                "dérivées des fonctions trigonométriques inverses",
+                "dérivée de e^x et ln(x)"
+              ]
+            },
+            "ja": {
+              "name": "三角関数の微分",
+              "description": "正弦・余弦・正接関数およびその逆関数の導関数を求める方法を学ぶ",
+              "keyConcepts": [
+                "三角関数の導関数",
+                "指数関数の導関数",
+                "対数微分法",
+                "逆三角関数の導関数",
+                "e^xとln(x)の導関数"
+              ]
+            },
+            "cs": {
+              "name": "Derivace speciálních funkcí",
+              "description": "Vypočítejte derivace goniometrických, exponenciálních, logaritmických a inverzních goniometrických funkcí",
+              "keyConcepts": [
+                "derivace goniometrických funkcí",
+                "derivace exponenciálních funkcí",
+                "logaritmické derivování",
+                "derivace cyklometrických funkcí",
+                "derivace e^x a ln(x)"
+              ]
+            },
+            "hi": {
+              "name": "विशेष फलनों के अवकलज",
+              "description": "त्रिकोणमितीय, घातांकीय, लघुगणकीय और प्रतिलोम त्रिकोणमितीय फलनों के अवकलज की गणना करें",
+              "keyConcepts": [
+                "त्रिकोणमितीय अवकलज",
+                "घातीय अवकलज",
+                "लघुगणकीय अवकलन",
+                "प्रतिलोम त्रिकोणमितीय अवकलज",
+                "e^x और ln(x) के अवकलज"
+              ]
+            },
+            "ar": {
+              "name": "مشتقات الدوال الخاصة",
+              "description": "اشتق الدوال المثلثية والأسية واللوغاريتمية والمثلثية العكسية وطبّقها في مسائل متنوعة.",
+              "keyConcepts": [
+                "مشتقات الدوال المثلثية",
+                "مشتقات الدوال الأسية",
+                "الاشتقاق اللوغاريتمي",
+                "مشتقات الدوال المثلثية العكسية",
+                "مشتقة e^x وln(x)"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "trigonometric derivatives",
+            "exponential derivatives",
+            "logarithmic differentiation",
+            "inverse trig derivatives",
+            "derivative of e^x and ln(x)"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "applications-derivatives",
+      "translations": {
+        "en": {
+          "name": "Applications of Derivatives",
+          "description": "Apply derivatives to solve real-world problems including optimization, curve analysis, and rate-of-change problems"
+        },
+        "ru": {
+          "name": "Применения производных",
+          "description": "Применяйте производные для решения прикладных задач: оптимизация, анализ кривых и задачи на скорость изменения"
+        },
+        "zh": {
+          "name": "导数的应用",
+          "description": "应用导数解决实际问题，包括最优化、曲线分析和变化率问题"
+        },
+        "es": {
+          "name": "Aplicaciones de las derivadas",
+          "description": "Aplique derivadas para resolver problemas reales de optimización, análisis de curvas y tasas de cambio"
+        },
+        "de": {
+          "name": "Anwendungen der Differentialrechnung",
+          "description": "Wenden Sie Ableitungen zur Lösung praxisnaher Probleme an, darunter Optimierung, Kurvenanalyse und Änderungsratenaufgaben"
+        },
+        "fr": {
+          "name": "Techniques de dérivation",
+          "description": "Les règles avancées de dérivation — produit, quotient, dérivation en chaîne et dérivation implicite — pour calculer les dérivées de fonctions complexes"
+        },
+        "ja": {
+          "name": "微分の応用",
+          "description": "導関数を用いた関数の解析、最適化問題、近似計算など微分の実践的応用を学ぶ"
+        },
+        "cs": {
+          "name": "Aplikace derivací",
+          "description": "Aplikujte derivace k řešení praktických úloh včetně optimalizace, analýzy průběhu funkcí a úloh na rychlost změny"
+        },
+        "hi": {
+          "name": "अवकलजों के अनुप्रयोग",
+          "description": "अनुकूलन, वक्र विश्लेषण और परिवर्तन दर की समस्याओं सहित वास्तविक समस्याओं को हल करने में अवकलज लागू करें"
+        },
+        "ar": {
+          "name": "تطبيقات المشتقات",
+          "description": "طبّق المشتقات لحل مسائل المعدلات المرتبطة والتقريب الخطي والأمثلية ورسم المنحنيات"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "related-rates",
+          "translations": {
+            "en": {
+              "name": "Related Rates",
+              "description": "Solve problems where multiple quantities change simultaneously by relating their rates through implicit differentiation",
+              "keyConcepts": [
+                "related rates",
+                "implicit differentiation in context",
+                "rate of change problems",
+                "geometric relationships",
+                "setting up related rate equations"
+              ]
+            },
+            "ru": {
+              "name": "Связанные скорости",
+              "description": "Решайте задачи, в которых несколько величин изменяются одновременно, связывая их скорости через неявное дифференцирование",
+              "keyConcepts": [
+                "связанные скорости",
+                "неявное дифференцирование в контексте",
+                "задачи на скорость изменения",
+                "геометрические соотношения",
+                "составление уравнений связанных скоростей"
+              ]
+            },
+            "zh": {
+              "name": "相关变化率",
+              "description": "通过隐函数微分法将多个变化率联系起来，求解多个量同时变化的问题",
+              "keyConcepts": [
+                "相关变化率",
+                "情境中的隐函数微分",
+                "变化率问题",
+                "几何关系",
+                "建立相关变化率方程"
+              ]
+            },
+            "es": {
+              "name": "Tasas relacionadas",
+              "description": "Resuelva problemas donde varias magnitudes cambian simultáneamente, relacionando sus tasas mediante derivación implícita",
+              "keyConcepts": [
+                "razones de cambio relacionadas",
+                "diferenciación implícita en contexto",
+                "problemas de tasa de cambio",
+                "relaciones geométricas",
+                "planteamiento de ecuaciones de razones relacionadas"
+              ]
+            },
+            "de": {
+              "name": "Verwandte Änderungsraten",
+              "description": "Lösen Sie Aufgaben, bei denen mehrere Größen sich gleichzeitig ändern, indem Sie deren Änderungsraten durch implizites Differenzieren verknüpfen",
+              "keyConcepts": [
+                "verwandte Änderungsraten",
+                "implizites Differenzieren im Kontext",
+                "Änderungsratenprobleme",
+                "geometrische Beziehungen",
+                "Aufstellen von Gleichungen verwandter Raten"
+              ]
+            },
+            "fr": {
+              "name": "Règle du produit et du quotient",
+              "description": "Les formules de dérivation des produits et quotients de fonctions, avec les démonstrations et les applications courantes",
+              "keyConcepts": [
+                "taux de variation liés",
+                "différentiation implicite en contexte",
+                "problèmes de taux de variation",
+                "relations géométriques",
+                "mise en équation des taux liés"
+              ]
+            },
+            "ja": {
+              "name": "関連する変化率",
+              "description": "時間とともに変化する複数の量の間の関係を微分を用いて解析する",
+              "keyConcepts": [
+                "関連する変化率",
+                "文脈における陰関数微分",
+                "変化率の問題",
+                "幾何学的関係",
+                "関連する変化率の方程式の立て方"
+              ]
+            },
+            "cs": {
+              "name": "Souvisící rychlosti změn",
+              "description": "Řešte úlohy, kde se více veličin mění současně, propojením jejich rychlostí pomocí implicitního derivování",
+              "keyConcepts": [
+                "související rychlosti změn",
+                "implicitní derivování v kontextu",
+                "úlohy na rychlost změny",
+                "geometrické vztahy",
+                "sestavení rovnic souvisejících rychlostí"
+              ]
+            },
+            "hi": {
+              "name": "संबंधित दरें",
+              "description": "अस्पष्ट अवकलन के माध्यम से एक साथ बदलने वाली कई राशियों की दरों को जोड़कर समस्याएँ हल करें",
+              "keyConcepts": [
+                "संबंधित दरें",
+                "संदर्भ में अंतर्निहित अवकलन",
+                "परिवर्तन दर की समस्याएँ",
+                "ज्यामितीय संबंध",
+                "संबंधित दर समीकरण बनाना"
+              ]
+            },
+            "ar": {
+              "name": "المعدلات المرتبطة",
+              "description": "حل مسائل المعدلات المرتبطة التي تتضمن كميات متغيرة مع الزمن باستخدام قاعدة السلسلة والاشتقاق الضمني.",
+              "keyConcepts": [
+                "المعدلات المرتبطة",
+                "الاشتقاق الضمني في السياق",
+                "مسائل معدل التغير",
+                "العلاقات الهندسية",
+                "إعداد معادلات المعدلات المرتبطة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "related rates",
+            "implicit differentiation in context",
+            "rate of change problems",
+            "geometric relationships",
+            "setting up related rate equations"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "linear-approx",
+          "translations": {
+            "en": {
+              "name": "Linear Approximation & Differentials",
+              "description": "Use the tangent line to approximate function values near a point and estimate errors using differentials",
+              "keyConcepts": [
+                "linear approximation",
+                "tangent line approximation",
+                "differentials",
+                "error estimation",
+                "linearization formula"
+              ]
+            },
+            "ru": {
+              "name": "Линейное приближение и дифференциалы",
+              "description": "Используйте касательную для приближённого вычисления значений функции вблизи точки и оценки погрешности с помощью дифференциалов",
+              "keyConcepts": [
+                "линейное приближение",
+                "приближение касательной",
+                "дифференциалы",
+                "оценка погрешности",
+                "формула линеаризации"
+              ]
+            },
+            "zh": {
+              "name": "线性近似与微分",
+              "description": "利用切线在某点附近近似函数值，并使用微分估计误差",
+              "keyConcepts": [
+                "线性近似",
+                "切线近似",
+                "微分",
+                "误差估计",
+                "线性化公式"
+              ]
+            },
+            "es": {
+              "name": "Aproximación lineal y diferenciales",
+              "description": "Utilice la recta tangente para aproximar valores de funciones cerca de un punto y estime errores con diferenciales",
+              "keyConcepts": [
+                "aproximación lineal",
+                "aproximación por recta tangente",
+                "diferenciales",
+                "estimación de error",
+                "fórmula de linealización"
+              ]
+            },
+            "de": {
+              "name": "Lineare Approximation und Differentiale",
+              "description": "Nutzen Sie die Tangente zur Näherung von Funktionswerten in der Umgebung eines Punktes und schätzen Sie Fehler mit Differentialen ab",
+              "keyConcepts": [
+                "lineare Näherung",
+                "Tangentennäherung",
+                "Differentiale",
+                "Fehlerabschätzung",
+                "Linearisierungsformel"
+              ]
+            },
+            "fr": {
+              "name": "Dérivation en chaîne",
+              "description": "La règle de dérivation des fonctions composées, qui permet de traiter des combinaisons et imbrications de fonctions",
+              "keyConcepts": [
+                "approximation linéaire",
+                "approximation par la tangente",
+                "différentielles",
+                "estimation de l'erreur",
+                "formule de linéarisation"
+              ]
+            },
+            "ja": {
+              "name": "線形近似と微分",
+              "description": "接線を用いた関数の線形近似と微分の概念を学ぶ",
+              "keyConcepts": [
+                "線形近似",
+                "接線による近似",
+                "微分",
+                "誤差の見積もり",
+                "線形化の公式"
+              ]
+            },
+            "cs": {
+              "name": "Lineární aproximace a diferenciály",
+              "description": "Použijte tečnu k aproximaci hodnot funkce v okolí bodu a odhadněte chyby pomocí diferenciálů",
+              "keyConcepts": [
+                "lineární aproximace",
+                "aproximace tečnou",
+                "diferenciály",
+                "odhad chyby",
+                "linearizační vzorec"
+              ]
+            },
+            "hi": {
+              "name": "रैखिक सन्निकटन और अवकल",
+              "description": "किसी बिंदु के निकट फलन मानों का सन्निकटन करने और अवकलों से त्रुटि अनुमान लगाने के लिए स्पर्श रेखा का उपयोग करें",
+              "keyConcepts": [
+                "रैखिक सन्निकटन",
+                "स्पर्श रेखा सन्निकटन",
+                "अवकल",
+                "त्रुटि अनुमान",
+                "रैखिकीकरण सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "التقريب الخطي والتفاضلات",
+              "description": "استخدم التقريب الخطي والتفاضلات لتقدير قيم الدوال وحساب التقريبات بالقرب من نقطة معلومة.",
+              "keyConcepts": [
+                "التقريب الخطي",
+                "تقريب خط المماس",
+                "التفاضلات",
+                "تقدير الخطأ",
+                "صيغة التخطيط"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "linear approximation",
+            "tangent line approximation",
+            "differentials",
+            "error estimation",
+            "linearization formula"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "lhopitals-rule",
+          "translations": {
+            "en": {
+              "name": "L'Hôpital's Rule",
+              "description": "Evaluate limits of indeterminate forms 0/0 and infinity/infinity using L'Hôpital's rule",
+              "keyConcepts": [
+                "L'Hôpital's rule",
+                "indeterminate forms 0/0",
+                "indeterminate forms ∞/∞",
+                "repeated application",
+                "other indeterminate forms (0·∞, ∞-∞, 1^∞)"
+              ]
+            },
+            "ru": {
+              "name": "Правило Лопиталя",
+              "description": "Вычисляйте пределы неопределённостей вида 0/0 и бесконечность/бесконечность с помощью правила Лопиталя",
+              "keyConcepts": [
+                "правило Лопиталя",
+                "неопределённость 0/0",
+                "неопределённость ∞/∞",
+                "повторное применение",
+                "другие неопределённости (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "zh": {
+              "name": "洛必达法则",
+              "description": "使用洛必达法则计算 0/0 和无穷/无穷型不定式的极限",
+              "keyConcepts": [
+                "洛必达法则",
+                "0/0型不定式",
+                "∞/∞型不定式",
+                "反复应用",
+                "其他不定式(0·∞, ∞-∞, 1^∞)"
+              ]
+            },
+            "es": {
+              "name": "Regla de L'Hôpital",
+              "description": "Evalúe límites de formas indeterminadas 0/0 e infinito/infinito usando la regla de L'Hôpital",
+              "keyConcepts": [
+                "regla de L'Hôpital",
+                "forma indeterminada 0/0",
+                "forma indeterminada ∞/∞",
+                "aplicación repetida",
+                "otras formas indeterminadas (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "de": {
+              "name": "Regel von L'Hôpital",
+              "description": "Berechnen Sie Grenzwerte unbestimmter Formen 0/0 und unendlich/unendlich mit der Regel von L'Hôpital",
+              "keyConcepts": [
+                "Regel von L'Hôpital",
+                "unbestimmte Form 0/0",
+                "unbestimmte Form ∞/∞",
+                "wiederholte Anwendung",
+                "andere unbestimmte Formen (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "fr": {
+              "name": "Dérivation implicite",
+              "description": "La technique de dérivation des deux membres d'une équation par rapport à x lorsque y ne peut être isolé explicitement en fonction de x",
+              "keyConcepts": [
+                "règle de L'Hôpital",
+                "forme indéterminée 0/0",
+                "forme indéterminée ∞/∞",
+                "application répétée",
+                "autres formes indéterminées (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "ja": {
+              "name": "極値と最適化",
+              "description": "導関数を用いて関数の極大・極小を求め、実践的な最適化問題を解く",
+              "keyConcepts": [
+                "ロピタルの定理",
+                "不定形 0/0",
+                "不定形 ∞/∞",
+                "繰り返し適用",
+                "その他の不定形 (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "cs": {
+              "name": "L'Hôpitalovo pravidlo",
+              "description": "Vyhodnoťte limity neurčitých výrazů typu 0/0 a nekonečno/nekonečno pomocí L'Hôpitalova pravidla",
+              "keyConcepts": [
+                "L'Hôpitalovo pravidlo",
+                "neurčitý výraz 0/0",
+                "neurčitý výraz ∞/∞",
+                "opakované použití",
+                "další neurčité výrazy (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "hi": {
+              "name": "लोपिताल नियम",
+              "description": "लोपिताल नियम का उपयोग करके 0/0 और अनंत/अनंत अनिश्चित रूपों की सीमाओं का मूल्यांकन करें",
+              "keyConcepts": [
+                "लोपिताल का नियम",
+                "अनिर्धारित रूप 0/0",
+                "अनिर्धारित रूप ∞/∞",
+                "बारंबार प्रयोग",
+                "अन्य अनिर्धारित रूप (0·∞, ∞−∞, 1^∞)"
+              ]
+            },
+            "ar": {
+              "name": "قاعدة لوبيتال",
+              "description": "طبّق قاعدة لوبيتال لحساب النهايات ذات الصور غير المعيّنة 0/0 و∞/∞.",
+              "keyConcepts": [
+                "قاعدة لوبيتال",
+                "الشكل غير المحدد 0/0",
+                "الشكل غير المحدد ∞/∞",
+                "التطبيق المتكرر",
+                "أشكال غير محددة أخرى (0·∞, ∞−∞, 1^∞)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "L'Hôpital's rule",
+            "indeterminate forms 0/0",
+            "indeterminate forms ∞/∞",
+            "repeated application",
+            "other indeterminate forms (0·∞, ∞-∞, 1^∞)"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "optimization",
+          "translations": {
+            "en": {
+              "name": "Optimization",
+              "description": "Find absolute and local extrema of functions and solve applied optimization problems using derivatives",
+              "keyConcepts": [
+                "optimization problems",
+                "critical points",
+                "absolute maximum",
+                "absolute minimum",
+                "closed interval method"
+              ]
+            },
+            "ru": {
+              "name": "Оптимизация",
+              "description": "Находите абсолютные и локальные экстремумы функций и решайте прикладные задачи оптимизации с помощью производных",
+              "keyConcepts": [
+                "задачи оптимизации",
+                "критические точки",
+                "абсолютный максимум",
+                "абсолютный минимум",
+                "метод замкнутого отрезка"
+              ]
+            },
+            "zh": {
+              "name": "最优化",
+              "description": "求函数的绝对极值和局部极值，利用导数解决应用最优化问题",
+              "keyConcepts": [
+                "最优化问题",
+                "临界点",
+                "绝对最大值",
+                "绝对最小值",
+                "闭区间法"
+              ]
+            },
+            "es": {
+              "name": "Optimización",
+              "description": "Encuentre extremos absolutos y locales de funciones y resuelva problemas aplicados de optimización mediante derivadas",
+              "keyConcepts": [
+                "problemas de optimización",
+                "puntos críticos",
+                "máximo absoluto",
+                "mínimo absoluto",
+                "método del intervalo cerrado"
+              ]
+            },
+            "de": {
+              "name": "Optimierung",
+              "description": "Bestimmen Sie absolute und lokale Extrema von Funktionen und lösen Sie angewandte Optimierungsaufgaben mithilfe von Ableitungen",
+              "keyConcepts": [
+                "Optimierungsprobleme",
+                "kritische Stellen",
+                "absolutes Maximum",
+                "absolutes Minimum",
+                "Methode des geschlossenen Intervalls"
+              ]
+            },
+            "fr": {
+              "name": "Dérivées des fonctions exponentielles et logarithmiques",
+              "description": "Les dérivées de eˣ, ln x, aˣ et logₐ x, avec la dérivation logarithmique pour les expressions complexes",
+              "keyConcepts": [
+                "problèmes d'optimisation",
+                "points critiques",
+                "maximum absolu",
+                "minimum absolu",
+                "méthode de l'intervalle fermé"
+              ]
+            },
+            "ja": {
+              "name": "平均値の定理",
+              "description": "ロルの定理と平均値の定理を理解し、その意義と応用を学ぶ",
+              "keyConcepts": [
+                "最適化問題",
+                "臨界点",
+                "絶対最大値",
+                "絶対最小値",
+                "閉区間法"
+              ]
+            },
+            "cs": {
+              "name": "Optimalizace",
+              "description": "Najděte absolutní a lokální extrémy funkcí a řešte aplikované optimalizační úlohy pomocí derivací",
+              "keyConcepts": [
+                "optimalizační úlohy",
+                "kritické body",
+                "absolutní maximum",
+                "absolutní minimum",
+                "metoda uzavřeného intervalu"
+              ]
+            },
+            "hi": {
+              "name": "अनुकूलन",
+              "description": "फलनों के निरपेक्ष और स्थानीय चरम मान ज्ञात करें और अवकलजों का उपयोग करके अनुप्रयुक्त अनुकूलन समस्याएँ हल करें",
+              "keyConcepts": [
+                "अनुकूलन समस्याएँ",
+                "क्रांतिक बिंदु",
+                "निरपेक्ष अधिकतम",
+                "निरपेक्ष न्यूनतम",
+                "बंद अंतराल विधि"
+              ]
+            },
+            "ar": {
+              "name": "الأمثلية",
+              "description": "حل مسائل القيم العظمى والصغرى في التطبيقات الهندسية والفيزيائية والاقتصادية باستخدام المشتقة الأولى والثانية.",
+              "keyConcepts": [
+                "مسائل التحسين",
+                "النقاط الحرجة",
+                "القيمة العظمى المطلقة",
+                "القيمة الصغرى المطلقة",
+                "طريقة الفترة المغلقة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "optimization problems",
+            "critical points",
+            "absolute maximum",
+            "absolute minimum",
+            "closed interval method"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "curve-sketching",
+          "translations": {
+            "en": {
+              "name": "Curve Sketching",
+              "description": "Use first and second derivatives to analyze increasing/decreasing behavior, concavity, and inflection points for sketching curves",
+              "keyConcepts": [
+                "first derivative test",
+                "second derivative test",
+                "concavity",
+                "inflection points",
+                "increasing/decreasing intervals"
+              ]
+            },
+            "ru": {
+              "name": "Построение графиков",
+              "description": "Используйте первую и вторую производные для анализа возрастания/убывания, выпуклости и точек перегиба при построении графиков",
+              "keyConcepts": [
+                "признак первой производной",
+                "признак второй производной",
+                "выпуклость и вогнутость",
+                "точки перегиба",
+                "промежутки возрастания и убывания"
+              ]
+            },
+            "zh": {
+              "name": "曲线描绘",
+              "description": "利用一阶导数和二阶导数分析函数的递增/递减性、凹凸性和拐点，从而描绘曲线",
+              "keyConcepts": [
+                "一阶导数判别法",
+                "二阶导数判别法",
+                "凹凸性",
+                "拐点",
+                "单调递增/递减区间"
+              ]
+            },
+            "es": {
+              "name": "Trazado de curvas",
+              "description": "Utilice la primera y segunda derivada para analizar crecimiento, decrecimiento, concavidad y puntos de inflexión al trazar curvas",
+              "keyConcepts": [
+                "criterio de la primera derivada",
+                "criterio de la segunda derivada",
+                "concavidad",
+                "puntos de inflexión",
+                "intervalos crecientes/decrecientes"
+              ]
+            },
+            "de": {
+              "name": "Kurvendiskussion",
+              "description": "Nutzen Sie erste und zweite Ableitung zur Analyse von Monotonie, Krümmung und Wendepunkten für die Kurvenskizze",
+              "keyConcepts": [
+                "Test der ersten Ableitung",
+                "Test der zweiten Ableitung",
+                "Krümmung",
+                "Wendepunkte",
+                "Monotonie-Intervalle"
+              ]
+            },
+            "fr": {
+              "name": "Dérivées des fonctions trigonométriques inverses",
+              "description": "Les dérivées de arcsin, arccos et arctan, et leurs applications en intégration et en géométrie",
+              "keyConcepts": [
+                "test de la dérivée première",
+                "test de la dérivée seconde",
+                "concavité",
+                "points d'inflexion",
+                "intervalles de croissance/décroissance"
+              ]
+            },
+            "ja": {
+              "name": "関数のグラフ描画",
+              "description": "導関数の情報を用いて関数の増減・凹凸・変曲点を分析しグラフを描く",
+              "keyConcepts": [
+                "第一次導関数テスト",
+                "第二次導関数テスト",
+                "凹凸",
+                "変曲点",
+                "増加・減少区間"
+              ]
+            },
+            "cs": {
+              "name": "Vyšetřování průběhu funkce",
+              "description": "Využijte první a druhou derivaci k analýze monotonie, konvexity a inflexních bodů pro náčrt grafu funkce",
+              "keyConcepts": [
+                "test první derivace",
+                "test druhé derivace",
+                "konkavita",
+                "inflexní body",
+                "intervaly růstu a klesání"
+              ]
+            },
+            "hi": {
+              "name": "वक्र रेखांकन",
+              "description": "वक्र रेखांकन के लिए प्रथम और द्वितीय अवकलज का उपयोग करके वर्धमान/ह्रासमान व्यवहार, अवतलता और नति परिवर्तन बिंदुओं का विश्लेषण करें",
+              "keyConcepts": [
+                "प्रथम अवकलज परीक्षण",
+                "द्वितीय अवकलज परीक्षण",
+                "अवतलता",
+                "नति परिवर्तन बिंदु",
+                "वर्धमान/ह्रासमान अंतराल"
+              ]
+            },
+            "ar": {
+              "name": "رسم المنحنيات",
+              "description": "استخدم المشتقة الأولى والثانية لتحديد فترات التزايد والتناقص والتقعّر ونقاط الانعطاف لرسم منحنيات دقيقة.",
+              "keyConcepts": [
+                "اختبار المشتقة الأولى",
+                "اختبار المشتقة الثانية",
+                "التقعر",
+                "نقاط الانعطاف",
+                "فترات التزايد والتناقص"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "first derivative test",
+            "second derivative test",
+            "concavity",
+            "inflection points",
+            "increasing/decreasing intervals"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "translations": {
+        "en": {
+          "name": "Integration",
+          "description": "Learn the theory and computation of antiderivatives, definite integrals, and the Fundamental Theorem of Calculus"
+        },
+        "ru": {
+          "name": "Интегрирование",
+          "description": "Изучите теорию и вычисление первообразных, определённых интегралов и основную теорему математического анализа"
+        },
+        "zh": {
+          "name": "积分",
+          "description": "学习不定积分、定积分的理论与计算，以及微积分基本定理"
+        },
+        "es": {
+          "name": "Integración",
+          "description": "Aprenda la teoría y el cálculo de antiderivadas, integrales definidas y el Teorema Fundamental del Cálculo"
+        },
+        "de": {
+          "name": "Integration",
+          "description": "Lernen Sie Theorie und Berechnung von Stammfunktionen, bestimmten Integralen und dem Hauptsatz der Differential- und Integralrechnung"
+        },
+        "fr": {
+          "name": "Applications des dérivées",
+          "description": "Utilisation des dérivées pour résoudre des problèmes concrets : tracé de courbes, optimisation et calcul de taux liés"
+        },
+        "ja": {
+          "name": "指数・対数関数の微分",
+          "description": "指数関数と対数関数の微分法を学び、成長・減衰モデルなどへの応用を理解する"
+        },
+        "cs": {
+          "name": "Integrování",
+          "description": "Naučte se teorii a výpočet primitivních funkcí, určitých integrálů a základní větu analýzy"
+        },
+        "hi": {
+          "name": "समाकलन",
+          "description": "प्रतिअवकलज, निश्चित समाकल और कलन की मूलभूत प्रमेय के सिद्धांत और गणना सीखें"
+        },
+        "ar": {
+          "name": "التكامل",
+          "description": "انتقل من المشتقات إلى التكاملات عبر المعكوسات الاشتقاقية ومجاميع ريمان والنظرية الأساسية في التفاضل والتكامل"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "antiderivatives",
+          "translations": {
+            "en": {
+              "name": "Antiderivatives",
+              "description": "Find antiderivatives using basic formulas, understand the indefinite integral notation, and solve initial value problems",
+              "keyConcepts": [
+                "antiderivative",
+                "indefinite integral",
+                "constant of integration",
+                "basic antiderivative formulas",
+                "initial value problems"
+              ]
+            },
+            "ru": {
+              "name": "Первообразные",
+              "description": "Находите первообразные с помощью основных формул, поймите запись неопределённого интеграла и решайте задачи с начальными условиями",
+              "keyConcepts": [
+                "первообразная",
+                "неопределённый интеграл",
+                "постоянная интегрирования",
+                "основные формулы первообразных",
+                "задачи с начальными условиями"
+              ]
+            },
+            "zh": {
+              "name": "不定积分",
+              "description": "利用基本公式求不定积分，理解不定积分记号，求解初值问题",
+              "keyConcepts": [
+                "原函数",
+                "不定积分",
+                "积分常数",
+                "基本原函数公式",
+                "初值问题"
+              ]
+            },
+            "es": {
+              "name": "Antiderivadas",
+              "description": "Encuentre antiderivadas usando fórmulas básicas, comprenda la notación de integral indefinida y resuelva problemas de valor inicial",
+              "keyConcepts": [
+                "antiderivada",
+                "integral indefinida",
+                "constante de integración",
+                "fórmulas básicas de antiderivadas",
+                "problemas de valor inicial"
+              ]
+            },
+            "de": {
+              "name": "Stammfunktionen",
+              "description": "Finden Sie Stammfunktionen mithilfe grundlegender Formeln, verstehen Sie die Notation des unbestimmten Integrals und lösen Sie Anfangswertprobleme",
+              "keyConcepts": [
+                "Stammfunktion",
+                "unbestimmtes Integral",
+                "Integrationskonstante",
+                "grundlegende Stammfunktionsformeln",
+                "Anfangswertprobleme"
+              ]
+            },
+            "fr": {
+              "name": "Extremums et valeurs critiques",
+              "description": "L'identification des maximums et minimums locaux à l'aide du test de la dérivée première et du test de la dérivée seconde",
+              "keyConcepts": [
+                "primitive",
+                "intégrale indéfinie",
+                "constante d'intégration",
+                "formules de primitives de base",
+                "problèmes de valeur initiale"
+              ]
+            },
+            "ja": {
+              "name": "指数関数の微分",
+              "description": "自然指数関数 e^x および一般の指数関数の導関数を求める方法を学ぶ",
+              "keyConcepts": [
+                "原始関数",
+                "不定積分",
+                "積分定数",
+                "基本的な原始関数の公式",
+                "初期値問題"
+              ]
+            },
+            "cs": {
+              "name": "Primitivní funkce",
+              "description": "Najděte primitivní funkce pomocí základních vzorců, pochopte zápis neurčitého integrálu a řešte úlohy s počátečními podmínkami",
+              "keyConcepts": [
+                "primitivní funkce",
+                "neurčitý integrál",
+                "integrační konstanta",
+                "základní vzorce primitivních funkcí",
+                "úlohy s počáteční podmínkou"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिअवकलज",
+              "description": "मूल सूत्रों का उपयोग करके प्रतिअवकलज ज्ञात करें, अनिश्चित समाकल संकेतन समझें और प्रारंभिक मान समस्याएँ हल करें",
+              "keyConcepts": [
+                "प्रतिअवकलज",
+                "अनिश्चित समाकल",
+                "समाकलन स्थिरांक",
+                "मूल प्रतिअवकलज सूत्र",
+                "प्रारंभिक मान समस्याएँ"
+              ]
+            },
+            "ar": {
+              "name": "المعكوسات الاشتقاقية",
+              "description": "أوجد المعكوسات الاشتقاقية للدوال الأساسية وتعرّف على مفهوم عدم التحديد في التكامل غير المحدود.",
+              "keyConcepts": [
+                "الدالة الأصلية",
+                "التكامل غير المحدد",
+                "ثابت التكامل",
+                "صيغ الدوال الأصلية الأساسية",
+                "مسائل القيمة الابتدائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "antiderivative",
+            "indefinite integral",
+            "constant of integration",
+            "basic antiderivative formulas",
+            "initial value problems"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "riemann-sums",
+          "translations": {
+            "en": {
+              "name": "Riemann Sums",
+              "description": "Approximate the area under a curve using left, right, and midpoint Riemann sums with sigma notation",
+              "keyConcepts": [
+                "Riemann sums",
+                "left and right sums",
+                "midpoint rule",
+                "area under curve",
+                "sigma notation"
+              ]
+            },
+            "ru": {
+              "name": "Суммы Римана",
+              "description": "Приближайте площадь под кривой с помощью левых, правых и средних сумм Римана с использованием знака суммы",
+              "keyConcepts": [
+                "суммы Римана",
+                "левые и правые суммы",
+                "метод средних прямоугольников",
+                "площадь под кривой",
+                "сигма-нотация"
+              ]
+            },
+            "zh": {
+              "name": "黎曼和",
+              "description": "使用左端点、右端点和中点黎曼和以及求和符号来近似曲线下的面积",
+              "keyConcepts": [
+                "黎曼和",
+                "左和与右和",
+                "中点法则",
+                "曲线下面积",
+                "求和符号"
+              ]
+            },
+            "es": {
+              "name": "Sumas de Riemann",
+              "description": "Aproxime el área bajo una curva usando sumas de Riemann a la izquierda, a la derecha y en el punto medio con notación sigma",
+              "keyConcepts": [
+                "sumas de Riemann",
+                "sumas izquierda y derecha",
+                "regla del punto medio",
+                "área bajo la curva",
+                "notación sigma"
+              ]
+            },
+            "de": {
+              "name": "Riemann-Summen",
+              "description": "Approximieren Sie den Flächeninhalt unter einer Kurve mit linken, rechten und mittleren Riemann-Summen in Summenschreibweise",
+              "keyConcepts": [
+                "Riemann-Summen",
+                "Links- und Rechtssummen",
+                "Mittelpunktregel",
+                "Fläche unter der Kurve",
+                "Sigma-Notation"
+              ]
+            },
+            "fr": {
+              "name": "Concavité et points d'inflexion",
+              "description": "L'utilisation de la dérivée seconde pour déterminer les intervalles de concavité vers le haut ou vers le bas et localiser les points d'inflexion",
+              "keyConcepts": [
+                "sommes de Riemann",
+                "sommes à gauche et à droite",
+                "règle du point milieu",
+                "aire sous la courbe",
+                "notation sigma"
+              ]
+            },
+            "ja": {
+              "name": "対数関数の微分",
+              "description": "自然対数関数 ln(x) および一般の対数関数の微分を理解する",
+              "keyConcepts": [
+                "リーマン和",
+                "左端和と右端和",
+                "中点則",
+                "曲線下の面積",
+                "シグマ記法"
+              ]
+            },
+            "cs": {
+              "name": "Riemannovy sumy",
+              "description": "Aproximujte obsah plochy pod křivkou pomocí levých, pravých a středových Riemannových sum se sumační notací",
+              "keyConcepts": [
+                "Riemannovy sumy",
+                "levé a pravé sumy",
+                "pravidlo středního bodu",
+                "plocha pod křivkou",
+                "sigma notace"
+              ]
+            },
+            "hi": {
+              "name": "रीमान योग",
+              "description": "सिग्मा संकेतन के साथ बाएँ, दाएँ और मध्यबिंदु रीमान योगों का उपयोग करके वक्र के नीचे के क्षेत्रफल का सन्निकटन करें",
+              "keyConcepts": [
+                "रीमान योग",
+                "बाएँ और दाएँ योग",
+                "मध्यबिंदु नियम",
+                "वक्र के नीचे क्षेत्रफल",
+                "सिग्मा संकेतन"
+              ]
+            },
+            "ar": {
+              "name": "مجاميع ريمان",
+              "description": "قرّب المساحة تحت المنحنى باستخدام مجاميع ريمان اليمنى واليسرى والوسطى وافهم مفهوم التقسيم.",
+              "keyConcepts": [
+                "مجاميع ريمان",
+                "المجاميع اليسرى واليمنى",
+                "قاعدة نقطة المنتصف",
+                "المساحة تحت المنحنى",
+                "ترميز سيغما"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "Riemann sums",
+            "left and right sums",
+            "midpoint rule",
+            "area under curve",
+            "sigma notation"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "definite-integrals",
+          "translations": {
+            "en": {
+              "name": "Definite Integrals",
+              "description": "Understand the definite integral as a limit of Riemann sums, its properties, and the concept of net area",
+              "keyConcepts": [
+                "definite integral",
+                "properties of definite integrals",
+                "net area",
+                "integral bounds",
+                "average value"
+              ]
+            },
+            "ru": {
+              "name": "Определённые интегралы",
+              "description": "Поймите определённый интеграл как предел сумм Римана, его свойства и понятие знаковой площади",
+              "keyConcepts": [
+                "определённый интеграл",
+                "свойства определённого интеграла",
+                "алгебраическая площадь",
+                "пределы интегрирования",
+                "среднее значение"
+              ]
+            },
+            "zh": {
+              "name": "定积分",
+              "description": "理解定积分作为黎曼和极限的定义、其性质和净面积的概念",
+              "keyConcepts": [
+                "定积分",
+                "定积分的性质",
+                "净面积",
+                "积分上下限",
+                "平均值"
+              ]
+            },
+            "es": {
+              "name": "Integrales definidas",
+              "description": "Comprenda la integral definida como un límite de sumas de Riemann, sus propiedades y el concepto de área neta",
+              "keyConcepts": [
+                "integral definida",
+                "propiedades de la integral definida",
+                "área neta",
+                "límites de integración",
+                "valor promedio"
+              ]
+            },
+            "de": {
+              "name": "Bestimmte Integrale",
+              "description": "Verstehen Sie das bestimmte Integral als Grenzwert von Riemann-Summen, seine Eigenschaften und das Konzept des vorzeichenbehafteten Flächeninhalts",
+              "keyConcepts": [
+                "bestimmtes Integral",
+                "Eigenschaften des bestimmten Integrals",
+                "Nettofläche",
+                "Integrationsgrenzen",
+                "Mittelwert"
+              ]
+            },
+            "fr": {
+              "name": "Problèmes d'optimisation",
+              "description": "La modélisation de problèmes concrets — maximiser un volume, minimiser un coût — sous contraintes, et l'utilisation du calcul différentiel pour trouver les valeurs optimales",
+              "keyConcepts": [
+                "intégrale définie",
+                "propriétés de l'intégrale définie",
+                "aire algébrique",
+                "bornes d'intégration",
+                "valeur moyenne"
+              ]
+            },
+            "ja": {
+              "name": "対数微分法",
+              "description": "複雑な関数を対数を取ってから微分する対数微分法のテクニックを学ぶ",
+              "keyConcepts": [
+                "定積分",
+                "定積分の性質",
+                "正味の面積",
+                "積分の上下限",
+                "平均値"
+              ]
+            },
+            "cs": {
+              "name": "Určité integrály",
+              "description": "Pochopte určitý integrál jako limitu Riemannových sum, jeho vlastnosti a pojem čisté plochy",
+              "keyConcepts": [
+                "určitý integrál",
+                "vlastnosti určitého integrálu",
+                "čistý obsah",
+                "meze integrálu",
+                "střední hodnota"
+              ]
+            },
+            "hi": {
+              "name": "निश्चित समाकल",
+              "description": "निश्चित समाकल को रीमान योगों की सीमा के रूप में समझें, उसके गुणधर्म और शुद्ध क्षेत्रफल की अवधारणा जानें",
+              "keyConcepts": [
+                "निश्चित समाकल",
+                "निश्चित समाकल के गुण",
+                "शुद्ध क्षेत्रफल",
+                "समाकल सीमाएँ",
+                "औसत मान"
+              ]
+            },
+            "ar": {
+              "name": "التكاملات المحددة",
+              "description": "عرّف التكامل المحدود كنهاية مجاميع ريمان وطبّق خصائصه الأساسية في الحسابات.",
+              "keyConcepts": [
+                "التكامل المحدد",
+                "خصائص التكامل المحدد",
+                "المساحة الصافية",
+                "حدود التكامل",
+                "القيمة المتوسطة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "definite integral",
+            "properties of definite integrals",
+            "net area",
+            "integral bounds",
+            "average value"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "ftc",
+          "translations": {
+            "en": {
+              "name": "Fundamental Theorem of Calculus",
+              "description": "Connect differentiation and integration through the two parts of the Fundamental Theorem of Calculus",
+              "keyConcepts": [
+                "FTC Part 1",
+                "FTC Part 2",
+                "evaluation theorem",
+                "accumulation functions",
+                "derivative of integral"
+              ]
+            },
+            "ru": {
+              "name": "Основная теорема математического анализа",
+              "description": "Свяжите дифференцирование и интегрирование с помощью двух частей основной теоремы математического анализа",
+              "keyConcepts": [
+                "Основная теорема анализа, часть 1",
+                "Основная теорема анализа, часть 2",
+                "теорема вычисления",
+                "функции накопления",
+                "производная интеграла"
+              ]
+            },
+            "zh": {
+              "name": "微积分基本定理",
+              "description": "通过微积分基本定理的两个部分将求导与积分联系起来",
+              "keyConcepts": [
+                "微积分基本定理 第一部分",
+                "微积分基本定理 第二部分",
+                "求值定理",
+                "累积函数",
+                "积分的导数"
+              ]
+            },
+            "es": {
+              "name": "Teorema Fundamental del Cálculo",
+              "description": "Conecte la diferenciación y la integración a través de las dos partes del Teorema Fundamental del Cálculo",
+              "keyConcepts": [
+                "TFC Parte 1",
+                "TFC Parte 2",
+                "teorema de evaluación",
+                "funciones de acumulación",
+                "derivada de una integral"
+              ]
+            },
+            "de": {
+              "name": "Hauptsatz der Analysis",
+              "description": "Verbinden Sie Differentiation und Integration durch die beiden Teile des Hauptsatzes der Differential- und Integralrechnung",
+              "keyConcepts": [
+                "Hauptsatz Teil 1",
+                "Hauptsatz Teil 2",
+                "Auswertungssatz",
+                "Akkumulationsfunktionen",
+                "Ableitung eines Integrals"
+              ]
+            },
+            "fr": {
+              "name": "Taux liés",
+              "description": "L'utilisation de la dérivation implicite par rapport au temps pour relier les taux de variation de grandeurs interdépendantes dans des situations dynamiques",
+              "keyConcepts": [
+                "TFA Partie 1",
+                "TFA Partie 2",
+                "théorème d'évaluation",
+                "fonctions d'accumulation",
+                "dérivée d'une intégrale"
+              ]
+            },
+            "ja": {
+              "name": "指数関数的成長と減衰",
+              "description": "人口増加や放射性崩壊など指数関数モデルの微分方程式への応用を探る",
+              "keyConcepts": [
+                "微積分学の基本定理 第1部",
+                "微積分学の基本定理 第2部",
+                "評価定理",
+                "累積関数",
+                "積分の導関数"
+              ]
+            },
+            "cs": {
+              "name": "Základní věta analýzy",
+              "description": "Propojte derivování a integrování prostřednictvím dvou částí základní věty analýzy",
+              "keyConcepts": [
+                "Základní věta kalkulu, část 1",
+                "Základní věta kalkulu, část 2",
+                "věta o výpočtu",
+                "akumulační funkce",
+                "derivace integrálu"
+              ]
+            },
+            "hi": {
+              "name": "कलन की मूलभूत प्रमेय",
+              "description": "कलन की मूलभूत प्रमेय के दो भागों के माध्यम से अवकलन और समाकलन को जोड़ें",
+              "keyConcepts": [
+                "कलन मूल प्रमेय भाग 1",
+                "कलन मूल प्रमेय भाग 2",
+                "मूल्यांकन प्रमेय",
+                "संचय फलन",
+                "समाकल का अवकलज"
+              ]
+            },
+            "ar": {
+              "name": "النظرية الأساسية في التفاضل والتكامل",
+              "description": "افهم جزأي النظرية الأساسية التي تربط بين الاشتقاق والتكامل وطبّقها في حساب التكاملات المحددة.",
+              "keyConcepts": [
+                "النظرية الأساسية الجزء 1",
+                "النظرية الأساسية الجزء 2",
+                "نظرية التقييم",
+                "دوال التراكم",
+                "مشتقة التكامل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "FTC Part 1",
+            "FTC Part 2",
+            "evaluation theorem",
+            "accumulation functions",
+            "derivative of integral"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "integration-techniques",
+      "translations": {
+        "en": {
+          "name": "Integration Techniques",
+          "description": "Master advanced methods of integration including substitution, integration by parts, and partial fractions"
+        },
+        "ru": {
+          "name": "Методы интегрирования",
+          "description": "Освойте продвинутые методы интегрирования: подстановка, интегрирование по частям и разложение на простейшие дроби"
+        },
+        "zh": {
+          "name": "积分技巧",
+          "description": "掌握高级积分方法，包括换元法、分部积分法和部分分式分解"
+        },
+        "es": {
+          "name": "Técnicas de integración",
+          "description": "Domine métodos avanzados de integración como la sustitución, la integración por partes y las fracciones parciales"
+        },
+        "de": {
+          "name": "Integrationstechniken",
+          "description": "Beherrschen Sie fortgeschrittene Integrationsmethoden wie Substitution, partielle Integration und Partialbruchzerlegung"
+        },
+        "fr": {
+          "name": "Introduction à l'intégration",
+          "description": "Des sommes de Riemann à la primitive, en découvrant le théorème fondamental qui relie dérivation et intégration"
+        },
+        "ja": {
+          "name": "積分入門",
+          "description": "不定積分と定積分の基本概念を学び、面積計算の基礎を理解する"
+        },
+        "cs": {
+          "name": "Techniky integrování",
+          "description": "Osvojte si pokročilé metody integrování včetně substituce, integrace per partes a rozkladu na parciální zlomky"
+        },
+        "hi": {
+          "name": "समाकलन तकनीकें",
+          "description": "प्रतिस्थापन, खंडशः समाकलन और आंशिक भिन्न सहित समाकलन की उन्नत विधियों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "تقنيات التكامل",
+          "description": "أتقن تقنيات التكامل المتقدمة بما في ذلك التعويض والتكامل بالتجزئة والكسور الجزئية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "u-substitution",
+          "translations": {
+            "en": {
+              "name": "U-Substitution",
+              "description": "Reverse the chain rule for integration by choosing an appropriate substitution variable u",
+              "keyConcepts": [
+                "u-substitution",
+                "change of variables",
+                "choosing u",
+                "back-substitution",
+                "definite integral substitution"
+              ]
+            },
+            "ru": {
+              "name": "Метод подстановки",
+              "description": "Обратите правило цепочки для интегрирования, выбирая подходящую подстановочную переменную u",
+              "keyConcepts": [
+                "метод подстановки",
+                "замена переменной",
+                "выбор u",
+                "обратная подстановка",
+                "подстановка в определённом интеграле"
+              ]
+            },
+            "zh": {
+              "name": "U 代换法",
+              "description": "通过选择合适的代换变量 u，逆用链式法则进行积分",
+              "keyConcepts": [
+                "u换元法",
+                "变量替换",
+                "选择u",
+                "回代",
+                "定积分换元"
+              ]
+            },
+            "es": {
+              "name": "Sustitución en U",
+              "description": "Invierta la regla de la cadena para la integración eligiendo una variable de sustitución u apropiada",
+              "keyConcepts": [
+                "sustitución en u",
+                "cambio de variable",
+                "elección de u",
+                "retorno a la variable original",
+                "sustitución en integral definida"
+              ]
+            },
+            "de": {
+              "name": "Substitutionsmethode",
+              "description": "Kehren Sie die Kettenregel für die Integration um, indem Sie eine geeignete Substitutionsvariable u wählen",
+              "keyConcepts": [
+                "u-Substitution",
+                "Variablensubstitution",
+                "Wahl von u",
+                "Rücksubstitution",
+                "Substitution im bestimmten Integral"
+              ]
+            },
+            "fr": {
+              "name": "Primitives",
+              "description": "L'opération inverse de la dérivation : trouver la famille de fonctions dont la dérivée est une fonction donnée, en utilisant les règles de base et la constante d'intégration",
+              "keyConcepts": [
+                "substitution par u",
+                "changement de variable",
+                "choix de u",
+                "retour à la variable initiale",
+                "substitution dans l'intégrale définie"
+              ]
+            },
+            "ja": {
+              "name": "不定積分と原始関数",
+              "description": "微分の逆演算としての不定積分の概念と基本的な積分公式を学ぶ",
+              "keyConcepts": [
+                "u置換",
+                "変数変換",
+                "uの選び方",
+                "逆代入",
+                "定積分の置換"
+              ]
+            },
+            "cs": {
+              "name": "Substituce",
+              "description": "Obraťte řetězové pravidlo pro integrování volbou vhodné substituční proměnné u",
+              "keyConcepts": [
+                "substituce u",
+                "změna proměnné",
+                "volba u",
+                "zpětná substituce",
+                "substituce v určitém integrálu"
+              ]
+            },
+            "hi": {
+              "name": "U-प्रतिस्थापन",
+              "description": "उपयुक्त प्रतिस्थापन चर u चुनकर समाकलन के लिए श्रृंखला नियम को उलटें",
+              "keyConcepts": [
+                "u-प्रतिस्थापन",
+                "चर परिवर्तन",
+                "u का चयन",
+                "पुनः प्रतिस्थापन",
+                "निश्चित समाकल में प्रतिस्थापन"
+              ]
+            },
+            "ar": {
+              "name": "التعويض",
+              "description": "طبّق طريقة التعويض (تغيير المتغير) لتبسيط التكاملات وإيجاد المعكوسات الاشتقاقية للدوال المركبة.",
+              "keyConcepts": [
+                "تعويض u",
+                "تغيير المتغيرات",
+                "اختيار u",
+                "التعويض العكسي",
+                "التعويض في التكامل المحدد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "u-substitution",
+            "change of variables",
+            "choosing u",
+            "back-substitution",
+            "definite integral substitution"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "integration-by-parts",
+          "translations": {
+            "en": {
+              "name": "Integration by Parts",
+              "description": "Apply the integration by parts formula derived from the product rule to integrate products of functions",
+              "keyConcepts": [
+                "integration by parts formula",
+                "LIATE rule",
+                "tabular method",
+                "repeated integration by parts",
+                "choosing u and dv"
+              ]
+            },
+            "ru": {
+              "name": "Интегрирование по частям",
+              "description": "Применяйте формулу интегрирования по частям, выведенную из правила произведения, для интегрирования произведений функций",
+              "keyConcepts": [
+                "формула интегрирования по частям",
+                "правило LIATE",
+                "табличный метод",
+                "повторное интегрирование по частям",
+                "выбор u и dv"
+              ]
+            },
+            "zh": {
+              "name": "分部积分法",
+              "description": "应用由乘法法则推导出的分部积分公式对函数乘积进行积分",
+              "keyConcepts": [
+                "分部积分公式",
+                "LIATE规则",
+                "表格法",
+                "反复分部积分",
+                "选择u和dv"
+              ]
+            },
+            "es": {
+              "name": "Integración por partes",
+              "description": "Aplique la fórmula de integración por partes, derivada de la regla del producto, para integrar productos de funciones",
+              "keyConcepts": [
+                "fórmula de integración por partes",
+                "regla LIATE",
+                "método tabular",
+                "integración por partes repetida",
+                "elección de u y dv"
+              ]
+            },
+            "de": {
+              "name": "Partielle Integration",
+              "description": "Wenden Sie die Formel der partiellen Integration an, die aus der Produktregel hergeleitet wird, um Produkte von Funktionen zu integrieren",
+              "keyConcepts": [
+                "Formel der partiellen Integration",
+                "LIATE-Regel",
+                "tabellarische Methode",
+                "wiederholte partielle Integration",
+                "Wahl von u und dv"
+              ]
+            },
+            "fr": {
+              "name": "Notation sigma et sommes de Riemann",
+              "description": "L'utilisation de la notation sommatoire et des rectangles pour approcher l'aire sous une courbe, base de la définition formelle de l'intégrale",
+              "keyConcepts": [
+                "formule d'intégration par parties",
+                "règle LIATE",
+                "méthode tabulaire",
+                "intégration par parties répétée",
+                "choix de u et dv"
+              ]
+            },
+            "ja": {
+              "name": "リーマン和と面積",
+              "description": "区分求積法としてのリーマン和を用いて曲線下の面積を近似する方法を理解する",
+              "keyConcepts": [
+                "部分積分の公式",
+                "LIATEの法則",
+                "表計算法",
+                "繰り返し部分積分",
+                "uとdvの選び方"
+              ]
+            },
+            "cs": {
+              "name": "Integrace per partes",
+              "description": "Aplikujte vzorec integrace per partes odvozený z pravidla pro součin k integrování součinů funkcí",
+              "keyConcepts": [
+                "vzorec integrace per partes",
+                "pravidlo LIATE",
+                "tabulková metoda",
+                "opakovaná integrace per partes",
+                "volba u a dv"
+              ]
+            },
+            "hi": {
+              "name": "खंडशः समाकलन",
+              "description": "गुणन नियम से व्युत्पन्न खंडशः समाकलन सूत्र लागू करके फलनों के गुणनफल का समाकलन करें",
+              "keyConcepts": [
+                "खंडशः समाकलन सूत्र",
+                "LIATE नियम",
+                "सारणी विधि",
+                "बारंबार खंडशः समाकलन",
+                "u और dv का चयन"
+              ]
+            },
+            "ar": {
+              "name": "التكامل بالتجزئة",
+              "description": "استخدم صيغة التكامل بالتجزئة لحساب تكاملات جداء الدوال وحدد الاختيار الأنسب لكل من u وdv.",
+              "keyConcepts": [
+                "صيغة التكامل بالأجزاء",
+                "قاعدة LIATE",
+                "الطريقة الجدولية",
+                "التكامل بالأجزاء المتكرر",
+                "اختيار u وdv"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "integration by parts formula",
+            "LIATE rule",
+            "tabular method",
+            "repeated integration by parts",
+            "choosing u and dv"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "trig-integrals",
+          "translations": {
+            "en": {
+              "name": "Trigonometric Integrals",
+              "description": "Integrate products and powers of trigonometric functions using identities and trigonometric substitution",
+              "keyConcepts": [
+                "trig identities in integration",
+                "powers of sin and cos",
+                "trigonometric substitution",
+                "secant and tangent integrals",
+                "half-angle formulas"
+              ]
+            },
+            "ru": {
+              "name": "Тригонометрические интегралы",
+              "description": "Интегрируйте произведения и степени тригонометрических функций с помощью тождеств и тригонометрической подстановки",
+              "keyConcepts": [
+                "тригонометрические тождества при интегрировании",
+                "степени синуса и косинуса",
+                "тригонометрическая подстановка",
+                "интегралы секанса и тангенса",
+                "формулы половинного угла"
+              ]
+            },
+            "zh": {
+              "name": "三角函数积分",
+              "description": "利用三角恒等式和三角代换对三角函数的乘积和幂次进行积分",
+              "keyConcepts": [
+                "积分中的三角恒等式",
+                "正弦和余弦的幂",
+                "三角代换",
+                "正割与正切的积分",
+                "半角公式"
+              ]
+            },
+            "es": {
+              "name": "Integrales trigonométricas",
+              "description": "Integre productos y potencias de funciones trigonométricas usando identidades y sustitución trigonométrica",
+              "keyConcepts": [
+                "identidades trigonométricas en integración",
+                "potencias de seno y coseno",
+                "sustitución trigonométrica",
+                "integrales de secante y tangente",
+                "fórmulas de ángulo medio"
+              ]
+            },
+            "de": {
+              "name": "Trigonometrische Integrale",
+              "description": "Integrieren Sie Produkte und Potenzen trigonometrischer Funktionen mithilfe von Identitäten und trigonometrischer Substitution",
+              "keyConcepts": [
+                "trigonometrische Identitäten bei der Integration",
+                "Potenzen von Sinus und Kosinus",
+                "trigonometrische Substitution",
+                "Sekans- und Tangensintegrale",
+                "Halbwinkelformeln"
+              ]
+            },
+            "fr": {
+              "name": "L'intégrale définie",
+              "description": "La définition formelle de l'intégrale définie comme limite de sommes de Riemann, et ses propriétés : linéarité, additivité et bornes d'intégration",
+              "keyConcepts": [
+                "identités trigonométriques en intégration",
+                "puissances de sinus et cosinus",
+                "substitution trigonométrique",
+                "intégrales de sécante et tangente",
+                "formules de l'angle moitié"
+              ]
+            },
+            "ja": {
+              "name": "定積分",
+              "description": "定積分の定義とその幾何学的意味を学び、面積計算との関係を理解する",
+              "keyConcepts": [
+                "積分における三角恒等式",
+                "sinとcosのべき乗",
+                "三角置換",
+                "secとtanの積分",
+                "半角の公式"
+              ]
+            },
+            "cs": {
+              "name": "Goniometrické integrály",
+              "description": "Integrujte součiny a mocniny goniometrických funkcí pomocí identit a goniometrické substituce",
+              "keyConcepts": [
+                "goniometrické identity v integraci",
+                "mocniny sinu a kosinu",
+                "goniometrická substituce",
+                "integrály sekanty a tangensu",
+                "vzorce polovičního úhlu"
+              ]
+            },
+            "hi": {
+              "name": "त्रिकोणमितीय समाकल",
+              "description": "सर्वसमिकाओं और त्रिकोणमितीय प्रतिस्थापन का उपयोग करके त्रिकोणमितीय फलनों के गुणनफल और घातों का समाकलन करें",
+              "keyConcepts": [
+                "समाकलन में त्रिकोणमितीय सर्वसमिकाएँ",
+                "sin और cos की घातें",
+                "त्रिकोणमितीय प्रतिस्थापन",
+                "सीकेंट और टैंजेंट समाकल",
+                "अर्धकोण सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "التكاملات المثلثية",
+              "description": "احسب تكاملات تتضمن قوى ومضاعفات الدوال المثلثية باستخدام المتطابقات والتعويضات المناسبة.",
+              "keyConcepts": [
+                "المتطابقات المثلثية في التكامل",
+                "قوى الجيب وجيب التمام",
+                "التعويض المثلثي",
+                "تكاملات القاطع والظل",
+                "صيغ نصف الزاوية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "trig identities in integration",
+            "powers of sin and cos",
+            "trigonometric substitution",
+            "secant and tangent integrals",
+            "half-angle formulas"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "partial-fractions",
+          "translations": {
+            "en": {
+              "name": "Partial Fractions",
+              "description": "Decompose rational functions into simpler fractions for integration using partial fraction decomposition",
+              "keyConcepts": [
+                "partial fraction decomposition",
+                "linear factors",
+                "repeated factors",
+                "irreducible quadratic factors",
+                "proper vs improper fractions"
+              ]
+            },
+            "ru": {
+              "name": "Метод неопределённых коэффициентов",
+              "description": "Разложите рациональные функции на простейшие дроби для интегрирования методом неопределённых коэффициентов",
+              "keyConcepts": [
+                "разложение на простые дроби",
+                "линейные множители",
+                "повторяющиеся множители",
+                "неприводимые квадратичные множители",
+                "правильные и неправильные дроби"
+              ]
+            },
+            "zh": {
+              "name": "部分分式分解",
+              "description": "利用部分分式分解将有理函数分解为更简单的分式以便积分",
+              "keyConcepts": [
+                "部分分式分解",
+                "线性因子",
+                "重复因子",
+                "不可约二次因子",
+                "真分式与假分式"
+              ]
+            },
+            "es": {
+              "name": "Fracciones parciales",
+              "description": "Descomponga funciones racionales en fracciones más simples para su integración mediante el método de fracciones parciales",
+              "keyConcepts": [
+                "descomposición en fracciones parciales",
+                "factores lineales",
+                "factores repetidos",
+                "factores cuadráticos irreducibles",
+                "fracciones propias vs impropias"
+              ]
+            },
+            "de": {
+              "name": "Partialbruchzerlegung",
+              "description": "Zerlegen Sie rationale Funktionen in einfachere Brüche für die Integration mittels Partialbruchzerlegung",
+              "keyConcepts": [
+                "Partialbruchzerlegung",
+                "lineare Faktoren",
+                "mehrfache Faktoren",
+                "irreduzible quadratische Faktoren",
+                "echte vs unechte Brüche"
+              ]
+            },
+            "fr": {
+              "name": "Le théorème fondamental du calcul",
+              "description": "Les deux parties du théorème qui relient dérivation et intégration, établissant que la primitive permet le calcul exact des intégrales définies",
+              "keyConcepts": [
+                "décomposition en fractions partielles",
+                "facteurs linéaires",
+                "facteurs répétés",
+                "facteurs quadratiques irréductibles",
+                "fractions propres vs impropres"
+              ]
+            },
+            "ja": {
+              "name": "微積分学の基本定理",
+              "description": "微分と積分を結びつける微積分学の基本定理の二つの形を理解し応用する",
+              "keyConcepts": [
+                "部分分数分解",
+                "一次因子",
+                "重複因子",
+                "既約二次因子",
+                "真分数と仮分数"
+              ]
+            },
+            "cs": {
+              "name": "Parciální zlomky",
+              "description": "Rozložte racionální funkce na jednodušší zlomky pro integrování metodou rozkladu na parciální zlomky",
+              "keyConcepts": [
+                "rozklad na parciální zlomky",
+                "lineární činitelé",
+                "opakované činitelé",
+                "ireducibilní kvadratické činitelé",
+                "pravé vs nepravé zlomky"
+              ]
+            },
+            "hi": {
+              "name": "आंशिक भिन्न",
+              "description": "आंशिक भिन्न विघटन का उपयोग करके परिमेय फलनों को सरल भिन्नों में विभाजित करके समाकलन करें",
+              "keyConcepts": [
+                "आंशिक भिन्न विघटन",
+                "रैखिक गुणनखंड",
+                "पुनरावृत्त गुणनखंड",
+                "अखंडनीय द्विघात गुणनखंड",
+                "उचित बनाम अनुचित भिन्न"
+              ]
+            },
+            "ar": {
+              "name": "الكسور الجزئية",
+              "description": "فكّك الدوال النسبية إلى كسور جزئية لتسهيل تكاملها وتعامل مع العوامل الخطية والتربيعية المكررة وغير المكررة.",
+              "keyConcepts": [
+                "تحليل الكسور الجزئية",
+                "العوامل الخطية",
+                "العوامل المتكررة",
+                "العوامل التربيعية غير القابلة للتحليل",
+                "الكسور الصحيحة مقابل غير الصحيحة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "partial fraction decomposition",
+            "linear factors",
+            "repeated factors",
+            "irreducible quadratic factors",
+            "proper vs improper fractions"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "applications-integration",
+      "translations": {
+        "en": {
+          "name": "Applications of Integration",
+          "description": "Use definite integrals to compute areas, volumes, arc lengths, and solve physical problems"
+        },
+        "ru": {
+          "name": "Применения интегрирования",
+          "description": "Используйте определённые интегралы для вычисления площадей, объёмов, длин дуг и решения физических задач"
+        },
+        "zh": {
+          "name": "积分的应用",
+          "description": "利用定积分计算面积、体积、弧长，并解决物理问题"
+        },
+        "es": {
+          "name": "Aplicaciones de la integración",
+          "description": "Utilice integrales definidas para calcular áreas, volúmenes, longitudes de arco y resolver problemas de física"
+        },
+        "de": {
+          "name": "Anwendungen der Integralrechnung",
+          "description": "Nutzen Sie bestimmte Integrale zur Berechnung von Flächen, Volumina, Bogenlängen und zur Lösung physikalischer Probleme"
+        },
+        "fr": {
+          "name": "Techniques d'intégration",
+          "description": "Méthodes pour calculer les intégrales au-delà des formules de base : substitution, intégration par parties et fractions partielles"
+        },
+        "ja": {
+          "name": "積分の技法",
+          "description": "置換積分法をはじめとする各種積分技法を習得し、多様な関数の積分を計算する"
+        },
+        "cs": {
+          "name": "Aplikace integrálů",
+          "description": "Využijte určité integrály k výpočtu ploch, objemů, délek oblouků a k řešení fyzikálních úloh"
+        },
+        "hi": {
+          "name": "समाकलन के अनुप्रयोग",
+          "description": "क्षेत्रफल, आयतन, चाप लंबाई की गणना और भौतिक समस्याओं को हल करने के लिए निश्चित समाकलों का उपयोग करें"
+        },
+        "ar": {
+          "name": "تطبيقات التكامل",
+          "description": "طبّق التكامل المحدود لحساب المساحات والحجوم وطول القوس والتطبيقات الفيزيائية"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "area-curves",
+          "translations": {
+            "en": {
+              "name": "Area Between Curves",
+              "description": "Calculate the area enclosed between two curves by integrating with respect to x or y",
+              "keyConcepts": [
+                "area between curves",
+                "integrating with respect to x",
+                "integrating with respect to y",
+                "multiple intersection points",
+                "top minus bottom formula"
+              ]
+            },
+            "ru": {
+              "name": "Площадь между кривыми",
+              "description": "Вычисляйте площадь, заключённую между двумя кривыми, интегрируя по x или по y",
+              "keyConcepts": [
+                "площадь между кривыми",
+                "интегрирование по x",
+                "интегрирование по y",
+                "несколько точек пересечения",
+                "формула верхняя минус нижняя"
+              ]
+            },
+            "zh": {
+              "name": "曲线之间的面积",
+              "description": "通过对 x 或 y 积分计算两条曲线之间所围面积",
+              "keyConcepts": [
+                "曲线之间的面积",
+                "关于x的积分",
+                "关于y的积分",
+                "多个交点",
+                "上减下公式"
+              ]
+            },
+            "es": {
+              "name": "Área entre curvas",
+              "description": "Calcule el área encerrada entre dos curvas integrando respecto a x o a y",
+              "keyConcepts": [
+                "área entre curvas",
+                "integración respecto a x",
+                "integración respecto a y",
+                "múltiples puntos de intersección",
+                "fórmula superior menos inferior"
+              ]
+            },
+            "de": {
+              "name": "Fläche zwischen Kurven",
+              "description": "Berechnen Sie den Flächeninhalt zwischen zwei Kurven durch Integration nach x oder y",
+              "keyConcepts": [
+                "Fläche zwischen Kurven",
+                "Integration nach x",
+                "Integration nach y",
+                "mehrere Schnittpunkte",
+                "obere minus untere Funktion"
+              ]
+            },
+            "fr": {
+              "name": "Intégration par substitution",
+              "description": "La technique du changement de variable pour simplifier les intégrales, analogue inverse de la dérivation en chaîne",
+              "keyConcepts": [
+                "aire entre les courbes",
+                "intégration par rapport à x",
+                "intégration par rapport à y",
+                "points d'intersection multiples",
+                "formule haut moins bas"
+              ]
+            },
+            "ja": {
+              "name": "置換積分法",
+              "description": "連鎖律の逆操作としての置換積分法を学び、複雑な積分を簡略化する",
+              "keyConcepts": [
+                "曲線間の面積",
+                "xに関する積分",
+                "yに関する積分",
+                "複数の交点",
+                "上の関数引く下の関数"
+              ]
+            },
+            "cs": {
+              "name": "Obsah plochy mezi křivkami",
+              "description": "Vypočítejte obsah plochy uzavřené mezi dvěma křivkami integrováním podle x nebo y",
+              "keyConcepts": [
+                "plocha mezi křivkami",
+                "integrace vzhledem k x",
+                "integrace vzhledem k y",
+                "více průsečíků",
+                "vzorec horní minus dolní"
+              ]
+            },
+            "hi": {
+              "name": "वक्रों के बीच का क्षेत्रफल",
+              "description": "x या y के सापेक्ष समाकलन करके दो वक्रों के बीच घिरे क्षेत्रफल की गणना करें",
+              "keyConcepts": [
+                "वक्रों के बीच का क्षेत्रफल",
+                "x के सापेक्ष समाकलन",
+                "y के सापेक्ष समाकलन",
+                "बहु प्रतिच्छेदन बिंदु",
+                "ऊपरी घटा निचली सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "المساحة بين المنحنيات",
+              "description": "احسب المساحة المحصورة بين منحنيين باستخدام التكامل المحدود وحدد حدود التكامل ودالة المسافة.",
+              "keyConcepts": [
+                "المساحة بين المنحنيات",
+                "التكامل بالنسبة لـ x",
+                "التكامل بالنسبة لـ y",
+                "نقاط تقاطع متعددة",
+                "صيغة الأعلى ناقص الأسفل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "area between curves",
+            "integrating with respect to x",
+            "integrating with respect to y",
+            "multiple intersection points",
+            "top minus bottom formula"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "volumes-revolution",
+          "translations": {
+            "en": {
+              "name": "Volumes of Revolution",
+              "description": "Compute volumes of solids of revolution using the disk, washer, and shell methods",
+              "keyConcepts": [
+                "disk method",
+                "washer method",
+                "shell method",
+                "axis of revolution",
+                "volume formulas"
+              ]
+            },
+            "ru": {
+              "name": "Объёмы тел вращения",
+              "description": "Вычисляйте объёмы тел вращения методами дисков, колец и цилиндрических оболочек",
+              "keyConcepts": [
+                "метод дисков",
+                "метод шайб",
+                "метод цилиндрических оболочек",
+                "ось вращения",
+                "формулы объёма"
+              ]
+            },
+            "zh": {
+              "name": "旋转体的体积",
+              "description": "使用圆盘法、垫圈法和壳层法计算旋转体的体积",
+              "keyConcepts": [
+                "圆盘法",
+                "垫圈法",
+                "柱壳法",
+                "旋转轴",
+                "体积公式"
+              ]
+            },
+            "es": {
+              "name": "Volúmenes de revolución",
+              "description": "Calcule volúmenes de sólidos de revolución usando los métodos del disco, la arandela y la corteza cilíndrica",
+              "keyConcepts": [
+                "método del disco",
+                "método de la arandela",
+                "método de la cáscara cilíndrica",
+                "eje de revolución",
+                "fórmulas de volumen"
+              ]
+            },
+            "de": {
+              "name": "Rotationskörper",
+              "description": "Berechnen Sie Volumina von Rotationskörpern mit der Scheiben-, Ringscheiben- und Schalenmethode",
+              "keyConcepts": [
+                "Scheibenmethode",
+                "Ringmethode",
+                "Zylinderschalenmethode",
+                "Rotationsachse",
+                "Volumenformeln"
+              ]
+            },
+            "fr": {
+              "name": "Intégration par parties",
+              "description": "La méthode fondée sur la règle du produit pour intégrer les produits de fonctions, avec les critères de choix LIATE",
+              "keyConcepts": [
+                "méthode des disques",
+                "méthode des couronnes",
+                "méthode des tubes",
+                "axe de révolution",
+                "formules de volume"
+              ]
+            },
+            "ja": {
+              "name": "三角関数の積分",
+              "description": "三角関数の恒等式を活用した積分技法を学ぶ",
+              "keyConcepts": [
+                "ディスク法",
+                "ワッシャー法",
+                "シェル法",
+                "回転軸",
+                "体積の公式"
+              ]
+            },
+            "cs": {
+              "name": "Objemy rotačních těles",
+              "description": "Vypočítejte objemy rotačních těles metodou disků, prstenců a válcových slupek",
+              "keyConcepts": [
+                "metoda disků",
+                "metoda mezikruží",
+                "metoda válcových plášťů",
+                "osa rotace",
+                "vzorce pro objem"
+              ]
+            },
+            "hi": {
+              "name": "परिक्रमण ठोसों के आयतन",
+              "description": "डिस्क, वॉशर और शेल विधियों का उपयोग करके परिक्रमण ठोसों के आयतन की गणना करें",
+              "keyConcepts": [
+                "चक्रिका विधि",
+                "वॉशर विधि",
+                "खोल विधि",
+                "परिक्रमण अक्ष",
+                "आयतन सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "حجوم الأجسام الدورانية",
+              "description": "احسب حجوم الأجسام الدورانية باستخدام طريقة الأقراص وطريقة الحلقات وطريقة الأسطوانات.",
+              "keyConcepts": [
+                "طريقة القرص",
+                "طريقة الحلقة",
+                "طريقة الغلاف الأسطواني",
+                "محور الدوران",
+                "صيغ الحجم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "disk method",
+            "washer method",
+            "shell method",
+            "axis of revolution",
+            "volume formulas"
+          ],
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "arc-length",
+          "translations": {
+            "en": {
+              "name": "Arc Length & Surface Area",
+              "description": "Calculate the arc length of a curve and the surface area of a surface of revolution",
+              "keyConcepts": [
+                "arc length formula",
+                "surface area of revolution",
+                "parametric arc length",
+                "arc length integral setup",
+                "ds element"
+              ]
+            },
+            "ru": {
+              "name": "Длина дуги и площадь поверхности",
+              "description": "Вычисляйте длину дуги кривой и площадь поверхности тела вращения",
+              "keyConcepts": [
+                "формула длины дуги",
+                "площадь поверхности вращения",
+                "длина дуги параметрической кривой",
+                "составление интеграла длины дуги",
+                "элемент ds"
+              ]
+            },
+            "zh": {
+              "name": "弧长与表面积",
+              "description": "计算曲线的弧长和旋转曲面的表面积",
+              "keyConcepts": [
+                "弧长公式",
+                "旋转体表面积",
+                "参数曲线弧长",
+                "弧长积分设置",
+                "ds元素"
+              ]
+            },
+            "es": {
+              "name": "Longitud de arco y área de superficie",
+              "description": "Calcule la longitud de arco de una curva y el área de una superficie de revolución",
+              "keyConcepts": [
+                "fórmula de longitud de arco",
+                "área de superficie de revolución",
+                "longitud de arco paramétrica",
+                "configuración del integral de longitud de arco",
+                "elemento ds"
+              ]
+            },
+            "de": {
+              "name": "Bogenlänge und Oberfläche",
+              "description": "Berechnen Sie die Bogenlänge einer Kurve und die Oberfläche eines Rotationskörpers",
+              "keyConcepts": [
+                "Bogenlängenformel",
+                "Mantelfläche eines Rotationskörpers",
+                "parametrische Bogenlänge",
+                "Aufstellung des Bogenlängenintegrals",
+                "ds-Element"
+              ]
+            },
+            "fr": {
+              "name": "Intégrales trigonométriques",
+              "description": "Les stratégies de calcul des intégrales impliquant des puissances et des produits de fonctions trigonométriques à l'aide d'identités remarquables",
+              "keyConcepts": [
+                "formule de longueur d'arc",
+                "aire de surface de révolution",
+                "longueur d'arc paramétrique",
+                "mise en place de l'intégrale de longueur d'arc",
+                "élément ds"
+              ]
+            },
+            "ja": {
+              "name": "部分分数分解による積分",
+              "description": "有理関数を部分分数に分解して積分する方法を理解する",
+              "keyConcepts": [
+                "弧長の公式",
+                "回転体の表面積",
+                "媒介変数表示の弧長",
+                "弧長積分の設定",
+                "ds要素"
+              ]
+            },
+            "cs": {
+              "name": "Délka oblouku a obsah povrchu",
+              "description": "Vypočítejte délku oblouku křivky a obsah povrchu rotační plochy",
+              "keyConcepts": [
+                "vzorec pro délku oblouku",
+                "plocha rotačního povrchu",
+                "délka oblouku parametrické křivky",
+                "sestavení integrálu délky oblouku",
+                "element ds"
+              ]
+            },
+            "hi": {
+              "name": "चाप लंबाई और पृष्ठीय क्षेत्रफल",
+              "description": "वक्र की चाप लंबाई और परिक्रमण पृष्ठ के क्षेत्रफल की गणना करें",
+              "keyConcepts": [
+                "चाप लंबाई सूत्र",
+                "परिक्रमण पृष्ठीय क्षेत्रफल",
+                "प्राचलिक चाप लंबाई",
+                "चाप लंबाई समाकल सेटअप",
+                "ds अवयव"
+              ]
+            },
+            "ar": {
+              "name": "طول القوس ومساحة السطح",
+              "description": "استخدم صيغ التكامل لحساب طول قوس منحنى ومساحة سطح الجسم الدوراني.",
+              "keyConcepts": [
+                "صيغة طول القوس",
+                "مساحة سطح الدوران",
+                "طول القوس البارامتري",
+                "إعداد تكامل طول القوس",
+                "عنصر ds"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "arc length formula",
+            "surface area of revolution",
+            "parametric arc length",
+            "arc length integral setup",
+            "ds element"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "physical-applications",
+          "translations": {
+            "en": {
+              "name": "Physical Applications",
+              "description": "Apply integration to physical problems including work, fluid pressure, and center of mass",
+              "keyConcepts": [
+                "work",
+                "force and distance",
+                "fluid pressure",
+                "center of mass",
+                "Hooke's law applications"
+              ]
+            },
+            "ru": {
+              "name": "Физические приложения",
+              "description": "Применяйте интегрирование к физическим задачам: работа, давление жидкости и центр масс",
+              "keyConcepts": [
+                "работа",
+                "сила и расстояние",
+                "давление жидкости",
+                "центр масс",
+                "применения закона Гука"
+              ]
+            },
+            "zh": {
+              "name": "物理应用",
+              "description": "将积分应用于物理问题，包括功、流体压力和质心",
+              "keyConcepts": [
+                "功",
+                "力与距离",
+                "流体压力",
+                "质心",
+                "胡克定律应用"
+              ]
+            },
+            "es": {
+              "name": "Aplicaciones físicas",
+              "description": "Aplique la integración a problemas físicos como trabajo, presión de fluidos y centro de masa",
+              "keyConcepts": [
+                "trabajo",
+                "fuerza y distancia",
+                "presión de fluidos",
+                "centro de masa",
+                "aplicaciones de la ley de Hooke"
+              ]
+            },
+            "de": {
+              "name": "Physikalische Anwendungen",
+              "description": "Wenden Sie Integration auf physikalische Probleme an, darunter Arbeit, Flüssigkeitsdruck und Schwerpunktberechnung",
+              "keyConcepts": [
+                "Arbeit",
+                "Kraft und Weg",
+                "Flüssigkeitsdruck",
+                "Schwerpunkt",
+                "Anwendungen des Hookeschen Gesetzes"
+              ]
+            },
+            "fr": {
+              "name": "Décomposition en fractions partielles",
+              "description": "La décomposition des fractions rationnelles en somme de fractions simples pour faciliter l'intégration de fonctions rationnelles",
+              "keyConcepts": [
+                "travail",
+                "force et distance",
+                "pression des fluides",
+                "centre de masse",
+                "applications de la loi de Hooke"
+              ]
+            },
+            "ja": {
+              "name": "数値積分",
+              "description": "台形公式やシンプソンの公式を用いた定積分の数値近似法を学ぶ",
+              "keyConcepts": [
+                "仕事",
+                "力と距離",
+                "流体圧力",
+                "重心",
+                "フックの法則の応用"
+              ]
+            },
+            "cs": {
+              "name": "Fyzikální aplikace",
+              "description": "Aplikujte integrály na fyzikální úlohy včetně práce, tlaku kapaliny a těžiště",
+              "keyConcepts": [
+                "práce",
+                "síla a vzdálenost",
+                "tlak kapaliny",
+                "těžiště",
+                "aplikace Hookova zákona"
+              ]
+            },
+            "hi": {
+              "name": "भौतिक अनुप्रयोग",
+              "description": "कार्य, द्रव दाब और द्रव्यमान केंद्र सहित भौतिक समस्याओं में समाकलन लागू करें",
+              "keyConcepts": [
+                "कार्य",
+                "बल और दूरी",
+                "द्रव दाब",
+                "द्रव्यमान केंद्र",
+                "हुक के नियम के अनुप्रयोग"
+              ]
+            },
+            "ar": {
+              "name": "التطبيقات الفيزيائية",
+              "description": "طبّق التكامل في حساب الشغل والضغط الهيدروستاتيكي ومركز الكتلة وتطبيقات فيزيائية أخرى.",
+              "keyConcepts": [
+                "الشغل",
+                "القوة والمسافة",
+                "ضغط السوائل",
+                "مركز الكتلة",
+                "تطبيقات قانون هوك"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "work",
+            "force and distance",
+            "fluid pressure",
+            "center of mass",
+            "Hooke's law applications"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "differential-equations-intro",
+      "translations": {
+        "en": {
+          "name": "Differential Equations Introduction",
+          "description": "Explore basic differential equations, their solutions, and applications to growth, decay, and modeling"
+        },
+        "ru": {
+          "name": "Введение в дифференциальные уравнения",
+          "description": "Изучите основы дифференциальных уравнений, их решения и применения к росту, распаду и моделированию"
+        },
+        "zh": {
+          "name": "微分方程简介",
+          "description": "探索基本微分方程、其求解方法以及在增长、衰减和建模中的应用"
+        },
+        "es": {
+          "name": "Introducción a las ecuaciones diferenciales",
+          "description": "Explore las ecuaciones diferenciales básicas, sus soluciones y aplicaciones al crecimiento, la desintegración y la modelización"
+        },
+        "de": {
+          "name": "Einführung in Differentialgleichungen",
+          "description": "Erkunden Sie grundlegende Differentialgleichungen, deren Lösungen und Anwendungen bei Wachstums-, Zerfalls- und Modellierungsproblemen"
+        },
+        "fr": {
+          "name": "Applications de l'intégration",
+          "description": "Utilisation des intégrales définies pour calculer des aires, des volumes, des longueurs d'arc et des grandeurs physiques"
+        },
+        "ja": {
+          "name": "積分の応用",
+          "description": "定積分を面積、体積、弧長などの幾何学的量の計算に応用する方法を学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do diferenciálních rovnic",
+          "description": "Prozkoumejte základní diferenciální rovnice, jejich řešení a aplikace v modelech růstu, rozpadu a modelování"
+        },
+        "hi": {
+          "name": "अवकल समीकरणों का परिचय",
+          "description": "मूलभूत अवकल समीकरणों, उनके हलों और वृद्धि, क्षय तथा मॉडलिंग में अनुप्रयोगों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مقدمة في المعادلات التفاضلية",
+          "description": "تعرّف على المعادلات التفاضلية البسيطة القابلة للفصل ونماذج النمو والانحلال والأساليب التقريبية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "separable-equations",
+          "translations": {
+            "en": {
+              "name": "Separable Equations",
+              "description": "Solve first-order differential equations by separating variables and integrating both sides",
+              "keyConcepts": [
+                "separable differential equations",
+                "separation of variables",
+                "general solution",
+                "particular solution",
+                "initial conditions"
+              ]
+            },
+            "ru": {
+              "name": "Уравнения с разделяющимися переменными",
+              "description": "Решайте дифференциальные уравнения первого порядка разделением переменных и интегрированием обеих частей",
+              "keyConcepts": [
+                "уравнения с разделяющимися переменными",
+                "разделение переменных",
+                "общее решение",
+                "частное решение",
+                "начальные условия"
+              ]
+            },
+            "zh": {
+              "name": "可分离变量方程",
+              "description": "通过分离变量并对两边积分来求解一阶微分方程",
+              "keyConcepts": [
+                "可分离变量微分方程",
+                "分离变量法",
+                "通解",
+                "特解",
+                "初始条件"
+              ]
+            },
+            "es": {
+              "name": "Ecuaciones separables",
+              "description": "Resuelva ecuaciones diferenciales de primer orden separando variables e integrando ambos lados",
+              "keyConcepts": [
+                "ecuaciones diferenciales separables",
+                "separación de variables",
+                "solución general",
+                "solución particular",
+                "condiciones iniciales"
+              ]
+            },
+            "de": {
+              "name": "Separierbare Gleichungen",
+              "description": "Lösen Sie Differentialgleichungen erster Ordnung durch Trennung der Variablen und beidseitige Integration",
+              "keyConcepts": [
+                "separierbare Differentialgleichungen",
+                "Trennung der Variablen",
+                "allgemeine Lösung",
+                "partikuläre Lösung",
+                "Anfangsbedingungen"
+              ]
+            },
+            "fr": {
+              "name": "Aire entre deux courbes",
+              "description": "Le calcul de l'aire comprise entre deux fonctions par intégration de leur différence sur un intervalle donné",
+              "keyConcepts": [
+                "équations différentielles à variables séparables",
+                "séparation des variables",
+                "solution générale",
+                "solution particulière",
+                "conditions initiales"
+              ]
+            },
+            "ja": {
+              "name": "曲線間の面積",
+              "description": "二つの曲線で囲まれた領域の面積を定積分を用いて求める方法を学ぶ",
+              "keyConcepts": [
+                "変数分離形微分方程式",
+                "変数分離",
+                "一般解",
+                "特殊解",
+                "初期条件"
+              ]
+            },
+            "cs": {
+              "name": "Rovnice se separovanými proměnnými",
+              "description": "Řešte diferenciální rovnice prvního řádu separací proměnných a integrováním obou stran",
+              "keyConcepts": [
+                "separovatelné diferenciální rovnice",
+                "separace proměnných",
+                "obecné řešení",
+                "partikulární řešení",
+                "počáteční podmínky"
+              ]
+            },
+            "hi": {
+              "name": "पृथक्करणीय समीकरण",
+              "description": "चरों को पृथक करके और दोनों पक्षों का समाकलन करके प्रथम कोटि अवकल समीकरण हल करें",
+              "keyConcepts": [
+                "पृथक्करणीय अवकल समीकरण",
+                "चरों का पृथक्करण",
+                "व्यापक हल",
+                "विशिष्ट हल",
+                "प्रारंभिक शर्तें"
+              ]
+            },
+            "ar": {
+              "name": "المعادلات القابلة للفصل",
+              "description": "حل المعادلات التفاضلية من الرتبة الأولى القابلة للفصل بفصل المتغيرات وتكامل كلا الطرفين.",
+              "keyConcepts": [
+                "المعادلات التفاضلية القابلة للفصل",
+                "فصل المتغيرات",
+                "الحل العام",
+                "الحل الخاص",
+                "الشروط الابتدائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "separable differential equations",
+            "separation of variables",
+            "general solution",
+            "particular solution",
+            "initial conditions"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "growth-decay",
+          "translations": {
+            "en": {
+              "name": "Growth & Decay Models",
+              "description": "Model exponential growth and decay processes including population dynamics, radioactive decay, and cooling",
+              "keyConcepts": [
+                "exponential growth",
+                "exponential decay",
+                "half-life",
+                "Newton's law of cooling",
+                "population models"
+              ]
+            },
+            "ru": {
+              "name": "Модели роста и распада",
+              "description": "Моделируйте процессы экспоненциального роста и распада, включая динамику популяций, радиоактивный распад и остывание",
+              "keyConcepts": [
+                "экспоненциальный рост",
+                "экспоненциальное затухание",
+                "период полураспада",
+                "закон охлаждения Ньютона",
+                "модели популяций"
+              ]
+            },
+            "zh": {
+              "name": "增长与衰减模型",
+              "description": "建立指数增长和衰减过程的模型，包括种群动态、放射性衰变和冷却",
+              "keyConcepts": [
+                "指数增长",
+                "指数衰减",
+                "半衰期",
+                "牛顿冷却定律",
+                "人口模型"
+              ]
+            },
+            "es": {
+              "name": "Modelos de crecimiento y desintegración",
+              "description": "Modele procesos de crecimiento y desintegración exponencial, incluyendo dinámica poblacional, desintegración radiactiva y enfriamiento",
+              "keyConcepts": [
+                "crecimiento exponencial",
+                "decaimiento exponencial",
+                "vida media",
+                "ley de enfriamiento de Newton",
+                "modelos de población"
+              ]
+            },
+            "de": {
+              "name": "Wachstums- und Zerfallsmodelle",
+              "description": "Modellieren Sie exponentielle Wachstums- und Zerfallsprozesse einschließlich Populationsdynamik, radioaktivem Zerfall und Abkühlung",
+              "keyConcepts": [
+                "exponentielles Wachstum",
+                "exponentieller Zerfall",
+                "Halbwertszeit",
+                "Newtonsches Abkühlungsgesetz",
+                "Populationsmodelle"
+              ]
+            },
+            "fr": {
+              "name": "Volumes par la méthode des disques et des anneaux",
+              "description": "Le calcul des volumes de solides de révolution en intégrant des sections transversales circulaires autour d'un axe",
+              "keyConcepts": [
+                "croissance exponentielle",
+                "décroissance exponentielle",
+                "demi-vie",
+                "loi de refroidissement de Newton",
+                "modèles de population"
+              ]
+            },
+            "ja": {
+              "name": "回転体の体積：ディスク法・ワッシャー法",
+              "description": "回転体の体積をディスク法およびワッシャー法で計算する方法を習得する",
+              "keyConcepts": [
+                "指数関数的増加",
+                "指数関数的減衰",
+                "半減期",
+                "ニュートンの冷却法則",
+                "個体数モデル"
+              ]
+            },
+            "cs": {
+              "name": "Modely růstu a rozpadu",
+              "description": "Modelujte procesy exponenciálního růstu a rozpadu včetně populační dynamiky, radioaktivního rozpadu a ochlazování",
+              "keyConcepts": [
+                "exponenciální růst",
+                "exponenciální rozpad",
+                "poločas rozpadu",
+                "Newtonův zákon ochlazování",
+                "populační modely"
+              ]
+            },
+            "hi": {
+              "name": "वृद्धि और क्षय मॉडल",
+              "description": "जनसंख्या गतिशीलता, रेडियोधर्मी क्षय और शीतलन सहित घातांकीय वृद्धि और क्षय प्रक्रियाओं का मॉडल बनाएँ",
+              "keyConcepts": [
+                "घातीय वृद्धि",
+                "घातीय क्षय",
+                "अर्ध-आयु",
+                "न्यूटन का शीतलन नियम",
+                "जनसंख्या मॉडल"
+              ]
+            },
+            "ar": {
+              "name": "نماذج النمو والانحلال",
+              "description": "طبّق المعادلات التفاضلية على نماذج النمو والانحلال الأسي بما في ذلك النمو السكاني والتحلل الإشعاعي وقانون نيوتن للتبريد.",
+              "keyConcepts": [
+                "النمو الأسي",
+                "الاضمحلال الأسي",
+                "عمر النصف",
+                "قانون نيوتن للتبريد",
+                "نماذج النمو السكاني"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "exponential growth",
+            "exponential decay",
+            "half-life",
+            "Newton's law of cooling",
+            "population models"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "direction-fields",
+          "translations": {
+            "en": {
+              "name": "Direction Fields & Euler's Method",
+              "description": "Visualize solutions with direction fields and approximate solutions numerically using Euler's method",
+              "keyConcepts": [
+                "direction fields",
+                "slope fields",
+                "Euler's method",
+                "numerical approximation",
+                "equilibrium solutions"
+              ]
+            },
+            "ru": {
+              "name": "Поля направлений и метод Эйлера",
+              "description": "Визуализируйте решения с помощью полей направлений и приближайте решения численно методом Эйлера",
+              "keyConcepts": [
+                "поля направлений",
+                "поля наклонов",
+                "метод Эйлера",
+                "численное приближение",
+                "положения равновесия"
+              ]
+            },
+            "zh": {
+              "name": "方向场与欧拉方法",
+              "description": "使用方向场可视化解，并使用欧拉方法进行数值近似",
+              "keyConcepts": [
+                "方向场",
+                "斜率场",
+                "欧拉方法",
+                "数值近似",
+                "平衡解"
+              ]
+            },
+            "es": {
+              "name": "Campos de dirección y método de Euler",
+              "description": "Visualice soluciones con campos de dirección y aproxime soluciones numéricamente usando el método de Euler",
+              "keyConcepts": [
+                "campos de dirección",
+                "campos de pendientes",
+                "método de Euler",
+                "aproximación numérica",
+                "soluciones de equilibrio"
+              ]
+            },
+            "de": {
+              "name": "Richtungsfelder und Euler-Verfahren",
+              "description": "Visualisieren Sie Lösungen mit Richtungsfeldern und approximieren Sie Lösungen numerisch mit dem Euler-Verfahren",
+              "keyConcepts": [
+                "Richtungsfelder",
+                "Steigungsfelder",
+                "Euler-Verfahren",
+                "numerische Näherung",
+                "Gleichgewichtslösungen"
+              ]
+            },
+            "fr": {
+              "name": "Volumes par la méthode des tubes",
+              "description": "L'utilisation de couches cylindriques pour calculer les volumes de révolution lorsque la méthode des disques est difficile à appliquer",
+              "keyConcepts": [
+                "champs de directions",
+                "champs de pentes",
+                "méthode d'Euler",
+                "approximation numérique",
+                "solutions d'équilibre"
+              ]
+            },
+            "ja": {
+              "name": "回転体の体積：シェル法",
+              "description": "円柱殻法（シェル法）を用いた回転体の体積計算を学ぶ",
+              "keyConcepts": [
+                "方向場",
+                "傾き場",
+                "オイラー法",
+                "数値近似",
+                "平衡解"
+              ]
+            },
+            "cs": {
+              "name": "Směrová pole a Eulerova metoda",
+              "description": "Vizualizujte řešení pomocí směrových polí a aproximujte řešení numericky Eulerovou metodou",
+              "keyConcepts": [
+                "směrová pole",
+                "pole sklonů",
+                "Eulerova metoda",
+                "numerická aproximace",
+                "rovnovážná řešení"
+              ]
+            },
+            "hi": {
+              "name": "दिशा क्षेत्र और ऑयलर विधि",
+              "description": "दिशा क्षेत्रों से हलों का दृश्यांकन करें और ऑयलर विधि से संख्यात्मक सन्निकटन प्राप्त करें",
+              "keyConcepts": [
+                "दिशा क्षेत्र",
+                "ढाल क्षेत्र",
+                "ऑयलर की विधि",
+                "संख्यात्मक सन्निकटन",
+                "संतुलन हल"
+              ]
+            },
+            "ar": {
+              "name": "حقول الاتجاه وطريقة أويلر",
+              "description": "استخدم حقول الاتجاه لتصوّر حلول المعادلات التفاضلية وطبّق طريقة أويلر للتقريب العددي.",
+              "keyConcepts": [
+                "حقول الاتجاهات",
+                "حقول الميل",
+                "طريقة أويلر",
+                "التقريب العددي",
+                "حلول التوازن"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "direction fields",
+            "slope fields",
+            "Euler's method",
+            "numerical approximation",
+            "equilibrium solutions"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

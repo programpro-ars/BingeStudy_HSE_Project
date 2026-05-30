@@ -1,0 +1,4244 @@
+{
+  "id": "discrete-mathematics",
+  "translations": {
+    "en": {
+      "name": "Discrete Mathematics",
+      "description": "Explore logic, sets, combinatorics, graph theory, and algebraic structures essential for computer science and mathematics"
+    },
+    "ru": {
+      "name": "Дискретная математика",
+      "description": "Изучите логику, множества, комбинаторику, теорию графов и алгебраические структуры, необходимые для информатики и математики"
+    },
+    "zh": {
+      "name": "离散数学",
+      "description": "探索逻辑、集合、组合学、图论和代数结构，这些是计算机科学和数学的基础"
+    },
+    "es": {
+      "name": "Matemáticas Discretas",
+      "description": "Explore la lógica, los conjuntos, la combinatoria, la teoría de grafos y las estructuras algebraicas esenciales para la informática y las matemáticas"
+    },
+    "de": {
+      "name": "Diskrete Mathematik",
+      "description": "Erkunden Sie Logik, Mengen, Kombinatorik, Graphentheorie und algebraische Strukturen als Grundlagen der Informatik und Mathematik"
+    },
+    "fr": {
+      "name": "Mathématiques discrètes",
+      "description": "Maîtrisez les fondements des mathématiques discrètes : logique, théorie des ensembles, combinatoire, théorie des graphes et preuves, en suivant un programme standard de première année universitaire en informatique"
+    },
+    "ja": {
+      "name": "離散数学",
+      "description": "論理学、集合、組合せ論、グラフ理論、代数的構造など計算機科学と数学に不可欠な基礎を探究する"
+    },
+    "cs": {
+      "name": "Diskrétní matematika",
+      "description": "Prozkoumejte logiku, množiny, kombinatoriku, teorii grafů a algebraické struktury, které jsou nezbytné pro informatiku a matematiku"
+    },
+    "hi": {
+      "name": "विवेची गणित",
+      "description": "कंप्यूटर विज्ञान और गणित की नींव — तर्कशास्त्र, समुच्चय, ग्राफ सिद्धांत, क्रमचय-संचय और प्रमाण तकनीकों में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "الرياضيات المتقطعة",
+      "description": "استكشف المنطق والمجموعات والتوافقيات ونظرية المخططات والبنى الجبرية الأساسية لعلوم الحاسوب والرياضيات، وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Mathematics",
+  "iconEmoji": "🎲",
+  "iconImage": "assets/roadmaps/icons/discrete-mathematics.png",
+  "estimatedHours": 14,
+  "difficulty": "Beginner",
+  "tags": [
+    "discrete mathematics",
+    "logic",
+    "set theory",
+    "combinatorics",
+    "graph theory",
+    "number theory",
+    "boolean algebra",
+    "mathematics",
+    "computer science",
+    "STEM"
+  ],
+  "sections": [
+    {
+      "id": "logic-proofs",
+      "translations": {
+        "en": {
+          "name": "Logic & Proofs",
+          "description": "Learn propositional and predicate logic, truth tables, logical equivalences, and fundamental proof techniques"
+        },
+        "ru": {
+          "name": "Логика и доказательства",
+          "description": "Изучите пропозициональную и предикатную логику, таблицы истинности, логические эквивалентности и основные методы доказательств"
+        },
+        "zh": {
+          "name": "逻辑与证明",
+          "description": "学习命题逻辑与谓词逻辑、真值表、逻辑等价以及基本证明方法"
+        },
+        "es": {
+          "name": "Lógica y demostraciones",
+          "description": "Aprenda lógica proposicional y de predicados, tablas de verdad, equivalencias lógicas y técnicas fundamentales de demostración"
+        },
+        "de": {
+          "name": "Logik und Beweisführung",
+          "description": "Erlernen Sie Aussagen- und Prädikatenlogik, Wahrheitstafeln, logische Äquivalenzen und grundlegende Beweistechniken"
+        },
+        "fr": {
+          "name": "Logique et démonstrations",
+          "description": "Les fondements de la logique mathématique : propositions, connecteurs logiques, quantificateurs et techniques de démonstration"
+        },
+        "ja": {
+          "name": "論理と証明",
+          "description": "命題論理・述語論理、真理値表、論理的同値、基本的な証明技法を学ぶ"
+        },
+        "cs": {
+          "name": "Logika a důkazy",
+          "description": "Naučte se výrokovou a predikátovou logiku, pravdivostní tabulky, logické ekvivalence a základní důkazové techniky"
+        },
+        "hi": {
+          "name": "तर्कशास्त्र और प्रमाण",
+          "description": "प्रतिज्ञप्ति तर्कशास्त्र, विधेय तर्कशास्त्र और गणितीय प्रमाण तकनीकों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "المنطق والبراهين",
+          "description": "أتقن المنطق الرياضي من المنطق القضوي ومنطق المحمولات إلى تقنيات البرهان والاستقراء الرياضي"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "propositional-logic",
+          "translations": {
+            "en": {
+              "name": "Propositional Logic",
+              "description": "Learn propositions, logical connectives (AND, OR, NOT, implication, biconditional), and construct truth tables",
+              "keyConcepts": [
+                "proposition",
+                "logical connectives",
+                "truth table",
+                "implication",
+                "biconditional"
+              ]
+            },
+            "ru": {
+              "name": "Пропозициональная логика",
+              "description": "Изучите высказывания, логические связки (И, ИЛИ, НЕ, импликация, эквивалентность) и постройте таблицы истинности",
+              "keyConcepts": [
+                "высказывание",
+                "логические связки",
+                "таблица истинности",
+                "импликация",
+                "эквиваленция"
+              ]
+            },
+            "zh": {
+              "name": "命题逻辑",
+              "description": "学习命题、逻辑联结词（与、或、非、蕴含、双条件），并构造真值表",
+              "keyConcepts": [
+                "命题",
+                "逻辑联结词",
+                "真值表",
+                "蕴涵",
+                "双条件"
+              ]
+            },
+            "es": {
+              "name": "Lógica proposicional",
+              "description": "Aprenda proposiciones, conectivas lógicas (AND, OR, NOT, implicación, bicondicional) y construya tablas de verdad",
+              "keyConcepts": [
+                "proposición",
+                "conectivos lógicos",
+                "tabla de verdad",
+                "implicación",
+                "bicondicional"
+              ]
+            },
+            "de": {
+              "name": "Aussagenlogik",
+              "description": "Erlernen Sie die Grundlagen der Aussagenlogik: Aussagenvariablen, logische Verknüpfungen, Wahrheitstafeln und die systematische Bestimmung von Wahrheitswerten zusammengesetzter Aussagen",
+              "keyConcepts": [
+                "Aussage",
+                "logische Verknüpfungen",
+                "Wahrheitstabelle",
+                "Implikation",
+                "Bikonditional"
+              ]
+            },
+            "fr": {
+              "name": "Logique propositionnelle",
+              "description": "Les propositions, connecteurs logiques (et, ou, non, implication, équivalence), tables de vérité et lois fondamentales de l'algèbre booléenne",
+              "keyConcepts": [
+                "proposition",
+                "connecteurs logiques",
+                "table de vérité",
+                "implication",
+                "biconditionnel"
+              ]
+            },
+            "ja": {
+              "name": "命題論理",
+              "description": "命題、論理結合子、真理値表を用いた論理式の分析方法を学ぶ",
+              "keyConcepts": [
+                "命題",
+                "論理結合子",
+                "真理値表",
+                "含意",
+                "双条件"
+              ]
+            },
+            "cs": {
+              "name": "Výroková logika",
+              "description": "Naučte se výroky, logické spojky (AND, OR, NOT, implikace, ekvivalence) a sestavujte pravdivostní tabulky",
+              "keyConcepts": [
+                "výrok",
+                "logické spojky",
+                "pravdivostní tabulka",
+                "implikace",
+                "ekvivalence"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिज्ञप्ति तर्कशास्त्र",
+              "description": "प्रतिज्ञप्तियों, संयोजकों, सत्य सारणियों और तार्किक तर्कों को समझें",
+              "keyConcepts": [
+                "प्रतिज्ञप्ति",
+                "तार्किक संयोजक",
+                "सत्य सारणी",
+                "निहितार्थ",
+                "द्विशर्त"
+              ]
+            },
+            "ar": {
+              "name": "المنطق القضوي",
+              "description": "تعلّم أسس المنطق القضوي بما في ذلك القضايا والروابط المنطقية وجداول الحقيقة وتقييم التعبيرات المنطقية.",
+              "keyConcepts": [
+                "القضية",
+                "الروابط المنطقية",
+                "جدول الحقيقة",
+                "الاستلزام",
+                "التكافؤ الشرطي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "proposition",
+            "logical connectives",
+            "truth table",
+            "implication",
+            "biconditional"
+          ],
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "logical-equivalences",
+          "translations": {
+            "en": {
+              "name": "Logical Equivalences & Laws",
+              "description": "Apply De Morgan's laws, distributive laws, and other equivalences to simplify and analyze compound propositions",
+              "keyConcepts": [
+                "De Morgan's laws",
+                "distributive law",
+                "tautology",
+                "contradiction",
+                "logical equivalence"
+              ]
+            },
+            "ru": {
+              "name": "Логические эквивалентности и законы",
+              "description": "Применяйте законы де Моргана, дистрибутивные законы и другие эквивалентности для упрощения и анализа составных высказываний",
+              "keyConcepts": [
+                "законы де Моргана",
+                "закон дистрибутивности",
+                "тавтология",
+                "противоречие",
+                "логическая эквивалентность"
+              ]
+            },
+            "zh": {
+              "name": "逻辑等价与定律",
+              "description": "应用德摩根律、分配律和其他等价关系来化简和分析复合命题",
+              "keyConcepts": [
+                "德摩根定律",
+                "分配律",
+                "重言式",
+                "矛盾式",
+                "逻辑等价"
+              ]
+            },
+            "es": {
+              "name": "Equivalencias y leyes lógicas",
+              "description": "Aplique las leyes de De Morgan, las leyes distributivas y otras equivalencias para simplificar y analizar proposiciones compuestas",
+              "keyConcepts": [
+                "leyes de De Morgan",
+                "ley distributiva",
+                "tautología",
+                "contradicción",
+                "equivalencia lógica"
+              ]
+            },
+            "de": {
+              "name": "Logische Äquivalenzen",
+              "description": "Beherrschen Sie zentrale logische Äquivalenzen – De Morgansche Gesetze, Distributivgesetze, Kontraposition – und nutzen Sie sie zur Vereinfachung und Umformung logischer Ausdrücke",
+              "keyConcepts": [
+                "De Morgansche Gesetze",
+                "Distributivgesetz",
+                "Tautologie",
+                "Kontradiktion",
+                "logische Äquivalenz"
+              ]
+            },
+            "fr": {
+              "name": "Logique des prédicats et quantificateurs",
+              "description": "Les prédicats, les quantificateurs universel (∀) et existentiel (∃), et les règles de négation des énoncés quantifiés",
+              "keyConcepts": [
+                "lois de De Morgan",
+                "loi distributive",
+                "tautologie",
+                "contradiction",
+                "équivalence logique"
+              ]
+            },
+            "ja": {
+              "name": "述語論理と量化子",
+              "description": "述語、全称量化子と存在量化子、束縛変数の概念を理解する",
+              "keyConcepts": [
+                "ド・モルガンの法則",
+                "分配法則",
+                "トートロジー",
+                "矛盾",
+                "論理的同値"
+              ]
+            },
+            "cs": {
+              "name": "Logické ekvivalence a zákony",
+              "description": "Aplikujte De Morganovy zákony, distributivní zákony a další ekvivalence ke zjednodušení a analýze složených výroků",
+              "keyConcepts": [
+                "De Morganovy zákony",
+                "distributivní zákon",
+                "tautologie",
+                "kontradikce",
+                "logická ekvivalence"
+              ]
+            },
+            "hi": {
+              "name": "तार्किक तुल्यता",
+              "description": "तार्किक तुल्यता, डि मॉर्गन के नियम और सरलीकरण तकनीकें सीखें",
+              "keyConcepts": [
+                "डी मॉर्गन के नियम",
+                "वितरण नियम",
+                "पुनरुक्ति",
+                "विरोधाभास",
+                "तार्किक समतुल्यता"
+              ]
+            },
+            "ar": {
+              "name": "التكافؤات والقوانين المنطقية",
+              "description": "أتقن قوانين التكافؤ المنطقي مثل قوانين دي مورغان والتوزيع والاستيعاب وتبسيط التعبيرات المنطقية.",
+              "keyConcepts": [
+                "قوانين دي مورغان",
+                "قانون التوزيع",
+                "الحشو المنطقي",
+                "التناقض",
+                "التكافؤ المنطقي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "De Morgan's laws",
+            "distributive law",
+            "tautology",
+            "contradiction",
+            "logical equivalence"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "predicate-logic",
+          "translations": {
+            "en": {
+              "name": "Predicate Logic & Quantifiers",
+              "description": "Extend propositional logic with predicates, universal and existential quantifiers, and nested quantifier statements",
+              "keyConcepts": [
+                "predicate",
+                "universal quantifier",
+                "existential quantifier",
+                "nested quantifiers",
+                "domain of discourse"
+              ]
+            },
+            "ru": {
+              "name": "Предикатная логика и кванторы",
+              "description": "Расширьте пропозициональную логику предикатами, кванторами всеобщности и существования, а также вложенными кванторными выражениями",
+              "keyConcepts": [
+                "предикат",
+                "квантор всеобщности",
+                "квантор существования",
+                "вложенные кванторы",
+                "область рассуждения"
+              ]
+            },
+            "zh": {
+              "name": "谓词逻辑与量词",
+              "description": "用谓词、全称量词和存在量词以及嵌套量词语句扩展命题逻辑",
+              "keyConcepts": [
+                "谓词",
+                "全称量词",
+                "存在量词",
+                "嵌套量词",
+                "论域"
+              ]
+            },
+            "es": {
+              "name": "Lógica de predicados y cuantificadores",
+              "description": "Extienda la lógica proposicional con predicados, cuantificadores universal y existencial, y enunciados con cuantificadores anidados",
+              "keyConcepts": [
+                "predicado",
+                "cuantificador universal",
+                "cuantificador existencial",
+                "cuantificadores anidados",
+                "dominio de discurso"
+              ]
+            },
+            "de": {
+              "name": "Prädikatenlogik",
+              "description": "Erweitern Sie die Aussagenlogik um Quantoren (für alle, es existiert), Prädikate und die Logik über Mengen und deren Elemente",
+              "keyConcepts": [
+                "Prädikat",
+                "Allquantor",
+                "Existenzquantor",
+                "verschachtelte Quantoren",
+                "Diskursuniversum"
+              ]
+            },
+            "fr": {
+              "name": "Techniques de démonstration",
+              "description": "Les méthodes de preuve fondamentales : démonstration directe, par contraposée, par contradiction et par exhaustion des cas",
+              "keyConcepts": [
+                "prédicat",
+                "quantificateur universel",
+                "quantificateur existentiel",
+                "quantificateurs imbriqués",
+                "domaine de discours"
+              ]
+            },
+            "ja": {
+              "name": "論理的同値と推論規則",
+              "description": "ド・モルガンの法則、対偶、推論の基本規則を習得する",
+              "keyConcepts": [
+                "述語",
+                "全称量化子",
+                "存在量化子",
+                "入れ子の量化子",
+                "議論領域"
+              ]
+            },
+            "cs": {
+              "name": "Predikátová logika a kvantifikátory",
+              "description": "Rozšiřte výrokovou logiku o predikáty, univerzální a existenční kvantifikátory a vnořené kvantifikátorové výrazy",
+              "keyConcepts": [
+                "predikát",
+                "univerzální kvantifikátor",
+                "existenční kvantifikátor",
+                "vnořené kvantifikátory",
+                "obor úvahy"
+              ]
+            },
+            "hi": {
+              "name": "विधेय तर्कशास्त्र",
+              "description": "परिमाणक, विधेय और विधेय तर्कशास्त्र में तर्कों का मूल्यांकन करना सीखें",
+              "keyConcepts": [
+                "विधेय",
+                "सार्वत्रिक परिमाणक",
+                "अस्तित्व परिमाणक",
+                "नेस्टेड परिमाणक",
+                "विमर्श का क्षेत्र"
+              ]
+            },
+            "ar": {
+              "name": "منطق المحمولات والمحدّدات الكمية",
+              "description": "وسّع المنطق القضوي إلى منطق المحمولات مع المحدّد الكمي الشامل والمحدّد الكمي الوجودي والاستدلالات المنطقية.",
+              "keyConcepts": [
+                "المحمول",
+                "المحدد الكلي",
+                "المحدد الوجودي",
+                "المحددات المتداخلة",
+                "مجال الخطاب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "predicate",
+            "universal quantifier",
+            "existential quantifier",
+            "nested quantifiers",
+            "domain of discourse"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "proof-techniques",
+          "translations": {
+            "en": {
+              "name": "Proof Techniques",
+              "description": "Master direct proof, proof by contrapositive, proof by contradiction, and proof by cases",
+              "keyConcepts": [
+                "direct proof",
+                "proof by contrapositive",
+                "proof by contradiction",
+                "proof by cases",
+                "counterexample"
+              ]
+            },
+            "ru": {
+              "name": "Методы доказательств",
+              "description": "Освойте прямое доказательство, доказательство контрапозицией, доказательство от противного и доказательство разбором случаев",
+              "keyConcepts": [
+                "прямое доказательство",
+                "доказательство контрапозицией",
+                "доказательство от противного",
+                "доказательство разбором случаев",
+                "контрпример"
+              ]
+            },
+            "zh": {
+              "name": "证明方法",
+              "description": "掌握直接证明、逆否命题证明、反证法和分情况证明",
+              "keyConcepts": [
+                "直接证明",
+                "逆否证明",
+                "反证法",
+                "分情况证明",
+                "反例"
+              ]
+            },
+            "es": {
+              "name": "Técnicas de demostración",
+              "description": "Domine la demostración directa, por contrapositivo, por contradicción y por casos",
+              "keyConcepts": [
+                "demostración directa",
+                "demostración por contrapositiva",
+                "demostración por contradicción",
+                "demostración por casos",
+                "contraejemplo"
+              ]
+            },
+            "de": {
+              "name": "Beweistechniken",
+              "description": "Beherrschen Sie die wichtigsten Beweismethoden: direkter Beweis, Beweis durch Kontraposition, Widerspruchsbeweis und den Grundsatz der vollständigen Induktion",
+              "keyConcepts": [
+                "direkter Beweis",
+                "Beweis durch Kontraposition",
+                "Widerspruchsbeweis",
+                "Fallunterscheidung",
+                "Gegenbeispiel"
+              ]
+            },
+            "fr": {
+              "name": "Induction mathématique",
+              "description": "Le principe de récurrence simple et forte : structure de la preuve, cas de base, hypothèse et étape d'induction pour les énoncés sur les entiers naturels",
+              "keyConcepts": [
+                "preuve directe",
+                "preuve par contraposée",
+                "preuve par l'absurde",
+                "preuve par cas",
+                "contre-exemple"
+              ]
+            },
+            "ja": {
+              "name": "証明技法",
+              "description": "直接証明、対偶証明、背理法、場合分けなど基本的な証明法を学ぶ",
+              "keyConcepts": [
+                "直接証明",
+                "対偶による証明",
+                "背理法",
+                "場合分け証明",
+                "反例"
+              ]
+            },
+            "cs": {
+              "name": "Důkazové techniky",
+              "description": "Osvojte si přímý důkaz, důkaz kontrapozicí, důkaz sporem a důkaz rozborem případů",
+              "keyConcepts": [
+                "přímý důkaz",
+                "důkaz kontrapozicí",
+                "důkaz sporem",
+                "důkaz rozborem případů",
+                "protipříklad"
+              ]
+            },
+            "hi": {
+              "name": "प्रमाण तकनीकें",
+              "description": "प्रत्यक्ष प्रमाण, विरोधाभास, प्रतिधनात्मक और अस्तित्व प्रमाण विधियाँ सीखें",
+              "keyConcepts": [
+                "प्रत्यक्ष प्रमाण",
+                "प्रतिधनात्मक द्वारा प्रमाण",
+                "विरोधाभास द्वारा प्रमाण",
+                "स्थिति द्वारा प्रमाण",
+                "प्रतिउदाहरण"
+              ]
+            },
+            "ar": {
+              "name": "تقنيات البرهان",
+              "description": "أتقن طرق البرهان الأساسية — البرهان المباشر والتناقض والعكس — وطبّقها في إثبات النظريات الرياضية.",
+              "keyConcepts": [
+                "البرهان المباشر",
+                "البرهان بالعكس النقيض",
+                "البرهان بالتناقض",
+                "البرهان بالحالات",
+                "المثال المضاد"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "direct proof",
+            "proof by contrapositive",
+            "proof by contradiction",
+            "proof by cases",
+            "counterexample"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "mathematical-induction",
+          "translations": {
+            "en": {
+              "name": "Mathematical Induction",
+              "description": "Prove statements about natural numbers using weak and strong induction, and apply induction to sums, inequalities, and divisibility",
+              "keyConcepts": [
+                "base case",
+                "inductive step",
+                "weak induction",
+                "strong induction",
+                "well-ordering principle"
+              ]
+            },
+            "ru": {
+              "name": "Математическая индукция",
+              "description": "Доказывайте утверждения о натуральных числах с помощью слабой и сильной индукции, применяйте индукцию к суммам, неравенствам и делимости",
+              "keyConcepts": [
+                "базовый случай",
+                "индуктивный шаг",
+                "слабая индукция",
+                "сильная индукция",
+                "принцип полной упорядоченности"
+              ]
+            },
+            "zh": {
+              "name": "数学归纳法",
+              "description": "使用弱归纳法和强归纳法证明关于自然数的命题，并将归纳法应用于求和、不等式和整除性",
+              "keyConcepts": [
+                "基本情况",
+                "归纳步骤",
+                "弱归纳法",
+                "强归纳法",
+                "良序原理"
+              ]
+            },
+            "es": {
+              "name": "Inducción matemática",
+              "description": "Demuestre afirmaciones sobre números naturales usando inducción débil y fuerte, y aplique la inducción a sumas, desigualdades y divisibilidad",
+              "keyConcepts": [
+                "caso base",
+                "paso inductivo",
+                "inducción débil",
+                "inducción fuerte",
+                "principio de buen orden"
+              ]
+            },
+            "de": {
+              "name": "Vollständige Induktion",
+              "description": "Führen Sie Induktionsbeweise durch, indem Sie einen Basisfall verifizieren und einen Induktionsschritt nachweisen – eine zentrale Technik in Informatik und Mathematik",
+              "keyConcepts": [
+                "Basisfall",
+                "Induktionsschritt",
+                "schwache Induktion",
+                "starke Induktion",
+                "Wohlordnungsprinzip"
+              ]
+            },
+            "fr": {
+              "name": "Prédicats imbriqués et preuves formelles",
+              "description": "La manipulation de quantificateurs imbriqués, les preuves d'existence et d'unicité, et la structure formelle des raisonnements mathématiques",
+              "keyConcepts": [
+                "cas de base",
+                "étape inductive",
+                "récurrence simple",
+                "récurrence forte",
+                "principe du bon ordre"
+              ]
+            },
+            "ja": {
+              "name": "数学的帰納法",
+              "description": "弱い帰納法と強い帰納法の原理を理解し証明に応用する",
+              "keyConcepts": [
+                "基底段階",
+                "帰納段階",
+                "弱い帰納法",
+                "強い帰納法",
+                "整列原理"
+              ]
+            },
+            "cs": {
+              "name": "Matematická indukce",
+              "description": "Dokazujte tvrzení o přirozených číslech pomocí slabé a silné indukce a aplikujte indukci na součty, nerovnosti a dělitelnost",
+              "keyConcepts": [
+                "základní případ",
+                "indukční krok",
+                "slabá indukce",
+                "silná indukce",
+                "princip dobrého uspořádání"
+              ]
+            },
+            "hi": {
+              "name": "गणितीय आगमन",
+              "description": "गणितीय आगमन और प्रबल आगमन का उपयोग करके प्रमाण लिखना सीखें",
+              "keyConcepts": [
+                "आधार स्थिति",
+                "आगमनात्मक चरण",
+                "दुर्बल आगमन",
+                "प्रबल आगमन",
+                "सुक्रमण सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "الاستقراء الرياضي",
+              "description": "تعلّم مبدأ الاستقراء الرياضي العادي والقوي وطبّقه لإثبات خصائص الأعداد الصحيحة والمتتاليات.",
+              "keyConcepts": [
+                "الحالة الأساسية",
+                "خطوة الاستقراء",
+                "الاستقراء الضعيف",
+                "الاستقراء القوي",
+                "مبدأ الترتيب الجيد"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "base case",
+            "inductive step",
+            "weak induction",
+            "strong induction",
+            "well-ordering principle"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "set-theory-functions",
+      "translations": {
+        "en": {
+          "name": "Set Theory & Functions",
+          "description": "Study sets, set operations, Venn diagrams, functions, and their properties including injectivity, surjectivity, and bijectivity"
+        },
+        "ru": {
+          "name": "Теория множеств и функции",
+          "description": "Изучите множества, операции над множествами, диаграммы Венна, функции и их свойства: инъективность, сюръективность и биективность"
+        },
+        "zh": {
+          "name": "集合论与函数",
+          "description": "研究集合、集合运算、韦恩图、函数及其性质，包括单射、满射和双射"
+        },
+        "es": {
+          "name": "Teoría de conjuntos y funciones",
+          "description": "Estudie conjuntos, operaciones con conjuntos, diagramas de Venn, funciones y sus propiedades: inyectividad, sobreyectividad y biyectividad"
+        },
+        "de": {
+          "name": "Mengenlehre und Funktionen",
+          "description": "Erkunden Sie Mengen, Mengenoperationen und Abbildungen als Grundlage der diskreten Mathematik"
+        },
+        "fr": {
+          "name": "Théorie des ensembles",
+          "description": "Les concepts fondamentaux de la théorie des ensembles : opérations, relations, fonctions et cardinalité"
+        },
+        "ja": {
+          "name": "集合と関数",
+          "description": "集合の演算、関数の性質、集合の濃度など離散数学の基盤を学ぶ"
+        },
+        "cs": {
+          "name": "Teorie množin a funkce",
+          "description": "Studujte množiny, množinové operace, Vennovy diagramy, funkce a jejich vlastnosti včetně injektivity, surjektivity a bijektivity"
+        },
+        "hi": {
+          "name": "समुच्चय सिद्धांत और फलन",
+          "description": "समुच्चय संक्रियाएँ, फलनों के गुणधर्म और अनुक्रमों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "نظرية المجموعات والدوال",
+          "description": "ادرس المجموعات وعملياتها والجداءات الديكارتية والدوال وخصائصها في أسس الرياضيات المتقطعة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "sets-operations",
+          "translations": {
+            "en": {
+              "name": "Sets & Set Operations",
+              "description": "Define sets using roster and set-builder notation, and perform union, intersection, complement, and difference operations",
+              "keyConcepts": [
+                "set notation",
+                "union",
+                "intersection",
+                "complement",
+                "Venn diagrams"
+              ]
+            },
+            "ru": {
+              "name": "Множества и операции над множествами",
+              "description": "Определяйте множества перечислением и с помощью характеристического свойства, выполняйте объединение, пересечение, дополнение и разность",
+              "keyConcepts": [
+                "нотация множеств",
+                "объединение",
+                "пересечение",
+                "дополнение",
+                "диаграммы Венна"
+              ]
+            },
+            "zh": {
+              "name": "集合与集合运算",
+              "description": "用列举法和描述法定义集合，并进行并集、交集、补集和差集运算",
+              "keyConcepts": [
+                "集合表示法",
+                "并集",
+                "交集",
+                "补集",
+                "维恩图"
+              ]
+            },
+            "es": {
+              "name": "Conjuntos y operaciones con conjuntos",
+              "description": "Defina conjuntos por extensión y comprensión, y realice operaciones de unión, intersección, complemento y diferencia",
+              "keyConcepts": [
+                "notación de conjuntos",
+                "unión",
+                "intersección",
+                "complemento",
+                "diagramas de Venn"
+              ]
+            },
+            "de": {
+              "name": "Mengen und Mengenoperationen",
+              "description": "Arbeiten Sie mit Vereinigung, Schnitt, Komplement und den Gesetzen der Mengenlehre",
+              "keyConcepts": [
+                "Mengennotation",
+                "Vereinigung",
+                "Schnitt",
+                "Komplement",
+                "Venn-Diagramme"
+              ]
+            },
+            "fr": {
+              "name": "Ensembles et opérations ensemblistes",
+              "description": "La notation des ensembles, l'appartenance, l'inclusion, l'union, l'intersection, la différence, le complément et les diagrammes de Venn",
+              "keyConcepts": [
+                "notation ensembliste",
+                "union",
+                "intersection",
+                "complément",
+                "diagrammes de Venn"
+              ]
+            },
+            "ja": {
+              "name": "集合の基礎",
+              "description": "集合の表記法、部分集合、べき集合、集合の演算を学ぶ",
+              "keyConcepts": [
+                "集合の表記",
+                "和集合",
+                "積集合",
+                "補集合",
+                "ベン図"
+              ]
+            },
+            "cs": {
+              "name": "Množiny a množinové operace",
+              "description": "Definujte množiny výčtem prvků a pomocí vlastností a provádějte sjednocení, průnik, doplněk a rozdíl",
+              "keyConcepts": [
+                "zápis množin",
+                "sjednocení",
+                "průnik",
+                "doplněk",
+                "Vennovy diagramy"
+              ]
+            },
+            "hi": {
+              "name": "समुच्चय और संक्रियाएँ",
+              "description": "समुच्चय संकेतन, सम्मिलन, प्रतिच्छेदन, पूरक और वेन आरेख सीखें",
+              "keyConcepts": [
+                "समुच्चय संकेतन",
+                "संघ",
+                "प्रतिच्छेदन",
+                "पूरक",
+                "वेन आरेख"
+              ]
+            },
+            "ar": {
+              "name": "المجموعات وعملياتها",
+              "description": "تعلّم تمثيل المجموعات وعمليات الاتحاد والتقاطع والفرق والمتممة ومخططات فن وقوانين المجموعات.",
+              "keyConcepts": [
+                "ترميز المجموعات",
+                "الاتحاد",
+                "التقاطع",
+                "المتممة",
+                "مخططات فن"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "set notation",
+            "union",
+            "intersection",
+            "complement",
+            "Venn diagrams"
+          ],
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "power-sets-cartesian",
+          "translations": {
+            "en": {
+              "name": "Power Sets & Cartesian Products",
+              "description": "Construct power sets, compute Cartesian products, and understand their role in defining relations and functions",
+              "keyConcepts": [
+                "power set",
+                "Cartesian product",
+                "ordered pair",
+                "subset",
+                "cardinality of power set"
+              ]
+            },
+            "ru": {
+              "name": "Множество подмножеств и декартово произведение",
+              "description": "Постройте множество всех подмножеств, вычислите декартово произведение и поймите их роль в определении отношений и функций",
+              "keyConcepts": [
+                "множество-степень",
+                "декартово произведение",
+                "упорядоченная пара",
+                "подмножество",
+                "мощность множества-степени"
+              ]
+            },
+            "zh": {
+              "name": "幂集与笛卡尔积",
+              "description": "构造幂集，计算笛卡尔积，并理解它们在定义关系和函数中的作用",
+              "keyConcepts": [
+                "幂集",
+                "笛卡尔积",
+                "有序对",
+                "子集",
+                "幂集的基数"
+              ]
+            },
+            "es": {
+              "name": "Conjunto potencia y producto cartesiano",
+              "description": "Construya conjuntos potencia, calcule productos cartesianos y comprenda su papel en la definición de relaciones y funciones",
+              "keyConcepts": [
+                "conjunto potencia",
+                "producto cartesiano",
+                "par ordenado",
+                "subconjunto",
+                "cardinalidad del conjunto potencia"
+              ]
+            },
+            "de": {
+              "name": "Potenzmengen und kartesische Produkte",
+              "description": "Bilden Sie Potenzmengen und kartesische Produkte und verstehen Sie deren Kardinalität",
+              "keyConcepts": [
+                "Potenzmenge",
+                "kartesisches Produkt",
+                "geordnetes Paar",
+                "Teilmenge",
+                "Mächtigkeit der Potenzmenge"
+              ]
+            },
+            "fr": {
+              "name": "Relations et propriétés",
+              "description": "Les relations binaires, leurs propriétés (réflexivité, symétrie, transitivité), les relations d'équivalence et les classes d'équivalence",
+              "keyConcepts": [
+                "ensemble des parties",
+                "produit cartésien",
+                "couple ordonné",
+                "sous-ensemble",
+                "cardinalité de l'ensemble des parties"
+              ]
+            },
+            "ja": {
+              "name": "集合の演算とベン図",
+              "description": "和集合、積集合、差集合、補集合をベン図とともに理解する",
+              "keyConcepts": [
+                "べき集合",
+                "直積",
+                "順序対",
+                "部分集合",
+                "べき集合の濃度"
+              ]
+            },
+            "cs": {
+              "name": "Potenční množiny a kartézské součiny",
+              "description": "Sestavte potenční množiny, vypočítejte kartézské součiny a pochopte jejich roli při definování relací a funkcí",
+              "keyConcepts": [
+                "potenční množina",
+                "kartézský součin",
+                "uspořádaná dvojice",
+                "podmnožina",
+                "mohutnost potenční množiny"
+              ]
+            },
+            "hi": {
+              "name": "घात समुच्चय और कार्तीय गुणन",
+              "description": "घात समुच्चय, कार्तीय गुणनफल और समुच्चय गणनांक को समझें",
+              "keyConcepts": [
+                "घात समुच्चय",
+                "कार्तीय गुणन",
+                "क्रमित युग्म",
+                "उपसमुच्चय",
+                "घात समुच्चय की गणनांकता"
+              ]
+            },
+            "ar": {
+              "name": "مجموعة القوة والجداء الديكارتي",
+              "description": "افهم مجموعة القوة والجداء الديكارتي لمجموعتين أو أكثر واستخداماتهما في الرياضيات وعلوم الحاسوب.",
+              "keyConcepts": [
+                "مجموعة القوة",
+                "الجداء الديكارتي",
+                "الزوج المرتب",
+                "المجموعة الجزئية",
+                "عدد عناصر مجموعة القوة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "power set",
+            "Cartesian product",
+            "ordered pair",
+            "subset",
+            "cardinality of power set"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "functions-properties",
+          "translations": {
+            "en": {
+              "name": "Functions & Their Properties",
+              "description": "Define functions formally, classify them as injective, surjective, or bijective, and explore composition and inverses",
+              "keyConcepts": [
+                "injective",
+                "surjective",
+                "bijective",
+                "function composition",
+                "inverse function"
+              ]
+            },
+            "ru": {
+              "name": "Функции и их свойства",
+              "description": "Формально определите функции, классифицируйте их как инъективные, сюръективные или биективные и исследуйте композицию и обратные функции",
+              "keyConcepts": [
+                "инъективная",
+                "сюръективная",
+                "биективная",
+                "композиция функций",
+                "обратная функция"
+              ]
+            },
+            "zh": {
+              "name": "函数及其性质",
+              "description": "形式化地定义函数，将其分类为单射、满射或双射，并探讨复合与反函数",
+              "keyConcepts": [
+                "单射",
+                "满射",
+                "双射",
+                "函数复合",
+                "反函数"
+              ]
+            },
+            "es": {
+              "name": "Funciones y sus propiedades",
+              "description": "Defina funciones formalmente, clasifíquelas como inyectivas, sobreyectivas o biyectivas, y explore la composición y las inversas",
+              "keyConcepts": [
+                "inyectiva",
+                "sobreyectiva",
+                "biyectiva",
+                "composición de funciones",
+                "función inversa"
+              ]
+            },
+            "de": {
+              "name": "Funktionen und ihre Eigenschaften",
+              "description": "Untersuchen Sie Injektivität, Surjektivität und Bijektivität von Abbildungen",
+              "keyConcepts": [
+                "injektiv",
+                "surjektiv",
+                "bijektiv",
+                "Funktionskomposition",
+                "Umkehrfunktion"
+              ]
+            },
+            "fr": {
+              "name": "Relations d'ordre",
+              "description": "Les ordres partiels et totaux, les diagrammes de Hasse, les éléments maximaux et minimaux, et les treillis",
+              "keyConcepts": [
+                "injective",
+                "surjective",
+                "bijective",
+                "composition de fonctions",
+                "fonction inverse"
+              ]
+            },
+            "ja": {
+              "name": "関数の定義と性質",
+              "description": "全射、単射、全単射の概念と関数の合成・逆関数を学ぶ",
+              "keyConcepts": [
+                "単射",
+                "全射",
+                "全単射",
+                "関数の合成",
+                "逆関数"
+              ]
+            },
+            "cs": {
+              "name": "Funkce a jejich vlastnosti",
+              "description": "Formálně definujte funkce, klasifikujte je jako injektivní, surjektivní nebo bijektivní a zkoumejte skládání a inverzní funkce",
+              "keyConcepts": [
+                "injektivní",
+                "surjektivní",
+                "bijektivní",
+                "skládání funkcí",
+                "inverzní funkce"
+              ]
+            },
+            "hi": {
+              "name": "फलन और गुणधर्म",
+              "description": "एकैकी, आच्छादक और द्विअंशी फलनों तथा फलन संयोजन को समझें",
+              "keyConcepts": [
+                "एकैकी",
+                "आच्छादी",
+                "एकैकी आच्छादी",
+                "फलन संयोजन",
+                "प्रतिलोम फलन"
+              ]
+            },
+            "ar": {
+              "name": "الدوال وخصائصها",
+              "description": "ادرس الدوال وخصائصها — الشمولية والتباينية والتقابلية — والتركيب والدوال العكسية.",
+              "keyConcepts": [
+                "دالة متباينة",
+                "دالة شاملة",
+                "دالة تقابلية",
+                "تركيب الدوال",
+                "الدالة العكسية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "injective",
+            "surjective",
+            "bijective",
+            "function composition",
+            "inverse function"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sequences-summations",
+          "translations": {
+            "en": {
+              "name": "Sequences & Summations",
+              "description": "Work with arithmetic and geometric sequences, sigma notation, and closed-form summation formulas",
+              "keyConcepts": [
+                "arithmetic sequence",
+                "geometric sequence",
+                "sigma notation",
+                "closed-form formula",
+                "recurrence relation"
+              ]
+            },
+            "ru": {
+              "name": "Последовательности и суммирование",
+              "description": "Работайте с арифметическими и геометрическими последовательностями, знаком суммы и формулами замкнутых сумм",
+              "keyConcepts": [
+                "арифметическая последовательность",
+                "геометрическая последовательность",
+                "нотация суммирования",
+                "формула замкнутого вида",
+                "рекуррентное соотношение"
+              ]
+            },
+            "zh": {
+              "name": "数列与求和",
+              "description": "学习等差数列和等比数列、求和符号以及封闭形式的求和公式",
+              "keyConcepts": [
+                "等差数列",
+                "等比数列",
+                "求和符号",
+                "封闭式公式",
+                "递推关系"
+              ]
+            },
+            "es": {
+              "name": "Sucesiones y sumatorias",
+              "description": "Trabaje con sucesiones aritméticas y geométricas, notación sigma y fórmulas cerradas de sumación",
+              "keyConcepts": [
+                "sucesión aritmética",
+                "sucesión geométrica",
+                "notación sigma",
+                "fórmula cerrada",
+                "relación de recurrencia"
+              ]
+            },
+            "de": {
+              "name": "Folgen und Summen",
+              "description": "Arbeiten Sie mit arithmetischen und geometrischen Folgen sowie Summationsformeln",
+              "keyConcepts": [
+                "arithmetische Folge",
+                "geometrische Folge",
+                "Summenzeichen",
+                "geschlossene Formel",
+                "Rekurrenzrelation"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions et bijections",
+              "description": "Les fonctions injectives, surjectives et bijectives, la composition de fonctions et les fonctions inverses",
+              "keyConcepts": [
+                "suite arithmétique",
+                "suite géométrique",
+                "notation sigma",
+                "formule explicite",
+                "relation de récurrence"
+              ]
+            },
+            "ja": {
+              "name": "集合の濃度",
+              "description": "可算集合・非可算集合の概念とカントールの対角線論法を理解する",
+              "keyConcepts": [
+                "等差数列",
+                "等比数列",
+                "シグマ記法",
+                "閉じた公式",
+                "漸化式"
+              ]
+            },
+            "cs": {
+              "name": "Posloupnosti a sumace",
+              "description": "Pracujte s aritmetickými a geometrickými posloupnostmi, sumační notací a uzavřenými vzorci pro součty",
+              "keyConcepts": [
+                "aritmetická posloupnost",
+                "geometrická posloupnost",
+                "sigma notace",
+                "uzavřený vzorec",
+                "rekurentní vztah"
+              ]
+            },
+            "hi": {
+              "name": "अनुक्रम और योग",
+              "description": "अंकगणितीय, ज्यामितीय अनुक्रमों और सिग्मा संकेतन को समझें",
+              "keyConcepts": [
+                "समांतर श्रेणी",
+                "गुणोत्तर श्रेणी",
+                "सिग्मा संकेतन",
+                "बंद रूप सूत्र",
+                "पुनरावृत्ति संबंध"
+              ]
+            },
+            "ar": {
+              "name": "المتتاليات والمجاميع",
+              "description": "تعلّم أنواع المتتاليات — الحسابية والهندسية والتعاودية — وصيغ المجاميع ورمز سيغما.",
+              "keyConcepts": [
+                "المتتالية الحسابية",
+                "المتتالية الهندسية",
+                "ترميز سيغما",
+                "صيغة الشكل المغلق",
+                "علاقة التكرار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "arithmetic sequence",
+            "geometric sequence",
+            "sigma notation",
+            "closed-form formula",
+            "recurrence relation"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "counting-combinatorics",
+      "translations": {
+        "en": {
+          "name": "Counting & Combinatorics",
+          "description": "Master fundamental counting principles, permutations, combinations, and advanced combinatorial techniques"
+        },
+        "ru": {
+          "name": "Комбинаторика и подсчёт",
+          "description": "Освойте основные принципы подсчёта, перестановки, сочетания и продвинутые комбинаторные методы"
+        },
+        "zh": {
+          "name": "计数与组合学",
+          "description": "掌握基本计数原理、排列、组合以及高级组合方法"
+        },
+        "es": {
+          "name": "Conteo y combinatoria",
+          "description": "Domine los principios fundamentales de conteo, las permutaciones, las combinaciones y las técnicas combinatorias avanzadas"
+        },
+        "de": {
+          "name": "Zählen und Kombinatorik",
+          "description": "Beherrschen Sie Zählprinzipien, Permutationen und Kombinationen"
+        },
+        "fr": {
+          "name": "Combinatoire",
+          "description": "Les techniques de dénombrement : principes fondamentaux, permutations, combinaisons, le binôme de Newton et le principe d'inclusion-exclusion"
+        },
+        "ja": {
+          "name": "組合せ論",
+          "description": "数え上げの基本原理、順列、組合せ、二項定理など組合せ的計数法を学ぶ"
+        },
+        "cs": {
+          "name": "Počítání a kombinatorika",
+          "description": "Osvojte si základní principy počítání, permutace, kombinace a pokročilé kombinatorické techniky"
+        },
+        "hi": {
+          "name": "गिनती और क्रमचय-संचय",
+          "description": "गिनती के सिद्धांत, क्रमचय, संचय और द्विपद प्रमेय का अध्ययन करें"
+        },
+        "ar": {
+          "name": "العدّ والتوافقيات",
+          "description": "أتقن مبادئ العدّ والتباديل والتوافيق ونظرية ذات الحجيرات والمعامل ذي الحدين"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "counting-principles",
+          "translations": {
+            "en": {
+              "name": "Counting Principles",
+              "description": "Apply the sum rule, product rule, and inclusion-exclusion principle to count outcomes in combinatorial problems",
+              "keyConcepts": [
+                "sum rule",
+                "product rule",
+                "inclusion-exclusion principle",
+                "complement counting",
+                "overcounting"
+              ]
+            },
+            "ru": {
+              "name": "Основные принципы подсчёта",
+              "description": "Применяйте правило сложения, правило умножения и формулу включений-исключений для подсчёта исходов в комбинаторных задачах",
+              "keyConcepts": [
+                "правило суммы",
+                "правило произведения",
+                "принцип включения-исключения",
+                "метод дополнения",
+                "повторный подсчёт"
+              ]
+            },
+            "zh": {
+              "name": "计数原理",
+              "description": "应用加法原理、乘法原理和容斥原理来计算组合问题中的结果数",
+              "keyConcepts": [
+                "加法原理",
+                "乘法原理",
+                "容斥原理",
+                "补集计数",
+                "重复计数"
+              ]
+            },
+            "es": {
+              "name": "Principios de conteo",
+              "description": "Aplique la regla de la suma, la regla del producto y el principio de inclusión-exclusión para contar resultados en problemas combinatorios",
+              "keyConcepts": [
+                "regla de la suma",
+                "regla del producto",
+                "principio de inclusión-exclusión",
+                "conteo por complemento",
+                "sobreconteo"
+              ]
+            },
+            "de": {
+              "name": "Zählprinzipien",
+              "description": "Wenden Sie das Additions- und Multiplikationsprinzip systematisch an",
+              "keyConcepts": [
+                "Summenregel",
+                "Produktregel",
+                "Inklusions-Exklusions-Prinzip",
+                "Komplementäres Zählen",
+                "Mehrfachzählung"
+              ]
+            },
+            "fr": {
+              "name": "Principes de dénombrement",
+              "description": "Le principe de multiplication, le principe d'addition et le principe des tiroirs (pigeonhole) comme outils fondamentaux de dénombrement",
+              "keyConcepts": [
+                "règle de la somme",
+                "règle du produit",
+                "principe d'inclusion-exclusion",
+                "comptage par complémentaire",
+                "surcomptage"
+              ]
+            },
+            "ja": {
+              "name": "数え上げの基本原理",
+              "description": "加法原理と乗法原理を用いた基本的な数え上げの方法を学ぶ",
+              "keyConcepts": [
+                "和の法則",
+                "積の法則",
+                "包除原理",
+                "補集合による数え上げ",
+                "重複計数"
+              ]
+            },
+            "cs": {
+              "name": "Principy počítání",
+              "description": "Aplikujte pravidlo součtu, pravidlo součinu a princip inkluze a exkluze k počítání výsledků kombinatorických úloh",
+              "keyConcepts": [
+                "pravidlo součtu",
+                "pravidlo součinu",
+                "princip inkluze a exkluze",
+                "počítání doplňkem",
+                "vícenásobné počítání"
+              ]
+            },
+            "hi": {
+              "name": "गिनती के सिद्धांत",
+              "description": "योग नियम, गुणन नियम और समावेशन-बहिष्करण सिद्धांत सीखें",
+              "keyConcepts": [
+                "योग नियम",
+                "गुणन नियम",
+                "समावेशन-बहिष्करण सिद्धांत",
+                "पूरक गणना",
+                "अतिगणना"
+              ]
+            },
+            "ar": {
+              "name": "مبادئ العدّ",
+              "description": "تعلّم مبدأي الجمع والضرب في العدّ وطبّقهما على مسائل العدّ المركبة والمتعددة المراحل.",
+              "keyConcepts": [
+                "قاعدة الجمع",
+                "قاعدة الضرب",
+                "مبدأ الشمول والاستبعاد",
+                "العد بالمتممة",
+                "العد الزائد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "sum rule",
+            "product rule",
+            "inclusion-exclusion principle",
+            "complement counting",
+            "overcounting"
+          ],
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "permutations",
+          "translations": {
+            "en": {
+              "name": "Permutations",
+              "description": "Count ordered arrangements with and without repetition, and solve problems involving permutations of distinct and identical objects",
+              "keyConcepts": [
+                "permutation formula",
+                "factorial",
+                "permutations with repetition",
+                "circular permutations",
+                "r-permutations"
+              ]
+            },
+            "ru": {
+              "name": "Перестановки",
+              "description": "Подсчитывайте упорядоченные расположения с повторениями и без, решайте задачи на перестановки различных и одинаковых объектов",
+              "keyConcepts": [
+                "формула перестановок",
+                "факториал",
+                "перестановки с повторениями",
+                "круговые перестановки",
+                "r-перестановки"
+              ]
+            },
+            "zh": {
+              "name": "排列",
+              "description": "计算有重复和无重复的有序排列，并解决涉及不同对象和相同对象排列的问题",
+              "keyConcepts": [
+                "排列公式",
+                "阶乘",
+                "有重复排列",
+                "圆排列",
+                "r排列"
+              ]
+            },
+            "es": {
+              "name": "Permutaciones",
+              "description": "Cuente arreglos ordenados con y sin repetición, y resuelva problemas de permutaciones de objetos distintos e idénticos",
+              "keyConcepts": [
+                "fórmula de permutaciones",
+                "factorial",
+                "permutaciones con repetición",
+                "permutaciones circulares",
+                "r-permutaciones"
+              ]
+            },
+            "de": {
+              "name": "Permutationen",
+              "description": "Berechnen Sie geordnete Anordnungen mit und ohne Wiederholung",
+              "keyConcepts": [
+                "Permutationsformel",
+                "Fakultät",
+                "Permutationen mit Wiederholung",
+                "Zirkularpermutationen",
+                "r-Permutationen"
+              ]
+            },
+            "fr": {
+              "name": "Permutations et arrangements",
+              "description": "Le nombre de manières d'ordonner des éléments, les permutations avec et sans répétition, et les applications au comptage",
+              "keyConcepts": [
+                "formule de permutations",
+                "factorielle",
+                "permutations avec répétition",
+                "permutations circulaires",
+                "r-permutations"
+              ]
+            },
+            "ja": {
+              "name": "順列",
+              "description": "順列の計算と重複順列・円順列などの応用を理解する",
+              "keyConcepts": [
+                "順列の公式",
+                "階乗",
+                "重複順列",
+                "円順列",
+                "r順列"
+              ]
+            },
+            "cs": {
+              "name": "Permutace",
+              "description": "Počítejte uspořádané sestavy s opakováním i bez něj a řešte úlohy zahrnující permutace různých a shodných objektů",
+              "keyConcepts": [
+                "vzorec pro permutace",
+                "faktoriál",
+                "permutace s opakováním",
+                "kruhové permutace",
+                "r-permutace"
+              ]
+            },
+            "hi": {
+              "name": "क्रमचय",
+              "description": "क्रमचय, पुनरावृत्ति सहित क्रमचय और वृत्तीय क्रमचय सीखें",
+              "keyConcepts": [
+                "क्रमचय सूत्र",
+                "क्रमगुणित",
+                "पुनरावृत्ति सहित क्रमचय",
+                "वृत्तीय क्रमचय",
+                "r-क्रमचय"
+              ]
+            },
+            "ar": {
+              "name": "التباديل",
+              "description": "احسب عدد التباديل مع التكرار وبدونه وطبّقها على مسائل ترتيب العناصر وتنظيمها.",
+              "keyConcepts": [
+                "صيغة التباديل",
+                "المضروب",
+                "التباديل مع التكرار",
+                "التباديل الدائرية",
+                "التباديل من r"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "permutation formula",
+            "factorial",
+            "permutations with repetition",
+            "circular permutations",
+            "r-permutations"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "combinations",
+          "translations": {
+            "en": {
+              "name": "Combinations",
+              "description": "Count unordered selections, derive the binomial coefficient formula, and distinguish combinations from permutations",
+              "keyConcepts": [
+                "combination formula",
+                "binomial coefficient",
+                "C(n,r)",
+                "combinations with repetition",
+                "Pascal's triangle"
+              ]
+            },
+            "ru": {
+              "name": "Сочетания",
+              "description": "Подсчитывайте неупорядоченные выборки, выведите формулу биномиального коэффициента и отличайте сочетания от перестановок",
+              "keyConcepts": [
+                "формула сочетаний",
+                "биномиальный коэффициент",
+                "C(n,r)",
+                "сочетания с повторениями",
+                "треугольник Паскаля"
+              ]
+            },
+            "zh": {
+              "name": "组合",
+              "description": "计算无序选取，推导二项式系数公式，并区分组合与排列",
+              "keyConcepts": [
+                "组合公式",
+                "二项式系数",
+                "C(n,r)",
+                "有重复组合",
+                "帕斯卡三角"
+              ]
+            },
+            "es": {
+              "name": "Combinaciones",
+              "description": "Cuente selecciones no ordenadas, deduzca la fórmula del coeficiente binomial y distinga combinaciones de permutaciones",
+              "keyConcepts": [
+                "fórmula de combinaciones",
+                "coeficiente binomial",
+                "C(n,r)",
+                "combinaciones con repetición",
+                "triángulo de Pascal"
+              ]
+            },
+            "de": {
+              "name": "Kombinationen",
+              "description": "Bestimmen Sie ungeordnete Auswahlen und nutzen Sie den Binomialkoeffizienten",
+              "keyConcepts": [
+                "Kombinationsformel",
+                "Binomialkoeffizient",
+                "C(n,r)",
+                "Kombinationen mit Wiederholung",
+                "Pascalsches Dreieck"
+              ]
+            },
+            "fr": {
+              "name": "Combinaisons et coefficients binomiaux",
+              "description": "Le nombre de manières de choisir des éléments sans tenir compte de l'ordre, les coefficients binomiaux et le triangle de Pascal",
+              "keyConcepts": [
+                "formule de combinaisons",
+                "coefficient binomial",
+                "C(n,r)",
+                "combinaisons avec répétition",
+                "triangle de Pascal"
+              ]
+            },
+            "ja": {
+              "name": "組合せ",
+              "description": "組合せの計算、二項係数、パスカルの三角形を学ぶ",
+              "keyConcepts": [
+                "組合せの公式",
+                "二項係数",
+                "C(n,r)",
+                "重複組合せ",
+                "パスカルの三角形"
+              ]
+            },
+            "cs": {
+              "name": "Kombinace",
+              "description": "Počítejte neuspořádané výběry, odvoďte vzorec pro binomický koeficient a rozlišujte kombinace od permutací",
+              "keyConcepts": [
+                "vzorec pro kombinace",
+                "binomický koeficient",
+                "C(n,r)",
+                "kombinace s opakováním",
+                "Pascalův trojúhelník"
+              ]
+            },
+            "hi": {
+              "name": "संचय",
+              "description": "संचय और द्विपद गुणांक की गणना और अनुप्रयोग सीखें",
+              "keyConcepts": [
+                "संचय सूत्र",
+                "द्विपद गुणांक",
+                "C(n,r)",
+                "पुनरावृत्ति सहित संचय",
+                "पास्कल का त्रिभुज"
+              ]
+            },
+            "ar": {
+              "name": "التوافيق",
+              "description": "أتقن حساب التوافيق وميّز بينها وبين التباديل وطبّقها على مسائل الاختيار والتوزيع.",
+              "keyConcepts": [
+                "صيغة التوافيق",
+                "المعامل الثنائي",
+                "C(n,r)",
+                "التوافيق مع التكرار",
+                "مثلث باسكال"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "combination formula",
+            "binomial coefficient",
+            "C(n,r)",
+            "combinations with repetition",
+            "Pascal's triangle"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "binomial-theorem",
+          "translations": {
+            "en": {
+              "name": "Binomial Theorem",
+              "description": "Expand binomial expressions using the binomial theorem and explore properties of binomial coefficients",
+              "keyConcepts": [
+                "binomial theorem",
+                "binomial expansion",
+                "Pascal's identity",
+                "Vandermonde's identity",
+                "combinatorial identities"
+              ]
+            },
+            "ru": {
+              "name": "Бином Ньютона",
+              "description": "Раскладывайте биномиальные выражения с помощью бинома Ньютона и исследуйте свойства биномиальных коэффициентов",
+              "keyConcepts": [
+                "бином Ньютона",
+                "биномиальное разложение",
+                "тождество Паскаля",
+                "тождество Вандермонда",
+                "комбинаторные тождества"
+              ]
+            },
+            "zh": {
+              "name": "二项式定理",
+              "description": "使用二项式定理展开二项式表达式，并探索二项式系数的性质",
+              "keyConcepts": [
+                "二项式定理",
+                "二项展开",
+                "帕斯卡恒等式",
+                "范德蒙德恒等式",
+                "组合恒等式"
+              ]
+            },
+            "es": {
+              "name": "Teorema del binomio",
+              "description": "Expanda expresiones binomiales usando el teorema del binomio y explore las propiedades de los coeficientes binomiales",
+              "keyConcepts": [
+                "teorema del binomio",
+                "expansión binomial",
+                "identidad de Pascal",
+                "identidad de Vandermonde",
+                "identidades combinatorias"
+              ]
+            },
+            "de": {
+              "name": "Binomischer Lehrsatz",
+              "description": "Verstehen und wenden Sie den binomischen Lehrsatz und das Pascalsche Dreieck an",
+              "keyConcepts": [
+                "Binomischer Lehrsatz",
+                "Binomialentwicklung",
+                "Pascalsche Identität",
+                "Vandermondsche Identität",
+                "kombinatorische Identitäten"
+              ]
+            },
+            "fr": {
+              "name": "Le binôme de Newton",
+              "description": "Le développement de (a+b)ⁿ, les identités des coefficients binomiaux et les applications combinatoires du théorème binomial",
+              "keyConcepts": [
+                "théorème du binôme",
+                "développement binomial",
+                "identité de Pascal",
+                "identité de Vandermonde",
+                "identités combinatoires"
+              ]
+            },
+            "ja": {
+              "name": "二項定理",
+              "description": "二項定理の証明と二項展開の応用を理解する",
+              "keyConcepts": [
+                "二項定理",
+                "二項展開",
+                "パスカルの等式",
+                "ヴァンデルモンドの等式",
+                "組合せ等式"
+              ]
+            },
+            "cs": {
+              "name": "Binomická věta",
+              "description": "Rozvíjejte binomické výrazy pomocí binomické věty a zkoumejte vlastnosti binomických koeficientů",
+              "keyConcepts": [
+                "binomická věta",
+                "binomický rozvoj",
+                "Pascalova identita",
+                "Vandermondova identita",
+                "kombinatorické identity"
+              ]
+            },
+            "hi": {
+              "name": "द्विपद प्रमेय",
+              "description": "द्विपद प्रमेय, द्विपद गुणांकों के गुणधर्म और पास्कल का त्रिभुज सीखें",
+              "keyConcepts": [
+                "द्विपद प्रमेय",
+                "द्विपद विस्तार",
+                "पास्कल की सर्वसमिका",
+                "वैंडरमोंड की सर्वसमिका",
+                "संचयिक सर्वसमिकाएँ"
+              ]
+            },
+            "ar": {
+              "name": "نظرية ذات الحدين",
+              "description": "تعلّم نظرية ذات الحدين ومعاملاتها ومثلث باسكال وتطبيقاتها في التوسيع والعدّ.",
+              "keyConcepts": [
+                "نظرية ذات الحدين",
+                "التوسع الثنائي",
+                "متطابقة باسكال",
+                "متطابقة فاندرموند",
+                "المتطابقات التوافقية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "binomial theorem",
+            "binomial expansion",
+            "Pascal's identity",
+            "Vandermonde's identity",
+            "combinatorial identities"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "pigeonhole-principle",
+          "translations": {
+            "en": {
+              "name": "Pigeonhole Principle",
+              "description": "Apply the pigeonhole principle and its generalized form to prove existence results in combinatorics",
+              "keyConcepts": [
+                "pigeonhole principle",
+                "generalized pigeonhole principle",
+                "existence proofs",
+                "worst-case analysis",
+                "Dirichlet's box principle"
+              ]
+            },
+            "ru": {
+              "name": "Принцип Дирихле",
+              "description": "Применяйте принцип Дирихле и его обобщённую форму для доказательства существования в комбинаторике",
+              "keyConcepts": [
+                "принцип Дирихле",
+                "обобщённый принцип Дирихле",
+                "доказательства существования",
+                "анализ наихудшего случая",
+                "принцип ящиков Дирихле"
+              ]
+            },
+            "zh": {
+              "name": "鸽巢原理",
+              "description": "应用鸽巢原理及其推广形式来证明组合学中的存在性结论",
+              "keyConcepts": [
+                "鸽巢原理",
+                "广义鸽巢原理",
+                "存在性证明",
+                "最坏情况分析",
+                "狄利克雷抽屉原理"
+              ]
+            },
+            "es": {
+              "name": "Principio del palomar",
+              "description": "Aplique el principio del palomar y su forma generalizada para demostrar resultados de existencia en combinatoria",
+              "keyConcepts": [
+                "principio del palomar",
+                "principio del palomar generalizado",
+                "demostraciones de existencia",
+                "análisis del peor caso",
+                "principio de las cajas de Dirichlet"
+              ]
+            },
+            "de": {
+              "name": "Schubfachprinzip",
+              "description": "Lösen Sie Existenzbeweise mit dem Taubenschlagprinzip von Dirichlet",
+              "keyConcepts": [
+                "Schubfachprinzip",
+                "verallgemeinertes Schubfachprinzip",
+                "Existenzbeweise",
+                "Worst-Case-Analyse",
+                "Dirichletsches Schubfachprinzip"
+              ]
+            },
+            "fr": {
+              "name": "Inclusion-exclusion et applications",
+              "description": "Le principe d'inclusion-exclusion pour le dénombrement d'unions d'ensembles, avec des applications aux problèmes de comptage et aux dérangements",
+              "keyConcepts": [
+                "principe des tiroirs",
+                "principe des tiroirs généralisé",
+                "preuves d'existence",
+                "analyse du pire cas",
+                "principe des boîtes de Dirichlet"
+              ]
+            },
+            "ja": {
+              "name": "包除原理",
+              "description": "包除原理を用いた複雑な数え上げ問題の解法を学ぶ",
+              "keyConcepts": [
+                "鳩の巣原理",
+                "一般化された鳩の巣原理",
+                "存在証明",
+                "最悪ケース分析",
+                "ディリクレの箱入れ原理"
+              ]
+            },
+            "cs": {
+              "name": "Dirichletův princip",
+              "description": "Aplikujte Dirichletův princip a jeho zobecněnou formu k důkazům existence v kombinatorice",
+              "keyConcepts": [
+                "princip holubníku",
+                "zobecněný princip holubníku",
+                "důkazy existence",
+                "analýza nejhoršího případu",
+                "Dirichletův princip přihrádek"
+              ]
+            },
+            "hi": {
+              "name": "कबूतरखाना सिद्धांत",
+              "description": "कबूतरखाना सिद्धांत और इसके अस्तित्व प्रमाणों में अनुप्रयोग सीखें",
+              "keyConcepts": [
+                "कबूतरखाना सिद्धांत",
+                "सामान्यीकृत कबूतरखाना सिद्धांत",
+                "अस्तित्व प्रमाण",
+                "सबसे खराब स्थिति विश्लेषण",
+                "डिरिक्ले का बॉक्स सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "مبدأ صندوق الحمام",
+              "description": "افهم مبدأ صندوق الحمام في صيغتيه البسيطة والمعمّمة وطبّقه على مسائل الوجود في التوافقيات.",
+              "keyConcepts": [
+                "مبدأ صندوق الحمام",
+                "مبدأ صندوق الحمام المعمم",
+                "براهين الوجود",
+                "تحليل أسوأ حالة",
+                "مبدأ صناديق ديريكليه"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "pigeonhole principle",
+            "generalized pigeonhole principle",
+            "existence proofs",
+            "worst-case analysis",
+            "Dirichlet's box principle"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "graph-theory",
+      "translations": {
+        "en": {
+          "name": "Graph Theory",
+          "description": "Explore graphs, paths, cycles, trees, and fundamental graph algorithms and properties"
+        },
+        "ru": {
+          "name": "Теория графов",
+          "description": "Исследуйте графы, пути, циклы, деревья и основные алгоритмы и свойства графов"
+        },
+        "zh": {
+          "name": "图论",
+          "description": "探索图、路径、环、树以及基本的图算法和性质"
+        },
+        "es": {
+          "name": "Teoría de grafos",
+          "description": "Explore grafos, caminos, ciclos, árboles y los algoritmos y propiedades fundamentales de los grafos"
+        },
+        "de": {
+          "name": "Graphentheorie",
+          "description": "Erforschen Sie Graphen als mathematische Modelle für Netzwerke und Beziehungen: Typen, Durchläufe, Bäume und grundlegende Algorithmen"
+        },
+        "fr": {
+          "name": "Théorie des graphes",
+          "description": "Les concepts fondamentaux de la théorie des graphes : types de graphes, parcours, arbres, coloration et applications algorithmiques"
+        },
+        "ja": {
+          "name": "グラフ理論",
+          "description": "グラフの基本概念、特殊なグラフ、オイラー・ハミルトングラフ、木を体系的に学ぶ"
+        },
+        "cs": {
+          "name": "Teorie grafů",
+          "description": "Prozkoumejte grafy, cesty, cykly, stromy a základní grafové algoritmy a vlastnosti"
+        },
+        "hi": {
+          "name": "ग्राफ सिद्धांत",
+          "description": "ग्राफ़, वृक्ष और नेटवर्क एल्गोरिदम के सिद्धांत और अनुप्रयोगों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "نظرية المخططات",
+          "description": "ادرس المخططات وتمثيلاتها والمسارات والدوائر والأشجار والتلوين وتطبيقاتها في علوم الحاسوب"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "graph-basics",
+          "translations": {
+            "en": {
+              "name": "Graph Definitions & Representations",
+              "description": "Define graphs, vertices, edges, degree, and represent graphs using adjacency matrices and adjacency lists",
+              "keyConcepts": [
+                "graph",
+                "vertex",
+                "edge",
+                "degree",
+                "adjacency matrix"
+              ]
+            },
+            "ru": {
+              "name": "Определения и представления графов",
+              "description": "Определите графы, вершины, рёбра, степень вершины и представьте графы с помощью матриц смежности и списков смежности",
+              "keyConcepts": [
+                "граф",
+                "вершина",
+                "ребро",
+                "степень",
+                "матрица смежности"
+              ]
+            },
+            "zh": {
+              "name": "图的定义与表示",
+              "description": "定义图、顶点、边、度，并使用邻接矩阵和邻接表表示图",
+              "keyConcepts": [
+                "图",
+                "顶点",
+                "边",
+                "度",
+                "邻接矩阵"
+              ]
+            },
+            "es": {
+              "name": "Definiciones y representaciones de grafos",
+              "description": "Defina grafos, vértices, aristas y grado, y represente grafos mediante matrices y listas de adyacencia",
+              "keyConcepts": [
+                "grafo",
+                "vértice",
+                "arista",
+                "grado",
+                "matriz de adyacencia"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Graphentheorie",
+              "description": "Definieren Sie Graphen, Knotengrade, Pfade und Zyklen, unterscheiden Sie gerichtete und ungerichtete Graphen und lernen Sie gängige Darstellungsformen kennen",
+              "keyConcepts": [
+                "Graph",
+                "Knoten",
+                "Kante",
+                "Grad",
+                "Adjazenzmatrix"
+              ]
+            },
+            "fr": {
+              "name": "Graphes : définitions et représentations",
+              "description": "Les graphes orientés et non orientés, la matrice d'adjacence, la liste d'adjacence et les propriétés fondamentales (degré, chemin, cycle)",
+              "keyConcepts": [
+                "graphe",
+                "sommet",
+                "arête",
+                "degré",
+                "matrice d'adjacence"
+              ]
+            },
+            "ja": {
+              "name": "グラフの基礎",
+              "description": "頂点、辺、次数、隣接行列など基本的なグラフの用語と表現を学ぶ",
+              "keyConcepts": [
+                "グラフ",
+                "頂点",
+                "辺",
+                "次数",
+                "隣接行列"
+              ]
+            },
+            "cs": {
+              "name": "Definice grafů a reprezentace",
+              "description": "Definujte grafy, vrcholy, hrany, stupeň a reprezentujte grafy pomocí matic sousednosti a seznamů sousednosti",
+              "keyConcepts": [
+                "graf",
+                "vrchol",
+                "hrana",
+                "stupeň",
+                "matice sousednosti"
+              ]
+            },
+            "hi": {
+              "name": "ग्राफ़ की मूल बातें",
+              "description": "ग्राफ़ की परिभाषा, प्रकार, प्रतिनिधित्व और बुनियादी शब्दावली सीखें",
+              "keyConcepts": [
+                "ग्राफ",
+                "शीर्ष",
+                "कोर",
+                "कोटि",
+                "आसन्नता आव्यूह"
+              ]
+            },
+            "ar": {
+              "name": "تعريفات المخططات وتمثيلاتها",
+              "description": "تعلّم أنواع المخططات — الموجهة وغير الموجهة والبسيطة والمتعددة — وتمثيلاتها بمصفوفات التجاور وقوائم التجاور.",
+              "keyConcepts": [
+                "الرسم البياني",
+                "الرأس",
+                "الحافة",
+                "الدرجة",
+                "مصفوفة التجاور"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "graph",
+            "vertex",
+            "edge",
+            "degree",
+            "adjacency matrix"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "paths-connectivity",
+          "translations": {
+            "en": {
+              "name": "Paths, Cycles & Connectivity",
+              "description": "Analyze paths, cycles, connected components, and determine connectivity properties of graphs",
+              "keyConcepts": [
+                "path",
+                "cycle",
+                "connected graph",
+                "connected components",
+                "shortest path"
+              ]
+            },
+            "ru": {
+              "name": "Пути, циклы и связность",
+              "description": "Анализируйте пути, циклы, компоненты связности и определяйте свойства связности графов",
+              "keyConcepts": [
+                "путь",
+                "цикл",
+                "связный граф",
+                "компоненты связности",
+                "кратчайший путь"
+              ]
+            },
+            "zh": {
+              "name": "路径、环与连通性",
+              "description": "分析路径、环、连通分量，并确定图的连通性质",
+              "keyConcepts": [
+                "路径",
+                "环",
+                "连通图",
+                "连通分量",
+                "最短路径"
+              ]
+            },
+            "es": {
+              "name": "Caminos, ciclos y conectividad",
+              "description": "Analice caminos, ciclos, componentes conexas y determine propiedades de conectividad de los grafos",
+              "keyConcepts": [
+                "camino",
+                "ciclo",
+                "grafo conexo",
+                "componentes conexas",
+                "camino más corto"
+              ]
+            },
+            "de": {
+              "name": "Wege, Kreise und Zusammenhang",
+              "description": "Untersuchen Sie Wege, Kreise und die Zusammenhangskomponenten von Graphen",
+              "keyConcepts": [
+                "Pfad",
+                "Zyklus",
+                "zusammenhängender Graph",
+                "Zusammenhangskomponenten",
+                "kürzester Pfad"
+              ]
+            },
+            "fr": {
+              "name": "Parcours et circuits eulériens et hamiltoniens",
+              "description": "Les conditions d'existence des chemins et circuits eulériens (Euler) et hamiltoniens, et leurs applications classiques",
+              "keyConcepts": [
+                "chemin",
+                "cycle",
+                "graphe connexe",
+                "composantes connexes",
+                "plus court chemin"
+              ]
+            },
+            "ja": {
+              "name": "特殊なグラフ",
+              "description": "完全グラフ、二部グラフ、正則グラフなど重要なグラフの種類を理解する",
+              "keyConcepts": [
+                "パス",
+                "閉路",
+                "連結グラフ",
+                "連結成分",
+                "最短経路"
+              ]
+            },
+            "cs": {
+              "name": "Cesty, cykly a souvislost",
+              "description": "Analyzujte cesty, cykly, souvislé komponenty a určete vlastnosti souvislosti grafů",
+              "keyConcepts": [
+                "cesta",
+                "cyklus",
+                "souvislý graf",
+                "komponenty souvislosti",
+                "nejkratší cesta"
+              ]
+            },
+            "hi": {
+              "name": "पथ और संयोजकता",
+              "description": "पथ, चक्र, संयोजकता और ग्राफ़ अन्वेषण एल्गोरिदम सीखें",
+              "keyConcepts": [
+                "पथ",
+                "चक्र",
+                "संबद्ध ग्राफ",
+                "संबद्ध घटक",
+                "लघुतम पथ"
+              ]
+            },
+            "ar": {
+              "name": "المسارات والدوائر والتراب",
+              "description": "ادرس المسارات والدوائر ومفهوم الترابط في المخططات وتطبيقاتها في تحليل الشبكات.",
+              "keyConcepts": [
+                "المسار",
+                "الدورة",
+                "الرسم البياني المتصل",
+                "المكونات المتصلة",
+                "أقصر مسار"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "path",
+            "cycle",
+            "connected graph",
+            "connected components",
+            "shortest path"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "euler-hamilton",
+          "translations": {
+            "en": {
+              "name": "Eulerian & Hamiltonian Graphs",
+              "description": "Determine when Eulerian circuits and Hamiltonian cycles exist, and apply necessary and sufficient conditions",
+              "keyConcepts": [
+                "Eulerian circuit",
+                "Eulerian path",
+                "Hamiltonian cycle",
+                "Euler's theorem",
+                "Dirac's theorem"
+              ]
+            },
+            "ru": {
+              "name": "Эйлеровы и гамильтоновы графы",
+              "description": "Определяйте, когда существуют эйлеровы циклы и гамильтоновы циклы, и применяйте необходимые и достаточные условия",
+              "keyConcepts": [
+                "эйлеров цикл",
+                "эйлеров путь",
+                "гамильтонов цикл",
+                "теорема Эйлера",
+                "теорема Дирака"
+              ]
+            },
+            "zh": {
+              "name": "欧拉图与哈密顿图",
+              "description": "判断欧拉回路和哈密顿回路何时存在，并应用充分必要条件",
+              "keyConcepts": [
+                "欧拉回路",
+                "欧拉路径",
+                "哈密顿回路",
+                "欧拉定理",
+                "狄拉克定理"
+              ]
+            },
+            "es": {
+              "name": "Grafos eulerianos y hamiltonianos",
+              "description": "Determine cuándo existen circuitos eulerianos y ciclos hamiltonianos, y aplique condiciones necesarias y suficientes",
+              "keyConcepts": [
+                "circuito euleriano",
+                "camino euleriano",
+                "ciclo hamiltoniano",
+                "teorema de Euler",
+                "teorema de Dirac"
+              ]
+            },
+            "de": {
+              "name": "Euler- und Hamilton-Graphen",
+              "description": "Bestimmen Sie Euler-Wege, Euler-Kreise und Hamiltonsche Pfade in Graphen",
+              "keyConcepts": [
+                "Eulerkreis",
+                "Eulerweg",
+                "Hamiltonkreis",
+                "Satz von Euler",
+                "Satz von Dirac"
+              ]
+            },
+            "fr": {
+              "name": "Arbres et arbres couvrants",
+              "description": "Les propriétés des arbres, les arbres couvrants de poids minimal (algorithmes de Kruskal et Prim) et les applications en réseaux",
+              "keyConcepts": [
+                "circuit eulérien",
+                "chemin eulérien",
+                "cycle hamiltonien",
+                "théorème d'Euler",
+                "théorème de Dirac"
+              ]
+            },
+            "ja": {
+              "name": "オイラーグラフとハミルトングラフ",
+              "description": "オイラー路・回路、ハミルトン路・回路の存在条件と応用を学ぶ",
+              "keyConcepts": [
+                "オイラー回路",
+                "オイラー路",
+                "ハミルトン閉路",
+                "オイラーの定理",
+                "ディラックの定理"
+              ]
+            },
+            "cs": {
+              "name": "Eulerovské a hamiltonovské grafy",
+              "description": "Určete, kdy existují eulerovské kružnice a hamiltonovské cykly, a aplikujte nutné a postačující podmínky",
+              "keyConcepts": [
+                "eulerovský okruh",
+                "eulerovská cesta",
+                "hamiltonovský cyklus",
+                "Eulerova věta",
+                "Diracova věta"
+              ]
+            },
+            "hi": {
+              "name": "ऑयलर और हैमिल्टन",
+              "description": "ऑयलर पथ और परिपथ तथा हैमिल्टन पथ और चक्र के सिद्धांतों को समझें",
+              "keyConcepts": [
+                "ऑयलर परिपथ",
+                "ऑयलर पथ",
+                "हैमिल्टनीय चक्र",
+                "ऑयलर का प्रमेय",
+                "डिराक का प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "مخططات أويلر وهاملتون",
+              "description": "ميّز بين الدوائر والمسارات الأويلرية والهاملتونية وتعرّف على شروط وجودها والمسائل المرتبطة بها.",
+              "keyConcepts": [
+                "دارة أويلر",
+                "مسار أويلر",
+                "دورة هاملتون",
+                "نظرية أويلر",
+                "نظرية ديراك"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Eulerian circuit",
+            "Eulerian path",
+            "Hamiltonian cycle",
+            "Euler's theorem",
+            "Dirac's theorem"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "trees",
+          "translations": {
+            "en": {
+              "name": "Trees & Spanning Trees",
+              "description": "Study trees as connected acyclic graphs, explore spanning trees, and understand their properties and applications",
+              "keyConcepts": [
+                "tree",
+                "leaf",
+                "spanning tree",
+                "minimum spanning tree",
+                "tree properties"
+              ]
+            },
+            "ru": {
+              "name": "Деревья и остовные деревья",
+              "description": "Изучите деревья как связные ациклические графы, исследуйте остовные деревья и поймите их свойства и применения",
+              "keyConcepts": [
+                "дерево",
+                "лист",
+                "остовное дерево",
+                "минимальное остовное дерево",
+                "свойства деревьев"
+              ]
+            },
+            "zh": {
+              "name": "树与生成树",
+              "description": "将树作为无环连通图进行研究，探索生成树，并理解其性质和应用",
+              "keyConcepts": [
+                "树",
+                "叶节点",
+                "生成树",
+                "最小生成树",
+                "树的性质"
+              ]
+            },
+            "es": {
+              "name": "Árboles y árboles generadores",
+              "description": "Estudie los árboles como grafos conexos acíclicos, explore los árboles generadores y comprenda sus propiedades y aplicaciones",
+              "keyConcepts": [
+                "árbol",
+                "hoja",
+                "árbol de expansión",
+                "árbol de expansión mínimo",
+                "propiedades de los árboles"
+              ]
+            },
+            "de": {
+              "name": "Bäume und Spannbäume",
+              "description": "Verstehen Sie Bäume als zusammenhängende kreisfreie Graphen und ihre Anwendungen",
+              "keyConcepts": [
+                "Baum",
+                "Blatt",
+                "Spannbaum",
+                "minimaler Spannbaum",
+                "Baumeigenschaften"
+              ]
+            },
+            "fr": {
+              "name": "Graphes planaires et coloration",
+              "description": "Les graphes planaires, la formule d'Euler, le théorème des quatre couleurs et les applications de la coloration de graphes",
+              "keyConcepts": [
+                "arbre",
+                "feuille",
+                "arbre couvrant",
+                "arbre couvrant minimal",
+                "propriétés des arbres"
+              ]
+            },
+            "ja": {
+              "name": "木とその性質",
+              "description": "木の定義、全域木、最小全域木の概念とアルゴリズムを理解する",
+              "keyConcepts": [
+                "木",
+                "葉",
+                "全域木",
+                "最小全域木",
+                "木の性質"
+              ]
+            },
+            "cs": {
+              "name": "Stromy a kostry",
+              "description": "Studujte stromy jako souvislé acyklické grafy, zkoumejte kostry a pochopte jejich vlastnosti a aplikace",
+              "keyConcepts": [
+                "strom",
+                "list",
+                "kostra grafu",
+                "minimální kostra",
+                "vlastnosti stromů"
+              ]
+            },
+            "hi": {
+              "name": "वृक्ष",
+              "description": "वृक्षों के गुणधर्म, फैलाव वृक्ष और वृक्ष एल्गोरिदम सीखें",
+              "keyConcepts": [
+                "वृक्ष",
+                "पत्ती",
+                "फैलाव वृक्ष",
+                "न्यूनतम फैलाव वृक्ष",
+                "वृक्ष गुणधर्म"
+              ]
+            },
+            "ar": {
+              "name": "الأشجار والأشجار الممتدة",
+              "description": "ادرس خصائص الأشجار وخوارزميات إيجاد الأشجار الممتدة الدنيا مثل خوارزميتي كراسكال وبريم.",
+              "keyConcepts": [
+                "الشجرة",
+                "الورقة",
+                "الشجرة الممتدة",
+                "الشجرة الممتدة الصغرى",
+                "خصائص الأشجار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "tree",
+            "leaf",
+            "spanning tree",
+            "minimum spanning tree",
+            "tree properties"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "graph-coloring",
+          "translations": {
+            "en": {
+              "name": "Graph Coloring & Planarity",
+              "description": "Color vertices and edges of graphs, determine chromatic numbers, and test for planarity using Euler's formula",
+              "keyConcepts": [
+                "graph coloring",
+                "chromatic number",
+                "planar graph",
+                "Euler's formula for planar graphs",
+                "four color theorem"
+              ]
+            },
+            "ru": {
+              "name": "Раскраска графов и планарность",
+              "description": "Раскрашивайте вершины и рёбра графов, определяйте хроматическое число и проверяйте планарность с помощью формулы Эйлера",
+              "keyConcepts": [
+                "раскраска графов",
+                "хроматическое число",
+                "планарный граф",
+                "формула Эйлера для планарных графов",
+                "теорема о четырёх красках"
+              ]
+            },
+            "zh": {
+              "name": "图着色与平面性",
+              "description": "对图的顶点和边进行着色，确定色数，并使用欧拉公式检验平面性",
+              "keyConcepts": [
+                "图着色",
+                "色数",
+                "平面图",
+                "平面图的欧拉公式",
+                "四色定理"
+              ]
+            },
+            "es": {
+              "name": "Coloreo de grafos y planaridad",
+              "description": "Coloree vértices y aristas de grafos, determine el número cromático y verifique la planaridad usando la fórmula de Euler",
+              "keyConcepts": [
+                "coloración de grafos",
+                "número cromático",
+                "grafo planar",
+                "fórmula de Euler para grafos planares",
+                "teorema de los cuatro colores"
+              ]
+            },
+            "de": {
+              "name": "Graphenfärbung und Planarität",
+              "description": "Färben Sie Graphen und untersuchen Sie planare Graphen mit dem Vier-Farben-Satz",
+              "keyConcepts": [
+                "Graphenfärbung",
+                "chromatische Zahl",
+                "planarer Graph",
+                "Eulersche Polyederformel",
+                "Vier-Farben-Satz"
+              ]
+            },
+            "fr": {
+              "name": "Plus courts chemins et algorithmes de graphes",
+              "description": "Les algorithmes de Dijkstra et Bellman-Ford pour les plus courts chemins, le parcours en largeur et en profondeur et leurs applications",
+              "keyConcepts": [
+                "coloration de graphes",
+                "nombre chromatique",
+                "graphe planaire",
+                "formule d'Euler pour les graphes planaires",
+                "théorème des quatre couleurs"
+              ]
+            },
+            "ja": {
+              "name": "グラフの彩色",
+              "description": "頂点彩色、彩色数、四色定理の概要を学ぶ",
+              "keyConcepts": [
+                "グラフ彩色",
+                "彩色数",
+                "平面グラフ",
+                "平面グラフのオイラーの公式",
+                "四色定理"
+              ]
+            },
+            "cs": {
+              "name": "Barvení grafů a rovinnost",
+              "description": "Barvěte vrcholy a hrany grafů, určete chromatické číslo a testujte rovinnost pomocí Eulerova vzorce",
+              "keyConcepts": [
+                "barvení grafů",
+                "chromatické číslo",
+                "rovinný graf",
+                "Eulerův vzorec pro rovinné grafy",
+                "věta o čtyřech barvách"
+              ]
+            },
+            "hi": {
+              "name": "ग्राफ़ रंगन",
+              "description": "ग्राफ़ रंगन, रंगात्मक संख्या और समतलीय ग्राफ़ का अध्ययन करें",
+              "keyConcepts": [
+                "ग्राफ रंगन",
+                "वर्णांक",
+                "समतलीय ग्राफ",
+                "समतलीय ग्राफ के लिए ऑयलर का सूत्र",
+                "चार रंग प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "تلوين المخططات والمستوية",
+              "description": "تعلّم مفهوم تلوين المخططات والعدد اللوني ونظرية الألوان الأربعة وشروط المخططات المستوية.",
+              "keyConcepts": [
+                "تلوين الرسوم البيانية",
+                "العدد اللوني",
+                "الرسم البياني المستوي",
+                "صيغة أويلر للرسوم المستوية",
+                "نظرية الألوان الأربعة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "graph coloring",
+            "chromatic number",
+            "planar graph",
+            "Euler's formula for planar graphs",
+            "four color theorem"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "relations-partial-orders",
+      "translations": {
+        "en": {
+          "name": "Relations & Partial Orders",
+          "description": "Study binary relations, equivalence relations, partial orders, and their role in structuring mathematical objects"
+        },
+        "ru": {
+          "name": "Отношения и частичные порядки",
+          "description": "Изучите бинарные отношения, отношения эквивалентности, частичные порядки и их роль в структурировании математических объектов"
+        },
+        "zh": {
+          "name": "关系与偏序",
+          "description": "研究二元关系、等价关系、偏序以及它们在组织数学对象中的作用"
+        },
+        "es": {
+          "name": "Relaciones y órdenes parciales",
+          "description": "Estudie relaciones binarias, relaciones de equivalencia, órdenes parciales y su papel en la estructuración de objetos matemáticos"
+        },
+        "de": {
+          "name": "Relationen und partielle Ordnungen",
+          "description": "Untersuchen Sie binäre Relationen, Äquivalenz- und Ordnungsrelationen"
+        },
+        "fr": {
+          "name": "Théorie des nombres élémentaire",
+          "description": "Les concepts fondamentaux de la théorie des nombres : divisibilité, nombres premiers, arithmétique modulaire et applications en cryptographie"
+        },
+        "ja": {
+          "name": "数論",
+          "description": "整除性、素数、合同式、暗号理論の数学的基盤を学ぶ"
+        },
+        "cs": {
+          "name": "Relace a částečná uspořádání",
+          "description": "Studujte binární relace, ekvivalence, částečná uspořádání a jejich roli ve strukturování matematických objektů"
+        },
+        "hi": {
+          "name": "संबंध और आंशिक क्रम",
+          "description": "द्विचर संबंध, तुल्यता संबंध और आंशिक क्रम का अध्ययन करें"
+        },
+        "ar": {
+          "name": "العلاقات والترتيبات الجزئية",
+          "description": "ادرس العلاقات الثنائية وخصائصها وعلاقات التكافؤ والترتيبات الجزئية ومخططات هاسه"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "binary-relations",
+          "translations": {
+            "en": {
+              "name": "Binary Relations & Properties",
+              "description": "Define binary relations on sets and classify them by reflexivity, symmetry, antisymmetry, and transitivity",
+              "keyConcepts": [
+                "binary relation",
+                "reflexive",
+                "symmetric",
+                "antisymmetric",
+                "transitive"
+              ]
+            },
+            "ru": {
+              "name": "Бинарные отношения и их свойства",
+              "description": "Определите бинарные отношения на множествах и классифицируйте их по рефлексивности, симметричности, антисимметричности и транзитивности",
+              "keyConcepts": [
+                "бинарное отношение",
+                "рефлексивность",
+                "симметричность",
+                "антисимметричность",
+                "транзитивность"
+              ]
+            },
+            "zh": {
+              "name": "二元关系与性质",
+              "description": "在集合上定义二元关系，并按自反性、对称性、反对称性和传递性进行分类",
+              "keyConcepts": [
+                "二元关系",
+                "自反性",
+                "对称性",
+                "反对称性",
+                "传递性"
+              ]
+            },
+            "es": {
+              "name": "Relaciones binarias y sus propiedades",
+              "description": "Defina relaciones binarias sobre conjuntos y clasifíquelas según reflexividad, simetría, antisimetría y transitividad",
+              "keyConcepts": [
+                "relación binaria",
+                "reflexiva",
+                "simétrica",
+                "antisimétrica",
+                "transitiva"
+              ]
+            },
+            "de": {
+              "name": "Binäre Relationen und Eigenschaften",
+              "description": "Analysieren Sie Reflexivität, Symmetrie, Antisymmetrie und Transitivität von Relationen",
+              "keyConcepts": [
+                "binäre Relation",
+                "reflexiv",
+                "symmetrisch",
+                "antisymmetrisch",
+                "transitiv"
+              ]
+            },
+            "fr": {
+              "name": "Divisibilité et algorithme d'Euclide",
+              "description": "Les propriétés de divisibilité, le PGCD, le PPCM et l'algorithme d'Euclide pour le calcul efficace du plus grand commun diviseur",
+              "keyConcepts": [
+                "relation binaire",
+                "réflexive",
+                "symétrique",
+                "antisymétrique",
+                "transitive"
+              ]
+            },
+            "ja": {
+              "name": "整除性とユークリッドの互除法",
+              "description": "整除性の性質と最大公約数を求めるユークリッドの互除法を学ぶ",
+              "keyConcepts": [
+                "二項関係",
+                "反射的",
+                "対称的",
+                "反対称的",
+                "推移的"
+              ]
+            },
+            "cs": {
+              "name": "Binární relace a vlastnosti",
+              "description": "Definujte binární relace na množinách a klasifikujte je podle reflexivity, symetrie, antisymetrie a tranzitivity",
+              "keyConcepts": [
+                "binární relace",
+                "reflexivní",
+                "symetrická",
+                "antisymetrická",
+                "tranzitivní"
+              ]
+            },
+            "hi": {
+              "name": "द्विचर संबंध",
+              "description": "संबंधों के प्रकार — स्वतुल्य, सममित, सकर्मक — और उनके गुणधर्म सीखें",
+              "keyConcepts": [
+                "द्विआधारी संबंध",
+                "स्वतुल्य",
+                "सममित",
+                "प्रतिसममित",
+                "संक्रामक"
+              ]
+            },
+            "ar": {
+              "name": "العلاقات الثنائية وخصائصها",
+              "description": "تعلّم تعريف العلاقات الثنائية وخصائص الانعكاسية والتماثل وعدم التماثل والتعدي وتمثيلاتها.",
+              "keyConcepts": [
+                "العلاقة الثنائية",
+                "الانعكاسية",
+                "التماثل",
+                "عدم التماثل",
+                "التعدي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "binary relation",
+            "reflexive",
+            "symmetric",
+            "antisymmetric",
+            "transitive"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "equivalence-relations",
+          "translations": {
+            "en": {
+              "name": "Equivalence Relations & Partitions",
+              "description": "Verify equivalence relations, construct equivalence classes, and understand the correspondence between equivalences and partitions",
+              "keyConcepts": [
+                "equivalence relation",
+                "equivalence class",
+                "partition",
+                "quotient set",
+                "congruence modulo n"
+              ]
+            },
+            "ru": {
+              "name": "Отношения эквивалентности и разбиения",
+              "description": "Проверяйте отношения эквивалентности, постройте классы эквивалентности и поймите соответствие между эквивалентностями и разбиениями",
+              "keyConcepts": [
+                "отношение эквивалентности",
+                "класс эквивалентности",
+                "разбиение",
+                "факторможество",
+                "конгруэнтность по модулю n"
+              ]
+            },
+            "zh": {
+              "name": "等价关系与划分",
+              "description": "验证等价关系，构造等价类，并理解等价关系与划分之间的对应关系",
+              "keyConcepts": [
+                "等价关系",
+                "等价类",
+                "划分",
+                "商集",
+                "模n同余"
+              ]
+            },
+            "es": {
+              "name": "Relaciones de equivalencia y particiones",
+              "description": "Verifique relaciones de equivalencia, construya clases de equivalencia y comprenda la correspondencia entre equivalencias y particiones",
+              "keyConcepts": [
+                "relación de equivalencia",
+                "clase de equivalencia",
+                "partición",
+                "conjunto cociente",
+                "congruencia módulo n"
+              ]
+            },
+            "de": {
+              "name": "Äquivalenzrelationen und Partitionen",
+              "description": "Verstehen Sie den Zusammenhang zwischen Äquivalenzrelationen und Zerlegungen",
+              "keyConcepts": [
+                "Äquivalenzrelation",
+                "Äquivalenzklasse",
+                "Partition",
+                "Quotientenmenge",
+                "Kongruenz modulo n"
+              ]
+            },
+            "fr": {
+              "name": "Nombres premiers et factorisation",
+              "description": "Le théorème fondamental de l'arithmétique, les tests de primalité, le crible d'Ératosthène et l'infinité des nombres premiers",
+              "keyConcepts": [
+                "relation d'équivalence",
+                "classe d'équivalence",
+                "partition",
+                "ensemble quotient",
+                "congruence modulo n"
+              ]
+            },
+            "ja": {
+              "name": "素数と素因数分解",
+              "description": "素数の基本性質、素因数分解の一意性、素数判定法を理解する",
+              "keyConcepts": [
+                "同値関係",
+                "同値類",
+                "分割",
+                "商集合",
+                "法nに関する合同"
+              ]
+            },
+            "cs": {
+              "name": "Ekvivalence a rozklady",
+              "description": "Ověřte relace ekvivalence, sestavte třídy ekvivalence a pochopte korespondenci mezi ekvivalencemi a rozklady",
+              "keyConcepts": [
+                "relace ekvivalence",
+                "třída ekvivalence",
+                "rozklad",
+                "faktorová množina",
+                "kongruence modulo n"
+              ]
+            },
+            "hi": {
+              "name": "तुल्यता संबंध",
+              "description": "तुल्यता संबंध, तुल्यता वर्ग और विभाजन को समझें",
+              "keyConcepts": [
+                "तुल्यता संबंध",
+                "तुल्यता वर्ग",
+                "विभाजन",
+                "भागफल समुच्चय",
+                "मॉड्यूलो n सर्वांगसमता"
+              ]
+            },
+            "ar": {
+              "name": "علاقات التكافؤ والتقسيمات",
+              "description": "افهم علاقات التكافؤ وأصناف التكافؤ والتقسيمات والعلاقة بين علاقات التكافؤ وتقسيمات المجموعة.",
+              "keyConcepts": [
+                "علاقة التكافؤ",
+                "فئة التكافؤ",
+                "التجزئة",
+                "المجموعة الحاصلة",
+                "التطابق بالقسمة على n"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "equivalence relation",
+            "equivalence class",
+            "partition",
+            "quotient set",
+            "congruence modulo n"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "partial-orders-hasse",
+          "translations": {
+            "en": {
+              "name": "Partial Orders & Hasse Diagrams",
+              "description": "Define partial orders, draw Hasse diagrams, and identify maximal, minimal, greatest, and least elements",
+              "keyConcepts": [
+                "partial order",
+                "Hasse diagram",
+                "maximal element",
+                "minimal element",
+                "total order"
+              ]
+            },
+            "ru": {
+              "name": "Частичные порядки и диаграммы Хассе",
+              "description": "Определите частичные порядки, постройте диаграммы Хассе и найдите максимальные, минимальные, наибольшие и наименьшие элементы",
+              "keyConcepts": [
+                "частичный порядок",
+                "диаграмма Хассе",
+                "максимальный элемент",
+                "минимальный элемент",
+                "полный порядок"
+              ]
+            },
+            "zh": {
+              "name": "偏序与哈斯图",
+              "description": "定义偏序，绘制哈斯图，并识别极大元、极小元、最大元和最小元",
+              "keyConcepts": [
+                "偏序",
+                "哈斯图",
+                "极大元",
+                "极小元",
+                "全序"
+              ]
+            },
+            "es": {
+              "name": "Órdenes parciales y diagramas de Hasse",
+              "description": "Defina órdenes parciales, dibuje diagramas de Hasse e identifique elementos máximos, mínimos, supremos e ínfimos",
+              "keyConcepts": [
+                "orden parcial",
+                "diagrama de Hasse",
+                "elemento maximal",
+                "elemento minimal",
+                "orden total"
+              ]
+            },
+            "de": {
+              "name": "Partielle Ordnungen und Hasse-Diagramme",
+              "description": "Stellen Sie Halbordnungen grafisch als Hasse-Diagramme dar",
+              "keyConcepts": [
+                "partielle Ordnung",
+                "Hasse-Diagramm",
+                "maximales Element",
+                "minimales Element",
+                "totale Ordnung"
+              ]
+            },
+            "fr": {
+              "name": "Arithmétique modulaire",
+              "description": "Les congruences, l'arithmétique dans Zₙ, l'inverse modulaire et les applications aux problèmes de divisibilité et de chiffrement",
+              "keyConcepts": [
+                "ordre partiel",
+                "diagramme de Hasse",
+                "élément maximal",
+                "élément minimal",
+                "ordre total"
+              ]
+            },
+            "ja": {
+              "name": "合同式",
+              "description": "合同の定義、合同演算、中国の剰余定理の基礎を学ぶ",
+              "keyConcepts": [
+                "半順序",
+                "ハッセ図",
+                "極大元",
+                "極小元",
+                "全順序"
+              ]
+            },
+            "cs": {
+              "name": "Částečná uspořádání a Hasseovy diagramy",
+              "description": "Definujte částečná uspořádání, kreslete Hasseovy diagramy a identifikujte maximální, minimální, největší a nejmenší prvky",
+              "keyConcepts": [
+                "částečné uspořádání",
+                "Hasseho diagram",
+                "maximální prvek",
+                "minimální prvek",
+                "úplné uspořádání"
+              ]
+            },
+            "hi": {
+              "name": "आंशिक क्रम और हैसे आरेख",
+              "description": "आंशिक क्रम, पूर्ण क्रम और हैसे आरेख बनाना सीखें",
+              "keyConcepts": [
+                "आंशिक क्रम",
+                "हैसे आरेख",
+                "अधिकतम तत्व",
+                "न्यूनतम तत्व",
+                "पूर्ण क्रम"
+              ]
+            },
+            "ar": {
+              "name": "الترتيبات الجزئية ومخططات هاسه",
+              "description": "ادرس الترتيبات الجزئية والعناصر الأعظمية والأصغرية والحدود العليا والسفلى وتمثيلها بمخططات هاسه.",
+              "keyConcepts": [
+                "الترتيب الجزئي",
+                "مخطط هاسه",
+                "العنصر الأعظمي",
+                "العنصر الأصغري",
+                "الترتيب الكلي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "partial order",
+            "Hasse diagram",
+            "maximal element",
+            "minimal element",
+            "total order"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "lattices",
+          "translations": {
+            "en": {
+              "name": "Lattices & Topological Sorting",
+              "description": "Recognize lattice structures, compute meets and joins, and apply topological sorting to directed acyclic graphs",
+              "keyConcepts": [
+                "lattice",
+                "meet",
+                "join",
+                "topological sort",
+                "directed acyclic graph"
+              ]
+            },
+            "ru": {
+              "name": "Решётки и топологическая сортировка",
+              "description": "Распознавайте решёточные структуры, вычисляйте пересечения и объединения, и применяйте топологическую сортировку к направленным ациклическим графам",
+              "keyConcepts": [
+                "решётка",
+                "пересечение",
+                "объединение",
+                "топологическая сортировка",
+                "направленный ациклический граф"
+              ]
+            },
+            "zh": {
+              "name": "格与拓扑排序",
+              "description": "识别格结构，计算交和并，并将拓扑排序应用于有向无环图",
+              "keyConcepts": [
+                "格",
+                "交",
+                "并",
+                "拓扑排序",
+                "有向无环图"
+              ]
+            },
+            "es": {
+              "name": "Retículos y ordenamiento topológico",
+              "description": "Reconozca estructuras de retículo, calcule ínfimos y supremos, y aplique el ordenamiento topológico a grafos acíclicos dirigidos",
+              "keyConcepts": [
+                "retículo",
+                "ínfimo",
+                "supremo",
+                "ordenación topológica",
+                "grafo dirigido acíclico"
+              ]
+            },
+            "de": {
+              "name": "Verbände und topologisches Sortieren",
+              "description": "Untersuchen Sie Verbandsstrukturen und wenden Sie topologische Sortierung an",
+              "keyConcepts": [
+                "Verband",
+                "Infimum",
+                "Supremum",
+                "topologische Sortierung",
+                "gerichteter azyklischer Graph"
+              ]
+            },
+            "fr": {
+              "name": "Théorèmes d'Euler et de Fermat",
+              "description": "Le petit théorème de Fermat, le théorème d'Euler et l'indicatrice d'Euler, avec leurs applications en cryptographie RSA",
+              "keyConcepts": [
+                "treillis",
+                "borne inférieure",
+                "borne supérieure",
+                "tri topologique",
+                "graphe orienté acyclique"
+              ]
+            },
+            "ja": {
+              "name": "フェルマーの小定理とオイラーの定理",
+              "description": "フェルマーの小定理、オイラーの定理とその暗号学への応用を理解する",
+              "keyConcepts": [
+                "束",
+                "交わり",
+                "結び",
+                "トポロジカルソート",
+                "有向非巡回グラフ"
+              ]
+            },
+            "cs": {
+              "name": "Svazy a topologické třídění",
+              "description": "Rozpoznejte svazové struktury, počítejte infima a suprema a aplikujte topologické třídění na orientované acyklické grafy",
+              "keyConcepts": [
+                "svaz",
+                "průsek",
+                "spojení",
+                "topologické řazení",
+                "orientovaný acyklický graf"
+              ]
+            },
+            "hi": {
+              "name": "जालक",
+              "description": "जालक संरचनाओं, उच्चतम सामान्य निम्न सीमा और न्यूनतम सामान्य उच्च सीमा को समझें",
+              "keyConcepts": [
+                "जालिका",
+                "संगम",
+                "योग",
+                "टोपोलॉजिकल क्रम",
+                "निर्देशित चक्रहीन ग्राफ"
+              ]
+            },
+            "ar": {
+              "name": "الشبكات والترتيب الطوبولوجي",
+              "description": "تعرّف على الشبكات بوصفها ترتيبات جزئية خاصة وخوارزمية الترتيب الطوبولوجي وتطبيقاتها.",
+              "keyConcepts": [
+                "الشبكة",
+                "الالتقاء",
+                "الانضمام",
+                "الترتيب الطوبولوجي",
+                "الرسم البياني الموجه اللادوري"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "lattice",
+            "meet",
+            "join",
+            "topological sort",
+            "directed acyclic graph"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "number-theory-cryptography",
+      "translations": {
+        "en": {
+          "name": "Number Theory & Cryptography",
+          "description": "Study divisibility, modular arithmetic, prime numbers, and their applications in modern cryptographic systems"
+        },
+        "ru": {
+          "name": "Теория чисел и криптография",
+          "description": "Изучите делимость, модулярную арифметику, простые числа и их применения в современных криптографических системах"
+        },
+        "zh": {
+          "name": "数论与密码学",
+          "description": "研究整除性、模运算、素数及其在现代密码系统中的应用"
+        },
+        "es": {
+          "name": "Teoría de números y criptografía",
+          "description": "Estudie la divisibilidad, la aritmética modular, los números primos y sus aplicaciones en los sistemas criptográficos modernos"
+        },
+        "de": {
+          "name": "Zahlentheorie und Kryptographie",
+          "description": "Erlernen Sie zahlentheoretische Grundlagen als Basis moderner Verschlüsselungsverfahren"
+        },
+        "fr": {
+          "name": "Relations de récurrence",
+          "description": "La modélisation et la résolution des suites définies par récurrence : équations linéaires, diviser pour régner et fonctions génératrices"
+        },
+        "ja": {
+          "name": "漸化式とアルゴリズム",
+          "description": "漸化式の解法、アルゴリズムの計算量分析、分割統治法の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Teorie čísel a kryptografie",
+          "description": "Studujte dělitelnost, modulární aritmetiku, prvočísla a jejich aplikace v moderních kryptografických systémech"
+        },
+        "hi": {
+          "name": "संख्या सिद्धांत और क्रिप्टोग्राफी",
+          "description": "विभाज्यता, मॉड्यूलर अंकगणित और क्रिप्टोग्राफी में उनके अनुप्रयोगों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "نظرية الأعداد والتشفير",
+          "description": "ادرس القسمة والحساب المعياري والأعداد الأولية وتطبيقاتها في التشفير الحديث"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "divisibility-gcd",
+          "translations": {
+            "en": {
+              "name": "Divisibility & GCD",
+              "description": "Study divisibility properties, compute the greatest common divisor using the Euclidean algorithm, and apply Bezout's identity",
+              "keyConcepts": [
+                "divisibility",
+                "greatest common divisor",
+                "Euclidean algorithm",
+                "Bezout's identity",
+                "least common multiple"
+              ]
+            },
+            "ru": {
+              "name": "Делимость и НОД",
+              "description": "Изучите свойства делимости, вычислите наибольший общий делитель алгоритмом Евклида и примените тождество Безу",
+              "keyConcepts": [
+                "делимость",
+                "наибольший общий делитель",
+                "алгоритм Евклида",
+                "тождество Безу",
+                "наименьшее общее кратное"
+              ]
+            },
+            "zh": {
+              "name": "整除性与最大公因数",
+              "description": "研究整除性质，使用欧几里得算法计算最大公因数，并应用贝祖等式",
+              "keyConcepts": [
+                "整除性",
+                "最大公约数",
+                "欧几里得算法",
+                "贝祖等式",
+                "最小公倍数"
+              ]
+            },
+            "es": {
+              "name": "Divisibilidad y MCD",
+              "description": "Estudie las propiedades de divisibilidad, calcule el máximo común divisor usando el algoritmo de Euclides y aplique la identidad de Bézout",
+              "keyConcepts": [
+                "divisibilidad",
+                "máximo común divisor",
+                "algoritmo de Euclides",
+                "identidad de Bézout",
+                "mínimo común múltiplo"
+              ]
+            },
+            "de": {
+              "name": "Teilbarkeit und ggT",
+              "description": "Bestimmen Sie den größten gemeinsamen Teiler mit dem euklidischen Algorithmus",
+              "keyConcepts": [
+                "Teilbarkeit",
+                "größter gemeinsamer Teiler",
+                "Euklidischer Algorithmus",
+                "Lemma von Bézout",
+                "kleinstes gemeinsames Vielfaches"
+              ]
+            },
+            "fr": {
+              "name": "Suites récurrentes et modélisation",
+              "description": "La formulation de problèmes de dénombrement sous forme de relations de récurrence, avec des exemples classiques (Fibonacci, tours de Hanoï)",
+              "keyConcepts": [
+                "divisibilité",
+                "plus grand commun diviseur",
+                "algorithme d'Euclide",
+                "identité de Bézout",
+                "plus petit commun multiple"
+              ]
+            },
+            "ja": {
+              "name": "漸化式の定義と例",
+              "description": "フィボナッチ数列、ハノイの塔など代表的な漸化式を学ぶ",
+              "keyConcepts": [
+                "整除性",
+                "最大公約数",
+                "ユークリッドの互除法",
+                "ベズーの等式",
+                "最小公倍数"
+              ]
+            },
+            "cs": {
+              "name": "Dělitelnost a NSD",
+              "description": "Studujte vlastnosti dělitelnosti, počítejte největší společný dělitel Euklidovým algoritmem a aplikujte Bézoutovu rovnost",
+              "keyConcepts": [
+                "dělitelnost",
+                "největší společný dělitel",
+                "Euklidův algoritmus",
+                "Bézoutova identita",
+                "nejmenší společný násobek"
+              ]
+            },
+            "hi": {
+              "name": "विभाज्यता और GCD",
+              "description": "विभाज्यता नियम, यूक्लिड एल्गोरिदम और महत्तम समापवर्तक सीखें",
+              "keyConcepts": [
+                "विभाज्यता",
+                "महत्तम समापवर्तक",
+                "यूक्लिडीय एल्गोरिथ्म",
+                "बेज़ू की सर्वसमिका",
+                "लघुतम समापवर्त्य"
+              ]
+            },
+            "ar": {
+              "name": "القسمة والقاسم المشترك الأكبر",
+              "description": "تعلّم خصائص القسمة وخوارزمية إقليدس لحساب القاسم المشترك الأكبر وهوية بيزو وتطبيقاتها.",
+              "keyConcepts": [
+                "القابلية للقسمة",
+                "القاسم المشترك الأكبر",
+                "خوارزمية إقليدس",
+                "متطابقة بيزو",
+                "المضاعف المشترك الأصغر"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "divisibility",
+            "greatest common divisor",
+            "Euclidean algorithm",
+            "Bezout's identity",
+            "least common multiple"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "modular-arithmetic",
+          "translations": {
+            "en": {
+              "name": "Modular Arithmetic",
+              "description": "Perform arithmetic in modular systems, solve linear congruences, and apply the Chinese Remainder Theorem",
+              "keyConcepts": [
+                "congruence",
+                "modular addition and multiplication",
+                "linear congruences",
+                "Chinese Remainder Theorem",
+                "modular inverse"
+              ]
+            },
+            "ru": {
+              "name": "Модулярная арифметика",
+              "description": "Выполняйте арифметику в модулярных системах, решайте линейные сравнения и применяйте Китайскую теорему об остатках",
+              "keyConcepts": [
+                "конгруэнтность",
+                "модулярное сложение и умножение",
+                "линейные сравнения",
+                "Китайская теорема об остатках",
+                "модулярный обратный элемент"
+              ]
+            },
+            "zh": {
+              "name": "模运算",
+              "description": "在模系统中进行算术运算，求解线性同余方程，并应用中国剩余定理",
+              "keyConcepts": [
+                "同余",
+                "模加法和模乘法",
+                "线性同余",
+                "中国剩余定理",
+                "模逆元"
+              ]
+            },
+            "es": {
+              "name": "Aritmética modular",
+              "description": "Realice operaciones aritméticas en sistemas modulares, resuelva congruencias lineales y aplique el Teorema Chino del Resto",
+              "keyConcepts": [
+                "congruencia",
+                "suma y multiplicación modular",
+                "congruencias lineales",
+                "Teorema Chino del Resto",
+                "inverso modular"
+              ]
+            },
+            "de": {
+              "name": "Modulare Arithmetik",
+              "description": "Rechnen Sie in Restklassen und verstehen Sie Kongruenzrelationen",
+              "keyConcepts": [
+                "Kongruenz",
+                "modulare Addition und Multiplikation",
+                "lineare Kongruenzen",
+                "Chinesischer Restsatz",
+                "modulares Inverses"
+              ]
+            },
+            "fr": {
+              "name": "Résolution des récurrences linéaires",
+              "description": "La méthode de l'équation caractéristique pour résoudre les récurrences linéaires homogènes et non homogènes à coefficients constants",
+              "keyConcepts": [
+                "congruence",
+                "addition et multiplication modulaires",
+                "congruences linéaires",
+                "théorème des restes chinois",
+                "inverse modulaire"
+              ]
+            },
+            "ja": {
+              "name": "漸化式の解法",
+              "description": "特性方程式法、反復法による線形漸化式の解法を習得する",
+              "keyConcepts": [
+                "合同",
+                "モジュラー加算と乗算",
+                "線形合同式",
+                "中国の剰余定理",
+                "モジュラー逆元"
+              ]
+            },
+            "cs": {
+              "name": "Modulární aritmetika",
+              "description": "Provádějte aritmetické operace v modulárních soustavách, řešte lineární kongruence a aplikujte Čínskou větu o zbytcích",
+              "keyConcepts": [
+                "kongruence",
+                "modulární sčítání a násobení",
+                "lineární kongruence",
+                "Čínská věta o zbytcích",
+                "modulární inverze"
+              ]
+            },
+            "hi": {
+              "name": "मॉड्यूलर अंकगणित",
+              "description": "सर्वांगसमता, मॉड्यूलर अंकगणित और मॉड्यूलर व्युत्क्रम सीखें",
+              "keyConcepts": [
+                "सर्वांगसमता",
+                "मॉड्यूलर जोड़ और गुणा",
+                "रैखिक सर्वांगसमताएँ",
+                "चीनी शेषफल प्रमेय",
+                "मॉड्यूलर प्रतिलोम"
+              ]
+            },
+            "ar": {
+              "name": "الحساب المعياري",
+              "description": "أتقن العمليات الحسابية في نظام المقايسات بما في ذلك الجمع والضرب والأس والمعكوس الضربي.",
+              "keyConcepts": [
+                "التطابق",
+                "الجمع والضرب المعياري",
+                "التطابقات الخطية",
+                "نظرية الباقي الصينية",
+                "المعكوس المعياري"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "congruence",
+            "modular addition and multiplication",
+            "linear congruences",
+            "Chinese Remainder Theorem",
+            "modular inverse"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "primes-factorization",
+          "translations": {
+            "en": {
+              "name": "Prime Numbers & Factorization",
+              "description": "Explore prime numbers, prove the Fundamental Theorem of Arithmetic, and study primality testing methods",
+              "keyConcepts": [
+                "prime number",
+                "Fundamental Theorem of Arithmetic",
+                "Sieve of Eratosthenes",
+                "prime factorization",
+                "infinitude of primes"
+              ]
+            },
+            "ru": {
+              "name": "Простые числа и факторизация",
+              "description": "Исследуйте простые числа, докажите основную теорему арифметики и изучите методы проверки на простоту",
+              "keyConcepts": [
+                "простое число",
+                "основная теорема арифметики",
+                "решето Эратосфена",
+                "разложение на простые множители",
+                "бесконечность простых чисел"
+              ]
+            },
+            "zh": {
+              "name": "素数与因式分解",
+              "description": "探索素数，证明算术基本定理，并研究素性检验方法",
+              "keyConcepts": [
+                "素数",
+                "算术基本定理",
+                "埃拉托斯特尼筛法",
+                "质因数分解",
+                "素数的无穷性"
+              ]
+            },
+            "es": {
+              "name": "Números primos y factorización",
+              "description": "Explore los números primos, demuestre el Teorema Fundamental de la Aritmética y estudie métodos de prueba de primalidad",
+              "keyConcepts": [
+                "número primo",
+                "Teorema Fundamental de la Aritmética",
+                "Criba de Eratóstenes",
+                "factorización en primos",
+                "infinitud de los primos"
+              ]
+            },
+            "de": {
+              "name": "Primzahlen und Faktorisierung",
+              "description": "Verstehen Sie den Fundamentalsatz der Arithmetik und Primzahltests",
+              "keyConcepts": [
+                "Primzahl",
+                "Fundamentalsatz der Arithmetik",
+                "Sieb des Eratosthenes",
+                "Primfaktorzerlegung",
+                "Unendlichkeit der Primzahlen"
+              ]
+            },
+            "fr": {
+              "name": "Récurrences diviser pour régner",
+              "description": "Les récurrences issues des algorithmes diviser pour régner et le théorème maître pour déterminer leur complexité asymptotique",
+              "keyConcepts": [
+                "nombre premier",
+                "théorème fondamental de l'arithmétique",
+                "crible d'Ératosthène",
+                "décomposition en facteurs premiers",
+                "infinité des nombres premiers"
+              ]
+            },
+            "ja": {
+              "name": "アルゴリズムの計算量",
+              "description": "O記法、Ω記法、Θ記法による計算量の漸近的分析を学ぶ",
+              "keyConcepts": [
+                "素数",
+                "算術の基本定理",
+                "エラトステネスの篩",
+                "素因数分解",
+                "素数の無限性"
+              ]
+            },
+            "cs": {
+              "name": "Prvočísla a faktorizace",
+              "description": "Prozkoumejte prvočísla, dokažte základní větu aritmetiky a studujte metody testování prvočíselnosti",
+              "keyConcepts": [
+                "prvočíslo",
+                "základní věta aritmetiky",
+                "Eratosthenovo síto",
+                "rozklad na prvočísla",
+                "nekonečnost prvočísel"
+              ]
+            },
+            "hi": {
+              "name": "अभाज्य और गुणनखंडन",
+              "description": "अभाज्य संख्याओं के गुणधर्म और अंकगणित की मूलभूत प्रमेय सीखें",
+              "keyConcepts": [
+                "अभाज्य संख्या",
+                "अंकगणित का मूल प्रमेय",
+                "एराटोस्थनीज़ की छलनी",
+                "अभाज्य गुणनखंडन",
+                "अभाज्य संख्याओं की अनंतता"
+              ]
+            },
+            "ar": {
+              "name": "الأعداد الأولية والتحليل",
+              "description": "ادرس خصائص الأعداد الأولية ونظرية الأعداد الأولية وخوارزميات اختبار الأولية والتحليل إلى عوامل.",
+              "keyConcepts": [
+                "العدد الأولي",
+                "المبرهنة الأساسية في الحساب",
+                "غربال إراتوستينس",
+                "التحليل إلى عوامل أولية",
+                "لانهائية الأعداد الأولية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "prime number",
+            "Fundamental Theorem of Arithmetic",
+            "Sieve of Eratosthenes",
+            "prime factorization",
+            "infinitude of primes"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "rsa-cryptography",
+          "translations": {
+            "en": {
+              "name": "Introduction to RSA Cryptography",
+              "description": "Understand Fermat's little theorem, Euler's totient function, and the mathematical foundations of the RSA encryption algorithm",
+              "keyConcepts": [
+                "Fermat's little theorem",
+                "Euler's totient function",
+                "RSA algorithm",
+                "public key cryptography",
+                "modular exponentiation"
+              ]
+            },
+            "ru": {
+              "name": "Введение в криптографию RSA",
+              "description": "Поймите малую теорему Ферма, функцию Эйлера и математические основы алгоритма шифрования RSA",
+              "keyConcepts": [
+                "малая теорема Ферма",
+                "функция Эйлера",
+                "алгоритм RSA",
+                "криптография с открытым ключом",
+                "модулярное возведение в степень"
+              ]
+            },
+            "zh": {
+              "name": "RSA 密码学入门",
+              "description": "理解费马小定理、欧拉函数以及 RSA 加密算法的数学基础",
+              "keyConcepts": [
+                "费马小定理",
+                "欧拉函数",
+                "RSA算法",
+                "公钥密码学",
+                "模幂运算"
+              ]
+            },
+            "es": {
+              "name": "Introducción a la criptografía RSA",
+              "description": "Comprenda el pequeño teorema de Fermat, la función totiente de Euler y los fundamentos matemáticos del algoritmo de cifrado RSA",
+              "keyConcepts": [
+                "pequeño teorema de Fermat",
+                "función totiente de Euler",
+                "algoritmo RSA",
+                "criptografía de clave pública",
+                "exponenciación modular"
+              ]
+            },
+            "de": {
+              "name": "Einführung in RSA-Kryptographie",
+              "description": "Lernen Sie das RSA-Verfahren als Anwendung der Zahlentheorie kennen",
+              "keyConcepts": [
+                "kleiner Satz von Fermat",
+                "Eulersche Phi-Funktion",
+                "RSA-Algorithmus",
+                "Public-Key-Kryptografie",
+                "modulare Exponentiation"
+              ]
+            },
+            "fr": {
+              "name": "Introduction aux fonctions génératrices",
+              "description": "L'utilisation des séries formelles comme outil de résolution de récurrences et de dénombrement combinatoire",
+              "keyConcepts": [
+                "petit théorème de Fermat",
+                "fonction indicatrice d'Euler",
+                "algorithme RSA",
+                "cryptographie à clé publique",
+                "exponentiation modulaire"
+              ]
+            },
+            "ja": {
+              "name": "分割統治法",
+              "description": "マージソート、クイックソートなど分割統治アルゴリズムの解析を学ぶ",
+              "keyConcepts": [
+                "フェルマーの小定理",
+                "オイラーのφ関数",
+                "RSAアルゴリズム",
+                "公開鍵暗号",
+                "モジュラー累乗"
+              ]
+            },
+            "cs": {
+              "name": "Úvod do kryptografie RSA",
+              "description": "Pochopte Fermatovu malou větu, Eulerovu funkci a matematické základy šifrovacího algoritmu RSA",
+              "keyConcepts": [
+                "malá Fermatova věta",
+                "Eulerova funkce",
+                "algoritmus RSA",
+                "kryptografie s veřejným klíčem",
+                "modulární umocňování"
+              ]
+            },
+            "hi": {
+              "name": "RSA क्रिप्टोग्राफी",
+              "description": "RSA एल्गोरिदम, सार्वजनिक कुंजी क्रिप्टोग्राफी और संख्या सिद्धांत के अनुप्रयोग सीखें",
+              "keyConcepts": [
+                "फ़र्मा का छोटा प्रमेय",
+                "ऑयलर का टोशेंट फ़ंक्शन",
+                "RSA एल्गोरिथ्म",
+                "सार्वजनिक कुंजी क्रिप्टोग्राफी",
+                "मॉड्यूलर घातांकन"
+              ]
+            },
+            "ar": {
+              "name": "مقدمة في تشفير RSA",
+              "description": "افهم أسس نظام تشفير RSA القائم على صعوبة تحليل الأعداد الكبيرة وكيفية توليد المفاتيح والتشفير وفك التشفير.",
+              "keyConcepts": [
+                "مبرهنة فيرما الصغرى",
+                "دالة أويلر",
+                "خوارزمية RSA",
+                "التشفير بالمفتاح العام",
+                "الأس المعياري"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "Fermat's little theorem",
+            "Euler's totient function",
+            "RSA algorithm",
+            "public key cryptography",
+            "modular exponentiation"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "boolean-algebra-automata",
+      "translations": {
+        "en": {
+          "name": "Boolean Algebra & Automata",
+          "description": "Study Boolean algebra, logic gates, finite automata, and regular languages as foundations of computing theory"
+        },
+        "ru": {
+          "name": "Булева алгебра и автоматы",
+          "description": "Изучите булеву алгебру, логические вентили, конечные автоматы и регулярные языки как основы теории вычислений"
+        },
+        "zh": {
+          "name": "布尔代数与自动机",
+          "description": "研究布尔代数、逻辑门、有限自动机和正则语言，作为计算理论的基础"
+        },
+        "es": {
+          "name": "Álgebra booleana y autómatas",
+          "description": "Estudie el álgebra booleana, las compuertas lógicas, los autómatas finitos y los lenguajes regulares como fundamentos de la teoría de la computación"
+        },
+        "de": {
+          "name": "Boolesche Algebra und Automaten",
+          "description": "Erkunden Sie logische Schaltungen, Boolesche Funktionen und endliche Automaten"
+        },
+        "fr": {
+          "name": "Algèbre booléenne et automates",
+          "description": "L'algèbre booléenne, les circuits logiques, les automates finis et les langages formels comme fondements de l'informatique théorique"
+        },
+        "ja": {
+          "name": "代数的構造とブール代数",
+          "description": "群・環・体などの代数的構造とブール代数のコンピュータ科学への応用を学ぶ"
+        },
+        "cs": {
+          "name": "Booleova algebra a automaty",
+          "description": "Studujte Booleovu algebru, logické hradla, konečné automaty a regulární jazyky jako základy teorie výpočtů"
+        },
+        "hi": {
+          "name": "बूलीय बीजगणित और ऑटोमेटा",
+          "description": "बूलीय बीजगणित, कार्नो मानचित्र और ऑटोमेटा सिद्धांत के मूल सिद्धांत सीखें"
+        },
+        "ar": {
+          "name": "الجبر البولي والأوتوماتا",
+          "description": "ادرس الجبر البولي والبوابات المنطقية وتبسيط الدوائر والأوتوماتا المنتهية والتعبيرات النمطية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "boolean-algebra",
+          "translations": {
+            "en": {
+              "name": "Boolean Algebra & Logic Gates",
+              "description": "Study Boolean expressions, simplify using Boolean algebra laws, and represent circuits with logic gates",
+              "keyConcepts": [
+                "Boolean expression",
+                "AND gate",
+                "OR gate",
+                "NOT gate",
+                "Boolean algebra laws"
+              ]
+            },
+            "ru": {
+              "name": "Булева алгебра и логические вентили",
+              "description": "Изучите булевы выражения, упрощайте с помощью законов булевой алгебры и представляйте схемы логическими вентилями",
+              "keyConcepts": [
+                "булево выражение",
+                "вентиль И",
+                "вентиль ИЛИ",
+                "вентиль НЕ",
+                "законы булевой алгебры"
+              ]
+            },
+            "zh": {
+              "name": "布尔代数与逻辑门",
+              "description": "研究布尔表达式，使用布尔代数定律进行化简，并用逻辑门表示电路",
+              "keyConcepts": [
+                "布尔表达式",
+                "与门",
+                "或门",
+                "非门",
+                "布尔代数定律"
+              ]
+            },
+            "es": {
+              "name": "Álgebra booleana y compuertas lógicas",
+              "description": "Estudie expresiones booleanas, simplifique usando las leyes del álgebra booleana y represente circuitos con compuertas lógicas",
+              "keyConcepts": [
+                "expresión booleana",
+                "puerta AND",
+                "puerta OR",
+                "puerta NOT",
+                "leyes del álgebra booleana"
+              ]
+            },
+            "de": {
+              "name": "Boolesche Algebra und Logikgatter",
+              "description": "Arbeiten Sie mit AND, OR, NOT und den Gesetzen der Booleschen Algebra",
+              "keyConcepts": [
+                "Boolescher Ausdruck",
+                "UND-Gatter",
+                "ODER-Gatter",
+                "NICHT-Gatter",
+                "Gesetze der Booleschen Algebra"
+              ]
+            },
+            "fr": {
+              "name": "Algèbre booléenne et circuits logiques",
+              "description": "Les opérations booléennes, les portes logiques (ET, OU, NON, XOR), la simplification d'expressions et les circuits combinatoires",
+              "keyConcepts": [
+                "expression booléenne",
+                "porte ET",
+                "porte OU",
+                "porte NON",
+                "lois de l'algèbre de Boole"
+              ]
+            },
+            "ja": {
+              "name": "群の基礎",
+              "description": "群の定義、性質、部分群、巡回群の概念を理解する",
+              "keyConcepts": [
+                "ブール式",
+                "ANDゲート",
+                "ORゲート",
+                "NOTゲート",
+                "ブール代数の法則"
+              ]
+            },
+            "cs": {
+              "name": "Booleova algebra a logické hradla",
+              "description": "Studujte booleovské výrazy, zjednodušujte je pomocí zákonů Booleovy algebry a reprezentujte obvody logickými hradly",
+              "keyConcepts": [
+                "booleovský výraz",
+                "hradlo AND",
+                "hradlo OR",
+                "hradlo NOT",
+                "zákony Booleovy algebry"
+              ]
+            },
+            "hi": {
+              "name": "बूलीय बीजगणित",
+              "description": "बूलीय संक्रियाएँ, बूलीय व्यंजक और सरलीकरण तकनीकें सीखें",
+              "keyConcepts": [
+                "बूलियन व्यंजक",
+                "AND गेट",
+                "OR गेट",
+                "NOT गेट",
+                "बूलियन बीजगणित के नियम"
+              ]
+            },
+            "ar": {
+              "name": "الجبر البولي والبوابات المنطقية",
+              "description": "تعلّم أسس الجبر البولي والبوابات المنطقية الأساسية AND وOR وNOT وتصميم الدوائر المنطقية التوافقية.",
+              "keyConcepts": [
+                "التعبير البولياني",
+                "بوابة AND",
+                "بوابة OR",
+                "بوابة NOT",
+                "قوانين الجبر البولياني"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "Boolean expression",
+            "AND gate",
+            "OR gate",
+            "NOT gate",
+            "Boolean algebra laws"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "karnaugh-maps",
+          "translations": {
+            "en": {
+              "name": "Karnaugh Maps & Minimization",
+              "description": "Minimize Boolean functions using Karnaugh maps and derive minimal sum-of-products and product-of-sums forms",
+              "keyConcepts": [
+                "Karnaugh map",
+                "sum of products",
+                "product of sums",
+                "don't-care conditions",
+                "minimization"
+              ]
+            },
+            "ru": {
+              "name": "Карты Карно и минимизация",
+              "description": "Минимизируйте булевы функции с помощью карт Карно и получите минимальные дизъюнктивную и конъюнктивную нормальные формы",
+              "keyConcepts": [
+                "карта Карно",
+                "сумма произведений",
+                "произведение сумм",
+                "условия безразличия",
+                "минимизация"
+              ]
+            },
+            "zh": {
+              "name": "卡诺图与化简",
+              "description": "使用卡诺图化简布尔函数，推导最小积之和与和之积形式",
+              "keyConcepts": [
+                "卡诺图",
+                "积之和",
+                "和之积",
+                "无关条件",
+                "化简"
+              ]
+            },
+            "es": {
+              "name": "Mapas de Karnaugh y minimización",
+              "description": "Minimice funciones booleanas usando mapas de Karnaugh y obtenga las formas mínimas de suma de productos y producto de sumas",
+              "keyConcepts": [
+                "mapa de Karnaugh",
+                "suma de productos",
+                "producto de sumas",
+                "condiciones indiferentes",
+                "minimización"
+              ]
+            },
+            "de": {
+              "name": "Karnaugh-Diagramme und Minimierung",
+              "description": "Vereinfachen Sie Boolesche Ausdrücke mit Karnaugh-Veitch-Diagrammen",
+              "keyConcepts": [
+                "Karnaugh-Diagramm",
+                "Disjunktive Normalform",
+                "Konjunktive Normalform",
+                "Don't-Care-Bedingungen",
+                "Minimierung"
+              ]
+            },
+            "fr": {
+              "name": "Formes normales et tables de Karnaugh",
+              "description": "Les formes normales conjonctive et disjonctive, la méthode des tables de Karnaugh pour la simplification et la synthèse de circuits",
+              "keyConcepts": [
+                "tableau de Karnaugh",
+                "somme de produits",
+                "produit de sommes",
+                "conditions indifférentes",
+                "minimisation"
+              ]
+            },
+            "ja": {
+              "name": "環と体",
+              "description": "環と体の定義、整数環、有限体の基礎を学ぶ",
+              "keyConcepts": [
+                "カルノー図",
+                "積和形",
+                "和積形",
+                "ドントケア条件",
+                "最小化"
+              ]
+            },
+            "cs": {
+              "name": "Karnaughovy mapy a minimalizace",
+              "description": "Minimalizujte booleovské funkce pomocí Karnaughových map a odvozujte minimální součtové a součinové normální formy",
+              "keyConcepts": [
+                "Karnaughova mapa",
+                "součet součinů",
+                "součin součtů",
+                "neurčité podmínky",
+                "minimalizace"
+              ]
+            },
+            "hi": {
+              "name": "कार्नो मानचित्र",
+              "description": "कार्नो मानचित्रों का उपयोग करके बूलीय व्यंजकों को सरल बनाना सीखें",
+              "keyConcepts": [
+                "कार्नो मानचित्र",
+                "गुणनफलों का योग",
+                "योगफलों का गुणन",
+                "अनिश्चित स्थितियाँ",
+                "न्यूनीकरण"
+              ]
+            },
+            "ar": {
+              "name": "خرائط كارنو والتبسيط",
+              "description": "استخدم خرائط كارنو لتبسيط التعبيرات البولية وتصميم دوائر منطقية بأقل عدد من البوابات.",
+              "keyConcepts": [
+                "خريطة كارنو",
+                "مجموع الجداءات",
+                "جداء المجاميع",
+                "حالات عدم الاهتمام",
+                "التبسيط"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "Karnaugh map",
+            "sum of products",
+            "product of sums",
+            "don't-care conditions",
+            "minimization"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "finite-automata",
+          "translations": {
+            "en": {
+              "name": "Finite Automata",
+              "description": "Define deterministic and nondeterministic finite automata, construct state diagrams, and recognize languages they accept",
+              "keyConcepts": [
+                "DFA",
+                "NFA",
+                "state diagram",
+                "transition function",
+                "accepted language"
+              ]
+            },
+            "ru": {
+              "name": "Конечные автоматы",
+              "description": "Определите детерминированные и недетерминированные конечные автоматы, постройте диаграммы состояний и распознайте допускаемые ими языки",
+              "keyConcepts": [
+                "ДКА",
+                "НКА",
+                "диаграмма состояний",
+                "функция переходов",
+                "допускаемый язык"
+              ]
+            },
+            "zh": {
+              "name": "有限自动机",
+              "description": "定义确定性和非确定性有限自动机，构造状态图，并识别它们接受的语言",
+              "keyConcepts": [
+                "确定性有限自动机",
+                "非确定性有限自动机",
+                "状态图",
+                "转移函数",
+                "接受语言"
+              ]
+            },
+            "es": {
+              "name": "Autómatas finitos",
+              "description": "Defina autómatas finitos deterministas y no deterministas, construya diagramas de estado y reconozca los lenguajes que aceptan",
+              "keyConcepts": [
+                "AFD",
+                "AFN",
+                "diagrama de estados",
+                "función de transición",
+                "lenguaje aceptado"
+              ]
+            },
+            "de": {
+              "name": "Endliche Automaten",
+              "description": "Modellieren Sie Berechnungen mit deterministischen und nichtdeterministischen Automaten",
+              "keyConcepts": [
+                "DFA",
+                "NFA",
+                "Zustandsdiagramm",
+                "Übergangsfunktion",
+                "akzeptierte Sprache"
+              ]
+            },
+            "fr": {
+              "name": "Automates finis",
+              "description": "Les automates finis déterministes et non déterministes, les diagrammes d'états, les tables de transition et l'équivalence entre AFD et AFN",
+              "keyConcepts": [
+                "AFD",
+                "AFN",
+                "diagramme d'états",
+                "fonction de transition",
+                "langage accepté"
+              ]
+            },
+            "ja": {
+              "name": "ブール代数",
+              "description": "ブール代数の公理、ブール式の簡略化、カルノー図を学ぶ",
+              "keyConcepts": [
+                "決定性有限オートマトン",
+                "非決定性有限オートマトン",
+                "状態図",
+                "遷移関数",
+                "受理言語"
+              ]
+            },
+            "cs": {
+              "name": "Konečné automaty",
+              "description": "Definujte deterministické a nedeterministické konečné automaty, sestavte stavové diagramy a rozpoznejte jazyky, které přijímají",
+              "keyConcepts": [
+                "DKA",
+                "NKA",
+                "stavový diagram",
+                "přechodová funkce",
+                "přijímaný jazyk"
+              ]
+            },
+            "hi": {
+              "name": "परिमित ऑटोमेटा",
+              "description": "DFA, NFA और परिमित ऑटोमेटा के सिद्धांत और अनुप्रयोग सीखें",
+              "keyConcepts": [
+                "DFA",
+                "NFA",
+                "अवस्था आरेख",
+                "संक्रमण फ़ंक्शन",
+                "स्वीकृत भाषा"
+              ]
+            },
+            "ar": {
+              "name": "الأوتوماتا المنتهية",
+              "description": "ادرس الأوتوماتا المنتهية الحتمية وغير الحتمية وكيفية تحويل أحدهما إلى الآخر والتكافؤ بينهما.",
+              "keyConcepts": [
+                "DFA",
+                "NFA",
+                "مخطط الحالات",
+                "دالة الانتقال",
+                "اللغة المقبولة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "DFA",
+            "NFA",
+            "state diagram",
+            "transition function",
+            "accepted language"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "regular-expressions",
+          "translations": {
+            "en": {
+              "name": "Regular Expressions & Languages",
+              "description": "Write regular expressions, convert between regular expressions and finite automata, and apply the pumping lemma",
+              "keyConcepts": [
+                "regular expression",
+                "regular language",
+                "NFA to DFA conversion",
+                "pumping lemma",
+                "Kleene's theorem"
+              ]
+            },
+            "ru": {
+              "name": "Регулярные выражения и языки",
+              "description": "Записывайте регулярные выражения, преобразовывайте между регулярными выражениями и конечными автоматами и применяйте лемму о накачке",
+              "keyConcepts": [
+                "регулярное выражение",
+                "регулярный язык",
+                "преобразование НКА в ДКА",
+                "лемма о накачке",
+                "теорема Клини"
+              ]
+            },
+            "zh": {
+              "name": "正则表达式与正则语言",
+              "description": "编写正则表达式，在正则表达式和有限自动机之间转换，并应用泵引理",
+              "keyConcepts": [
+                "正则表达式",
+                "正则语言",
+                "NFA到DFA转换",
+                "泵引理",
+                "克莱尼定理"
+              ]
+            },
+            "es": {
+              "name": "Expresiones regulares y lenguajes",
+              "description": "Escriba expresiones regulares, convierta entre expresiones regulares y autómatas finitos, y aplique el lema del bombeo",
+              "keyConcepts": [
+                "expresión regular",
+                "lenguaje regular",
+                "conversión de AFN a AFD",
+                "lema del bombeo",
+                "teorema de Kleene"
+              ]
+            },
+            "de": {
+              "name": "Reguläre Ausdrücke und Sprachen",
+              "description": "Beschreiben Sie reguläre Sprachen mit Ausdrücken und verstehen Sie ihre Grenzen",
+              "keyConcepts": [
+                "regulärer Ausdruck",
+                "reguläre Sprache",
+                "NFA-zu-DFA-Konversion",
+                "Pumping-Lemma",
+                "Satz von Kleene"
+              ]
+            },
+            "fr": {
+              "name": "Langages réguliers et expressions régulières",
+              "description": "Les langages reconnus par les automates finis, les expressions régulières et le lien entre automates et expressions régulières (théorème de Kleene)",
+              "keyConcepts": [
+                "expression régulière",
+                "langage régulier",
+                "conversion AFN vers AFD",
+                "lemme de pompage",
+                "théorème de Kleene"
+              ]
+            },
+            "ja": {
+              "name": "論理回路の設計",
+              "description": "ANDゲート、ORゲート、NOTゲートを用いた組合せ回路の設計を理解する",
+              "keyConcepts": [
+                "正規表現",
+                "正規言語",
+                "NFAからDFAへの変換",
+                "ポンピング補題",
+                "クリーネの定理"
+              ]
+            },
+            "cs": {
+              "name": "Regulární výrazy a jazyky",
+              "description": "Pište regulární výrazy, převádějte mezi regulárními výrazy a konečnými automaty a aplikujte lemma o pumpování",
+              "keyConcepts": [
+                "regulární výraz",
+                "regulární jazyk",
+                "převod NKA na DKA",
+                "lemma o vkládání",
+                "Kleeneho věta"
+              ]
+            },
+            "hi": {
+              "name": "नियमित व्यंजक",
+              "description": "नियमित व्यंजक, नियमित भाषाएँ और ऑटोमेटा से उनके संबंध को समझें",
+              "keyConcepts": [
+                "नियमित व्यंजक",
+                "नियमित भाषा",
+                "NFA से DFA रूपांतरण",
+                "पंपिंग लेम्मा",
+                "क्लीनी का प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "التعبيرات النمطية واللغات",
+              "description": "تعلّم التعبيرات النمطية واللغات النمطية والعلاقة بينها وبين الأوتوماتا المنتهية ومبرهنة كلين.",
+              "keyConcepts": [
+                "التعبير النمطي",
+                "اللغة النظامية",
+                "تحويل NFA إلى DFA",
+                "مبرهنة الضخ",
+                "نظرية كليني"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "regular expression",
+            "regular language",
+            "NFA to DFA conversion",
+            "pumping lemma",
+            "Kleene's theorem"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

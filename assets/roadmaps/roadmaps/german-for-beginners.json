@@ -1,0 +1,3139 @@
+{
+  "id": "german-for-beginners",
+  "translations": {
+    "en": {
+      "name": "German for Beginners",
+      "description": "Build a solid foundation in German language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+    },
+    "ru": {
+      "name": "Немецкий для начинающих",
+      "description": "Заложите прочную основу владения немецким языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+    },
+    "zh": {
+      "name": "德语入门",
+      "description": "建立扎实的德语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+    },
+    "es": {
+      "name": "Alemán para principiantes",
+      "description": "Construya una base sólida en alemán, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar de primer semestre"
+    },
+    "de": {
+      "name": "Deutsch für Anfänger",
+      "description": "Bauen Sie solide Grundkenntnisse der deutschen Sprache auf, von Aussprache und Grammatik bis hin zur Alltagskonversation, nach einem standardmäßigen Universitätslehrplan des ersten Semesters"
+    },
+    "fr": {
+      "name": "Allemand pour débutants",
+      "description": "Construisez des bases solides en allemand, de la prononciation et la grammaire à la conversation quotidienne, en suivant un programme universitaire standard de premier semestre"
+    },
+    "ja": {
+      "name": "ドイツ語入門",
+      "description": "発音と文法から日常会話まで、標準的な大学一年次カリキュラムに沿ってドイツ語の基礎力を築く"
+    },
+    "cs": {
+      "name": "Němčina pro začátečníky",
+      "description": "Osvojte si základy německé výslovnosti, gramatiky a slovní zásoby pro každodenní komunikaci"
+    },
+    "hi": {
+      "name": "शुरुआती जर्मन",
+      "description": "जर्मन भाषा की बुनियाद सीखें — उच्चारण, व्याकरण, शब्दावली और दैनिक वार्तालाप कौशल"
+    },
+    "ar": {
+      "name": "الألمانية للمبتدئين",
+      "description": "بناء أساس متين في اللغة الألمانية من النطق والقواعد إلى المحادثة اليومية وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+    }
+  },
+  "category": "Languages",
+  "iconEmoji": "🇩🇪",
+  "iconImage": "assets/roadmaps/icons/german-for-beginners.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "german",
+    "language learning",
+    "grammar",
+    "vocabulary",
+    "conversation",
+    "pronunciation",
+    "conjugation",
+    "beginner"
+  ],
+  "sections": [
+    {
+      "id": "getting-started-with-german",
+      "translations": {
+        "en": {
+          "name": "Getting Started with German",
+          "description": "Learn the German alphabet, pronunciation rules, essential greetings, numbers, and basic phrases for immediate communication"
+        },
+        "ru": {
+          "name": "Первые шаги в немецком языке",
+          "description": "Изучите немецкий алфавит, правила произношения, основные приветствия, числа и базовые фразы для первого общения"
+        },
+        "zh": {
+          "name": "德语入门基础",
+          "description": "学习德语字母表、发音规则、基本问候语、数字和即时交流所需的基本短语"
+        },
+        "es": {
+          "name": "Primeros pasos en alemán",
+          "description": "Aprenda el alfabeto alemán, las reglas de pronunciación, los saludos esenciales, los números y las frases básicas para la comunicación inmediata"
+        },
+        "de": {
+          "name": "Erste Schritte im Deutschen",
+          "description": "Lernen Sie das deutsche Alphabet, die Ausspracheregeln, grundlegende Begrüßungen, Zahlen und einfache Sätze für die sofortige Verständigung"
+        },
+        "fr": {
+          "name": "Premiers pas en allemand",
+          "description": "Maîtrisez les sons de l'allemand, l'alphabet et les premières expressions pour communiquer au quotidien"
+        },
+        "ja": {
+          "name": "ドイツ語を始めよう",
+          "description": "ドイツ語のアルファベット、発音規則、基本的な挨拶と自己紹介を学ぶ"
+        },
+        "cs": {
+          "name": "Začínáme s němčinou",
+          "description": "Naučte se německou abecedu, výslovnost, základní pozdravy a fráze pro první konverzaci"
+        },
+        "hi": {
+          "name": "जर्मन मूल बातें और उच्चारण",
+          "description": "जर्मन वर्णमाला, ध्वनियाँ और बुनियादी अभिवादन सीखें"
+        },
+        "ar": {
+          "name": "البدء بتعلُّم الألمانية",
+          "description": "تعلُّم الأبجدية الألمانية وقواعد النطق والتحيات الأساسية والأعداد والعبارات الأولى للتواصل"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "german-alphabet-and-pronunciation",
+          "translations": {
+            "en": {
+              "name": "The German Alphabet & Pronunciation",
+              "description": "Master the 30 letters of the German alphabet including the special characters ä, ö, ü, and ß, and learn how German sounds differ from English",
+              "keyConcepts": [
+                "German alphabet (A–Z)",
+                "Umlauts (ä, ö, ü)",
+                "Eszett (ß)",
+                "Vowel and consonant pronunciation",
+                "Letter combinations (ch, sch, ei, ie)"
+              ]
+            },
+            "ru": {
+              "name": "Немецкий алфавит и произношение",
+              "description": "Освойте 30 букв немецкого алфавита, включая специальные символы ä, ö, ü и ß, и узнайте, чем немецкие звуки отличаются от английских",
+              "keyConcepts": [
+                "Немецкий алфавит (A–Z)",
+                "Умлауты (ä, ö, ü)",
+                "Эсцет (ß)",
+                "Произношение гласных и согласных",
+                "Буквосочетания (ch, sch, ei, ie)"
+              ]
+            },
+            "zh": {
+              "name": "德语字母表与发音",
+              "description": "掌握德语字母表的30个字母，包括特殊字符ä、ö、ü和ß，了解德语发音与英语的区别",
+              "keyConcepts": [
+                "德语字母表（A–Z）",
+                "元音变音（ä, ö, ü）",
+                "Eszett（ß）",
+                "元音和辅音发音",
+                "字母组合（ch, sch, ei, ie）"
+              ]
+            },
+            "es": {
+              "name": "El alfabeto y la pronunciación del alemán",
+              "description": "Domine las 30 letras del alfabeto alemán, incluyendo los caracteres especiales ä, ö, ü y ß, y aprenda en qué se diferencian los sonidos alemanes del inglés",
+              "keyConcepts": [
+                "Alfabeto alemán (A–Z)",
+                "Diéresis (ä, ö, ü)",
+                "Eszett (ß)",
+                "Pronunciación de vocales y consonantes",
+                "Combinaciones de letras (ch, sch, ei, ie)"
+              ]
+            },
+            "de": {
+              "name": "Das deutsche Alphabet und die Aussprache",
+              "description": "Erlernen Sie die 30 Buchstaben des deutschen Alphabets einschließlich der Sonderzeichen ä, ö, ü und ß und die Unterschiede zum Englischen",
+              "keyConcepts": [
+                "Deutsches Alphabet (A–Z)",
+                "Umlaute (ä, ö, ü)",
+                "Eszett (ß)",
+                "Vokal- und Konsonantenaussprache",
+                "Buchstabenkombinationen (ch, sch, ei, ie)"
+              ]
+            },
+            "fr": {
+              "name": "Alphabet et prononciation allemands",
+              "description": "Apprenez l'alphabet allemand, les voyelles avec umlaut (ä, ö, ü), le ß et les combinaisons de consonnes",
+              "keyConcepts": [
+                "Alphabet allemand (A–Z)",
+                "Trémas (ä, ö, ü)",
+                "Eszett (ß)",
+                "Prononciation des voyelles et consonnes",
+                "Combinaisons de lettres (ch, sch, ei, ie)"
+              ]
+            },
+            "ja": {
+              "name": "ドイツ語のアルファベットと発音",
+              "description": "ドイツ語のアルファベット、ウムラウト、エスツェット、発音規則を学ぶ",
+              "keyConcepts": [
+                "ドイツ語のアルファベット（A〜Z）",
+                "ウムラウト（ä, ö, ü）",
+                "エスツェット（ß）",
+                "母音と子音の発音",
+                "文字の組み合わせ（ch, sch, ei, ie）"
+              ]
+            },
+            "cs": {
+              "name": "Německá abeceda a výslovnost",
+              "description": "Osvojte si 30 písmen německé abecedy včetně speciálních znaků ä, ö, ü a ß a naučte se odlišnosti od angličtiny",
+              "keyConcepts": [
+                "Německá abeceda (A–Z)",
+                "Přehlásky (ä, ö, ü)",
+                "Eszett (ß)",
+                "Výslovnost samohlásek a souhlásek",
+                "Písmenné kombinace (ch, sch, ei, ie)"
+              ]
+            },
+            "hi": {
+              "name": "जर्मन वर्णमाला और ध्वनियाँ",
+              "description": "जर्मन वर्णमाला, उम्लाउट और विशेष ध्वनियाँ",
+              "keyConcepts": [
+                "जर्मन वर्णमाला (A–Z)",
+                "उमलाउट (ä, ö, ü)",
+                "एस्त्सेट (ß)",
+                "स्वर और व्यंजन उच्चारण",
+                "अक्षर संयोजन (ch, sch, ei, ie)"
+              ]
+            },
+            "ar": {
+              "name": "الأبجدية الألمانية والنطق",
+              "description": "إتقان حروف الأبجدية الألمانية الثلاثين بما فيها الأحرف الخاصة ä وö وü وß ومعرفة اختلاف الأصوات الألمانية عن الإنجليزية",
+              "keyConcepts": [
+                "الأبجدية الألمانية (A–Z)",
+                "حروف العلة المعدلة (ä, ö, ü)",
+                "إستسيت (ß)",
+                "نطق الحروف المتحركة والساكنة",
+                "تركيبات الحروف (ch, sch, ei, ie)"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "German alphabet (A–Z)",
+            "Umlauts (ä, ö, ü)",
+            "Eszett (ß)",
+            "Vowel and consonant pronunciation",
+            "Letter combinations (ch, sch, ei, ie)"
+          ]
+        },
+        {
+          "id": "greetings-and-introductions",
+          "translations": {
+            "en": {
+              "name": "Greetings & Introductions",
+              "description": "Learn essential German greetings, farewells, and how to introduce yourself in both formal and informal situations",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Du vs. Sie distinction",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "ru": {
+              "name": "Приветствия и знакомство",
+              "description": "Изучите основные немецкие приветствия, прощания и способы представиться в формальных и неформальных ситуациях",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Различие между du и Sie",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "zh": {
+              "name": "问候与自我介绍",
+              "description": "学习德语基本问候语、告别语以及如何在正式和非正式场合进行自我介绍",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "du 与 Sie 的区别",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "es": {
+              "name": "Saludos y presentaciones",
+              "description": "Aprenda los saludos, despedidas y formas de presentarse en situaciones formales e informales del alemán",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Distinción entre du y Sie",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "de": {
+              "name": "Begrüßungen und Vorstellungen",
+              "description": "Lernen Sie grundlegende deutsche Begrüßungen, Verabschiedungen und wie man sich in formellen und informellen Situationen vorstellt",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Du vs. Sie Unterscheidung",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "fr": {
+              "name": "Salutations et présentations",
+              "description": "Apprenez les salutations formelles et informelles, les présentations et les expressions de politesse en allemand",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Distinction du / Sie",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "ja": {
+              "name": "挨拶と自己紹介",
+              "description": "基本的な挨拶、自己紹介、丁寧な表現と親しい表現の使い分けを習得する",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "du と Sie の使い分け",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "cs": {
+              "name": "Pozdravy a představování",
+              "description": "Naučte se základní německé pozdravy, rozloučení a představování se ve formálních i neformálních situacích",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "Rozdíl mezi du a Sie",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "hi": {
+              "name": "अभिवादन और परिचय",
+              "description": "जर्मन में अभिवादन, विदाई और आत्म-परिचय",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "du और Sie का अंतर",
+                "Wie geht es Ihnen / dir?"
+              ]
+            },
+            "ar": {
+              "name": "التحيات والتعريف بالنفس",
+              "description": "تعلُّم التحيات الأساسية وعبارات الوداع وكيفية تقديم نفسك في المواقف الرسمية وغير الرسمية",
+              "keyConcepts": [
+                "Hallo, Guten Tag, Guten Morgen",
+                "Auf Wiedersehen, Tschüss",
+                "Ich heiße / Ich bin",
+                "الفرق بين du و Sie",
+                "Wie geht es Ihnen / dir?"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hallo, Guten Tag, Guten Morgen",
+            "Auf Wiedersehen, Tschüss",
+            "Ich heiße / Ich bin",
+            "Du vs. Sie distinction",
+            "Wie geht es Ihnen / dir?"
+          ]
+        },
+        {
+          "id": "numbers-and-counting",
+          "translations": {
+            "en": {
+              "name": "Numbers & Counting",
+              "description": "Learn German numbers from 0 to 100, understand the unique number structure, and practice using numbers in everyday contexts",
+              "keyConcepts": [
+                "Numbers 0–20",
+                "Tens and compound numbers (einundzwanzig)",
+                "Numbers 21–100",
+                "Reversed number order in German"
+              ]
+            },
+            "ru": {
+              "name": "Числа и счёт",
+              "description": "Выучите немецкие числа от 0 до 100, разберитесь в особой структуре числительных и попрактикуйтесь в их использовании в повседневных ситуациях",
+              "keyConcepts": [
+                "Числа от 0 до 20",
+                "Десятки и составные числа (einundzwanzig)",
+                "Числа от 21 до 100",
+                "Обратный порядок чисел в немецком"
+              ]
+            },
+            "zh": {
+              "name": "数字与计数",
+              "description": "学习德语0到100的数字，理解其独特的数字构成方式，并练习在日常场景中使用数字",
+              "keyConcepts": [
+                "数字0–20",
+                "整十和复合数字（einundzwanzig）",
+                "数字21–100",
+                "德语数字的倒序"
+              ]
+            },
+            "es": {
+              "name": "Números y conteo",
+              "description": "Aprenda los números alemanes del 0 al 100, comprenda su estructura particular y practique su uso en contextos cotidianos",
+              "keyConcepts": [
+                "Números del 0 al 20",
+                "Decenas y números compuestos (einundzwanzig)",
+                "Números del 21 al 100",
+                "Orden invertido de los números en alemán"
+              ]
+            },
+            "de": {
+              "name": "Zahlen und Zählen",
+              "description": "Lernen Sie die deutschen Zahlen von 0 bis 100, verstehen Sie die besondere Zahlenstruktur und üben Sie den Umgang mit Zahlen im Alltag",
+              "keyConcepts": [
+                "Zahlen 0–20",
+                "Zehner und zusammengesetzte Zahlen (einundzwanzig)",
+                "Zahlen 21–100",
+                "Umgekehrte Zahlenreihenfolge im Deutschen"
+              ]
+            },
+            "fr": {
+              "name": "Nombres et comptage",
+              "description": "Maîtrisez les nombres cardinaux et ordinaux, le comptage et les expressions numériques en allemand",
+              "keyConcepts": [
+                "Nombres de 0 à 20",
+                "Dizaines et nombres composés (einundzwanzig)",
+                "Nombres de 21 à 100",
+                "Ordre inversé des nombres en allemand"
+              ]
+            },
+            "ja": {
+              "name": "数字・日付・時刻",
+              "description": "ドイツ語の数字、曜日、月、日付の言い方、時刻の表現を学ぶ",
+              "keyConcepts": [
+                "数字0〜20",
+                "十の位と複合数字（einundzwanzig）",
+                "数字21〜100",
+                "ドイツ語の逆順の数え方"
+              ]
+            },
+            "cs": {
+              "name": "Čísla a počítání",
+              "description": "Naučte se německá čísla od 0 do 100, pochopte jedinečnou strukturu čísel a procvičte jejich použití",
+              "keyConcepts": [
+                "Čísla 0–20",
+                "Desítky a složená čísla (einundzwanzig)",
+                "Čísla 21–100",
+                "Obrácené pořadí číslic v němčině"
+              ]
+            },
+            "hi": {
+              "name": "संख्याएँ और गिनती",
+              "description": "जर्मन में संख्याएँ, गिनती और बुनियादी गणित",
+              "keyConcepts": [
+                "संख्या 0–20",
+                "दहाई और संयुक्त संख्याएँ (einundzwanzig)",
+                "संख्या 21–100",
+                "जर्मन में उलटा संख्या क्रम"
+              ]
+            },
+            "ar": {
+              "name": "الأعداد والعدّ",
+              "description": "تعلُّم الأعداد الألمانية من 0 إلى 100 وفهم بنية الأعداد المركبة واستخدامها في السياقات اليومية",
+              "keyConcepts": [
+                "الأرقام من 0 إلى 20",
+                "العشرات والأرقام المركبة (einundzwanzig)",
+                "الأرقام من 21 إلى 100",
+                "ترتيب الأرقام المعكوس في الألمانية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Numbers 0–20",
+            "Tens and compound numbers (einundzwanzig)",
+            "Numbers 21–100",
+            "Reversed number order in German"
+          ]
+        },
+        {
+          "id": "basic-phrases-and-polite-expressions",
+          "translations": {
+            "en": {
+              "name": "Basic Phrases & Polite Expressions",
+              "description": "Master essential everyday phrases including please, thank you, excuse me, and common survival expressions for immediate use",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Days of the week and months"
+              ]
+            },
+            "ru": {
+              "name": "Базовые фразы и вежливые выражения",
+              "description": "Освойте основные повседневные фразы, включая «пожалуйста», «спасибо», «извините» и распространённые выражения для немедленного использования",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Дни недели и месяцы"
+              ]
+            },
+            "zh": {
+              "name": "基本短语与礼貌用语",
+              "description": "掌握日常必备短语，包括请、谢谢、对不起以及可立即使用的常见实用表达",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "星期和月份"
+              ]
+            },
+            "es": {
+              "name": "Frases básicas y expresiones de cortesía",
+              "description": "Domine frases cotidianas esenciales como por favor, gracias, disculpe y expresiones de uso inmediato",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Días de la semana y meses"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Redewendungen und Höflichkeitsformeln",
+              "description": "Beherrschen Sie wichtige Alltagsphrasen wie bitte, danke und Entschuldigung sowie nützliche Überlebensausdrücke für den sofortigen Gebrauch",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Wochentage und Monate"
+              ]
+            },
+            "fr": {
+              "name": "Expressions de base et formules de politesse",
+              "description": "Apprenez les expressions essentielles du quotidien et les formules de politesse en allemand",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Jours de la semaine et mois"
+              ]
+            },
+            "ja": {
+              "name": "教室のドイツ語",
+              "description": "授業で使う基本的なドイツ語表現と教室の語彙を覚える",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "曜日と月"
+              ]
+            },
+            "cs": {
+              "name": "Základní fráze a zdvořilostní výrazy",
+              "description": "Osvojte si základní každodenní fráze včetně prosím, děkuji, promiňte a běžné výrazy pro okamžité použití",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "Dny v týdnu a měsíce"
+              ]
+            },
+            "hi": {
+              "name": "दिन, महीने और मौसम",
+              "description": "सप्ताह के दिन, महीने और मौसम जर्मन में",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "सप्ताह के दिन और महीने"
+              ]
+            },
+            "ar": {
+              "name": "العبارات الأساسية وأساليب المجاملة",
+              "description": "إتقان العبارات اليومية الأساسية مثل من فضلك وشكراً وعفواً وعبارات التواصل الأولى",
+              "keyConcepts": [
+                "Bitte, danke, Entschuldigung",
+                "Ja, nein, vielleicht",
+                "Ich verstehe / Ich verstehe nicht",
+                "Sprechen Sie Englisch?",
+                "أيام الأسبوع والأشهر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bitte, danke, Entschuldigung",
+            "Ja, nein, vielleicht",
+            "Ich verstehe / Ich verstehe nicht",
+            "Sprechen Sie Englisch?",
+            "Days of the week and months"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns-articles-and-pronouns",
+      "translations": {
+        "en": {
+          "name": "Nouns, Articles & Pronouns",
+          "description": "Understand the German grammatical gender system, master definite and indefinite articles, and learn the nominative case with personal pronouns"
+        },
+        "ru": {
+          "name": "Существительные, артикли и местоимения",
+          "description": "Разберитесь в системе грамматического рода немецкого языка, освойте определённые и неопределённые артикли и изучите именительный падеж с личными местоимениями"
+        },
+        "zh": {
+          "name": "名词、冠词与代词",
+          "description": "理解德语语法性别系统，掌握定冠词和不定冠词，学习主格及人称代词"
+        },
+        "es": {
+          "name": "Sustantivos, artículos y pronombres",
+          "description": "Comprenda el sistema de género gramatical del alemán, domine los artículos definidos e indefinidos y aprenda el caso nominativo con los pronombres personales"
+        },
+        "de": {
+          "name": "Substantive, Artikel und Pronomen",
+          "description": "Verstehen Sie das deutsche Genus-System, beherrschen Sie die bestimmten und unbestimmten Artikel und lernen Sie den Nominativ mit Personalpronomen"
+        },
+        "fr": {
+          "name": "Noms, articles et pronoms",
+          "description": "Apprenez le système des trois genres des noms allemands, les articles et les cas nominatif et accusatif"
+        },
+        "ja": {
+          "name": "名詞・冠詞・基本動詞",
+          "description": "ドイツ語の名詞の性、格変化、冠詞、基本動詞を学ぶ"
+        },
+        "cs": {
+          "name": "Podstatná jména, členy a zájmena",
+          "description": "Pochopte systém tří rodů, členy a osobní zájmena v němčině"
+        },
+        "hi": {
+          "name": "संज्ञाएँ, लेख और सर्वनाम",
+          "description": "जर्मन संज्ञाओं का लिंग, कारक प्रणाली और सर्वनाम सीखें"
+        },
+        "ar": {
+          "name": "الأسماء والأدوات والضمائر",
+          "description": "فهم نظام الجنس النحوي الألماني وإتقان أدوات التعريف والتنكير وتعلُّم حالة الرفع والضمائر الشخصية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "grammatical-gender-der-die-das",
+          "translations": {
+            "en": {
+              "name": "Grammatical Gender: Der, Die, Das",
+              "description": "Learn the three grammatical genders in German — masculine, feminine, and neuter — and discover patterns to help predict noun gender",
+              "keyConcepts": [
+                "Masculine nouns (der)",
+                "Feminine nouns (die)",
+                "Neuter nouns (das)",
+                "Gender-predicting suffixes (-ung, -keit, -chen)",
+                "Always learn nouns with their article"
+              ]
+            },
+            "ru": {
+              "name": "Грамматический род: der, die, das",
+              "description": "Изучите три грамматических рода в немецком языке — мужской, женский и средний — и откройте закономерности, помогающие определить род существительных",
+              "keyConcepts": [
+                "Мужской род (der)",
+                "Женский род (die)",
+                "Средний род (das)",
+                "Суффиксы-подсказки рода (-ung, -keit, -chen)",
+                "Всегда учите существительные с артиклем"
+              ]
+            },
+            "zh": {
+              "name": "语法性别：der、die、das",
+              "description": "学习德语的三种语法性别——阳性、阴性和中性——并发现有助于预测名词性别的规律",
+              "keyConcepts": [
+                "阳性名词（der）",
+                "阴性名词（die）",
+                "中性名词（das）",
+                "预测性别的后缀（-ung, -keit, -chen）",
+                "始终连同冠词学习名词"
+              ]
+            },
+            "es": {
+              "name": "Género gramatical: der, die, das",
+              "description": "Aprenda los tres géneros gramaticales del alemán — masculino, femenino y neutro — y descubra patrones para predecir el género de los sustantivos",
+              "keyConcepts": [
+                "Sustantivos masculinos (der)",
+                "Sustantivos femeninos (die)",
+                "Sustantivos neutros (das)",
+                "Sufijos que predicen el género (-ung, -keit, -chen)",
+                "Siempre aprender sustantivos con su artículo"
+              ]
+            },
+            "de": {
+              "name": "Grammatisches Geschlecht: der, die, das",
+              "description": "Lernen Sie die drei grammatischen Geschlechter im Deutschen — Maskulinum, Femininum und Neutrum — und entdecken Sie Muster zur Vorhersage des Genus",
+              "keyConcepts": [
+                "Maskuline Nomen (der)",
+                "Feminine Nomen (die)",
+                "Neutrale Nomen (das)",
+                "Genus-anzeigende Suffixe (-ung, -keit, -chen)",
+                "Nomen immer mit Artikel lernen"
+              ]
+            },
+            "fr": {
+              "name": "Le genre grammatical : der, die, das",
+              "description": "Comprenez les trois genres (der, die, das) et les principales règles de détermination du genre en allemand",
+              "keyConcepts": [
+                "Noms masculins (der)",
+                "Noms féminins (die)",
+                "Noms neutres (das)",
+                "Suffixes prédictifs du genre (-ung, -keit, -chen)",
+                "Toujours apprendre les noms avec leur article"
+              ]
+            },
+            "ja": {
+              "name": "名詞の性と冠詞",
+              "description": "男性名詞・女性名詞・中性名詞の区別と定冠詞・不定冠詞の主格を学ぶ",
+              "keyConcepts": [
+                "男性名詞（der）",
+                "女性名詞（die）",
+                "中性名詞（das）",
+                "性を示す接尾辞（-ung, -keit, -chen）",
+                "名詞は常に冠詞とセットで覚える"
+              ]
+            },
+            "cs": {
+              "name": "Gramatický rod: der, die, das",
+              "description": "Seznamte se se třemi gramatickými rody v němčině — mužským, ženským a středním — a vzory pro rozpoznání rodu",
+              "keyConcepts": [
+                "Mužský rod (der)",
+                "Ženský rod (die)",
+                "Střední rod (das)",
+                "Přípony napovídající rod (-ung, -keit, -chen)",
+                "Vždy se učte podstatná jména s členem"
+              ]
+            },
+            "hi": {
+              "name": "लिंग और लेख",
+              "description": "der, die, das — जर्मन संज्ञाओं का लिंग और लेख",
+              "keyConcepts": [
+                "पुल्लिंग संज्ञाएँ (der)",
+                "स्त्रीलिंग संज्ञाएँ (die)",
+                "नपुंसकलिंग संज्ञाएँ (das)",
+                "लिंग-सूचक प्रत्यय (-ung, -keit, -chen)",
+                "हमेशा संज्ञाओं को आर्टिकल के साथ सीखें"
+              ]
+            },
+            "ar": {
+              "name": "الجنس النحوي: der وdie وdas",
+              "description": "تعلُّم الأجناس النحوية الثلاثة في الألمانية — المذكر والمؤنث والمحايد — واكتشاف أنماط التنبؤ بجنس الاسم",
+              "keyConcepts": [
+                "الأسماء المذكرة (der)",
+                "الأسماء المؤنثة (die)",
+                "الأسماء المحايدة (das)",
+                "اللواحق الدالة على الجنس (-ung, -keit, -chen)",
+                "تعلم الأسماء مع أداة التعريف دائمًا"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Masculine nouns (der)",
+            "Feminine nouns (die)",
+            "Neuter nouns (das)",
+            "Gender-predicting suffixes (-ung, -keit, -chen)",
+            "Always learn nouns with their article"
+          ]
+        },
+        {
+          "id": "definite-and-indefinite-articles",
+          "translations": {
+            "en": {
+              "name": "Definite & Indefinite Articles",
+              "description": "Master the German definite articles (der, die, das) and indefinite articles (ein, eine) and understand when to use each in context",
+              "keyConcepts": [
+                "Der, die, das (definite)",
+                "Ein, eine, ein (indefinite)",
+                "Kein/keine (negative article)",
+                "Plural article (die for all genders)"
+              ]
+            },
+            "ru": {
+              "name": "Определённые и неопределённые артикли",
+              "description": "Освойте немецкие определённые артикли (der, die, das) и неопределённые артикли (ein, eine), а также правила их употребления в контексте",
+              "keyConcepts": [
+                "Der, die, das (определённый)",
+                "Ein, eine, ein (неопределённый)",
+                "Kein/keine (отрицательный артикль)",
+                "Артикль множественного числа (die для всех родов)"
+              ]
+            },
+            "zh": {
+              "name": "定冠词与不定冠词",
+              "description": "掌握德语定冠词（der、die、das）和不定冠词（ein、eine），理解在不同语境中的使用时机",
+              "keyConcepts": [
+                "Der, die, das（定冠词）",
+                "Ein, eine, ein（不定冠词）",
+                "Kein/keine（否定冠词）",
+                "复数冠词（所有性别均用die）"
+              ]
+            },
+            "es": {
+              "name": "Artículos definidos e indefinidos",
+              "description": "Domine los artículos definidos alemanes (der, die, das) e indefinidos (ein, eine) y comprenda cuándo usar cada uno en contexto",
+              "keyConcepts": [
+                "Der, die, das (definido)",
+                "Ein, eine, ein (indefinido)",
+                "Kein/keine (artículo negativo)",
+                "Artículo plural (die para todos los géneros)"
+              ]
+            },
+            "de": {
+              "name": "Bestimmte und unbestimmte Artikel",
+              "description": "Beherrschen Sie die bestimmten Artikel (der, die, das) und die unbestimmten Artikel (ein, eine) und verstehen Sie den kontextabhängigen Gebrauch",
+              "keyConcepts": [
+                "Der, die, das (bestimmt)",
+                "Ein, eine, ein (unbestimmt)",
+                "Kein/keine (Negativartikel)",
+                "Pluralartikel (die für alle Geschlechter)"
+              ]
+            },
+            "fr": {
+              "name": "Articles définis et indéfinis",
+              "description": "Apprenez les articles définis et indéfinis en allemand et leurs déclinaisons de base",
+              "keyConcepts": [
+                "Der, die, das (défini)",
+                "Ein, eine, ein (indéfini)",
+                "Kein/keine (article négatif)",
+                "Article pluriel (die pour tous les genres)"
+              ]
+            },
+            "ja": {
+              "name": "sein動詞とhaben動詞",
+              "description": "sein（〜である）とhaben（持つ）の活用を習得する",
+              "keyConcepts": [
+                "Der, die, das（定冠詞）",
+                "Ein, eine, ein（不定冠詞）",
+                "Kein/keine（否定冠詞）",
+                "複数形の冠詞（全性共通でdie）"
+              ]
+            },
+            "cs": {
+              "name": "Určité a neurčité členy",
+              "description": "Osvojte si německé určité členy (der, die, das) a neurčité členy (ein, eine) a pochopte jejich správné použití",
+              "keyConcepts": [
+                "Der, die, das (určitý)",
+                "Ein, eine, ein (neurčitý)",
+                "Kein/keine (záporný člen)",
+                "Člen množného čísla (die pro všechny rody)"
+              ]
+            },
+            "hi": {
+              "name": "कारक प्रणाली",
+              "description": "कर्ता, कर्म, संप्रदान और अपादान कारक",
+              "keyConcepts": [
+                "Der, die, das (निश्चित)",
+                "Ein, eine, ein (अनिश्चित)",
+                "Kein/keine (नकारात्मक आर्टिकल)",
+                "बहुवचन आर्टिकल (सभी लिंगों के लिए die)"
+              ]
+            },
+            "ar": {
+              "name": "أدوات التعريف والتنكير",
+              "description": "إتقان أدوات التعريف الألمانية (der وdie وdas) وأدوات التنكير (ein وeine) ومعرفة متى تُستخدم كل منها",
+              "keyConcepts": [
+                "Der, die, das (معرفة)",
+                "Ein, eine, ein (نكرة)",
+                "Kein/keine (أداة نفي)",
+                "أداة الجمع (die لجميع الأجناس)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Der, die, das (definite)",
+            "Ein, eine, ein (indefinite)",
+            "Kein/keine (negative article)",
+            "Plural article (die for all genders)"
+          ]
+        },
+        {
+          "id": "nominative-case-and-personal-pronouns",
+          "translations": {
+            "en": {
+              "name": "The Nominative Case & Personal Pronouns",
+              "description": "Understand the nominative case as the subject case in German and learn all personal pronouns used as sentence subjects",
+              "keyConcepts": [
+                "Nominative case function",
+                "Personal pronouns (ich, du, er, sie, es)",
+                "Plural pronouns (wir, ihr, sie, Sie)",
+                "Formal vs. informal address (Sie vs. du)"
+              ]
+            },
+            "ru": {
+              "name": "Именительный падеж и личные местоимения",
+              "description": "Разберитесь в именительном падеже как падеже подлежащего в немецком языке и выучите все личные местоимения, используемые в роли подлежащего",
+              "keyConcepts": [
+                "Функция именительного падежа",
+                "Личные местоимения (ich, du, er, sie, es)",
+                "Местоимения множественного числа (wir, ihr, sie, Sie)",
+                "Формальное и неформальное обращение (Sie vs. du)"
+              ]
+            },
+            "zh": {
+              "name": "主格与人称代词",
+              "description": "理解主格作为德语中主语格的功能，学习所有用作句子主语的人称代词",
+              "keyConcepts": [
+                "主格的功能",
+                "人称代词（ich, du, er, sie, es）",
+                "复数代词（wir, ihr, sie, Sie）",
+                "正式与非正式称呼（Sie vs. du）"
+              ]
+            },
+            "es": {
+              "name": "Caso nominativo y pronombres personales",
+              "description": "Comprenda el caso nominativo como el caso del sujeto en alemán y aprenda todos los pronombres personales usados como sujeto",
+              "keyConcepts": [
+                "Función del caso nominativo",
+                "Pronombres personales (ich, du, er, sie, es)",
+                "Pronombres plurales (wir, ihr, sie, Sie)",
+                "Tratamiento formal vs. informal (Sie vs. du)"
+              ]
+            },
+            "de": {
+              "name": "Der Nominativ und die Personalpronomen",
+              "description": "Verstehen Sie den Nominativ als Subjektfall im Deutschen und lernen Sie alle Personalpronomen in der Subjektfunktion",
+              "keyConcepts": [
+                "Funktion des Nominativs",
+                "Personalpronomen (ich, du, er, sie, es)",
+                "Pluralpronomen (wir, ihr, sie, Sie)",
+                "Formelle vs. informelle Anrede (Sie vs. du)"
+              ]
+            },
+            "fr": {
+              "name": "Cas nominatif et pronoms personnels",
+              "description": "Maîtrisez le cas nominatif, les pronoms personnels et leur utilisation dans les phrases simples",
+              "keyConcepts": [
+                "Fonction du nominatif",
+                "Pronoms personnels (ich, du, er, sie, es)",
+                "Pronoms pluriels (wir, ihr, sie, Sie)",
+                "Tutoiement vs. vouvoiement (Sie vs. du)"
+              ]
+            },
+            "ja": {
+              "name": "規則動詞の現在形",
+              "description": "規則動詞の現在形活用パターンと語順の基本を学ぶ",
+              "keyConcepts": [
+                "主格の機能",
+                "人称代名詞（ich, du, er, sie, es）",
+                "複数代名詞（wir, ihr, sie, Sie）",
+                "敬称と親称（Sie vs. du）"
+              ]
+            },
+            "cs": {
+              "name": "Nominativ a osobní zájmena",
+              "description": "Pochopte nominativ jako pád podmětu v němčině a naučte se všechna osobní zájmena v roli podmětu",
+              "keyConcepts": [
+                "Funkce prvního pádu",
+                "Osobní zájmena (ich, du, er, sie, es)",
+                "Množná zájmena (wir, ihr, sie, Sie)",
+                "Formální vs. neformální oslovení (Sie vs. du)"
+              ]
+            },
+            "hi": {
+              "name": "बहुवचन बनाना",
+              "description": "जर्मन में बहुवचन बनाने के नियम और पैटर्न",
+              "keyConcepts": [
+                "कर्ता कारक का कार्य",
+                "व्यक्तिवाचक सर्वनाम (ich, du, er, sie, es)",
+                "बहुवचन सर्वनाम (wir, ihr, sie, Sie)",
+                "औपचारिक बनाम अनौपचारिक संबोधन (Sie vs. du)"
+              ]
+            },
+            "ar": {
+              "name": "حالة الرفع والضمائر الشخصية",
+              "description": "فهم حالة الرفع كحالة الفاعل في الألمانية وتعلُّم جميع الضمائر الشخصية",
+              "keyConcepts": [
+                "وظيفة حالة الرفع",
+                "الضمائر الشخصية (ich, du, er, sie, es)",
+                "ضمائر الجمع (wir, ihr, sie, Sie)",
+                "المخاطبة الرسمية مقابل غير الرسمية (Sie vs. du)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Nominative case function",
+            "Personal pronouns (ich, du, er, sie, es)",
+            "Plural pronouns (wir, ihr, sie, Sie)",
+            "Formal vs. informal address (Sie vs. du)"
+          ]
+        },
+        {
+          "id": "plural-nouns-and-noun-compounds",
+          "translations": {
+            "en": {
+              "name": "Plural Nouns & Noun Compounds",
+              "description": "Learn the five plural formation patterns in German and understand how compound nouns are created by combining words",
+              "keyConcepts": [
+                "Plural with -e (der Tisch → die Tische)",
+                "Plural with -er, -en, -n, -s",
+                "Umlaut in plurals (der Vater → die Väter)",
+                "Compound nouns (Handschuh, Kühlschrank)"
+              ]
+            },
+            "ru": {
+              "name": "Множественное число и составные существительные",
+              "description": "Изучите пять моделей образования множественного числа в немецком языке и разберитесь, как образуются составные существительные путём соединения слов",
+              "keyConcepts": [
+                "Множественное число с -e (der Tisch → die Tische)",
+                "Множественное число с -er, -en, -n, -s",
+                "Умлаут во множественном числе (der Vater → die Väter)",
+                "Составные существительные (Handschuh, Kühlschrank)"
+              ]
+            },
+            "zh": {
+              "name": "名词复数与复合名词",
+              "description": "学习德语中五种复数构成方式，了解如何通过组合词语构造复合名词",
+              "keyConcepts": [
+                "复数加-e（der Tisch → die Tische）",
+                "复数加-er, -en, -n, -s",
+                "复数中的元音变音（der Vater → die Väter）",
+                "复合名词（Handschuh, Kühlschrank）"
+              ]
+            },
+            "es": {
+              "name": "Sustantivos en plural y sustantivos compuestos",
+              "description": "Aprenda los cinco patrones de formación del plural en alemán y comprenda cómo se crean los sustantivos compuestos combinando palabras",
+              "keyConcepts": [
+                "Plural con -e (der Tisch → die Tische)",
+                "Plural con -er, -en, -n, -s",
+                "Diéresis en plurales (der Vater → die Väter)",
+                "Sustantivos compuestos (Handschuh, Kühlschrank)"
+              ]
+            },
+            "de": {
+              "name": "Pluralbildung und Komposita",
+              "description": "Lernen Sie die fünf Muster der Pluralbildung im Deutschen und verstehen Sie, wie durch Wortzusammensetzung Komposita entstehen",
+              "keyConcepts": [
+                "Plural mit -e (der Tisch → die Tische)",
+                "Plural mit -er, -en, -n, -s",
+                "Umlaut im Plural (der Vater → die Väter)",
+                "Zusammengesetzte Nomen (Handschuh, Kühlschrank)"
+              ]
+            },
+            "fr": {
+              "name": "Pluriel des noms et noms composés",
+              "description": "Apprenez les modèles de formation du pluriel et la création de noms composés en allemand",
+              "keyConcepts": [
+                "Pluriel avec -e (der Tisch → die Tische)",
+                "Pluriel avec -er, -en, -n, -s",
+                "Tréma au pluriel (der Vater → die Väter)",
+                "Noms composés (Handschuh, Kühlschrank)"
+              ]
+            },
+            "ja": {
+              "name": "否定と疑問文",
+              "description": "nicht・keinを使った否定文と、ドイツ語の疑問文の作り方を理解する",
+              "keyConcepts": [
+                "複数形 -e（der Tisch → die Tische）",
+                "複数形 -er, -en, -n, -s",
+                "複数形のウムラウト（der Vater → die Väter）",
+                "複合名詞（Handschuh, Kühlschrank）"
+              ]
+            },
+            "cs": {
+              "name": "Množné číslo a složená podstatná jména",
+              "description": "Naučte se pět vzorů tvorby množného čísla v němčině a pochopte tvorbu složených podstatných jmen",
+              "keyConcepts": [
+                "Množné číslo s -e (der Tisch → die Tische)",
+                "Množné číslo s -er, -en, -n, -s",
+                "Přehlásky v množném čísle (der Vater → die Väter)",
+                "Složená podstatná jména (Handschuh, Kühlschrank)"
+              ]
+            },
+            "hi": {
+              "name": "सर्वनाम",
+              "description": "व्यक्तिवाचक, स्वत्ववाचक और सर्वनामों की कारक रूपावली",
+              "keyConcepts": [
+                "बहुवचन -e के साथ (der Tisch → die Tische)",
+                "बहुवचन -er, -en, -n, -s के साथ",
+                "बहुवचन में उमलाउट (der Vater → die Väter)",
+                "संयुक्त संज्ञाएँ (Handschuh, Kühlschrank)"
+              ]
+            },
+            "ar": {
+              "name": "جمع الأسماء والأسماء المركبة",
+              "description": "تعلُّم أنماط تكوين الجمع الخمسة في الألمانية وفهم كيفية تركيب الأسماء المركبة",
+              "keyConcepts": [
+                "الجمع بـ -e (der Tisch → die Tische)",
+                "الجمع بـ -er, -en, -n, -s",
+                "التغير الصوتي في الجمع (der Vater → die Väter)",
+                "الأسماء المركبة (Handschuh, Kühlschrank)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Plural with -e (der Tisch → die Tische)",
+            "Plural with -er, -en, -n, -s",
+            "Umlaut in plurals (der Vater → die Väter)",
+            "Compound nouns (Handschuh, Kühlschrank)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-and-sentence-structure",
+      "translations": {
+        "en": {
+          "name": "Verbs & Sentence Structure",
+          "description": "Master present tense conjugation of regular and irregular verbs, understand German word order, and learn to use modal verbs"
+        },
+        "ru": {
+          "name": "Глаголы и структура предложения",
+          "description": "Освойте спряжение правильных и неправильных глаголов в настоящем времени, разберитесь в порядке слов и научитесь использовать модальные глаголы"
+        },
+        "zh": {
+          "name": "动词与句子结构",
+          "description": "掌握规则和不规则动词的现在时变位，理解德语语序，学习使用情态动词"
+        },
+        "es": {
+          "name": "Verbos y estructura oracional",
+          "description": "Domine la conjugación en presente de verbos regulares e irregulares, comprenda el orden de palabras en alemán y aprenda a usar los verbos modales"
+        },
+        "de": {
+          "name": "Verben und Satzbau",
+          "description": "Beherrschen Sie die Konjugation regelmäßiger und unregelmäßiger Verben im Präsens, verstehen Sie die deutsche Wortstellung und lernen Sie Modalverben"
+        },
+        "fr": {
+          "name": "Verbes et structure de la phrase",
+          "description": "Maîtrisez la conjugaison des verbes, l'ordre des mots et les verbes modaux en allemand"
+        },
+        "ja": {
+          "name": "格変化と前置詞",
+          "description": "ドイツ語の四つの格、前置詞との組み合わせを学ぶ"
+        },
+        "cs": {
+          "name": "Slovesa a stavba vět",
+          "description": "Osvojte si časování sloves v přítomném čase a pravidla slovosledu"
+        },
+        "hi": {
+          "name": "क्रियाएँ और वर्तमान काल",
+          "description": "जर्मन क्रिया संयुग्मन और वर्तमान काल में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "الأفعال وبنية الجملة",
+          "description": "إتقان تصريف الأفعال المنتظمة وغير المنتظمة في الزمن الحاضر وفهم ترتيب الكلمات وتعلُّم الأفعال الشكلية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "present-tense-regular-verbs",
+          "translations": {
+            "en": {
+              "name": "Present Tense: Regular Verbs",
+              "description": "Learn to conjugate regular German verbs in the present tense by removing the infinitive ending and adding personal endings",
+              "keyConcepts": [
+                "Infinitive stem identification",
+                "Personal endings (-e, -st, -t, -en)",
+                "Common regular verbs (machen, lernen, wohnen)",
+                "Verbs with stems ending in -t or -d"
+              ]
+            },
+            "ru": {
+              "name": "Настоящее время: правильные глаголы",
+              "description": "Научитесь спрягать правильные немецкие глаголы в настоящем времени, отбрасывая окончание инфинитива и добавляя личные окончания",
+              "keyConcepts": [
+                "Определение основы инфинитива",
+                "Личные окончания (-e, -st, -t, -en)",
+                "Распространённые правильные глаголы (machen, lernen, wohnen)",
+                "Глаголы с основой на -t или -d"
+              ]
+            },
+            "zh": {
+              "name": "现在时：规则动词",
+              "description": "学习通过去掉不定式词尾并添加人称词尾来变位德语规则动词的现在时",
+              "keyConcepts": [
+                "不定式词干识别",
+                "人称词尾（-e, -st, -t, -en）",
+                "常见规则动词（machen, lernen, wohnen）",
+                "词干以-t或-d结尾的动词"
+              ]
+            },
+            "es": {
+              "name": "Presente: verbos regulares",
+              "description": "Aprenda a conjugar los verbos regulares alemanes en presente eliminando la terminación del infinitivo y añadiendo las desinencias personales",
+              "keyConcepts": [
+                "Identificación de la raíz del infinitivo",
+                "Terminaciones personales (-e, -st, -t, -en)",
+                "Verbos regulares comunes (machen, lernen, wohnen)",
+                "Verbos con raíz terminada en -t o -d"
+              ]
+            },
+            "de": {
+              "name": "Präsens: regelmäßige Verben",
+              "description": "Lernen Sie die Konjugation regelmäßiger deutscher Verben im Präsens, indem Sie die Infinitivendung durch Personalendungen ersetzen",
+              "keyConcepts": [
+                "Infinitivstamm-Erkennung",
+                "Personalendungen (-e, -st, -t, -en)",
+                "Häufige regelmäßige Verben (machen, lernen, wohnen)",
+                "Verben mit Stamm auf -t oder -d"
+              ]
+            },
+            "fr": {
+              "name": "Verbes réguliers au présent",
+              "description": "Apprenez la conjugaison des verbes réguliers et la règle du verbe en deuxième position",
+              "keyConcepts": [
+                "Identification du radical de l'infinitif",
+                "Terminaisons personnelles (-e, -st, -t, -en)",
+                "Verbes réguliers courants (machen, lernen, wohnen)",
+                "Verbes dont le radical se termine par -t ou -d"
+              ]
+            },
+            "ja": {
+              "name": "対格（Akkusativ）",
+              "description": "対格の冠詞変化、対格を取る動詞と前置詞を学ぶ",
+              "keyConcepts": [
+                "不定詞の語幹を見分ける",
+                "人称語尾（-e, -st, -t, -en）",
+                "よく使う規則動詞（machen, lernen, wohnen）",
+                "語幹が-tまたは-dで終わる動詞"
+              ]
+            },
+            "cs": {
+              "name": "Přítomný čas: pravidelná slovesa",
+              "description": "Naučte se časovat pravidelná německá slovesa v přítomném čase odstraněním infinitivní koncovky a přidáním osobních přípon",
+              "keyConcepts": [
+                "Určení kmene infinitivu",
+                "Osobní koncovky (-e, -st, -t, -en)",
+                "Běžná pravidelná slovesa (machen, lernen, wohnen)",
+                "Slovesa s kmenem na -t nebo -d"
+              ]
+            },
+            "hi": {
+              "name": "नियमित क्रियाएँ",
+              "description": "नियमित क्रियाओं का वर्तमान काल संयुग्मन",
+              "keyConcepts": [
+                "कृदंत धातु की पहचान",
+                "व्यक्तिगत अंत (-e, -st, -t, -en)",
+                "सामान्य नियमित क्रियाएँ (machen, lernen, wohnen)",
+                "-t या -d में समाप्त होने वाली धातुएँ"
+              ]
+            },
+            "ar": {
+              "name": "الزمن الحاضر: الأفعال المنتظمة",
+              "description": "تعلُّم تصريف الأفعال المنتظمة في الزمن الحاضر بحذف لاحقة المصدر وإضافة لواحق الشخص",
+              "keyConcepts": [
+                "تحديد جذع المصدر",
+                "نهايات الأشخاص (-e, -st, -t, -en)",
+                "أفعال منتظمة شائعة (machen, lernen, wohnen)",
+                "أفعال بجذع ينتهي بـ -t أو -d"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Infinitive stem identification",
+            "Personal endings (-e, -st, -t, -en)",
+            "Common regular verbs (machen, lernen, wohnen)",
+            "Verbs with stems ending in -t or -d"
+          ]
+        },
+        {
+          "id": "sein-haben-and-irregular-verbs",
+          "translations": {
+            "en": {
+              "name": "Sein, Haben & Irregular Verbs",
+              "description": "Master the two most essential German verbs — sein (to be) and haben (to have) — along with common stem-changing irregular verbs",
+              "keyConcepts": [
+                "Full conjugation of sein",
+                "Full conjugation of haben",
+                "Stem-vowel changes (e→i, e→ie, a→ä)",
+                "Common irregular verbs (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "ru": {
+              "name": "Sein, haben и неправильные глаголы",
+              "description": "Освойте два важнейших немецких глагола — sein (быть) и haben (иметь) — а также распространённые неправильные глаголы с изменением корневой гласной",
+              "keyConcepts": [
+                "Полное спряжение sein",
+                "Полное спряжение haben",
+                "Чередование гласных корня (e→i, e→ie, a→ä)",
+                "Распространённые неправильные глаголы (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "zh": {
+              "name": "Sein、haben与不规则动词",
+              "description": "掌握德语中两个最重要的动词——sein（是）和haben（有）——以及常见的词干变化不规则动词",
+              "keyConcepts": [
+                "sein的完整变位",
+                "haben的完整变位",
+                "词干元音变化（e→i, e→ie, a→ä）",
+                "常见不规则动词（fahren, sprechen, lesen, sehen）"
+              ]
+            },
+            "es": {
+              "name": "Sein, haben y verbos irregulares",
+              "description": "Domine los dos verbos alemanes más esenciales — sein (ser/estar) y haben (tener) — junto con los verbos irregulares comunes con cambio de raíz",
+              "keyConcepts": [
+                "Conjugación completa de sein",
+                "Conjugación completa de haben",
+                "Cambios vocálicos de raíz (e→i, e→ie, a→ä)",
+                "Verbos irregulares comunes (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "de": {
+              "name": "Sein, haben und unregelmäßige Verben",
+              "description": "Beherrschen Sie die beiden wichtigsten deutschen Verben — sein und haben — sowie häufige unregelmäßige Verben mit Stammvokalwechsel",
+              "keyConcepts": [
+                "Vollständige Konjugation von sein",
+                "Vollständige Konjugation von haben",
+                "Stammvokalwechsel (e→i, e→ie, a→ä)",
+                "Häufige unregelmäßige Verben (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "fr": {
+              "name": "Sein, haben et verbes irréguliers",
+              "description": "Maîtrisez les conjugaisons irrégulières de sein, haben et les verbes à changement de voyelle",
+              "keyConcepts": [
+                "Conjugaison complète de sein",
+                "Conjugaison complète de haben",
+                "Changements de voyelle radicale (e→i, e→ie, a→ä)",
+                "Verbes irréguliers courants (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "ja": {
+              "name": "与格（Dativ）",
+              "description": "与格の冠詞変化、与格を取る動詞と前置詞を理解する",
+              "keyConcepts": [
+                "seinの活用全体",
+                "habenの活用全体",
+                "語幹母音変化（e→i, e→ie, a→ä）",
+                "よく使う不規則動詞（fahren, sprechen, lesen, sehen）"
+              ]
+            },
+            "cs": {
+              "name": "Sein, haben a nepravidelná slovesa",
+              "description": "Osvojte si dvě nejdůležitější německá slovesa — sein (být) a haben (mít) — spolu s běžnými nepravidelnými slovesy",
+              "keyConcepts": [
+                "Úplné časování sein",
+                "Úplné časování haben",
+                "Změny kmenové samohlásky (e→i, e→ie, a→ä)",
+                "Běžná nepravidelná slovesa (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "hi": {
+              "name": "sein और haben",
+              "description": "दो सबसे महत्वपूर्ण जर्मन क्रियाओं में महारत",
+              "keyConcepts": [
+                "sein का पूर्ण रूपांतरण",
+                "haben का पूर्ण रूपांतरण",
+                "धातु स्वर परिवर्तन (e→i, e→ie, a→ä)",
+                "सामान्य अनियमित क्रियाएँ (fahren, sprechen, lesen, sehen)"
+              ]
+            },
+            "ar": {
+              "name": "sein وhaben والأفعال غير المنتظمة",
+              "description": "إتقان أهم فعلين في الألمانية — sein (يكون) وhaben (يملك) — والأفعال غير المنتظمة الشائعة",
+              "keyConcepts": [
+                "التصريف الكامل لـ sein",
+                "التصريف الكامل لـ haben",
+                "تغيرات حرف العلة الجذري (e→i, e→ie, a→ä)",
+                "أفعال شاذة شائعة (fahren, sprechen, lesen, sehen)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Full conjugation of sein",
+            "Full conjugation of haben",
+            "Stem-vowel changes (e→i, e→ie, a→ä)",
+            "Common irregular verbs (fahren, sprechen, lesen, sehen)"
+          ]
+        },
+        {
+          "id": "german-word-order",
+          "translations": {
+            "en": {
+              "name": "German Word Order",
+              "description": "Understand the verb-second rule in main clauses, time-manner-place order, and how questions and commands change word order",
+              "keyConcepts": [
+                "Verb-second (V2) rule",
+                "Time-Manner-Place (TeKaMoLo)",
+                "Yes/no question word order",
+                "W-question word order"
+              ]
+            },
+            "ru": {
+              "name": "Порядок слов в немецком языке",
+              "description": "Разберитесь в правиле второй позиции глагола в главном предложении, порядке «время — образ действия — место» и изменении порядка слов в вопросах и командах",
+              "keyConcepts": [
+                "Правило второй позиции глагола (V2)",
+                "Время-Способ-Место (TeKaMoLo)",
+                "Порядок слов в вопросах да/нет",
+                "Порядок слов в W-вопросах"
+              ]
+            },
+            "zh": {
+              "name": "德语语序",
+              "description": "理解主句中动词居第二位的规则、时间-方式-地点语序以及疑问句和命令句中语序的变化",
+              "keyConcepts": [
+                "动词第二位（V2）规则",
+                "时间-方式-地点（TeKaMoLo）",
+                "是/否问句的语序",
+                "W疑问句的语序"
+              ]
+            },
+            "es": {
+              "name": "Orden de palabras en alemán",
+              "description": "Comprenda la regla del verbo en segunda posición en las oraciones principales, el orden tiempo-modo-lugar y cómo las preguntas y los mandatos cambian el orden de palabras",
+              "keyConcepts": [
+                "Regla del verbo en segunda posición (V2)",
+                "Tiempo-Modo-Lugar (TeKaMoLo)",
+                "Orden de palabras en preguntas sí/no",
+                "Orden de palabras en preguntas con W-"
+              ]
+            },
+            "de": {
+              "name": "Deutsche Wortstellung",
+              "description": "Verstehen Sie die Verbzweitstellung im Hauptsatz, die Abfolge temporal-kausal-modal-lokal und die Satzstellung bei Fragen und Aufforderungen",
+              "keyConcepts": [
+                "Verb-Zweit-Regel (V2)",
+                "Temporal-Kausal-Modal-Lokal (TeKaMoLo)",
+                "Wortstellung bei Ja/Nein-Fragen",
+                "Wortstellung bei W-Fragen"
+              ]
+            },
+            "fr": {
+              "name": "L'ordre des mots en allemand",
+              "description": "Comprenez la structure de la phrase allemande, la position du verbe et l'inversion sujet-verbe",
+              "keyConcepts": [
+                "Règle du verbe en deuxième position (V2)",
+                "Temps-Manière-Lieu (TeKaMoLo)",
+                "Ordre des mots dans les questions oui/non",
+                "Ordre des mots dans les questions en W-"
+              ]
+            },
+            "ja": {
+              "name": "二格支配前置詞",
+              "description": "対格または与格を取る二格支配前置詞の使い分けを習得する",
+              "keyConcepts": [
+                "動詞第二位（V2）の規則",
+                "時間-様態-場所（TeKaMoLo）",
+                "はい/いいえ疑問文の語順",
+                "W疑問文の語順"
+              ]
+            },
+            "cs": {
+              "name": "Německý slovosled",
+              "description": "Pochopte pravidlo slovesa na druhém místě, pořadí čas-způsob-místo a změny slovosledu v otázkách a rozkazech",
+              "keyConcepts": [
+                "Pravidlo slovesa na druhém místě (V2)",
+                "Čas-Způsob-Místo (TeKaMoLo)",
+                "Slovosled v otázkách ano/ne",
+                "Slovosled v otázkách s W-"
+              ]
+            },
+            "hi": {
+              "name": "अनियमित क्रियाएँ",
+              "description": "सामान्य अनियमित और स्वर-परिवर्तनी क्रियाएँ",
+              "keyConcepts": [
+                "क्रिया-द्वितीय (V2) नियम",
+                "समय-तरीका-स्थान (TeKaMoLo)",
+                "हाँ/नहीं प्रश्नों में शब्द क्रम",
+                "W-प्रश्नों में शब्द क्रम"
+              ]
+            },
+            "ar": {
+              "name": "ترتيب الكلمات في الألمانية",
+              "description": "فهم قاعدة الفعل في الموضع الثاني وترتيب الزمان والطريقة والمكان وتغيُّر الترتيب في الأسئلة",
+              "keyConcepts": [
+                "قاعدة الفعل في المرتبة الثانية (V2)",
+                "الزمان-الطريقة-المكان (TeKaMoLo)",
+                "ترتيب الكلمات في أسئلة نعم/لا",
+                "ترتيب الكلمات في أسئلة W-"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Verb-second (V2) rule",
+            "Time-Manner-Place (TeKaMoLo)",
+            "Yes/no question word order",
+            "W-question word order"
+          ]
+        },
+        {
+          "id": "modal-verbs",
+          "translations": {
+            "en": {
+              "name": "Modal Verbs",
+              "description": "Learn the six German modal verbs — können, müssen, wollen, sollen, dürfen, and mögen — and how they modify the main verb in a sentence",
+              "keyConcepts": [
+                "Können (can/to be able to)",
+                "Müssen and sollen (must/should)",
+                "Wollen and mögen (want/like)",
+                "Dürfen (may/to be allowed to)",
+                "Modal verb sentence frame (modal + infinitive at end)"
+              ]
+            },
+            "ru": {
+              "name": "Модальные глаголы",
+              "description": "Изучите шесть немецких модальных глаголов — können, müssen, wollen, sollen, dürfen и mögen — и их влияние на основной глагол в предложении",
+              "keyConcepts": [
+                "Können (мочь)",
+                "Müssen и sollen (должен)",
+                "Wollen и mögen (хотеть/нравиться)",
+                "Dürfen (иметь разрешение)",
+                "Рамочная конструкция (модальный глагол + инфинитив в конце)"
+              ]
+            },
+            "zh": {
+              "name": "情态动词",
+              "description": "学习德语的六个情态动词——können、müssen、wollen、sollen、dürfen和mögen——以及它们如何修饰句中的主要动词",
+              "keyConcepts": [
+                "Können（能够）",
+                "Müssen 和 sollen（必须/应该）",
+                "Wollen 和 mögen（想要/喜欢）",
+                "Dürfen（可以/被允许）",
+                "情态动词框架结构（情态动词 + 不定式在末尾）"
+              ]
+            },
+            "es": {
+              "name": "Verbos modales",
+              "description": "Aprenda los seis verbos modales alemanes — können, müssen, wollen, sollen, dürfen y mögen — y cómo modifican al verbo principal en la oración",
+              "keyConcepts": [
+                "Können (poder)",
+                "Müssen y sollen (deber/debería)",
+                "Wollen y mögen (querer/gustar)",
+                "Dürfen (poder/tener permiso)",
+                "Estructura con verbo modal (modal + infinitivo al final)"
+              ]
+            },
+            "de": {
+              "name": "Modalverben",
+              "description": "Lernen Sie die sechs deutschen Modalverben — können, müssen, wollen, sollen, dürfen und mögen — und ihre Funktion im Satz",
+              "keyConcepts": [
+                "Können (können)",
+                "Müssen und sollen",
+                "Wollen und mögen",
+                "Dürfen",
+                "Satzklammer (Modalverb + Infinitiv am Ende)"
+              ]
+            },
+            "fr": {
+              "name": "Verbes modaux",
+              "description": "Apprenez les six verbes modaux (können, müssen, dürfen, sollen, wollen, mögen) et la construction modale",
+              "keyConcepts": [
+                "Können (pouvoir)",
+                "Müssen et sollen (devoir)",
+                "Wollen et mögen (vouloir/aimer)",
+                "Dürfen (avoir le droit)",
+                "Cadre verbal modal (modal + infinitif à la fin)"
+              ]
+            },
+            "ja": {
+              "name": "人称代名詞の格変化",
+              "description": "人称代名詞の主格・対格・与格の形と用法を学ぶ",
+              "keyConcepts": [
+                "Können（できる）",
+                "Müssen と sollen（しなければならない/すべき）",
+                "Wollen と mögen（したい/好む）",
+                "Dürfen（してもよい）",
+                "話法の助動詞の枠構造（助動詞＋不定詞が末尾）"
+              ]
+            },
+            "cs": {
+              "name": "Modální slovesa",
+              "description": "Osvojte si können, müssen, wollen, sollen, dürfen a mögen a jejich použití",
+              "keyConcepts": [
+                "Können (moci)",
+                "Müssen a sollen (muset/mít)",
+                "Wollen a mögen (chtít/mít rád)",
+                "Dürfen (smět)",
+                "Rámcová konstrukce (modální sloveso + infinitiv na konci)"
+              ]
+            },
+            "hi": {
+              "name": "विभाज्य क्रियाएँ",
+              "description": "विभाज्य उपसर्ग वाली क्रियाएँ और वाक्य संरचना",
+              "keyConcepts": [
+                "Können (सकना)",
+                "Müssen और sollen (अवश्य/चाहिए)",
+                "Wollen और mögen (चाहना/पसंद)",
+                "Dürfen (अनुमति होना)",
+                "मोडल क्रिया वाक्य संरचना (मोडल + अंत में कृदंत)"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال الشكلية",
+              "description": "تعلُّم الأفعال الشكلية الستة — können وmüssen وwollen وsollen وdürfen وmögen — وكيف تعدّل الفعل الرئيسي",
+              "keyConcepts": [
+                "Können (يستطيع)",
+                "Müssen و sollen (يجب/ينبغي)",
+                "Wollen و mögen (يريد/يحب)",
+                "Dürfen (يُسمح له)",
+                "إطار جملة الفعل المساعد (فعل مساعد + مصدر في النهاية)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Können (can/to be able to)",
+            "Müssen and sollen (must/should)",
+            "Wollen and mögen (want/like)",
+            "Dürfen (may/to be allowed to)",
+            "Modal verb sentence frame (modal + infinitive at end)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases-and-prepositions",
+      "translations": {
+        "en": {
+          "name": "Cases & Prepositions",
+          "description": "Master the accusative and dative cases, learn prepositions that govern each case, and understand possessive adjectives"
+        },
+        "ru": {
+          "name": "Падежи и предлоги",
+          "description": "Освойте винительный и дательный падежи, изучите предлоги, управляющие каждым падежом, и разберитесь в притяжательных прилагательных"
+        },
+        "zh": {
+          "name": "格与介词",
+          "description": "掌握宾格和与格，学习支配各格的介词，理解物主形容词"
+        },
+        "es": {
+          "name": "Casos y preposiciones",
+          "description": "Domine los casos acusativo y dativo, aprenda las preposiciones que rigen cada caso y comprenda los adjetivos posesivos"
+        },
+        "de": {
+          "name": "Kasus und Präpositionen",
+          "description": "Beherrschen Sie Akkusativ und Dativ, lernen Sie die jeweiligen Präpositionen und verstehen Sie die Possessivartikel"
+        },
+        "fr": {
+          "name": "Cas et prépositions",
+          "description": "Approfondissez les cas accusatif et datif et les prépositions qui les régissent"
+        },
+        "ja": {
+          "name": "日常語彙と表現",
+          "description": "食事、買い物、家庭生活など日常場面のドイツ語語彙を身につける"
+        },
+        "cs": {
+          "name": "Pády a předložky",
+          "description": "Pochopte německý systém čtyř pádů a jejich použití s předložkami"
+        },
+        "hi": {
+          "name": "वाक्य संरचना",
+          "description": "जर्मन वाक्य रचना, शब्द क्रम और विभिन्न वाक्य प्रकार सीखें"
+        },
+        "ar": {
+          "name": "حالات الإعراب وحروف الجر",
+          "description": "إتقان حالتَي النصب والجر وتعلُّم حروف الجر التي تحكم كل حالة وفهم صفات الملكية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "the-accusative-case",
+          "translations": {
+            "en": {
+              "name": "The Accusative Case",
+              "description": "Learn the accusative case for direct objects, including how articles and pronouns change from nominative to accusative",
+              "keyConcepts": [
+                "Accusative article changes (den, die, das, die)",
+                "Masculine article change (der → den, ein → einen)",
+                "Accusative personal pronouns (mich, dich, ihn, sie, es)",
+                "Common accusative verbs (haben, sehen, brauchen)"
+              ]
+            },
+            "ru": {
+              "name": "Винительный падеж",
+              "description": "Изучите винительный падеж для прямых дополнений, включая изменения артиклей и местоимений при переходе из именительного в винительный падеж",
+              "keyConcepts": [
+                "Изменение артиклей в винительном падеже (den, die, das, die)",
+                "Изменение мужского артикля (der → den, ein → einen)",
+                "Личные местоимения в винительном падеже (mich, dich, ihn, sie, es)",
+                "Распространённые глаголы с винительным падежом (haben, sehen, brauchen)"
+              ]
+            },
+            "zh": {
+              "name": "宾格",
+              "description": "学习用于直接宾语的宾格，包括冠词和代词从主格到宾格的变化",
+              "keyConcepts": [
+                "宾格冠词变化（den, die, das, die）",
+                "阳性冠词变化（der → den, ein → einen）",
+                "宾格人称代词（mich, dich, ihn, sie, es）",
+                "常见宾格动词（haben, sehen, brauchen）"
+              ]
+            },
+            "es": {
+              "name": "El caso acusativo",
+              "description": "Aprenda el caso acusativo para los complementos directos, incluyendo cómo cambian los artículos y pronombres del nominativo al acusativo",
+              "keyConcepts": [
+                "Cambios del artículo en acusativo (den, die, das, die)",
+                "Cambio del artículo masculino (der → den, ein → einen)",
+                "Pronombres personales en acusativo (mich, dich, ihn, sie, es)",
+                "Verbos comunes con acusativo (haben, sehen, brauchen)"
+              ]
+            },
+            "de": {
+              "name": "Der Akkusativ",
+              "description": "Lernen Sie den Akkusativ für das direkte Objekt, einschließlich der Veränderungen bei Artikeln und Pronomen vom Nominativ zum Akkusativ",
+              "keyConcepts": [
+                "Akkusativ-Artikeländerungen (den, die, das, die)",
+                "Maskuline Artikeländerung (der → den, ein → einen)",
+                "Akkusativ-Personalpronomen (mich, dich, ihn, sie, es)",
+                "Häufige Akkusativ-Verben (haben, sehen, brauchen)"
+              ]
+            },
+            "fr": {
+              "name": "Le cas accusatif",
+              "description": "Apprenez le cas accusatif, les transformations d'articles et les verbes qui exigent l'accusatif",
+              "keyConcepts": [
+                "Changements d'articles à l'accusatif (den, die, das, die)",
+                "Changement de l'article masculin (der → den, ein → einen)",
+                "Pronoms personnels à l'accusatif (mich, dich, ihn, sie, es)",
+                "Verbes courants à l'accusatif (haben, sehen, brauchen)"
+              ]
+            },
+            "ja": {
+              "name": "食べ物と飲み物",
+              "description": "食品、飲料、レストランでの注文に使うドイツ語語彙を学ぶ",
+              "keyConcepts": [
+                "対格の冠詞変化（den, die, das, die）",
+                "男性冠詞の変化（der → den, ein → einen）",
+                "対格の人称代名詞（mich, dich, ihn, sie, es）",
+                "よく使う対格動詞（haben, sehen, brauchen）"
+              ]
+            },
+            "cs": {
+              "name": "Akuzativ",
+              "description": "Naučte se akuzativ pro přímý předmět včetně změn členů a zájmen z nominativu do akuzativu",
+              "keyConcepts": [
+                "Změny členů ve 4. pádu (den, die, das, die)",
+                "Změna mužského členu (der → den, ein → einen)",
+                "Osobní zájmena ve 4. pádu (mich, dich, ihn, sie, es)",
+                "Běžná slovesa s akuzativem (haben, sehen, brauchen)"
+              ]
+            },
+            "hi": {
+              "name": "मूल शब्द क्रम",
+              "description": "जर्मन में क्रिया-द्वितीय नियम और मूल वाक्य संरचना",
+              "keyConcepts": [
+                "कर्म कारक में आर्टिकल परिवर्तन (den, die, das, die)",
+                "पुल्लिंग आर्टिकल परिवर्तन (der → den, ein → einen)",
+                "कर्म कारक व्यक्तिवाचक सर्वनाम (mich, dich, ihn, sie, es)",
+                "सामान्य कर्म कारक क्रियाएँ (haben, sehen, brauchen)"
+              ]
+            },
+            "ar": {
+              "name": "حالة النصب (Akkusativ)",
+              "description": "تعلُّم حالة النصب للمفعول المباشر بما في ذلك تغيُّر الأدوات والضمائر",
+              "keyConcepts": [
+                "تغيرات أداة التعريف في حالة النصب (den, die, das, die)",
+                "تغير أداة التعريف المذكرة (der → den, ein → einen)",
+                "ضمائر حالة النصب (mich, dich, ihn, sie, es)",
+                "أفعال شائعة مع حالة النصب (haben, sehen, brauchen)"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Accusative article changes (den, die, das, die)",
+            "Masculine article change (der → den, ein → einen)",
+            "Accusative personal pronouns (mich, dich, ihn, sie, es)",
+            "Common accusative verbs (haben, sehen, brauchen)"
+          ]
+        },
+        {
+          "id": "the-dative-case",
+          "translations": {
+            "en": {
+              "name": "The Dative Case",
+              "description": "Understand the dative case for indirect objects and learn how articles, pronouns, and some nouns change in the dative",
+              "keyConcepts": [
+                "Dative article forms (dem, der, dem, den)",
+                "Dative personal pronouns (mir, dir, ihm, ihr)",
+                "Common dative verbs (helfen, geben, gefallen)",
+                "Dative plural noun ending (-n)"
+              ]
+            },
+            "ru": {
+              "name": "Дательный падеж",
+              "description": "Разберитесь в дательном падеже для косвенных дополнений и узнайте, как изменяются артикли, местоимения и некоторые существительные в дательном падеже",
+              "keyConcepts": [
+                "Формы артиклей в дательном падеже (dem, der, dem, den)",
+                "Личные местоимения в дательном падеже (mir, dir, ihm, ihr)",
+                "Распространённые глаголы с дательным падежом (helfen, geben, gefallen)",
+                "Окончание -n у существительных множественного числа в дативе"
+              ]
+            },
+            "zh": {
+              "name": "与格",
+              "description": "理解用于间接宾语的与格，学习冠词、代词和部分名词在与格中的变化",
+              "keyConcepts": [
+                "与格冠词形式（dem, der, dem, den）",
+                "与格人称代词（mir, dir, ihm, ihr）",
+                "常见与格动词（helfen, geben, gefallen）",
+                "与格复数名词词尾（-n）"
+              ]
+            },
+            "es": {
+              "name": "El caso dativo",
+              "description": "Comprenda el caso dativo para los complementos indirectos y aprenda cómo cambian los artículos, pronombres y algunos sustantivos en dativo",
+              "keyConcepts": [
+                "Formas del artículo en dativo (dem, der, dem, den)",
+                "Pronombres personales en dativo (mir, dir, ihm, ihr)",
+                "Verbos comunes con dativo (helfen, geben, gefallen)",
+                "Terminación -n en sustantivos plurales del dativo"
+              ]
+            },
+            "de": {
+              "name": "Der Dativ",
+              "description": "Verstehen Sie den Dativ für das indirekte Objekt und lernen Sie die Veränderungen bei Artikeln, Pronomen und einigen Substantiven im Dativ",
+              "keyConcepts": [
+                "Dativ-Artikelformen (dem, der, dem, den)",
+                "Dativ-Personalpronomen (mir, dir, ihm, ihr)",
+                "Häufige Dativ-Verben (helfen, geben, gefallen)",
+                "Dativ-Plural-Endung (-n)"
+              ]
+            },
+            "fr": {
+              "name": "Le cas datif",
+              "description": "Maîtrisez le cas datif, les articles au datif et les verbes et prépositions qui régissent le datif",
+              "keyConcepts": [
+                "Formes d'articles au datif (dem, der, dem, den)",
+                "Pronoms personnels au datif (mir, dir, ihm, ihr)",
+                "Verbes courants au datif (helfen, geben, gefallen)",
+                "Terminaison -n au pluriel datif"
+              ]
+            },
+            "ja": {
+              "name": "家族と人物描写",
+              "description": "家族関係の語彙と外見・性格の描写表現を覚える",
+              "keyConcepts": [
+                "与格の冠詞形（dem, der, dem, den）",
+                "与格の人称代名詞（mir, dir, ihm, ihr）",
+                "よく使う与格動詞（helfen, geben, gefallen）",
+                "与格複数の名詞語尾（-n）"
+              ]
+            },
+            "cs": {
+              "name": "Dativ",
+              "description": "Pochopte dativ pro nepřímý předmět a naučte se, jak se mění členy, zájmena a některá podstatná jména",
+              "keyConcepts": [
+                "Tvary členů ve 3. pádu (dem, der, dem, den)",
+                "Osobní zájmena ve 3. pádu (mir, dir, ihm, ihr)",
+                "Běžná slovesa s dativem (helfen, geben, gefallen)",
+                "Koncovka -n v dativu množného čísla"
+              ]
+            },
+            "hi": {
+              "name": "प्रश्न बनाना",
+              "description": "हाँ/नहीं प्रश्न और प्रश्नवाचक शब्दों से प्रश्न बनाना",
+              "keyConcepts": [
+                "संप्रदान कारक आर्टिकल रूप (dem, der, dem, den)",
+                "संप्रदान कारक व्यक्तिवाचक सर्वनाम (mir, dir, ihm, ihr)",
+                "सामान्य डेटिव क्रियाएँ (helfen, geben, gefallen)",
+                "डेटिव बहुवचन संज्ञा अंत (-n)"
+              ]
+            },
+            "ar": {
+              "name": "حالة الجر (Dativ)",
+              "description": "فهم حالة الجر للمفعول غير المباشر وتغيُّر الأدوات والضمائر وبعض الأسماء",
+              "keyConcepts": [
+                "أدوات التعريف في حالة الجر (dem, der, dem, den)",
+                "ضمائر حالة الجر (mir, dir, ihm, ihr)",
+                "أفعال شائعة مع حالة الجر (helfen, geben, gefallen)",
+                "نهاية -n في جمع حالة الجر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Dative article forms (dem, der, dem, den)",
+            "Dative personal pronouns (mir, dir, ihm, ihr)",
+            "Common dative verbs (helfen, geben, gefallen)",
+            "Dative plural noun ending (-n)"
+          ]
+        },
+        {
+          "id": "prepositions-and-two-way-prepositions",
+          "translations": {
+            "en": {
+              "name": "Prepositions & Two-Way Prepositions",
+              "description": "Learn accusative prepositions, dative prepositions, and the nine two-way prepositions that take either case depending on meaning",
+              "keyConcepts": [
+                "Accusative prepositions (durch, für, gegen, ohne, um)",
+                "Dative prepositions (aus, bei, mit, nach, seit, von, zu)",
+                "Two-way prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Motion (accusative) vs. location (dative)"
+              ]
+            },
+            "ru": {
+              "name": "Предлоги и предлоги двойного управления",
+              "description": "Изучите предлоги, требующие винительного падежа, предлоги с дательным падежом и девять предлогов двойного управления, выбор падежа которых зависит от значения",
+              "keyConcepts": [
+                "Предлоги с винительным падежом (durch, für, gegen, ohne, um)",
+                "Предлоги с дательным падежом (aus, bei, mit, nach, seit, von, zu)",
+                "Двусторонние предлоги (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Движение (винительный) vs. местонахождение (дательный)"
+              ]
+            },
+            "zh": {
+              "name": "介词与双向介词",
+              "description": "学习支配宾格的介词、支配与格的介词以及九个根据含义决定格的双向介词",
+              "keyConcepts": [
+                "支配宾格的介词（durch, für, gegen, ohne, um）",
+                "支配与格的介词（aus, bei, mit, nach, seit, von, zu）",
+                "双向介词（an, auf, hinter, in, neben, über, unter, vor, zwischen）",
+                "运动（宾格）与位置（与格）"
+              ]
+            },
+            "es": {
+              "name": "Preposiciones y preposiciones de doble régimen",
+              "description": "Aprenda las preposiciones de acusativo, de dativo y las nueve preposiciones de doble régimen que pueden llevar cualquiera de los dos casos según el significado",
+              "keyConcepts": [
+                "Preposiciones de acusativo (durch, für, gegen, ohne, um)",
+                "Preposiciones de dativo (aus, bei, mit, nach, seit, von, zu)",
+                "Preposiciones de doble régimen (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Movimiento (acusativo) vs. ubicación (dativo)"
+              ]
+            },
+            "de": {
+              "name": "Präpositionen und Wechselpräpositionen",
+              "description": "Lernen Sie Akkusativ- und Dativpräpositionen sowie die neun Wechselpräpositionen, die je nach Bedeutung den Akkusativ oder Dativ verlangen",
+              "keyConcepts": [
+                "Akkusativpräpositionen (durch, für, gegen, ohne, um)",
+                "Dativpräpositionen (aus, bei, mit, nach, seit, von, zu)",
+                "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Bewegung (Akkusativ) vs. Ort (Dativ)"
+              ]
+            },
+            "fr": {
+              "name": "Prépositions et prépositions mixtes",
+              "description": "Comprenez les prépositions à régime fixe et les prépositions à double régime (accusatif ou datif selon le contexte)",
+              "keyConcepts": [
+                "Prépositions à l'accusatif (durch, für, gegen, ohne, um)",
+                "Prépositions au datif (aus, bei, mit, nach, seit, von, zu)",
+                "Prépositions mixtes (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Mouvement (accusatif) vs. emplacement (datif)"
+              ]
+            },
+            "ja": {
+              "name": "住まいと家具",
+              "description": "住居の種類、部屋、家具に関するドイツ語語彙を習得する",
+              "keyConcepts": [
+                "対格の前置詞（durch, für, gegen, ohne, um）",
+                "与格の前置詞（aus, bei, mit, nach, seit, von, zu）",
+                "格変化前置詞（an, auf, hinter, in, neben, über, unter, vor, zwischen）",
+                "移動（対格）vs. 場所（与格）"
+              ]
+            },
+            "cs": {
+              "name": "Předložky a dvojvazebné předložky",
+              "description": "Naučte se předložky s akuzativem, s dativem a devět dvojvazebných předložek s proměnlivou vazbou podle významu",
+              "keyConcepts": [
+                "Předložky s akuzativem (durch, für, gegen, ohne, um)",
+                "Předložky s dativem (aus, bei, mit, nach, seit, von, zu)",
+                "Obousměrné předložky (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "Pohyb (akuzativ) vs. místo (dativ)"
+              ]
+            },
+            "hi": {
+              "name": "नकारात्मक वाक्य",
+              "description": "nicht और kein का प्रयोग और नकारात्मक वाक्य बनाना",
+              "keyConcepts": [
+                "कर्म कारक पूर्वसर्ग (durch, für, gegen, ohne, um)",
+                "संप्रदान कारक पूर्वसर्ग (aus, bei, mit, nach, seit, von, zu)",
+                "दोतरफा पूर्वसर्ग (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "गति (कर्म कारक) बनाम स्थान (संप्रदान कारक)"
+              ]
+            },
+            "ar": {
+              "name": "حروف الجر وحروف الجر ثنائية الحالة",
+              "description": "تعلُّم حروف جر النصب وحروف جر الجر وحروف الجر التسعة ثنائية الحالة",
+              "keyConcepts": [
+                "حروف جر حالة النصب (durch, für, gegen, ohne, um)",
+                "حروف جر حالة الجر (aus, bei, mit, nach, seit, von, zu)",
+                "حروف الجر المزدوجة (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+                "الحركة (نصب) مقابل الموقع (جر)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Accusative prepositions (durch, für, gegen, ohne, um)",
+            "Dative prepositions (aus, bei, mit, nach, seit, von, zu)",
+            "Two-way prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+            "Motion (accusative) vs. location (dative)"
+          ]
+        },
+        {
+          "id": "possessive-adjectives",
+          "translations": {
+            "en": {
+              "name": "Possessive Adjectives",
+              "description": "Learn all German possessive adjectives (mein, dein, sein, ihr, unser, euer, Ihr) and how they decline across the nominative, accusative, and dative cases",
+              "keyConcepts": [
+                "Possessive adjectives (mein, dein, sein, ihr)",
+                "Plural possessives (unser, euer, ihr, Ihr)",
+                "Declension following ein-word pattern",
+                "Agreement with noun gender and case"
+              ]
+            },
+            "ru": {
+              "name": "Притяжательные прилагательные",
+              "description": "Изучите все немецкие притяжательные прилагательные (mein, dein, sein, ihr, unser, euer, Ihr) и их склонение в именительном, винительном и дательном падежах",
+              "keyConcepts": [
+                "Притяжательные прилагательные (mein, dein, sein, ihr)",
+                "Притяжательные множественного числа (unser, euer, ihr, Ihr)",
+                "Склонение по образцу ein-слов",
+                "Согласование с родом и падежом существительного"
+              ]
+            },
+            "zh": {
+              "name": "物主形容词",
+              "description": "学习所有德语物主形容词（mein、dein、sein、ihr、unser、euer、Ihr）及其在主格、宾格和与格中的变化",
+              "keyConcepts": [
+                "物主代词（mein, dein, sein, ihr）",
+                "复数物主代词（unser, euer, ihr, Ihr）",
+                "按ein词类变格",
+                "与名词性和格的一致"
+              ]
+            },
+            "es": {
+              "name": "Adjetivos posesivos",
+              "description": "Aprenda todos los adjetivos posesivos alemanes (mein, dein, sein, ihr, unser, euer, Ihr) y cómo se declinan en los casos nominativo, acusativo y dativo",
+              "keyConcepts": [
+                "Adjetivos posesivos (mein, dein, sein, ihr)",
+                "Posesivos plurales (unser, euer, ihr, Ihr)",
+                "Declinación según patrón ein",
+                "Concordancia con género y caso del sustantivo"
+              ]
+            },
+            "de": {
+              "name": "Possessivartikel",
+              "description": "Lernen Sie alle deutschen Possessivartikel (mein, dein, sein, ihr, unser, euer, Ihr) und ihre Deklination in Nominativ, Akkusativ und Dativ",
+              "keyConcepts": [
+                "Possessivartikel (mein, dein, sein, ihr)",
+                "Pluralpossessive (unser, euer, ihr, Ihr)",
+                "Deklination nach ein-Wort-Muster",
+                "Übereinstimmung mit Genus und Kasus"
+              ]
+            },
+            "fr": {
+              "name": "Adjectifs possessifs",
+              "description": "Apprenez les adjectifs possessifs (mein, dein, sein) et leurs déclinaisons dans les différents cas",
+              "keyConcepts": [
+                "Adjectifs possessifs (mein, dein, sein, ihr)",
+                "Possessifs pluriels (unser, euer, ihr, Ihr)",
+                "Déclinaison selon le modèle ein",
+                "Accord avec le genre et le cas du nom"
+              ]
+            },
+            "ja": {
+              "name": "買い物と衣服",
+              "description": "店での買い物、衣服、色に関する語彙と会話表現を学ぶ",
+              "keyConcepts": [
+                "所有冠詞（mein, dein, sein, ihr）",
+                "複数所有冠詞（unser, euer, ihr, Ihr）",
+                "ein語の格変化に従う",
+                "名詞の性と格への一致"
+              ]
+            },
+            "cs": {
+              "name": "Přivlastňovací přídavná jména",
+              "description": "Naučte se německá přivlastňovací přídavná jména (mein, dein, sein, ihr, unser, euer, Ihr) a jejich skloňování",
+              "keyConcepts": [
+                "Přivlastňovací zájmena (mein, dein, sein, ihr)",
+                "Množná přivlastňovací (unser, euer, ihr, Ihr)",
+                "Skloňování podle vzoru ein",
+                "Shoda s rodem a pádem podstatného jména"
+              ]
+            },
+            "hi": {
+              "name": "संयुक्त वाक्य",
+              "description": "संयोजक और उपवाक्य संरचना",
+              "keyConcepts": [
+                "संबंधवाचक विशेषण (mein, dein, sein, ihr)",
+                "बहुवचन संबंधवाचक (unser, euer, ihr, Ihr)",
+                "ein-शब्द पैटर्न के अनुसार रूपांतरण",
+                "संज्ञा के लिंग और कारक से मेल"
+              ]
+            },
+            "ar": {
+              "name": "صفات الملكية",
+              "description": "تعلُّم صفات الملكية الألمانية (mein وdein وsein وihr وunser وeuer وIhr) وتصريفها في الحالات المختلفة",
+              "keyConcepts": [
+                "صفات الملكية (mein, dein, sein, ihr)",
+                "صفات الملكية الجمعية (unser, euer, ihr, Ihr)",
+                "التصريف على نمط ein",
+                "المطابقة مع جنس الاسم وحالته"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Possessive adjectives (mein, dein, sein, ihr)",
+            "Plural possessives (unser, euer, ihr, Ihr)",
+            "Declension following ein-word pattern",
+            "Agreement with noun gender and case"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-communication",
+      "translations": {
+        "en": {
+          "name": "Everyday Communication",
+          "description": "Build practical vocabulary and conversational skills for telling time, describing people, ordering food, asking for directions, and shopping"
+        },
+        "ru": {
+          "name": "Повседневное общение",
+          "description": "Пополните практический словарный запас и разговорные навыки для определения времени, описания людей, заказа еды, ориентирования и покупок"
+        },
+        "zh": {
+          "name": "日常交际",
+          "description": "积累实用词汇和会话技能，用于表达时间、描述人物、点餐、问路和购物"
+        },
+        "es": {
+          "name": "Comunicación cotidiana",
+          "description": "Amplíe su vocabulario práctico y habilidades conversacionales para dar la hora, describir personas, pedir comida, pedir indicaciones y hacer compras"
+        },
+        "de": {
+          "name": "Alltagskommunikation",
+          "description": "Erwerben Sie praktischen Wortschatz und Gesprächskompetenz für Uhrzeiten, Personenbeschreibungen, Restaurantbesuche, Wegbeschreibungen und Einkaufen"
+        },
+        "fr": {
+          "name": "Communication quotidienne",
+          "description": "Développez le vocabulaire et les compétences pour communiquer dans les situations de la vie courante en allemand"
+        },
+        "ja": {
+          "name": "不規則動詞と話法の助動詞",
+          "description": "幹母音変化動詞と話法の助動詞を学び、表現の幅を広げる"
+        },
+        "cs": {
+          "name": "Každodenní komunikace",
+          "description": "Rozšiřte si slovní zásobu a fráze pro běžné životní situace"
+        },
+        "hi": {
+          "name": "दैनिक जीवन की शब्दावली",
+          "description": "परिवार, भोजन, खरीदारी और दैनिक गतिविधियों से संबंधित शब्दावली"
+        },
+        "ar": {
+          "name": "التواصل اليومي",
+          "description": "بناء مفردات عملية ومهارات محادثة لإخبار الوقت ووصف الأشخاص وطلب الطعام والتسوق"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "telling-time-and-daily-routines",
+          "translations": {
+            "en": {
+              "name": "Telling Time & Daily Routines",
+              "description": "Learn to tell time in German using both the formal 24-hour clock and informal expressions, and describe daily routine activities",
+              "keyConcepts": [
+                "Official time (24-hour clock)",
+                "Informal time (Viertel, halb, vor, nach)",
+                "Daily routine vocabulary (aufstehen, frühstücken)",
+                "Time expressions (morgens, abends, um)"
+              ]
+            },
+            "ru": {
+              "name": "Время и распорядок дня",
+              "description": "Научитесь определять время по-немецки с использованием 24-часового и разговорного формата и описывать повседневные занятия",
+              "keyConcepts": [
+                "Официальное время (24-часовой формат)",
+                "Неформальное время (Viertel, halb, vor, nach)",
+                "Лексика повседневного распорядка (aufstehen, frühstücken)",
+                "Временные выражения (morgens, abends, um)"
+              ]
+            },
+            "zh": {
+              "name": "报时与日常作息",
+              "description": "学习使用正式的24小时制和非正式表达方式用德语表达时间，并描述日常活动",
+              "keyConcepts": [
+                "正式时间（24小时制）",
+                "非正式时间（Viertel, halb, vor, nach）",
+                "日常作息词汇（aufstehen, frühstücken）",
+                "时间表达（morgens, abends, um）"
+              ]
+            },
+            "es": {
+              "name": "Dar la hora y rutinas diarias",
+              "description": "Aprenda a decir la hora en alemán usando el reloj de 24 horas y expresiones informales, y describa actividades de la rutina diaria",
+              "keyConcepts": [
+                "Hora oficial (reloj de 24 horas)",
+                "Hora informal (Viertel, halb, vor, nach)",
+                "Vocabulario de rutina diaria (aufstehen, frühstücken)",
+                "Expresiones de tiempo (morgens, abends, um)"
+              ]
+            },
+            "de": {
+              "name": "Uhrzeit und Tagesablauf",
+              "description": "Lernen Sie die Uhrzeit auf Deutsch mit der 24-Stunden-Uhr und umgangssprachlichen Ausdrücken und beschreiben Sie Ihren Tagesablauf",
+              "keyConcepts": [
+                "Offizielle Uhrzeit (24-Stunden-Format)",
+                "Informelle Uhrzeit (Viertel, halb, vor, nach)",
+                "Tagesroutine-Vokabular (aufstehen, frühstücken)",
+                "Zeitausdrücke (morgens, abends, um)"
+              ]
+            },
+            "fr": {
+              "name": "L'heure et les routines quotidiennes",
+              "description": "Maîtrisez l'expression de l'heure, les jours de la semaine et la description des activités quotidiennes",
+              "keyConcepts": [
+                "Heure officielle (horloge 24h)",
+                "Heure informelle (Viertel, halb, vor, nach)",
+                "Vocabulaire de la routine quotidienne (aufstehen, frühstücken)",
+                "Expressions temporelles (morgens, abends, um)"
+              ]
+            },
+            "ja": {
+              "name": "幹母音変化動詞",
+              "description": "sprechen、fahren、lesenなど幹母音が変化する動詞の活用を学ぶ",
+              "keyConcepts": [
+                "公式時間（24時間表記）",
+                "口語的な時間表現（Viertel, halb, vor, nach）",
+                "日課の語彙（aufstehen, frühstücken）",
+                "時間表現（morgens, abends, um）"
+              ]
+            },
+            "cs": {
+              "name": "Určování času a denní rutina",
+              "description": "Naučte se určovat čas v němčině ve formálním i neformálním tvaru a popisovat každodenní činnosti",
+              "keyConcepts": [
+                "Oficiální čas (24hodinový formát)",
+                "Neformální čas (Viertel, halb, vor, nach)",
+                "Slovní zásoba denní rutiny (aufstehen, frühstücken)",
+                "Časové výrazy (morgens, abends, um)"
+              ]
+            },
+            "hi": {
+              "name": "परिवार और रिश्ते",
+              "description": "परिवार के सदस्यों और रिश्तों के लिए जर्मन शब्दावली",
+              "keyConcepts": [
+                "आधिकारिक समय (24 घंटे की घड़ी)",
+                "अनौपचारिक समय (Viertel, halb, vor, nach)",
+                "दैनिक दिनचर्या शब्दावली (aufstehen, frühstücken)",
+                "समय अभिव्यक्तियाँ (morgens, abends, um)"
+              ]
+            },
+            "ar": {
+              "name": "إخبار الوقت والروتين اليومي",
+              "description": "تعلُّم التعبير عن الوقت بنظام الـ24 ساعة والتعبيرات العامية ووصف الأنشطة اليومية",
+              "keyConcepts": [
+                "الوقت الرسمي (نظام 24 ساعة)",
+                "الوقت غير الرسمي (Viertel, halb, vor, nach)",
+                "مفردات الروتين اليومي (aufstehen, frühstücken)",
+                "تعبيرات الوقت (morgens, abends, um)"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Official time (24-hour clock)",
+            "Informal time (Viertel, halb, vor, nach)",
+            "Daily routine vocabulary (aufstehen, frühstücken)",
+            "Time expressions (morgens, abends, um)"
+          ]
+        },
+        {
+          "id": "describing-people-and-appearance",
+          "translations": {
+            "en": {
+              "name": "Describing People & Appearance",
+              "description": "Build vocabulary for physical descriptions, personality traits, and clothing to describe yourself and others in German",
+              "keyConcepts": [
+                "Physical appearance adjectives (groß, klein, schlank)",
+                "Hair and eye color vocabulary",
+                "Personality adjectives (freundlich, lustig, ruhig)",
+                "Clothing vocabulary (Hemd, Hose, Kleid)"
+              ]
+            },
+            "ru": {
+              "name": "Описание людей и внешности",
+              "description": "Пополните словарный запас для описания внешности, черт характера и одежды, чтобы описывать себя и других на немецком языке",
+              "keyConcepts": [
+                "Прилагательные внешности (groß, klein, schlank)",
+                "Лексика цвета волос и глаз",
+                "Прилагательные характера (freundlich, lustig, ruhig)",
+                "Лексика одежды (Hemd, Hose, Kleid)"
+              ]
+            },
+            "zh": {
+              "name": "描述人物与外貌",
+              "description": "积累用于描述外貌、性格特征和穿着的词汇，以便用德语描述自己和他人",
+              "keyConcepts": [
+                "外貌形容词（groß, klein, schlank）",
+                "发色和眼色词汇",
+                "性格形容词（freundlich, lustig, ruhig）",
+                "服装词汇（Hemd, Hose, Kleid）"
+              ]
+            },
+            "es": {
+              "name": "Descripción de personas y apariencia",
+              "description": "Amplíe su vocabulario para descripciones físicas, rasgos de personalidad y vestimenta, para describir a usted mismo y a otros en alemán",
+              "keyConcepts": [
+                "Adjetivos de apariencia física (groß, klein, schlank)",
+                "Vocabulario de color de pelo y ojos",
+                "Adjetivos de personalidad (freundlich, lustig, ruhig)",
+                "Vocabulario de ropa (Hemd, Hose, Kleid)"
+              ]
+            },
+            "de": {
+              "name": "Personen und Aussehen beschreiben",
+              "description": "Erwerben Sie Wortschatz für äußere Beschreibungen, Charaktereigenschaften und Kleidung, um sich selbst und andere auf Deutsch zu beschreiben",
+              "keyConcepts": [
+                "Adjektive zum Aussehen (groß, klein, schlank)",
+                "Haar- und Augenfarben-Vokabular",
+                "Persönlichkeitsadjektive (freundlich, lustig, ruhig)",
+                "Kleidungsvokabular (Hemd, Hose, Kleid)"
+              ]
+            },
+            "fr": {
+              "name": "Décrire des personnes et l'apparence",
+              "description": "Apprenez à décrire l'apparence physique, les traits de caractère et les vêtements en allemand",
+              "keyConcepts": [
+                "Adjectifs d'apparence physique (groß, klein, schlank)",
+                "Vocabulaire des couleurs de cheveux et d'yeux",
+                "Adjectifs de personnalité (freundlich, lustig, ruhig)",
+                "Vocabulaire vestimentaire (Hemd, Hose, Kleid)"
+              ]
+            },
+            "ja": {
+              "name": "話法の助動詞",
+              "description": "können、müssen、wollen、dürfen、sollenの活用と用法を習得する",
+              "keyConcepts": [
+                "外見の形容詞（groß, klein, schlank）",
+                "髪色と目の色の語彙",
+                "性格の形容詞（freundlich, lustig, ruhig）",
+                "衣服の語彙（Hemd, Hose, Kleid）"
+              ]
+            },
+            "cs": {
+              "name": "Popis osob a vzhledu",
+              "description": "Rozšiřte si slovní zásobu pro fyzický popis, povahové rysy a oblečení pro popis sebe i ostatních",
+              "keyConcepts": [
+                "Přídavná jména vzhledu (groß, klein, schlank)",
+                "Slovní zásoba barvy vlasů a očí",
+                "Přídavná jména osobnosti (freundlich, lustig, ruhig)",
+                "Slovní zásoba oblečení (Hemd, Hose, Kleid)"
+              ]
+            },
+            "hi": {
+              "name": "भोजन और पेय",
+              "description": "खाद्य पदार्थ, पेय और रेस्तरां में ऑर्डर करना",
+              "keyConcepts": [
+                "शारीरिक दिखावट विशेषण (groß, klein, schlank)",
+                "बालों और आँखों के रंग की शब्दावली",
+                "व्यक्तित्व विशेषण (freundlich, lustig, ruhig)",
+                "वस्त्र शब्दावली (Hemd, Hose, Kleid)"
+              ]
+            },
+            "ar": {
+              "name": "وصف الأشخاص والمظهر",
+              "description": "بناء مفردات الوصف الجسدي وسمات الشخصية والملابس",
+              "keyConcepts": [
+                "صفات المظهر الجسدي (groß, klein, schlank)",
+                "مفردات لون الشعر والعيون",
+                "صفات الشخصية (freundlich, lustig, ruhig)",
+                "مفردات الملابس (Hemd, Hose, Kleid)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Physical appearance adjectives (groß, klein, schlank)",
+            "Hair and eye color vocabulary",
+            "Personality adjectives (freundlich, lustig, ruhig)",
+            "Clothing vocabulary (Hemd, Hose, Kleid)"
+          ]
+        },
+        {
+          "id": "food-restaurants-and-shopping",
+          "translations": {
+            "en": {
+              "name": "Food, Restaurants & Shopping",
+              "description": "Learn vocabulary for German meals, common foods, how to order at a restaurant, and essential phrases for shopping and paying",
+              "keyConcepts": [
+                "Meals vocabulary (Frühstück, Mittagessen, Abendessen)",
+                "Common foods and drinks",
+                "Restaurant phrases (Ich hätte gerne..., Die Rechnung bitte)",
+                "Shopping phrases (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "ru": {
+              "name": "Еда, рестораны и покупки",
+              "description": "Изучите лексику немецких блюд, распространённых продуктов, правила заказа в ресторане и основные фразы для покупок и оплаты",
+              "keyConcepts": [
+                "Лексика приёмов пищи (Frühstück, Mittagessen, Abendessen)",
+                "Распространённые блюда и напитки",
+                "Ресторанные фразы (Ich hätte gerne..., Die Rechnung bitte)",
+                "Фразы для покупок (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "zh": {
+              "name": "饮食、餐厅与购物",
+              "description": "学习德国餐食、常见食物的词汇，如何在餐厅点餐，以及购物和付款的基本短语",
+              "keyConcepts": [
+                "餐饮词汇（Frühstück, Mittagessen, Abendessen）",
+                "常见食物和饮品",
+                "餐厅用语（Ich hätte gerne..., Die Rechnung bitte）",
+                "购物用语（Was kostet das?, Ich möchte...）"
+              ]
+            },
+            "es": {
+              "name": "Comida, restaurantes y compras",
+              "description": "Aprenda vocabulario de las comidas alemanas, alimentos comunes, cómo pedir en un restaurante y frases esenciales para compras y pagos",
+              "keyConcepts": [
+                "Vocabulario de comidas (Frühstück, Mittagessen, Abendessen)",
+                "Alimentos y bebidas comunes",
+                "Frases de restaurante (Ich hätte gerne..., Die Rechnung bitte)",
+                "Frases de compras (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "de": {
+              "name": "Essen, Restaurants und Einkaufen",
+              "description": "Lernen Sie Wortschatz für deutsche Mahlzeiten, gängige Lebensmittel, Bestellungen im Restaurant und grundlegende Einkaufsphrasen",
+              "keyConcepts": [
+                "Mahlzeiten-Vokabular (Frühstück, Mittagessen, Abendessen)",
+                "Häufige Speisen und Getränke",
+                "Restaurantsätze (Ich hätte gerne..., Die Rechnung bitte)",
+                "Einkaufssätze (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "fr": {
+              "name": "Alimentation, restaurant et achats",
+              "description": "Maîtrisez le vocabulaire de la nourriture, des commandes au restaurant et des achats en allemand",
+              "keyConcepts": [
+                "Vocabulaire des repas (Frühstück, Mittagessen, Abendessen)",
+                "Aliments et boissons courants",
+                "Phrases de restaurant (Ich hätte gerne..., Die Rechnung bitte)",
+                "Phrases pour faire des achats (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "ja": {
+              "name": "分離動詞と非分離動詞",
+              "description": "分離動詞の仕組みと文中での語順を理解する",
+              "keyConcepts": [
+                "食事の語彙（Frühstück, Mittagessen, Abendessen）",
+                "よくある食べ物と飲み物",
+                "レストランのフレーズ（Ich hätte gerne..., Die Rechnung bitte）",
+                "買い物のフレーズ（Was kostet das?, Ich möchte...）"
+              ]
+            },
+            "cs": {
+              "name": "Jídlo, restaurace a nakupování",
+              "description": "Naučte se slovní zásobu pro německá jídla, objednávání v restauraci a základní fráze pro nakupování",
+              "keyConcepts": [
+                "Slovní zásoba jídel (Frühstück, Mittagessen, Abendessen)",
+                "Běžné potraviny a nápoje",
+                "Restaurační fráze (Ich hätte gerne..., Die Rechnung bitte)",
+                "Nákupní fráze (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "hi": {
+              "name": "खरीदारी और रोज़मर्रा",
+              "description": "खरीदारी, कपड़े और दैनिक आवश्यकताएँ",
+              "keyConcepts": [
+                "भोजन शब्दावली (Frühstück, Mittagessen, Abendessen)",
+                "सामान्य भोजन और पेय",
+                "रेस्तरां वाक्यांश (Ich hätte gerne..., Die Rechnung bitte)",
+                "खरीदारी वाक्यांश (Was kostet das?, Ich möchte...)"
+              ]
+            },
+            "ar": {
+              "name": "الطعام والمطاعم والتسوق",
+              "description": "تعلُّم مفردات الوجبات والأطعمة الشائعة وعبارات الطلب في المطعم والتسوق",
+              "keyConcepts": [
+                "مفردات الوجبات (Frühstück, Mittagessen, Abendessen)",
+                "الأطعمة والمشروبات الشائعة",
+                "عبارات المطعم (Ich hätte gerne..., Die Rechnung bitte)",
+                "عبارات التسوق (Was kostet das?, Ich möchte...)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Meals vocabulary (Frühstück, Mittagessen, Abendessen)",
+            "Common foods and drinks",
+            "Restaurant phrases (Ich hätte gerne..., Die Rechnung bitte)",
+            "Shopping phrases (Was kostet das?, Ich möchte...)"
+          ]
+        },
+        {
+          "id": "directions-and-getting-around",
+          "translations": {
+            "en": {
+              "name": "Directions & Getting Around",
+              "description": "Learn essential vocabulary for asking and giving directions, using public transport, and navigating a German-speaking city",
+              "keyConcepts": [
+                "Direction vocabulary (links, rechts, geradeaus)",
+                "Transportation vocabulary (U-Bahn, Bus, Straßenbahn)",
+                "Asking for directions (Wo ist...?, Wie komme ich zu...?)",
+                "Buying tickets (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "ru": {
+              "name": "Ориентирование и передвижение",
+              "description": "Изучите необходимую лексику для того, чтобы спрашивать и объяснять дорогу, пользоваться общественным транспортом и ориентироваться в немецкоязычном городе",
+              "keyConcepts": [
+                "Лексика направлений (links, rechts, geradeaus)",
+                "Транспортная лексика (U-Bahn, Bus, Straßenbahn)",
+                "Спросить дорогу (Wo ist...?, Wie komme ich zu...?)",
+                "Покупка билетов (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "zh": {
+              "name": "问路与出行",
+              "description": "学习问路和指路、使用公共交通以及在德语城市中出行的基本词汇",
+              "keyConcepts": [
+                "方向词汇（links, rechts, geradeaus）",
+                "交通工具词汇（U-Bahn, Bus, Straßenbahn）",
+                "问路（Wo ist...?, Wie komme ich zu...?）",
+                "买票（Fahrkarte, Einzelfahrt, Tageskarte）"
+              ]
+            },
+            "es": {
+              "name": "Indicaciones y desplazamientos",
+              "description": "Aprenda vocabulario esencial para pedir y dar indicaciones, usar el transporte público y moverse por una ciudad germanoparlante",
+              "keyConcepts": [
+                "Vocabulario de direcciones (links, rechts, geradeaus)",
+                "Vocabulario de transporte (U-Bahn, Bus, Straßenbahn)",
+                "Preguntar direcciones (Wo ist...?, Wie komme ich zu...?)",
+                "Comprar billetes (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "de": {
+              "name": "Wegbeschreibung und Fortbewegung",
+              "description": "Lernen Sie grundlegenden Wortschatz zum Erfragen und Beschreiben von Wegen, zur Nutzung öffentlicher Verkehrsmittel und zur Orientierung in einer deutschsprachigen Stadt",
+              "keyConcepts": [
+                "Richtungsvokabular (links, rechts, geradeaus)",
+                "Verkehrsmittelvokabular (U-Bahn, Bus, Straßenbahn)",
+                "Nach dem Weg fragen (Wo ist...?, Wie komme ich zu...?)",
+                "Fahrkarten kaufen (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "fr": {
+              "name": "Directions et déplacements",
+              "description": "Apprenez les indications de direction, les prépositions de lieu et le vocabulaire des transports en allemand",
+              "keyConcepts": [
+                "Vocabulaire des directions (links, rechts, geradeaus)",
+                "Vocabulaire des transports (U-Bahn, Bus, Straßenbahn)",
+                "Demander son chemin (Wo ist...?, Wie komme ich zu...?)",
+                "Acheter des billets (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "ja": {
+              "name": "命令形",
+              "description": "du、ihr、Sieに対する命令形の作り方を学ぶ",
+              "keyConcepts": [
+                "方向の語彙（links, rechts, geradeaus）",
+                "交通手段の語彙（U-Bahn, Bus, Straßenbahn）",
+                "道の尋ね方（Wo ist...?, Wie komme ich zu...?）",
+                "チケットの購入（Fahrkarte, Einzelfahrt, Tageskarte）"
+              ]
+            },
+            "cs": {
+              "name": "Orientace a pohyb po městě",
+              "description": "Naučte se ptát na cestu, popisovat směr, používat veřejnou dopravu a orientovat se v německy mluvícím městě",
+              "keyConcepts": [
+                "Slovní zásoba směrů (links, rechts, geradeaus)",
+                "Dopravní slovní zásoba (U-Bahn, Bus, Straßenbahn)",
+                "Ptát se na cestu (Wo ist...?, Wie komme ich zu...?)",
+                "Nákup jízdenek (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "hi": {
+              "name": "यात्रा और परिवहन",
+              "description": "यात्रा, दिशा-निर्देश और सार्वजनिक परिवहन",
+              "keyConcepts": [
+                "दिशा शब्दावली (links, rechts, geradeaus)",
+                "परिवहन शब्दावली (U-Bahn, Bus, Straßenbahn)",
+                "रास्ता पूछना (Wo ist...?, Wie komme ich zu...?)",
+                "टिकट खरीदना (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            },
+            "ar": {
+              "name": "الاتجاهات والتنقل",
+              "description": "تعلُّم مفردات السؤال عن الطريق واستخدام وسائل النقل العام والتنقل في مدينة ألمانية",
+              "keyConcepts": [
+                "مفردات الاتجاهات (links, rechts, geradeaus)",
+                "مفردات النقل (U-Bahn, Bus, Straßenbahn)",
+                "السؤال عن الطريق (Wo ist...?, Wie komme ich zu...?)",
+                "شراء التذاكر (Fahrkarte, Einzelfahrt, Tageskarte)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Direction vocabulary (links, rechts, geradeaus)",
+            "Transportation vocabulary (U-Bahn, Bus, Straßenbahn)",
+            "Asking for directions (Wo ist...?, Wie komme ich zu...?)",
+            "Buying tickets (Fahrkarte, Einzelfahrt, Tageskarte)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-tense-and-complex-structures",
+      "translations": {
+        "en": {
+          "name": "Past Tense & Complex Structures",
+          "description": "Learn the conversational past tense (Perfekt), master separable verbs, understand subordinate clauses, and form comparisons in German"
+        },
+        "ru": {
+          "name": "Прошедшее время и сложные конструкции",
+          "description": "Изучите разговорное прошедшее время (Perfekt), освойте отделяемые глаголы, разберитесь в придаточных предложениях и образовании сравнений в немецком языке"
+        },
+        "zh": {
+          "name": "过去时与复杂结构",
+          "description": "学习日常会话中的过去时（现在完成时），掌握可分动词，理解从句结构，学会用德语进行比较"
+        },
+        "es": {
+          "name": "Pasado y estructuras complejas",
+          "description": "Aprenda el pasado conversacional (Perfekt), domine los verbos separables, comprenda las oraciones subordinadas y forme comparaciones en alemán"
+        },
+        "de": {
+          "name": "Vergangenheit und komplexe Strukturen",
+          "description": "Lernen Sie das Perfekt, beherrschen Sie trennbare Verben, verstehen Sie Nebensätze und bilden Sie Vergleiche auf Deutsch"
+        },
+        "fr": {
+          "name": "Temps du passé et structures complexes",
+          "description": "Maîtrisez le Perfekt, les verbes séparables, les subordonnées et les comparaisons en allemand"
+        },
+        "ja": {
+          "name": "過去時制と接続詞",
+          "description": "現在完了形と過去形を学び、副文の語順を理解する"
+        },
+        "cs": {
+          "name": "Minulý čas a složitější struktury",
+          "description": "Osvojte si perfektum, préteritum a pokročilejší větné konstrukce"
+        },
+        "hi": {
+          "name": "भूतकाल और भविष्य काल",
+          "description": "जर्मन में भूतकाल (Perfekt) और भविष्य काल सीखें"
+        },
+        "ar": {
+          "name": "الزمن الماضي والتراكيب المتقدمة",
+          "description": "تعلُّم الماضي المحادثي (Perfekt) وإتقان الأفعال المنفصلة وفهم الجمل الثانوية وتكوين المقارنات"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "perfekt-tense",
+          "translations": {
+            "en": {
+              "name": "The Perfekt Tense",
+              "description": "Learn to form the conversational past tense using haben or sein plus a past participle to talk about completed actions and events",
+              "keyConcepts": [
+                "Haben vs. sein as auxiliary",
+                "Regular past participles (ge- + stem + -t)",
+                "Irregular past participles (ge- + stem + -en)",
+                "Past participles without ge- (verbs with inseparable prefixes)",
+                "Perfekt sentence structure"
+              ]
+            },
+            "ru": {
+              "name": "Перфект (Perfekt)",
+              "description": "Научитесь образовывать разговорное прошедшее время с помощью haben или sein и причастия прошедшего времени для рассказа о завершённых действиях и событиях",
+              "keyConcepts": [
+                "Haben vs. sein как вспомогательный глагол",
+                "Правильные причастия (ge- + основа + -t)",
+                "Неправильные причастия (ge- + основа + -en)",
+                "Причастия без ge- (глаголы с неотделяемыми приставками)",
+                "Структура предложения в перфекте"
+              ]
+            },
+            "zh": {
+              "name": "现在完成时（Perfekt）",
+              "description": "学习使用haben或sein加过去分词构成日常会话的过去时，用于谈论已完成的动作和事件",
+              "keyConcepts": [
+                "haben与sein作助动词",
+                "规则过去分词（ge- + 词干 + -t）",
+                "不规则过去分词（ge- + 词干 + -en）",
+                "不加ge-的过去分词（不可分前缀动词）",
+                "完成时句子结构"
+              ]
+            },
+            "es": {
+              "name": "El tiempo Perfekt",
+              "description": "Aprenda a formar el pasado conversacional usando haben o sein más un participio pasado para hablar de acciones y eventos completados",
+              "keyConcepts": [
+                "Haben vs. sein como auxiliar",
+                "Participios regulares (ge- + raíz + -t)",
+                "Participios irregulares (ge- + raíz + -en)",
+                "Participios sin ge- (verbos con prefijos inseparables)",
+                "Estructura de la oración en Perfekt"
+              ]
+            },
+            "de": {
+              "name": "Das Perfekt",
+              "description": "Lernen Sie die Bildung des Perfekts mit haben oder sein und dem Partizip II, um über abgeschlossene Handlungen und Ereignisse zu sprechen",
+              "keyConcepts": [
+                "Haben vs. sein als Hilfsverb",
+                "Regelmäßige Partizipien (ge- + Stamm + -t)",
+                "Unregelmäßige Partizipien (ge- + Stamm + -en)",
+                "Partizipien ohne ge- (untrennbare Präfixe)",
+                "Perfekt-Satzstruktur"
+              ]
+            },
+            "fr": {
+              "name": "Le Perfekt",
+              "description": "Apprenez à former le Perfekt avec haben ou sein, les participes passés réguliers et irréguliers",
+              "keyConcepts": [
+                "Haben vs. sein comme auxiliaire",
+                "Participes passés réguliers (ge- + radical + -t)",
+                "Participes passés irréguliers (ge- + radical + -en)",
+                "Participes sans ge- (préfixes inséparables)",
+                "Structure de la phrase au Perfekt"
+              ]
+            },
+            "ja": {
+              "name": "現在完了形",
+              "description": "haben・seinを助動詞とする現在完了形の作り方と過去分詞を学ぶ",
+              "keyConcepts": [
+                "助動詞habenとseinの使い分け",
+                "規則過去分詞（ge- + 語幹 + -t）",
+                "不規則過去分詞（ge- + 語幹 + -en）",
+                "ge-なしの過去分詞（非分離前つづり）",
+                "完了形の文構造"
+              ]
+            },
+            "cs": {
+              "name": "Perfektum",
+              "description": "Naučte se tvořit konverzační minulý čas pomocí haben nebo sein a příčestí minulého pro popis dokončených dějů",
+              "keyConcepts": [
+                "Haben vs. sein jako pomocné sloveso",
+                "Pravidelná příčestí (ge- + kmen + -t)",
+                "Nepravidelná příčestí (ge- + kmen + -en)",
+                "Příčestí bez ge- (neoddělitelné předpony)",
+                "Struktura věty v perfektu"
+              ]
+            },
+            "hi": {
+              "name": "Perfekt काल",
+              "description": "haben और sein के साथ Perfekt काल बनाना",
+              "keyConcepts": [
+                "सहायक क्रिया के रूप में haben बनाम sein",
+                "नियमित भूतकालिक कृदंत (ge- + धातु + -t)",
+                "अनियमित भूतकालिक कृदंत (ge- + धातु + -en)",
+                "ge- के बिना कृदंत (अविभाज्य उपसर्ग)",
+                "Perfekt वाक्य संरचना"
+              ]
+            },
+            "ar": {
+              "name": "زمن الـPerfekt",
+              "description": "تعلُّم تكوين الماضي المحادثي باستخدام haben أو sein مع اسم المفعول للتحدث عن الأحداث الماضية",
+              "keyConcepts": [
+                "haben مقابل sein كفعل مساعد",
+                "اسم المفعول المنتظم (ge- + جذع + -t)",
+                "اسم المفعول الشاذ (ge- + جذع + -en)",
+                "اسم المفعول بدون ge- (البادئات غير المنفصلة)",
+                "بنية جملة الماضي المركب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Haben vs. sein as auxiliary",
+            "Regular past participles (ge- + stem + -t)",
+            "Irregular past participles (ge- + stem + -en)",
+            "Past participles without ge- (verbs with inseparable prefixes)",
+            "Perfekt sentence structure"
+          ]
+        },
+        {
+          "id": "separable-and-inseparable-verbs",
+          "translations": {
+            "en": {
+              "name": "Separable & Inseparable Verbs",
+              "description": "Understand how separable prefix verbs split apart in main clauses and how inseparable prefix verbs behave differently in German",
+              "keyConcepts": [
+                "Common separable prefixes (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Prefix placement in main clauses",
+                "Inseparable prefixes (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Separable verbs in Perfekt tense"
+              ]
+            },
+            "ru": {
+              "name": "Отделяемые и неотделяемые глаголы",
+              "description": "Разберитесь, как отделяемые приставки отделяются в главном предложении и чем отличается поведение неотделяемых приставок в немецком языке",
+              "keyConcepts": [
+                "Распространённые отделяемые приставки (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Позиция приставки в главном предложении",
+                "Неотделяемые приставки (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Отделяемые глаголы в перфекте"
+              ]
+            },
+            "zh": {
+              "name": "可分动词与不可分动词",
+              "description": "理解可分前缀动词在主句中如何分离，以及不可分前缀动词在德语中的不同表现",
+              "keyConcepts": [
+                "常见可分前缀（an-, auf-, aus-, ein-, mit-, zu-）",
+                "主句中前缀的位置",
+                "不可分前缀（be-, emp-, ent-, er-, ge-, ver-, zer-）",
+                "完成时中的可分动词"
+              ]
+            },
+            "es": {
+              "name": "Verbos separables e inseparables",
+              "description": "Comprenda cómo los verbos con prefijo separable se dividen en la oración principal y cómo los verbos con prefijo inseparable se comportan de manera diferente en alemán",
+              "keyConcepts": [
+                "Prefijos separables comunes (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Colocación del prefijo en oraciones principales",
+                "Prefijos inseparables (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Verbos separables en Perfekt"
+              ]
+            },
+            "de": {
+              "name": "Trennbare und untrennbare Verben",
+              "description": "Verstehen Sie, wie trennbare Verben im Hauptsatz aufgespalten werden und wie sich untrennbare Verben im Deutschen verhalten",
+              "keyConcepts": [
+                "Häufige trennbare Präfixe (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Präfixstellung im Hauptsatz",
+                "Untrennbare Präfixe (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Trennbare Verben im Perfekt"
+              ]
+            },
+            "fr": {
+              "name": "Verbes séparables et inséparables",
+              "description": "Comprenez les verbes à préfixe séparable et inséparable, leur conjugaison et la position de la particule",
+              "keyConcepts": [
+                "Préfixes séparables courants (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Position du préfixe dans les propositions principales",
+                "Préfixes inséparables (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Verbes séparables au Perfekt"
+              ]
+            },
+            "ja": {
+              "name": "過去形（Präteritum）",
+              "description": "sein、haben、話法の助動詞の過去形を中心に学ぶ",
+              "keyConcepts": [
+                "よく使う分離前つづり（an-, auf-, aus-, ein-, mit-, zu-）",
+                "主文での前つづりの位置",
+                "非分離前つづり（be-, emp-, ent-, er-, ge-, ver-, zer-）",
+                "完了形の分離動詞"
+              ]
+            },
+            "cs": {
+              "name": "Odlučitelná a neodlučitelná slovesa",
+              "description": "Pochopte, jak se slovesa s odlučitelnou předponou oddělují v hlavní větě a jak se liší neodlučitelná slovesa",
+              "keyConcepts": [
+                "Běžné oddělitelné předpony (an-, auf-, aus-, ein-, mit-, zu-)",
+                "Umístění předpony v hlavní větě",
+                "Neoddělitelné předpony (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Oddělitelná slovesa v perfektu"
+              ]
+            },
+            "hi": {
+              "name": "Präteritum",
+              "description": "सरल भूतकाल और उसका प्रयोग",
+              "keyConcepts": [
+                "सामान्य विभाज्य उपसर्ग (an-, auf-, aus-, ein-, mit-, zu-)",
+                "मुख्य उपवाक्य में उपसर्ग की स्थिति",
+                "अविभाज्य उपसर्ग (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "Perfekt काल में विभाज्य क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال المنفصلة وغير المنفصلة",
+              "description": "فهم كيفية انفصال الأفعال ذات السوابق المنفصلة في الجمل الرئيسية وسلوك السوابق غير المنفصلة",
+              "keyConcepts": [
+                "البادئات المنفصلة الشائعة (an-, auf-, aus-, ein-, mit-, zu-)",
+                "موضع البادئة في الجمل الرئيسية",
+                "البادئات غير المنفصلة (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+                "الأفعال المنفصلة في الماضي المركب"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Common separable prefixes (an-, auf-, aus-, ein-, mit-, zu-)",
+            "Prefix placement in main clauses",
+            "Inseparable prefixes (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+            "Separable verbs in Perfekt tense"
+          ]
+        },
+        {
+          "id": "subordinate-clauses-and-conjunctions",
+          "translations": {
+            "en": {
+              "name": "Subordinate Clauses & Conjunctions",
+              "description": "Learn to build complex sentences using subordinating conjunctions like weil, dass, wenn, and ob, with the verb-final word order",
+              "keyConcepts": [
+                "Verb-final position in subordinate clauses",
+                "Weil (because) and dass (that)",
+                "Wenn (when/if) and ob (whether)",
+                "Coordinating vs. subordinating conjunctions"
+              ]
+            },
+            "ru": {
+              "name": "Придаточные предложения и союзы",
+              "description": "Научитесь строить сложные предложения с подчинительными союзами weil, dass, wenn и ob с глаголом в конце придаточного предложения",
+              "keyConcepts": [
+                "Глагол в конце придаточного предложения",
+                "Weil (потому что) и dass (что)",
+                "Wenn (когда/если) и ob (ли)",
+                "Сочинительные и подчинительные союзы"
+              ]
+            },
+            "zh": {
+              "name": "从句与连词",
+              "description": "学习使用从属连词weil、dass、wenn和ob构建复杂句子，掌握动词位于句末的语序",
+              "keyConcepts": [
+                "从句中动词置末",
+                "Weil（因为）和 dass（……的是）",
+                "Wenn（当/如果）和 ob（是否）",
+                "并列连词与从属连词"
+              ]
+            },
+            "es": {
+              "name": "Oraciones subordinadas y conjunciones",
+              "description": "Aprenda a construir oraciones complejas usando conjunciones subordinantes como weil, dass, wenn y ob, con el verbo al final",
+              "keyConcepts": [
+                "Verbo al final en oraciones subordinadas",
+                "Weil (porque) y dass (que)",
+                "Wenn (cuando/si) y ob (si)",
+                "Conjunciones coordinantes vs. subordinantes"
+              ]
+            },
+            "de": {
+              "name": "Nebensätze und Konjunktionen",
+              "description": "Lernen Sie komplexe Sätze mit unterordnenden Konjunktionen wie weil, dass, wenn und ob und der Verbletztstellung zu bilden",
+              "keyConcepts": [
+                "Verbletztstellung in Nebensätzen",
+                "Weil (weil) und dass (dass)",
+                "Wenn (wenn) und ob (ob)",
+                "Koordinierende vs. subordinierende Konjunktionen"
+              ]
+            },
+            "fr": {
+              "name": "Subordonnées et conjonctions",
+              "description": "Maîtrisez les conjonctions de subordination (weil, dass, wenn, ob) et l'ordre des mots dans les subordonnées",
+              "keyConcepts": [
+                "Verbe en position finale dans les subordonnées",
+                "Weil (parce que) et dass (que)",
+                "Wenn (quand/si) et ob (si)",
+                "Conjonctions de coordination vs. de subordination"
+              ]
+            },
+            "ja": {
+              "name": "従属接続詞と副文",
+              "description": "weil、dass、wennなどの従属接続詞と副文の語順を理解する",
+              "keyConcepts": [
+                "従属節での動詞末尾位置",
+                "Weil（なぜなら）と dass（〜ということ）",
+                "Wenn（〜のとき/もし）と ob（〜かどうか）",
+                "等位接続詞と従属接続詞"
+              ]
+            },
+            "cs": {
+              "name": "Vedlejší věty a spojky",
+              "description": "Naučte se tvořit složené věty s podřadicími spojkami jako weil, dass, wenn a ob se slovesem na konci",
+              "keyConcepts": [
+                "Sloveso na konci vedlejší věty",
+                "Weil (protože) a dass (že)",
+                "Wenn (když/pokud) a ob (zda)",
+                "Souřadicí vs. podřadicí spojky"
+              ]
+            },
+            "hi": {
+              "name": "भविष्य काल",
+              "description": "werden के साथ भविष्य काल बनाना",
+              "keyConcepts": [
+                "आश्रित उपवाक्य में क्रिया अंतिम स्थान पर",
+                "Weil (क्योंकि) और dass (कि)",
+                "Wenn (जब/अगर) और ob (क्या)",
+                "समानाधिकरण बनाम अधीनस्थ संयोजक"
+              ]
+            },
+            "ar": {
+              "name": "الجمل الثانوية وأدوات الربط",
+              "description": "تعلُّم بناء جمل مركبة باستخدام أدوات الربط الثانوية كـ weil وdass وwenn وob مع الفعل في آخر الجملة",
+              "keyConcepts": [
+                "الفعل في نهاية الجمل الفرعية",
+                "Weil (لأن) و dass (أنّ)",
+                "Wenn (عندما/إذا) و ob (ما إذا)",
+                "أدوات الربط التنسيقية مقابل التبعية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Verb-final position in subordinate clauses",
+            "Weil (because) and dass (that)",
+            "Wenn (when/if) and ob (whether)",
+            "Coordinating vs. subordinating conjunctions"
+          ]
+        },
+        {
+          "id": "comparatives-and-superlatives",
+          "translations": {
+            "en": {
+              "name": "Comparatives & Superlatives",
+              "description": "Learn to form comparative and superlative adjectives in German, including regular patterns, umlaut changes, and irregular forms",
+              "keyConcepts": [
+                "Comparative formation (-er: schneller, größer)",
+                "Superlative formation (am -sten: am schnellsten)",
+                "Umlaut in comparatives (alt → älter, groß → größer)",
+                "Irregular forms (gut → besser → am besten)",
+                "Comparison with als and so...wie"
+              ]
+            },
+            "ru": {
+              "name": "Сравнительная и превосходная степени",
+              "description": "Научитесь образовывать сравнительную и превосходную степени прилагательных в немецком языке, включая правильные формы, умлаутные изменения и исключения",
+              "keyConcepts": [
+                "Образование сравнительной степени (-er: schneller, größer)",
+                "Образование превосходной степени (am -sten: am schnellsten)",
+                "Умлаут в сравнительной степени (alt → älter, groß → größer)",
+                "Неправильные формы (gut → besser → am besten)",
+                "Сравнение с als и so...wie"
+              ]
+            },
+            "zh": {
+              "name": "比较级与最高级",
+              "description": "学习德语形容词比较级和最高级的构成方式，包括规则变化、元音变音和不规则形式",
+              "keyConcepts": [
+                "比较级构成（-er: schneller, größer）",
+                "最高级构成（am -sten: am schnellsten）",
+                "比较级中的元音变音（alt → älter, groß → größer）",
+                "不规则形式（gut → besser → am besten）",
+                "用als和so...wie进行比较"
+              ]
+            },
+            "es": {
+              "name": "Comparativos y superlativos",
+              "description": "Aprenda a formar adjetivos comparativos y superlativos en alemán, incluyendo patrones regulares, cambios de Umlaut y formas irregulares",
+              "keyConcepts": [
+                "Formación del comparativo (-er: schneller, größer)",
+                "Formación del superlativo (am -sten: am schnellsten)",
+                "Diéresis en comparativos (alt → älter, groß → größer)",
+                "Formas irregulares (gut → besser → am besten)",
+                "Comparación con als y so...wie"
+              ]
+            },
+            "de": {
+              "name": "Komparativ und Superlativ",
+              "description": "Lernen Sie die Bildung des Komparativs und Superlativs im Deutschen, einschließlich regelmäßiger Formen, Umlautveränderungen und unregelmäßiger Formen",
+              "keyConcepts": [
+                "Komparativbildung (-er: schneller, größer)",
+                "Superlativbildung (am -sten: am schnellsten)",
+                "Umlaut im Komparativ (alt → älter, groß → größer)",
+                "Unregelmäßige Formen (gut → besser → am besten)",
+                "Vergleich mit als und so...wie"
+              ]
+            },
+            "fr": {
+              "name": "Comparatifs et superlatifs",
+              "description": "Apprenez les formes comparatives et superlatives des adjectifs et des adverbes en allemand",
+              "keyConcepts": [
+                "Formation du comparatif (-er : schneller, größer)",
+                "Formation du superlatif (am -sten : am schnellsten)",
+                "Tréma au comparatif (alt → älter, groß → größer)",
+                "Formes irrégulières (gut → besser → am besten)",
+                "Comparaison avec als et so...wie"
+              ]
+            },
+            "ja": {
+              "name": "並列接続詞と文の接続",
+              "description": "und、aber、oder、dennなどの並列接続詞と文の結び方を学ぶ",
+              "keyConcepts": [
+                "比較級の作り方（-er: schneller, größer）",
+                "最上級の作り方（am -sten: am schnellsten）",
+                "比較級のウムラウト（alt → älter, groß → größer）",
+                "不規則形（gut → besser → am besten）",
+                "alsとso...wieを使った比較"
+              ]
+            },
+            "cs": {
+              "name": "Druhý a třetí stupeň",
+              "description": "Naučte se tvořit komparativ a superlativ přídavných jmen včetně pravidelných vzorů, přehlásek a nepravidelných tvarů",
+              "keyConcepts": [
+                "Tvoření komparativu (-er: schneller, größer)",
+                "Tvoření superlativu (am -sten: am schnellsten)",
+                "Přehlásky v komparativu (alt → älter, groß → größer)",
+                "Nepravidelné tvary (gut → besser → am besten)",
+                "Srovnání s als a so...wie"
+              ]
+            },
+            "hi": {
+              "name": "सामयिक अभिव्यक्तियाँ",
+              "description": "समय बताने और समय से संबंधित अभिव्यक्तियाँ",
+              "keyConcepts": [
+                "तुलनात्मक निर्माण (-er: schneller, größer)",
+                "उत्तमावस्था निर्माण (am -sten: am schnellsten)",
+                "तुलनात्मक में उमलाउट (alt → älter, groß → größer)",
+                "अनियमित रूप (gut → besser → am besten)",
+                "als और so...wie के साथ तुलना"
+              ]
+            },
+            "ar": {
+              "name": "صيغ المقارنة والتفضيل",
+              "description": "تعلُّم تكوين صفات المقارنة والتفضيل بما في ذلك الأنماط المنتظمة وتغيُّرات الأوملاوت والأشكال غير المنتظمة",
+              "keyConcepts": [
+                "تكوين المقارنة (-er: schneller, größer)",
+                "تكوين التفضيل (am -sten: am schnellsten)",
+                "التغير الصوتي في المقارنة (alt → älter, groß → größer)",
+                "الأشكال الشاذة (gut → besser → am besten)",
+                "المقارنة بـ als و so...wie"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Comparative formation (-er: schneller, größer)",
+            "Superlative formation (am -sten: am schnellsten)",
+            "Umlaut in comparatives (alt → älter, groß → größer)",
+            "Irregular forms (gut → besser → am besten)",
+            "Comparison with als and so...wie"
+          ]
+        }
+      ]
+    }
+  ]
+}

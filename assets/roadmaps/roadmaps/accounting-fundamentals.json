@@ -1,0 +1,4793 @@
+{
+  "id": "accounting-fundamentals",
+  "translations": {
+    "en": {
+      "name": "Accounting Fundamentals",
+      "description": "Master the language of business, from double-entry bookkeeping and financial statements to ratio analysis and accounting standards, following a standard university introductory accounting curriculum"
+    },
+    "ru": {
+      "name": "Основы бухгалтерского учёта",
+      "description": "Освойте язык бизнеса — от двойной записи и финансовой отчётности до анализа коэффициентов и стандартов бухгалтерского учёта по программе университетского вводного курса"
+    },
+    "zh": {
+      "name": "会计学基础",
+      "description": "掌握商业语言，从复式记账法和财务报表到比率分析和会计准则，遵循标准大学会计入门课程体系"
+    },
+    "es": {
+      "name": "Fundamentos de Contabilidad",
+      "description": "Domine el lenguaje de los negocios, desde la partida doble y los estados financieros hasta el análisis de razones y las normas contables, siguiendo un programa universitario introductorio estándar"
+    },
+    "de": {
+      "name": "Grundlagen der Buchführung",
+      "description": "Beherrschen Sie die Sprache der Wirtschaft – von der doppelten Buchführung und Jahresabschlüssen bis hin zur Kennzahlenanalyse und Rechnungslegungsstandards, orientiert an einem universitären Einführungskurs"
+    },
+    "fr": {
+      "name": "Fondamentaux de la comptabilité",
+      "description": "Maîtrisez le langage des affaires, de la comptabilité en partie double et des états financiers à l'analyse des ratios et aux normes comptables, en suivant un programme universitaire d'introduction à la comptabilité"
+    },
+    "ja": {
+      "name": "会計学の基礎",
+      "description": "複式簿記や財務諸表から比率分析や会計基準まで、標準的な大学入門会計カリキュラムに沿ってビジネスの共通言語を習得する"
+    },
+    "cs": {
+      "name": "Základy účetnictví",
+      "description": "Osvojte si jazyk podnikání, od podvojného účetnictví a finančních výkazů po poměrovou analýzu a účetní standardy, v souladu se standardním univerzitním úvodním kurzem účetnictví"
+    },
+    "hi": {
+      "name": "लेखांकन के मूल सिद्धांत",
+      "description": "दोहरी प्रविष्टि बहीखाता, वित्तीय विवरण, अनुपात विश्लेषण और लेखांकन मानकों सहित व्यापार की भाषा में महारत हासिल करें — मानक विश्वविद्यालय परिचयात्मक लेखांकन पाठ्यक्रम के अनुसार"
+    },
+    "ar": {
+      "name": "أساسيات المحاسبة",
+      "description": "أتقن لغة الأعمال، من القيد المزدوج والقوائم المالية إلى تحليل النسب والمعايير المحاسبية، وفقاً لمنهج جامعي تمهيدي معياري في المحاسبة"
+    }
+  },
+  "category": "Business",
+  "iconEmoji": "📋",
+  "iconImage": "assets/roadmaps/icons/accounting-fundamentals.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "accounting",
+    "finance",
+    "bookkeeping",
+    "financial statements",
+    "debits and credits",
+    "balance sheet",
+    "business",
+    "GAAP"
+  ],
+  "sections": [
+    {
+      "id": "introduction-to-accounting",
+      "translations": {
+        "en": {
+          "name": "Introduction to Accounting",
+          "description": "Core foundations of accounting: what it is, the fundamental equation, account types, and the double-entry system that underpins all financial record-keeping"
+        },
+        "ru": {
+          "name": "Введение в бухгалтерский учёт",
+          "description": "Основы бухгалтерского учёта: что это такое, фундаментальное уравнение, типы счетов и система двойной записи, лежащая в основе всей финансовой отчётности"
+        },
+        "zh": {
+          "name": "会计学导论",
+          "description": "会计学的核心基础：会计的定义、基本等式、账户类型以及支撑所有财务记录的复式记账系统"
+        },
+        "es": {
+          "name": "Introducción a la Contabilidad",
+          "description": "Fundamentos esenciales de la contabilidad: qué es, la ecuación fundamental, los tipos de cuentas y el sistema de partida doble que sustenta todo registro financiero"
+        },
+        "de": {
+          "name": "Einführung in die Buchführung",
+          "description": "Grundlegende Fundamente der Buchführung: Definition, Bilanzgleichung, Kontenarten und das System der doppelten Buchführung als Basis jeder Finanzberichterstattung"
+        },
+        "fr": {
+          "name": "Introduction à la comptabilité",
+          "description": "Les fondements de la comptabilité : sa définition, l'équation fondamentale, les types de comptes et le système de partie double qui sous-tend toute tenue de registres financiers"
+        },
+        "ja": {
+          "name": "会計入門",
+          "description": "会計の目的、種類、基本原則を学び、すべてのビジネス意思決定を支える財務情報の役割を理解する"
+        },
+        "cs": {
+          "name": "Úvod do účetnictví",
+          "description": "Základy účetnictví: jeho podstata, základní rovnice, typy účtů a systém podvojného účetnictví, na kterém stojí veškeré finanční výkaznictví"
+        },
+        "hi": {
+          "name": "लेखांकन का परिचय",
+          "description": "लेखांकन के मूल उद्देश्य, लेखांकन समीकरण और वित्तीय रिपोर्टिंग के ढांचे को समझें"
+        },
+        "ar": {
+          "name": "مقدمة في المحاسبة",
+          "description": "تعرّف على مبادئ المحاسبة الأساسية، بما في ذلك المعادلة المحاسبية ونظام القيد المزدوج وأنواع الحسابات التي تشكّل أساس كل نظام مالي"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-accounting",
+          "translations": {
+            "en": {
+              "name": "What Is Accounting?",
+              "description": "The purpose and scope of accounting as a system for recording, summarizing, and reporting financial information to support decision-making by stakeholders",
+              "keyConcepts": [
+                "Definition of accounting",
+                "Users of accounting information",
+                "Bookkeeping vs accounting",
+                "Accounting as the language of business"
+              ]
+            },
+            "ru": {
+              "name": "Что такое бухгалтерский учёт?",
+              "description": "Назначение и сфера бухгалтерского учёта как системы записи, обобщения и представления финансовой информации для поддержки принятия решений заинтересованными сторонами",
+              "keyConcepts": [
+                "Определение бухгалтерского учёта",
+                "Пользователи бухгалтерской информации",
+                "Бухгалтерия и бухгалтерский учёт",
+                "Бухгалтерский учёт как язык бизнеса"
+              ]
+            },
+            "zh": {
+              "name": "什么是会计？",
+              "description": "会计作为一种记录、汇总和报告财务信息以支持利益相关者决策的系统，其目的和范围",
+              "keyConcepts": [
+                "会计的定义",
+                "会计信息的使用者",
+                "簿记与会计的区别",
+                "会计是商业的语言"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es la contabilidad?",
+              "description": "Descubra qué es la contabilidad, sus principales ramas y su papel esencial en la toma de decisiones empresariales",
+              "keyConcepts": [
+                "Definición de contabilidad",
+                "Usuarios de la información contable",
+                "Teneduría de libros vs contabilidad",
+                "La contabilidad como lenguaje de los negocios"
+              ]
+            },
+            "de": {
+              "name": "Was ist Buchführung?",
+              "description": "Entdecken Sie den Zweck der Buchführung, die verschiedenen Teilgebiete und wie Finanzinformationen Geschäftsentscheidungen für interne und externe Nutzer unterstützen",
+              "keyConcepts": [
+                "Definition der Buchführung",
+                "Nutzer der Rechnungslegungsinformationen",
+                "Buchführung vs Rechnungswesen",
+                "Rechnungswesen als Sprache der Wirtschaft"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que la comptabilité ?",
+              "description": "L'objet et la portée de la comptabilité en tant que système d'enregistrement, de synthèse et de communication de l'information financière pour aider les parties prenantes dans leur prise de décision",
+              "keyConcepts": [
+                "Définition de la comptabilité",
+                "Utilisateurs de l'information comptable",
+                "Tenue de livres vs comptabilité",
+                "La comptabilité comme langage des affaires"
+              ]
+            },
+            "ja": {
+              "name": "会計とは何か",
+              "description": "財務報告、管理会計、税務会計など、会計の基本概念と主要な専門分野を概観する",
+              "keyConcepts": [
+                "会計の定義",
+                "会計情報の利用者",
+                "簿記と会計の違い",
+                "ビジネスの共通言語としての会計"
+              ]
+            },
+            "cs": {
+              "name": "Co je účetnictví?",
+              "description": "Účel a rozsah účetnictví jako systému pro zaznamenávání, sumarizaci a vykazování finančních informací na podporu rozhodování zainteresovaných stran",
+              "keyConcepts": [
+                "Definice účetnictví",
+                "Uživatelé účetních informací",
+                "Vedení knih vs účetnictví",
+                "Účetnictví jako jazyk podnikání"
+              ]
+            },
+            "hi": {
+              "name": "लेखांकन क्या है",
+              "description": "लेखांकन के उद्देश्य, इसके उपयोगकर्ताओं और आर्थिक निर्णय लेने में इसकी भूमिका को समझें",
+              "keyConcepts": [
+                "लेखांकन की परिभाषा",
+                "लेखांकन सूचना के उपयोगकर्ता",
+                "बहीखाता बनाम लेखांकन",
+                "व्यापार की भाषा के रूप में लेखांकन"
+              ]
+            },
+            "ar": {
+              "name": "ما هي المحاسبة؟",
+              "description": "تعرّف على المحاسبة بوصفها لغة الأعمال، واستكشف غرضها ومستخدميها الرئيسيين والفرق بين المحاسبة المالية والإدارية.",
+              "keyConcepts": [
+                "تعريف المحاسبة",
+                "مستخدمو المعلومات المحاسبية",
+                "مسك الدفاتر مقابل المحاسبة",
+                "المحاسبة كلغة الأعمال"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Definition of accounting",
+            "Users of accounting information",
+            "Bookkeeping vs accounting",
+            "Accounting as the language of business"
+          ]
+        },
+        {
+          "id": "accounting-equation",
+          "translations": {
+            "en": {
+              "name": "The Accounting Equation",
+              "description": "The foundational identity Assets = Liabilities + Owner's Equity that must always balance, and how every transaction affects at least two elements of this equation",
+              "keyConcepts": [
+                "Assets = Liabilities + Equity",
+                "Assets",
+                "Liabilities",
+                "Owner's equity",
+                "Transaction analysis",
+                "Balance in the equation"
+              ]
+            },
+            "ru": {
+              "name": "Бухгалтерское уравнение",
+              "description": "Фундаментальное тождество Активы = Обязательства + Собственный капитал, которое всегда должно быть в балансе, и как каждая операция влияет минимум на два элемента этого уравнения",
+              "keyConcepts": [
+                "Активы = Обязательства + Капитал",
+                "Активы",
+                "Обязательства",
+                "Собственный капитал",
+                "Анализ хозяйственных операций",
+                "Баланс уравнения"
+              ]
+            },
+            "zh": {
+              "name": "会计等式",
+              "description": "资产 = 负债 + 所有者权益这一必须始终平衡的基本等式，以及每笔交易如何至少影响该等式的两个要素",
+              "keyConcepts": [
+                "资产 = 负债 + 所有者权益",
+                "资产",
+                "负债",
+                "所有者权益",
+                "交易分析",
+                "等式平衡"
+              ]
+            },
+            "es": {
+              "name": "La ecuación contable",
+              "description": "Comprenda la ecuación fundamental Activos = Pasivos + Patrimonio y cómo cada transacción la mantiene en equilibrio",
+              "keyConcepts": [
+                "Activos = Pasivos + Patrimonio",
+                "Activos",
+                "Pasivos",
+                "Patrimonio del propietario",
+                "Análisis de transacciones",
+                "Equilibrio de la ecuación"
+              ]
+            },
+            "de": {
+              "name": "Die Bilanzgleichung",
+              "description": "Verstehen Sie die grundlegende Gleichung Aktiva = Passiva + Eigenkapital und erkennen Sie, wie jede Geschäftstransaktion das Gleichgewicht der Bilanz beeinflusst",
+              "keyConcepts": [
+                "Aktiva = Passiva + Eigenkapital",
+                "Vermögenswerte",
+                "Verbindlichkeiten",
+                "Eigenkapital",
+                "Transaktionsanalyse",
+                "Gleichgewicht der Gleichung"
+              ]
+            },
+            "fr": {
+              "name": "L'équation comptable",
+              "description": "L'identité fondamentale Actif = Passif + Capitaux propres et la manière dont chaque transaction maintient cet équilibre",
+              "keyConcepts": [
+                "Actif = Passif + Capitaux propres",
+                "Actifs",
+                "Passifs",
+                "Capitaux propres",
+                "Analyse des transactions",
+                "Équilibre de l'équation"
+              ]
+            },
+            "ja": {
+              "name": "会計等式",
+              "description": "資産＝負債＋資本の基本等式を理解し、すべての取引がこの等式の均衡を保つ仕組みを学ぶ",
+              "keyConcepts": [
+                "資産 = 負債 + 資本",
+                "資産",
+                "負債",
+                "自己資本",
+                "取引分析",
+                "等式の均衡"
+              ]
+            },
+            "cs": {
+              "name": "Účetní rovnice",
+              "description": "Základní rovnost Aktiva = Závazky + Vlastní kapitál, která musí být vždy v rovnováze, a jak každá transakce ovlivňuje nejméně dva prvky této rovnice",
+              "keyConcepts": [
+                "Aktiva = Závazky + Vlastní kapitál",
+                "Aktiva",
+                "Závazky",
+                "Vlastní kapitál",
+                "Analýza transakcí",
+                "Rovnováha rovnice"
+              ]
+            },
+            "hi": {
+              "name": "लेखांकन समीकरण",
+              "description": "संपत्ति = देनदारियाँ + स्वामी की पूँजी के मूलभूत समीकरण में महारत हासिल करें",
+              "keyConcepts": [
+                "संपत्ति = देनदारियाँ + पूँजी",
+                "संपत्तियाँ",
+                "देनदारियाँ",
+                "स्वामी की पूँजी",
+                "लेनदेन विश्लेषण",
+                "समीकरण का संतुलन"
+              ]
+            },
+            "ar": {
+              "name": "المعادلة المحاسبية",
+              "description": "افهم العلاقة الأساسية بين الأصول = الالتزامات + حقوق الملكية، وكيف تُبنى عليها كل معاملة محاسبية.",
+              "keyConcepts": [
+                "الأصول = الالتزامات + حقوق الملكية",
+                "الأصول",
+                "الالتزامات",
+                "حقوق الملكية",
+                "تحليل المعاملات",
+                "توازن المعادلة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Assets = Liabilities + Equity",
+            "Assets",
+            "Liabilities",
+            "Owner's equity",
+            "Transaction analysis",
+            "Balance in the equation"
+          ]
+        },
+        {
+          "id": "types-of-accounts",
+          "translations": {
+            "en": {
+              "name": "Types of Accounts",
+              "description": "The five major account categories — assets, liabilities, equity, revenue, and expenses — and how each behaves with normal debit or credit balances",
+              "keyConcepts": [
+                "Asset accounts",
+                "Liability accounts",
+                "Equity accounts",
+                "Revenue accounts",
+                "Expense accounts",
+                "Normal balances"
+              ]
+            },
+            "ru": {
+              "name": "Типы счетов",
+              "description": "Пять основных категорий счетов — активы, обязательства, капитал, доходы и расходы — и как каждый из них работает с нормальным дебетовым или кредитовым сальдо",
+              "keyConcepts": [
+                "Счета активов",
+                "Счета обязательств",
+                "Счета капитала",
+                "Счета доходов",
+                "Счета расходов",
+                "Нормальные остатки"
+              ]
+            },
+            "zh": {
+              "name": "账户类型",
+              "description": "五大账户类别——资产、负债、权益、收入和费用——以及每种账户的正常借方或贷方余额特征",
+              "keyConcepts": [
+                "资产账户",
+                "负债账户",
+                "权益账户",
+                "收入账户",
+                "费用账户",
+                "正常余额"
+              ]
+            },
+            "es": {
+              "name": "Tipos de cuentas",
+              "description": "Aprenda a clasificar activos, pasivos, patrimonio, ingresos y gastos como las cinco categorías fundamentales del plan de cuentas",
+              "keyConcepts": [
+                "Cuentas de activo",
+                "Cuentas de pasivo",
+                "Cuentas de patrimonio",
+                "Cuentas de ingresos",
+                "Cuentas de gastos",
+                "Saldos normales"
+              ]
+            },
+            "de": {
+              "name": "Kontenarten",
+              "description": "Unterscheiden Sie die fünf Hauptkontenkategorien – Aktiva, Passiva, Eigenkapital, Erträge und Aufwendungen – und erkennen Sie deren Normalseiten",
+              "keyConcepts": [
+                "Aktivkonten",
+                "Passivkonten",
+                "Eigenkapitalkonten",
+                "Ertragskonten",
+                "Aufwandskonten",
+                "Normalsalden"
+              ]
+            },
+            "fr": {
+              "name": "Les types de comptes",
+              "description": "Les cinq grandes catégories de comptes — actifs, passifs, capitaux propres, produits et charges — ainsi que leur comportement normal au débit et au crédit",
+              "keyConcepts": [
+                "Comptes d'actif",
+                "Comptes de passif",
+                "Comptes de capitaux propres",
+                "Comptes de produits",
+                "Comptes de charges",
+                "Soldes normaux"
+              ]
+            },
+            "ja": {
+              "name": "一般に認められた会計原則（GAAP）",
+              "description": "財務報告を規律するGAAPの中核的原則と前提条件を学ぶ",
+              "keyConcepts": [
+                "資産勘定",
+                "負債勘定",
+                "資本勘定",
+                "収益勘定",
+                "費用勘定",
+                "正常残高"
+              ]
+            },
+            "cs": {
+              "name": "Typy účtů",
+              "description": "Pět hlavních kategorií účtů — aktiva, závazky, vlastní kapitál, výnosy a náklady — a jak se u každé projevuje normální debetní nebo kreditní zůstatek",
+              "keyConcepts": [
+                "Účty aktiv",
+                "Účty závazků",
+                "Účty vlastního kapitálu",
+                "Účty výnosů",
+                "Účty nákladů",
+                "Normální zůstatky"
+              ]
+            },
+            "hi": {
+              "name": "खातों के प्रकार",
+              "description": "संपत्ति, देनदारी, पूँजी, राजस्व और व्यय खातों के वर्गीकरण को समझें",
+              "keyConcepts": [
+                "संपत्ति खाते",
+                "देनदारी खाते",
+                "पूँजी खाते",
+                "आय खाते",
+                "व्यय खाते",
+                "सामान्य शेष"
+              ]
+            },
+            "ar": {
+              "name": "أنواع الحسابات",
+              "description": "تعرّف على الفئات الخمس الرئيسية للحسابات — الأصول والالتزامات وحقوق الملكية والإيرادات والمصروفات — وكيف تنعكس في دفتر الأستاذ العام.",
+              "keyConcepts": [
+                "حسابات الأصول",
+                "حسابات الالتزامات",
+                "حسابات حقوق الملكية",
+                "حسابات الإيرادات",
+                "حسابات المصروفات",
+                "الأرصدة الطبيعية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Asset accounts",
+            "Liability accounts",
+            "Equity accounts",
+            "Revenue accounts",
+            "Expense accounts",
+            "Normal balances"
+          ]
+        },
+        {
+          "id": "double-entry-bookkeeping",
+          "translations": {
+            "en": {
+              "name": "Double-Entry Bookkeeping",
+              "description": "The system where every transaction is recorded as equal debits and credits in at least two accounts, ensuring the accounting equation always remains in balance",
+              "keyConcepts": [
+                "Debits and credits",
+                "Double-entry system",
+                "T-account basics",
+                "Rules of debit and credit",
+                "Dual effect of transactions"
+              ]
+            },
+            "ru": {
+              "name": "Двойная запись",
+              "description": "Система, при которой каждая операция записывается как равные дебет и кредит минимум по двум счетам, обеспечивая постоянный баланс бухгалтерского уравнения",
+              "keyConcepts": [
+                "Дебет и кредит",
+                "Система двойной записи",
+                "Основы Т-счёта",
+                "Правила дебета и кредита",
+                "Двойное воздействие операций"
+              ]
+            },
+            "zh": {
+              "name": "复式记账法",
+              "description": "每笔交易以等额的借方和贷方记入至少两个账户的系统，确保会计等式始终保持平衡",
+              "keyConcepts": [
+                "借方和贷方",
+                "复式记账系统",
+                "T型账户基础",
+                "借贷规则",
+                "交易的双重影响"
+              ]
+            },
+            "es": {
+              "name": "Partida doble",
+              "description": "Comprenda el sistema de partida doble que garantiza que cada transacción afecte al menos dos cuentas, manteniendo siempre el equilibrio de la ecuación contable",
+              "keyConcepts": [
+                "Debe y haber",
+                "Sistema de partida doble",
+                "Fundamentos de la cuenta T",
+                "Reglas de débito y crédito",
+                "Efecto dual de las transacciones"
+              ]
+            },
+            "de": {
+              "name": "Doppelte Buchführung",
+              "description": "Verstehen Sie das Grundprinzip der doppelten Buchführung mit Soll- und Habenbuchungen",
+              "keyConcepts": [
+                "Soll und Haben",
+                "System der doppelten Buchführung",
+                "Grundlagen des T-Kontos",
+                "Regeln für Soll und Haben",
+                "Doppelte Auswirkung von Geschäftsvorfällen"
+              ]
+            },
+            "fr": {
+              "name": "La comptabilité en partie double",
+              "description": "Le système dans lequel chaque transaction est enregistrée par au moins un débit et un crédit de montant égal, garantissant l'équilibre permanent de l'équation comptable",
+              "keyConcepts": [
+                "Débit et crédit",
+                "Système en partie double",
+                "Base du compte en T",
+                "Règles de débit et crédit",
+                "Double effet des transactions"
+              ]
+            },
+            "ja": {
+              "name": "発生主義と現金主義の会計",
+              "description": "発生主義会計と現金主義会計を比較し、収益と費用の認識タイミングの違いを理解する",
+              "keyConcepts": [
+                "借方と貸方",
+                "複式簿記制度",
+                "T勘定の基礎",
+                "借方・貸方の法則",
+                "取引の二面性"
+              ]
+            },
+            "cs": {
+              "name": "Podvojné účetnictví",
+              "description": "Systém, v němž je každá transakce zaznamenána jako rovnocenné příjmy a výdaje na nejméně dvou účtech, což zajišťuje trvalou rovnováhu účetní rovnice",
+              "keyConcepts": [
+                "Má dáti a dal",
+                "Systém podvojného účetnictví",
+                "Základy T-účtu",
+                "Pravidla pro má dáti a dal",
+                "Dvojí efekt transakcí"
+              ]
+            },
+            "hi": {
+              "name": "दोहरी प्रविष्टि बहीखाता",
+              "description": "दोहरी प्रविष्टि प्रणाली के सिद्धांत और प्रत्येक लेनदेन के दो पक्षों को समझें",
+              "keyConcepts": [
+                "नामे और जमा",
+                "दोहरी प्रविष्टि प्रणाली",
+                "टी-खाते की मूल बातें",
+                "नामे और जमा के नियम",
+                "लेनदेन का दोहरा प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "القيد المزدوج",
+              "description": "أتقن مبدأ أن لكل معاملة جانب مدين وجانب دائن، مما يحافظ على توازن المعادلة المحاسبية دائماً.",
+              "keyConcepts": [
+                "المدين والدائن",
+                "نظام القيد المزدوج",
+                "أساسيات حساب T",
+                "قواعد المدين والدائن",
+                "الأثر المزدوج للمعاملات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Debits and credits",
+            "Double-entry system",
+            "T-account basics",
+            "Rules of debit and credit",
+            "Dual effect of transactions"
+          ]
+        },
+        {
+          "id": "financial-vs-managerial-accounting",
+          "translations": {
+            "en": {
+              "name": "Financial vs Managerial Accounting",
+              "description": "The distinction between financial accounting for external reporting to investors and creditors, and managerial accounting for internal decision-making by management",
+              "keyConcepts": [
+                "Financial accounting",
+                "Managerial accounting",
+                "External vs internal users",
+                "GAAP compliance",
+                "Cost accounting"
+              ]
+            },
+            "ru": {
+              "name": "Финансовый и управленческий учёт",
+              "description": "Различие между финансовым учётом для внешней отчётности перед инвесторами и кредиторами и управленческим учётом для внутреннего принятия решений руководством",
+              "keyConcepts": [
+                "Финансовый учёт",
+                "Управленческий учёт",
+                "Внешние и внутренние пользователи",
+                "Соответствие GAAP",
+                "Учёт затрат"
+              ]
+            },
+            "zh": {
+              "name": "财务会计与管理会计",
+              "description": "财务会计面向投资者和债权人的外部报告与管理会计面向管理层内部决策之间的区别",
+              "keyConcepts": [
+                "财务会计",
+                "管理会计",
+                "外部与内部使用者",
+                "公认会计准则合规",
+                "成本会计"
+              ]
+            },
+            "es": {
+              "name": "Contabilidad financiera vs. contabilidad gerencial",
+              "description": "Distinga entre la contabilidad financiera, dirigida a usuarios externos, y la contabilidad gerencial, enfocada en la toma de decisiones internas de la organización",
+              "keyConcepts": [
+                "Contabilidad financiera",
+                "Contabilidad gerencial",
+                "Usuarios externos vs internos",
+                "Cumplimiento de GAAP",
+                "Contabilidad de costos"
+              ]
+            },
+            "de": {
+              "name": "Externes vs. internes Rechnungswesen",
+              "description": "Unterscheiden Sie zwischen Finanzbuchhaltung für externe Adressaten und Controlling für interne Entscheidungen",
+              "keyConcepts": [
+                "Finanzbuchhaltung",
+                "Betriebliches Rechnungswesen",
+                "Externe vs interne Nutzer",
+                "GAAP-Konformität",
+                "Kostenrechnung"
+              ]
+            },
+            "fr": {
+              "name": "Comptabilité financière et comptabilité de gestion",
+              "description": "La distinction entre la comptabilité financière destinée aux parties prenantes externes et la comptabilité de gestion servant aux décideurs internes",
+              "keyConcepts": [
+                "Comptabilité financière",
+                "Comptabilité de gestion",
+                "Utilisateurs externes vs internes",
+                "Conformité aux GAAP",
+                "Comptabilité analytique"
+              ]
+            },
+            "ja": {
+              "name": "会計の倫理",
+              "description": "会計専門家に求められる倫理的責任と基準を検討し、不正リスクと内部統制について学ぶ",
+              "keyConcepts": [
+                "財務会計",
+                "管理会計",
+                "外部利用者と内部利用者",
+                "GAAP準拠",
+                "原価計算"
+              ]
+            },
+            "cs": {
+              "name": "Finanční vs. manažerské účetnictví",
+              "description": "Rozdíl mezi finančním účetnictvím pro externí výkaznictví investorům a věřitelům a manažerským účetnictvím pro interní rozhodování vedení",
+              "keyConcepts": [
+                "Finanční účetnictví",
+                "Manažerské účetnictví",
+                "Externí vs interní uživatelé",
+                "Soulad s GAAP",
+                "Nákladové účetnictví"
+              ]
+            },
+            "hi": {
+              "name": "वित्तीय बनाम प्रबंधकीय लेखांकन",
+              "description": "वित्तीय लेखांकन और प्रबंधकीय लेखांकन के उद्देश्यों, दर्शकों और अंतरों को समझें",
+              "keyConcepts": [
+                "वित्तीय लेखांकन",
+                "प्रबंधकीय लेखांकन",
+                "बाहरी बनाम आंतरिक उपयोगकर्ता",
+                "GAAP अनुपालन",
+                "लागत लेखांकन"
+              ]
+            },
+            "ar": {
+              "name": "المحاسبة المالية مقابل المحاسبة الإدارية",
+              "description": "قارن بين المحاسبة المالية المُعدّة للجهات الخارجية والمحاسبة الإدارية المصممة لدعم القرارات الداخلية.",
+              "keyConcepts": [
+                "المحاسبة المالية",
+                "المحاسبة الإدارية",
+                "المستخدمون الخارجيون مقابل الداخليين",
+                "الامتثال لمبادئ GAAP",
+                "محاسبة التكاليف"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Financial accounting",
+            "Managerial accounting",
+            "External vs internal users",
+            "GAAP compliance",
+            "Cost accounting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-accounting-cycle",
+      "translations": {
+        "en": {
+          "name": "The Accounting Cycle",
+          "description": "The step-by-step process of recording, classifying, and summarizing transactions from journal entries through closing, producing accurate financial records"
+        },
+        "ru": {
+          "name": "Бухгалтерский цикл",
+          "description": "Пошаговый процесс записи, классификации и обобщения операций от журнальных проводок до закрытия счетов, обеспечивающий точность финансовых записей"
+        },
+        "zh": {
+          "name": "会计循环",
+          "description": "从日记账分录到结账的逐步记录、分类和汇总交易过程，生成准确的财务记录"
+        },
+        "es": {
+          "name": "El ciclo contable",
+          "description": "Recorra paso a paso el proceso completo de registro, desde el análisis de transacciones y los asientos de diario hasta los estados financieros y el cierre de período"
+        },
+        "de": {
+          "name": "Der Buchführungszyklus",
+          "description": "Durchlaufen Sie den vollständigen Buchführungskreislauf von der Erfassung bis zum Jahresabschluss"
+        },
+        "fr": {
+          "name": "Le cycle comptable",
+          "description": "Le processus séquentiel d'enregistrement, de classement et de synthèse des transactions au cours d'un exercice comptable, des écritures initiales à la clôture des comptes"
+        },
+        "ja": {
+          "name": "会計循環",
+          "description": "取引の記録から試算表の作成まで、会計循環の全過程を段階的に習得する"
+        },
+        "cs": {
+          "name": "Účetní cyklus",
+          "description": "Postupný proces zaznamenávání, třídění a sumarizace transakcí od účetních zápisů po uzávěrku, vedoucí k přesným finančním záznamům"
+        },
+        "hi": {
+          "name": "लेखांकन चक्र",
+          "description": "लेनदेन के विश्लेषण से लेकर वित्तीय विवरण तक, संपूर्ण लेखांकन चक्र को समझें"
+        },
+        "ar": {
+          "name": "الدورة المحاسبية",
+          "description": "تتبّع خطوات الدورة المحاسبية الكاملة بدءاً من تسجيل القيود اليومية وصولاً إلى إعداد ميزان المراجعة وقيود الإقفال"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "journal-entries",
+          "translations": {
+            "en": {
+              "name": "Journal Entries",
+              "description": "How to record business transactions chronologically in the general journal using debits and credits, including compound entries and supporting documentation",
+              "keyConcepts": [
+                "General journal",
+                "Debit and credit entries",
+                "Compound journal entries",
+                "Source documents",
+                "Journalizing transactions"
+              ]
+            },
+            "ru": {
+              "name": "Журнальные проводки",
+              "description": "Как хронологически записывать хозяйственные операции в главном журнале с использованием дебета и кредита, включая сложные проводки и подтверждающие документы",
+              "keyConcepts": [
+                "Журнал хозяйственных операций",
+                "Записи по дебету и кредиту",
+                "Сложные бухгалтерские проводки",
+                "Первичные документы",
+                "Журнализация операций"
+              ]
+            },
+            "zh": {
+              "name": "日记账分录",
+              "description": "如何使用借方和贷方在普通日记账中按时间顺序记录业务交易，包括复合分录和支持性文件",
+              "keyConcepts": [
+                "普通日记账",
+                "借方和贷方分录",
+                "复合分录",
+                "原始凭证",
+                "编制分录"
+              ]
+            },
+            "es": {
+              "name": "Asientos de diario",
+              "description": "Registre transacciones comerciales como asientos de diario con los débitos y créditos correctos en el diario general",
+              "keyConcepts": [
+                "Diario general",
+                "Asientos de débito y crédito",
+                "Asientos compuestos",
+                "Documentos fuente",
+                "Registro de transacciones en el diario"
+              ]
+            },
+            "de": {
+              "name": "Buchungssätze",
+              "description": "Lernen Sie, Geschäftsvorfälle korrekt als Buchungssätze im Journal zu erfassen",
+              "keyConcepts": [
+                "Grundbuch",
+                "Soll- und Habenbuchungen",
+                "Zusammengesetzte Buchungssätze",
+                "Belege",
+                "Verbuchung von Geschäftsvorfällen"
+              ]
+            },
+            "fr": {
+              "name": "Les écritures de journal",
+              "description": "Comment enregistrer les transactions par ordre chronologique dans le journal en identifiant les comptes et montants à débiter et créditer",
+              "keyConcepts": [
+                "Journal général",
+                "Écritures au débit et au crédit",
+                "Écritures composées",
+                "Pièces justificatives",
+                "Comptabilisation des transactions"
+              ]
+            },
+            "ja": {
+              "name": "借方と貸方",
+              "description": "複式簿記の基本原理を学び、借方と貸方による勘定記入の仕組みを理解する",
+              "keyConcepts": [
+                "仕訳帳",
+                "借方・貸方の仕訳",
+                "複合仕訳",
+                "証憑書類",
+                "取引の仕訳"
+              ]
+            },
+            "cs": {
+              "name": "Účetní zápisy",
+              "description": "Jak chronologicky zaznamenávat obchodní transakce do hlavního deníku pomocí debetních a kreditních zápisů, včetně složených zápisů a podpůrné dokumentace",
+              "keyConcepts": [
+                "Hlavní deník",
+                "Záznamy má dáti a dal",
+                "Složené účetní zápisy",
+                "Zdrojové dokumenty",
+                "Zaúčtování transakcí"
+              ]
+            },
+            "hi": {
+              "name": "जर्नल प्रविष्टियाँ",
+              "description": "सामान्य जर्नल में लेनदेन को कालानुक्रमिक रूप से दर्ज करना सीखें",
+              "keyConcepts": [
+                "सामान्य जर्नल",
+                "नामे और जमा प्रविष्टियाँ",
+                "संयुक्त जर्नल प्रविष्टियाँ",
+                "स्रोत दस्तावेज़",
+                "लेनदेन का जर्नल में लेखन"
+              ]
+            },
+            "ar": {
+              "name": "قيود اليومية",
+              "description": "تعلّم كيفية تسجيل المعاملات التجارية في دفتر اليومية العامة باستخدام القيود المدينة والدائنة الصحيحة.",
+              "keyConcepts": [
+                "دفتر اليومية العام",
+                "قيود المدين والدائن",
+                "القيود المركبة",
+                "المستندات المصدرية",
+                "تسجيل المعاملات في اليومية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "General journal",
+            "Debit and credit entries",
+            "Compound journal entries",
+            "Source documents",
+            "Journalizing transactions"
+          ]
+        },
+        {
+          "id": "t-accounts-and-posting",
+          "translations": {
+            "en": {
+              "name": "T-Accounts & Posting to the Ledger",
+              "description": "Using T-accounts to visualize individual accounts and the process of posting journal entries to the general ledger to organize data by account",
+              "keyConcepts": [
+                "T-account format",
+                "General ledger",
+                "Posting process",
+                "Account balances",
+                "Chart of accounts"
+              ]
+            },
+            "ru": {
+              "name": "Т-счета и разноска по книге",
+              "description": "Использование Т-счетов для визуализации отдельных счетов и процесс разноски журнальных проводок в главную книгу для организации данных по счетам",
+              "keyConcepts": [
+                "Формат Т-счёта",
+                "Главная книга",
+                "Процесс разноски",
+                "Остатки по счетам",
+                "План счетов"
+              ]
+            },
+            "zh": {
+              "name": "T型账户与过账",
+              "description": "使用T型账户可视化各个账户，以及将日记账分录过账到总账以按账户组织数据的过程",
+              "keyConcepts": [
+                "T型账户格式",
+                "总分类账",
+                "过账流程",
+                "账户余额",
+                "会计科目表"
+              ]
+            },
+            "es": {
+              "name": "Cuentas T y pases al mayor",
+              "description": "Aprenda a utilizar las cuentas T como herramienta visual y a trasladar los asientos del diario al libro mayor general",
+              "keyConcepts": [
+                "Formato de cuenta T",
+                "Libro mayor",
+                "Proceso de traspaso",
+                "Saldos de cuentas",
+                "Catálogo de cuentas"
+              ]
+            },
+            "de": {
+              "name": "T-Konten und Kontierung",
+              "description": "Übertragen Sie Buchungssätze in T-Konten und verstehen Sie die Kontierung im Hauptbuch",
+              "keyConcepts": [
+                "T-Konto-Format",
+                "Hauptbuch",
+                "Buchungsvorgang",
+                "Kontensalden",
+                "Kontenplan"
+              ]
+            },
+            "fr": {
+              "name": "Les comptes en T et le report au grand livre",
+              "description": "L'utilisation des comptes en T pour visualiser les comptes individuels, puis le report des écritures de journal dans le grand livre",
+              "keyConcepts": [
+                "Format du compte en T",
+                "Grand livre",
+                "Processus de report",
+                "Soldes des comptes",
+                "Plan comptable"
+              ]
+            },
+            "ja": {
+              "name": "仕訳帳と元帳",
+              "description": "仕訳帳への取引記録と総勘定元帳への転記プロセスを段階的に学ぶ",
+              "keyConcepts": [
+                "T勘定の形式",
+                "総勘定元帳",
+                "転記の手順",
+                "勘定残高",
+                "勘定科目表"
+              ]
+            },
+            "cs": {
+              "name": "T-účty a zaúčtování do hlavní knihy",
+              "description": "Použití T-účtů pro vizualizaci jednotlivých účtů a proces zaúčtování deníkových zápisů do hlavní knihy pro organizaci dat podle účtů",
+              "keyConcepts": [
+                "Formát T-účtu",
+                "Hlavní kniha",
+                "Proces zaúčtování",
+                "Zůstatky účtů",
+                "Účtová osnova"
+              ]
+            },
+            "hi": {
+              "name": "टी-खाते और पोस्टिंग",
+              "description": "टी-खातों का उपयोग करके जर्नल प्रविष्टियों को खाता बही में स्थानांतरित करें",
+              "keyConcepts": [
+                "टी-खाता प्रारूप",
+                "सामान्य खाता बही",
+                "खतौनी प्रक्रिया",
+                "खाता शेष",
+                "खातों का चार्ट"
+              ]
+            },
+            "ar": {
+              "name": "حسابات T والترحيل إلى دفتر الأستاذ",
+              "description": "افهم كيفية ترحيل قيود اليومية إلى حسابات T في دفتر الأستاذ العام وتتبّع أرصدة الحسابات.",
+              "keyConcepts": [
+                "شكل حساب T",
+                "دفتر الأستاذ العام",
+                "عملية الترحيل",
+                "أرصدة الحسابات",
+                "دليل الحسابات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "T-account format",
+            "General ledger",
+            "Posting process",
+            "Account balances",
+            "Chart of accounts"
+          ]
+        },
+        {
+          "id": "trial-balance",
+          "translations": {
+            "en": {
+              "name": "Trial Balance",
+              "description": "Preparing a trial balance to verify that total debits equal total credits in the ledger, and understanding its limitations in detecting certain types of errors",
+              "keyConcepts": [
+                "Trial balance preparation",
+                "Total debits equal total credits",
+                "Error detection",
+                "Limitations of trial balance",
+                "Unadjusted trial balance"
+              ]
+            },
+            "ru": {
+              "name": "Пробный баланс",
+              "description": "Составление пробного баланса для проверки равенства итоговых дебетовых и кредитовых оборотов в книге и понимание его ограничений в обнаружении определённых типов ошибок",
+              "keyConcepts": [
+                "Подготовка оборотной ведомости",
+                "Равенство итогов дебета и кредита",
+                "Обнаружение ошибок",
+                "Ограничения оборотной ведомости",
+                "Нескорректированная оборотная ведомость"
+              ]
+            },
+            "zh": {
+              "name": "试算平衡表",
+              "description": "编制试算平衡表以验证总账中借方合计等于贷方合计，并理解其在检测某些类型错误方面的局限性",
+              "keyConcepts": [
+                "试算表编制",
+                "借方总额等于贷方总额",
+                "错误检测",
+                "试算表的局限性",
+                "未调整试算表"
+              ]
+            },
+            "es": {
+              "name": "Balanza de comprobación",
+              "description": "Prepare una balanza de comprobación para verificar que los débitos y créditos totales coincidan antes de elaborar los estados financieros",
+              "keyConcepts": [
+                "Preparación del balance de comprobación",
+                "Total de débitos igual a total de créditos",
+                "Detección de errores",
+                "Limitaciones del balance de comprobación",
+                "Balance de comprobación no ajustado"
+              ]
+            },
+            "de": {
+              "name": "Probebilanz",
+              "description": "Erstellen Sie eine Probebilanz zur Überprüfung der Gleichheit von Soll und Haben",
+              "keyConcepts": [
+                "Erstellung der Probebilanz",
+                "Summe Soll gleich Summe Haben",
+                "Fehlererkennung",
+                "Grenzen der Probebilanz",
+                "Unbereinigte Probebilanz"
+              ]
+            },
+            "fr": {
+              "name": "La balance de vérification",
+              "description": "L'établissement d'une balance de vérification pour s'assurer que le total des débits est égal au total des crédits avant la préparation des états financiers",
+              "keyConcepts": [
+                "Préparation de la balance de vérification",
+                "Total des débits égal au total des crédits",
+                "Détection des erreurs",
+                "Limites de la balance de vérification",
+                "Balance de vérification non ajustée"
+              ]
+            },
+            "ja": {
+              "name": "試算表",
+              "description": "試算表を作成し、借方と貸方の合計が一致することを確認する方法を学ぶ",
+              "keyConcepts": [
+                "試算表の作成",
+                "借方合計と貸方合計の一致",
+                "誤りの発見",
+                "試算表の限界",
+                "修正前試算表"
+              ]
+            },
+            "cs": {
+              "name": "Předvaha",
+              "description": "Sestavení předvahy k ověření, že celkové debety odpovídají celkovým kreditům v hlavní knize, a pochopení jejích omezení při odhalování určitých typů chyb",
+              "keyConcepts": [
+                "Příprava předvahy",
+                "Součet má dáti rovná se součtu dal",
+                "Detekce chyb",
+                "Omezení předvahy",
+                "Neupravená předvaha"
+              ]
+            },
+            "hi": {
+              "name": "तलपट",
+              "description": "डेबिट और क्रेडिट शेषों का सत्यापन करने के लिए तलपट तैयार करें",
+              "keyConcepts": [
+                "तलपट तैयारी",
+                "कुल नामे बराबर कुल जमा",
+                "त्रुटि का पता लगाना",
+                "तलपट की सीमाएँ",
+                "असमायोजित तलपट"
+              ]
+            },
+            "ar": {
+              "name": "ميزان المراجعة",
+              "description": "أعدّ ميزان المراجعة للتحقق من تساوي إجمالي الأرصدة المدينة والدائنة قبل إعداد القوائم المالية.",
+              "keyConcepts": [
+                "إعداد ميزان المراجعة",
+                "إجمالي المدين يساوي إجمالي الدائن",
+                "اكتشاف الأخطاء",
+                "حدود ميزان المراجعة",
+                "ميزان المراجعة غير المعدّل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Trial balance preparation",
+            "Total debits equal total credits",
+            "Error detection",
+            "Limitations of trial balance",
+            "Unadjusted trial balance"
+          ]
+        },
+        {
+          "id": "adjusting-entries",
+          "translations": {
+            "en": {
+              "name": "Adjusting Entries",
+              "description": "End-of-period entries that update accounts for accrued revenues, accrued expenses, deferrals, and depreciation to comply with the matching principle",
+              "keyConcepts": [
+                "Accrued revenues",
+                "Accrued expenses",
+                "Prepaid expenses",
+                "Unearned revenue",
+                "Depreciation adjustments",
+                "Adjusted trial balance"
+              ]
+            },
+            "ru": {
+              "name": "Корректирующие проводки",
+              "description": "Проводки на конец периода, обновляющие счета по начисленным доходам, начисленным расходам, отложенным статьям и амортизации в соответствии с принципом соответствия",
+              "keyConcepts": [
+                "Начисленные доходы",
+                "Начисленные расходы",
+                "Расходы будущих периодов",
+                "Доходы будущих периодов",
+                "Корректировки амортизации",
+                "Скорректированная оборотная ведомость"
+              ]
+            },
+            "zh": {
+              "name": "调整分录",
+              "description": "期末分录，用于更新应计收入、应计费用、递延项目和折旧的账户，以遵循配比原则",
+              "keyConcepts": [
+                "应计收入",
+                "应计费用",
+                "预付费用",
+                "预收收入",
+                "折旧调整",
+                "调整后试算表"
+              ]
+            },
+            "es": {
+              "name": "Asientos de ajuste",
+              "description": "Prepare asientos de ajuste al final del período para gastos devengados, ingresos devengados, prepagos y depreciación",
+              "keyConcepts": [
+                "Ingresos devengados",
+                "Gastos devengados",
+                "Gastos prepagados",
+                "Ingresos diferidos",
+                "Ajustes por depreciación",
+                "Balance de comprobación ajustado"
+              ]
+            },
+            "de": {
+              "name": "Abgrenzungsbuchungen",
+              "description": "Erfassen Sie Rechnungsabgrenzungsposten und sonstige Anpassungsbuchungen zum Periodenende",
+              "keyConcepts": [
+                "Aufgelaufene Erträge",
+                "Aufgelaufene Aufwendungen",
+                "Vorausbezahlte Aufwendungen",
+                "Nicht realisierte Erlöse",
+                "Abschreibungskorrekturen",
+                "Bereinigte Probebilanz"
+              ]
+            },
+            "fr": {
+              "name": "Les écritures de régularisation",
+              "description": "Les écritures de fin de période qui mettent à jour les comptes pour les charges à payer, les produits constatés d'avance et les amortissements en application du principe de rattachement",
+              "keyConcepts": [
+                "Produits à recevoir",
+                "Charges à payer",
+                "Charges payées d'avance",
+                "Produits constatés d'avance",
+                "Ajustements d'amortissement",
+                "Balance de vérification ajustée"
+              ]
+            },
+            "ja": {
+              "name": "決算整理仕訳",
+              "description": "期末における見越・繰延の調整仕訳を理解し、発生主義に基づく正確な財務報告を実現する",
+              "keyConcepts": [
+                "未収収益",
+                "未払費用",
+                "前払費用",
+                "前受収益",
+                "減価償却の修正",
+                "修正後試算表"
+              ]
+            },
+            "cs": {
+              "name": "Upravující zápisy",
+              "description": "Zápisy na konci období, které aktualizují účty o časově rozlišené výnosy, náklady, odložené položky a odpisy v souladu s principem přiřazování",
+              "keyConcepts": [
+                "Časově rozlišené výnosy",
+                "Časově rozlišené náklady",
+                "Náklady příštích období",
+                "Výnosy příštích období",
+                "Úpravy odpisů",
+                "Upravená předvaha"
+              ]
+            },
+            "hi": {
+              "name": "समायोजन प्रविष्टियाँ",
+              "description": "उपार्जन, पूर्वभुगतान और मूल्यह्रास के लिए अवधि-अंत समायोजन प्रविष्टियाँ तैयार करें",
+              "keyConcepts": [
+                "उपार्जित आय",
+                "उपार्जित व्यय",
+                "पूर्वदत्त व्यय",
+                "अनुपार्जित आय",
+                "मूल्यह्रास समायोजन",
+                "समायोजित तलपट"
+              ]
+            },
+            "ar": {
+              "name": "قيود التسوية",
+              "description": "تعلّم كيفية تسجيل قيود التسوية لمعالجة الإيرادات والمصروفات المستحقة والمقدمة في نهاية الفترة.",
+              "keyConcepts": [
+                "إيرادات مستحقة",
+                "مصروفات مستحقة",
+                "مصروفات مدفوعة مقدماً",
+                "إيرادات غير مكتسبة",
+                "تسويات الإهلاك",
+                "ميزان المراجعة المعدّل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Accrued revenues",
+            "Accrued expenses",
+            "Prepaid expenses",
+            "Unearned revenue",
+            "Depreciation adjustments",
+            "Adjusted trial balance"
+          ]
+        },
+        {
+          "id": "closing-entries",
+          "translations": {
+            "en": {
+              "name": "Closing Entries",
+              "description": "The process of transferring temporary account balances — revenues, expenses, and dividends — to retained earnings to prepare accounts for the next period",
+              "keyConcepts": [
+                "Temporary accounts",
+                "Permanent accounts",
+                "Income summary",
+                "Retained earnings",
+                "Post-closing trial balance"
+              ]
+            },
+            "ru": {
+              "name": "Закрывающие проводки",
+              "description": "Процесс переноса остатков временных счетов — доходов, расходов и дивидендов — в нераспределённую прибыль для подготовки счетов к следующему периоду",
+              "keyConcepts": [
+                "Временные счета",
+                "Постоянные счета",
+                "Сводный счёт доходов и расходов",
+                "Нераспределённая прибыль",
+                "Оборотная ведомость после закрытия"
+              ]
+            },
+            "zh": {
+              "name": "结账分录",
+              "description": "将临时账户余额——收入、费用和股利——转入留存收益以准备下一期间账户的过程",
+              "keyConcepts": [
+                "临时账户",
+                "永久账户",
+                "收入汇总",
+                "留存收益",
+                "结账后试算表"
+              ]
+            },
+            "es": {
+              "name": "Asientos de cierre",
+              "description": "Cierre las cuentas temporales de ingresos, gastos y dividendos al final del período, transfiriendo los saldos a utilidades retenidas",
+              "keyConcepts": [
+                "Cuentas temporales",
+                "Cuentas permanentes",
+                "Resumen de ingresos",
+                "Utilidades retenidas",
+                "Balance de comprobación posterior al cierre"
+              ]
+            },
+            "de": {
+              "name": "Abschlussbuchungen",
+              "description": "Schließen Sie temporäre Konten ab und übertragen Sie den Jahresüberschuss in das Eigenkapital",
+              "keyConcepts": [
+                "Temporäre Konten",
+                "Permanente Konten",
+                "Gewinn- und Verlustkonto",
+                "Gewinnvortrag",
+                "Schlussbilanz nach Abschluss"
+              ]
+            },
+            "fr": {
+              "name": "Les écritures de clôture",
+              "description": "Le processus de transfert des soldes des comptes temporaires vers les capitaux propres pour préparer les comptes au nouvel exercice",
+              "keyConcepts": [
+                "Comptes temporaires",
+                "Comptes permanents",
+                "Résumé des résultats",
+                "Bénéfices non distribués",
+                "Balance de vérification après clôture"
+              ]
+            },
+            "ja": {
+              "name": "帳簿の締切",
+              "description": "一時勘定の締切手続きと新会計期間の準備プロセスを学ぶ",
+              "keyConcepts": [
+                "一時勘定",
+                "永久勘定",
+                "損益勘定",
+                "繰越利益剰余金",
+                "締切後試算表"
+              ]
+            },
+            "cs": {
+              "name": "Uzávěrkové zápisy",
+              "description": "Proces převodu zůstatků dočasných účtů — výnosů, nákladů a dividend — do nerozděleného zisku k přípravě účtů na další období",
+              "keyConcepts": [
+                "Dočasné účty",
+                "Trvalé účty",
+                "Účet výsledku hospodaření",
+                "Nerozdělený zisk",
+                "Předvaha po uzávěrce"
+              ]
+            },
+            "hi": {
+              "name": "समापन प्रविष्टियाँ",
+              "description": "अस्थायी खातों को बंद करने और प्रतिधारित आय को अद्यतन करने की प्रक्रिया सीखें",
+              "keyConcepts": [
+                "अस्थायी खाते",
+                "स्थायी खाते",
+                "आय सारांश",
+                "प्रतिधारित आय",
+                "समापन-पश्चात तलपट"
+              ]
+            },
+            "ar": {
+              "name": "قيود الإقفال",
+              "description": "افهم كيفية إقفال الحسابات المؤقتة في نهاية الفترة المحاسبية وترحيل صافي الدخل إلى الأرباح المحتجزة.",
+              "keyConcepts": [
+                "الحسابات المؤقتة",
+                "الحسابات الدائمة",
+                "ملخص الدخل",
+                "الأرباح المحتجزة",
+                "ميزان المراجعة بعد الإقفال"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Temporary accounts",
+            "Permanent accounts",
+            "Income summary",
+            "Retained earnings",
+            "Post-closing trial balance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial-statements",
+      "translations": {
+        "en": {
+          "name": "Financial Statements",
+          "description": "The four primary financial statements that communicate a company's financial position, performance, and cash flows to stakeholders"
+        },
+        "ru": {
+          "name": "Финансовая отчётность",
+          "description": "Четыре основных финансовых отчёта, передающих заинтересованным сторонам информацию о финансовом положении, результатах деятельности и денежных потоках компании"
+        },
+        "zh": {
+          "name": "财务报表",
+          "description": "向利益相关者传达公司财务状况、经营业绩和现金流量的四份主要财务报表"
+        },
+        "es": {
+          "name": "Estados financieros",
+          "description": "Prepare y analice los cuatro estados financieros principales que comunican la situación y el desempeño económico de una empresa"
+        },
+        "de": {
+          "name": "Jahresabschluss",
+          "description": "Erstellen und interpretieren Sie die wichtigsten Abschlussunterlagen – Gewinn- und Verlustrechnung, Bilanz, Eigenkapitalveränderungsrechnung und Kapitalflussrechnung"
+        },
+        "fr": {
+          "name": "Les états financiers",
+          "description": "Les quatre principaux états financiers qui communiquent la santé financière et la performance d'une entreprise aux parties prenantes"
+        },
+        "ja": {
+          "name": "財務諸表",
+          "description": "損益計算書、貸借対照表、キャッシュフロー計算書など主要財務諸表の作成方法と読み方を学ぶ"
+        },
+        "cs": {
+          "name": "Finanční výkazy",
+          "description": "Čtyři hlavní finanční výkazy, které informují o finanční situaci, výkonnosti a peněžních tocích podniku"
+        },
+        "hi": {
+          "name": "वित्तीय विवरण",
+          "description": "प्रमुख वित्तीय विवरणों को तैयार करना और उनकी व्याख्या करना सीखें"
+        },
+        "ar": {
+          "name": "القوائم المالية",
+          "description": "أعدّ وحلّل القوائم المالية الأربع الرئيسية التي تعكس المركز المالي للمنشأة وأداءها وتدفقاتها النقدية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "income-statement",
+          "translations": {
+            "en": {
+              "name": "Income Statement",
+              "description": "The financial statement that reports revenues earned and expenses incurred over a period, showing the net income or net loss that measures a company's profitability",
+              "keyConcepts": [
+                "Revenues",
+                "Expenses",
+                "Net income",
+                "Gross profit",
+                "Operating income",
+                "Earnings per share"
+              ]
+            },
+            "ru": {
+              "name": "Отчёт о прибылях и убытках",
+              "description": "Финансовый отчёт, отражающий заработанные доходы и понесённые расходы за период, показывающий чистую прибыль или чистый убыток как меру рентабельности компании",
+              "keyConcepts": [
+                "Выручка",
+                "Расходы",
+                "Чистая прибыль",
+                "Валовая прибыль",
+                "Операционная прибыль",
+                "Прибыль на акцию"
+              ]
+            },
+            "zh": {
+              "name": "利润表",
+              "description": "报告一段时期内所获收入和发生费用的财务报表，显示衡量公司盈利能力的净利润或净亏损",
+              "keyConcepts": [
+                "收入",
+                "费用",
+                "净利润",
+                "毛利润",
+                "营业利润",
+                "每股收益"
+              ]
+            },
+            "es": {
+              "name": "Estado de resultados",
+              "description": "Elabore un estado de resultados que presente ingresos, gastos y utilidad neta de un período contable",
+              "keyConcepts": [
+                "Ingresos",
+                "Gastos",
+                "Utilidad neta",
+                "Utilidad bruta",
+                "Utilidad operativa",
+                "Ganancia por acción"
+              ]
+            },
+            "de": {
+              "name": "Gewinn- und Verlustrechnung",
+              "description": "Erstellen Sie eine Gewinn- und Verlustrechnung, die Erträge und Aufwendungen gegenüberstellt, um den Periodenerfolg eines Unternehmens darzustellen",
+              "keyConcepts": [
+                "Umsatzerlöse",
+                "Aufwendungen",
+                "Jahresüberschuss",
+                "Bruttogewinn",
+                "Betriebsergebnis",
+                "Gewinn je Aktie"
+              ]
+            },
+            "fr": {
+              "name": "Le compte de résultat",
+              "description": "L'état financier qui présente les produits réalisés et les charges engagées sur une période pour déterminer le bénéfice net ou la perte nette",
+              "keyConcepts": [
+                "Produits",
+                "Charges",
+                "Résultat net",
+                "Marge brute",
+                "Résultat d'exploitation",
+                "Bénéfice par action"
+              ]
+            },
+            "ja": {
+              "name": "損益計算書",
+              "description": "収益・費用・利益を報告する損益計算書の構成と作成手順を学ぶ",
+              "keyConcepts": [
+                "収益",
+                "費用",
+                "当期純利益",
+                "売上総利益",
+                "営業利益",
+                "一株当たり利益"
+              ]
+            },
+            "cs": {
+              "name": "Výkaz zisku a ztráty",
+              "description": "Finanční výkaz uvádějící dosažené výnosy a vzniklé náklady za období, zobrazující čistý zisk nebo ztrátu měřící rentabilitu podniku",
+              "keyConcepts": [
+                "Výnosy",
+                "Náklady",
+                "Čistý zisk",
+                "Hrubý zisk",
+                "Provozní zisk",
+                "Zisk na akcii"
+              ]
+            },
+            "hi": {
+              "name": "आय विवरण",
+              "description": "राजस्व, व्यय और शुद्ध आय दर्शाने वाला आय विवरण तैयार करें और व्याख्या करें",
+              "keyConcepts": [
+                "राजस्व",
+                "व्यय",
+                "शुद्ध आय",
+                "सकल लाभ",
+                "परिचालन आय",
+                "प्रति शेयर आय"
+              ]
+            },
+            "ar": {
+              "name": "قائمة الدخل",
+              "description": "أعدّ قائمة الدخل التي تلخّص الإيرادات والمصروفات وصافي الربح أو الخسارة خلال فترة زمنية محددة.",
+              "keyConcepts": [
+                "الإيرادات",
+                "المصروفات",
+                "صافي الدخل",
+                "إجمالي الربح",
+                "الربح التشغيلي",
+                "ربحية السهم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Revenues",
+            "Expenses",
+            "Net income",
+            "Gross profit",
+            "Operating income",
+            "Earnings per share"
+          ]
+        },
+        {
+          "id": "balance-sheet",
+          "translations": {
+            "en": {
+              "name": "Balance Sheet",
+              "description": "The financial statement that presents a snapshot of a company's assets, liabilities, and equity at a specific point in time, reflecting the accounting equation",
+              "keyConcepts": [
+                "Current assets",
+                "Non-current assets",
+                "Current liabilities",
+                "Long-term liabilities",
+                "Shareholders' equity",
+                "Classified balance sheet"
+              ]
+            },
+            "ru": {
+              "name": "Бухгалтерский баланс",
+              "description": "Финансовый отчёт, представляющий моментальный снимок активов, обязательств и капитала компании на определённую дату, отражающий бухгалтерское уравнение",
+              "keyConcepts": [
+                "Оборотные активы",
+                "Внеоборотные активы",
+                "Краткосрочные обязательства",
+                "Долгосрочные обязательства",
+                "Акционерный капитал",
+                "Классифицированный баланс"
+              ]
+            },
+            "zh": {
+              "name": "资产负债表",
+              "description": "在特定时间点呈现公司资产、负债和权益快照的财务报表，反映会计等式",
+              "keyConcepts": [
+                "流动资产",
+                "非流动资产",
+                "流动负债",
+                "长期负债",
+                "股东权益",
+                "分类资产负债表"
+              ]
+            },
+            "es": {
+              "name": "Balance general",
+              "description": "Prepare un balance que muestre los activos, pasivos y patrimonio a una fecha determinada",
+              "keyConcepts": [
+                "Activos corrientes",
+                "Activos no corrientes",
+                "Pasivos corrientes",
+                "Pasivos a largo plazo",
+                "Patrimonio de los accionistas",
+                "Balance clasificado"
+              ]
+            },
+            "de": {
+              "name": "Bilanz",
+              "description": "Erstellen Sie eine Bilanz, die eine Momentaufnahme der Aktiva, Passiva und des Eigenkapitals zu einem bestimmten Stichtag liefert",
+              "keyConcepts": [
+                "Umlaufvermögen",
+                "Anlagevermögen",
+                "Kurzfristige Verbindlichkeiten",
+                "Langfristige Verbindlichkeiten",
+                "Eigenkapital der Anteilseigner",
+                "Gliederungsbilanz"
+              ]
+            },
+            "fr": {
+              "name": "Le bilan",
+              "description": "L'état financier qui présente une photographie de la situation patrimoniale de l'entreprise à une date donnée selon l'équation Actif = Passif + Capitaux propres",
+              "keyConcepts": [
+                "Actifs courants",
+                "Actifs non courants",
+                "Passifs courants",
+                "Passifs à long terme",
+                "Capitaux propres des actionnaires",
+                "Bilan classifié"
+              ]
+            },
+            "ja": {
+              "name": "貸借対照表",
+              "description": "企業の財政状態を示す貸借対照表の構成要素と様式を理解する",
+              "keyConcepts": [
+                "流動資産",
+                "固定資産",
+                "流動負債",
+                "固定負債",
+                "株主資本",
+                "区分式貸借対照表"
+              ]
+            },
+            "cs": {
+              "name": "Rozvaha",
+              "description": "Finanční výkaz představující momentku aktiv, závazků a vlastního kapitálu podniku k určitému datu, odrážející účetní rovnici",
+              "keyConcepts": [
+                "Oběžná aktiva",
+                "Dlouhodobá aktiva",
+                "Krátkodobé závazky",
+                "Dlouhodobé závazky",
+                "Vlastní kapitál akcionářů",
+                "Klasifikovaná rozvaha"
+              ]
+            },
+            "hi": {
+              "name": "तुलन पत्र",
+              "description": "संपत्ति, देनदारियों और स्वामी की पूँजी को दर्शाने वाला तुलन पत्र तैयार करें",
+              "keyConcepts": [
+                "चालू संपत्तियाँ",
+                "गैर-चालू संपत्तियाँ",
+                "चालू देनदारियाँ",
+                "दीर्घकालिक देनदारियाँ",
+                "शेयरधारकों की पूँजी",
+                "वर्गीकृत तुलन पत्र"
+              ]
+            },
+            "ar": {
+              "name": "الميزانية العمومية",
+              "description": "افهم تركيب الميزانية العمومية التي تعرض الأصول والالتزامات وحقوق الملكية في لحظة زمنية معينة.",
+              "keyConcepts": [
+                "الأصول المتداولة",
+                "الأصول غير المتداولة",
+                "الالتزامات المتداولة",
+                "الالتزامات طويلة الأجل",
+                "حقوق المساهمين",
+                "الميزانية العمومية المصنّفة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Current assets",
+            "Non-current assets",
+            "Current liabilities",
+            "Long-term liabilities",
+            "Shareholders' equity",
+            "Classified balance sheet"
+          ]
+        },
+        {
+          "id": "cash-flow-statement",
+          "translations": {
+            "en": {
+              "name": "Statement of Cash Flows",
+              "description": "The financial statement that tracks actual cash inflows and outflows organized into operating, investing, and financing activities over a period",
+              "keyConcepts": [
+                "Operating activities",
+                "Investing activities",
+                "Financing activities",
+                "Direct vs indirect method",
+                "Free cash flow"
+              ]
+            },
+            "ru": {
+              "name": "Отчёт о движении денежных средств",
+              "description": "Финансовый отчёт, отслеживающий фактические поступления и выплаты денежных средств, распределённые по операционной, инвестиционной и финансовой деятельности за период",
+              "keyConcepts": [
+                "Операционная деятельность",
+                "Инвестиционная деятельность",
+                "Финансовая деятельность",
+                "Прямой и косвенный методы",
+                "Свободный денежный поток"
+              ]
+            },
+            "zh": {
+              "name": "现金流量表",
+              "description": "追踪一段时期内按经营活动、投资活动和筹资活动分类的实际现金流入和流出的财务报表",
+              "keyConcepts": [
+                "经营活动",
+                "投资活动",
+                "筹资活动",
+                "直接法与间接法",
+                "自由现金流"
+              ]
+            },
+            "es": {
+              "name": "Estado de flujos de efectivo",
+              "description": "Clasifique los flujos de efectivo en actividades operativas, de inversión y de financiamiento para evaluar la generación de efectivo de la empresa",
+              "keyConcepts": [
+                "Actividades operativas",
+                "Actividades de inversión",
+                "Actividades de financiamiento",
+                "Método directo vs indirecto",
+                "Flujo de caja libre"
+              ]
+            },
+            "de": {
+              "name": "Kapitalflussrechnung",
+              "description": "Klassifizieren Sie Geldströme in operative, investive und Finanzierungstätigkeit, um die Liquiditätsentwicklung eines Unternehmens zu analysieren",
+              "keyConcepts": [
+                "Betriebliche Tätigkeit",
+                "Investitionstätigkeit",
+                "Finanzierungstätigkeit",
+                "Direkte vs indirekte Methode",
+                "Freier Cashflow"
+              ]
+            },
+            "fr": {
+              "name": "Le tableau des flux de trésorerie",
+              "description": "L'état financier qui retrace les entrées et sorties réelles de trésorerie liées aux activités d'exploitation, d'investissement et de financement",
+              "keyConcepts": [
+                "Activités opérationnelles",
+                "Activités d'investissement",
+                "Activités de financement",
+                "Méthode directe vs indirecte",
+                "Flux de trésorerie disponible"
+              ]
+            },
+            "ja": {
+              "name": "キャッシュフロー計算書",
+              "description": "営業・投資・財務活動に分類されるキャッシュフロー計算書の作成方法を学ぶ",
+              "keyConcepts": [
+                "営業活動",
+                "投資活動",
+                "財務活動",
+                "直接法と間接法",
+                "フリーキャッシュフロー"
+              ]
+            },
+            "cs": {
+              "name": "Výkaz peněžních toků",
+              "description": "Finanční výkaz sledující skutečné příjmy a výdaje peněžních prostředků členěné na provozní, investiční a finanční činnost za období",
+              "keyConcepts": [
+                "Provozní činnost",
+                "Investiční činnost",
+                "Finanční činnost",
+                "Přímá vs nepřímá metoda",
+                "Volný peněžní tok"
+              ]
+            },
+            "hi": {
+              "name": "नकदी प्रवाह विवरण",
+              "description": "संचालन, निवेश और वित्तपोषण गतिविधियों से नकदी प्रवाह का विवरण तैयार करें",
+              "keyConcepts": [
+                "परिचालन गतिविधियाँ",
+                "निवेश गतिविधियाँ",
+                "वित्तपोषण गतिविधियाँ",
+                "प्रत्यक्ष बनाम अप्रत्यक्ष विधि",
+                "मुक्त नकदी प्रवाह"
+              ]
+            },
+            "ar": {
+              "name": "قائمة التدفقات النقدية",
+              "description": "حلّل التدفقات النقدية الداخلة والخارجة مصنّفةً إلى أنشطة تشغيلية واستثمارية وتمويلية.",
+              "keyConcepts": [
+                "الأنشطة التشغيلية",
+                "الأنشطة الاستثمارية",
+                "الأنشطة التمويلية",
+                "الطريقة المباشرة مقابل غير المباشرة",
+                "التدفق النقدي الحر"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Operating activities",
+            "Investing activities",
+            "Financing activities",
+            "Direct vs indirect method",
+            "Free cash flow"
+          ]
+        },
+        {
+          "id": "statement-of-equity",
+          "translations": {
+            "en": {
+              "name": "Statement of Shareholders' Equity",
+              "description": "The financial statement that shows changes in each component of equity — contributed capital, retained earnings, and other items — during the period",
+              "keyConcepts": [
+                "Contributed capital",
+                "Retained earnings",
+                "Dividends declared",
+                "Treasury stock",
+                "Comprehensive income"
+              ]
+            },
+            "ru": {
+              "name": "Отчёт об изменениях в капитале",
+              "description": "Финансовый отчёт, показывающий изменения в каждом компоненте собственного капитала — вложенном капитале, нераспределённой прибыли и прочих статьях — за период",
+              "keyConcepts": [
+                "Внесённый капитал",
+                "Нераспределённая прибыль",
+                "Объявленные дивиденды",
+                "Казначейские акции",
+                "Совокупный доход"
+              ]
+            },
+            "zh": {
+              "name": "股东权益变动表",
+              "description": "显示权益各组成部分——实收资本、留存收益和其他项目——在期间内变动的财务报表",
+              "keyConcepts": [
+                "实收资本",
+                "留存收益",
+                "已宣告股利",
+                "库存股",
+                "综合收益"
+              ]
+            },
+            "es": {
+              "name": "Estado de cambios en el patrimonio",
+              "description": "Registre los cambios en el patrimonio de los propietarios debidos a utilidades, pérdidas, aportes y distribuciones durante el período",
+              "keyConcepts": [
+                "Capital aportado",
+                "Utilidades retenidas",
+                "Dividendos declarados",
+                "Acciones en tesorería",
+                "Resultado integral"
+              ]
+            },
+            "de": {
+              "name": "Eigenkapitalveränderungsrechnung",
+              "description": "Verfolgen Sie die Veränderungen des Eigenkapitals – einschließlich Einlagen, Entnahmen und des Periodenergebnisses – im Berichtszeitraum",
+              "keyConcepts": [
+                "Gezeichnetes Kapital",
+                "Gewinnvortrag",
+                "Beschlossene Dividenden",
+                "Eigene Anteile",
+                "Gesamtergebnis"
+              ]
+            },
+            "fr": {
+              "name": "L'état de variation des capitaux propres",
+              "description": "L'état financier qui présente les variations de chaque composante des capitaux propres au cours de la période",
+              "keyConcepts": [
+                "Capital apporté",
+                "Bénéfices non distribués",
+                "Dividendes déclarés",
+                "Actions propres",
+                "Résultat global"
+              ]
+            },
+            "ja": {
+              "name": "株主資本等変動計算書",
+              "description": "資本の変動を示す株主資本等変動計算書の役割と内容を理解する",
+              "keyConcepts": [
+                "払込資本",
+                "繰越利益剰余金",
+                "宣言済配当金",
+                "自己株式",
+                "包括利益"
+              ]
+            },
+            "cs": {
+              "name": "Výkaz vlastního kapitálu",
+              "description": "Finanční výkaz zobrazující změny v jednotlivých složkách vlastního kapitálu — vloženém kapitálu, nerozděleném zisku a dalších položkách — za dané období",
+              "keyConcepts": [
+                "Vložený kapitál",
+                "Nerozdělený zisk",
+                "Vyhlášené dividendy",
+                "Vlastní akcie",
+                "Úplný výsledek hospodaření"
+              ]
+            },
+            "hi": {
+              "name": "स्वामी की पूँजी का विवरण",
+              "description": "एक अवधि में स्वामी की पूँजी में परिवर्तनों को ट्रैक और रिपोर्ट करें",
+              "keyConcepts": [
+                "अंशदान पूँजी",
+                "प्रतिधारित आय",
+                "घोषित लाभांश",
+                "स्व-शेयर",
+                "व्यापक आय"
+              ]
+            },
+            "ar": {
+              "name": "قائمة التغيرات في حقوق المساهمين",
+              "description": "تتبّع التغيرات في حقوق المساهمين خلال الفترة، بما في ذلك الأرباح المحتجزة وإصدارات الأسهم وتوزيعات الأرباح.",
+              "keyConcepts": [
+                "رأس المال المساهم به",
+                "الأرباح المحتجزة",
+                "توزيعات الأرباح المعلنة",
+                "أسهم الخزينة",
+                "الدخل الشامل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Contributed capital",
+            "Retained earnings",
+            "Dividends declared",
+            "Treasury stock",
+            "Comprehensive income"
+          ]
+        },
+        {
+          "id": "financial-statement-relationships",
+          "translations": {
+            "en": {
+              "name": "Financial Statement Relationships",
+              "description": "How the four financial statements interconnect — net income flows to equity, equity links to the balance sheet, and the cash flow statement reconciles net income to cash",
+              "keyConcepts": [
+                "Articulation of financial statements",
+                "Net income to retained earnings",
+                "Balance sheet equation check",
+                "Cash vs accrual reconciliation"
+              ]
+            },
+            "ru": {
+              "name": "Взаимосвязь финансовых отчётов",
+              "description": "Как четыре финансовых отчёта связаны между собой — чистая прибыль переходит в капитал, капитал связан с балансом, а отчёт о движении денежных средств сверяет чистую прибыль с наличностью",
+              "keyConcepts": [
+                "Взаимосвязь финансовых отчётов",
+                "Чистая прибыль и нераспределённая прибыль",
+                "Проверка балансового уравнения",
+                "Сверка кассового и начисленного методов"
+              ]
+            },
+            "zh": {
+              "name": "财务报表之间的关系",
+              "description": "四份财务报表如何相互关联——净利润流入权益，权益与资产负债表挂钩，现金流量表将净利润与现金进行调节",
+              "keyConcepts": [
+                "财务报表之间的勾稽关系",
+                "净利润转入留存收益",
+                "资产负债表等式验证",
+                "现金制与权责发生制的调节"
+              ]
+            },
+            "es": {
+              "name": "Relación entre los estados financieros",
+              "description": "Analice cómo se interconectan el estado de resultados, el balance general, el estado de flujos de efectivo y el estado de capital contable",
+              "keyConcepts": [
+                "Articulación de los estados financieros",
+                "De la utilidad neta a las utilidades retenidas",
+                "Verificación de la ecuación del balance",
+                "Conciliación entre caja y devengo"
+              ]
+            },
+            "de": {
+              "name": "Zusammenhänge der Jahresabschlüsse",
+              "description": "Verstehen Sie die Verknüpfungen zwischen Bilanz, Gewinn- und Verlustrechnung und Kapitalflussrechnung",
+              "keyConcepts": [
+                "Zusammenhang der Finanzberichte",
+                "Jahresüberschuss und Gewinnvortrag",
+                "Prüfung der Bilanzgleichung",
+                "Abstimmung Bar- und Periodenrechnung"
+              ]
+            },
+            "fr": {
+              "name": "Les relations entre les états financiers",
+              "description": "Comment les quatre états financiers s'articulent entre eux — le résultat net alimente les capitaux propres qui équilibrent le bilan, et les variations de trésorerie sont rapprochées du bilan",
+              "keyConcepts": [
+                "Articulation des états financiers",
+                "Du résultat net aux bénéfices non distribués",
+                "Vérification de l'équation du bilan",
+                "Rapprochement trésorerie et comptabilité d'engagement"
+              ]
+            },
+            "ja": {
+              "name": "財務諸表の注記",
+              "description": "財務諸表に付随する注記の重要性と開示内容について学ぶ",
+              "keyConcepts": [
+                "財務諸表の連携",
+                "当期純利益から繰越利益剰余金へ",
+                "貸借対照表の等式確認",
+                "現金主義と発生主義の調整"
+              ]
+            },
+            "cs": {
+              "name": "Vazby mezi finančními výkazy",
+              "description": "Jak se čtyři finanční výkazy vzájemně propojují — čistý zisk plyne do vlastního kapitálu, kapitál se promítá v rozvaze a výkaz peněžních toků slaďuje zisk s hotovostí",
+              "keyConcepts": [
+                "Provázanost finančních výkazů",
+                "Čistý zisk a nerozdělený zisk",
+                "Kontrola bilanční rovnice",
+                "Srovnání hotovostního a akruálního základu"
+              ]
+            },
+            "hi": {
+              "name": "वित्तीय विवरणों के अंतर्संबंध",
+              "description": "विभिन्न वित्तीय विवरणों के बीच संख्यात्मक और तार्किक संबंधों को समझें",
+              "keyConcepts": [
+                "वित्तीय विवरणों की परस्पर संबद्धता",
+                "शुद्ध आय से प्रतिधारित आय",
+                "तुलन पत्र समीकरण की जाँच",
+                "नकद बनाम उपार्जन सामंजस्य"
+              ]
+            },
+            "ar": {
+              "name": "العلاقات بين القوائم المالية",
+              "description": "افهم كيف ترتبط القوائم المالية الأربع ببعضها وكيف تتدفق الأرقام من قائمة إلى أخرى.",
+              "keyConcepts": [
+                "ترابط القوائم المالية",
+                "من صافي الدخل إلى الأرباح المحتجزة",
+                "التحقق من معادلة الميزانية",
+                "التسوية بين الأساس النقدي وأساس الاستحقاق"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Articulation of financial statements",
+            "Net income to retained earnings",
+            "Balance sheet equation check",
+            "Cash vs accrual reconciliation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assets-and-liabilities",
+      "translations": {
+        "en": {
+          "name": "Assets & Liabilities",
+          "description": "Detailed accounting treatment of major asset and liability categories, including valuation methods, depreciation, inventory, and long-term obligations"
+        },
+        "ru": {
+          "name": "Активы и обязательства",
+          "description": "Подробный бухгалтерский учёт основных категорий активов и обязательств, включая методы оценки, амортизацию, запасы и долгосрочные обязательства"
+        },
+        "zh": {
+          "name": "资产与负债",
+          "description": "主要资产和负债类别的详细会计处理，包括估值方法、折旧、存货和长期债务"
+        },
+        "es": {
+          "name": "Activos y pasivos",
+          "description": "Profundice en la contabilización de los principales rubros del balance: inventarios, activos fijos, cuentas por cobrar y obligaciones a corto y largo plazo"
+        },
+        "de": {
+          "name": "Vermögenswerte und Verbindlichkeiten",
+          "description": "Untersuchen Sie die Bilanzierung von Vermögensgegenständen und Schulden nach Rechnungslegungsstandards"
+        },
+        "fr": {
+          "name": "Actifs et passifs",
+          "description": "Le traitement comptable détaillé des principales catégories d'actifs et de passifs que toute entreprise gère au quotidien"
+        },
+        "ja": {
+          "name": "資産と負債",
+          "description": "流動・固定資産および負債の分類・測定・報告方法を詳しく学ぶ"
+        },
+        "cs": {
+          "name": "Aktiva a pasiva",
+          "description": "Podrobné účetní zachycení hlavních kategorií aktiv a závazků, včetně metod oceňování, odpisů, zásob a dlouhodobých závazků"
+        },
+        "hi": {
+          "name": "संपत्ति और देनदारियाँ",
+          "description": "संपत्तियों और देनदारियों के विभिन्न प्रकारों का लेखांकन और मूल्यांकन सीखें"
+        },
+        "ar": {
+          "name": "الأصول والالتزامات",
+          "description": "تعمّق في المحاسبة عن الأصول والالتزامات، بما في ذلك طرق الإهلاك وتقييم المخزون والذمم المدينة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "current-vs-non-current-assets",
+          "translations": {
+            "en": {
+              "name": "Current vs Non-Current Assets",
+              "description": "Distinguishing between assets expected to be converted to cash within one year and long-lived assets used over multiple periods, and their balance sheet presentation",
+              "keyConcepts": [
+                "Current assets",
+                "Non-current assets",
+                "Liquidity classification",
+                "Property plant and equipment",
+                "Intangible assets"
+              ]
+            },
+            "ru": {
+              "name": "Оборотные и внеоборотные активы",
+              "description": "Разграничение активов, которые предполагается обратить в денежные средства в течение года, и долгосрочных активов, используемых в нескольких периодах, и их представление в балансе",
+              "keyConcepts": [
+                "Оборотные активы",
+                "Внеоборотные активы",
+                "Классификация по ликвидности",
+                "Основные средства",
+                "Нематериальные активы"
+              ]
+            },
+            "zh": {
+              "name": "流动资产与非流动资产",
+              "description": "区分预计在一年内转化为现金的资产和跨多个期间使用的长期资产，及其在资产负债表中的列报",
+              "keyConcepts": [
+                "流动资产",
+                "非流动资产",
+                "流动性分类",
+                "固定资产",
+                "无形资产"
+              ]
+            },
+            "es": {
+              "name": "Activos corrientes vs. no corrientes",
+              "description": "Clasifique los activos según su liquidez y horizonte temporal, diferenciando entre activos corrientes de corto plazo y activos no corrientes de largo plazo",
+              "keyConcepts": [
+                "Activos corrientes",
+                "Activos no corrientes",
+                "Clasificación por liquidez",
+                "Propiedad, planta y equipo",
+                "Activos intangibles"
+              ]
+            },
+            "de": {
+              "name": "Umlauf- vs. Anlagevermögen",
+              "description": "Unterscheiden Sie zwischen kurzfristigen und langfristigen Vermögenswerten und deren Bilanzierung",
+              "keyConcepts": [
+                "Umlaufvermögen",
+                "Anlagevermögen",
+                "Liquiditätsklassifikation",
+                "Sachanlagen",
+                "Immaterielle Vermögenswerte"
+              ]
+            },
+            "fr": {
+              "name": "Actifs courants et non courants",
+              "description": "La distinction entre les actifs destinés à être convertis en trésorerie ou consommés dans l'année et les immobilisations à long terme",
+              "keyConcepts": [
+                "Actifs courants",
+                "Actifs non courants",
+                "Classification par liquidité",
+                "Immobilisations corporelles",
+                "Immobilisations incorporelles"
+              ]
+            },
+            "ja": {
+              "name": "流動資産",
+              "description": "現金、売掛金、棚卸資産など主要な流動資産の認識と評価方法を学ぶ",
+              "keyConcepts": [
+                "流動資産",
+                "固定資産",
+                "流動性による分類",
+                "有形固定資産",
+                "無形資産"
+              ]
+            },
+            "cs": {
+              "name": "Oběžná vs. dlouhodobá aktiva",
+              "description": "Rozlišení mezi aktivy očekávanými k přeměně na hotovost do jednoho roku a dlouhodobě používanými aktivy a jejich prezentace v rozvaze",
+              "keyConcepts": [
+                "Oběžná aktiva",
+                "Dlouhodobá aktiva",
+                "Klasifikace podle likvidity",
+                "Pozemky, budovy a zařízení",
+                "Nehmotná aktiva"
+              ]
+            },
+            "hi": {
+              "name": "चालू बनाम गैर-चालू संपत्ति",
+              "description": "अल्पकालिक और दीर्घकालिक संपत्तियों के वर्गीकरण और लेखांकन उपचार को समझें",
+              "keyConcepts": [
+                "चालू संपत्तियाँ",
+                "गैर-चालू संपत्तियाँ",
+                "तरलता वर्गीकरण",
+                "भूमि, भवन और उपकरण",
+                "अमूर्त संपत्तियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الأصول المتداولة وغير المتداولة",
+              "description": "ميّز بين الأصول المتداولة القابلة للتحويل إلى نقد خلال سنة والأصول غير المتداولة طويلة الأجل.",
+              "keyConcepts": [
+                "الأصول المتداولة",
+                "الأصول غير المتداولة",
+                "التصنيف حسب السيولة",
+                "الممتلكات والمنشآت والمعدات",
+                "الأصول غير الملموسة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Current assets",
+            "Non-current assets",
+            "Liquidity classification",
+            "Property plant and equipment",
+            "Intangible assets"
+          ]
+        },
+        {
+          "id": "depreciation",
+          "translations": {
+            "en": {
+              "name": "Depreciation Methods",
+              "description": "Systematic allocation of the cost of tangible long-lived assets over their useful lives using straight-line, declining balance, and units-of-production methods",
+              "keyConcepts": [
+                "Straight-line depreciation",
+                "Declining balance method",
+                "Units-of-production method",
+                "Salvage value",
+                "Accumulated depreciation",
+                "Book value"
+              ]
+            },
+            "ru": {
+              "name": "Методы амортизации",
+              "description": "Систематическое распределение стоимости материальных долгосрочных активов на протяжении срока их полезного использования линейным методом, методом уменьшающегося остатка и методом единиц продукции",
+              "keyConcepts": [
+                "Линейный метод амортизации",
+                "Метод уменьшаемого остатка",
+                "Метод единиц продукции",
+                "Ликвидационная стоимость",
+                "Накопленная амортизация",
+                "Балансовая стоимость"
+              ]
+            },
+            "zh": {
+              "name": "折旧方法",
+              "description": "使用直线法、余额递减法和产量法将有形长期资产的成本在其使用寿命内系统分摊",
+              "keyConcepts": [
+                "直线折旧法",
+                "余额递减法",
+                "产量法",
+                "残值",
+                "累计折旧",
+                "账面价值"
+              ]
+            },
+            "es": {
+              "name": "Métodos de depreciación",
+              "description": "Explore los principales métodos de depreciación — línea recta, saldo decreciente y unidades de producción — y su impacto en los estados financieros",
+              "keyConcepts": [
+                "Depreciación en línea recta",
+                "Método de saldo decreciente",
+                "Método de unidades de producción",
+                "Valor residual",
+                "Depreciación acumulada",
+                "Valor en libros"
+              ]
+            },
+            "de": {
+              "name": "Abschreibungsmethoden",
+              "description": "Lernen Sie lineare, degressive und leistungsabhängige Abschreibungsverfahren kennen",
+              "keyConcepts": [
+                "Lineare Abschreibung",
+                "Degressive Abschreibung",
+                "Leistungsabschreibung",
+                "Restwert",
+                "Kumulierte Abschreibung",
+                "Buchwert"
+              ]
+            },
+            "fr": {
+              "name": "Comptabilisation des stocks",
+              "description": "Les méthodes d'évaluation des stocks — FIFO, LIFO et coût moyen pondéré — et leur impact sur le coût des marchandises vendues et le bénéfice",
+              "keyConcepts": [
+                "Amortissement linéaire",
+                "Amortissement dégressif",
+                "Méthode des unités de production",
+                "Valeur résiduelle",
+                "Amortissement cumulé",
+                "Valeur comptable"
+              ]
+            },
+            "ja": {
+              "name": "固定資産と減価償却",
+              "description": "有形固定資産の取得原価、減価償却方法、除売却処理を理解する",
+              "keyConcepts": [
+                "定額法",
+                "定率法",
+                "生産高比例法",
+                "残存価額",
+                "減価償却累計額",
+                "帳簿価額"
+              ]
+            },
+            "cs": {
+              "name": "Metody odpisování",
+              "description": "Systematické rozložení pořizovací ceny hmotných dlouhodobých aktiv po dobu jejich životnosti metodou lineární, zrychlených odpisů a výkonovou metodou",
+              "keyConcepts": [
+                "Rovnoměrné odpisování",
+                "Zrychlené odpisování",
+                "Výkonová metoda",
+                "Zbytková hodnota",
+                "Oprávky",
+                "Účetní hodnota"
+              ]
+            },
+            "hi": {
+              "name": "मूल्यह्रास",
+              "description": "सीधी-रेखा, ह्रासमान शेष और अन्य मूल्यह्रास विधियों को समझें और लागू करें",
+              "keyConcepts": [
+                "सीधी रेखा मूल्यह्रास",
+                "ह्रासमान शेष विधि",
+                "उत्पादन इकाई विधि",
+                "अवशिष्ट मूल्य",
+                "संचित मूल्यह्रास",
+                "पुस्तक मूल्य"
+              ]
+            },
+            "ar": {
+              "name": "طرق الإهلاك",
+              "description": "تعلّم طرق الإهلاك الرئيسية — القسط الثابت والقسط المتناقص ووحدات الإنتاج — وتأثير كل منها على القوائم المالية.",
+              "keyConcepts": [
+                "إهلاك القسط الثابت",
+                "طريقة القسط المتناقص",
+                "طريقة وحدات الإنتاج",
+                "القيمة التخريدية",
+                "الإهلاك المتراكم",
+                "القيمة الدفترية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Straight-line depreciation",
+            "Declining balance method",
+            "Units-of-production method",
+            "Salvage value",
+            "Accumulated depreciation",
+            "Book value"
+          ]
+        },
+        {
+          "id": "inventory-methods",
+          "translations": {
+            "en": {
+              "name": "Inventory Valuation Methods",
+              "description": "How companies assign costs to inventory sold and remaining using FIFO, LIFO, and weighted average methods, and the impact of each on financial statements",
+              "keyConcepts": [
+                "FIFO",
+                "LIFO",
+                "Weighted average cost",
+                "Specific identification",
+                "Lower of cost or market",
+                "Inventory turnover"
+              ]
+            },
+            "ru": {
+              "name": "Методы оценки запасов",
+              "description": "Как компании распределяют затраты на проданные и оставшиеся запасы с помощью методов ФИФО, ЛИФО и средневзвешенной стоимости, и влияние каждого на финансовую отчётность",
+              "keyConcepts": [
+                "ФИФО (первым пришёл — первым ушёл)",
+                "ЛИФО (последним пришёл — первым ушёл)",
+                "Метод средневзвешенной стоимости",
+                "Метод специфической идентификации",
+                "Наименьшее из себестоимости или рыночной цены",
+                "Оборачиваемость запасов"
+              ]
+            },
+            "zh": {
+              "name": "存货计价方法",
+              "description": "公司如何使用先进先出法、后进先出法和加权平均法将成本分配给已售和剩余存货，以及每种方法对财务报表的影响",
+              "keyConcepts": [
+                "先进先出法",
+                "后进先出法",
+                "加权平均成本法",
+                "个别认定法",
+                "成本与市价孰低法",
+                "存货周转率"
+              ]
+            },
+            "es": {
+              "name": "Métodos de valuación de inventarios",
+              "description": "Compare los métodos PEPS, UEPS y costo promedio para valuar inventarios y su efecto en el costo de ventas y las utilidades reportadas",
+              "keyConcepts": [
+                "PEPS (primeras entradas, primeras salidas)",
+                "UEPS (últimas entradas, primeras salidas)",
+                "Costo promedio ponderado",
+                "Identificación específica",
+                "Costo o mercado, el menor",
+                "Rotación de inventarios"
+              ]
+            },
+            "de": {
+              "name": "Vorratsbewertungsmethoden",
+              "description": "Vergleichen Sie FIFO, LIFO und Durchschnittskostenverfahren zur Bewertung von Vorräten",
+              "keyConcepts": [
+                "FIFO-Verfahren",
+                "LIFO-Verfahren",
+                "Gewogener Durchschnittspreis",
+                "Einzelbewertung",
+                "Niederstwertprinzip",
+                "Lagerumschlag"
+              ]
+            },
+            "fr": {
+              "name": "Amortissement des immobilisations",
+              "description": "La répartition systématique du coût des immobilisations corporelles sur leur durée d'utilité par les méthodes linéaire, dégressive et des unités de production",
+              "keyConcepts": [
+                "FIFO (premier entré, premier sorti)",
+                "LIFO (dernier entré, premier sorti)",
+                "Coût moyen pondéré",
+                "Identification spécifique",
+                "Moindre du coût ou du marché",
+                "Rotation des stocks"
+              ]
+            },
+            "ja": {
+              "name": "無形資産",
+              "description": "特許権、商標権、のれんなど無形資産の認識・償却・減損について学ぶ",
+              "keyConcepts": [
+                "先入先出法",
+                "後入先出法",
+                "加重平均法",
+                "個別法",
+                "低価法",
+                "棚卸資産回転率"
+              ]
+            },
+            "cs": {
+              "name": "Metody oceňování zásob",
+              "description": "Jak podniky přiřazují náklady prodaným a zbývajícím zásobám metodami FIFO, LIFO a váženého průměru a dopad každé metody na finanční výkazy",
+              "keyConcepts": [
+                "FIFO (první dovnitř, první ven)",
+                "LIFO (poslední dovnitř, první ven)",
+                "Vážený průměr nákladů",
+                "Specifická identifikace",
+                "Nižší z ceny pořízení nebo tržní ceny",
+                "Obrat zásob"
+              ]
+            },
+            "hi": {
+              "name": "इन्वेंटरी विधियाँ",
+              "description": "FIFO, LIFO और भारित औसत जैसी इन्वेंटरी मूल्यांकन विधियों की तुलना करें",
+              "keyConcepts": [
+                "FIFO (पहले आया, पहले गया)",
+                "LIFO (अंतिम आया, पहले गया)",
+                "भारित औसत लागत",
+                "विशिष्ट पहचान",
+                "लागत या बाज़ार मूल्य में जो कम हो",
+                "माल-सूची आवर्त"
+              ]
+            },
+            "ar": {
+              "name": "طرق تقييم المخزون",
+              "description": "قارن بين طرق تقييم المخزون FIFO وLIFO والمتوسط المرجح وتأثيرها على تكلفة البضاعة المباعة وصافي الدخل.",
+              "keyConcepts": [
+                "الوارد أولاً صادر أولاً (FIFO)",
+                "الوارد أخيراً صادر أولاً (LIFO)",
+                "المتوسط المرجّح للتكلفة",
+                "التحديد العيني",
+                "التكلفة أو السوق أيهما أقل",
+                "معدل دوران المخزون"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "FIFO",
+            "LIFO",
+            "Weighted average cost",
+            "Specific identification",
+            "Lower of cost or market",
+            "Inventory turnover"
+          ]
+        },
+        {
+          "id": "accounts-receivable",
+          "translations": {
+            "en": {
+              "name": "Accounts Receivable",
+              "description": "Accounting for amounts owed by customers on credit sales, estimating uncollectible accounts using the allowance method, and writing off bad debts",
+              "keyConcepts": [
+                "Accounts receivable",
+                "Allowance for doubtful accounts",
+                "Bad debt expense",
+                "Aging of receivables",
+                "Direct write-off vs allowance method"
+              ]
+            },
+            "ru": {
+              "name": "Дебиторская задолженность",
+              "description": "Учёт сумм, причитающихся от покупателей по продажам в кредит, оценка безнадёжной задолженности методом резервирования и списание безнадёжных долгов",
+              "keyConcepts": [
+                "Дебиторская задолженность",
+                "Резерв по сомнительным долгам",
+                "Расходы по безнадёжным долгам",
+                "Анализ дебиторской задолженности по срокам",
+                "Метод прямого списания и метод резерва"
+              ]
+            },
+            "zh": {
+              "name": "应收账款",
+              "description": "对赊销中客户所欠金额的会计处理，使用备抵法估计无法收回的账款，以及坏账的核销",
+              "keyConcepts": [
+                "应收账款",
+                "坏账准备",
+                "坏账费用",
+                "应收账款账龄分析",
+                "直接注销法与备抵法"
+              ]
+            },
+            "es": {
+              "name": "Cuentas por cobrar",
+              "description": "Registre ventas a crédito, estime cuentas incobrables mediante el método de provisión y gestione los cobros de cartera",
+              "keyConcepts": [
+                "Cuentas por cobrar",
+                "Provisión para cuentas de cobro dudoso",
+                "Gasto por deudas incobrables",
+                "Análisis de antigüedad de cuentas",
+                "Método de cancelación directa vs provisión"
+              ]
+            },
+            "de": {
+              "name": "Forderungen aus Lieferungen und Leistungen",
+              "description": "Bilanzieren Sie Forderungen und erfassen Sie Wertberichtigungen für zweifelhafte Forderungen",
+              "keyConcepts": [
+                "Forderungen aus Lieferungen und Leistungen",
+                "Wertberichtigungen auf Forderungen",
+                "Aufwand für uneinbringliche Forderungen",
+                "Altersstrukturanalyse der Forderungen",
+                "Direktabschreibung vs Wertberichtigungsmethode"
+              ]
+            },
+            "fr": {
+              "name": "Passifs courants et non courants",
+              "description": "La comptabilisation des dettes fournisseurs, des charges à payer, des emprunts à long terme et des obligations conditionnelles",
+              "keyConcepts": [
+                "Créances clients",
+                "Provision pour créances douteuses",
+                "Charge pour créances irrécouvrables",
+                "Analyse chronologique des créances",
+                "Méthode de radiation directe vs provision"
+              ]
+            },
+            "ja": {
+              "name": "流動負債",
+              "description": "買掛金、未払費用、短期借入金など流動負債の種類と会計処理を学ぶ",
+              "keyConcepts": [
+                "売掛金",
+                "貸倒引当金",
+                "貸倒損失",
+                "売掛金の年齢分析",
+                "直接償却法と引当金法"
+              ]
+            },
+            "cs": {
+              "name": "Pohledávky",
+              "description": "Účtování o částkách dlužených odběrateli z prodejů na úvěr, odhad nedobytných pohledávek metodou opravných položek a odpis nedobytných pohledávek",
+              "keyConcepts": [
+                "Pohledávky",
+                "Opravná položka k pochybným pohledávkám",
+                "Náklady na nedobytné pohledávky",
+                "Analýza stáří pohledávek",
+                "Přímý odpis vs metoda opravných položek"
+              ]
+            },
+            "hi": {
+              "name": "प्राप्य खाते",
+              "description": "प्राप्य खातों और संदिग्ध ऋणों के प्रावधान का लेखांकन सीखें",
+              "keyConcepts": [
+                "प्राप्य खाते",
+                "संदिग्ध खातों के लिए प्रावधान",
+                "अशोध्य ऋण व्यय",
+                "प्राप्यों की आयु विश्लेषण",
+                "प्रत्यक्ष अपलेखन बनाम प्रावधान विधि"
+              ]
+            },
+            "ar": {
+              "name": "الذمم المدينة",
+              "description": "تعلّم محاسبة الذمم المدينة بما في ذلك تقدير الديون المشكوك في تحصيلها وطريقة المخصص وطريقة الشطب المباشر.",
+              "keyConcepts": [
+                "الذمم المدينة",
+                "مخصص الديون المشكوك فيها",
+                "مصروف الديون المعدومة",
+                "تحليل أعمار الذمم المدينة",
+                "الشطب المباشر مقابل طريقة المخصص"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Accounts receivable",
+            "Allowance for doubtful accounts",
+            "Bad debt expense",
+            "Aging of receivables",
+            "Direct write-off vs allowance method"
+          ]
+        },
+        {
+          "id": "long-term-liabilities",
+          "translations": {
+            "en": {
+              "name": "Long-Term Liabilities",
+              "description": "Accounting for obligations due beyond one year, including bonds payable, notes payable, present value calculations, and amortization of bond premiums and discounts",
+              "keyConcepts": [
+                "Bonds payable",
+                "Notes payable",
+                "Present value of liabilities",
+                "Bond premium and discount",
+                "Amortization schedules"
+              ]
+            },
+            "ru": {
+              "name": "Долгосрочные обязательства",
+              "description": "Учёт обязательств со сроком погашения более одного года, включая облигации к оплате, векселя к оплате, расчёты приведённой стоимости и амортизацию премий и дисконтов по облигациям",
+              "keyConcepts": [
+                "Облигации к оплате",
+                "Векселя к оплате",
+                "Приведённая стоимость обязательств",
+                "Премия и дисконт по облигациям",
+                "Графики амортизации"
+              ]
+            },
+            "zh": {
+              "name": "长期负债",
+              "description": "对一年以上到期债务的会计处理，包括应付债券、应付票据、现值计算以及债券溢价和折价的摊销",
+              "keyConcepts": [
+                "应付债券",
+                "应付票据",
+                "负债现值",
+                "债券溢价与折价",
+                "摊销表"
+              ]
+            },
+            "es": {
+              "name": "Pasivos a largo plazo",
+              "description": "Analice las obligaciones financieras con vencimiento mayor a un año, incluyendo bonos por pagar, hipotecas y arrendamientos financieros",
+              "keyConcepts": [
+                "Bonos por pagar",
+                "Pagarés por pagar",
+                "Valor presente de los pasivos",
+                "Prima y descuento de bonos",
+                "Tablas de amortización"
+              ]
+            },
+            "de": {
+              "name": "Langfristige Verbindlichkeiten",
+              "description": "Verstehen Sie die Bilanzierung von Anleihen, Darlehen und sonstigen langfristigen Schulden",
+              "keyConcepts": [
+                "Anleiheverbindlichkeiten",
+                "Schuldscheine",
+                "Barwert der Verbindlichkeiten",
+                "Anleiheagio und -disagio",
+                "Tilgungspläne"
+              ]
+            },
+            "fr": {
+              "name": "Créances clients et provisions pour créances douteuses",
+              "description": "La comptabilisation des ventes à crédit, l'estimation des créances irrécouvrables et les méthodes de provision pour dépréciation des créances",
+              "keyConcepts": [
+                "Obligations à payer",
+                "Effets à payer",
+                "Valeur actuelle des passifs",
+                "Prime et escompte d'obligations",
+                "Tableaux d'amortissement"
+              ]
+            },
+            "ja": {
+              "name": "長期負債",
+              "description": "社債、長期借入金など長期負債の発行・利息計算・返済の会計処理を理解する",
+              "keyConcepts": [
+                "社債",
+                "支払手形",
+                "負債の現在価値",
+                "社債のプレミアムとディスカウント",
+                "償却スケジュール"
+              ]
+            },
+            "cs": {
+              "name": "Dlouhodobé závazky",
+              "description": "Účtování o závazcích splatných po více než jednom roce, včetně dluhopisů, směnek, výpočtů současné hodnoty a amortizace prémií a diskontů dluhopisů",
+              "keyConcepts": [
+                "Dluhopisy k úhradě",
+                "Směnky k úhradě",
+                "Současná hodnota závazků",
+                "Prémie a diskont dluhopisů",
+                "Amortizační plány"
+              ]
+            },
+            "hi": {
+              "name": "दीर्घकालिक देनदारियाँ",
+              "description": "बॉण्ड, ऋण और दीर्घकालिक देनदारियों के लेखांकन को समझें",
+              "keyConcepts": [
+                "देय बॉन्ड",
+                "देय प्रतिज्ञा पत्र",
+                "देनदारियों का वर्तमान मूल्य",
+                "बॉन्ड प्रीमियम और छूट",
+                "परिशोधन अनुसूची"
+              ]
+            },
+            "ar": {
+              "name": "الالتزامات طويلة الأجل",
+              "description": "افهم المحاسبة عن السندات والقروض طويلة الأجل والتزامات التقاعد وعقود الإيجار التمويلية.",
+              "keyConcepts": [
+                "سندات مستحقة الدفع",
+                "أوراق دفع",
+                "القيمة الحالية للالتزامات",
+                "علاوة وخصم السندات",
+                "جداول الإطفاء"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Bonds payable",
+            "Notes payable",
+            "Present value of liabilities",
+            "Bond premium and discount",
+            "Amortization schedules"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revenue-recognition-and-expenses",
+      "translations": {
+        "en": {
+          "name": "Revenue Recognition & Expenses",
+          "description": "Principles governing when revenue is earned and expenses are recognized, the difference between accrual and cash accounting, and key expense categories"
+        },
+        "ru": {
+          "name": "Признание выручки и расходы",
+          "description": "Принципы, определяющие момент признания выручки и расходов, разница между методом начисления и кассовым методом, и ключевые категории расходов"
+        },
+        "zh": {
+          "name": "收入确认与费用",
+          "description": "规范收入何时实现和费用何时确认的原则，权责发生制与收付实现制的区别，以及主要费用类别"
+        },
+        "es": {
+          "name": "Reconocimiento de ingresos y gastos",
+          "description": "Principios fundamentales que determinan cuándo registrar ingresos y gastos, incluyendo el método de acumulación, el principio de correspondencia y la clasificación del costo de ventas"
+        },
+        "de": {
+          "name": "Erlöserfassung und Aufwendungen",
+          "description": "Erlernen Sie die Grundsätze der Umsatzrealisierung und der periodengerechten Aufwandserfassung"
+        },
+        "fr": {
+          "name": "Produits, charges et capitaux propres",
+          "description": "Les règles de comptabilisation des produits, le suivi des charges et les transactions affectant les capitaux propres qui déterminent la rentabilité et la situation patrimoniale"
+        },
+        "ja": {
+          "name": "収益認識と費用",
+          "description": "収益認識の原則と費用対応の原則を学び、適切な期間損益計算の方法を理解する"
+        },
+        "cs": {
+          "name": "Uznání výnosů a náklady",
+          "description": "Zásady určující, kdy jsou výnosy uznány a náklady zaúčtovány, rozdíl mezi akruálním a hotovostním účetnictvím a klíčové kategorie nákladů"
+        },
+        "hi": {
+          "name": "राजस्व मान्यता और व्यय",
+          "description": "राजस्व मान्यता सिद्धांतों और व्यय लेखांकन के नियमों को समझें"
+        },
+        "ar": {
+          "name": "الاعتراف بالإيراد والمصروفات",
+          "description": "أتقن المبادئ التي تحكم توقيت الاعتراف بالإيرادات والمصروفات في القوائم المالية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "revenue-recognition-principles",
+          "translations": {
+            "en": {
+              "name": "Revenue Recognition Principles",
+              "description": "The five-step model under ASC 606 for determining when and how much revenue to record, replacing older realization and earned criteria",
+              "keyConcepts": [
+                "ASC 606 five-step model",
+                "Performance obligations",
+                "Transaction price",
+                "Point in time vs over time recognition",
+                "Contract with customer"
+              ]
+            },
+            "ru": {
+              "name": "Принципы признания выручки",
+              "description": "Пятиступенчатая модель по ASC 606 для определения момента и суммы признания выручки, заменившая прежние критерии реализации и заработка",
+              "keyConcepts": [
+                "Пятиступенчатая модель ASC 606",
+                "Обязанности к исполнению",
+                "Цена сделки",
+                "Признание в момент передачи и в течение периода",
+                "Договор с покупателем"
+              ]
+            },
+            "zh": {
+              "name": "收入确认原则",
+              "description": "ASC 606下确定何时以及确认多少收入的五步模型，取代了旧的实现和赚取标准",
+              "keyConcepts": [
+                "ASC 606五步模型",
+                "履约义务",
+                "交易价格",
+                "时点确认与时段确认",
+                "客户合同"
+              ]
+            },
+            "es": {
+              "name": "Principios de reconocimiento de ingresos",
+              "description": "Estudie las normas que determinan cuándo y cómo registrar los ingresos, incluyendo el modelo de cinco pasos de la ASC 606 y la NIIF 15",
+              "keyConcepts": [
+                "Modelo de cinco pasos ASC 606",
+                "Obligaciones de desempeño",
+                "Precio de la transacción",
+                "Reconocimiento en un momento vs a lo largo del tiempo",
+                "Contrato con el cliente"
+              ]
+            },
+            "de": {
+              "name": "Grundsätze der Umsatzrealisierung",
+              "description": "Verstehen Sie, wann und wie Erlöse nach Rechnungslegungsstandards erfasst werden",
+              "keyConcepts": [
+                "Fünf-Schritte-Modell ASC 606",
+                "Leistungsverpflichtungen",
+                "Transaktionspreis",
+                "Zeitpunkt- vs zeitraumbezogene Erfassung",
+                "Vertrag mit dem Kunden"
+              ]
+            },
+            "fr": {
+              "name": "Principes de comptabilisation des produits",
+              "description": "Le cadre en cinq étapes pour déterminer quand et combien de chiffre d'affaires comptabiliser, selon les normes actuelles",
+              "keyConcepts": [
+                "Modèle en cinq étapes ASC 606",
+                "Obligations de prestation",
+                "Prix de transaction",
+                "Comptabilisation à un moment vs dans le temps",
+                "Contrat avec le client"
+              ]
+            },
+            "ja": {
+              "name": "収益認識の原則",
+              "description": "収益をいつ・いくらで認識するかを定める基本原則とASC 606の五段階モデルを学ぶ",
+              "keyConcepts": [
+                "ASC 606の5ステップモデル",
+                "履行義務",
+                "取引価格",
+                "一時点と一定期間の認識",
+                "顧客との契約"
+              ]
+            },
+            "cs": {
+              "name": "Zásady uznání výnosů",
+              "description": "Pětikrokový model podle ASC 606 pro určení, kdy a v jaké výši zaúčtovat výnos, nahrazující starší kritéria realizace a vzniku výnosu",
+              "keyConcepts": [
+                "Pětikrokový model ASC 606",
+                "Výkonnostní závazky",
+                "Transakční cena",
+                "Uznání v okamžiku vs v průběhu času",
+                "Smlouva se zákazníkem"
+              ]
+            },
+            "hi": {
+              "name": "राजस्व मान्यता के सिद्धांत",
+              "description": "राजस्व कब और कैसे पहचाना जाता है, इसके सिद्धांतों और मानकों को समझें",
+              "keyConcepts": [
+                "ASC 606 पाँच-चरण मॉडल",
+                "निष्पादन दायित्व",
+                "लेनदेन मूल्य",
+                "समय-बिंदु बनाम अवधि में मान्यता",
+                "ग्राहक के साथ अनुबंध"
+              ]
+            },
+            "ar": {
+              "name": "مبادئ الاعتراف بالإيراد",
+              "description": "تعرّف على المعايير الخمسة للاعتراف بالإيراد وفقاً للمعيار الدولي IFRS 15 ومتى يتم تسجيل الإيراد في الدفاتر.",
+              "keyConcepts": [
+                "نموذج الخطوات الخمس ASC 606",
+                "التزامات الأداء",
+                "سعر المعاملة",
+                "الاعتراف عند نقطة زمنية مقابل مع مرور الوقت",
+                "العقد مع العميل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "ASC 606 five-step model",
+            "Performance obligations",
+            "Transaction price",
+            "Point in time vs over time recognition",
+            "Contract with customer"
+          ]
+        },
+        {
+          "id": "matching-principle",
+          "translations": {
+            "en": {
+              "name": "The Matching Principle",
+              "description": "The rule that expenses should be recognized in the same period as the revenues they helped generate, ensuring accurate measurement of periodic profit",
+              "keyConcepts": [
+                "Matching principle",
+                "Expense recognition",
+                "Period costs vs product costs",
+                "Systematic allocation"
+              ]
+            },
+            "ru": {
+              "name": "Принцип соответствия",
+              "description": "Правило, согласно которому расходы должны признаваться в том же периоде, что и доходы, получению которых они способствовали, обеспечивая точное измерение периодической прибыли",
+              "keyConcepts": [
+                "Принцип соответствия",
+                "Признание расходов",
+                "Периодические и производственные затраты",
+                "Систематическое распределение"
+              ]
+            },
+            "zh": {
+              "name": "配比原则",
+              "description": "费用应在其帮助产生收入的同一期间确认的规则，确保对期间利润的准确计量",
+              "keyConcepts": [
+                "配比原则",
+                "费用确认",
+                "期间费用与产品成本",
+                "系统性分摊"
+              ]
+            },
+            "es": {
+              "name": "Principio de correspondencia",
+              "description": "Comprenda cómo el principio de correspondencia exige registrar los gastos en el mismo período que los ingresos que ayudaron a generar",
+              "keyConcepts": [
+                "Principio de asociación",
+                "Reconocimiento de gastos",
+                "Costos del período vs costos del producto",
+                "Asignación sistemática"
+              ]
+            },
+            "de": {
+              "name": "Das Matching-Prinzip",
+              "description": "Ordnen Sie Aufwendungen den zugehörigen Erträgen derselben Periode zu",
+              "keyConcepts": [
+                "Zuordnungsprinzip",
+                "Aufwandserfassung",
+                "Periodenkosten vs Produktkosten",
+                "Systematische Verteilung"
+              ]
+            },
+            "fr": {
+              "name": "Classification et suivi des charges",
+              "description": "L'organisation des coûts en charges d'exploitation, charges administratives et frais de vente, et le rattachement des charges aux produits correspondants",
+              "keyConcepts": [
+                "Principe de rattachement",
+                "Comptabilisation des charges",
+                "Charges de période vs coûts de production",
+                "Répartition systématique"
+              ]
+            },
+            "ja": {
+              "name": "売上原価",
+              "description": "棚卸資産の原価配分方法（FIFO、LIFO、加重平均法）と売上原価の算定を理解する",
+              "keyConcepts": [
+                "費用収益対応の原則",
+                "費用の認識",
+                "期間原価と製品原価",
+                "規則的配分"
+              ]
+            },
+            "cs": {
+              "name": "Princip přiřazování",
+              "description": "Pravidlo, že náklady mají být uznány ve stejném období jako výnosy, k jejichž vzniku přispěly, což zajišťuje přesné měření periodického zisku",
+              "keyConcepts": [
+                "Princip přiřazování",
+                "Uznání nákladů",
+                "Náklady období vs náklady výrobku",
+                "Systematická alokace"
+              ]
+            },
+            "hi": {
+              "name": "मिलान सिद्धांत",
+              "description": "राजस्व के साथ संबंधित व्ययों का मिलान करने के सिद्धांत को समझें",
+              "keyConcepts": [
+                "मिलान सिद्धांत",
+                "व्यय मान्यता",
+                "अवधि लागत बनाम उत्पाद लागत",
+                "व्यवस्थित आवंटन"
+              ]
+            },
+            "ar": {
+              "name": "مبدأ المقابلة",
+              "description": "افهم كيف يتطلب مبدأ المقابلة تسجيل المصروفات في نفس الفترة التي تُسجّل فيها الإيرادات المرتبطة بها.",
+              "keyConcepts": [
+                "مبدأ المقابلة",
+                "الاعتراف بالمصروفات",
+                "تكاليف الفترة مقابل تكاليف المنتج",
+                "التوزيع المنهجي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Matching principle",
+            "Expense recognition",
+            "Period costs vs product costs",
+            "Systematic allocation"
+          ]
+        },
+        {
+          "id": "accrual-vs-cash-basis",
+          "translations": {
+            "en": {
+              "name": "Accrual vs Cash Basis Accounting",
+              "description": "The fundamental difference between recording transactions when economic events occur versus when cash changes hands, and why GAAP requires the accrual basis",
+              "keyConcepts": [
+                "Accrual basis accounting",
+                "Cash basis accounting",
+                "Accruals and deferrals",
+                "GAAP requirement",
+                "Timing differences"
+              ]
+            },
+            "ru": {
+              "name": "Метод начисления и кассовый метод",
+              "description": "Принципиальная разница между учётом операций в момент наступления экономических событий и в момент движения денежных средств, и почему GAAP требует метода начисления",
+              "keyConcepts": [
+                "Учёт по методу начисления",
+                "Учёт по кассовому методу",
+                "Начисления и отсрочки",
+                "Требования GAAP",
+                "Временные разницы"
+              ]
+            },
+            "zh": {
+              "name": "权责发生制与收付实现制",
+              "description": "在经济事项发生时记录交易与在现金收付时记录交易之间的根本区别，以及GAAP为何要求采用权责发生制",
+              "keyConcepts": [
+                "权责发生制",
+                "收付实现制",
+                "应计与递延项目",
+                "公认会计准则要求",
+                "时间性差异"
+              ]
+            },
+            "es": {
+              "name": "Contabilidad de acumulación vs. base de efectivo",
+              "description": "Compare la contabilidad de acumulación, que registra transacciones cuando ocurren, con la base de efectivo, que las registra al momento del cobro o pago",
+              "keyConcepts": [
+                "Contabilidad por devengo",
+                "Contabilidad de caja",
+                "Devengos y diferimientos",
+                "Requisito de GAAP",
+                "Diferencias temporales"
+              ]
+            },
+            "de": {
+              "name": "Periodenabgrenzung vs. Kassenprinzip",
+              "description": "Vergleichen Sie die Periodenabgrenzung mit der zahlungsbasierten Buchführung",
+              "keyConcepts": [
+                "Periodengerechte Buchführung",
+                "Kassenprinzip",
+                "Abgrenzungen und Rechnungsabgrenzungsposten",
+                "GAAP-Anforderung",
+                "Zeitliche Unterschiede"
+              ]
+            },
+            "fr": {
+              "name": "Capitaux propres",
+              "description": "Les composantes des capitaux propres — capital social, primes d'émission, réserves et résultat — et l'impact des opérations sur capital",
+              "keyConcepts": [
+                "Comptabilité d'engagement",
+                "Comptabilité de trésorerie",
+                "Produits/charges à recevoir et constatés d'avance",
+                "Exigence des GAAP",
+                "Décalages temporels"
+              ]
+            },
+            "ja": {
+              "name": "営業費用",
+              "description": "販売費・一般管理費など営業費用の分類と報告方法を学ぶ",
+              "keyConcepts": [
+                "発生主義会計",
+                "現金主義会計",
+                "見越と繰延",
+                "GAAP要件",
+                "期間差異"
+              ]
+            },
+            "cs": {
+              "name": "Akruální vs. hotovostní účetnictví",
+              "description": "Základní rozdíl mezi zaznamenáváním transakcí v okamžiku ekonomické události versus při změně hotovosti a proč GAAP vyžaduje akruální princip",
+              "keyConcepts": [
+                "Akruální účetnictví",
+                "Hotovostní účetnictví",
+                "Časové rozlišení",
+                "Požadavek GAAP",
+                "Časové rozdíly"
+              ]
+            },
+            "hi": {
+              "name": "उपार्जन बनाम नकद आधार",
+              "description": "उपार्जन लेखांकन और नकद आधार लेखांकन के बीच अंतर और प्रभावों को समझें",
+              "keyConcepts": [
+                "उपार्जन आधारित लेखांकन",
+                "नकद आधारित लेखांकन",
+                "उपार्जन और स्थगन",
+                "GAAP आवश्यकता",
+                "समय अंतर"
+              ]
+            },
+            "ar": {
+              "name": "أساس الاستحقاق مقابل الأساس النقدي",
+              "description": "قارن بين المحاسبة على أساس الاستحقاق التي تسجل المعاملات عند حدوثها والأساس النقدي الذي يسجلها عند التحصيل أو الدفع.",
+              "keyConcepts": [
+                "المحاسبة على أساس الاستحقاق",
+                "المحاسبة على الأساس النقدي",
+                "المستحقات والمؤجلات",
+                "متطلبات GAAP",
+                "الفروقات الزمنية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Accrual basis accounting",
+            "Cash basis accounting",
+            "Accruals and deferrals",
+            "GAAP requirement",
+            "Timing differences"
+          ]
+        },
+        {
+          "id": "cost-of-goods-sold",
+          "translations": {
+            "en": {
+              "name": "Cost of Goods Sold",
+              "description": "Calculating the direct costs attributable to goods sold during a period, including beginning inventory, purchases, and ending inventory under periodic and perpetual systems",
+              "keyConcepts": [
+                "COGS formula",
+                "Beginning and ending inventory",
+                "Periodic vs perpetual inventory system",
+                "Gross profit calculation",
+                "Purchase discounts and returns"
+              ]
+            },
+            "ru": {
+              "name": "Себестоимость проданных товаров",
+              "description": "Расчёт прямых затрат, относимых на товары, проданные за период, включая начальные запасы, закупки и конечные запасы в периодической и непрерывной системах учёта",
+              "keyConcepts": [
+                "Формула себестоимости реализованной продукции",
+                "Начальные и конечные запасы",
+                "Периодическая и непрерывная системы учёта запасов",
+                "Расчёт валовой прибыли",
+                "Скидки и возвраты при закупках"
+              ]
+            },
+            "zh": {
+              "name": "销货成本",
+              "description": "计算一个期间内已售商品的直接成本，包括期初存货、采购和期末存货，在定期盘存制和永续盘存制下",
+              "keyConcepts": [
+                "销售成本公式",
+                "期初与期末存货",
+                "定期盘存制与永续盘存制",
+                "毛利润计算",
+                "采购折扣与退货"
+              ]
+            },
+            "es": {
+              "name": "Costo de ventas",
+              "description": "Calcule el costo de ventas como el costo directo atribuible a la producción de los bienes vendidos durante un período determinado",
+              "keyConcepts": [
+                "Fórmula del costo de ventas",
+                "Inventario inicial y final",
+                "Sistema periódico vs perpetuo",
+                "Cálculo de la utilidad bruta",
+                "Descuentos y devoluciones de compras"
+              ]
+            },
+            "de": {
+              "name": "Herstellungskosten des Umsatzes",
+              "description": "Berechnen Sie die Herstellungskosten und deren Auswirkung auf die Gewinnermittlung",
+              "keyConcepts": [
+                "Formel der Herstellungskosten",
+                "Anfangs- und Endbestand",
+                "Periodisches vs permanentes Inventarsystem",
+                "Bruttogewinnberechnung",
+                "Einkaufsrabatte und Retouren"
+              ]
+            },
+            "fr": {
+              "name": "Dividendes et partage des bénéfices",
+              "description": "Le traitement comptable des dividendes en numéraire et en actions, ainsi que la politique de distribution des bénéfices aux actionnaires",
+              "keyConcepts": [
+                "Formule du coût des marchandises vendues",
+                "Stock initial et final",
+                "Système d'inventaire périodique vs permanent",
+                "Calcul de la marge brute",
+                "Remises et retours sur achats"
+              ]
+            },
+            "ja": {
+              "name": "給与と従業員給付費",
+              "description": "給与計算、社会保険料、退職給付費用の会計処理を学ぶ",
+              "keyConcepts": [
+                "売上原価の算定式",
+                "期首・期末棚卸高",
+                "定期棚卸法と継続記録法",
+                "売上総利益の計算",
+                "仕入割引と仕入戻し"
+              ]
+            },
+            "cs": {
+              "name": "Náklady na prodané zboží",
+              "description": "Výpočet přímých nákladů přiřaditelných zboží prodanému za období, zahrnující počáteční zásoby, nákupy a konečné zásoby v periodickém i průběžném systému",
+              "keyConcepts": [
+                "Vzorec nákladů na prodané zboží",
+                "Počáteční a konečné zásoby",
+                "Periodický vs průběžný systém zásob",
+                "Výpočet hrubého zisku",
+                "Nákupní slevy a vratky"
+              ]
+            },
+            "hi": {
+              "name": "बेचे गए माल की लागत",
+              "description": "बेचे गए माल की लागत की गणना और आय विवरण पर इसके प्रभाव को समझें",
+              "keyConcepts": [
+                "बेची गई वस्तुओं की लागत सूत्र",
+                "प्रारंभिक और अंतिम माल-सूची",
+                "आवधिक बनाम सतत माल-सूची प्रणाली",
+                "सकल लाभ गणना",
+                "खरीद छूट और वापसी"
+              ]
+            },
+            "ar": {
+              "name": "تكلفة البضاعة المباعة",
+              "description": "احسب تكلفة البضاعة المباعة وافهم تأثيرها على هامش الربح الإجمالي ومعدل دوران المخزون.",
+              "keyConcepts": [
+                "معادلة تكلفة البضاعة المباعة",
+                "مخزون أول وآخر المدة",
+                "نظام الجرد الدوري مقابل المستمر",
+                "حساب إجمالي الربح",
+                "خصومات ومردودات المشتريات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "COGS formula",
+            "Beginning and ending inventory",
+            "Periodic vs perpetual inventory system",
+            "Gross profit calculation",
+            "Purchase discounts and returns"
+          ]
+        },
+        {
+          "id": "operating-expenses",
+          "translations": {
+            "en": {
+              "name": "Operating Expenses",
+              "description": "The day-to-day costs of running a business beyond the cost of goods sold, including selling expenses, general and administrative expenses, and their classification",
+              "keyConcepts": [
+                "Selling expenses",
+                "General and administrative expenses",
+                "Operating income",
+                "SGA classification",
+                "Non-operating items"
+              ]
+            },
+            "ru": {
+              "name": "Операционные расходы",
+              "description": "Повседневные затраты на ведение бизнеса помимо себестоимости проданных товаров, включая коммерческие, общие и административные расходы и их классификацию",
+              "keyConcepts": [
+                "Коммерческие расходы",
+                "Общие и административные расходы",
+                "Операционная прибыль",
+                "Классификация SGA",
+                "Внереализационные статьи"
+              ]
+            },
+            "zh": {
+              "name": "营业费用",
+              "description": "除销货成本之外的企业日常运营成本，包括销售费用、一般及管理费用及其分类",
+              "keyConcepts": [
+                "销售费用",
+                "管理费用",
+                "营业利润",
+                "销售及管理费用分类",
+                "非经营性项目"
+              ]
+            },
+            "es": {
+              "name": "Gastos operativos",
+              "description": "Identifique y clasifique los gastos necesarios para las operaciones diarias del negocio, como salarios, alquiler, servicios públicos y marketing",
+              "keyConcepts": [
+                "Gastos de venta",
+                "Gastos generales y administrativos",
+                "Utilidad operativa",
+                "Clasificación SGA",
+                "Partidas no operativas"
+              ]
+            },
+            "de": {
+              "name": "Betriebsaufwendungen",
+              "description": "Klassifizieren und erfassen Sie laufende Betriebskosten wie Miete, Gehälter und Versicherungen",
+              "keyConcepts": [
+                "Vertriebskosten",
+                "Allgemeine Verwaltungskosten",
+                "Betriebsergebnis",
+                "SGA-Klassifikation",
+                "Betriebsfremde Posten"
+              ]
+            },
+            "fr": {
+              "name": "Comptabilité d'engagement et comptabilité de trésorerie",
+              "description": "La différence fondamentale entre la comptabilisation des transactions lorsqu'elles sont acquises et la comptabilisation lors de l'encaissement ou du décaissement",
+              "keyConcepts": [
+                "Charges de vente",
+                "Charges générales et administratives",
+                "Résultat d'exploitation",
+                "Classification SGA",
+                "Éléments non opérationnels"
+              ]
+            },
+            "ja": {
+              "name": "税金費用",
+              "description": "法人税の基本概念、税効果会計、繰延税金資産・負債について理解する",
+              "keyConcepts": [
+                "販売費",
+                "一般管理費",
+                "営業利益",
+                "販売費及び一般管理費の分類",
+                "営業外損益"
+              ]
+            },
+            "cs": {
+              "name": "Provozní náklady",
+              "description": "Každodenní náklady na provoz podniku nad rámec nákladů na prodané zboží, včetně prodejních nákladů, správních a režijních nákladů a jejich klasifikace",
+              "keyConcepts": [
+                "Prodejní náklady",
+                "Správní a režijní náklady",
+                "Provozní zisk",
+                "Klasifikace SGA",
+                "Neprovozní položky"
+              ]
+            },
+            "hi": {
+              "name": "संचालन व्यय",
+              "description": "संचालन व्ययों का वर्गीकरण, लेखांकन और रिपोर्टिंग सीखें",
+              "keyConcepts": [
+                "विक्रय व्यय",
+                "सामान्य और प्रशासनिक व्यय",
+                "परिचालन आय",
+                "SGA वर्गीकरण",
+                "गैर-परिचालन मदें"
+              ]
+            },
+            "ar": {
+              "name": "المصروفات التشغيلية",
+              "description": "صنّف المصروفات التشغيلية وافهم الفرق بين المصروفات الثابتة والمتغيرة وتأثيرها على صافي الدخل التشغيلي.",
+              "keyConcepts": [
+                "مصروفات البيع",
+                "المصروفات العمومية والإدارية",
+                "الربح التشغيلي",
+                "تصنيف SGA",
+                "البنود غير التشغيلية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Selling expenses",
+            "General and administrative expenses",
+            "Operating income",
+            "SGA classification",
+            "Non-operating items"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial-analysis-and-ratios",
+      "translations": {
+        "en": {
+          "name": "Financial Analysis & Ratios",
+          "description": "Using financial ratios and analytical techniques to evaluate a company's liquidity, profitability, leverage, and performance over time and against peers"
+        },
+        "ru": {
+          "name": "Финансовый анализ и коэффициенты",
+          "description": "Использование финансовых коэффициентов и аналитических методов для оценки ликвидности, рентабельности, долговой нагрузки и результативности компании во времени и в сравнении с конкурентами"
+        },
+        "zh": {
+          "name": "财务分析与比率",
+          "description": "使用财务比率和分析技术评估公司的流动性、盈利能力、杠杆率以及随时间和与同行相比的业绩"
+        },
+        "es": {
+          "name": "Análisis financiero y razones",
+          "description": "Utilice razones financieras y técnicas de análisis para evaluar la rentabilidad, liquidez, solvencia y eficiencia de una empresa a partir de sus estados financieros"
+        },
+        "de": {
+          "name": "Finanzanalyse und Kennzahlen",
+          "description": "Nutzen Sie Finanzkennzahlen und Analyseverfahren zur Bewertung der Unternehmensleistung"
+        },
+        "fr": {
+          "name": "Analyse financière et ratios",
+          "description": "Utilisation des données comptables pour évaluer la performance, la liquidité et la solvabilité d'une entreprise au moyen de ratios et méthodes d'analyse courants"
+        },
+        "ja": {
+          "name": "財務分析と比率",
+          "description": "財務比率を用いた企業分析の手法を学び、収益性・流動性・安全性の評価方法を習得する"
+        },
+        "cs": {
+          "name": "Finanční analýza a ukazatele",
+          "description": "Využití finančních ukazatelů a analytických technik k hodnocení likvidity, rentability, zadluženosti a výkonnosti podniku v čase i ve srovnání s konkurencí"
+        },
+        "hi": {
+          "name": "वित्तीय विश्लेषण और अनुपात",
+          "description": "वित्तीय विवरणों का विश्लेषण और अनुपातों के माध्यम से व्यापारिक प्रदर्शन का मूल्यांकन करें"
+        },
+        "ar": {
+          "name": "التحليل المالي والنسب",
+          "description": "استخدم النسب المالية والتحليل المقارن لتقييم أداء الشركات واتخاذ قرارات استثمارية مستنيرة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "liquidity-ratios",
+          "translations": {
+            "en": {
+              "name": "Liquidity Ratios",
+              "description": "Ratios that measure a company's ability to meet short-term obligations, including the current ratio, quick ratio, and working capital analysis",
+              "keyConcepts": [
+                "Current ratio",
+                "Quick ratio",
+                "Working capital",
+                "Cash ratio",
+                "Short-term solvency"
+              ]
+            },
+            "ru": {
+              "name": "Коэффициенты ликвидности",
+              "description": "Коэффициенты, измеряющие способность компании выполнять краткосрочные обязательства, включая коэффициент текущей ликвидности, быстрой ликвидности и анализ оборотного капитала",
+              "keyConcepts": [
+                "Коэффициент текущей ликвидности",
+                "Коэффициент быстрой ликвидности",
+                "Оборотный капитал",
+                "Коэффициент абсолютной ликвидности",
+                "Краткосрочная платёжеспособность"
+              ]
+            },
+            "zh": {
+              "name": "流动性比率",
+              "description": "衡量公司偿还短期债务能力的比率，包括流动比率、速动比率和营运资本分析",
+              "keyConcepts": [
+                "流动比率",
+                "速动比率",
+                "营运资本",
+                "现金比率",
+                "短期偿债能力"
+              ]
+            },
+            "es": {
+              "name": "Razones de liquidez",
+              "description": "Calcule e interprete indicadores clave como la razón corriente y la prueba ácida para evaluar la capacidad de pago a corto plazo de una empresa",
+              "keyConcepts": [
+                "Razón corriente",
+                "Prueba ácida",
+                "Capital de trabajo",
+                "Razón de efectivo",
+                "Solvencia a corto plazo"
+              ]
+            },
+            "de": {
+              "name": "Liquiditätskennzahlen",
+              "description": "Beurteilen Sie die kurzfristige Zahlungsfähigkeit mit Liquiditätsgraden und Working Capital",
+              "keyConcepts": [
+                "Liquiditätsgrad I (Current Ratio)",
+                "Liquiditätsgrad II (Quick Ratio)",
+                "Betriebskapital",
+                "Barliquidität",
+                "Kurzfristige Zahlungsfähigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Ratios de liquidité",
+              "description": "Le ratio de liquidité générale, le ratio de liquidité réduite et le fonds de roulement comme mesures de la capacité à honorer les obligations à court terme",
+              "keyConcepts": [
+                "Ratio de liquidité générale",
+                "Ratio de liquidité immédiate",
+                "Fonds de roulement",
+                "Ratio de trésorerie",
+                "Solvabilité à court terme"
+              ]
+            },
+            "ja": {
+              "name": "流動性比率",
+              "description": "流動比率、当座比率など、企業の短期支払能力を測定する比率を学ぶ",
+              "keyConcepts": [
+                "流動比率",
+                "当座比率",
+                "運転資本",
+                "現金比率",
+                "短期支払能力"
+              ]
+            },
+            "cs": {
+              "name": "Ukazatele likvidity",
+              "description": "Poměrové ukazatele měřící schopnost podniku plnit krátkodobé závazky, včetně běžné likvidity, pohotové likvidity a analýzy pracovního kapitálu",
+              "keyConcepts": [
+                "Běžná likvidita",
+                "Pohotová likvidita",
+                "Provozní kapitál",
+                "Okamžitá likvidita",
+                "Krátkodobá solventnost"
+              ]
+            },
+            "hi": {
+              "name": "तरलता अनुपात",
+              "description": "चालू अनुपात, त्वरित अनुपात और अन्य तरलता मापदंडों की गणना और व्याख्या करें",
+              "keyConcepts": [
+                "चालू अनुपात",
+                "त्वरित अनुपात",
+                "कार्यशील पूँजी",
+                "नकद अनुपात",
+                "अल्पकालिक शोधन क्षमता"
+              ]
+            },
+            "ar": {
+              "name": "نسب السيولة",
+              "description": "احسب وفسّر نسب السيولة — النسبة المتداولة والنسبة السريعة — لتقييم قدرة الشركة على الوفاء بالتزاماتها قصيرة الأجل.",
+              "keyConcepts": [
+                "نسبة التداول",
+                "نسبة السيولة السريعة",
+                "رأس المال العامل",
+                "نسبة النقدية",
+                "الملاءة قصيرة الأجل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Current ratio",
+            "Quick ratio",
+            "Working capital",
+            "Cash ratio",
+            "Short-term solvency"
+          ]
+        },
+        {
+          "id": "profitability-ratios",
+          "translations": {
+            "en": {
+              "name": "Profitability Ratios",
+              "description": "Ratios that assess how effectively a company generates profit from its operations, assets, and equity, including profit margins, ROA, and ROE",
+              "keyConcepts": [
+                "Gross profit margin",
+                "Net profit margin",
+                "Return on assets (ROA)",
+                "Return on equity (ROE)",
+                "Operating margin"
+              ]
+            },
+            "ru": {
+              "name": "Коэффициенты рентабельности",
+              "description": "Коэффициенты, оценивающие эффективность генерирования прибыли компанией из операций, активов и капитала, включая маржу прибыли, ROA и ROE",
+              "keyConcepts": [
+                "Валовая рентабельность",
+                "Чистая рентабельность",
+                "Рентабельность активов (ROA)",
+                "Рентабельность собственного капитала (ROE)",
+                "Операционная рентабельность"
+              ]
+            },
+            "zh": {
+              "name": "盈利能力比率",
+              "description": "评估公司从运营、资产和权益中创造利润效率的比率，包括利润率、资产回报率和净资产回报率",
+              "keyConcepts": [
+                "毛利率",
+                "净利率",
+                "资产回报率 (ROA)",
+                "股东权益回报率 (ROE)",
+                "营业利润率"
+              ]
+            },
+            "es": {
+              "name": "Razones de rentabilidad",
+              "description": "Calcule e interprete el margen bruto, el margen neto, el rendimiento sobre activos y el rendimiento sobre el patrimonio",
+              "keyConcepts": [
+                "Margen de utilidad bruta",
+                "Margen de utilidad neta",
+                "Rendimiento sobre activos (ROA)",
+                "Rendimiento sobre patrimonio (ROE)",
+                "Margen operativo"
+              ]
+            },
+            "de": {
+              "name": "Rentabilitätskennzahlen",
+              "description": "Messen Sie die Ertragskraft eines Unternehmens mit Eigenkapital- und Umsatzrendite",
+              "keyConcepts": [
+                "Bruttogewinnmarge",
+                "Nettogewinnmarge",
+                "Gesamtkapitalrendite (ROA)",
+                "Eigenkapitalrendite (ROE)",
+                "Operative Marge"
+              ]
+            },
+            "fr": {
+              "name": "Ratios de rentabilité",
+              "description": "Le rendement des capitaux propres, le rendement des actifs et les ratios de marge qui mesurent l'efficacité avec laquelle l'entreprise génère des bénéfices",
+              "keyConcepts": [
+                "Marge brute",
+                "Marge nette",
+                "Rendement des actifs (ROA)",
+                "Rendement des capitaux propres (ROE)",
+                "Marge opérationnelle"
+              ]
+            },
+            "ja": {
+              "name": "収益性比率",
+              "description": "売上高利益率、ROA、ROEなど企業の収益力を評価する指標を理解する",
+              "keyConcepts": [
+                "売上総利益率",
+                "純利益率",
+                "総資産利益率 (ROA)",
+                "自己資本利益率 (ROE)",
+                "営業利益率"
+              ]
+            },
+            "cs": {
+              "name": "Ukazatele rentability",
+              "description": "Poměrové ukazatele hodnotící, jak efektivně podnik generuje zisk z provozu, aktiv a vlastního kapitálu, včetně ziskových marží, ROA a ROE",
+              "keyConcepts": [
+                "Hrubá zisková marže",
+                "Čistá zisková marže",
+                "Rentabilita aktiv (ROA)",
+                "Rentabilita vlastního kapitálu (ROE)",
+                "Provozní marže"
+              ]
+            },
+            "hi": {
+              "name": "लाभप्रदता अनुपात",
+              "description": "शुद्ध लाभ मार्जिन, ROA और ROE जैसे लाभप्रदता अनुपातों को समझें",
+              "keyConcepts": [
+                "सकल लाभ मार्जिन",
+                "शुद्ध लाभ मार्जिन",
+                "संपत्ति पर प्रतिफल (ROA)",
+                "इक्विटी पर प्रतिफल (ROE)",
+                "परिचालन मार्जिन"
+              ]
+            },
+            "ar": {
+              "name": "نسب الربحية",
+              "description": "حلّل هامش الربح الإجمالي والصافي والعائد على الأصول والعائد على حقوق الملكية لقياس كفاءة الشركة في تحقيق الأرباح.",
+              "keyConcepts": [
+                "هامش الربح الإجمالي",
+                "هامش صافي الربح",
+                "العائد على الأصول (ROA)",
+                "العائد على حقوق الملكية (ROE)",
+                "هامش التشغيل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gross profit margin",
+            "Net profit margin",
+            "Return on assets (ROA)",
+            "Return on equity (ROE)",
+            "Operating margin"
+          ]
+        },
+        {
+          "id": "leverage-ratios",
+          "translations": {
+            "en": {
+              "name": "Leverage & Solvency Ratios",
+              "description": "Ratios that evaluate a company's long-term financial health by measuring its reliance on debt, including the debt-to-equity ratio, debt ratio, and interest coverage",
+              "keyConcepts": [
+                "Debt-to-equity ratio",
+                "Debt ratio",
+                "Interest coverage ratio",
+                "Times interest earned",
+                "Financial leverage"
+              ]
+            },
+            "ru": {
+              "name": "Коэффициенты долговой нагрузки и платёжеспособности",
+              "description": "Коэффициенты, оценивающие долгосрочное финансовое здоровье компании путём измерения её зависимости от заёмных средств, включая соотношение долга к капиталу, коэффициент задолженности и покрытие процентов",
+              "keyConcepts": [
+                "Соотношение заёмного и собственного капитала",
+                "Коэффициент задолженности",
+                "Коэффициент покрытия процентов",
+                "Коэффициент покрытия процентов",
+                "Финансовый рычаг"
+              ]
+            },
+            "zh": {
+              "name": "杠杆与偿债能力比率",
+              "description": "通过衡量公司对债务的依赖程度来评估其长期财务健康状况的比率，包括债务权益比、资产负债率和利息保障倍数",
+              "keyConcepts": [
+                "债务权益比率",
+                "资产负债率",
+                "利息保障倍数",
+                "已获利息倍数",
+                "财务杠杆"
+              ]
+            },
+            "es": {
+              "name": "Razones de apalancamiento y solvencia",
+              "description": "Analice indicadores como la razón deuda-capital y la cobertura de intereses para evaluar la estructura de financiamiento y el riesgo financiero",
+              "keyConcepts": [
+                "Razón deuda a patrimonio",
+                "Razón de endeudamiento",
+                "Cobertura de intereses",
+                "Veces que se gana el interés",
+                "Apalancamiento financiero"
+              ]
+            },
+            "de": {
+              "name": "Verschuldungskennzahlen",
+              "description": "Analysieren Sie die Kapitalstruktur und Verschuldung mit Eigenkapitalquote und Zinsdeckungsgrad",
+              "keyConcepts": [
+                "Verschuldungsgrad",
+                "Fremdkapitalquote",
+                "Zinsdeckungsgrad",
+                "Zinsdeckungsfaktor",
+                "Finanzielle Hebelwirkung"
+              ]
+            },
+            "fr": {
+              "name": "Ratios d'endettement",
+              "description": "Le ratio d'endettement et le ratio de couverture des intérêts qui évaluent le levier financier et le risque d'endettement de l'entreprise",
+              "keyConcepts": [
+                "Ratio dette/capitaux propres",
+                "Ratio d'endettement",
+                "Ratio de couverture des intérêts",
+                "Couverture des charges financières",
+                "Effet de levier financier"
+              ]
+            },
+            "ja": {
+              "name": "レバレッジ比率",
+              "description": "負債比率、インタレスト・カバレッジ・レシオなど財務安全性を測る比率を学ぶ",
+              "keyConcepts": [
+                "負債資本比率",
+                "負債比率",
+                "インタレスト・カバレッジ・レシオ",
+                "利息支払い倍率",
+                "財務レバレッジ"
+              ]
+            },
+            "cs": {
+              "name": "Ukazatele zadluženosti",
+              "description": "Poměrové ukazatele hodnotící dlouhodobé finanční zdraví podniku měřením jeho závislosti na cizích zdrojích, včetně poměru dluhu k vlastnímu kapitálu a úrokového krytí",
+              "keyConcepts": [
+                "Poměr dluhu k vlastnímu kapitálu",
+                "Ukazatel zadluženosti",
+                "Úrokové krytí",
+                "Násobek pokrytí úroků",
+                "Finanční páka"
+              ]
+            },
+            "hi": {
+              "name": "उत्तोलन अनुपात",
+              "description": "ऋण-इक्विटी अनुपात और अन्य उत्तोलन मापदंडों से वित्तीय जोखिम का मूल्यांकन करें",
+              "keyConcepts": [
+                "ऋण-इक्विटी अनुपात",
+                "ऋण अनुपात",
+                "ब्याज कवरेज अनुपात",
+                "ब्याज अर्जित गुणा",
+                "वित्तीय उत्तोलन"
+              ]
+            },
+            "ar": {
+              "name": "نسب الرافعة المالية والملاءة",
+              "description": "قيّم هيكل رأس المال ومستوى المديونية باستخدام نسبة الدين إلى حقوق الملكية ونسبة تغطية الفوائد.",
+              "keyConcepts": [
+                "نسبة الدين إلى حقوق الملكية",
+                "نسبة الدين",
+                "نسبة تغطية الفوائد",
+                "مرات تغطية الفائدة",
+                "الرافعة المالية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Debt-to-equity ratio",
+            "Debt ratio",
+            "Interest coverage ratio",
+            "Times interest earned",
+            "Financial leverage"
+          ]
+        },
+        {
+          "id": "trend-analysis",
+          "translations": {
+            "en": {
+              "name": "Trend & Common-Size Analysis",
+              "description": "Horizontal analysis to track changes over time and vertical (common-size) analysis to compare line items as percentages, revealing patterns in financial data",
+              "keyConcepts": [
+                "Horizontal analysis",
+                "Vertical analysis",
+                "Common-size financial statements",
+                "Base year comparison",
+                "Percentage change calculation"
+              ]
+            },
+            "ru": {
+              "name": "Трендовый анализ и анализ структуры",
+              "description": "Горизонтальный анализ для отслеживания изменений во времени и вертикальный (структурный) анализ для сравнения статей в процентах, выявляющий закономерности в финансовых данных",
+              "keyConcepts": [
+                "Горизонтальный анализ",
+                "Вертикальный анализ",
+                "Финансовые отчёты общего размера",
+                "Сравнение с базовым годом",
+                "Расчёт процентного изменения"
+              ]
+            },
+            "zh": {
+              "name": "趋势分析与共同比分析",
+              "description": "水平分析追踪随时间的变化，垂直（共同比）分析将项目按百分比比较，揭示财务数据中的规律",
+              "keyConcepts": [
+                "水平分析",
+                "垂直分析",
+                "共同比财务报表",
+                "基期比较",
+                "百分比变动计算"
+              ]
+            },
+            "es": {
+              "name": "Análisis de tendencias y tamaño común",
+              "description": "Aplique el análisis horizontal para detectar tendencias y el análisis vertical de tamaño común para comparar partidas dentro de un mismo estado financiero",
+              "keyConcepts": [
+                "Análisis horizontal",
+                "Análisis vertical",
+                "Estados financieros de tamaño común",
+                "Comparación con año base",
+                "Cálculo de variación porcentual"
+              ]
+            },
+            "de": {
+              "name": "Trend- und Strukturanalyse",
+              "description": "Führen Sie Zeitreihenanalysen und Strukturbilanzen zur Erkennung von Entwicklungen durch",
+              "keyConcepts": [
+                "Horizontale Analyse",
+                "Vertikale Analyse",
+                "Strukturbilanz",
+                "Basisjahrvergleich",
+                "Berechnung der prozentualen Veränderung"
+              ]
+            },
+            "fr": {
+              "name": "Analyse horizontale et verticale",
+              "description": "La comparaison des données financières entre périodes (horizontale) et l'expression de chaque poste en pourcentage d'un total de référence (verticale)",
+              "keyConcepts": [
+                "Analyse horizontale",
+                "Analyse verticale",
+                "États financiers en pourcentage",
+                "Comparaison avec l'année de base",
+                "Calcul de variation en pourcentage"
+              ]
+            },
+            "ja": {
+              "name": "効率性比率",
+              "description": "資産回転率、棚卸資産回転率など、資産の効率的な活用度を測定する比率を学ぶ",
+              "keyConcepts": [
+                "水平分析",
+                "垂直分析",
+                "百分比財務諸表",
+                "基準年比較",
+                "変動率の計算"
+              ]
+            },
+            "cs": {
+              "name": "Trendová a vertikální analýza",
+              "description": "Horizontální analýza ke sledování změn v čase a vertikální analýza k porovnání položek jako procent, odhalující vzorce ve finančních datech",
+              "keyConcepts": [
+                "Horizontální analýza",
+                "Vertikální analýza",
+                "Procentní rozbor výkazů",
+                "Srovnání s bazickým rokem",
+                "Výpočet procentní změny"
+              ]
+            },
+            "hi": {
+              "name": "प्रवृत्ति विश्लेषण",
+              "description": "क्षैतिज और ऊर्ध्वाधर विश्लेषण द्वारा वित्तीय प्रवृत्तियों की पहचान करें",
+              "keyConcepts": [
+                "क्षैतिज विश्लेषण",
+                "ऊर्ध्वाधर विश्लेषण",
+                "सामान्य-आकार वित्तीय विवरण",
+                "आधार वर्ष तुलना",
+                "प्रतिशत परिवर्तन गणना"
+              ]
+            },
+            "ar": {
+              "name": "تحليل الاتجاهات والحجم المشترك",
+              "description": "طبّق التحليل الأفقي والرأسي لتتبّع الأداء عبر الزمن ومقارنة البنود كنسب مئوية من المجاميع.",
+              "keyConcepts": [
+                "التحليل الأفقي",
+                "التحليل الرأسي",
+                "القوائم المالية ذات الحجم المشترك",
+                "المقارنة بسنة الأساس",
+                "حساب نسبة التغيّر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Horizontal analysis",
+            "Vertical analysis",
+            "Common-size financial statements",
+            "Base year comparison",
+            "Percentage change calculation"
+          ]
+        },
+        {
+          "id": "benchmarking",
+          "translations": {
+            "en": {
+              "name": "Benchmarking & Industry Comparison",
+              "description": "Comparing a company's financial ratios against industry averages and competitors to assess relative performance, strengths, and areas for improvement",
+              "keyConcepts": [
+                "Industry averages",
+                "Peer comparison",
+                "DuPont analysis",
+                "Performance benchmarks",
+                "Limitations of ratio analysis"
+              ]
+            },
+            "ru": {
+              "name": "Бенчмаркинг и отраслевое сравнение",
+              "description": "Сравнение финансовых коэффициентов компании со среднеотраслевыми показателями и конкурентами для оценки относительной результативности, сильных сторон и направлений улучшения",
+              "keyConcepts": [
+                "Среднеотраслевые показатели",
+                "Сравнение с аналогами",
+                "Анализ Дюпон",
+                "Контрольные показатели эффективности",
+                "Ограничения анализа коэффициентов"
+              ]
+            },
+            "zh": {
+              "name": "标杆管理与行业比较",
+              "description": "将公司的财务比率与行业平均水平和竞争对手进行比较，以评估相对业绩、优势和改进领域",
+              "keyConcepts": [
+                "行业平均值",
+                "同业比较",
+                "杜邦分析",
+                "绩效基准",
+                "比率分析的局限性"
+              ]
+            },
+            "es": {
+              "name": "Benchmarking y comparación sectorial",
+              "description": "Compare el desempeño financiero de una empresa con los promedios de la industria y los competidores para identificar fortalezas y áreas de mejora",
+              "keyConcepts": [
+                "Promedios de la industria",
+                "Comparación entre pares",
+                "Análisis DuPont",
+                "Indicadores de referencia",
+                "Limitaciones del análisis de razones"
+              ]
+            },
+            "de": {
+              "name": "Benchmarking und Branchenvergleich",
+              "description": "Vergleichen Sie Unternehmenskennzahlen mit Branchendurchschnitten und Wettbewerbern",
+              "keyConcepts": [
+                "Branchendurchschnitte",
+                "Peergroup-Vergleich",
+                "DuPont-Analyse",
+                "Leistungsbenchmarks",
+                "Grenzen der Kennzahlenanalyse"
+              ]
+            },
+            "fr": {
+              "name": "Interprétation et limites",
+              "description": "Comment interpréter les ratios dans leur contexte sectoriel, reconnaître les signaux d'alerte et comprendre les limites de l'analyse financière",
+              "keyConcepts": [
+                "Moyennes sectorielles",
+                "Comparaison entre pairs",
+                "Analyse DuPont",
+                "Référentiels de performance",
+                "Limites de l'analyse par ratios"
+              ]
+            },
+            "ja": {
+              "name": "トレンド分析と比較分析",
+              "description": "時系列分析、同業他社比較、共通サイズ分析など財務分析の応用手法を学ぶ",
+              "keyConcepts": [
+                "業界平均",
+                "同業他社比較",
+                "デュポン分析",
+                "パフォーマンスベンチマーク",
+                "比率分析の限界"
+              ]
+            },
+            "cs": {
+              "name": "Benchmarking a oborové srovnání",
+              "description": "Porovnání finančních ukazatelů podniku s oborovými průměry a konkurencí k posouzení relativní výkonnosti, silných stránek a oblastí ke zlepšení",
+              "keyConcepts": [
+                "Oborové průměry",
+                "Srovnání s konkurencí",
+                "DuPontova analýza",
+                "Výkonnostní benchmarky",
+                "Omezení poměrové analýzy"
+              ]
+            },
+            "hi": {
+              "name": "बेंचमार्किंग",
+              "description": "उद्योग मानकों और प्रतिस्पर्धियों के साथ वित्तीय प्रदर्शन की तुलना करना सीखें",
+              "keyConcepts": [
+                "उद्योग औसत",
+                "समकक्ष तुलना",
+                "ड्यूपॉन्ट विश्लेषण",
+                "प्रदर्शन मानक",
+                "अनुपात विश्लेषण की सीमाएँ"
+              ]
+            },
+            "ar": {
+              "name": "المقارنة المعيارية والمقارنة القطاعية",
+              "description": "استخدم المقارنة المعيارية مع نظراء الصناعة لتقييم الأداء النسبي وتحديد نقاط القوة والضعف.",
+              "keyConcepts": [
+                "متوسطات الصناعة",
+                "المقارنة مع الأقران",
+                "تحليل دوبونت",
+                "معايير الأداء",
+                "حدود تحليل النسب"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Industry averages",
+            "Peer comparison",
+            "DuPont analysis",
+            "Performance benchmarks",
+            "Limitations of ratio analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accounting-standards-and-ethics",
+      "translations": {
+        "en": {
+          "name": "Accounting Standards & Ethics",
+          "description": "The regulatory framework, professional standards, and ethical responsibilities that govern accounting practice, ensure reliability, and protect stakeholders"
+        },
+        "ru": {
+          "name": "Стандарты учёта и этика",
+          "description": "Нормативная база, профессиональные стандарты и этические обязанности, регулирующие бухгалтерскую практику, обеспечивающие достоверность и защищающие заинтересованные стороны"
+        },
+        "zh": {
+          "name": "会计准则与职业道德",
+          "description": "规范会计实务、确保可靠性并保护利益相关者的监管框架、专业准则和职业道德责任"
+        },
+        "es": {
+          "name": "Normas contables y ética",
+          "description": "Explore los marcos regulatorios que rigen la información financiera y los principios éticos que garantizan su integridad y transparencia"
+        },
+        "de": {
+          "name": "Rechnungslegungsstandards und Ethik",
+          "description": "Verstehen Sie die regulatorischen Rahmenbedingungen – GAAP und IFRS – sowie die ethischen Grundsätze, die zuverlässige Finanzberichterstattung gewährleisten"
+        },
+        "fr": {
+          "name": "Normes comptables et éthique",
+          "description": "Le cadre réglementaire et les principes éthiques qui régissent la profession comptable et garantissent la fiabilité de l'information financière"
+        },
+        "ja": {
+          "name": "会計基準と倫理",
+          "description": "国際的な会計基準の枠組みと専門家としての倫理的責任について総括的に学ぶ"
+        },
+        "cs": {
+          "name": "Účetní standardy a etika",
+          "description": "Regulační rámec, profesní standardy a etické povinnosti, které řídí účetní praxi, zajišťují spolehlivost a chrání zainteresované strany"
+        },
+        "hi": {
+          "name": "लेखांकन मानक और नैतिकता",
+          "description": "लेखांकन मानकों, लेखापरीक्षा और पेशेवर नैतिकता के ढांचे को समझें"
+        },
+        "ar": {
+          "name": "المعايير المحاسبية وأخلاقيات المهنة",
+          "description": "تعرّف على الأُطر التنظيمية للمحاسبة والمعايير الدولية والمحلية ودور الأخلاقيات والرقابة الداخلية في ضمان موثوقية التقارير المالية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "gaap-vs-ifrs",
+          "translations": {
+            "en": {
+              "name": "GAAP vs IFRS",
+              "description": "Comparing the two dominant global accounting frameworks — U.S. Generally Accepted Accounting Principles and International Financial Reporting Standards — and their key differences",
+              "keyConcepts": [
+                "Generally Accepted Accounting Principles",
+                "International Financial Reporting Standards",
+                "FASB vs IASB",
+                "Rules-based vs principles-based",
+                "Convergence efforts"
+              ]
+            },
+            "ru": {
+              "name": "GAAP и МСФО",
+              "description": "Сравнение двух доминирующих глобальных систем бухгалтерского учёта — Общепринятых принципов бухгалтерского учёта США и Международных стандартов финансовой отчётности — и их ключевых различий",
+              "keyConcepts": [
+                "Общепринятые принципы бухгалтерского учёта",
+                "Международные стандарты финансовой отчётности",
+                "FASB и IASB",
+                "На основе правил и на основе принципов",
+                "Усилия по конвергенции"
+              ]
+            },
+            "zh": {
+              "name": "GAAP与IFRS",
+              "description": "比较两大全球主导会计框架——美国公认会计原则和国际财务报告准则——及其主要差异",
+              "keyConcepts": [
+                "公认会计准则",
+                "国际财务报告准则",
+                "FASB与IASB",
+                "规则导向与原则导向",
+                "趋同努力"
+              ]
+            },
+            "es": {
+              "name": "GAAP vs. NIIF",
+              "description": "Compare los Principios de Contabilidad Generalmente Aceptados de EE. UU. con las Normas Internacionales de Información Financiera y sus diferencias clave",
+              "keyConcepts": [
+                "Principios de contabilidad generalmente aceptados",
+                "Normas Internacionales de Información Financiera",
+                "FASB vs IASB",
+                "Basado en reglas vs basado en principios",
+                "Esfuerzos de convergencia"
+              ]
+            },
+            "de": {
+              "name": "GAAP vs. IFRS",
+              "description": "Vergleichen Sie die US-amerikanischen und internationalen Rechnungslegungsstandards",
+              "keyConcepts": [
+                "Allgemein anerkannte Rechnungslegungsgrundsätze",
+                "Internationale Rechnungslegungsstandards",
+                "FASB vs IASB",
+                "Regelbasiert vs prinzipienbasiert",
+                "Konvergenzbestrebungen"
+              ]
+            },
+            "fr": {
+              "name": "GAAP et principes comptables",
+              "description": "Les principes comptables généralement admis aux États-Unis et les principes fondamentaux de régularité, sincérité et image fidèle",
+              "keyConcepts": [
+                "Principes comptables généralement reconnus",
+                "Normes internationales d'information financière",
+                "FASB vs IASB",
+                "Approche par règles vs par principes",
+                "Efforts de convergence"
+              ]
+            },
+            "ja": {
+              "name": "GAAPとIFRS",
+              "description": "米国会計基準（GAAP）と国際財務報告基準（IFRS）の体系と主要な相違点を学ぶ",
+              "keyConcepts": [
+                "一般に公正妥当と認められた会計原則",
+                "国際財務報告基準",
+                "FASBとIASB",
+                "ルールベースとプリンシプルベース",
+                "コンバージェンスの取り組み"
+              ]
+            },
+            "cs": {
+              "name": "GAAP vs. IFRS",
+              "description": "Srovnání dvou dominantních globálních účetních rámců — amerických všeobecně uznávaných účetních zásad a Mezinárodních standardů účetního výkaznictví — a jejich klíčových rozdílů",
+              "keyConcepts": [
+                "Obecně přijímané účetní zásady",
+                "Mezinárodní standardy účetního výkaznictví",
+                "FASB vs IASB",
+                "Založené na pravidlech vs na principech",
+                "Konvergenční snahy"
+              ]
+            },
+            "hi": {
+              "name": "GAAP बनाम IFRS",
+              "description": "अमेरिकी GAAP और अंतर्राष्ट्रीय IFRS मानकों के बीच प्रमुख अंतरों को समझें",
+              "keyConcepts": [
+                "आम तौर पर स्वीकृत लेखांकन सिद्धांत",
+                "अंतर्राष्ट्रीय वित्तीय रिपोर्टिंग मानक",
+                "FASB बनाम IASB",
+                "नियम-आधारित बनाम सिद्धांत-आधारित",
+                "अभिसरण प्रयास"
+              ]
+            },
+            "ar": {
+              "name": "GAAP مقابل IFRS",
+              "description": "قارن بين المبادئ المحاسبية المقبولة عموماً (GAAP) والمعايير الدولية لإعداد التقارير المالية (IFRS) وجهود التقارب بينهما.",
+              "keyConcepts": [
+                "مبادئ المحاسبة المقبولة عموماً",
+                "المعايير الدولية لإعداد التقارير المالية",
+                "FASB مقابل IASB",
+                "قائمة على القواعد مقابل المبادئ",
+                "جهود التقارب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Generally Accepted Accounting Principles",
+            "International Financial Reporting Standards",
+            "FASB vs IASB",
+            "Rules-based vs principles-based",
+            "Convergence efforts"
+          ]
+        },
+        {
+          "id": "auditing-basics",
+          "translations": {
+            "en": {
+              "name": "Auditing Basics",
+              "description": "The role and process of independent auditing in verifying financial statements, types of audit opinions, and the importance of auditor independence",
+              "keyConcepts": [
+                "External audit",
+                "Audit opinion types",
+                "Unqualified opinion",
+                "Auditor independence",
+                "Materiality"
+              ]
+            },
+            "ru": {
+              "name": "Основы аудита",
+              "description": "Роль и процесс независимого аудита в проверке финансовой отчётности, виды аудиторских заключений и важность независимости аудитора",
+              "keyConcepts": [
+                "Внешний аудит",
+                "Виды аудиторских заключений",
+                "Безоговорочно положительное заключение",
+                "Независимость аудитора",
+                "Существенность"
+              ]
+            },
+            "zh": {
+              "name": "审计基础",
+              "description": "独立审计在验证财务报表中的作用和过程、审计意见类型以及审计师独立性的重要性",
+              "keyConcepts": [
+                "外部审计",
+                "审计意见类型",
+                "无保留意见",
+                "审计师独立性",
+                "重要性"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de auditoría",
+              "description": "Conozca los conceptos básicos de la auditoría financiera, incluyendo los tipos de opinión, la materialidad y los procedimientos de verificación",
+              "keyConcepts": [
+                "Auditoría externa",
+                "Tipos de opinión de auditoría",
+                "Opinión sin salvedades",
+                "Independencia del auditor",
+                "Materialidad"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Wirtschaftsprüfung",
+              "description": "Lernen Sie die Grundprinzipien und Abläufe einer externen Jahresabschlussprüfung kennen",
+              "keyConcepts": [
+                "Externe Prüfung",
+                "Arten des Bestätigungsvermerks",
+                "Uneingeschränkter Bestätigungsvermerk",
+                "Unabhängigkeit des Prüfers",
+                "Wesentlichkeit"
+              ]
+            },
+            "fr": {
+              "name": "Introduction aux normes IFRS",
+              "description": "Le cadre international d'information financière utilisé dans la majorité des pays du monde, ses différences avec les normes américaines et la convergence progressive",
+              "keyConcepts": [
+                "Audit externe",
+                "Types d'opinion d'audit",
+                "Opinion sans réserve",
+                "Indépendance de l'auditeur",
+                "Importance relative"
+              ]
+            },
+            "ja": {
+              "name": "SEC規制と報告",
+              "description": "米国証券取引委員会（SEC）の規制と上場企業に求められる情報開示について理解する",
+              "keyConcepts": [
+                "外部監査",
+                "監査意見の種類",
+                "無限定適正意見",
+                "監査人の独立性",
+                "重要性"
+              ]
+            },
+            "cs": {
+              "name": "Základy auditu",
+              "description": "Role a proces nezávislého auditu při ověřování finančních výkazů, typy výroků auditora a význam nezávislosti auditora",
+              "keyConcepts": [
+                "Externí audit",
+                "Typy auditorského výroku",
+                "Výrok bez výhrad",
+                "Nezávislost auditora",
+                "Významnost"
+              ]
+            },
+            "hi": {
+              "name": "लेखापरीक्षा की मूल बातें",
+              "description": "लेखापरीक्षा के उद्देश्य, प्रकार और लेखापरीक्षा प्रक्रिया को समझें",
+              "keyConcepts": [
+                "बाहरी लेखापरीक्षा",
+                "लेखापरीक्षा राय के प्रकार",
+                "अयोग्य राय",
+                "लेखापरीक्षक की स्वतंत्रता",
+                "महत्त्वपूर्णता"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات التدقيق",
+              "description": "تعرّف على دور المدقق الخارجي وأنواع تقارير التدقيق وأهمية التدقيق في تعزيز الثقة بالقوائم المالية.",
+              "keyConcepts": [
+                "التدقيق الخارجي",
+                "أنواع رأي المراجع",
+                "رأي غير متحفظ",
+                "استقلالية المراجع",
+                "الأهمية النسبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "External audit",
+            "Audit opinion types",
+            "Unqualified opinion",
+            "Auditor independence",
+            "Materiality"
+          ]
+        },
+        {
+          "id": "internal-controls",
+          "translations": {
+            "en": {
+              "name": "Internal Controls",
+              "description": "The policies and procedures designed to safeguard assets, ensure accurate records, promote operational efficiency, and prevent fraud within an organization",
+              "keyConcepts": [
+                "Separation of duties",
+                "Authorization controls",
+                "Physical controls",
+                "Reconciliations",
+                "COSO framework"
+              ]
+            },
+            "ru": {
+              "name": "Внутренний контроль",
+              "description": "Политики и процедуры, предназначенные для защиты активов, обеспечения точности записей, повышения операционной эффективности и предотвращения мошенничества в организации",
+              "keyConcepts": [
+                "Разделение обязанностей",
+                "Контроль авторизации",
+                "Физический контроль",
+                "Сверки",
+                "Модель COSO"
+              ]
+            },
+            "zh": {
+              "name": "内部控制",
+              "description": "旨在保护资产、确保记录准确、促进运营效率并防止组织内欺诈的政策和程序",
+              "keyConcepts": [
+                "职责分离",
+                "授权控制",
+                "实物控制",
+                "对账",
+                "COSO框架"
+              ]
+            },
+            "es": {
+              "name": "Controles internos",
+              "description": "Estudie los sistemas de control interno diseñados para proteger los activos, garantizar la precisión de los registros y prevenir el fraude",
+              "keyConcepts": [
+                "Segregación de funciones",
+                "Controles de autorización",
+                "Controles físicos",
+                "Conciliaciones",
+                "Marco COSO"
+              ]
+            },
+            "de": {
+              "name": "Interne Kontrollen und Wirtschaftsprüfung",
+              "description": "Verstehen Sie die Rolle interner Kontrollsysteme bei der Fehler- und Betrugsprävention und lernen Sie die Grundlagen der Abschlussprüfung kennen",
+              "keyConcepts": [
+                "Funktionstrennung",
+                "Genehmigungskontrollen",
+                "Physische Kontrollen",
+                "Abstimmungen",
+                "COSO-Rahmenwerk"
+              ]
+            },
+            "fr": {
+              "name": "Contrôles internes",
+              "description": "Les politiques et procédures qui protègent les actifs, garantissent l'exactitude des enregistrements et préviennent la fraude au sein des systèmes comptables",
+              "keyConcepts": [
+                "Séparation des fonctions",
+                "Contrôles d'autorisation",
+                "Contrôles physiques",
+                "Rapprochements",
+                "Référentiel COSO"
+              ]
+            },
+            "ja": {
+              "name": "内部統制",
+              "description": "不正防止と財務報告の信頼性を確保する内部統制の仕組みと重要性を学ぶ",
+              "keyConcepts": [
+                "職務の分離",
+                "承認統制",
+                "物理的統制",
+                "照合",
+                "COSOフレームワーク"
+              ]
+            },
+            "cs": {
+              "name": "Vnitřní kontroly",
+              "description": "Politiky a postupy navržené k ochraně aktiv, zajištění přesných záznamů, podpoře provozní efektivity a prevenci podvodů v organizaci",
+              "keyConcepts": [
+                "Oddělení povinností",
+                "Autorizační kontroly",
+                "Fyzické kontroly",
+                "Rekonciliace",
+                "Rámec COSO"
+              ]
+            },
+            "hi": {
+              "name": "आंतरिक नियंत्रण",
+              "description": "आंतरिक नियंत्रण प्रणालियों और धोखाधड़ी रोकथाम के सिद्धांतों को जानें",
+              "keyConcepts": [
+                "कर्तव्यों का पृथक्करण",
+                "प्राधिकरण नियंत्रण",
+                "भौतिक नियंत्रण",
+                "सामंजस्य",
+                "COSO ढाँचा"
+              ]
+            },
+            "ar": {
+              "name": "الرقابة الداخلية",
+              "description": "افهم نظام الرقابة الداخلية وإجراءاته الوقائية والكشفية لحماية الأصول وضمان دقة التقارير المالية.",
+              "keyConcepts": [
+                "الفصل بين المهام",
+                "ضوابط التفويض",
+                "الضوابط المادية",
+                "التسويات",
+                "إطار COSO"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Separation of duties",
+            "Authorization controls",
+            "Physical controls",
+            "Reconciliations",
+            "COSO framework"
+          ]
+        },
+        {
+          "id": "professional-ethics",
+          "translations": {
+            "en": {
+              "name": "Professional Ethics in Accounting",
+              "description": "The ethical standards and codes of conduct that accountants must follow, including integrity, objectivity, confidentiality, and professional competence",
+              "keyConcepts": [
+                "Integrity",
+                "Objectivity",
+                "Confidentiality",
+                "Professional competence",
+                "AICPA Code of Professional Conduct"
+              ]
+            },
+            "ru": {
+              "name": "Профессиональная этика в бухгалтерском учёте",
+              "description": "Этические стандарты и кодексы поведения, которым должны следовать бухгалтеры, включая честность, объективность, конфиденциальность и профессиональную компетентность",
+              "keyConcepts": [
+                "Честность",
+                "Объективность",
+                "Конфиденциальность",
+                "Профессиональная компетентность",
+                "Кодекс профессиональной этики AICPA"
+              ]
+            },
+            "zh": {
+              "name": "会计职业道德",
+              "description": "会计师必须遵守的职业道德标准和行为准则，包括诚信、客观性、保密性和专业胜任能力",
+              "keyConcepts": [
+                "诚信",
+                "客观性",
+                "保密性",
+                "专业胜任能力",
+                "AICPA职业行为准则"
+              ]
+            },
+            "es": {
+              "name": "Ética profesional en contabilidad",
+              "description": "Explore los principios éticos que rigen la profesión contable, incluyendo independencia, integridad, confidencialidad y objetividad",
+              "keyConcepts": [
+                "Integridad",
+                "Objetividad",
+                "Confidencialidad",
+                "Competencia profesional",
+                "Código de Conducta Profesional del AICPA"
+              ]
+            },
+            "de": {
+              "name": "Berufsethik in der Buchführung",
+              "description": "Verstehen Sie ethische Standards und Verantwortlichkeiten im Rechnungswesen",
+              "keyConcepts": [
+                "Integrität",
+                "Objektivität",
+                "Vertraulichkeit",
+                "Fachliche Kompetenz",
+                "AICPA-Berufsgrundsätze"
+              ]
+            },
+            "fr": {
+              "name": "Éthique en comptabilité",
+              "description": "Les responsabilités professionnelles, les conflits d'intérêts et les dilemmes éthiques auxquels sont confrontés les comptables, illustrés par des scandales majeurs",
+              "keyConcepts": [
+                "Intégrité",
+                "Objectivité",
+                "Confidentialité",
+                "Compétence professionnelle",
+                "Code de déontologie de l'AICPA"
+              ]
+            },
+            "ja": {
+              "name": "監査の基礎",
+              "description": "外部監査の目的、手続き、監査意見の種類について基礎的な知識を学ぶ",
+              "keyConcepts": [
+                "誠実性",
+                "客観性",
+                "守秘義務",
+                "専門的能力",
+                "AICPA職業行為規範"
+              ]
+            },
+            "cs": {
+              "name": "Profesní etika v účetnictví",
+              "description": "Etické standardy a kodexy chování, které musí účetní dodržovat, včetně integrity, objektivity, důvěrnosti a odborné způsobilosti",
+              "keyConcepts": [
+                "Integrita",
+                "Objektivita",
+                "Důvěrnost",
+                "Odborná způsobilost",
+                "Kodex profesního chování AICPA"
+              ]
+            },
+            "hi": {
+              "name": "पेशेवर नैतिकता",
+              "description": "लेखांकन पेशे की नैतिक संहिता और पेशेवर जिम्मेदारियों को समझें",
+              "keyConcepts": [
+                "सत्यनिष्ठा",
+                "वस्तुनिष्ठता",
+                "गोपनीयता",
+                "व्यावसायिक सक्षमता",
+                "AICPA आचार संहिता"
+              ]
+            },
+            "ar": {
+              "name": "أخلاقيات مهنة المحاسبة",
+              "description": "استكشف المبادئ الأخلاقية الأساسية لمهنة المحاسبة بما في ذلك الاستقلالية والنزاهة والموضوعية والسرية المهنية.",
+              "keyConcepts": [
+                "النزاهة",
+                "الموضوعية",
+                "السرية",
+                "الكفاءة المهنية",
+                "مدونة السلوك المهني لـ AICPA"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Integrity",
+            "Objectivity",
+            "Confidentiality",
+            "Professional competence",
+            "AICPA Code of Professional Conduct"
+          ]
+        },
+        {
+          "id": "sarbanes-oxley",
+          "translations": {
+            "en": {
+              "name": "Sarbanes-Oxley Act",
+              "description": "The landmark U.S. legislation enacted after major corporate scandals to strengthen financial reporting, corporate governance, and accountability for public companies",
+              "keyConcepts": [
+                "SOX Section 302",
+                "SOX Section 404",
+                "PCAOB",
+                "CEO/CFO certification",
+                "Enron and WorldCom scandals",
+                "Whistleblower protections"
+              ]
+            },
+            "ru": {
+              "name": "Закон Сарбейнса — Оксли",
+              "description": "Знаковый американский закон, принятый после крупных корпоративных скандалов для усиления финансовой отчётности, корпоративного управления и подотчётности публичных компаний",
+              "keyConcepts": [
+                "Раздел 302 закона SOX",
+                "Раздел 404 закона SOX",
+                "PCAOB",
+                "Сертификация CEO/CFO",
+                "Скандалы Enron и WorldCom",
+                "Защита информаторов"
+              ]
+            },
+            "zh": {
+              "name": "萨班斯-奥克斯利法案",
+              "description": "在重大公司丑闻后颁布的美国里程碑式立法，旨在加强上市公司的财务报告、公司治理和问责制",
+              "keyConcepts": [
+                "SOX第302条",
+                "SOX第404条",
+                "PCAOB",
+                "CEO/CFO认证",
+                "安然和世通丑闻",
+                "举报人保护"
+              ]
+            },
+            "es": {
+              "name": "Ley Sarbanes-Oxley",
+              "description": "Analice la legislación promulgada en respuesta a los escándalos corporativos, sus requisitos de control interno y su impacto en la gobernanza empresarial",
+              "keyConcepts": [
+                "SOX Sección 302",
+                "SOX Sección 404",
+                "PCAOB",
+                "Certificación del CEO/CFO",
+                "Escándalos de Enron y WorldCom",
+                "Protección de denunciantes"
+              ]
+            },
+            "de": {
+              "name": "Sarbanes-Oxley-Gesetz",
+              "description": "Erfahren Sie, wie der SOX-Act die Unternehmensberichterstattung und interne Kontrollen regelt",
+              "keyConcepts": [
+                "SOX Abschnitt 302",
+                "SOX Abschnitt 404",
+                "PCAOB",
+                "CEO-/CFO-Zertifizierung",
+                "Enron- und WorldCom-Skandale",
+                "Whistleblower-Schutz"
+              ]
+            },
+            "fr": {
+              "name": "Audit et certification",
+              "description": "Le rôle de l'audit externe dans la vérification de la fidélité des états financiers, les types d'opinion d'audit et le processus de certification",
+              "keyConcepts": [
+                "SOX Section 302",
+                "SOX Section 404",
+                "PCAOB",
+                "Certification du PDG/DAF",
+                "Scandales Enron et WorldCom",
+                "Protection des lanceurs d'alerte"
+              ]
+            },
+            "ja": {
+              "name": "会計キャリアと専門資格",
+              "description": "CPA、CMAなど会計関連資格と主要なキャリアパスについて理解する",
+              "keyConcepts": [
+                "SOX第302条",
+                "SOX第404条",
+                "PCAOB",
+                "CEO/CFO認証",
+                "エンロンとワールドコムの不正",
+                "内部告発者保護"
+              ]
+            },
+            "cs": {
+              "name": "Sarbanes-Oxleyho zákon",
+              "description": "Přelomový americký zákon přijatý po velkých korporátních skandálech k posílení finančního výkaznictví, správy a řízení společností a odpovědnosti veřejně obchodovaných podniků",
+              "keyConcepts": [
+                "SOX sekce 302",
+                "SOX sekce 404",
+                "PCAOB",
+                "Certifikace CEO/CFO",
+                "Skandály Enron a WorldCom",
+                "Ochrana oznamovatelů"
+              ]
+            },
+            "hi": {
+              "name": "सार्बेन्स-ऑक्सले",
+              "description": "सार्बेन्स-ऑक्सले अधिनियम और कॉर्पोरेट शासन पर इसके प्रभाव को समझें",
+              "keyConcepts": [
+                "SOX धारा 302",
+                "SOX धारा 404",
+                "PCAOB",
+                "CEO/CFO प्रमाणन",
+                "एनरॉन और वर्ल्डकॉम घोटाले",
+                "मुखबिर संरक्षण"
+              ]
+            },
+            "ar": {
+              "name": "قانون ساربينز أوكسلي",
+              "description": "تعرّف على قانون ساربينز أوكسلي الذي صدر استجابةً للفضائح المالية الكبرى وتأثيره على حوكمة الشركات والرقابة المحاسبية.",
+              "keyConcepts": [
+                "SOX القسم 302",
+                "SOX القسم 404",
+                "PCAOB",
+                "شهادة الرئيس التنفيذي/المالي",
+                "فضائح إنرون وورلدكوم",
+                "حماية المبلّغين"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "SOX Section 302",
+            "SOX Section 404",
+            "PCAOB",
+            "CEO/CFO certification",
+            "Enron and WorldCom scandals",
+            "Whistleblower protections"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4201 @@
+{
+  "id": "web-development-fundamentals",
+  "translations": {
+    "en": {
+      "name": "Web Development Fundamentals",
+      "description": "Master the core technologies of the modern web, from HTML and CSS to JavaScript, responsive design, and introductory backend concepts following a standard university curriculum"
+    },
+    "ru": {
+      "name": "Основы веб-разработки",
+      "description": "Освойте основные технологии современного веба — от HTML и CSS до JavaScript, адаптивного дизайна и введения в серверную разработку по стандартной университетской программе"
+    },
+    "zh": {
+      "name": "Web开发基础",
+      "description": "掌握现代Web的核心技术，从HTML和CSS到JavaScript、响应式设计以及后端入门概念，遵循标准大学课程体系"
+    },
+    "es": {
+      "name": "Fundamentos del desarrollo web",
+      "description": "Domina las tecnologías centrales de la web moderna, desde HTML y CSS hasta JavaScript, diseño responsivo y conceptos introductorios de backend, siguiendo un programa universitario estándar"
+    },
+    "de": {
+      "name": "Grundlagen der Webentwicklung",
+      "description": "Meistern Sie die Kerntechnologien des modernen Webs, von HTML und CSS über JavaScript bis zu Responsive Design und grundlegenden Backend-Konzepten nach einem universitären Standardcurriculum"
+    },
+    "fr": {
+      "name": "Fondamentaux du développement web",
+      "description": "Maîtrisez les technologies fondamentales du web moderne, du HTML et CSS au JavaScript, en passant par le design adaptatif et les concepts de backend, en suivant un programme universitaire standard"
+    },
+    "ja": {
+      "name": "Web開発基礎",
+      "description": "HTMLとCSSからJavaScript、レスポンシブデザイン、バックエンド入門まで、現代のWebの中核技術を標準的な大学カリキュラムに沿って習得する"
+    },
+    "cs": {
+      "name": "Základy webového vývoje",
+      "description": "Naučte se vytvářet webové stránky a aplikace s HTML, CSS a JavaScriptem v rámci praktického úvodního kurzu"
+    },
+    "hi": {
+      "name": "वेब विकास के मूलभूत सिद्धांत",
+      "description": "एक मानक विश्वविद्यालय पाठ्यक्रम के अनुसार HTML और CSS से लेकर JavaScript, रेस्पॉन्सिव डिज़ाइन और प्रारंभिक बैकएंड अवधारणाओं तक आधुनिक वेब की मूल प्रौद्योगिकियों में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "أساسيات تطوير الويب",
+      "description": "أتقن التقنيات الأساسية للويب الحديث، من HTML وCSS إلى JavaScript والتصميم المتجاوب ومفاهيم الخادم التمهيدية وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Technology",
+  "iconEmoji": "🌐",
+  "iconImage": "assets/roadmaps/icons/web-development-fundamentals.png",
+  "estimatedHours": 14,
+  "difficulty": "Beginner",
+  "tags": [
+    "web development",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "frontend",
+    "backend",
+    "programming",
+    "websites"
+  ],
+  "sections": [
+    {
+      "id": "how-the-web-works",
+      "translations": {
+        "en": {
+          "name": "How the Web Works",
+          "description": "Understand the foundational architecture of the internet and how web browsers deliver content to users"
+        },
+        "ru": {
+          "name": "Как работает Интернет",
+          "description": "Поймите фундаментальную архитектуру интернета и то, как веб-браузеры доставляют контент пользователям"
+        },
+        "zh": {
+          "name": "Web的工作原理",
+          "description": "理解互联网的基础架构以及Web浏览器如何向用户传递内容"
+        },
+        "es": {
+          "name": "Cómo funciona la web",
+          "description": "Comprende la arquitectura fundamental de Internet y cómo los navegadores web entregan contenido a los usuarios"
+        },
+        "de": {
+          "name": "Wie das Web funktioniert",
+          "description": "Verstehen Sie die grundlegende Architektur des Internets und wie Webbrowser Inhalte an die Nutzer ausliefern"
+        },
+        "fr": {
+          "name": "Comment fonctionne le web",
+          "description": "Comprenez les fondements techniques du web : Internet, protocoles, architecture client-serveur et les outils de développement"
+        },
+        "ja": {
+          "name": "Webの仕組み",
+          "description": "インターネットの基本構造、HTTP通信、ブラウザの動作、Web開発の基本的なワークフローを学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do webu",
+          "description": "Pochopte, jak funguje internet, webové prohlížeče a základní technologie webového vývoje"
+        },
+        "hi": {
+          "name": "वेब कैसे काम करता है",
+          "description": "इंटरनेट की आधारभूत वास्तुकला और वेब ब्राउज़र उपयोगकर्ताओं तक सामग्री कैसे पहुँचाते हैं, समझें"
+        },
+        "ar": {
+          "name": "كيف يعمل الويب",
+          "description": "افهم البنية التحتية الأساسية للإنترنت وكيف تُقدّم متصفحات الويب المحتوى للمستخدمين"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "internet-basics",
+          "translations": {
+            "en": {
+              "name": "The Internet & Its Protocols",
+              "description": "Explore the global network infrastructure that connects billions of devices, including TCP/IP, DNS, and packet switching",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP addresses",
+                "packet switching"
+              ]
+            },
+            "ru": {
+              "name": "Интернет и его протоколы",
+              "description": "Изучите глобальную сетевую инфраструктуру, соединяющую миллиарды устройств, включая TCP/IP, DNS и коммутацию пакетов",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP-адреса",
+                "коммутация пакетов"
+              ]
+            },
+            "zh": {
+              "name": "互联网及其协议",
+              "description": "探索连接数十亿设备的全球网络基础设施，包括TCP/IP、DNS和分组交换",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP地址",
+                "分组交换"
+              ]
+            },
+            "es": {
+              "name": "Internet y sus protocolos",
+              "description": "Explora la infraestructura de red global que conecta miles de millones de dispositivos, incluyendo TCP/IP, DNS y conmutación de paquetes",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "direcciones IP",
+                "conmutación de paquetes"
+              ]
+            },
+            "de": {
+              "name": "Das Internet und seine Protokolle",
+              "description": "Erkunden Sie die globale Netzwerk-Infrastruktur, die Milliarden von Geräten verbindet, einschließlich TCP/IP, DNS und Paketvermittlung",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP-Adressen",
+                "Paketvermittlung"
+              ]
+            },
+            "fr": {
+              "name": "Internet et ses protocoles",
+              "description": "Comprenez le fonctionnement d'Internet, les protocoles TCP/IP, DNS et l'architecture qui sous-tend le World Wide Web",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "adresses IP",
+                "commutation de paquets"
+              ]
+            },
+            "ja": {
+              "name": "インターネットの基礎",
+              "description": "インターネットの仕組み、TCP/IPモデル、パケット通信、ISPの役割を理解する",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IPアドレス",
+                "パケット交換"
+              ]
+            },
+            "cs": {
+              "name": "Jak funguje web",
+              "description": "Pochopte protokol HTTP, DNS, servery a cestu webové stránky od serveru k prohlížeči",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP adresy",
+                "přepínání paketů"
+              ]
+            },
+            "hi": {
+              "name": "इंटरनेट और उसके प्रोटोकॉल",
+              "description": "TCP/IP, DNS और पैकेट स्विचिंग सहित अरबों उपकरणों को जोड़ने वाले वैश्विक नेटवर्क अवसंरचना का अन्वेषण करें",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "IP पते",
+                "पैकेट स्विचिंग"
+              ]
+            },
+            "ar": {
+              "name": "الإنترنت وبروتوكولاته",
+              "description": "استكشف البنية التحتية للشبكة العالمية التي تربط مليارات الأجهزة، بما في ذلك TCP/IP وDNS وتبديل الحزم",
+              "keyConcepts": [
+                "TCP/IP",
+                "DNS",
+                "عناوين IP",
+                "تبديل الحزم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "TCP/IP",
+            "DNS",
+            "IP addresses",
+            "packet switching"
+          ]
+        },
+        {
+          "id": "http-protocol",
+          "translations": {
+            "en": {
+              "name": "HTTP & HTTPS",
+              "description": "Learn the request-response protocol that powers all communication between web browsers and servers",
+              "keyConcepts": [
+                "HTTP methods",
+                "status codes",
+                "headers",
+                "HTTPS encryption"
+              ]
+            },
+            "ru": {
+              "name": "HTTP и HTTPS",
+              "description": "Изучите протокол запрос-ответ, обеспечивающий всё взаимодействие между веб-браузерами и серверами",
+              "keyConcepts": [
+                "HTTP-методы",
+                "коды состояния",
+                "заголовки",
+                "шифрование HTTPS"
+              ]
+            },
+            "zh": {
+              "name": "HTTP与HTTPS",
+              "description": "学习驱动Web浏览器与服务器之间所有通信的请求-响应协议",
+              "keyConcepts": [
+                "HTTP方法",
+                "状态码",
+                "请求头",
+                "HTTPS加密"
+              ]
+            },
+            "es": {
+              "name": "HTTP y HTTPS",
+              "description": "Aprende el protocolo de solicitud-respuesta que impulsa toda la comunicación entre navegadores web y servidores",
+              "keyConcepts": [
+                "métodos HTTP",
+                "códigos de estado",
+                "encabezados",
+                "cifrado HTTPS"
+              ]
+            },
+            "de": {
+              "name": "HTTP und HTTPS",
+              "description": "Lernen Sie das Anfrage-Antwort-Protokoll kennen, das die gesamte Kommunikation zwischen Webbrowsern und Servern ermöglicht",
+              "keyConcepts": [
+                "HTTP-Methoden",
+                "Statuscodes",
+                "Header",
+                "HTTPS-Verschlüsselung"
+              ]
+            },
+            "fr": {
+              "name": "HTTP et HTTPS",
+              "description": "Étudiez le protocole HTTP, les méthodes de requête, les codes de réponse, les en-têtes et le rôle de HTTPS dans la sécurité web",
+              "keyConcepts": [
+                "méthodes HTTP",
+                "codes d'état",
+                "en-têtes",
+                "chiffrement HTTPS"
+              ]
+            },
+            "ja": {
+              "name": "HTTPプロトコル",
+              "description": "HTTPリクエストとレスポンス、HTTPメソッド、ステータスコード、HTTPSの基礎を学ぶ",
+              "keyConcepts": [
+                "HTTPメソッド",
+                "ステータスコード",
+                "ヘッダー",
+                "HTTPS暗号化"
+              ]
+            },
+            "cs": {
+              "name": "Vývojářské nástroje",
+              "description": "Seznamte se s textovými editory, vývojářskými nástroji prohlížeče a systémem správy verzí Git",
+              "keyConcepts": [
+                "HTTP metody",
+                "stavové kódy",
+                "hlavičky",
+                "šifrování HTTPS"
+              ]
+            },
+            "hi": {
+              "name": "HTTP और HTTPS",
+              "description": "वेब ब्राउज़रों और सर्वरों के बीच सभी संचार को संचालित करने वाला अनुरोध-प्रतिक्रिया प्रोटोकॉल सीखें",
+              "keyConcepts": [
+                "HTTP विधियाँ",
+                "स्थिति कोड",
+                "हेडर",
+                "HTTPS एन्क्रिप्शन"
+              ]
+            },
+            "ar": {
+              "name": "HTTP وHTTPS",
+              "description": "تعلّم بروتوكول الطلب والاستجابة الذي يدير جميع الاتصالات بين المتصفحات والخوادم",
+              "keyConcepts": [
+                "طرق HTTP",
+                "رموز الحالة",
+                "الترويسات",
+                "تشفير HTTPS"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "HTTP methods",
+            "status codes",
+            "headers",
+            "HTTPS encryption"
+          ]
+        },
+        {
+          "id": "client-server-architecture",
+          "translations": {
+            "en": {
+              "name": "Client-Server Architecture",
+              "description": "Understand the model where browsers act as clients requesting resources from remote web servers",
+              "keyConcepts": [
+                "client",
+                "server",
+                "request-response cycle",
+                "web hosting"
+              ]
+            },
+            "ru": {
+              "name": "Архитектура клиент-сервер",
+              "description": "Поймите модель, в которой браузеры выступают клиентами, запрашивающими ресурсы у удалённых веб-серверов",
+              "keyConcepts": [
+                "клиент",
+                "сервер",
+                "цикл запрос-ответ",
+                "веб-хостинг"
+              ]
+            },
+            "zh": {
+              "name": "客户端-服务器架构",
+              "description": "理解浏览器作为客户端向远程Web服务器请求资源的模型",
+              "keyConcepts": [
+                "客户端",
+                "服务器",
+                "请求-响应周期",
+                "网页托管"
+              ]
+            },
+            "es": {
+              "name": "Arquitectura cliente-servidor",
+              "description": "Comprende el modelo en el que los navegadores actúan como clientes que solicitan recursos a servidores web remotos",
+              "keyConcepts": [
+                "cliente",
+                "servidor",
+                "ciclo solicitud-respuesta",
+                "alojamiento web"
+              ]
+            },
+            "de": {
+              "name": "Client-Server-Architektur",
+              "description": "Verstehen Sie das Modell, bei dem Browser als Clients Ressourcen von entfernten Webservern anfordern",
+              "keyConcepts": [
+                "Client",
+                "Server",
+                "Anfrage-Antwort-Zyklus",
+                "Webhosting"
+              ]
+            },
+            "fr": {
+              "name": "Architecture client-serveur",
+              "description": "Comprenez le modèle client-serveur, le cycle requête-réponse et le rôle des navigateurs et serveurs dans le web",
+              "keyConcepts": [
+                "client",
+                "serveur",
+                "cycle requête-réponse",
+                "hébergement web"
+              ]
+            },
+            "ja": {
+              "name": "クライアント-サーバーアーキテクチャ",
+              "description": "クライアントとサーバーの役割分担、Webアプリケーションのリクエスト処理の流れを理解する",
+              "keyConcepts": [
+                "クライアント",
+                "サーバー",
+                "リクエスト-レスポンスサイクル",
+                "ウェブホスティング"
+              ]
+            },
+            "cs": {
+              "name": "Struktura webového projektu",
+              "description": "Naučte se organizovat soubory, složky a prostředky webového projektu",
+              "keyConcepts": [
+                "klient",
+                "server",
+                "cyklus požadavek-odpověď",
+                "webhosting"
+              ]
+            },
+            "hi": {
+              "name": "क्लाइंट-सर्वर आर्किटेक्चर",
+              "description": "उस मॉडल को समझें जहाँ ब्राउज़र क्लाइंट के रूप में कार्य करते हैं और दूरस्थ वेब सर्वरों से संसाधनों का अनुरोध करते हैं",
+              "keyConcepts": [
+                "क्लाइंट",
+                "सर्वर",
+                "अनुरोध-प्रतिक्रिया चक्र",
+                "वेब होस्टिंग"
+              ]
+            },
+            "ar": {
+              "name": "بنية العميل والخادم",
+              "description": "افهم النموذج الذي تعمل فيه المتصفحات كعملاء تطلب الموارد من خوادم ويب بعيدة",
+              "keyConcepts": [
+                "العميل",
+                "الخادم",
+                "دورة الطلب-الاستجابة",
+                "استضافة الويب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "client",
+            "server",
+            "request-response cycle",
+            "web hosting"
+          ]
+        },
+        {
+          "id": "urls-domains",
+          "translations": {
+            "en": {
+              "name": "URLs, Domains & Hosting",
+              "description": "Learn how web addresses are structured and how domain names map to server locations",
+              "keyConcepts": [
+                "URL structure",
+                "domain names",
+                "TLDs",
+                "web hosting"
+              ]
+            },
+            "ru": {
+              "name": "URL-адреса, домены и хостинг",
+              "description": "Узнайте, как устроены веб-адреса и как доменные имена соотносятся с расположением серверов",
+              "keyConcepts": [
+                "структура URL",
+                "доменные имена",
+                "домены верхнего уровня",
+                "веб-хостинг"
+              ]
+            },
+            "zh": {
+              "name": "URL、域名与托管",
+              "description": "学习Web地址的结构以及域名如何映射到服务器位置",
+              "keyConcepts": [
+                "URL结构",
+                "域名",
+                "顶级域名",
+                "网页托管"
+              ]
+            },
+            "es": {
+              "name": "URLs, dominios y alojamiento",
+              "description": "Aprende cómo se estructuran las direcciones web y cómo los nombres de dominio se asocian a ubicaciones de servidores",
+              "keyConcepts": [
+                "estructura de URL",
+                "nombres de dominio",
+                "TLDs",
+                "alojamiento web"
+              ]
+            },
+            "de": {
+              "name": "URLs, Domains und Hosting",
+              "description": "Lernen Sie, wie Webadressen aufgebaut sind und wie Domainnamen auf Serverstandorte abgebildet werden",
+              "keyConcepts": [
+                "URL-Struktur",
+                "Domainnamen",
+                "TLDs",
+                "Webhosting"
+              ]
+            },
+            "fr": {
+              "name": "URL, domaines et hébergement",
+              "description": "Apprenez la structure des URL, le système de noms de domaine, les options d'hébergement et le fonctionnement du DNS",
+              "keyConcepts": [
+                "structure d'URL",
+                "noms de domaine",
+                "TLDs",
+                "hébergement web"
+              ]
+            },
+            "ja": {
+              "name": "URLとドメイン",
+              "description": "URLの構造、ドメイン名、DNS、ドメイン登録の基礎を学ぶ",
+              "keyConcepts": [
+                "URL構造",
+                "ドメイン名",
+                "トップレベルドメイン",
+                "ウェブホスティング"
+              ]
+            },
+            "cs": {
+              "name": "URL, domény a hosting",
+              "description": "Pochopte strukturu URL adres, systém doménových jmen a možnosti webhostingu",
+              "keyConcepts": [
+                "struktura URL",
+                "doménová jména",
+                "TLD",
+                "webhosting"
+              ]
+            },
+            "hi": {
+              "name": "URL, डोमेन और होस्टिंग",
+              "description": "वेब पतों की संरचना और डोमेन नाम सर्वर स्थानों से कैसे मैप होते हैं, जानें",
+              "keyConcepts": [
+                "URL संरचना",
+                "डोमेन नाम",
+                "शीर्ष-स्तरीय डोमेन",
+                "वेब होस्टिंग"
+              ]
+            },
+            "ar": {
+              "name": "الروابط والنطاقات والاستضافة",
+              "description": "تعلّم كيف تُبنى عناوين الويب وكيف تُربط أسماء النطاقات بمواقع الخوادم",
+              "keyConcepts": [
+                "بنية URL",
+                "أسماء النطاقات",
+                "نطاقات المستوى الأعلى",
+                "استضافة الويب"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "URL structure",
+            "domain names",
+            "TLDs",
+            "web hosting"
+          ]
+        },
+        {
+          "id": "browser-dev-tools",
+          "translations": {
+            "en": {
+              "name": "Browser Developer Tools",
+              "description": "Discover the built-in tools that browsers provide for inspecting, debugging, and testing web pages",
+              "keyConcepts": [
+                "Elements panel",
+                "Console",
+                "Network tab",
+                "inspect element"
+              ]
+            },
+            "ru": {
+              "name": "Инструменты разработчика в браузере",
+              "description": "Откройте для себя встроенные инструменты браузера для инспектирования, отладки и тестирования веб-страниц",
+              "keyConcepts": [
+                "Панель элементов",
+                "Консоль",
+                "Вкладка «Сеть»",
+                "инспектирование элементов"
+              ]
+            },
+            "zh": {
+              "name": "浏览器开发者工具",
+              "description": "探索浏览器提供的用于检查、调试和测试网页的内置工具",
+              "keyConcepts": [
+                "元素面板",
+                "控制台",
+                "网络选项卡",
+                "检查元素"
+              ]
+            },
+            "es": {
+              "name": "Herramientas de desarrollo del navegador",
+              "description": "Descubre las herramientas integradas que los navegadores proporcionan para inspeccionar, depurar y probar páginas web",
+              "keyConcepts": [
+                "panel de elementos",
+                "consola",
+                "pestaña de red",
+                "inspeccionar elemento"
+              ]
+            },
+            "de": {
+              "name": "Browser-Entwicklertools",
+              "description": "Entdecken Sie die integrierten Werkzeuge, die Browser zum Inspizieren, Debuggen und Testen von Webseiten bereitstellen",
+              "keyConcepts": [
+                "Elemente-Panel",
+                "Konsole",
+                "Netzwerk-Tab",
+                "Element untersuchen"
+              ]
+            },
+            "fr": {
+              "name": "Outils de développement du navigateur",
+              "description": "Maîtrisez les outils de développement du navigateur pour inspecter le HTML, le CSS, déboguer le JavaScript et analyser les performances",
+              "keyConcepts": [
+                "panneau des éléments",
+                "console",
+                "onglet réseau",
+                "inspecter l'élément"
+              ]
+            },
+            "ja": {
+              "name": "ブラウザと開発者ツール",
+              "description": "Webブラウザの仕組み、開発者ツールの使い方、DOM、基本的なデバッグ手法を学ぶ",
+              "keyConcepts": [
+                "Elementsパネル",
+                "コンソール",
+                "ネットワークタブ",
+                "要素の検証"
+              ]
+            },
+            "cs": {
+              "name": "Vývojářské nástroje prohlížeče",
+              "description": "Naučte se používat vývojářské nástroje prohlížeče pro inspekci a ladění webových stránek",
+              "keyConcepts": [
+                "panel prvků",
+                "konzole",
+                "karta síť",
+                "prozkoumat prvek"
+              ]
+            },
+            "hi": {
+              "name": "ब्राउज़र डेवलपर टूल्स",
+              "description": "वेब पृष्ठों के निरीक्षण, डिबगिंग और परीक्षण के लिए ब्राउज़रों द्वारा प्रदान किए जाने वाले अंतर्निहित उपकरणों की खोज करें",
+              "keyConcepts": [
+                "एलीमेंट्स पैनल",
+                "कंसोल",
+                "नेटवर्क टैब",
+                "एलीमेंट इंस्पेक्ट करना"
+              ]
+            },
+            "ar": {
+              "name": "أدوات المطوّر في المتصفح",
+              "description": "اكتشف الأدوات المدمجة التي توفرها المتصفحات لفحص صفحات الويب وتنقيحها واختبارها",
+              "keyConcepts": [
+                "لوحة العناصر",
+                "وحدة التحكم",
+                "تبويب الشبكة",
+                "فحص العنصر"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Elements panel",
+            "Console",
+            "Network tab",
+            "inspect element"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "html-fundamentals",
+      "translations": {
+        "en": {
+          "name": "HTML Fundamentals",
+          "description": "Learn the markup language that provides structure and meaning to every web page"
+        },
+        "ru": {
+          "name": "Основы HTML",
+          "description": "Изучите язык разметки, который придаёт структуру и смысл каждой веб-странице"
+        },
+        "zh": {
+          "name": "HTML基础",
+          "description": "学习为每个网页提供结构和语义的标记语言"
+        },
+        "es": {
+          "name": "Fundamentos de HTML",
+          "description": "Aprende el lenguaje de marcado que proporciona estructura y significado a toda página web"
+        },
+        "de": {
+          "name": "HTML-Grundlagen",
+          "description": "Lernen Sie die Markup-Sprache, die jede Webseite strukturiert, von grundlegenden Elementen über Formulare bis zu semantischem HTML"
+        },
+        "fr": {
+          "name": "Les fondamentaux du HTML",
+          "description": "Apprenez les bases du HTML pour structurer le contenu web avec une sémantique correcte et l'accessibilité"
+        },
+        "ja": {
+          "name": "HTMLの基礎",
+          "description": "HTMLの基本構造、主要なタグ、文書の階層構造を学ぶ"
+        },
+        "cs": {
+          "name": "HTML: struktura webu",
+          "description": "Osvojte si HTML pro vytváření strukturovaného a sémantického obsahu webových stránek"
+        },
+        "hi": {
+          "name": "HTML के मूलभूत सिद्धांत",
+          "description": "वह मार्कअप भाषा सीखें जो प्रत्येक वेब पृष्ठ को संरचना और अर्थ प्रदान करती है"
+        },
+        "ar": {
+          "name": "أساسيات HTML",
+          "description": "تعلّم لغة الترميز التي توفر البنية والمعنى لكل صفحة ويب"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "html-document-structure",
+          "translations": {
+            "en": {
+              "name": "HTML Document Structure",
+              "description": "Understand the anatomy of an HTML document, including the doctype, head, and body elements",
+              "keyConcepts": [
+                "DOCTYPE",
+                "html element",
+                "head element",
+                "body element"
+              ]
+            },
+            "ru": {
+              "name": "Структура HTML-документа",
+              "description": "Поймите анатомию HTML-документа, включая объявление типа документа, элементы head и body",
+              "keyConcepts": [
+                "DOCTYPE",
+                "элемент html",
+                "элемент head",
+                "элемент body"
+              ]
+            },
+            "zh": {
+              "name": "HTML文档结构",
+              "description": "理解HTML文档的组成结构，包括文档类型声明、head和body元素",
+              "keyConcepts": [
+                "DOCTYPE",
+                "html元素",
+                "head元素",
+                "body元素"
+              ]
+            },
+            "es": {
+              "name": "Estructura del documento HTML",
+              "description": "Comprende la anatomía de un documento HTML, incluyendo el doctype, los elementos head y body",
+              "keyConcepts": [
+                "DOCTYPE",
+                "elemento html",
+                "elemento head",
+                "elemento body"
+              ]
+            },
+            "de": {
+              "name": "HTML-Dokumentstruktur",
+              "description": "Verstehen Sie die Anatomie eines HTML-Dokuments: DOCTYPE, head, body und die korrekte Verschachtelung von Elementen",
+              "keyConcepts": [
+                "DOCTYPE",
+                "html-Element",
+                "head-Element",
+                "body-Element"
+              ]
+            },
+            "fr": {
+              "name": "Structure d'un document HTML",
+              "description": "Comprenez la structure de base d'un document HTML : doctype, head, body, métadonnées et l'anatomie d'une page web",
+              "keyConcepts": [
+                "DOCTYPE",
+                "élément html",
+                "élément head",
+                "élément body"
+              ]
+            },
+            "ja": {
+              "name": "HTML文書の構造",
+              "description": "HTMLの基本構造、head要素とbody要素、主要なタグ、文書の階層構造を理解する",
+              "keyConcepts": [
+                "DOCTYPE",
+                "html要素",
+                "head要素",
+                "body要素"
+              ]
+            },
+            "cs": {
+              "name": "Základní HTML elementy",
+              "description": "Naučte se používat nadpisy, odstavce, seznamy, odkazy a obrázky pro tvorbu obsahu",
+              "keyConcepts": [
+                "DOCTYPE",
+                "prvek html",
+                "prvek head",
+                "prvek body"
+              ]
+            },
+            "hi": {
+              "name": "HTML दस्तावेज़ संरचना",
+              "description": "DOCTYPE, head और body तत्वों सहित HTML दस्तावेज़ की शारीरिक रचना को समझें",
+              "keyConcepts": [
+                "DOCTYPE",
+                "html एलीमेंट",
+                "head एलीमेंट",
+                "body एलीमेंट"
+              ]
+            },
+            "ar": {
+              "name": "بنية مستند HTML",
+              "description": "افهم هيكل مستندات HTML: نوع المستند ووسم html والرأس والجسم والقواعد الأساسية للتداخل",
+              "keyConcepts": [
+                "DOCTYPE",
+                "عنصر html",
+                "عنصر head",
+                "عنصر body"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "DOCTYPE",
+            "html element",
+            "head element",
+            "body element"
+          ]
+        },
+        {
+          "id": "text-elements-headings",
+          "translations": {
+            "en": {
+              "name": "Text Elements & Headings",
+              "description": "Learn to structure textual content using headings, paragraphs, lists, and inline formatting elements",
+              "keyConcepts": [
+                "h1-h6 headings",
+                "paragraphs",
+                "ordered lists",
+                "unordered lists",
+                "bold and italic"
+              ]
+            },
+            "ru": {
+              "name": "Текстовые элементы и заголовки",
+              "description": "Научитесь структурировать текстовое содержание с помощью заголовков, абзацев, списков и элементов форматирования",
+              "keyConcepts": [
+                "заголовки h1–h6",
+                "абзацы",
+                "нумерованные списки",
+                "маркированные списки",
+                "жирный и курсив"
+              ]
+            },
+            "zh": {
+              "name": "文本元素与标题",
+              "description": "学习使用标题、段落、列表和行内格式化元素来组织文本内容",
+              "keyConcepts": [
+                "h1-h6标题",
+                "段落",
+                "有序列表",
+                "无序列表",
+                "粗体和斜体"
+              ]
+            },
+            "es": {
+              "name": "Elementos de texto y encabezados",
+              "description": "Aprende a estructurar contenido textual usando encabezados, párrafos, listas y elementos de formato en línea",
+              "keyConcepts": [
+                "encabezados h1-h6",
+                "párrafos",
+                "listas ordenadas",
+                "listas desordenadas",
+                "negrita y cursiva"
+              ]
+            },
+            "de": {
+              "name": "Textelemente und Überschriften",
+              "description": "Lernen Sie, Textinhalte mithilfe von Überschriften, Absätzen, Listen und Inline-Formatierungselementen zu strukturieren",
+              "keyConcepts": [
+                "h1–h6-Überschriften",
+                "Absätze",
+                "geordnete Listen",
+                "ungeordnete Listen",
+                "Fett und Kursiv"
+              ]
+            },
+            "fr": {
+              "name": "Éléments de texte et titres",
+              "description": "Utilisez les titres, paragraphes, listes, citations et éléments de mise en forme du texte pour structurer le contenu web",
+              "keyConcepts": [
+                "titres h1-h6",
+                "paragraphes",
+                "listes ordonnées",
+                "listes non ordonnées",
+                "gras et italique"
+              ]
+            },
+            "ja": {
+              "name": "テキスト要素と見出し",
+              "description": "見出しタグ、段落タグ、リスト、テキスト書式設定タグの使い方を学ぶ",
+              "keyConcepts": [
+                "h1〜h6見出し",
+                "段落",
+                "順序付きリスト",
+                "順序なしリスト",
+                "太字と斜体"
+              ]
+            },
+            "cs": {
+              "name": "Formuláře a vstupy",
+              "description": "Vytvářejte interaktivní formuláře s různými typy vstupních polí a validací",
+              "keyConcepts": [
+                "nadpisy h1–h6",
+                "odstavce",
+                "číslované seznamy",
+                "nečíslované seznamy",
+                "tučné a kurzíva"
+              ]
+            },
+            "hi": {
+              "name": "पाठ तत्व और शीर्षक",
+              "description": "शीर्षकों, पैराग्राफों, सूचियों और इनलाइन स्वरूपण तत्वों का उपयोग करके पाठ्य सामग्री की संरचना करना सीखें",
+              "keyConcepts": [
+                "h1-h6 शीर्षक",
+                "अनुच्छेद",
+                "क्रमित सूची",
+                "अक्रमित सूची",
+                "बोल्ड और इटैलिक"
+              ]
+            },
+            "ar": {
+              "name": "عناصر النص والعناوين",
+              "description": "تعلّم هيكلة المحتوى النصي باستخدام العناوين والفقرات والقوائم وعناصر التنسيق السطرية",
+              "keyConcepts": [
+                "عناوين h1-h6",
+                "الفقرات",
+                "القوائم المرتبة",
+                "القوائم غير المرتبة",
+                "الخط العريض والمائل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "h1-h6 headings",
+            "paragraphs",
+            "ordered lists",
+            "unordered lists",
+            "bold and italic"
+          ]
+        },
+        {
+          "id": "links-images",
+          "translations": {
+            "en": {
+              "name": "Links & Images",
+              "description": "Master hyperlinks for navigation and image embedding to enrich web page content",
+              "keyConcepts": [
+                "anchor tag",
+                "href attribute",
+                "img tag",
+                "alt text"
+              ]
+            },
+            "ru": {
+              "name": "Ссылки и изображения",
+              "description": "Освойте гиперссылки для навигации и встраивание изображений для обогащения содержания веб-страниц",
+              "keyConcepts": [
+                "тег-якорь",
+                "атрибут href",
+                "тег img",
+                "альтернативный текст"
+              ]
+            },
+            "zh": {
+              "name": "链接与图像",
+              "description": "掌握用于导航的超链接和图像嵌入，以丰富网页内容",
+              "keyConcepts": [
+                "锚标签",
+                "href属性",
+                "img标签",
+                "替代文本"
+              ]
+            },
+            "es": {
+              "name": "Enlaces e imágenes",
+              "description": "Domina los hipervínculos para la navegación y la inserción de imágenes para enriquecer el contenido de las páginas web",
+              "keyConcepts": [
+                "etiqueta de ancla",
+                "atributo href",
+                "etiqueta img",
+                "texto alternativo"
+              ]
+            },
+            "de": {
+              "name": "Links und Bilder",
+              "description": "Beherrschen Sie Hyperlinks zur Navigation und Bildeinbettung, um Webseiteninhalt zu bereichern",
+              "keyConcepts": [
+                "Anchor-Tag",
+                "href-Attribut",
+                "img-Tag",
+                "Alternativtext"
+              ]
+            },
+            "fr": {
+              "name": "Liens et images",
+              "description": "Créez des liens hypertextes, intégrez des images, comprenez les chemins de fichiers et les attributs d'accessibilité",
+              "keyConcepts": [
+                "balise ancre",
+                "attribut href",
+                "balise img",
+                "texte alternatif"
+              ]
+            },
+            "ja": {
+              "name": "リンクと画像",
+              "description": "ハイパーリンクの作成方法、画像の挿入、alt属性、パス指定を理解する",
+              "keyConcepts": [
+                "アンカータグ",
+                "href属性",
+                "imgタグ",
+                "代替テキスト"
+              ]
+            },
+            "cs": {
+              "name": "Sémantické HTML",
+              "description": "Používejte sémantické elementy pro lepší přístupnost a vyhledávací optimalizaci",
+              "keyConcepts": [
+                "kotevní značka",
+                "atribut href",
+                "značka img",
+                "alternativní text"
+              ]
+            },
+            "hi": {
+              "name": "लिंक और चित्र",
+              "description": "नेविगेशन के लिए हाइपरलिंक और वेब पृष्ठ सामग्री को समृद्ध करने के लिए छवि एम्बेडिंग में महारत हासिल करें",
+              "keyConcepts": [
+                "एंकर टैग",
+                "href एट्रिब्यूट",
+                "img टैग",
+                "ऑल्ट टेक्स्ट"
+              ]
+            },
+            "ar": {
+              "name": "الروابط والصور",
+              "description": "أتقن الروابط التشعبية للتنقل وتضمين الصور لإثراء محتوى صفحات الويب",
+              "keyConcepts": [
+                "وسم الرابط",
+                "خاصية href",
+                "وسم img",
+                "النص البديل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "anchor tag",
+            "href attribute",
+            "img tag",
+            "alt text"
+          ]
+        },
+        {
+          "id": "html-forms",
+          "translations": {
+            "en": {
+              "name": "Forms & Input Elements",
+              "description": "Build interactive forms to collect user data using various input types, labels, and buttons",
+              "keyConcepts": [
+                "form element",
+                "input types",
+                "labels",
+                "submit button"
+              ]
+            },
+            "ru": {
+              "name": "Формы и элементы ввода",
+              "description": "Создавайте интерактивные формы для сбора пользовательских данных с использованием различных типов ввода, меток и кнопок",
+              "keyConcepts": [
+                "элемент form",
+                "типы input",
+                "метки",
+                "кнопка отправки"
+              ]
+            },
+            "zh": {
+              "name": "表单与输入元素",
+              "description": "使用各种输入类型、标签和按钮构建交互式表单以收集用户数据",
+              "keyConcepts": [
+                "form元素",
+                "输入类型",
+                "标签",
+                "提交按钮"
+              ]
+            },
+            "es": {
+              "name": "Formularios y elementos de entrada",
+              "description": "Construye formularios interactivos para recopilar datos del usuario usando diversos tipos de entrada, etiquetas y botones",
+              "keyConcepts": [
+                "elemento form",
+                "tipos de input",
+                "etiquetas",
+                "botón de envío"
+              ]
+            },
+            "de": {
+              "name": "Formulare und Eingabeelemente",
+              "description": "Erstellen Sie interaktive Formulare zur Erfassung von Benutzerdaten mit verschiedenen Eingabetypen, Beschriftungen und Schaltflächen",
+              "keyConcepts": [
+                "form-Element",
+                "input-Typen",
+                "Labels",
+                "Absende-Button"
+              ]
+            },
+            "fr": {
+              "name": "Formulaires et éléments de saisie",
+              "description": "Construisez des formulaires interactifs avec différents types de champs, les attributs de validation et l'envoi de données",
+              "keyConcepts": [
+                "élément form",
+                "types d'input",
+                "libellés",
+                "bouton d'envoi"
+              ]
+            },
+            "ja": {
+              "name": "HTMLフォーム",
+              "description": "フォームの作成、入力要素の種類、バリデーション属性、フォーム送信の仕組みを学ぶ",
+              "keyConcepts": [
+                "form要素",
+                "inputタイプ",
+                "ラベル",
+                "送信ボタン"
+              ]
+            },
+            "cs": {
+              "name": "Tabulky a multimédia",
+              "description": "Pracujte s tabulkami, videem, zvukem a dalšími multimediálními prvky",
+              "keyConcepts": [
+                "prvek form",
+                "typy input",
+                "štítky",
+                "tlačítko odeslat"
+              ]
+            },
+            "hi": {
+              "name": "फ़ॉर्म और इनपुट तत्व",
+              "description": "विभिन्न इनपुट प्रकारों, लेबलों और बटनों का उपयोग करके उपयोगकर्ता डेटा एकत्र करने के लिए इंटरैक्टिव फ़ॉर्म बनाएँ",
+              "keyConcepts": [
+                "form एलीमेंट",
+                "इनपुट प्रकार",
+                "लेबल",
+                "सबमिट बटन"
+              ]
+            },
+            "ar": {
+              "name": "النماذج وعناصر الإدخال",
+              "description": "ابنِ نماذج ويب تفاعلية بأنواع إدخال مختلفة وتحقق من الصحة وممارسات إرسال النماذج",
+              "keyConcepts": [
+                "عنصر form",
+                "أنواع input",
+                "التسميات",
+                "زر الإرسال"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "form element",
+            "input types",
+            "labels",
+            "submit button"
+          ]
+        },
+        {
+          "id": "semantic-html",
+          "translations": {
+            "en": {
+              "name": "Semantic HTML",
+              "description": "Use meaningful HTML5 elements to improve accessibility, SEO, and code readability",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "ru": {
+              "name": "Семантический HTML",
+              "description": "Используйте осмысленные элементы HTML5 для улучшения доступности, SEO и читаемости кода",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "zh": {
+              "name": "语义化HTML",
+              "description": "使用有意义的HTML5元素提高可访问性、SEO和代码可读性",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "es": {
+              "name": "HTML semántico",
+              "description": "Usa elementos HTML5 significativos para mejorar la accesibilidad, el SEO y la legibilidad del código",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "de": {
+              "name": "Semantisches HTML",
+              "description": "Verwenden Sie semantische Elemente wie header, nav, main, article und footer, um barrierefreie und gut strukturierte Seiten zu erstellen",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "fr": {
+              "name": "HTML sémantique",
+              "description": "Utilisez les éléments sémantiques HTML5 comme header, nav, main, article et footer pour un contenu web structuré et accessible",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "ja": {
+              "name": "セマンティックHTML",
+              "description": "header、nav、main、section、article、footerなどのセマンティック要素とアクセシビリティの基本を学ぶ",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "cs": {
+              "name": "Sémantické HTML",
+              "description": "Používejte sémantické HTML5 elementy pro lepší přístupnost a strukturu webových stránek",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "hi": {
+              "name": "अर्थपूर्ण HTML",
+              "description": "सुगम्यता, SEO और कोड पठनीयता में सुधार के लिए सार्थक HTML5 तत्वों का उपयोग करें",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            },
+            "ar": {
+              "name": "HTML الدلالي",
+              "description": "استخدم عناصر HTML5 ذات المعنى لتحسين سهولة الوصول وتحسين محركات البحث وقابلية قراءة الشيفرة",
+              "keyConcepts": [
+                "header",
+                "nav",
+                "main",
+                "section",
+                "article",
+                "footer"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "header",
+            "nav",
+            "main",
+            "section",
+            "article",
+            "footer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "css-styling-layout",
+      "translations": {
+        "en": {
+          "name": "CSS Styling & Layout",
+          "description": "Control the visual presentation of web pages using cascading style sheets for colors, typography, spacing, and layout"
+        },
+        "ru": {
+          "name": "CSS: стили и компоновка",
+          "description": "Управляйте визуальным оформлением веб-страниц с помощью каскадных таблиц стилей для цветов, типографики, отступов и компоновки"
+        },
+        "zh": {
+          "name": "CSS样式与布局",
+          "description": "使用层叠样式表控制网页的视觉呈现，包括颜色、排版、间距和布局"
+        },
+        "es": {
+          "name": "CSS: estilos y maquetación",
+          "description": "Controla la presentación visual de las páginas web usando hojas de estilo en cascada para colores, tipografía, espaciado y diseño"
+        },
+        "de": {
+          "name": "CSS-Gestaltung und Layout",
+          "description": "Steuern Sie die visuelle Darstellung von Webseiten mit CSS für Farben, Typografie, Abstände und Layout"
+        },
+        "fr": {
+          "name": "Mise en forme et mise en page CSS",
+          "description": "Maîtrisez les feuilles de style CSS pour la mise en page, la typographie, les couleurs et le design visuel du web moderne"
+        },
+        "ja": {
+          "name": "CSSスタイリングとレイアウト",
+          "description": "CSSの基本構文、セレクタ、ボックスモデル、Flexboxレイアウトを学ぶ"
+        },
+        "cs": {
+          "name": "CSS: stylování webu",
+          "description": "Naučte se stylovat webové stránky pomocí CSS, od základních vlastností po moderní layouty"
+        },
+        "hi": {
+          "name": "CSS शैलीकरण और लेआउट",
+          "description": "रंगों, टाइपोग्राफी, रिक्ति और लेआउट के लिए कैस्केडिंग स्टाइल शीट का उपयोग करके वेब पृष्ठों की दृश्य प्रस्तुति को नियंत्रित करें"
+        },
+        "ar": {
+          "name": "تنسيق CSS والتخطيط",
+          "description": "تحكّم في المظهر المرئي لصفحات الويب باستخدام أوراق الأنماط المتتالية للألوان والخطوط والمساحات والتخطيط"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "css-selectors-properties",
+          "translations": {
+            "en": {
+              "name": "Selectors & Properties",
+              "description": "Learn how to target HTML elements and apply visual styles using CSS selectors and declaration blocks",
+              "keyConcepts": [
+                "element selectors",
+                "class selectors",
+                "ID selectors",
+                "CSS properties"
+              ]
+            },
+            "ru": {
+              "name": "Селекторы и свойства",
+              "description": "Научитесь выбирать HTML-элементы и применять визуальные стили с помощью CSS-селекторов и блоков объявлений",
+              "keyConcepts": [
+                "селекторы элементов",
+                "селекторы классов",
+                "селекторы ID",
+                "CSS-свойства"
+              ]
+            },
+            "zh": {
+              "name": "选择器与属性",
+              "description": "学习如何使用CSS选择器和声明块定位HTML元素并应用视觉样式",
+              "keyConcepts": [
+                "元素选择器",
+                "类选择器",
+                "ID选择器",
+                "CSS属性"
+              ]
+            },
+            "es": {
+              "name": "Selectores y propiedades",
+              "description": "Aprende a seleccionar elementos HTML y aplicar estilos visuales usando selectores CSS y bloques de declaración",
+              "keyConcepts": [
+                "selectores de elemento",
+                "selectores de clase",
+                "selectores de ID",
+                "propiedades CSS"
+              ]
+            },
+            "de": {
+              "name": "Selektoren und Eigenschaften",
+              "description": "Lernen Sie, wie man HTML-Elemente gezielt anspricht und visuelle Stile mit CSS-Selektoren und Deklarationsblöcken anwendet",
+              "keyConcepts": [
+                "Element-Selektoren",
+                "Klassen-Selektoren",
+                "ID-Selektoren",
+                "CSS-Eigenschaften"
+              ]
+            },
+            "fr": {
+              "name": "Sélecteurs et propriétés CSS",
+              "description": "Apprenez les sélecteurs CSS, la spécificité, la cascade et les propriétés fondamentales de mise en forme du texte et des couleurs",
+              "keyConcepts": [
+                "sélecteurs d'éléments",
+                "sélecteurs de classe",
+                "sélecteurs d'ID",
+                "propriétés CSS"
+              ]
+            },
+            "ja": {
+              "name": "CSSセレクタとプロパティ",
+              "description": "CSSの基本構文、セレクタの種類、詳細度、カスケーディング、よく使うプロパティを理解する",
+              "keyConcepts": [
+                "要素セレクター",
+                "クラスセレクター",
+                "IDセレクター",
+                "CSSプロパティ"
+              ]
+            },
+            "cs": {
+              "name": "CSS selektory a vlastnosti",
+              "description": "Osvojte si selektory, kaskádu, dědičnost a základní stylové vlastnosti",
+              "keyConcepts": [
+                "selektory prvků",
+                "selektory tříd",
+                "selektory ID",
+                "CSS vlastnosti"
+              ]
+            },
+            "hi": {
+              "name": "सेलेक्टर और गुणधर्म",
+              "description": "CSS सेलेक्टर और घोषणा ब्लॉक का उपयोग करके HTML तत्वों को लक्षित करना और दृश्य शैलियाँ लागू करना सीखें",
+              "keyConcepts": [
+                "एलीमेंट सेलेक्टर",
+                "क्लास सेलेक्टर",
+                "ID सेलेक्टर",
+                "CSS गुण"
+              ]
+            },
+            "ar": {
+              "name": "المحدّدات والخصائص",
+              "description": "تعلّم كيفية استهداف عناصر HTML وتطبيق الأنماط المرئية باستخدام محدّدات CSS وكتل التصريح",
+              "keyConcepts": [
+                "محددات العناصر",
+                "محددات الفئة",
+                "محددات المعرّف",
+                "خصائص CSS"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "element selectors",
+            "class selectors",
+            "ID selectors",
+            "CSS properties"
+          ]
+        },
+        {
+          "id": "box-model",
+          "translations": {
+            "en": {
+              "name": "The Box Model",
+              "description": "Understand how every HTML element is rendered as a rectangular box with content, padding, border, and margin",
+              "keyConcepts": [
+                "content area",
+                "padding",
+                "border",
+                "margin",
+                "box-sizing"
+              ]
+            },
+            "ru": {
+              "name": "Блочная модель",
+              "description": "Поймите, как каждый HTML-элемент отображается в виде прямоугольного блока с содержимым, внутренними отступами, границей и внешними отступами",
+              "keyConcepts": [
+                "область содержимого",
+                "внутренний отступ",
+                "граница",
+                "внешний отступ",
+                "box-sizing"
+              ]
+            },
+            "zh": {
+              "name": "盒模型",
+              "description": "理解每个HTML元素如何被渲染为包含内容、内边距、边框和外边距的矩形盒子",
+              "keyConcepts": [
+                "内容区域",
+                "内边距",
+                "边框",
+                "外边距",
+                "box-sizing"
+              ]
+            },
+            "es": {
+              "name": "El modelo de caja",
+              "description": "Comprende cómo cada elemento HTML se renderiza como un cuadro rectangular con contenido, relleno, borde y margen",
+              "keyConcepts": [
+                "área de contenido",
+                "relleno",
+                "borde",
+                "margen",
+                "box-sizing"
+              ]
+            },
+            "de": {
+              "name": "Das Boxmodell",
+              "description": "Verstehen Sie, wie jedes HTML-Element als rechteckige Box mit Inhalt, Innenabstand, Rahmen und Außenabstand gerendert wird",
+              "keyConcepts": [
+                "Inhaltsbereich",
+                "Innenabstand",
+                "Rahmen",
+                "Außenabstand",
+                "box-sizing"
+              ]
+            },
+            "fr": {
+              "name": "Le modèle de boîte",
+              "description": "Comprenez le modèle de boîte CSS : marges, paddings, bordures, dimensionnement et les modes de mise en page",
+              "keyConcepts": [
+                "zone de contenu",
+                "marge intérieure",
+                "bordure",
+                "marge extérieure",
+                "box-sizing"
+              ]
+            },
+            "ja": {
+              "name": "ボックスモデル",
+              "description": "CSSボックスモデルの構成要素（margin、border、padding、content）とサイジングを理解する",
+              "keyConcepts": [
+                "コンテンツ領域",
+                "パディング",
+                "ボーダー",
+                "マージン",
+                "box-sizing"
+              ]
+            },
+            "cs": {
+              "name": "Box model a layout",
+              "description": "Pochopte box model, display vlastnosti a pozicování elementů na stránce",
+              "keyConcepts": [
+                "oblast obsahu",
+                "vnitřní okraj",
+                "ohraničení",
+                "vnější okraj",
+                "box-sizing"
+              ]
+            },
+            "hi": {
+              "name": "बॉक्स मॉडल",
+              "description": "समझें कि प्रत्येक HTML तत्व सामग्री, पैडिंग, बॉर्डर और मार्जिन के साथ एक आयताकार बॉक्स के रूप में कैसे प्रस्तुत होता है",
+              "keyConcepts": [
+                "कंटेंट क्षेत्र",
+                "पैडिंग",
+                "बॉर्डर",
+                "मार्जिन",
+                "box-sizing"
+              ]
+            },
+            "ar": {
+              "name": "نموذج الصندوق",
+              "description": "افهم كيف يُعرض كل عنصر HTML كصندوق مستطيل يتكون من المحتوى والبطانة والحدود والهامش",
+              "keyConcepts": [
+                "منطقة المحتوى",
+                "الحشو",
+                "الإطار",
+                "الهامش",
+                "box-sizing"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "content area",
+            "padding",
+            "border",
+            "margin",
+            "box-sizing"
+          ]
+        },
+        {
+          "id": "flexbox",
+          "translations": {
+            "en": {
+              "name": "Flexbox Layout",
+              "description": "Master the flexible box layout system for creating one-dimensional responsive layouts",
+              "keyConcepts": [
+                "flex container",
+                "flex items",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "ru": {
+              "name": "Компоновка Flexbox",
+              "description": "Освойте систему гибкой компоновки для создания одномерных адаптивных макетов",
+              "keyConcepts": [
+                "flex-контейнер",
+                "flex-элементы",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "zh": {
+              "name": "Flexbox布局",
+              "description": "掌握弹性盒子布局系统，用于创建一维响应式布局",
+              "keyConcepts": [
+                "flex容器",
+                "flex项目",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "es": {
+              "name": "Diseño con Flexbox",
+              "description": "Domina el sistema de diseño de caja flexible para crear maquetaciones responsivas unidimensionales",
+              "keyConcepts": [
+                "contenedor flex",
+                "elementos flex",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "de": {
+              "name": "Flexbox",
+              "description": "Meistern Sie das CSS-Flexbox-Layout für flexible und effiziente eindimensionale Anordnungen von Elementen auf der Seite",
+              "keyConcepts": [
+                "Flex-Container",
+                "Flex-Elemente",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "fr": {
+              "name": "La mise en page Flexbox",
+              "description": "Maîtrisez Flexbox pour créer des mises en page flexibles et unidimensionnelles avec alignement et distribution de l'espace",
+              "keyConcepts": [
+                "conteneur flex",
+                "éléments flex",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "ja": {
+              "name": "Flexbox",
+              "description": "Flexboxコンテナとアイテムのプロパティ、フレキシブルレイアウトの作成方法を学ぶ",
+              "keyConcepts": [
+                "Flexコンテナ",
+                "Flexアイテム",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "cs": {
+              "name": "Flexbox a Grid",
+              "description": "Vytvářejte moderní responzivní layouty pomocí CSS Flexbox a CSS Grid",
+              "keyConcepts": [
+                "flex kontejner",
+                "flex položky",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "hi": {
+              "name": "फ्लेक्सबॉक्स लेआउट",
+              "description": "एक-आयामी रेस्पॉन्सिव लेआउट बनाने के लिए लचीली बॉक्स लेआउट प्रणाली में महारत हासिल करें",
+              "keyConcepts": [
+                "फ्लेक्स कंटेनर",
+                "फ्लेक्स आइटम",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            },
+            "ar": {
+              "name": "تخطيط Flexbox",
+              "description": "أتقن نظام تخطيط الصندوق المرن لإنشاء تخطيطات متجاوبة أحادية البعد",
+              "keyConcepts": [
+                "حاوية flex",
+                "عناصر flex",
+                "justify-content",
+                "align-items",
+                "flex-direction"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "flex container",
+            "flex items",
+            "justify-content",
+            "align-items",
+            "flex-direction"
+          ]
+        },
+        {
+          "id": "css-grid",
+          "translations": {
+            "en": {
+              "name": "CSS Grid",
+              "description": "Learn the two-dimensional grid layout system for building complex page structures",
+              "keyConcepts": [
+                "grid container",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "ru": {
+              "name": "CSS Grid",
+              "description": "Изучите двумерную систему сеточной компоновки для построения сложных структур страниц",
+              "keyConcepts": [
+                "grid-контейнер",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "zh": {
+              "name": "CSS Grid",
+              "description": "学习用于构建复杂页面结构的二维网格布局系统",
+              "keyConcepts": [
+                "grid容器",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "es": {
+              "name": "CSS Grid",
+              "description": "Aprende el sistema de diseño de cuadrícula bidimensional para construir estructuras de página complejas",
+              "keyConcepts": [
+                "contenedor grid",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "de": {
+              "name": "CSS-Grid",
+              "description": "Lernen Sie das zweidimensionale Grid-Layoutsystem zum Aufbau komplexer Seitenstrukturen",
+              "keyConcepts": [
+                "Grid-Container",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "fr": {
+              "name": "CSS Grid",
+              "description": "Créez des mises en page bidimensionnelles avec CSS Grid : colonnes, rangées, zones et positionnement des éléments",
+              "keyConcepts": [
+                "conteneur grid",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "ja": {
+              "name": "CSS Grid",
+              "description": "CSS Gridレイアウトシステム、グリッドコンテナとアイテム、レスポンシブなグリッドレイアウトの作成を学ぶ",
+              "keyConcepts": [
+                "Gridコンテナ",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "cs": {
+              "name": "Responzivní design",
+              "description": "Navrhujte stránky, které se přizpůsobí různým velikostem obrazovek pomocí media queries",
+              "keyConcepts": [
+                "grid kontejner",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "hi": {
+              "name": "CSS ग्रिड",
+              "description": "जटिल पृष्ठ संरचनाओं के निर्माण के लिए द्वि-आयामी ग्रिड लेआउट प्रणाली सीखें",
+              "keyConcepts": [
+                "ग्रिड कंटेनर",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            },
+            "ar": {
+              "name": "شبكة CSS",
+              "description": "تعلّم نظام تخطيط الشبكة ثنائي البعد لبناء هياكل صفحات معقدة",
+              "keyConcepts": [
+                "حاوية grid",
+                "grid-template-columns",
+                "grid-template-rows",
+                "grid-gap"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "grid container",
+            "grid-template-columns",
+            "grid-template-rows",
+            "grid-gap"
+          ]
+        },
+        {
+          "id": "colors-typography",
+          "translations": {
+            "en": {
+              "name": "Colors & Typography",
+              "description": "Apply color systems, font styling, and typographic hierarchy to create visually appealing web designs",
+              "keyConcepts": [
+                "hex colors",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "ru": {
+              "name": "Цвета и типографика",
+              "description": "Применяйте цветовые системы, стилизацию шрифтов и типографическую иерархию для создания визуально привлекательного веб-дизайна",
+              "keyConcepts": [
+                "цвета HEX",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "zh": {
+              "name": "颜色与排版",
+              "description": "应用颜色系统、字体样式和排版层次结构来创建视觉上吸引人的Web设计",
+              "keyConcepts": [
+                "十六进制颜色",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "es": {
+              "name": "Colores y tipografía",
+              "description": "Aplica sistemas de color, estilos de fuente y jerarquía tipográfica para crear diseños web visualmente atractivos",
+              "keyConcepts": [
+                "colores hexadecimales",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "de": {
+              "name": "Farben und Typografie",
+              "description": "Wenden Sie Farbsysteme, Schriftgestaltung und typografische Hierarchien an, um visuell ansprechende Webdesigns zu erstellen",
+              "keyConcepts": [
+                "Hex-Farben",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "fr": {
+              "name": "Couleurs et typographie",
+              "description": "Maîtrisez les systèmes de couleurs CSS, les polices web, les propriétés typographiques et les bonnes pratiques de design visuel",
+              "keyConcepts": [
+                "couleurs hexadécimales",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "ja": {
+              "name": "色とタイポグラフィ",
+              "description": "CSS色の指定方法、Webフォント、テキストスタイリング、視覚的なデザイン原則を学ぶ",
+              "keyConcepts": [
+                "16進カラー",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "cs": {
+              "name": "Animace a přechody",
+              "description": "Přidejte vizuální efekty pomocí CSS přechodů, animací a transformací",
+              "keyConcepts": [
+                "hexadecimální barvy",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "hi": {
+              "name": "रंग और टाइपोग्राफी",
+              "description": "दृष्टिगत रूप से आकर्षक वेब डिज़ाइन बनाने के लिए रंग प्रणालियाँ, फ़ॉन्ट शैलीकरण और टाइपोग्राफिक पदानुक्रम लागू करें",
+              "keyConcepts": [
+                "हेक्स रंग",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            },
+            "ar": {
+              "name": "الألوان والطباعة",
+              "description": "طبّق أنظمة الألوان وتنسيق الخطوط والتسلسل الطباعي لإنشاء تصاميم ويب جذابة بصرياً",
+              "keyConcepts": [
+                "ألوان سداسية عشرية",
+                "RGB",
+                "font-family",
+                "font-size",
+                "line-height"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "hex colors",
+            "RGB",
+            "font-family",
+            "font-size",
+            "line-height"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "javascript-basics",
+      "translations": {
+        "en": {
+          "name": "JavaScript Basics",
+          "description": "Learn the programming language of the web that brings interactivity and dynamic behavior to web pages"
+        },
+        "ru": {
+          "name": "Основы JavaScript",
+          "description": "Изучите язык программирования веба, который добавляет интерактивность и динамическое поведение веб-страницам"
+        },
+        "zh": {
+          "name": "JavaScript基础",
+          "description": "学习为网页带来交互性和动态行为的Web编程语言"
+        },
+        "es": {
+          "name": "Fundamentos de JavaScript",
+          "description": "Aprende el lenguaje de programación de la web que aporta interactividad y comportamiento dinámico a las páginas web"
+        },
+        "de": {
+          "name": "JavaScript-Grundlagen",
+          "description": "Erlernen Sie die Grundlagen der Programmiersprache, die Webseiten Interaktivität und dynamisches Verhalten verleiht"
+        },
+        "fr": {
+          "name": "Bases du JavaScript",
+          "description": "Apprenez les fondamentaux de JavaScript : variables, types de données, structures de contrôle, fonctions et les principes de la programmation"
+        },
+        "ja": {
+          "name": "JavaScriptの基礎",
+          "description": "JavaScriptの基本構文、変数、データ型、制御構造、関数を学ぶ"
+        },
+        "cs": {
+          "name": "JavaScript: základy",
+          "description": "Osvojte si základy programování v JavaScriptu pro interaktivní webové stránky"
+        },
+        "hi": {
+          "name": "JavaScript के मूलभूत सिद्धांत",
+          "description": "वेब की प्रोग्रामिंग भाषा सीखें जो वेब पृष्ठों में अंतःक्रियाशीलता और गतिशील व्यवहार लाती है"
+        },
+        "ar": {
+          "name": "أساسيات JavaScript",
+          "description": "تعلّم JavaScript لإضافة التفاعل والمنطق والسلوك الديناميكي لصفحات الويب"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "js-variables-types",
+          "translations": {
+            "en": {
+              "name": "Variables & Data Types",
+              "description": "Declare variables with let, const, and var, and work with JavaScript's primitive and reference data types",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "strings",
+                "numbers",
+                "booleans"
+              ]
+            },
+            "ru": {
+              "name": "Переменные и типы данных",
+              "description": "Объявляйте переменные с помощью let, const и var, работайте с примитивными и ссылочными типами данных JavaScript",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "строки",
+                "числа",
+                "логические значения"
+              ]
+            },
+            "zh": {
+              "name": "变量与数据类型",
+              "description": "使用let、const和var声明变量，并使用JavaScript的原始数据类型和引用数据类型",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "字符串",
+                "数字",
+                "布尔值"
+              ]
+            },
+            "es": {
+              "name": "Variables y tipos de datos",
+              "description": "Declara variables con let, const y var, y trabaja con los tipos de datos primitivos y de referencia de JavaScript",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "cadenas",
+                "números",
+                "booleanos"
+              ]
+            },
+            "de": {
+              "name": "Variablen und Datentypen",
+              "description": "Deklarieren Sie Variablen mit let, const und var und arbeiten Sie mit JavaScripts primitiven und Referenz-Datentypen",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "Strings",
+                "Zahlen",
+                "Booleans"
+              ]
+            },
+            "fr": {
+              "name": "Variables et types de données",
+              "description": "Déclarez des variables avec let, const et var, comprenez les types primitifs, la conversion de types et les opérateurs JavaScript",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "chaînes",
+                "nombres",
+                "booléens"
+              ]
+            },
+            "ja": {
+              "name": "JavaScript変数とデータ型",
+              "description": "let、const、var、プリミティブ型、オブジェクト、型変換の基本を理解する",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "文字列",
+                "数値",
+                "ブーリアン"
+              ]
+            },
+            "cs": {
+              "name": "Proměnné, typy a operátory",
+              "description": "Naučte se deklarovat proměnné, pracovat s datovými typy a používat operátory",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "řetězce",
+                "čísla",
+                "logické hodnoty"
+              ]
+            },
+            "hi": {
+              "name": "चर और डेटा प्रकार",
+              "description": "let, const और var के साथ चर घोषित करें, और JavaScript के आदिम और संदर्भ डेटा प्रकारों के साथ काम करें",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "स्ट्रिंग",
+                "नंबर",
+                "बूलियन"
+              ]
+            },
+            "ar": {
+              "name": "المتغيرات وأنواع البيانات",
+              "description": "صرّح عن المتغيرات باستخدام let وconst وvar وتعامل مع أنواع البيانات الأولية والمرجعية في JavaScript",
+              "keyConcepts": [
+                "let",
+                "const",
+                "var",
+                "سلاسل نصية",
+                "أعداد",
+                "قيم منطقية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "let",
+            "const",
+            "var",
+            "strings",
+            "numbers",
+            "booleans"
+          ]
+        },
+        {
+          "id": "js-operators-expressions",
+          "translations": {
+            "en": {
+              "name": "Operators & Expressions",
+              "description": "Use arithmetic, comparison, logical, and assignment operators to build expressions",
+              "keyConcepts": [
+                "arithmetic operators",
+                "comparison operators",
+                "logical operators",
+                "template literals"
+              ]
+            },
+            "ru": {
+              "name": "Операторы и выражения",
+              "description": "Используйте арифметические, сравнительные, логические и операторы присваивания для построения выражений",
+              "keyConcepts": [
+                "арифметические операторы",
+                "операторы сравнения",
+                "логические операторы",
+                "шаблонные строки"
+              ]
+            },
+            "zh": {
+              "name": "运算符与表达式",
+              "description": "使用算术、比较、逻辑和赋值运算符构建表达式",
+              "keyConcepts": [
+                "算术运算符",
+                "比较运算符",
+                "逻辑运算符",
+                "模板字面量"
+              ]
+            },
+            "es": {
+              "name": "Operadores y expresiones",
+              "description": "Usa operadores aritméticos, de comparación, lógicos y de asignación para construir expresiones",
+              "keyConcepts": [
+                "operadores aritméticos",
+                "operadores de comparación",
+                "operadores lógicos",
+                "literales de plantilla"
+              ]
+            },
+            "de": {
+              "name": "Operatoren und Ausdrücke",
+              "description": "Verwenden Sie arithmetische, Vergleichs-, logische und Zuweisungsoperatoren zum Erstellen von Ausdrücken",
+              "keyConcepts": [
+                "arithmetische Operatoren",
+                "Vergleichsoperatoren",
+                "logische Operatoren",
+                "Template-Literals"
+              ]
+            },
+            "fr": {
+              "name": "Opérateurs et expressions",
+              "description": "Maîtrisez les opérateurs arithmétiques, de comparaison, logiques et d'affectation et les expressions JavaScript",
+              "keyConcepts": [
+                "opérateurs arithmétiques",
+                "opérateurs de comparaison",
+                "opérateurs logiques",
+                "littéraux de gabarits"
+              ]
+            },
+            "ja": {
+              "name": "JavaScript演算子と式",
+              "description": "算術演算子、比較演算子、論理演算子、三項演算子、式の評価を学ぶ",
+              "keyConcepts": [
+                "算術演算子",
+                "比較演算子",
+                "論理演算子",
+                "テンプレートリテラル"
+              ]
+            },
+            "cs": {
+              "name": "Řízení toku a cykly",
+              "description": "Osvojte si podmínky, větvení, cykly a základy řízení toku programu",
+              "keyConcepts": [
+                "aritmetické operátory",
+                "porovnávací operátory",
+                "logické operátory",
+                "šablonové literály"
+              ]
+            },
+            "hi": {
+              "name": "संकारक और व्यंजक",
+              "description": "व्यंजक बनाने के लिए अंकगणितीय, तुलना, तार्किक और निर्दिष्टीकरण संकारकों का उपयोग करें",
+              "keyConcepts": [
+                "अंकगणितीय ऑपरेटर",
+                "तुलना ऑपरेटर",
+                "तार्किक ऑपरेटर",
+                "टेम्पलेट लिटरल"
+              ]
+            },
+            "ar": {
+              "name": "العوامل والتعبيرات",
+              "description": "استخدم العوامل الحسابية والمقارنة والمنطقية والإسناد لبناء التعبيرات",
+              "keyConcepts": [
+                "المعاملات الحسابية",
+                "معاملات المقارنة",
+                "المعاملات المنطقية",
+                "القوالب النصية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "arithmetic operators",
+            "comparison operators",
+            "logical operators",
+            "template literals"
+          ]
+        },
+        {
+          "id": "js-control-flow",
+          "translations": {
+            "en": {
+              "name": "Control Flow & Loops",
+              "description": "Direct program execution with if-else statements, switch cases, and for/while loops",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "for loop",
+                "while loop",
+                "break and continue"
+              ]
+            },
+            "ru": {
+              "name": "Управление потоком и циклы",
+              "description": "Управляйте выполнением программы с помощью условных операторов if-else, switch и циклов for/while",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "цикл for",
+                "цикл while",
+                "break и continue"
+              ]
+            },
+            "zh": {
+              "name": "控制流与循环",
+              "description": "使用if-else语句、switch语句和for/while循环控制程序执行",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "for循环",
+                "while循环",
+                "break和continue"
+              ]
+            },
+            "es": {
+              "name": "Flujo de control y bucles",
+              "description": "Dirige la ejecución del programa con sentencias if-else, switch y bucles for/while",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "bucle for",
+                "bucle while",
+                "break y continue"
+              ]
+            },
+            "de": {
+              "name": "Kontrollfluss und Schleifen",
+              "description": "Steuern Sie den Programmablauf mit if-else-Anweisungen, switch-Fällen und for/while-Schleifen",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "for-Schleife",
+                "while-Schleife",
+                "break und continue"
+              ]
+            },
+            "fr": {
+              "name": "Structures de contrôle",
+              "description": "Maîtrisez les conditions (if/else, switch), les boucles (for, while, for...of) et le contrôle de flux pour créer une logique de programme",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "boucle for",
+                "boucle while",
+                "break et continue"
+              ]
+            },
+            "ja": {
+              "name": "JavaScript制御フロー",
+              "description": "if/else文、switch文、for/while/do-whileループの使い方を習得する",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "forループ",
+                "whileループ",
+                "breakとcontinue"
+              ]
+            },
+            "cs": {
+              "name": "Funkce a oblast platnosti",
+              "description": "Definujte a volejte funkce, pochopte oblast platnosti proměnných a uzávěry",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "cyklus for",
+                "cyklus while",
+                "break a continue"
+              ]
+            },
+            "hi": {
+              "name": "नियंत्रण प्रवाह और लूप",
+              "description": "if-else कथनों, switch केसों और for/while लूपों के साथ प्रोग्राम निष्पादन को निर्देशित करें",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "for लूप",
+                "while लूप",
+                "break और continue"
+              ]
+            },
+            "ar": {
+              "name": "تحكّم التدفق والحلقات",
+              "description": "وجّه تنفيذ البرنامج باستخدام جمل if-else وswitch وحلقات for وwhile",
+              "keyConcepts": [
+                "if-else",
+                "switch",
+                "حلقة for",
+                "حلقة while",
+                "break وcontinue"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "if-else",
+            "switch",
+            "for loop",
+            "while loop",
+            "break and continue"
+          ]
+        },
+        {
+          "id": "js-functions",
+          "translations": {
+            "en": {
+              "name": "Functions & Scope",
+              "description": "Define reusable blocks of code with function declarations, expressions, and arrow functions",
+              "keyConcepts": [
+                "function declaration",
+                "arrow functions",
+                "parameters",
+                "return values",
+                "scope"
+              ]
+            },
+            "ru": {
+              "name": "Функции и область видимости",
+              "description": "Определяйте повторно используемые блоки кода с помощью объявлений функций, функциональных выражений и стрелочных функций",
+              "keyConcepts": [
+                "объявление функции",
+                "стрелочные функции",
+                "параметры",
+                "возвращаемые значения",
+                "область видимости"
+              ]
+            },
+            "zh": {
+              "name": "函数与作用域",
+              "description": "使用函数声明、函数表达式和箭头函数定义可复用的代码块",
+              "keyConcepts": [
+                "函数声明",
+                "箭头函数",
+                "参数",
+                "返回值",
+                "作用域"
+              ]
+            },
+            "es": {
+              "name": "Funciones y ámbito",
+              "description": "Define bloques de código reutilizables con declaraciones de funciones, expresiones de funciones y funciones flecha",
+              "keyConcepts": [
+                "declaración de función",
+                "funciones flecha",
+                "parámetros",
+                "valores de retorno",
+                "ámbito"
+              ]
+            },
+            "de": {
+              "name": "Funktionen und Geltungsbereich",
+              "description": "Definieren Sie wiederverwendbare Codeblöcke mit Funktionsdeklarationen, -ausdrücken und Pfeilfunktionen",
+              "keyConcepts": [
+                "Funktionsdeklaration",
+                "Pfeilfunktionen",
+                "Parameter",
+                "Rückgabewerte",
+                "Gültigkeitsbereich"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions et portée",
+              "description": "Écrivez des fonctions, comprenez la portée des variables, les fermetures et les fonctions fléchées en JavaScript",
+              "keyConcepts": [
+                "déclaration de fonction",
+                "fonctions fléchées",
+                "paramètres",
+                "valeurs de retour",
+                "portée"
+              ]
+            },
+            "ja": {
+              "name": "JavaScript関数",
+              "description": "関数宣言、関数式、アロー関数、パラメータとデフォルト値、戻り値を学ぶ",
+              "keyConcepts": [
+                "関数宣言",
+                "アロー関数",
+                "パラメータ",
+                "戻り値",
+                "スコープ"
+              ]
+            },
+            "cs": {
+              "name": "Pole a objekty",
+              "description": "Pracujte s poli a objekty jako základními datovými strukturami JavaScriptu",
+              "keyConcepts": [
+                "deklarace funkce",
+                "šipkové funkce",
+                "parametry",
+                "návratové hodnoty",
+                "rozsah platnosti"
+              ]
+            },
+            "hi": {
+              "name": "फलन और कार्यक्षेत्र",
+              "description": "फलन घोषणाओं, व्यंजकों और तीर फलनों के साथ कोड के पुन:प्रयोज्य ब्लॉक परिभाषित करें",
+              "keyConcepts": [
+                "फंक्शन डिक्लेरेशन",
+                "एरो फंक्शन",
+                "पैरामीटर",
+                "रिटर्न वैल्यू",
+                "स्कोप"
+              ]
+            },
+            "ar": {
+              "name": "الدوال والنطاق",
+              "description": "عرّف كتل شيفرة قابلة لإعادة الاستخدام بتصريحات الدوال والتعبيرات والدوال السهمية",
+              "keyConcepts": [
+                "إعلان الدالة",
+                "الدوال السهمية",
+                "المعاملات",
+                "القيم المرجعة",
+                "النطاق"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "function declaration",
+            "arrow functions",
+            "parameters",
+            "return values",
+            "scope"
+          ]
+        },
+        {
+          "id": "js-arrays-objects",
+          "translations": {
+            "en": {
+              "name": "Arrays & Objects",
+              "description": "Store and manipulate collections of data using JavaScript arrays and object literals",
+              "keyConcepts": [
+                "array methods",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "object properties"
+              ]
+            },
+            "ru": {
+              "name": "Массивы и объекты",
+              "description": "Храните и обрабатывайте коллекции данных с помощью массивов и объектных литералов JavaScript",
+              "keyConcepts": [
+                "методы массивов",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "свойства объектов"
+              ]
+            },
+            "zh": {
+              "name": "数组与对象",
+              "description": "使用JavaScript数组和对象字面量存储和操作数据集合",
+              "keyConcepts": [
+                "数组方法",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "对象属性"
+              ]
+            },
+            "es": {
+              "name": "Arreglos y objetos",
+              "description": "Almacena y manipula colecciones de datos usando arreglos y objetos literales de JavaScript",
+              "keyConcepts": [
+                "métodos de array",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "propiedades de objeto"
+              ]
+            },
+            "de": {
+              "name": "Arrays und Objekte",
+              "description": "Speichern und verarbeiten Sie Datensammlungen mit JavaScript-Arrays und Objektliteralen",
+              "keyConcepts": [
+                "Array-Methoden",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "Objekteigenschaften"
+              ]
+            },
+            "fr": {
+              "name": "Tableaux et objets",
+              "description": "Manipulez des tableaux et des objets, utilisez les méthodes de tableau (map, filter, reduce) et la déstructuration pour traiter les données",
+              "keyConcepts": [
+                "méthodes de tableau",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "propriétés d'objet"
+              ]
+            },
+            "ja": {
+              "name": "JavaScript配列とオブジェクト",
+              "description": "配列の操作メソッド、オブジェクトリテラル、プロパティアクセス、分割代入を学ぶ",
+              "keyConcepts": [
+                "配列メソッド",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "オブジェクトプロパティ"
+              ]
+            },
+            "cs": {
+              "name": "Pole a objekty",
+              "description": "Pracujte s poli a objekty jako základními datovými strukturami JavaScriptu",
+              "keyConcepts": [
+                "metody pole",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "vlastnosti objektu"
+              ]
+            },
+            "hi": {
+              "name": "सरणी और ऑब्जेक्ट",
+              "description": "JavaScript सरणियों और ऑब्जेक्ट लिटरल का उपयोग करके डेटा संग्रह को संग्रहित और हेरफेर करें",
+              "keyConcepts": [
+                "ऐरे विधियाँ",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "ऑब्जेक्ट प्रॉपर्टीज़"
+              ]
+            },
+            "ar": {
+              "name": "المصفوفات والكائنات",
+              "description": "خزّن مجموعات البيانات وتعامل معها باستخدام مصفوفات JavaScript والكائنات الحرفية",
+              "keyConcepts": [
+                "طرق المصفوفة",
+                "push",
+                "pop",
+                "map",
+                "filter",
+                "خصائص الكائن"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "array methods",
+            "push",
+            "pop",
+            "map",
+            "filter",
+            "object properties"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dom-manipulation-events",
+      "translations": {
+        "en": {
+          "name": "DOM Manipulation & Events",
+          "description": "Connect JavaScript to the web page by selecting, modifying, and responding to user interactions with HTML elements"
+        },
+        "ru": {
+          "name": "Работа с DOM и события",
+          "description": "Свяжите JavaScript с веб-страницей, выбирая и изменяя HTML-элементы и реагируя на действия пользователя"
+        },
+        "zh": {
+          "name": "DOM操作与事件",
+          "description": "通过选择、修改HTML元素并响应用户交互，将JavaScript与网页连接起来"
+        },
+        "es": {
+          "name": "Manipulación del DOM y eventos",
+          "description": "Conecta JavaScript con la página web seleccionando, modificando y respondiendo a las interacciones del usuario con los elementos HTML"
+        },
+        "de": {
+          "name": "DOM-Manipulation und Ereignisse",
+          "description": "Verbinden Sie JavaScript mit der Webseite, indem Sie HTML-Elemente auswählen, ändern und auf Benutzerinteraktionen reagieren"
+        },
+        "fr": {
+          "name": "Manipulation du DOM et événements",
+          "description": "Connectez JavaScript aux pages web en manipulant le DOM, en gérant les événements et en créant des interfaces interactives"
+        },
+        "ja": {
+          "name": "DOM操作とイベント",
+          "description": "DOM APIによる要素の選択・変更、イベントリスナーの登録、動的なUI構築を学ぶ"
+        },
+        "cs": {
+          "name": "JavaScript a DOM",
+          "description": "Naučte se manipulovat s webovými stránkami pomocí JavaScriptu a Document Object Model"
+        },
+        "hi": {
+          "name": "DOM हेरफेर और घटनाएँ",
+          "description": "HTML तत्वों का चयन, संशोधन और उपयोगकर्ता अंतःक्रियाओं पर प्रतिक्रिया करके JavaScript को वेब पृष्ठ से जोड़ें"
+        },
+        "ar": {
+          "name": "التعامل مع DOM والأحداث",
+          "description": "اربط JavaScript بصفحة الويب عبر تحديد عناصر HTML وتعديلها والاستجابة لتفاعلات المستخدم"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "selecting-elements",
+          "translations": {
+            "en": {
+              "name": "Selecting & Traversing the DOM",
+              "description": "Access and navigate HTML elements in the document tree using querySelector, getElementById, and related methods",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOM tree",
+                "parent and child nodes"
+              ]
+            },
+            "ru": {
+              "name": "Выбор и обход DOM",
+              "description": "Получайте доступ и навигируйте по HTML-элементам в дереве документа с помощью querySelector, getElementById и других методов",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOM-дерево",
+                "родительские и дочерние узлы"
+              ]
+            },
+            "zh": {
+              "name": "选择与遍历DOM",
+              "description": "使用querySelector、getElementById等方法访问和导航文档树中的HTML元素",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOM树",
+                "父节点与子节点"
+              ]
+            },
+            "es": {
+              "name": "Selección y recorrido del DOM",
+              "description": "Accede y navega por los elementos HTML en el árbol del documento usando querySelector, getElementById y métodos relacionados",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "árbol DOM",
+                "nodos padre e hijo"
+              ]
+            },
+            "de": {
+              "name": "DOM-Elemente auswählen und durchlaufen",
+              "description": "Greifen Sie auf HTML-Elemente im Dokumentenbaum zu mit querySelector, getElementById und verwandten Methoden",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOM-Baum",
+                "Eltern- und Kindknoten"
+              ]
+            },
+            "fr": {
+              "name": "Sélection et parcours du DOM",
+              "description": "Sélectionnez les éléments HTML avec querySelector et les méthodes de parcours pour naviguer dans l'arbre du DOM",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "arbre DOM",
+                "nœuds parents et enfants"
+              ]
+            },
+            "ja": {
+              "name": "要素の選択",
+              "description": "querySelector、getElementById、getElementsBy系メソッドの使い分けを理解する",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOMツリー",
+                "親ノードと子ノード"
+              ]
+            },
+            "cs": {
+              "name": "Práce s DOM",
+              "description": "Vybírejte, vytvářejte a upravujte HTML elementy pomocí JavaScriptu",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "strom DOM",
+                "rodičovské a dětské uzly"
+              ]
+            },
+            "hi": {
+              "name": "DOM का चयन और अन्वेषण",
+              "description": "querySelector, getElementById और संबंधित विधियों का उपयोग करके दस्तावेज़ वृक्ष में HTML तत्वों तक पहुँचें और नेविगेट करें",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "DOM ट्री",
+                "पैरेंट और चाइल्ड नोड"
+              ]
+            },
+            "ar": {
+              "name": "تحديد عناصر DOM والتنقل فيها",
+              "description": "الوصول إلى عناصر HTML والتنقل في شجرة المستند باستخدام querySelector وgetElementById والطرق ذات الصلة",
+              "keyConcepts": [
+                "querySelector",
+                "getElementById",
+                "شجرة DOM",
+                "العُقد الأب والابن"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "querySelector",
+            "getElementById",
+            "DOM tree",
+            "parent and child nodes"
+          ]
+        },
+        {
+          "id": "modifying-dom",
+          "translations": {
+            "en": {
+              "name": "Modifying Elements & Content",
+              "description": "Dynamically change text, attributes, styles, and structure of HTML elements using JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "ru": {
+              "name": "Изменение элементов и содержимого",
+              "description": "Динамически изменяйте текст, атрибуты, стили и структуру HTML-элементов с помощью JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "zh": {
+              "name": "修改元素与内容",
+              "description": "使用JavaScript动态更改HTML元素的文本、属性、样式和结构",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "es": {
+              "name": "Modificación de elementos y contenido",
+              "description": "Cambia dinámicamente texto, atributos, estilos y estructura de los elementos HTML usando JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "de": {
+              "name": "Elemente und Inhalte ändern",
+              "description": "Ändern Sie dynamisch Text, Attribute, Styles und Struktur von HTML-Elementen mit JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "fr": {
+              "name": "Modification des éléments et du contenu",
+              "description": "Modifiez le contenu, les attributs, les styles et la structure du DOM dynamiquement avec JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "ja": {
+              "name": "DOMの変更",
+              "description": "要素の作成・追加・削除、テキストとHTML内容の変更、属性操作を学ぶ",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "cs": {
+              "name": "Události a interaktivita",
+              "description": "Reagujte na akce uživatele pomocí event listenerů a zpracování událostí",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "hi": {
+              "name": "तत्वों और सामग्री का संशोधन",
+              "description": "JavaScript का उपयोग करके HTML तत्वों के पाठ, विशेषताओं, शैलियों और संरचना को गतिशील रूप से बदलें",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            },
+            "ar": {
+              "name": "تعديل العناصر والمحتوى",
+              "description": "غيّر النصوص والسمات والأنماط وبنية عناصر HTML ديناميكياً باستخدام JavaScript",
+              "keyConcepts": [
+                "textContent",
+                "innerHTML",
+                "setAttribute",
+                "classList",
+                "createElement"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "textContent",
+            "innerHTML",
+            "setAttribute",
+            "classList",
+            "createElement"
+          ]
+        },
+        {
+          "id": "event-handling",
+          "translations": {
+            "en": {
+              "name": "Event Handling",
+              "description": "Respond to user actions like clicks, key presses, and form submissions using event listeners",
+              "keyConcepts": [
+                "addEventListener",
+                "click events",
+                "keyboard events",
+                "event object"
+              ]
+            },
+            "ru": {
+              "name": "Обработка событий",
+              "description": "Реагируйте на действия пользователя, такие как клики, нажатия клавиш и отправка форм, с помощью обработчиков событий",
+              "keyConcepts": [
+                "addEventListener",
+                "события клика",
+                "события клавиатуры",
+                "объект события"
+              ]
+            },
+            "zh": {
+              "name": "事件处理",
+              "description": "使用事件监听器响应用户操作，如点击、按键和表单提交",
+              "keyConcepts": [
+                "addEventListener",
+                "点击事件",
+                "键盘事件",
+                "事件对象"
+              ]
+            },
+            "es": {
+              "name": "Manejo de eventos",
+              "description": "Responde a acciones del usuario como clics, pulsaciones de teclas y envíos de formularios usando escuchadores de eventos",
+              "keyConcepts": [
+                "addEventListener",
+                "eventos de clic",
+                "eventos de teclado",
+                "objeto de evento"
+              ]
+            },
+            "de": {
+              "name": "Ereignisbehandlung",
+              "description": "Reagieren Sie auf Benutzeraktionen wie Klicks, Tastatureingaben und Formularabsendungen mit Event-Listenern",
+              "keyConcepts": [
+                "addEventListener",
+                "Klick-Events",
+                "Tastatur-Events",
+                "Event-Objekt"
+              ]
+            },
+            "fr": {
+              "name": "Gestion des événements",
+              "description": "Gérez les clics, la saisie clavier, les soumissions de formulaires et la propagation des événements en JavaScript",
+              "keyConcepts": [
+                "addEventListener",
+                "événements de clic",
+                "événements clavier",
+                "objet événement"
+              ]
+            },
+            "ja": {
+              "name": "イベント処理",
+              "description": "イベントリスナーの追加と削除、イベントオブジェクト、イベント伝搬（バブリングとキャプチャ）を理解する",
+              "keyConcepts": [
+                "addEventListener",
+                "クリックイベント",
+                "キーボードイベント",
+                "イベントオブジェクト"
+              ]
+            },
+            "cs": {
+              "name": "Asynchronní JavaScript",
+              "description": "Pochopte callbacky, Promise a async/await pro práci s asynchronními operacemi",
+              "keyConcepts": [
+                "addEventListener",
+                "události kliknutí",
+                "události klávesnice",
+                "objekt události"
+              ]
+            },
+            "hi": {
+              "name": "घटना प्रबंधन",
+              "description": "इवेंट लिसनर का उपयोग करके क्लिक, कीबोर्ड दबाव और फ़ॉर्म सबमिशन जैसी उपयोगकर्ता क्रियाओं पर प्रतिक्रिया दें",
+              "keyConcepts": [
+                "addEventListener",
+                "क्लिक इवेंट",
+                "कीबोर्ड इवेंट",
+                "इवेंट ऑब्जेक्ट"
+              ]
+            },
+            "ar": {
+              "name": "معالجة الأحداث",
+              "description": "استجب لإجراءات المستخدم كالنقرات والضغط على المفاتيح وإرسال النماذج باستخدام مستمعي الأحداث",
+              "keyConcepts": [
+                "addEventListener",
+                "أحداث النقر",
+                "أحداث لوحة المفاتيح",
+                "كائن الحدث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "addEventListener",
+            "click events",
+            "keyboard events",
+            "event object"
+          ]
+        },
+        {
+          "id": "interactive-project",
+          "translations": {
+            "en": {
+              "name": "Building an Interactive Web Page",
+              "description": "Combine HTML, CSS, and JavaScript to create a small interactive project such as a to-do list or quiz",
+              "keyConcepts": [
+                "project planning",
+                "DOM integration",
+                "user interaction flow",
+                "debugging"
+              ]
+            },
+            "ru": {
+              "name": "Создание интерактивной веб-страницы",
+              "description": "Объедините HTML, CSS и JavaScript для создания небольшого интерактивного проекта, такого как список дел или викторина",
+              "keyConcepts": [
+                "планирование проекта",
+                "интеграция с DOM",
+                "поток взаимодействия пользователя",
+                "отладка"
+              ]
+            },
+            "zh": {
+              "name": "构建交互式网页",
+              "description": "结合HTML、CSS和JavaScript创建一个小型交互项目，例如待办事项列表或测验",
+              "keyConcepts": [
+                "项目规划",
+                "DOM集成",
+                "用户交互流程",
+                "调试"
+              ]
+            },
+            "es": {
+              "name": "Construcción de una página web interactiva",
+              "description": "Combina HTML, CSS y JavaScript para crear un pequeño proyecto interactivo como una lista de tareas o un cuestionario",
+              "keyConcepts": [
+                "planificación del proyecto",
+                "integración con DOM",
+                "flujo de interacción del usuario",
+                "depuración"
+              ]
+            },
+            "de": {
+              "name": "Eine interaktive Webseite erstellen",
+              "description": "Kombinieren Sie HTML, CSS und JavaScript zu einem kleinen interaktiven Projekt wie einer To-do-Liste oder einem Quiz",
+              "keyConcepts": [
+                "Projektplanung",
+                "DOM-Integration",
+                "Benutzerinteraktionsfluss",
+                "Debugging"
+              ]
+            },
+            "fr": {
+              "name": "Création d'une page web interactive",
+              "description": "Combinez HTML, CSS et JavaScript pour construire un projet web interactif complet mettant en pratique les concepts appris",
+              "keyConcepts": [
+                "planification de projet",
+                "intégration DOM",
+                "flux d'interaction utilisateur",
+                "débogage"
+              ]
+            },
+            "ja": {
+              "name": "インタラクティブプロジェクト",
+              "description": "HTML、CSS、JavaScriptを組み合わせた実践的なインタラクティブWebページを構築する",
+              "keyConcepts": [
+                "プロジェクト計画",
+                "DOM統合",
+                "ユーザーインタラクションフロー",
+                "デバッグ"
+              ]
+            },
+            "cs": {
+              "name": "Fetch API a práce s daty",
+              "description": "Načítejte data ze serverů pomocí Fetch API a zpracovávejte JSON odpovědi",
+              "keyConcepts": [
+                "plánování projektu",
+                "integrace s DOM",
+                "tok uživatelské interakce",
+                "ladění"
+              ]
+            },
+            "hi": {
+              "name": "एक इंटरैक्टिव वेब पृष्ठ बनाना",
+              "description": "एक छोटा इंटरैक्टिव प्रोजेक्ट जैसे टू-डू सूची या क्विज़ बनाने के लिए HTML, CSS और JavaScript को मिलाएँ",
+              "keyConcepts": [
+                "प्रोजेक्ट प्लानिंग",
+                "DOM एकीकरण",
+                "उपयोगकर्ता इंटरैक्शन प्रवाह",
+                "डीबगिंग"
+              ]
+            },
+            "ar": {
+              "name": "بناء صفحة ويب تفاعلية",
+              "description": "ادمج HTML وCSS وJavaScript لإنشاء مشروع تفاعلي صغير مثل قائمة مهام أو اختبار",
+              "keyConcepts": [
+                "تخطيط المشروع",
+                "تكامل DOM",
+                "مسار تفاعل المستخدم",
+                "تصحيح الأخطاء"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "project planning",
+            "DOM integration",
+            "user interaction flow",
+            "debugging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "responsive-design-accessibility",
+      "translations": {
+        "en": {
+          "name": "Responsive Design & Accessibility",
+          "description": "Build web pages that work on all screen sizes and are usable by people with diverse abilities"
+        },
+        "ru": {
+          "name": "Адаптивный дизайн и доступность",
+          "description": "Создавайте веб-страницы, которые работают на всех размерах экранов и доступны людям с различными возможностями"
+        },
+        "zh": {
+          "name": "响应式设计与无障碍访问",
+          "description": "构建适用于所有屏幕尺寸、可供不同能力人群使用的网页"
+        },
+        "es": {
+          "name": "Diseño responsivo y accesibilidad",
+          "description": "Construye páginas web que funcionen en todos los tamaños de pantalla y sean usables por personas con diversas capacidades"
+        },
+        "de": {
+          "name": "Responsive Design und Barrierefreiheit",
+          "description": "Erstellen Sie Webseiten, die auf allen Bildschirmgrößen funktionieren und für Menschen mit unterschiedlichen Fähigkeiten nutzbar sind"
+        },
+        "fr": {
+          "name": "Design adaptatif et accessibilité",
+          "description": "Concevez des sites web adaptés à toutes les tailles d'écran avec les media queries et les bonnes pratiques d'accessibilité"
+        },
+        "ja": {
+          "name": "レスポンシブデザインとアクセシビリティ",
+          "description": "メディアクエリ、レスポンシブ画像、Webアクセシビリティの基本を学ぶ"
+        },
+        "cs": {
+          "name": "Moderní webový vývoj",
+          "description": "Seznamte se s moderními nástroji, frameworky a postupy webového vývoje"
+        },
+        "hi": {
+          "name": "रेस्पॉन्सिव डिज़ाइन और सुगम्यता",
+          "description": "ऐसे वेब पृष्ठ बनाएँ जो सभी स्क्रीन आकारों पर काम करें और विविध क्षमताओं वाले लोगों द्वारा उपयोग योग्य हों"
+        },
+        "ar": {
+          "name": "التصميم المتجاوب وسهولة الوصول",
+          "description": "ابنِ صفحات ويب تعمل على جميع أحجام الشاشات ويمكن استخدامها من قبل أشخاص بقدرات متنوعة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "media-queries",
+          "translations": {
+            "en": {
+              "name": "Media Queries & Breakpoints",
+              "description": "Apply different CSS styles based on screen size, orientation, and device capabilities",
+              "keyConcepts": [
+                "@media rule",
+                "breakpoints",
+                "mobile-first design",
+                "viewport meta tag"
+              ]
+            },
+            "ru": {
+              "name": "Медиа-запросы и контрольные точки",
+              "description": "Применяйте различные CSS-стили в зависимости от размера экрана, ориентации и возможностей устройства",
+              "keyConcepts": [
+                "правило @media",
+                "контрольные точки",
+                "подход mobile-first",
+                "мета-тег viewport"
+              ]
+            },
+            "zh": {
+              "name": "媒体查询与断点",
+              "description": "根据屏幕大小、方向和设备功能应用不同的CSS样式",
+              "keyConcepts": [
+                "@media规则",
+                "断点",
+                "移动优先设计",
+                "viewport元标签"
+              ]
+            },
+            "es": {
+              "name": "Media queries y puntos de quiebre",
+              "description": "Aplica diferentes estilos CSS según el tamaño de pantalla, la orientación y las capacidades del dispositivo",
+              "keyConcepts": [
+                "regla @media",
+                "puntos de quiebre",
+                "diseño mobile-first",
+                "meta etiqueta viewport"
+              ]
+            },
+            "de": {
+              "name": "Media Queries und Breakpoints",
+              "description": "Wenden Sie verschiedene CSS-Stile basierend auf Bildschirmgröße, Ausrichtung und Gerätefähigkeiten an",
+              "keyConcepts": [
+                "@media-Regel",
+                "Breakpoints",
+                "Mobile-first-Design",
+                "Viewport-Meta-Tag"
+              ]
+            },
+            "fr": {
+              "name": "Media queries et points de rupture",
+              "description": "Utilisez les media queries CSS pour créer des designs adaptatifs et définir des points de rupture pour différentes tailles d'écran",
+              "keyConcepts": [
+                "règle @media",
+                "points de rupture",
+                "conception mobile-first",
+                "balise meta viewport"
+              ]
+            },
+            "ja": {
+              "name": "メディアクエリとブレークポイント",
+              "description": "メディアクエリの構文、ブレークポイントの設定、モバイルファーストとデスクトップファーストのアプローチを理解する",
+              "keyConcepts": [
+                "@mediaルール",
+                "ブレークポイント",
+                "モバイルファーストデザイン",
+                "viewportメタタグ"
+              ]
+            },
+            "cs": {
+              "name": "Správa balíčků a sestavování",
+              "description": "Používejte npm, bundlery a další nástroje moderního vývojového workflow",
+              "keyConcepts": [
+                "pravidlo @media",
+                "body zlomu",
+                "mobile-first design",
+                "meta značka viewport"
+              ]
+            },
+            "hi": {
+              "name": "मीडिया क्वेरी और ब्रेकपॉइंट",
+              "description": "स्क्रीन आकार, ओरिएंटेशन और डिवाइस क्षमताओं के आधार पर विभिन्न CSS शैलियाँ लागू करें",
+              "keyConcepts": [
+                "@media नियम",
+                "ब्रेकपॉइंट",
+                "मोबाइल-फर्स्ट डिज़ाइन",
+                "viewport मेटा टैग"
+              ]
+            },
+            "ar": {
+              "name": "استعلامات الوسائط ونقاط التوقف",
+              "description": "طبّق أنماط CSS مختلفة بناءً على حجم الشاشة والاتجاه وقدرات الجهاز",
+              "keyConcepts": [
+                "قاعدة @media",
+                "نقاط التوقف",
+                "تصميم الجوال أولاً",
+                "وسم meta viewport"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "@media rule",
+            "breakpoints",
+            "mobile-first design",
+            "viewport meta tag"
+          ]
+        },
+        {
+          "id": "responsive-images-units",
+          "translations": {
+            "en": {
+              "name": "Responsive Images & Relative Units",
+              "description": "Use flexible images and relative CSS units to create layouts that scale smoothly across devices",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "percentage units",
+                "srcset"
+              ]
+            },
+            "ru": {
+              "name": "Адаптивные изображения и относительные единицы",
+              "description": "Используйте гибкие изображения и относительные единицы CSS для создания макетов, плавно масштабирующихся на разных устройствах",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "процентные единицы",
+                "srcset"
+              ]
+            },
+            "zh": {
+              "name": "响应式图像与相对单位",
+              "description": "使用灵活的图像和相对CSS单位创建在各种设备上平滑缩放的布局",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "百分比单位",
+                "srcset"
+              ]
+            },
+            "es": {
+              "name": "Imágenes responsivas y unidades relativas",
+              "description": "Usa imágenes flexibles y unidades CSS relativas para crear maquetaciones que se adapten fluidamente a diferentes dispositivos",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "unidades porcentuales",
+                "srcset"
+              ]
+            },
+            "de": {
+              "name": "Responsive Bilder und relative Einheiten",
+              "description": "Verwenden Sie flexible Bilder und relative CSS-Einheiten, um Layouts zu erstellen, die sich nahtlos über Geräte hinweg skalieren",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "Prozenteinheiten",
+                "srcset"
+              ]
+            },
+            "fr": {
+              "name": "Images adaptatives et unités relatives",
+              "description": "Implémentez des images fluides, les unités relatives (em, rem, vw, vh) et les bonnes pratiques du design adaptatif",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "unités en pourcentage",
+                "srcset"
+              ]
+            },
+            "ja": {
+              "name": "レスポンシブ画像と相対単位",
+              "description": "レスポンシブ画像の手法、相対単位（em、rem、vw、vh）、フルードデザインを学ぶ",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "パーセント単位",
+                "srcset"
+              ]
+            },
+            "cs": {
+              "name": "Úvod do frameworků",
+              "description": "Seznamte se s React, Vue nebo Angular a jejich přístupem k tvorbě webových aplikací",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "procentuální jednotky",
+                "srcset"
+              ]
+            },
+            "hi": {
+              "name": "रेस्पॉन्सिव चित्र और सापेक्ष इकाइयाँ",
+              "description": "उपकरणों में सुचारू रूप से स्केल होने वाले लेआउट बनाने के लिए लचीले चित्रों और सापेक्ष CSS इकाइयों का उपयोग करें",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "प्रतिशत इकाइयाँ",
+                "srcset"
+              ]
+            },
+            "ar": {
+              "name": "الصور المتجاوبة والوحدات النسبية",
+              "description": "استخدم صوراً مرنة ووحدات CSS نسبية لإنشاء تخطيطات تتدرج بسلاسة عبر الأجهزة",
+              "keyConcepts": [
+                "em",
+                "rem",
+                "vw",
+                "vh",
+                "وحدات النسبة المئوية",
+                "srcset"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "em",
+            "rem",
+            "vw",
+            "vh",
+            "percentage units",
+            "srcset"
+          ]
+        },
+        {
+          "id": "web-accessibility",
+          "translations": {
+            "en": {
+              "name": "Web Accessibility (WCAG)",
+              "description": "Apply accessibility principles and WCAG guidelines to ensure all users can navigate and understand your content",
+              "keyConcepts": [
+                "WCAG guidelines",
+                "ARIA attributes",
+                "alt text",
+                "keyboard navigation"
+              ]
+            },
+            "ru": {
+              "name": "Веб-доступность (WCAG)",
+              "description": "Применяйте принципы доступности и рекомендации WCAG, чтобы все пользователи могли навигировать и понимать ваш контент",
+              "keyConcepts": [
+                "рекомендации WCAG",
+                "атрибуты ARIA",
+                "альтернативный текст",
+                "навигация с клавиатуры"
+              ]
+            },
+            "zh": {
+              "name": "Web无障碍访问（WCAG）",
+              "description": "应用无障碍原则和WCAG指南，确保所有用户都能导航和理解您的内容",
+              "keyConcepts": [
+                "WCAG指南",
+                "ARIA属性",
+                "替代文本",
+                "键盘导航"
+              ]
+            },
+            "es": {
+              "name": "Accesibilidad web (WCAG)",
+              "description": "Aplica principios de accesibilidad y directrices WCAG para asegurar que todos los usuarios puedan navegar y comprender tu contenido",
+              "keyConcepts": [
+                "directrices WCAG",
+                "atributos ARIA",
+                "texto alternativo",
+                "navegación por teclado"
+              ]
+            },
+            "de": {
+              "name": "Web-Barrierefreiheit (WCAG)",
+              "description": "Wenden Sie Barrierefreiheitsprinzipien und WCAG-Richtlinien an, damit alle Nutzer Ihre Inhalte navigieren und verstehen können",
+              "keyConcepts": [
+                "WCAG-Richtlinien",
+                "ARIA-Attribute",
+                "Alternativtext",
+                "Tastaturnavigation"
+              ]
+            },
+            "fr": {
+              "name": "Accessibilité web (WCAG)",
+              "description": "Apprenez les principes des WCAG, les rôles ARIA, la navigation au clavier et les bonnes pratiques d'accessibilité web",
+              "keyConcepts": [
+                "directives WCAG",
+                "attributs ARIA",
+                "texte alternatif",
+                "navigation au clavier"
+              ]
+            },
+            "ja": {
+              "name": "Webアクセシビリティ",
+              "description": "WCAG基準、ARIA属性、スクリーンリーダー対応、キーボードナビゲーションを理解する",
+              "keyConcepts": [
+                "WCAGガイドライン",
+                "ARIA属性",
+                "代替テキスト",
+                "キーボードナビゲーション"
+              ]
+            },
+            "cs": {
+              "name": "Základy backendu",
+              "description": "Pochopte serverovou stranu webu: Node.js, REST API a základy databází",
+              "keyConcepts": [
+                "pokyny WCAG",
+                "atributy ARIA",
+                "alternativní text",
+                "navigace klávesnicí"
+              ]
+            },
+            "hi": {
+              "name": "वेब सुगम्यता (WCAG)",
+              "description": "सभी उपयोगकर्ता आपकी सामग्री को नेविगेट और समझ सकें, यह सुनिश्चित करने के लिए सुगम्यता सिद्धांत और WCAG दिशानिर्देश लागू करें",
+              "keyConcepts": [
+                "WCAG दिशानिर्देश",
+                "ARIA एट्रिब्यूट",
+                "ऑल्ट टेक्स्ट",
+                "कीबोर्ड नेविगेशन"
+              ]
+            },
+            "ar": {
+              "name": "سهولة الوصول للويب (WCAG)",
+              "description": "طبّق مبادئ سهولة الوصول وإرشادات WCAG لضمان قدرة جميع المستخدمين على التنقل وفهم محتواك",
+              "keyConcepts": [
+                "إرشادات WCAG",
+                "سمات ARIA",
+                "النص البديل",
+                "التنقل بلوحة المفاتيح"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "WCAG guidelines",
+            "ARIA attributes",
+            "alt text",
+            "keyboard navigation"
+          ]
+        },
+        {
+          "id": "performance-basics",
+          "translations": {
+            "en": {
+              "name": "Web Performance Basics",
+              "description": "Learn techniques to optimize page load times, including image compression, lazy loading, and minification",
+              "keyConcepts": [
+                "image optimization",
+                "lazy loading",
+                "minification",
+                "caching"
+              ]
+            },
+            "ru": {
+              "name": "Основы производительности веба",
+              "description": "Изучите техники оптимизации времени загрузки страниц, включая сжатие изображений, отложенную загрузку и минификацию",
+              "keyConcepts": [
+                "оптимизация изображений",
+                "ленивая загрузка",
+                "минификация",
+                "кеширование"
+              ]
+            },
+            "zh": {
+              "name": "Web性能基础",
+              "description": "学习优化页面加载时间的技术，包括图像压缩、懒加载和代码压缩",
+              "keyConcepts": [
+                "图片优化",
+                "懒加载",
+                "代码压缩",
+                "缓存"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de rendimiento web",
+              "description": "Aprende técnicas para optimizar los tiempos de carga, incluyendo compresión de imágenes, carga diferida y minificación",
+              "keyConcepts": [
+                "optimización de imágenes",
+                "carga diferida",
+                "minificación",
+                "almacenamiento en caché"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Web-Performance",
+              "description": "Lernen Sie Techniken zur Optimierung der Ladezeiten: Bildkomprimierung, Lazy Loading und Minifizierung",
+              "keyConcepts": [
+                "Bildoptimierung",
+                "Lazy Loading",
+                "Minifizierung",
+                "Caching"
+              ]
+            },
+            "fr": {
+              "name": "Bases de la performance web",
+              "description": "Optimisez les performances web : chargement paresseux, minification, rendu critique et les outils de mesure de performance",
+              "keyConcepts": [
+                "optimisation d'images",
+                "chargement différé",
+                "minification",
+                "mise en cache"
+              ]
+            },
+            "ja": {
+              "name": "パフォーマンスの基礎",
+              "description": "ページ読み込み速度の最適化、画像の最適化、CSSとJavaScriptのベストプラクティスを学ぶ",
+              "keyConcepts": [
+                "画像最適化",
+                "遅延読み込み",
+                "ミニファイ",
+                "キャッシング"
+              ]
+            },
+            "cs": {
+              "name": "Základy webového výkonu",
+              "description": "Naučte se optimalizovat rychlost načítání a výkon webových stránek",
+              "keyConcepts": [
+                "optimalizace obrázků",
+                "líné načítání",
+                "minifikace",
+                "ukládání do mezipaměti"
+              ]
+            },
+            "hi": {
+              "name": "वेब प्रदर्शन के मूलभूत सिद्धांत",
+              "description": "छवि संपीड़न, आलसी लोडिंग और न्यूनीकरण सहित पृष्ठ लोड समय को अनुकूलित करने की तकनीकें सीखें",
+              "keyConcepts": [
+                "इमेज ऑप्टिमाइज़ेशन",
+                "लेज़ी लोडिंग",
+                "मिनिफिकेशन",
+                "कैशिंग"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات أداء الويب",
+              "description": "تعلّم تقنيات تحسين أوقات تحميل الصفحات، بما في ذلك ضغط الصور والتحميل الكسول والتصغير",
+              "keyConcepts": [
+                "تحسين الصور",
+                "التحميل الكسول",
+                "التصغير",
+                "التخزين المؤقت"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "image optimization",
+            "lazy loading",
+            "minification",
+            "caching"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-deployment-intro",
+      "translations": {
+        "en": {
+          "name": "Introduction to Backend & Deployment",
+          "description": "Explore server-side concepts, APIs, and the process of publishing a website to the internet"
+        },
+        "ru": {
+          "name": "Введение в серверную разработку и развёртывание",
+          "description": "Изучите серверные концепции, API и процесс публикации веб-сайта в интернете"
+        },
+        "zh": {
+          "name": "后端与部署入门",
+          "description": "探索服务器端概念、API以及将网站发布到互联网的过程"
+        },
+        "es": {
+          "name": "Introducción al backend y despliegue",
+          "description": "Explora conceptos del lado del servidor, APIs y el proceso de publicar un sitio web en Internet"
+        },
+        "de": {
+          "name": "Einführung in Backend und Deployment",
+          "description": "Erkunden Sie serverseitige Konzepte, APIs und den Prozess der Veröffentlichung einer Website im Internet"
+        },
+        "fr": {
+          "name": "Introduction au backend et au déploiement",
+          "description": "Découvrez les concepts du développement côté serveur, les API REST, Git et le déploiement d'applications web"
+        },
+        "ja": {
+          "name": "バックエンドとデプロイ入門",
+          "description": "サーバーサイド開発、REST API、バージョン管理、デプロイの基本概念を学ぶ"
+        },
+        "cs": {
+          "name": "Nasazení a osvědčené postupy",
+          "description": "Naučte se nasazovat webové projekty a dodržovat osvědčené vývojové postupy"
+        },
+        "hi": {
+          "name": "बैकएंड और तैनाती का परिचय",
+          "description": "सर्वर-साइड अवधारणाओं, API और वेबसाइट को इंटरनेट पर प्रकाशित करने की प्रक्रिया का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مقدمة في الخادم والنشر",
+          "description": "استكشف مفاهيم جانب الخادم وواجهات API وعملية نشر موقع ويب على الإنترنت"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "server-side-overview",
+          "translations": {
+            "en": {
+              "name": "What is Backend Development",
+              "description": "Understand the role of server-side programming, databases, and application logic in web applications",
+              "keyConcepts": [
+                "server-side languages",
+                "databases",
+                "application logic",
+                "full-stack overview"
+              ]
+            },
+            "ru": {
+              "name": "Что такое серверная разработка",
+              "description": "Поймите роль серверного программирования, баз данных и логики приложений в веб-приложениях",
+              "keyConcepts": [
+                "серверные языки",
+                "базы данных",
+                "логика приложения",
+                "обзор full-stack"
+              ]
+            },
+            "zh": {
+              "name": "什么是后端开发",
+              "description": "理解服务器端编程、数据库和应用逻辑在Web应用中的作用",
+              "keyConcepts": [
+                "服务器端语言",
+                "数据库",
+                "应用逻辑",
+                "全栈概述"
+              ]
+            },
+            "es": {
+              "name": "Qué es el desarrollo backend",
+              "description": "Comprende el papel de la programación del lado del servidor, las bases de datos y la lógica de aplicación en las aplicaciones web",
+              "keyConcepts": [
+                "lenguajes del lado del servidor",
+                "bases de datos",
+                "lógica de aplicación",
+                "visión general full-stack"
+              ]
+            },
+            "de": {
+              "name": "Was ist Backend-Entwicklung",
+              "description": "Verstehen Sie die Rolle serverseitiger Programmierung, Datenbanken und Anwendungslogik in Webanwendungen",
+              "keyConcepts": [
+                "serverseitige Sprachen",
+                "Datenbanken",
+                "Anwendungslogik",
+                "Full-Stack-Überblick"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que le développement backend ?",
+              "description": "Découvrez le rôle du serveur, les langages côté serveur, les frameworks et les concepts fondamentaux du développement backend",
+              "keyConcepts": [
+                "langages côté serveur",
+                "bases de données",
+                "logique applicative",
+                "aperçu full-stack"
+              ]
+            },
+            "ja": {
+              "name": "サーバーサイドの概要",
+              "description": "サーバーサイド言語の種類と役割、リクエスト処理、データベースとの連携を概観する",
+              "keyConcepts": [
+                "サーバーサイド言語",
+                "データベース",
+                "アプリケーションロジック",
+                "フルスタック概要"
+              ]
+            },
+            "cs": {
+              "name": "Verzování a spolupráce",
+              "description": "Používejte Git a GitHub pro správu verzí a týmovou spolupráci na projektech",
+              "keyConcepts": [
+                "serverové jazyky",
+                "databáze",
+                "aplikační logika",
+                "přehled full-stack"
+              ]
+            },
+            "hi": {
+              "name": "बैकएंड विकास क्या है",
+              "description": "वेब अनुप्रयोगों में सर्वर-साइड प्रोग्रामिंग, डेटाबेस और अनुप्रयोग तर्क की भूमिका को समझें",
+              "keyConcepts": [
+                "सर्वर-साइड भाषाएँ",
+                "डेटाबेस",
+                "एप्लिकेशन लॉजिक",
+                "फुल-स्टैक अवलोकन"
+              ]
+            },
+            "ar": {
+              "name": "ما هو تطوير الخادم",
+              "description": "افهم دور البرمجة من جانب الخادم وقواعد البيانات ومنطق التطبيق في تطبيقات الويب",
+              "keyConcepts": [
+                "لغات الخادم",
+                "قواعد البيانات",
+                "منطق التطبيق",
+                "نظرة عامة على full-stack"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "server-side languages",
+            "databases",
+            "application logic",
+            "full-stack overview"
+          ]
+        },
+        {
+          "id": "rest-apis",
+          "translations": {
+            "en": {
+              "name": "REST APIs & JSON",
+              "description": "Learn how frontend and backend communicate through RESTful APIs using JSON data format",
+              "keyConcepts": [
+                "REST principles",
+                "JSON format",
+                "GET and POST",
+                "fetch API"
+              ]
+            },
+            "ru": {
+              "name": "REST API и JSON",
+              "description": "Узнайте, как фронтенд и бэкенд взаимодействуют через RESTful API с использованием формата данных JSON",
+              "keyConcepts": [
+                "принципы REST",
+                "формат JSON",
+                "GET и POST",
+                "fetch API"
+              ]
+            },
+            "zh": {
+              "name": "REST API与JSON",
+              "description": "学习前端和后端如何通过RESTful API使用JSON数据格式进行通信",
+              "keyConcepts": [
+                "REST原则",
+                "JSON格式",
+                "GET和POST",
+                "fetch API"
+              ]
+            },
+            "es": {
+              "name": "APIs REST y JSON",
+              "description": "Aprende cómo el frontend y el backend se comunican a través de APIs RESTful usando el formato de datos JSON",
+              "keyConcepts": [
+                "principios REST",
+                "formato JSON",
+                "GET y POST",
+                "fetch API"
+              ]
+            },
+            "de": {
+              "name": "REST-APIs und JSON",
+              "description": "Lernen Sie, wie Frontend und Backend über RESTful APIs mit dem JSON-Datenformat kommunizieren",
+              "keyConcepts": [
+                "REST-Prinzipien",
+                "JSON-Format",
+                "GET und POST",
+                "fetch API"
+              ]
+            },
+            "fr": {
+              "name": "API REST et JSON",
+              "description": "Comprenez les principes REST, les méthodes HTTP, le format JSON et la conception d'API pour la communication client-serveur",
+              "keyConcepts": [
+                "principes REST",
+                "format JSON",
+                "GET et POST",
+                "fetch API"
+              ]
+            },
+            "ja": {
+              "name": "REST API",
+              "description": "REST APIの原則、HTTPメソッドとCRUD操作、JSONデータの取得と送信を学ぶ",
+              "keyConcepts": [
+                "RESTの原則",
+                "JSON形式",
+                "GETとPOST",
+                "fetch API"
+              ]
+            },
+            "cs": {
+              "name": "Testování a ladění",
+              "description": "Osvojte si základy testování webových aplikací a efektivní techniky ladění",
+              "keyConcepts": [
+                "principy REST",
+                "formát JSON",
+                "GET a POST",
+                "fetch API"
+              ]
+            },
+            "hi": {
+              "name": "REST API और JSON",
+              "description": "JSON डेटा प्रारूप का उपयोग करके फ्रंटएंड और बैकएंड RESTful API के माध्यम से कैसे संवाद करते हैं, जानें",
+              "keyConcepts": [
+                "REST सिद्धांत",
+                "JSON प्रारूप",
+                "GET और POST",
+                "fetch API"
+              ]
+            },
+            "ar": {
+              "name": "واجهات REST API وJSON",
+              "description": "تعلّم كيف يتواصل الواجهة الأمامية والخلفية من خلال واجهات RESTful باستخدام تنسيق بيانات JSON",
+              "keyConcepts": [
+                "مبادئ REST",
+                "تنسيق JSON",
+                "GET وPOST",
+                "fetch API"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "REST principles",
+            "JSON format",
+            "GET and POST",
+            "fetch API"
+          ]
+        },
+        {
+          "id": "version-control-git",
+          "translations": {
+            "en": {
+              "name": "Version Control with Git",
+              "description": "Track code changes, collaborate with others, and manage project history using Git and GitHub",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "branching",
+                "GitHub"
+              ]
+            },
+            "ru": {
+              "name": "Контроль версий с помощью Git",
+              "description": "Отслеживайте изменения кода, сотрудничайте с другими и управляйте историей проекта с помощью Git и GitHub",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "ветвление",
+                "GitHub"
+              ]
+            },
+            "zh": {
+              "name": "使用Git进行版本控制",
+              "description": "使用Git和GitHub跟踪代码更改、与他人协作以及管理项目历史",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "分支",
+                "GitHub"
+              ]
+            },
+            "es": {
+              "name": "Control de versiones con Git",
+              "description": "Rastrea cambios en el código, colabora con otros y gestiona el historial del proyecto usando Git y GitHub",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "ramificación",
+                "GitHub"
+              ]
+            },
+            "de": {
+              "name": "Versionskontrolle mit Git",
+              "description": "Verfolgen Sie Codeänderungen, arbeiten Sie mit anderen zusammen und verwalten Sie die Projekthistorie mit Git und GitHub",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "Branching",
+                "GitHub"
+              ]
+            },
+            "fr": {
+              "name": "Gestion de versions avec Git",
+              "description": "Apprenez les bases de Git : commits, branches, fusions, dépôts distants et les bonnes pratiques de collaboration",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "branchement",
+                "GitHub"
+              ]
+            },
+            "ja": {
+              "name": "バージョン管理（Git）",
+              "description": "Gitの基本概念、コミット、ブランチ、GitHubを使った共同開発の基礎を学ぶ",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "ブランチ",
+                "GitHub"
+              ]
+            },
+            "cs": {
+              "name": "Výkon a přístupnost",
+              "description": "Optimalizujte rychlost načítání a zajistěte přístupnost webu pro všechny uživatele",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "větvení",
+                "GitHub"
+              ]
+            },
+            "hi": {
+              "name": "Git के साथ संस्करण नियंत्रण",
+              "description": "Git और GitHub का उपयोग करके कोड परिवर्तनों को ट्रैक करें, दूसरों के साथ सहयोग करें और प्रोजेक्ट इतिहास प्रबंधित करें",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "ब्रांचिंग",
+                "GitHub"
+              ]
+            },
+            "ar": {
+              "name": "التحكم في الإصدارات بـGit",
+              "description": "تعلّم أوامر Git الأساسية وسير عمل GitHub وأفضل الممارسات لإدارة مشاريع الويب بشكل تعاوني",
+              "keyConcepts": [
+                "git init",
+                "commit",
+                "push",
+                "pull",
+                "التفرع",
+                "GitHub"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "git init",
+            "commit",
+            "push",
+            "pull",
+            "branching",
+            "GitHub"
+          ]
+        },
+        {
+          "id": "deployment",
+          "translations": {
+            "en": {
+              "name": "Deploying a Website",
+              "description": "Publish your web project to the internet using hosting platforms and understand the deployment workflow",
+              "keyConcepts": [
+                "static hosting",
+                "Netlify",
+                "GitHub Pages",
+                "domain configuration"
+              ]
+            },
+            "ru": {
+              "name": "Развёртывание веб-сайта",
+              "description": "Опубликуйте свой веб-проект в интернете с помощью хостинг-платформ и поймите процесс развёртывания",
+              "keyConcepts": [
+                "статический хостинг",
+                "Netlify",
+                "GitHub Pages",
+                "настройка домена"
+              ]
+            },
+            "zh": {
+              "name": "部署网站",
+              "description": "使用托管平台将您的Web项目发布到互联网，并理解部署工作流程",
+              "keyConcepts": [
+                "静态托管",
+                "Netlify",
+                "GitHub Pages",
+                "域名配置"
+              ]
+            },
+            "es": {
+              "name": "Despliegue de un sitio web",
+              "description": "Publica tu proyecto web en Internet usando plataformas de alojamiento y comprende el flujo de trabajo de despliegue",
+              "keyConcepts": [
+                "alojamiento estático",
+                "Netlify",
+                "GitHub Pages",
+                "configuración de dominio"
+              ]
+            },
+            "de": {
+              "name": "Eine Website veröffentlichen",
+              "description": "Veröffentlichen Sie Ihr Webprojekt im Internet mit Hosting-Plattformen und verstehen Sie den Deployment-Workflow",
+              "keyConcepts": [
+                "statisches Hosting",
+                "Netlify",
+                "GitHub Pages",
+                "Domainkonfiguration"
+              ]
+            },
+            "fr": {
+              "name": "Déployer un site web",
+              "description": "Publiez votre site web : hébergement, noms de domaine, HTTPS, déploiement continu et les plateformes d'hébergement modernes",
+              "keyConcepts": [
+                "hébergement statique",
+                "Netlify",
+                "GitHub Pages",
+                "configuration de domaine"
+              ]
+            },
+            "ja": {
+              "name": "デプロイ",
+              "description": "静的サイトと動的サイトのデプロイ方法、ホスティングサービス、CI/CDの基本を理解する",
+              "keyConcepts": [
+                "静的ホスティング",
+                "Netlify",
+                "GitHub Pages",
+                "ドメイン設定"
+              ]
+            },
+            "cs": {
+              "name": "Nasazení webových stránek",
+              "description": "Naučte se publikovat webové projekty na internet pomocí hostingových služeb a CI/CD",
+              "keyConcepts": [
+                "statický hosting",
+                "Netlify",
+                "GitHub Pages",
+                "konfigurace domény"
+              ]
+            },
+            "hi": {
+              "name": "वेबसाइट की तैनाती",
+              "description": "होस्टिंग प्लेटफ़ॉर्म का उपयोग करके अपने वेब प्रोजेक्ट को इंटरनेट पर प्रकाशित करें और तैनाती कार्यप्रवाह को समझें",
+              "keyConcepts": [
+                "स्टैटिक होस्टिंग",
+                "Netlify",
+                "GitHub Pages",
+                "डोमेन कॉन्फ़िगरेशन"
+              ]
+            },
+            "ar": {
+              "name": "نشر موقع ويب",
+              "description": "انشر مشروعك على الإنترنت باستخدام منصات الاستضافة وافهم سير عمل النشر",
+              "keyConcepts": [
+                "الاستضافة الثابتة",
+                "Netlify",
+                "GitHub Pages",
+                "إعداد النطاق"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "static hosting",
+            "Netlify",
+            "GitHub Pages",
+            "domain configuration"
+          ]
+        }
+      ]
+    }
+  ]
+}

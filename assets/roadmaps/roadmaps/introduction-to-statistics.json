@@ -1,0 +1,4859 @@
+{
+  "id": "introduction-to-statistics",
+  "translations": {
+    "en": {
+      "name": "Introduction to Statistics",
+      "description": "Master the fundamentals of statistical thinking, from data exploration and probability to hypothesis testing and inference, following a standard university statistics curriculum"
+    },
+    "ru": {
+      "name": "Введение в статистику",
+      "description": "Освойте основы статистического мышления — от исследования данных и теории вероятностей до проверки гипотез и статистического вывода, следуя стандартной университетской программе по статистике"
+    },
+    "zh": {
+      "name": "统计学导论",
+      "description": "掌握统计思维的基础知识，从数据探索和概率论到假设检验和统计推断，遵循标准大学统计学课程体系"
+    },
+    "es": {
+      "name": "Introducción a la estadística",
+      "description": "Domine los fundamentos del pensamiento estadístico, desde la exploración de datos y la probabilidad hasta la prueba de hipótesis y la inferencia, siguiendo un currículo universitario estándar de estadística"
+    },
+    "de": {
+      "name": "Einführung in die Statistik",
+      "description": "Beherrschen Sie die Grundlagen statistischen Denkens, von der Datenexploration und Wahrscheinlichkeitsrechnung bis zur Hypothesenprüfung und statistischen Inferenz, angelehnt an einen universitären Statistik-Grundkurs"
+    },
+    "fr": {
+      "name": "Introduction à la statistique",
+      "description": "Maîtrisez les concepts fondamentaux de la statistique descriptive et inférentielle, de la collecte des données à l'analyse des résultats"
+    },
+    "ja": {
+      "name": "統計学入門",
+      "description": "データ探索と確率論から仮説検定と統計的推測まで、統計的思考の基礎を大学の標準的な統計学課程に沿って学ぶ"
+    },
+    "cs": {
+      "name": "Úvod do statistiky",
+      "description": "Osvojte si základy statistického myšlení, od průzkumu dat a pravděpodobnosti po testování hypotéz a statistickou inferenci, podle standardního univerzitního kurzu statistiky"
+    },
+    "hi": {
+      "name": "सांख्यिकी का परिचय",
+      "description": "एक मानक विश्वविद्यालय सांख्यिकी पाठ्यक्रम के अनुसार, डेटा अन्वेषण और प्रायिकता से लेकर परिकल्पना परीक्षण और अनुमान तक, सांख्यिकीय सोच की बुनियादी बातों में निपुणता प्राप्त करें"
+    },
+    "ar": {
+      "name": "مقدمة في الإحصاء",
+      "description": "أتقن أساسيات التفكير الإحصائي، من استكشاف البيانات والاحتمالات إلى اختبار الفرضيات والاستدلال الإحصائي، وفق منهج جامعي معياري في الإحصاء"
+    }
+  },
+  "category": "Mathematics",
+  "iconEmoji": "📐",
+  "iconImage": "assets/roadmaps/icons/introduction-to-statistics.png",
+  "estimatedHours": 17,
+  "difficulty": "Beginner",
+  "tags": [
+    "statistics",
+    "data analysis",
+    "probability",
+    "hypothesis testing",
+    "regression",
+    "inference",
+    "distributions",
+    "sampling"
+  ],
+  "sections": [
+    {
+      "id": "exploring-data",
+      "translations": {
+        "en": {
+          "name": "Exploring Data",
+          "description": "Learn the building blocks of statistics by understanding data types, organizing information with frequency distributions, and summarizing data using measures of center and spread"
+        },
+        "ru": {
+          "name": "Исследование данных",
+          "description": "Изучите основы статистики: типы данных, организация информации с помощью частотных распределений и обобщение данных с использованием мер центральной тенденции и разброса"
+        },
+        "zh": {
+          "name": "数据探索",
+          "description": "通过理解数据类型、用频率分布组织信息以及用集中趋势和离散程度度量来概括数据，学习统计学的基础构件"
+        },
+        "es": {
+          "name": "Exploración de datos",
+          "description": "Aprenda los elementos fundamentales de la estadística comprendiendo los tipos de datos, organizando información con distribuciones de frecuencia y resumiendo datos con medidas de tendencia central y dispersión"
+        },
+        "de": {
+          "name": "Datenexploration",
+          "description": "Erlernen Sie die Bausteine der Statistik: Datentypen verstehen, Informationen mit Häufigkeitsverteilungen ordnen und Daten mit Lage- und Streuungsmaßen zusammenfassen"
+        },
+        "fr": {
+          "name": "Explorer les données",
+          "description": "Apprenez à organiser, résumer et visualiser des données à l'aide de graphiques et de mesures statistiques"
+        },
+        "ja": {
+          "name": "データの探索",
+          "description": "データの種類、分布の可視化、中心傾向と散らばりの測度を学ぶ"
+        },
+        "cs": {
+          "name": "Průzkum dat",
+          "description": "Naučte se stavební kameny statistiky porozuměním typům dat, organizací informací pomocí frekvenčních distribucí a souhrnem dat pomocí měr polohy a rozptýlení"
+        },
+        "hi": {
+          "name": "डेटा का अन्वेषण",
+          "description": "डेटा प्रकारों को समझकर, आवृत्ति वितरणों से जानकारी व्यवस्थित करके, और केंद्र तथा विस्तार के मापों से डेटा का सारांश देकर सांख्यिकी के निर्माण खंड सीखें"
+        },
+        "ar": {
+          "name": "استكشاف البيانات",
+          "description": "تعلّم اللبنات الأساسية للإحصاء من خلال فهم أنواع البيانات وتنظيم المعلومات بالتوزيعات التكرارية وتلخيص البيانات بمقاييس المركز والانتشار"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "types-of-data",
+          "translations": {
+            "en": {
+              "name": "Types of Data",
+              "description": "Distinguish between categorical and quantitative data, and understand levels of measurement that determine which statistical methods to use",
+              "keyConcepts": [
+                "Categorical data",
+                "Quantitative data",
+                "Nominal scale",
+                "Ordinal scale",
+                "Interval scale",
+                "Ratio scale"
+              ]
+            },
+            "ru": {
+              "name": "Типы данных",
+              "description": "Научитесь различать категориальные и количественные данные и понимать шкалы измерений, определяющие выбор статистических методов",
+              "keyConcepts": [
+                "Категориальные данные",
+                "Количественные данные",
+                "Номинальная шкала",
+                "Порядковая шкала",
+                "Интервальная шкала",
+                "Шкала отношений"
+              ]
+            },
+            "zh": {
+              "name": "数据类型",
+              "description": "区分分类数据和定量数据，理解决定使用哪种统计方法的测量层次",
+              "keyConcepts": [
+                "分类数据",
+                "定量数据",
+                "名义尺度",
+                "有序尺度",
+                "等距尺度",
+                "比率尺度"
+              ]
+            },
+            "es": {
+              "name": "Tipos de datos",
+              "description": "Distinga entre datos categóricos y cuantitativos, y comprenda los niveles de medición que determinan qué métodos estadísticos utilizar",
+              "keyConcepts": [
+                "Datos categóricos",
+                "Datos cuantitativos",
+                "Escala nominal",
+                "Escala ordinal",
+                "Escala de intervalo",
+                "Escala de razón"
+              ]
+            },
+            "de": {
+              "name": "Datentypen und Messebenen",
+              "description": "Unterscheiden Sie zwischen kategorialen und metrischen Daten und verstehen Sie die vier Messebenen, die bestimmen, welche statistischen Methoden angemessen sind",
+              "keyConcepts": [
+                "Kategoriale Daten",
+                "Quantitative Daten",
+                "Nominalskala",
+                "Ordinalskala",
+                "Intervallskala",
+                "Verhältnisskala"
+              ]
+            },
+            "fr": {
+              "name": "Types de données",
+              "description": "Distinguez les données qualitatives et quantitatives, discrètes et continues, et comprenez les niveaux de mesure",
+              "keyConcepts": [
+                "Données catégorielles",
+                "Données quantitatives",
+                "Échelle nominale",
+                "Échelle ordinale",
+                "Échelle d'intervalle",
+                "Échelle de rapport"
+              ]
+            },
+            "ja": {
+              "name": "データの種類",
+              "description": "量的変数と質的変数、測定尺度の分類を学ぶ",
+              "keyConcepts": [
+                "カテゴリデータ",
+                "量的データ",
+                "名義尺度",
+                "順序尺度",
+                "間隔尺度",
+                "比率尺度"
+              ]
+            },
+            "cs": {
+              "name": "Typy dat",
+              "description": "Rozlišujte mezi kategoriálními a kvantitativními daty a pochopte úrovně měření, které určují vhodné statistické metody",
+              "keyConcepts": [
+                "Kategoriální data",
+                "Kvantitativní data",
+                "Nominální škála",
+                "Ordinální škála",
+                "Intervalová škála",
+                "Poměrová škála"
+              ]
+            },
+            "hi": {
+              "name": "डेटा के प्रकार",
+              "description": "श्रेणीबद्ध और मात्रात्मक डेटा में अंतर करें, और मापन के स्तरों को समझें जो निर्धारित करते हैं कि कौन सी सांख्यिकीय विधियाँ उपयोग करनी हैं",
+              "keyConcepts": [
+                "श्रेणीबद्ध डेटा",
+                "मात्रात्मक डेटा",
+                "नामिक पैमाना",
+                "क्रमसूचक पैमाना",
+                "अंतराल पैमाना",
+                "अनुपात पैमाना"
+              ]
+            },
+            "ar": {
+              "name": "أنواع البيانات",
+              "description": "ميّز بين البيانات الكمية والنوعية، والمتصلة والمتقطعة، ومستويات القياس الأربعة",
+              "keyConcepts": [
+                "بيانات تصنيفية",
+                "بيانات كمية",
+                "مقياس اسمي",
+                "مقياس ترتيبي",
+                "مقياس فتري",
+                "مقياس نسبي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Categorical data",
+            "Quantitative data",
+            "Nominal scale",
+            "Ordinal scale",
+            "Interval scale",
+            "Ratio scale"
+          ]
+        },
+        {
+          "id": "frequency-distributions",
+          "translations": {
+            "en": {
+              "name": "Frequency Distributions",
+              "description": "Organize raw data into meaningful tables and learn to read and construct frequency distributions for both categorical and numerical data",
+              "keyConcepts": [
+                "Frequency table",
+                "Relative frequency",
+                "Cumulative frequency",
+                "Class intervals",
+                "Grouped data"
+              ]
+            },
+            "ru": {
+              "name": "Частотные распределения",
+              "description": "Организуйте необработанные данные в осмысленные таблицы и научитесь читать и строить частотные распределения для категориальных и числовых данных",
+              "keyConcepts": [
+                "Таблица частот",
+                "Относительная частота",
+                "Кумулятивная частота",
+                "Классовые интервалы",
+                "Сгруппированные данные"
+              ]
+            },
+            "zh": {
+              "name": "频率分布",
+              "description": "将原始数据整理成有意义的表格，学习读取和构建分类数据与数值数据的频率分布",
+              "keyConcepts": [
+                "频率表",
+                "相对频率",
+                "累积频率",
+                "组距",
+                "分组数据"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones de frecuencia",
+              "description": "Organice datos brutos en tablas significativas y aprenda a leer y construir distribuciones de frecuencia para datos categóricos y numéricos",
+              "keyConcepts": [
+                "Tabla de frecuencias",
+                "Frecuencia relativa",
+                "Frecuencia acumulada",
+                "Intervalos de clase",
+                "Datos agrupados"
+              ]
+            },
+            "de": {
+              "name": "Häufigkeitsverteilungen und Diagramme",
+              "description": "Lernen Sie, Rohdaten in Häufigkeitstabellen zu organisieren und als Histogramme, Balkendiagramme und Stammblatt-Darstellungen zu visualisieren",
+              "keyConcepts": [
+                "Häufigkeitstabelle",
+                "Relative Häufigkeit",
+                "Kumulative Häufigkeit",
+                "Klassenintervalle",
+                "Gruppierte Daten"
+              ]
+            },
+            "fr": {
+              "name": "Distributions de fréquences",
+              "description": "Organisez les données en tableaux de fréquences et comprenez les distributions de fréquences relatives et cumulées",
+              "keyConcepts": [
+                "Tableau de fréquences",
+                "Fréquence relative",
+                "Fréquence cumulée",
+                "Intervalles de classe",
+                "Données groupées"
+              ]
+            },
+            "ja": {
+              "name": "度数分布",
+              "description": "度数表と相対度数分布の作成と読み取りを学ぶ",
+              "keyConcepts": [
+                "度数分布表",
+                "相対度数",
+                "累積度数",
+                "階級区間",
+                "グループ化データ"
+              ]
+            },
+            "cs": {
+              "name": "Frekvenční distribuce",
+              "description": "Organizujte surová data do přehledných tabulek a naučte se číst a vytvářet frekvenční distribuce pro kategoriální i numerická data",
+              "keyConcepts": [
+                "Frekvenční tabulka",
+                "Relativní četnost",
+                "Kumulativní četnost",
+                "Třídní intervaly",
+                "Seskupená data"
+              ]
+            },
+            "hi": {
+              "name": "आवृत्ति वितरण",
+              "description": "कच्चे डेटा को सार्थक तालिकाओं में व्यवस्थित करें और श्रेणीबद्ध तथा संख्यात्मक डेटा दोनों के लिए आवृत्ति वितरण पढ़ना और बनाना सीखें",
+              "keyConcepts": [
+                "बारंबारता सारणी",
+                "सापेक्ष बारंबारता",
+                "संचयी बारंबारता",
+                "वर्ग अंतराल",
+                "समूहीकृत डेटा"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعات التكرارية",
+              "description": "تعلّم كيفية تنظيم البيانات الخام في توزيعات تكرارية وجداول تكرارية نسبية وتراكمية",
+              "keyConcepts": [
+                "جدول التكرارات",
+                "التكرار النسبي",
+                "التكرار التراكمي",
+                "فترات الفئات",
+                "بيانات مجمّعة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Frequency table",
+            "Relative frequency",
+            "Cumulative frequency",
+            "Class intervals",
+            "Grouped data"
+          ]
+        },
+        {
+          "id": "histograms-and-graphs",
+          "translations": {
+            "en": {
+              "name": "Histograms & Graphs",
+              "description": "Visualize data using histograms, bar charts, stem-and-leaf plots, and other graphical displays to reveal patterns and shapes in distributions",
+              "keyConcepts": [
+                "Histogram",
+                "Bar chart",
+                "Stem-and-leaf plot",
+                "Dotplot",
+                "Shape of distribution",
+                "Skewness"
+              ]
+            },
+            "ru": {
+              "name": "Гистограммы и графики",
+              "description": "Визуализируйте данные с помощью гистограмм, столбчатых диаграмм, стебель-листовых диаграмм и других графических представлений для выявления закономерностей и форм распределений",
+              "keyConcepts": [
+                "Гистограмма",
+                "Столбчатая диаграмма",
+                "Стебель-и-лист",
+                "Точечная диаграмма",
+                "Форма распределения",
+                "Асимметрия"
+              ]
+            },
+            "zh": {
+              "name": "直方图与图形",
+              "description": "使用直方图、条形图、茎叶图和其他图形展示来可视化数据，揭示分布中的模式和形态",
+              "keyConcepts": [
+                "直方图",
+                "条形图",
+                "茎叶图",
+                "点图",
+                "分布形态",
+                "偏态"
+              ]
+            },
+            "es": {
+              "name": "Histogramas y gráficos",
+              "description": "Visualice datos mediante histogramas, gráficos de barras, diagramas de tallo y hoja y otras representaciones gráficas para revelar patrones y formas en las distribuciones",
+              "keyConcepts": [
+                "Histograma",
+                "Gráfico de barras",
+                "Diagrama de tallo y hojas",
+                "Diagrama de puntos",
+                "Forma de la distribución",
+                "Asimetría"
+              ]
+            },
+            "de": {
+              "name": "Histogramme und Diagramme",
+              "description": "Erstellen und interpretieren Sie Histogramme, Stammblatt-Diagramme und Balkendiagramme, um Verteilungen zu visualisieren und Muster in Daten zu erkennen",
+              "keyConcepts": [
+                "Histogramm",
+                "Balkendiagramm",
+                "Stamm-Blatt-Diagramm",
+                "Punktdiagramm",
+                "Verteilungsform",
+                "Schiefe"
+              ]
+            },
+            "fr": {
+              "name": "Histogrammes et graphiques",
+              "description": "Créez et interprétez des histogrammes, diagrammes en bâtons et autres représentations graphiques des données",
+              "keyConcepts": [
+                "Histogramme",
+                "Diagramme en barres",
+                "Diagramme tige-feuille",
+                "Diagramme à points",
+                "Forme de la distribution",
+                "Asymétrie"
+              ]
+            },
+            "ja": {
+              "name": "ヒストグラムとグラフ",
+              "description": "ヒストグラム、棒グラフ、円グラフなどでデータを視覚化する方法を学ぶ",
+              "keyConcepts": [
+                "ヒストグラム",
+                "棒グラフ",
+                "幹葉図",
+                "ドットプロット",
+                "分布の形状",
+                "歪度"
+              ]
+            },
+            "cs": {
+              "name": "Histogramy a grafy",
+              "description": "Vizualizujte data pomocí histogramů, sloupcových grafů, stonkových diagramů a dalších grafických zobrazení k odhalení vzorců v distribucích",
+              "keyConcepts": [
+                "Histogram",
+                "Sloupcový graf",
+                "Stonkový diagram",
+                "Tečkový graf",
+                "Tvar rozdělení",
+                "Šikmost"
+              ]
+            },
+            "hi": {
+              "name": "हिस्टोग्राम और ग्राफ़",
+              "description": "हिस्टोग्राम, बार चार्ट, तना-पत्ती आरेख और अन्य ग्राफ़ीय प्रदर्शनों का उपयोग करके डेटा को दृश्य रूप में प्रस्तुत करें और वितरणों में प्रतिरूप और आकृतियाँ प्रकट करें",
+              "keyConcepts": [
+                "हिस्टोग्राम",
+                "दंड आरेख",
+                "तना-पत्ती आरेख",
+                "बिंदु आरेख",
+                "बंटन का आकार",
+                "विषमता"
+              ]
+            },
+            "ar": {
+              "name": "المدرّجات التكرارية والرسوم البيانية",
+              "description": "إنشاء وتفسير المدرّجات التكرارية والرسوم البيانية الأخرى لتمثيل البيانات بصرياً",
+              "keyConcepts": [
+                "المدرّج التكراري",
+                "الرسم البياني الشريطي",
+                "مخطط الساق والورقة",
+                "مخطط النقاط",
+                "شكل التوزيع",
+                "الالتواء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Histogram",
+            "Bar chart",
+            "Stem-and-leaf plot",
+            "Dotplot",
+            "Shape of distribution",
+            "Skewness"
+          ]
+        },
+        {
+          "id": "measures-of-center",
+          "translations": {
+            "en": {
+              "name": "Measures of Center",
+              "description": "Calculate and interpret the mean, median, and mode to describe the typical value in a data set and understand when each measure is most appropriate",
+              "keyConcepts": [
+                "Mean",
+                "Median",
+                "Mode",
+                "Weighted mean",
+                "Resistant measure",
+                "Trimmed mean"
+              ]
+            },
+            "ru": {
+              "name": "Меры центральной тенденции",
+              "description": "Вычисляйте и интерпретируйте среднее, медиану и моду для описания типичного значения в наборе данных и понимайте, когда каждая мера наиболее уместна",
+              "keyConcepts": [
+                "Среднее арифметическое",
+                "Медиана",
+                "Мода",
+                "Взвешенное среднее",
+                "Устойчивая мера",
+                "Усечённое среднее"
+              ]
+            },
+            "zh": {
+              "name": "集中趋势度量",
+              "description": "计算和解释均值、中位数和众数来描述数据集中的典型值，并理解每种度量在何时最为合适",
+              "keyConcepts": [
+                "均值",
+                "中位数",
+                "众数",
+                "加权平均数",
+                "抗性度量",
+                "截尾均值"
+              ]
+            },
+            "es": {
+              "name": "Medidas de tendencia central",
+              "description": "Calcule e interprete la media, la mediana y la moda para describir el valor típico de un conjunto de datos y comprenda cuándo cada medida es más apropiada",
+              "keyConcepts": [
+                "Media",
+                "Mediana",
+                "Moda",
+                "Media ponderada",
+                "Medida resistente",
+                "Media recortada"
+              ]
+            },
+            "de": {
+              "name": "Lagemaße",
+              "description": "Berechnen und interpretieren Sie Mittelwert, Median und Modus und erfahren Sie, wann jedes Maß die Daten am besten repräsentiert",
+              "keyConcepts": [
+                "Mittelwert",
+                "Median",
+                "Modus",
+                "Gewichteter Mittelwert",
+                "Robustes Maß",
+                "Getrimmter Mittelwert"
+              ]
+            },
+            "fr": {
+              "name": "Mesures de tendance centrale",
+              "description": "Calculez et interprétez la moyenne, la médiane et le mode comme mesures de position centrale",
+              "keyConcepts": [
+                "Moyenne",
+                "Médiane",
+                "Mode",
+                "Moyenne pondérée",
+                "Mesure résistante",
+                "Moyenne tronquée"
+              ]
+            },
+            "ja": {
+              "name": "中心の指標",
+              "description": "平均値、中央値、最頻値の定義と使い分けを学ぶ",
+              "keyConcepts": [
+                "平均値",
+                "中央値",
+                "最頻値",
+                "加重平均",
+                "ロバストな指標",
+                "刈り込み平均"
+              ]
+            },
+            "cs": {
+              "name": "Míry polohy",
+              "description": "Vypočtěte a interpretujte průměr, medián a modus pro popis typické hodnoty v datovém souboru a pochopte, kdy je každá míra nejvhodnější",
+              "keyConcepts": [
+                "Průměr",
+                "Medián",
+                "Modus",
+                "Vážený průměr",
+                "Rezistentní míra",
+                "Oříznutý průměr"
+              ]
+            },
+            "hi": {
+              "name": "केंद्र के माप",
+              "description": "डेटा समुच्चय में विशिष्ट मान का वर्णन करने के लिए माध्य, माध्यिका और बहुलक की गणना करें और उनकी व्याख्या करें, और समझें कि प्रत्येक माप कब सर्वाधिक उपयुक्त है",
+              "keyConcepts": [
+                "माध्य",
+                "माध्यिका",
+                "बहुलक",
+                "भारित माध्य",
+                "प्रतिरोधी माप",
+                "छँटा हुआ माध्य"
+              ]
+            },
+            "ar": {
+              "name": "مقاييس النزعة المركزية",
+              "description": "حساب وتفسير المتوسط الحسابي والوسيط والمنوال ومتى يُفضَّل استخدام كل منها",
+              "keyConcepts": [
+                "المتوسط الحسابي",
+                "الوسيط",
+                "المنوال",
+                "المتوسط الموزون",
+                "مقياس مقاوم",
+                "المتوسط المقتطع"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Mean",
+            "Median",
+            "Mode",
+            "Weighted mean",
+            "Resistant measure",
+            "Trimmed mean"
+          ]
+        },
+        {
+          "id": "measures-of-spread",
+          "translations": {
+            "en": {
+              "name": "Measures of Spread",
+              "description": "Quantify the variability in data using range, interquartile range, variance, and standard deviation to understand how spread out values are",
+              "keyConcepts": [
+                "Range",
+                "Interquartile range",
+                "Variance",
+                "Standard deviation",
+                "Degrees of freedom"
+              ]
+            },
+            "ru": {
+              "name": "Меры разброса",
+              "description": "Оцените изменчивость данных, используя размах, межквартильный размах, дисперсию и стандартное отклонение, чтобы понять, насколько рассеяны значения",
+              "keyConcepts": [
+                "Размах",
+                "Межквартильный размах",
+                "Дисперсия",
+                "Стандартное отклонение",
+                "Степени свободы"
+              ]
+            },
+            "zh": {
+              "name": "离散程度度量",
+              "description": "使用极差、四分位距、方差和标准差来量化数据的变异性，理解数值的分散程度",
+              "keyConcepts": [
+                "极差",
+                "四分位距",
+                "方差",
+                "标准差",
+                "自由度"
+              ]
+            },
+            "es": {
+              "name": "Medidas de dispersión",
+              "description": "Cuantifique la variabilidad en los datos usando rango, rango intercuartílico, varianza y desviación estándar para comprender cuán dispersos están los valores",
+              "keyConcepts": [
+                "Rango",
+                "Rango intercuartílico",
+                "Varianza",
+                "Desviación estándar",
+                "Grados de libertad"
+              ]
+            },
+            "de": {
+              "name": "Streuungsmaße",
+              "description": "Messen Sie die Variabilität von Daten mithilfe von Spannweite, Varianz, Standardabweichung und Interquartilsabstand",
+              "keyConcepts": [
+                "Spannweite",
+                "Interquartilsabstand",
+                "Varianz",
+                "Standardabweichung",
+                "Freiheitsgrade"
+              ]
+            },
+            "fr": {
+              "name": "Mesures de dispersion",
+              "description": "Étudiez l'étendue, la variance et l'écart-type pour quantifier la variabilité des données",
+              "keyConcepts": [
+                "Étendue",
+                "Écart interquartile",
+                "Variance",
+                "Écart type",
+                "Degrés de liberté"
+              ]
+            },
+            "ja": {
+              "name": "散らばりの指標",
+              "description": "分散、標準偏差、範囲、四分位範囲の計算と解釈を学ぶ",
+              "keyConcepts": [
+                "範囲",
+                "四分位範囲",
+                "分散",
+                "標準偏差",
+                "自由度"
+              ]
+            },
+            "cs": {
+              "name": "Míry rozptýlení",
+              "description": "Kvantifikujte variabilitu dat pomocí rozpětí, mezikvartilového rozpětí, rozptylu a směrodatné odchylky",
+              "keyConcepts": [
+                "Variační rozpětí",
+                "Mezikvartilové rozpětí",
+                "Rozptyl",
+                "Směrodatná odchylka",
+                "Stupně volnosti"
+              ]
+            },
+            "hi": {
+              "name": "विस्तार के माप",
+              "description": "परिसर, अंतर-चतुर्थक परिसर, प्रसरण और मानक विचलन का उपयोग करके डेटा में परिवर्तनशीलता को मापें और समझें कि मान कितने फैले हुए हैं",
+              "keyConcepts": [
+                "परिसर",
+                "अंतर-चतुर्थक परिसर",
+                "प्रसरण",
+                "मानक विचलन",
+                "स्वतंत्रता की कोटि"
+              ]
+            },
+            "ar": {
+              "name": "مقاييس التشتت",
+              "description": "حساب المدى والتباين والانحراف المعياري والمدى الربيعي لقياس تشتت البيانات",
+              "keyConcepts": [
+                "المدى",
+                "المدى الربيعي",
+                "التباين",
+                "الانحراف المعياري",
+                "درجات الحرية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Range",
+            "Interquartile range",
+            "Variance",
+            "Standard deviation",
+            "Degrees of freedom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-distributions",
+      "translations": {
+        "en": {
+          "name": "Describing Distributions",
+          "description": "Characterize the shape of data distributions using the normal model, standardized scores, and graphical tools for identifying unusual observations"
+        },
+        "ru": {
+          "name": "Описание распределений",
+          "description": "Охарактеризуйте форму распределений данных с помощью нормальной модели, стандартизированных оценок и графических инструментов для выявления необычных наблюдений"
+        },
+        "zh": {
+          "name": "描述分布",
+          "description": "使用正态模型、标准化分数和图形工具来描述数据分布的形态，识别异常观测值"
+        },
+        "es": {
+          "name": "Descripción de distribuciones",
+          "description": "Caracterice la forma de las distribuciones de datos utilizando el modelo normal, puntuaciones estandarizadas y herramientas gráficas para identificar observaciones atípicas"
+        },
+        "de": {
+          "name": "Verteilungen beschreiben",
+          "description": "Lernen Sie, die Form, Mitte und Streuung von Verteilungen mit den wichtigsten statistischen Maßzahlen quantitativ zu beschreiben"
+        },
+        "fr": {
+          "name": "Décrire les distributions",
+          "description": "Caractérisez la forme, le centre et la dispersion des distributions de données"
+        },
+        "ja": {
+          "name": "分布の記述",
+          "description": "正規分布、zスコア、経験則、箱ひげ図、外れ値を用いた分布の記述を学ぶ"
+        },
+        "cs": {
+          "name": "Popis distribucí",
+          "description": "Charakterizujte tvar distribucí dat pomocí normálního modelu, standardizovaných skóre a grafických nástrojů pro identifikaci neobvyklých pozorování"
+        },
+        "hi": {
+          "name": "वितरणों का वर्णन",
+          "description": "सामान्य प्रतिरूप, मानकीकृत प्राप्तांकों और असामान्य प्रेक्षणों की पहचान के लिए ग्राफ़ीय उपकरणों का उपयोग करके डेटा वितरणों के आकार को चित्रित करें"
+        },
+        "ar": {
+          "name": "وصف التوزيعات",
+          "description": "وصف شكل التوزيعات الإحصائية من حيث التماثل والالتواء والذيول ووجود القيم المتطرفة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "normal-distribution",
+          "translations": {
+            "en": {
+              "name": "Normal Distribution",
+              "description": "Understand the bell-shaped curve that models many natural phenomena and learn its key properties and applications",
+              "keyConcepts": [
+                "Bell curve",
+                "Mean and standard deviation parameters",
+                "Symmetry",
+                "Normal model",
+                "68-95-99.7 rule"
+              ]
+            },
+            "ru": {
+              "name": "Нормальное распределение",
+              "description": "Поймите колоколообразную кривую, моделирующую множество природных явлений, и изучите её ключевые свойства и применения",
+              "keyConcepts": [
+                "Колокольная кривая",
+                "Параметры: среднее и стандартное отклонение",
+                "Симметрия",
+                "Нормальная модель",
+                "Правило 68-95-99,7"
+              ]
+            },
+            "zh": {
+              "name": "正态分布",
+              "description": "理解模拟许多自然现象的钟形曲线，学习其关键性质和应用",
+              "keyConcepts": [
+                "钟形曲线",
+                "均值与标准差参数",
+                "对称性",
+                "正态模型",
+                "68-95-99.7法则"
+              ]
+            },
+            "es": {
+              "name": "Distribución normal",
+              "description": "Comprenda la curva en forma de campana que modela muchos fenómenos naturales y aprenda sus propiedades y aplicaciones clave",
+              "keyConcepts": [
+                "Curva de campana",
+                "Parámetros de media y desviación estándar",
+                "Simetría",
+                "Modelo normal",
+                "Regla 68-95-99,7"
+              ]
+            },
+            "de": {
+              "name": "Normalverteilung",
+              "description": "Verstehen Sie die Glockenkurve, ihre mathematischen Eigenschaften und warum sie in der Natur und Statistik so häufig vorkommt",
+              "keyConcepts": [
+                "Glockenkurve",
+                "Parameter Mittelwert und Standardabweichung",
+                "Symmetrie",
+                "Normalmodell",
+                "68-95-99,7-Regel"
+              ]
+            },
+            "fr": {
+              "name": "Distribution normale",
+              "description": "Comprenez les propriétés de la distribution normale et son rôle central en statistique",
+              "keyConcepts": [
+                "Courbe en cloche",
+                "Paramètres moyenne et écart type",
+                "Symétrie",
+                "Modèle normal",
+                "Règle 68-95-99,7"
+              ]
+            },
+            "ja": {
+              "name": "正規分布",
+              "description": "正規分布の特徴、ベルカーブ、標準正規分布の性質を理解する",
+              "keyConcepts": [
+                "釣鐘型曲線",
+                "平均と標準偏差のパラメータ",
+                "対称性",
+                "正規モデル",
+                "68-95-99.7の法則"
+              ]
+            },
+            "cs": {
+              "name": "Normální rozdělení",
+              "description": "Pochopte zvonovou křivku, která modeluje mnoho přírodních jevů, a naučte se její klíčové vlastnosti a aplikace",
+              "keyConcepts": [
+                "Zvonová křivka",
+                "Parametry průměr a směrodatná odchylka",
+                "Symetrie",
+                "Normální model",
+                "Pravidlo 68-95-99,7"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य वितरण",
+              "description": "घंटी के आकार के वक्र को समझें जो कई प्राकृतिक घटनाओं का प्रतिरूपण करता है, और इसके प्रमुख गुणों तथा अनुप्रयोगों को सीखें",
+              "keyConcepts": [
+                "घंटाकार वक्र",
+                "माध्य और मानक विचलन प्राचल",
+                "सममिति",
+                "सामान्य प्रतिरूप",
+                "68-95-99.7 नियम"
+              ]
+            },
+            "ar": {
+              "name": "التوزيع الطبيعي",
+              "description": "أتقن خصائص التوزيع الطبيعي (منحنى الجرس) والدرجات المعيارية وقاعدة 68-95-99.7",
+              "keyConcepts": [
+                "منحنى الجرس",
+                "معلمات المتوسط والانحراف المعياري",
+                "التماثل",
+                "النموذج الطبيعي",
+                "قاعدة 68-95-99.7"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bell curve",
+            "Mean and standard deviation parameters",
+            "Symmetry",
+            "Normal model",
+            "68-95-99.7 rule"
+          ]
+        },
+        {
+          "id": "z-scores",
+          "translations": {
+            "en": {
+              "name": "Z-Scores",
+              "description": "Standardize values to compare observations from different distributions and calculate probabilities using the standard normal table",
+              "keyConcepts": [
+                "Z-score formula",
+                "Standard normal distribution",
+                "Normal probability table",
+                "Percentiles",
+                "Comparing across distributions"
+              ]
+            },
+            "ru": {
+              "name": "Z-оценки",
+              "description": "Стандартизируйте значения для сравнения наблюдений из различных распределений и вычисляйте вероятности с помощью таблицы стандартного нормального распределения",
+              "keyConcepts": [
+                "Формула Z-оценки",
+                "Стандартное нормальное распределение",
+                "Таблица нормального распределения",
+                "Процентили",
+                "Сравнение между распределениями"
+              ]
+            },
+            "zh": {
+              "name": "Z分数",
+              "description": "将数值标准化以比较来自不同分布的观测值，并使用标准正态表计算概率",
+              "keyConcepts": [
+                "Z分数公式",
+                "标准正态分布",
+                "正态概率表",
+                "百分位数",
+                "跨分布比较"
+              ]
+            },
+            "es": {
+              "name": "Puntuaciones Z",
+              "description": "Estandarice valores para comparar observaciones de distintas distribuciones y calcule probabilidades usando la tabla normal estándar",
+              "keyConcepts": [
+                "Fórmula del puntaje Z",
+                "Distribución normal estándar",
+                "Tabla de probabilidad normal",
+                "Percentiles",
+                "Comparación entre distribuciones"
+              ]
+            },
+            "de": {
+              "name": "Z-Werte",
+              "description": "Berechnen und interpretieren Sie standardisierte Werte, um Beobachtungen aus verschiedenen Verteilungen vergleichbar zu machen",
+              "keyConcepts": [
+                "Z-Wert-Formel",
+                "Standardnormalverteilung",
+                "Normalverteilungstabelle",
+                "Perzentile",
+                "Vergleich zwischen Verteilungen"
+              ]
+            },
+            "fr": {
+              "name": "Scores Z",
+              "description": "Calculez et interprétez les scores Z pour standardiser les données et comparer des valeurs issues de distributions différentes",
+              "keyConcepts": [
+                "Formule du score Z",
+                "Distribution normale centrée réduite",
+                "Table de probabilité normale",
+                "Percentiles",
+                "Comparaison entre distributions"
+              ]
+            },
+            "ja": {
+              "name": "zスコア",
+              "description": "zスコアの計算と解釈、標準化によるデータの比較を学ぶ",
+              "keyConcepts": [
+                "Z得点の公式",
+                "標準正規分布",
+                "正規確率表",
+                "パーセンタイル",
+                "分布間の比較"
+              ]
+            },
+            "cs": {
+              "name": "Z-skóre",
+              "description": "Standardizujte hodnoty pro porovnání pozorování z různých distribucí a vypočtěte pravděpodobnosti pomocí tabulky standardního normálního rozdělení",
+              "keyConcepts": [
+                "Vzorec Z-skóre",
+                "Standardní normální rozdělení",
+                "Tabulka normálního rozdělení",
+                "Percentily",
+                "Porovnávání mezi rozděleními"
+              ]
+            },
+            "hi": {
+              "name": "Z-प्राप्तांक",
+              "description": "विभिन्न वितरणों से प्रेक्षणों की तुलना करने के लिए मानों का मानकीकरण करें और मानक सामान्य तालिका का उपयोग करके प्रायिकताओं की गणना करें",
+              "keyConcepts": [
+                "Z-स्कोर सूत्र",
+                "मानक सामान्य बंटन",
+                "सामान्य प्रायिकता सारणी",
+                "शतमक",
+                "बंटनों के बीच तुलना"
+              ]
+            },
+            "ar": {
+              "name": "الدرجات المعيارية",
+              "description": "حساب الدرجات المعيارية (Z) وتفسيرها لمقارنة القيم من توزيعات مختلفة",
+              "keyConcepts": [
+                "صيغة الدرجة المعيارية",
+                "التوزيع الطبيعي المعياري",
+                "جدول الاحتمالات الطبيعي",
+                "المئينات",
+                "المقارنة بين التوزيعات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Z-score formula",
+            "Standard normal distribution",
+            "Normal probability table",
+            "Percentiles",
+            "Comparing across distributions"
+          ]
+        },
+        {
+          "id": "empirical-rule",
+          "translations": {
+            "en": {
+              "name": "Empirical Rule",
+              "description": "Apply the 68-95-99.7 rule and Chebyshev's theorem to quickly estimate the proportion of data within a given number of standard deviations from the mean",
+              "keyConcepts": [
+                "68-95-99.7 rule",
+                "Chebyshev's theorem",
+                "Standard deviations from mean",
+                "Normal approximation",
+                "Unusual observations"
+              ]
+            },
+            "ru": {
+              "name": "Эмпирическое правило",
+              "description": "Применяйте правило 68-95-99,7 и теорему Чебышёва для быстрой оценки доли данных в пределах заданного числа стандартных отклонений от среднего",
+              "keyConcepts": [
+                "Правило 68-95-99,7",
+                "Теорема Чебышёва",
+                "Стандартные отклонения от среднего",
+                "Нормальное приближение",
+                "Нетипичные наблюдения"
+              ]
+            },
+            "zh": {
+              "name": "经验法则",
+              "description": "应用68-95-99.7法则和切比雪夫定理快速估计均值一定标准差范围内的数据比例",
+              "keyConcepts": [
+                "68-95-99.7法则",
+                "切比雪夫定理",
+                "距均值的标准差",
+                "正态近似",
+                "异常观测"
+              ]
+            },
+            "es": {
+              "name": "Regla empírica",
+              "description": "Aplique la regla 68-95-99.7 y el teorema de Chebyshev para estimar rápidamente la proporción de datos dentro de un número dado de desviaciones estándar de la media",
+              "keyConcepts": [
+                "Regla 68-95-99,7",
+                "Teorema de Chebyshev",
+                "Desviaciones estándar de la media",
+                "Aproximación normal",
+                "Observaciones inusuales"
+              ]
+            },
+            "de": {
+              "name": "Empirische Regel",
+              "description": "Wenden Sie die 68-95-99,7-Regel an, um schnell abzuschätzen, welcher Anteil der Daten innerhalb einer bestimmten Anzahl von Standardabweichungen vom Mittelwert liegt",
+              "keyConcepts": [
+                "68-95-99,7-Regel",
+                "Tschebyscheff-Ungleichung",
+                "Standardabweichungen vom Mittelwert",
+                "Normalapproximation",
+                "Ungewöhnliche Beobachtungen"
+              ]
+            },
+            "fr": {
+              "name": "Règle empirique",
+              "description": "Appliquez la règle 68-95-99,7 pour estimer les proportions de données dans une distribution normale",
+              "keyConcepts": [
+                "Règle 68-95-99,7",
+                "Théorème de Tchebychev",
+                "Écarts types de la moyenne",
+                "Approximation normale",
+                "Observations inhabituelles"
+              ]
+            },
+            "ja": {
+              "name": "経験則",
+              "description": "68-95-99.7の法則を理解し、正規分布におけるデータの分布を把握する",
+              "keyConcepts": [
+                "68-95-99.7の法則",
+                "チェビシェフの定理",
+                "平均からの標準偏差",
+                "正規近似",
+                "異常な観測値"
+              ]
+            },
+            "cs": {
+              "name": "Empirické pravidlo",
+              "description": "Aplikujte pravidlo 68-95-99,7 a Čebyševovu větu pro rychlý odhad podílu dat v daném počtu směrodatných odchylek od průměru",
+              "keyConcepts": [
+                "Pravidlo 68-95-99,7",
+                "Čebyševova věta",
+                "Směrodatné odchylky od průměru",
+                "Normální aproximace",
+                "Neobvyklá pozorování"
+              ]
+            },
+            "hi": {
+              "name": "अनुभवजन्य नियम",
+              "description": "माध्य से दिए गए मानक विचलनों की संख्या के भीतर डेटा के अनुपात का त्वरित अनुमान लगाने के लिए 68-95-99.7 नियम और चेबीशेव का प्रमेय लागू करें",
+              "keyConcepts": [
+                "68-95-99.7 नियम",
+                "चेबिशेव का प्रमेय",
+                "माध्य से मानक विचलन",
+                "सामान्य सन्निकटन",
+                "असामान्य प्रेक्षण"
+              ]
+            },
+            "ar": {
+              "name": "القاعدة التجريبية",
+              "description": "تطبيق قاعدة 68-95-99.7 لتقدير نسب البيانات ضمن انحرافات معيارية محددة في التوزيع الطبيعي",
+              "keyConcepts": [
+                "قاعدة 68-95-99.7",
+                "نظرية تشيبيشيف",
+                "الانحرافات المعيارية عن المتوسط",
+                "التقريب الطبيعي",
+                "ملاحظات غير اعتيادية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "68-95-99.7 rule",
+            "Chebyshev's theorem",
+            "Standard deviations from mean",
+            "Normal approximation",
+            "Unusual observations"
+          ]
+        },
+        {
+          "id": "boxplots",
+          "translations": {
+            "en": {
+              "name": "Boxplots",
+              "description": "Construct and interpret boxplots using the five-number summary to visualize the distribution, spread, and symmetry of data",
+              "keyConcepts": [
+                "Five-number summary",
+                "Quartiles",
+                "Interquartile range",
+                "Whiskers",
+                "Side-by-side boxplots"
+              ]
+            },
+            "ru": {
+              "name": "Ящики с усами",
+              "description": "Стройте и интерпретируйте диаграммы размаха, используя пятичисловую сводку, для визуализации распределения, разброса и симметрии данных",
+              "keyConcepts": [
+                "Пятичисловая сводка",
+                "Квартили",
+                "Межквартильный размах",
+                "Усы",
+                "Параллельные ящичковые диаграммы"
+              ]
+            },
+            "zh": {
+              "name": "箱线图",
+              "description": "使用五数概括构建和解释箱线图，以可视化数据的分布、离散程度和对称性",
+              "keyConcepts": [
+                "五数概括",
+                "四分位数",
+                "四分位距",
+                "须",
+                "并列箱线图"
+              ]
+            },
+            "es": {
+              "name": "Diagramas de caja",
+              "description": "Construya e interprete diagramas de caja usando el resumen de cinco números para visualizar la distribución, dispersión y simetría de los datos",
+              "keyConcepts": [
+                "Resumen de cinco números",
+                "Cuartiles",
+                "Rango intercuartílico",
+                "Bigotes",
+                "Diagramas de caja paralelos"
+              ]
+            },
+            "de": {
+              "name": "Boxplots",
+              "description": "Erstellen und lesen Sie Boxplots (Kastengrafiken), die die Fünf-Punkte-Zusammenfassung einer Verteilung visuell darstellen und Vergleiche zwischen Gruppen erleichtern",
+              "keyConcepts": [
+                "Fünf-Punkte-Zusammenfassung",
+                "Quartile",
+                "Interquartilsabstand",
+                "Whisker",
+                "Nebeneinander liegende Boxplots"
+              ]
+            },
+            "fr": {
+              "name": "Boîtes à moustaches",
+              "description": "Construisez et interprétez des diagrammes en boîte pour résumer la distribution des données",
+              "keyConcepts": [
+                "Résumé à cinq nombres",
+                "Quartiles",
+                "Écart interquartile",
+                "Moustaches",
+                "Boîtes à moustaches côte à côte"
+              ]
+            },
+            "ja": {
+              "name": "箱ひげ図",
+              "description": "箱ひげ図の読み方と作成方法、五数要約を学ぶ",
+              "keyConcepts": [
+                "五数要約",
+                "四分位数",
+                "四分位範囲",
+                "ひげ",
+                "並置箱ひげ図"
+              ]
+            },
+            "cs": {
+              "name": "Krabicové grafy",
+              "description": "Sestavte a interpretujte krabicové grafy pomocí pětičíselného souhrnu k vizualizaci distribuce, rozptýlení a symetrie dat",
+              "keyConcepts": [
+                "Pětičíselný souhrn",
+                "Kvartily",
+                "Mezikvartilové rozpětí",
+                "Vousy",
+                "Vedle sebe umístěné krabicové grafy"
+              ]
+            },
+            "hi": {
+              "name": "बॉक्सप्लॉट",
+              "description": "डेटा के वितरण, विस्तार और सममिति को दृश्य रूप में देखने के लिए पाँच-संख्या सारांश का उपयोग करके बॉक्सप्लॉट बनाएँ और उनकी व्याख्या करें",
+              "keyConcepts": [
+                "पंच-संख्या सारांश",
+                "चतुर्थक",
+                "अंतर-चतुर्थक परिसर",
+                "मूँछें",
+                "साथ-साथ बक्सा आरेख"
+              ]
+            },
+            "ar": {
+              "name": "المخططات الصندوقية",
+              "description": "إنشاء وتفسير المخططات الصندوقية لتلخيص التوزيعات ومقارنة مجموعات البيانات",
+              "keyConcepts": [
+                "ملخص الأرقام الخمسة",
+                "الأرباع",
+                "المدى الربيعي",
+                "الشوارب",
+                "مخططات صندوقية متجاورة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Five-number summary",
+            "Quartiles",
+            "Interquartile range",
+            "Whiskers",
+            "Side-by-side boxplots"
+          ]
+        },
+        {
+          "id": "outliers",
+          "translations": {
+            "en": {
+              "name": "Outliers",
+              "description": "Identify and handle extreme values in data sets using the IQR rule and z-score method, and understand their impact on statistical summaries",
+              "keyConcepts": [
+                "IQR rule for outliers",
+                "Z-score method",
+                "Modified boxplot",
+                "Effect on mean vs median",
+                "Robust statistics"
+              ]
+            },
+            "ru": {
+              "name": "Выбросы",
+              "description": "Выявляйте и обрабатывайте экстремальные значения в наборах данных с помощью правила IQR и метода z-оценок и понимайте их влияние на статистические сводки",
+              "keyConcepts": [
+                "Правило IQR для выбросов",
+                "Метод Z-оценки",
+                "Модифицированная ящичковая диаграмма",
+                "Влияние на среднее и медиану",
+                "Робастная статистика"
+              ]
+            },
+            "zh": {
+              "name": "离群值",
+              "description": "使用IQR规则和Z分数方法识别和处理数据集中的极端值，理解它们对统计摘要的影响",
+              "keyConcepts": [
+                "IQR离群值规则",
+                "Z分数方法",
+                "改良箱线图",
+                "对均值与中位数的影响",
+                "稳健统计"
+              ]
+            },
+            "es": {
+              "name": "Valores atípicos",
+              "description": "Identifique y maneje valores extremos en conjuntos de datos usando la regla del RIC y el método de puntuaciones Z, y comprenda su impacto en los resúmenes estadísticos",
+              "keyConcepts": [
+                "Regla IQR para valores atípicos",
+                "Método del puntaje Z",
+                "Diagrama de caja modificado",
+                "Efecto en media vs mediana",
+                "Estadística robusta"
+              ]
+            },
+            "de": {
+              "name": "Ausreißer",
+              "description": "Identifizieren Sie Ausreißer mithilfe des Interquartilsabstands und statistischer Kriterien und verstehen Sie ihre Auswirkungen auf statistische Analysen",
+              "keyConcepts": [
+                "IQR-Regel für Ausreißer",
+                "Z-Wert-Methode",
+                "Modifizierter Boxplot",
+                "Einfluss auf Mittelwert vs. Median",
+                "Robuste Statistik"
+              ]
+            },
+            "fr": {
+              "name": "Valeurs aberrantes",
+              "description": "Identifiez et traitez les valeurs aberrantes et comprenez leur impact sur l'analyse statistique",
+              "keyConcepts": [
+                "Règle IQR pour les valeurs aberrantes",
+                "Méthode du score Z",
+                "Boîte à moustaches modifiée",
+                "Effet sur moyenne vs médiane",
+                "Statistique robuste"
+              ]
+            },
+            "ja": {
+              "name": "外れ値",
+              "description": "外れ値の検出方法と、外れ値が統計量に与える影響を理解する",
+              "keyConcepts": [
+                "IQRによる外れ値判定",
+                "Z得点法",
+                "修正箱ひげ図",
+                "平均値と中央値への影響",
+                "ロバスト統計"
+              ]
+            },
+            "cs": {
+              "name": "Odlehlé hodnoty",
+              "description": "Identifikujte a ošetřete extrémní hodnoty v datových souborech pomocí pravidla IQR a metody z-skóre a pochopte jejich vliv na statistické souhrny",
+              "keyConcepts": [
+                "IQR pravidlo pro odlehlé hodnoty",
+                "Metoda Z-skóre",
+                "Upravený krabicový graf",
+                "Vliv na průměr vs. medián",
+                "Robustní statistika"
+              ]
+            },
+            "hi": {
+              "name": "बाह्य मान",
+              "description": "IQR नियम और Z-प्राप्तांक विधि का उपयोग करके डेटा समुच्चयों में चरम मानों की पहचान करें और उनसे निपटें, और सांख्यिकीय सारांशों पर उनके प्रभाव को समझें",
+              "keyConcepts": [
+                "बाह्य मान के लिए IQR नियम",
+                "Z-स्कोर विधि",
+                "संशोधित बक्सा आरेख",
+                "माध्य बनाम माध्यिका पर प्रभाव",
+                "प्रबल सांख्यिकी"
+              ]
+            },
+            "ar": {
+              "name": "القيم المتطرفة",
+              "description": "تحديد القيم المتطرفة باستخدام قاعدة المدى الربيعي ودراسة تأثيرها على الإحصاءات الوصفية",
+              "keyConcepts": [
+                "قاعدة المدى الربيعي للقيم الشاذة",
+                "طريقة الدرجة المعيارية",
+                "المخطط الصندوقي المعدّل",
+                "التأثير على المتوسط مقابل الوسيط",
+                "الإحصاء المتين"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "IQR rule for outliers",
+            "Z-score method",
+            "Modified boxplot",
+            "Effect on mean vs median",
+            "Robust statistics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "correlation-and-regression",
+      "translations": {
+        "en": {
+          "name": "Correlation & Regression",
+          "description": "Explore the relationship between two quantitative variables using scatterplots, measure the strength of linear associations, and build predictive models"
+        },
+        "ru": {
+          "name": "Корреляция и регрессия",
+          "description": "Исследуйте взаимосвязь между двумя количественными переменными с помощью диаграмм рассеяния, измерьте силу линейных связей и постройте прогнозные модели"
+        },
+        "zh": {
+          "name": "相关与回归",
+          "description": "使用散点图探索两个定量变量之间的关系，度量线性关联的强度，并建立预测模型"
+        },
+        "es": {
+          "name": "Correlación y regresión",
+          "description": "Explore la relación entre dos variables cuantitativas mediante diagramas de dispersión, mida la fuerza de las asociaciones lineales y construya modelos predictivos"
+        },
+        "de": {
+          "name": "Korrelation und Regression",
+          "description": "Untersuchen Sie den Zusammenhang zwischen zwei Variablen mithilfe von Streudiagrammen, Korrelationsmaßen und linearen Regressionsmodellen"
+        },
+        "fr": {
+          "name": "Corrélation et régression",
+          "description": "Explorez les relations entre variables à l'aide de la corrélation et de la régression linéaire"
+        },
+        "ja": {
+          "name": "相関と回帰",
+          "description": "散布図、相関係数、単回帰分析、残差分析と予測の注意点を学ぶ"
+        },
+        "cs": {
+          "name": "Korelace a regrese",
+          "description": "Prozkoumejte vztah mezi dvěma kvantitativními proměnnými pomocí bodových grafů, měřte sílu lineárních vztahů a vytvářejte predikční modely"
+        },
+        "hi": {
+          "name": "सहसंबंध और प्रतिगमन",
+          "description": "प्रकीर्ण आरेखों का उपयोग करके दो मात्रात्मक चरों के बीच संबंध का अन्वेषण करें, रैखिक संबंधों की शक्ति मापें, और पूर्वानुमानी प्रतिरूप बनाएँ"
+        },
+        "ar": {
+          "name": "الارتباط والانحدار",
+          "description": "حلّل العلاقات بين المتغيرات باستخدام معاملات الارتباط ونماذج الانحدار الخطي البسيط والمتعدد"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "scatterplots",
+          "translations": {
+            "en": {
+              "name": "Scatterplots",
+              "description": "Create and interpret scatterplots to visually assess the direction, form, and strength of the relationship between two quantitative variables",
+              "keyConcepts": [
+                "Explanatory variable",
+                "Response variable",
+                "Direction of association",
+                "Form of association",
+                "Strength of association"
+              ]
+            },
+            "ru": {
+              "name": "Диаграммы рассеяния",
+              "description": "Создавайте и интерпретируйте диаграммы рассеяния для визуальной оценки направления, формы и силы связи между двумя количественными переменными",
+              "keyConcepts": [
+                "Объясняющая переменная",
+                "Зависимая переменная",
+                "Направление связи",
+                "Форма связи",
+                "Сила связи"
+              ]
+            },
+            "zh": {
+              "name": "散点图",
+              "description": "创建和解读散点图，以直观评估两个定量变量之间关系的方向、形式和强度",
+              "keyConcepts": [
+                "解释变量",
+                "响应变量",
+                "关联方向",
+                "关联形式",
+                "关联强度"
+              ]
+            },
+            "es": {
+              "name": "Diagramas de dispersión",
+              "description": "Cree e interprete diagramas de dispersión para evaluar visualmente la dirección, forma y fuerza de la relación entre dos variables cuantitativas",
+              "keyConcepts": [
+                "Variable explicativa",
+                "Variable de respuesta",
+                "Dirección de la asociación",
+                "Forma de la asociación",
+                "Fuerza de la asociación"
+              ]
+            },
+            "de": {
+              "name": "Streudiagramme",
+              "description": "Erstellen und interpretieren Sie Streudiagramme, um die Richtung, Form und Stärke des Zusammenhangs zwischen zwei quantitativen Variablen visuell zu beurteilen",
+              "keyConcepts": [
+                "Erklärende Variable",
+                "Zielvariable",
+                "Richtung des Zusammenhangs",
+                "Form des Zusammenhangs",
+                "Stärke des Zusammenhangs"
+              ]
+            },
+            "fr": {
+              "name": "Nuages de points",
+              "description": "Créez et interprétez des nuages de points pour visualiser les relations entre deux variables quantitatives",
+              "keyConcepts": [
+                "Variable explicative",
+                "Variable de réponse",
+                "Direction de l'association",
+                "Forme de l'association",
+                "Force de l'association"
+              ]
+            },
+            "ja": {
+              "name": "散布図",
+              "description": "散布図を用いた二変数間の関係の視覚的把握を学ぶ",
+              "keyConcepts": [
+                "説明変数",
+                "応答変数",
+                "関連の方向",
+                "関連の形",
+                "関連の強さ"
+              ]
+            },
+            "cs": {
+              "name": "Bodové grafy",
+              "description": "Vytvářejte a interpretujte bodové grafy k vizuálnímu posouzení směru, formy a síly vztahu mezi dvěma kvantitativními proměnnými",
+              "keyConcepts": [
+                "Vysvětlující proměnná",
+                "Závislá proměnná",
+                "Směr asociace",
+                "Forma asociace",
+                "Síla asociace"
+              ]
+            },
+            "hi": {
+              "name": "प्रकीर्ण आरेख",
+              "description": "दो मात्रात्मक चरों के बीच संबंध की दिशा, रूप और शक्ति का दृश्य रूप से आकलन करने के लिए प्रकीर्ण आरेख बनाएँ और उनकी व्याख्या करें",
+              "keyConcepts": [
+                "व्याख्यात्मक चर",
+                "प्रतिक्रिया चर",
+                "साहचर्य की दिशा",
+                "साहचर्य का रूप",
+                "साहचर्य की शक्ति"
+              ]
+            },
+            "ar": {
+              "name": "المخططات الانتشارية",
+              "description": "إنشاء وتفسير المخططات الانتشارية لاستكشاف العلاقات بين متغيرين كميين",
+              "keyConcepts": [
+                "المتغير التفسيري",
+                "متغير الاستجابة",
+                "اتجاه العلاقة",
+                "شكل العلاقة",
+                "قوة العلاقة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Explanatory variable",
+            "Response variable",
+            "Direction of association",
+            "Form of association",
+            "Strength of association"
+          ]
+        },
+        {
+          "id": "correlation-coefficient",
+          "translations": {
+            "en": {
+              "name": "Correlation Coefficient",
+              "description": "Calculate and interpret Pearson's correlation coefficient r to quantify the strength and direction of a linear relationship between two variables",
+              "keyConcepts": [
+                "Pearson's r",
+                "Correlation properties",
+                "Correlation vs causation",
+                "Coefficient of determination",
+                "Lurking variables"
+              ]
+            },
+            "ru": {
+              "name": "Коэффициент корреляции",
+              "description": "Вычисляйте и интерпретируйте коэффициент корреляции Пирсона r для количественной оценки силы и направления линейной связи между двумя переменными",
+              "keyConcepts": [
+                "Коэффициент Пирсона r",
+                "Свойства корреляции",
+                "Корреляция и причинность",
+                "Коэффициент детерминации",
+                "Скрытые переменные"
+              ]
+            },
+            "zh": {
+              "name": "相关系数",
+              "description": "计算和解释皮尔逊相关系数r，以量化两个变量之间线性关系的强度和方向",
+              "keyConcepts": [
+                "皮尔逊r",
+                "相关性质",
+                "相关与因果",
+                "决定系数",
+                "潜伏变量"
+              ]
+            },
+            "es": {
+              "name": "Coeficiente de correlación",
+              "description": "Calcule e interprete el coeficiente de correlación de Pearson r para cuantificar la fuerza y dirección de una relación lineal entre dos variables",
+              "keyConcepts": [
+                "r de Pearson",
+                "Propiedades de la correlación",
+                "Correlación vs causalidad",
+                "Coeficiente de determinación",
+                "Variables ocultas"
+              ]
+            },
+            "de": {
+              "name": "Korrelationskoeffizient",
+              "description": "Berechnen und interpretieren Sie den Pearson-Korrelationskoeffizienten r als Maß für die Stärke und Richtung linearer Zusammenhänge",
+              "keyConcepts": [
+                "Pearsons r",
+                "Korrelationseigenschaften",
+                "Korrelation vs. Kausalität",
+                "Bestimmtheitsmaß",
+                "Verborgene Variablen"
+              ]
+            },
+            "fr": {
+              "name": "Coefficient de corrélation",
+              "description": "Calculez et interprétez le coefficient de corrélation de Pearson pour mesurer la force et la direction d'une relation linéaire",
+              "keyConcepts": [
+                "r de Pearson",
+                "Propriétés de la corrélation",
+                "Corrélation vs causalité",
+                "Coefficient de détermination",
+                "Variables cachées"
+              ]
+            },
+            "ja": {
+              "name": "相関係数",
+              "description": "ピアソンの相関係数の計算、解釈、注意点を学ぶ",
+              "keyConcepts": [
+                "ピアソンのr",
+                "相関の性質",
+                "相関と因果",
+                "決定係数",
+                "潜在変数"
+              ]
+            },
+            "cs": {
+              "name": "Korelační koeficient",
+              "description": "Vypočtěte a interpretujte Pearsonův korelační koeficient r pro kvantifikaci síly a směru lineárního vztahu mezi dvěma proměnnými",
+              "keyConcepts": [
+                "Pearsonovo r",
+                "Vlastnosti korelace",
+                "Korelace vs. kauzalita",
+                "Koeficient determinace",
+                "Skryté proměnné"
+              ]
+            },
+            "hi": {
+              "name": "सहसंबंध गुणांक",
+              "description": "दो चरों के बीच रैखिक संबंध की शक्ति और दिशा को मापने के लिए पियर्सन के सहसंबंध गुणांक r की गणना करें और उसकी व्याख्या करें",
+              "keyConcepts": [
+                "पियर्सन का r",
+                "सहसंबंध के गुण",
+                "सहसंबंध बनाम कार्य-कारण",
+                "निर्धारण गुणांक",
+                "छिपे हुए चर"
+              ]
+            },
+            "ar": {
+              "name": "معامل الارتباط",
+              "description": "حساب وتفسير معامل ارتباط بيرسون (r) لقياس قوة واتجاه العلاقة الخطية",
+              "keyConcepts": [
+                "معامل بيرسون r",
+                "خصائص الارتباط",
+                "الارتباط مقابل السببية",
+                "معامل التحديد",
+                "المتغيرات الخفية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pearson's r",
+            "Correlation properties",
+            "Correlation vs causation",
+            "Coefficient of determination",
+            "Lurking variables"
+          ]
+        },
+        {
+          "id": "linear-regression",
+          "translations": {
+            "en": {
+              "name": "Linear Regression",
+              "description": "Fit a least-squares regression line to data, interpret slope and intercept, and use the equation to make predictions",
+              "keyConcepts": [
+                "Least-squares regression",
+                "Slope interpretation",
+                "Y-intercept",
+                "Regression equation",
+                "R-squared",
+                "Extrapolation"
+              ]
+            },
+            "ru": {
+              "name": "Линейная регрессия",
+              "description": "Постройте линию регрессии методом наименьших квадратов, интерпретируйте наклон и точку пересечения и используйте уравнение для прогнозирования",
+              "keyConcepts": [
+                "Регрессия методом наименьших квадратов",
+                "Интерпретация наклона",
+                "Y-пересечение",
+                "Уравнение регрессии",
+                "R-квадрат",
+                "Экстраполяция"
+              ]
+            },
+            "zh": {
+              "name": "线性回归",
+              "description": "用最小二乘法拟合回归直线，解释斜率和截距，并使用方程进行预测",
+              "keyConcepts": [
+                "最小二乘回归",
+                "斜率解读",
+                "Y截距",
+                "回归方程",
+                "R平方",
+                "外推"
+              ]
+            },
+            "es": {
+              "name": "Regresión lineal",
+              "description": "Ajuste una recta de regresión por mínimos cuadrados a los datos, interprete la pendiente y la intersección, y use la ecuación para hacer predicciones",
+              "keyConcepts": [
+                "Regresión por mínimos cuadrados",
+                "Interpretación de la pendiente",
+                "Intercepto Y",
+                "Ecuación de regresión",
+                "R cuadrado",
+                "Extrapolación"
+              ]
+            },
+            "de": {
+              "name": "Lineare Regression",
+              "description": "Passen Sie eine Regressionsgerade mit der Methode der kleinsten Quadrate an, interpretieren Sie Steigung und Achsenabschnitt und nutzen Sie das Modell zur Vorhersage",
+              "keyConcepts": [
+                "Methode der kleinsten Quadrate",
+                "Steigungsinterpretation",
+                "Y-Achsenabschnitt",
+                "Regressionsgleichung",
+                "R-Quadrat",
+                "Extrapolation"
+              ]
+            },
+            "fr": {
+              "name": "Régression linéaire",
+              "description": "Construisez et interprétez des modèles de régression linéaire simple pour prédire des valeurs",
+              "keyConcepts": [
+                "Régression des moindres carrés",
+                "Interprétation de la pente",
+                "Ordonnée à l'origine",
+                "Équation de régression",
+                "R-carré",
+                "Extrapolation"
+              ]
+            },
+            "ja": {
+              "name": "回帰直線",
+              "description": "最小二乗法による回帰直線のあてはめと決定係数を学ぶ",
+              "keyConcepts": [
+                "最小二乗回帰",
+                "傾きの解釈",
+                "Y切片",
+                "回帰式",
+                "R二乗",
+                "外挿"
+              ]
+            },
+            "cs": {
+              "name": "Lineární regrese",
+              "description": "Proložte daty regresní přímku metodou nejmenších čtverců, interpretujte směrnici a průsečík a použijte rovnici pro předpovědi",
+              "keyConcepts": [
+                "Regrese nejmenších čtverců",
+                "Interpretace směrnice",
+                "Úsek na ose Y",
+                "Regresní rovnice",
+                "R-kvadrát",
+                "Extrapolace"
+              ]
+            },
+            "hi": {
+              "name": "रैखिक प्रतिगमन",
+              "description": "डेटा पर न्यूनतम वर्ग प्रतिगमन रेखा फ़िट करें, ढलान और अंतःखंड की व्याख्या करें, और पूर्वानुमान करने के लिए समीकरण का उपयोग करें",
+              "keyConcepts": [
+                "न्यूनतम वर्ग प्रतीपगमन",
+                "ढाल की व्याख्या",
+                "Y-अंतःखंड",
+                "प्रतीपगमन समीकरण",
+                "R-वर्ग",
+                "बहिर्वेशन"
+              ]
+            },
+            "ar": {
+              "name": "الانحدار الخطي",
+              "description": "إيجاد خط الانحدار بطريقة المربعات الصغرى وتفسير الميل والمقطع وتطبيقه في التنبؤ",
+              "keyConcepts": [
+                "انحدار المربعات الصغرى",
+                "تفسير الميل",
+                "التقاطع مع محور Y",
+                "معادلة الانحدار",
+                "R-تربيع",
+                "الاستقراء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Least-squares regression",
+            "Slope interpretation",
+            "Y-intercept",
+            "Regression equation",
+            "R-squared",
+            "Extrapolation"
+          ]
+        },
+        {
+          "id": "residuals",
+          "translations": {
+            "en": {
+              "name": "Residuals",
+              "description": "Analyze residual plots to evaluate the fit of a regression model and check whether the linear model is appropriate for the data",
+              "keyConcepts": [
+                "Residual definition",
+                "Residual plot",
+                "Patterns in residuals",
+                "Nonlinear patterns",
+                "Heteroscedasticity"
+              ]
+            },
+            "ru": {
+              "name": "Остатки",
+              "description": "Анализируйте графики остатков для оценки качества регрессионной модели и проверки того, подходит ли линейная модель для данных",
+              "keyConcepts": [
+                "Определение остатка",
+                "График остатков",
+                "Закономерности в остатках",
+                "Нелинейные закономерности",
+                "Гетероскедастичность"
+              ]
+            },
+            "zh": {
+              "name": "残差",
+              "description": "分析残差图来评估回归模型的拟合度，检查线性模型是否适合数据",
+              "keyConcepts": [
+                "残差定义",
+                "残差图",
+                "残差中的模式",
+                "非线性模式",
+                "异方差性"
+              ]
+            },
+            "es": {
+              "name": "Residuos",
+              "description": "Analice gráficos de residuos para evaluar el ajuste de un modelo de regresión y verificar si el modelo lineal es apropiado para los datos",
+              "keyConcepts": [
+                "Definición de residuo",
+                "Gráfico de residuos",
+                "Patrones en residuos",
+                "Patrones no lineales",
+                "Heterocedasticidad"
+              ]
+            },
+            "de": {
+              "name": "Residuen",
+              "description": "Analysieren Sie Residuen, um die Passung eines linearen Modells zu beurteilen und Muster zu erkennen, die auf eine Verletzung der Modellannahmen hinweisen",
+              "keyConcepts": [
+                "Residuumdefinition",
+                "Residuenplot",
+                "Muster in Residuen",
+                "Nichtlineare Muster",
+                "Heteroskedastizität"
+              ]
+            },
+            "fr": {
+              "name": "Résidus",
+              "description": "Analysez les résidus pour évaluer la qualité d'ajustement d'un modèle de régression",
+              "keyConcepts": [
+                "Définition du résidu",
+                "Graphique des résidus",
+                "Tendances dans les résidus",
+                "Tendances non linéaires",
+                "Hétéroscédasticité"
+              ]
+            },
+            "ja": {
+              "name": "残差",
+              "description": "残差の計算と残差プロットを用いたモデルの妥当性評価を学ぶ",
+              "keyConcepts": [
+                "残差の定義",
+                "残差プロット",
+                "残差のパターン",
+                "非線形パターン",
+                "不均一分散"
+              ]
+            },
+            "cs": {
+              "name": "Rezidua",
+              "description": "Analyzujte grafy reziduí pro vyhodnocení kvality regresního modelu a ověřte, zda je lineární model pro data vhodný",
+              "keyConcepts": [
+                "Definice reziduí",
+                "Reziduální graf",
+                "Vzory v reziduích",
+                "Nelineární vzory",
+                "Heteroskedasticita"
+              ]
+            },
+            "hi": {
+              "name": "अवशेष",
+              "description": "प्रतिगमन प्रतिरूप की उपयुक्तता का मूल्यांकन करने और यह जाँचने के लिए अवशेष आरेखों का विश्लेषण करें कि रैखिक प्रतिरूप डेटा के लिए उपयुक्त है या नहीं",
+              "keyConcepts": [
+                "शेष की परिभाषा",
+                "शेष आरेख",
+                "शेषों में प्रतिरूप",
+                "अरैखिक प्रतिरूप",
+                "विषम प्रसरणता"
+              ]
+            },
+            "ar": {
+              "name": "البواقي",
+              "description": "حساب البواقي وتحليل مخططاتها للتحقق من ملاءمة نموذج الانحدار الخطي",
+              "keyConcepts": [
+                "تعريف البواقي",
+                "مخطط البواقي",
+                "أنماط في البواقي",
+                "أنماط غير خطية",
+                "عدم تجانس التباين"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Residual definition",
+            "Residual plot",
+            "Patterns in residuals",
+            "Nonlinear patterns",
+            "Heteroscedasticity"
+          ]
+        },
+        {
+          "id": "prediction-and-caution",
+          "translations": {
+            "en": {
+              "name": "Prediction & Caution",
+              "description": "Use regression models responsibly for prediction while understanding the dangers of extrapolation, influential points, and confounding variables",
+              "keyConcepts": [
+                "Extrapolation risk",
+                "Influential points",
+                "Leverage",
+                "Confounding variables",
+                "Simpson's paradox"
+              ]
+            },
+            "ru": {
+              "name": "Прогнозирование и предостережения",
+              "description": "Используйте регрессионные модели ответственно для прогнозирования, понимая опасности экстраполяции, влиятельных точек и смешивающих переменных",
+              "keyConcepts": [
+                "Риск экстраполяции",
+                "Влиятельные точки",
+                "Рычаг",
+                "Смешивающие переменные",
+                "Парадокс Симпсона"
+              ]
+            },
+            "zh": {
+              "name": "预测与注意事项",
+              "description": "负责任地使用回归模型进行预测，同时理解外推、强影响点和混杂变量的风险",
+              "keyConcepts": [
+                "外推风险",
+                "强影响点",
+                "杠杆值",
+                "混杂变量",
+                "辛普森悖论"
+              ]
+            },
+            "es": {
+              "name": "Predicción y precauciones",
+              "description": "Use modelos de regresión responsablemente para la predicción, comprendiendo los riesgos de la extrapolación, los puntos influyentes y las variables de confusión",
+              "keyConcepts": [
+                "Riesgo de extrapolación",
+                "Puntos influyentes",
+                "Apalancamiento",
+                "Variables de confusión",
+                "Paradoja de Simpson"
+              ]
+            },
+            "de": {
+              "name": "Vorhersage und Vorsichtsmaßnahmen",
+              "description": "Verstehen Sie die Grenzen der Regression, einschließlich Extrapolation, Einfluss von Ausreißern und den Unterschied zwischen Korrelation und Kausalität",
+              "keyConcepts": [
+                "Extrapolationsrisiko",
+                "Einflussreiche Punkte",
+                "Hebelwirkung",
+                "Störvariablen",
+                "Simpson-Paradoxon"
+              ]
+            },
+            "fr": {
+              "name": "Prédiction et précautions",
+              "description": "Comprenez les limites de la prédiction statistique, y compris l'extrapolation et la confusion entre corrélation et causalité",
+              "keyConcepts": [
+                "Risque d'extrapolation",
+                "Points influents",
+                "Effet de levier",
+                "Variables de confusion",
+                "Paradoxe de Simpson"
+              ]
+            },
+            "ja": {
+              "name": "予測と注意点",
+              "description": "回帰モデルによる予測と外挿の危険性、因果関係との違いを理解する",
+              "keyConcepts": [
+                "外挿のリスク",
+                "影響点",
+                "てこ比",
+                "交絡変数",
+                "シンプソンのパラドックス"
+              ]
+            },
+            "cs": {
+              "name": "Předpovědi a jejich úskalí",
+              "description": "Používejte regresní modely zodpovědně pro předpovědi a pochopte rizika extrapolace, vlivných bodů a matoucích proměnných",
+              "keyConcepts": [
+                "Riziko extrapolace",
+                "Vlivné body",
+                "Pákový efekt",
+                "Matoucí proměnné",
+                "Simpsonův paradox"
+              ]
+            },
+            "hi": {
+              "name": "पूर्वानुमान और सावधानी",
+              "description": "बहिर्वेशन, प्रभावशाली बिंदुओं और भ्रामक चरों के खतरों को समझते हुए प्रतिगमन प्रतिरूपों का जिम्मेदारी से उपयोग करें",
+              "keyConcepts": [
+                "बहिर्वेशन का जोखिम",
+                "प्रभावशाली बिंदु",
+                "उत्तोलन",
+                "भ्रामक चर",
+                "सिम्पसन का विरोधाभास"
+              ]
+            },
+            "ar": {
+              "name": "التنبؤ والحذر",
+              "description": "استخدام نماذج الانحدار للتنبؤ مع فهم مخاطر الاستقراء خارج نطاق البيانات",
+              "keyConcepts": [
+                "مخاطر الاستقراء",
+                "النقاط المؤثرة",
+                "الرافعة",
+                "المتغيرات المربكة",
+                "مفارقة سيمبسون"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Extrapolation risk",
+            "Influential points",
+            "Leverage",
+            "Confounding variables",
+            "Simpson's paradox"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probability-foundations",
+      "translations": {
+        "en": {
+          "name": "Probability Foundations",
+          "description": "Build a rigorous understanding of probability theory, from basic rules and conditional probability to random variables and their distributions"
+        },
+        "ru": {
+          "name": "Основы теории вероятностей",
+          "description": "Сформируйте строгое понимание теории вероятностей — от базовых правил и условной вероятности до случайных величин и их распределений"
+        },
+        "zh": {
+          "name": "概率基础",
+          "description": "建立对概率论的严格理解，从基本规则和条件概率到随机变量及其分布"
+        },
+        "es": {
+          "name": "Fundamentos de probabilidad",
+          "description": "Construya una comprensión rigurosa de la teoría de probabilidad, desde las reglas básicas y la probabilidad condicional hasta las variables aleatorias y sus distribuciones"
+        },
+        "de": {
+          "name": "Grundlagen der Wahrscheinlichkeitsrechnung",
+          "description": "Beherrschen Sie die Regeln der Wahrscheinlichkeit, die die gesamte statistische Inferenz untermauern, von der elementaren Zählung bis zu bedingten Wahrscheinlichkeiten und dem Satz von Bayes"
+        },
+        "fr": {
+          "name": "Fondements de la probabilité",
+          "description": "Apprenez les principes fondamentaux du calcul des probabilités et leurs applications en statistique"
+        },
+        "ja": {
+          "name": "確率の基礎",
+          "description": "確率の基本規則、条件付き確率、確率変数の概念を学ぶ"
+        },
+        "cs": {
+          "name": "Základy pravděpodobnosti",
+          "description": "Vybudujte si důkladné porozumění teorii pravděpodobnosti, od základních pravidel a podmíněné pravděpodobnosti po náhodné veličiny a jejich rozdělení"
+        },
+        "hi": {
+          "name": "प्रायिकता की नींव",
+          "description": "मूल नियमों और सशर्त प्रायिकता से लेकर यादृच्छिक चरों और उनके वितरणों तक, प्रायिकता सिद्धांत की गहन समझ विकसित करें"
+        },
+        "ar": {
+          "name": "أسس الاحتمالات",
+          "description": "فهم المفاهيم الأساسية للاحتمالات بما في ذلك فضاءات العينة والأحداث والقواعد الاحتمالية ونظرية بايز"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "basic-probability",
+          "translations": {
+            "en": {
+              "name": "Basic Probability",
+              "description": "Learn the fundamental rules of probability including addition and multiplication rules, complements, and the concept of sample spaces and events",
+              "keyConcepts": [
+                "Sample space",
+                "Events",
+                "Addition rule",
+                "Multiplication rule",
+                "Complement rule",
+                "Mutually exclusive events"
+              ]
+            },
+            "ru": {
+              "name": "Основы вероятности",
+              "description": "Изучите фундаментальные правила вероятности, включая правила сложения и умножения, дополнения, а также понятия пространства элементарных событий и событий",
+              "keyConcepts": [
+                "Пространство выборки",
+                "События",
+                "Правило сложения",
+                "Правило умножения",
+                "Правило дополнения",
+                "Взаимоисключающие события"
+              ]
+            },
+            "zh": {
+              "name": "基本概率",
+              "description": "学习概率的基本规则，包括加法和乘法规则、补事件以及样本空间和事件的概念",
+              "keyConcepts": [
+                "样本空间",
+                "事件",
+                "加法规则",
+                "乘法规则",
+                "补集规则",
+                "互斥事件"
+              ]
+            },
+            "es": {
+              "name": "Probabilidad básica",
+              "description": "Aprenda las reglas fundamentales de la probabilidad, incluyendo las reglas de adición y multiplicación, complementos y el concepto de espacios muestrales y eventos",
+              "keyConcepts": [
+                "Espacio muestral",
+                "Eventos",
+                "Regla de la adición",
+                "Regla de la multiplicación",
+                "Regla del complemento",
+                "Eventos mutuamente excluyentes"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Wahrscheinlichkeit",
+              "description": "Erlernen Sie die Additionsregel, Multiplikationsregel und Komplementregel für die Berechnung von Wahrscheinlichkeiten einfacher und zusammengesetzter Ereignisse",
+              "keyConcepts": [
+                "Ergebnisraum",
+                "Ereignisse",
+                "Additionsregel",
+                "Multiplikationsregel",
+                "Komplementregel",
+                "Sich ausschließende Ereignisse"
+              ]
+            },
+            "fr": {
+              "name": "Probabilités de base",
+              "description": "Maîtrisez les règles fondamentales de la probabilité, y compris l'addition et la multiplication de probabilités",
+              "keyConcepts": [
+                "Espace échantillonnal",
+                "Événements",
+                "Règle d'addition",
+                "Règle de multiplication",
+                "Règle du complémentaire",
+                "Événements mutuellement exclusifs"
+              ]
+            },
+            "ja": {
+              "name": "確率の基礎",
+              "description": "事象、標本空間、確率の基本規則を学ぶ",
+              "keyConcepts": [
+                "標本空間",
+                "事象",
+                "加法定理",
+                "乗法定理",
+                "余事象の法則",
+                "排反事象"
+              ]
+            },
+            "cs": {
+              "name": "Základy pravděpodobnosti",
+              "description": "Naučte se základní pravidla pravděpodobnosti včetně pravidel sčítání a násobení, doplňků a pojmu výběrového prostoru a jevů",
+              "keyConcepts": [
+                "Výběrový prostor",
+                "Jevy",
+                "Pravidlo sčítání",
+                "Pravidlo násobení",
+                "Pravidlo doplňku",
+                "Vzájemně se vylučující jevy"
+              ]
+            },
+            "hi": {
+              "name": "मूल प्रायिकता",
+              "description": "प्रायिकता के मूलभूत नियम सीखें जिसमें योग और गुणन नियम, पूरक, और प्रतिदर्श समष्टि तथा घटनाओं की अवधारणा शामिल है",
+              "keyConcepts": [
+                "प्रतिदर्श समष्टि",
+                "घटनाएँ",
+                "योग नियम",
+                "गुणन नियम",
+                "पूरक नियम",
+                "परस्पर अपवर्जी घटनाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الاحتمالات الأساسية",
+              "description": "فهم فضاء العينة والأحداث وقواعد الجمع والضرب وحساب الاحتمالات البسيطة",
+              "keyConcepts": [
+                "فضاء العينة",
+                "الأحداث",
+                "قاعدة الجمع",
+                "قاعدة الضرب",
+                "قاعدة المتمم",
+                "أحداث متنافية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Sample space",
+            "Events",
+            "Addition rule",
+            "Multiplication rule",
+            "Complement rule",
+            "Mutually exclusive events"
+          ]
+        },
+        {
+          "id": "conditional-probability",
+          "translations": {
+            "en": {
+              "name": "Conditional Probability",
+              "description": "Calculate the probability of an event given that another event has occurred and understand the concept of independent events",
+              "keyConcepts": [
+                "Conditional probability formula",
+                "Independence",
+                "Dependent events",
+                "Joint probability",
+                "Tree diagrams",
+                "Two-way tables"
+              ]
+            },
+            "ru": {
+              "name": "Условная вероятность",
+              "description": "Вычисляйте вероятность события при условии, что другое событие произошло, и понимайте концепцию независимых событий",
+              "keyConcepts": [
+                "Формула условной вероятности",
+                "Независимость",
+                "Зависимые события",
+                "Совместная вероятность",
+                "Дерево вероятностей",
+                "Таблицы сопряжённости"
+              ]
+            },
+            "zh": {
+              "name": "条件概率",
+              "description": "计算在另一事件已发生条件下某事件的概率，理解独立事件的概念",
+              "keyConcepts": [
+                "条件概率公式",
+                "独立性",
+                "依赖事件",
+                "联合概率",
+                "树形图",
+                "双向表"
+              ]
+            },
+            "es": {
+              "name": "Probabilidad condicional",
+              "description": "Calcule la probabilidad de un evento dado que otro evento ha ocurrido y comprenda el concepto de eventos independientes",
+              "keyConcepts": [
+                "Fórmula de probabilidad condicional",
+                "Independencia",
+                "Eventos dependientes",
+                "Probabilidad conjunta",
+                "Diagramas de árbol",
+                "Tablas de doble entrada"
+              ]
+            },
+            "de": {
+              "name": "Bedingte Wahrscheinlichkeit und Satz von Bayes",
+              "description": "Berechnen Sie Wahrscheinlichkeiten unter gegebener Vorinformation und wenden Sie den Satz von Bayes an, um Überzeugungen auf der Grundlage neuer Daten zu aktualisieren",
+              "keyConcepts": [
+                "Formel der bedingten Wahrscheinlichkeit",
+                "Unabhängigkeit",
+                "Abhängige Ereignisse",
+                "Gemeinsame Wahrscheinlichkeit",
+                "Baumdiagramme",
+                "Kreuztabellen"
+              ]
+            },
+            "fr": {
+              "name": "Probabilité conditionnelle",
+              "description": "Calculez des probabilités conditionnelles et comprenez la notion d'indépendance entre événements",
+              "keyConcepts": [
+                "Formule de probabilité conditionnelle",
+                "Indépendance",
+                "Événements dépendants",
+                "Probabilité conjointe",
+                "Diagrammes en arbre",
+                "Tableaux croisés"
+              ]
+            },
+            "ja": {
+              "name": "条件付き確率",
+              "description": "条件付き確率の定義と計算、事象の独立性を理解する",
+              "keyConcepts": [
+                "条件付き確率の公式",
+                "独立",
+                "従属事象",
+                "同時確率",
+                "樹形図",
+                "二元表"
+              ]
+            },
+            "cs": {
+              "name": "Podmíněná pravděpodobnost",
+              "description": "Vypočtěte pravděpodobnost jevu za podmínky, že jiný jev nastal, a pochopte pojem nezávislých jevů",
+              "keyConcepts": [
+                "Vzorec podmíněné pravděpodobnosti",
+                "Nezávislost",
+                "Závislé jevy",
+                "Sdružená pravděpodobnost",
+                "Stromové diagramy",
+                "Dvojité tabulky"
+              ]
+            },
+            "hi": {
+              "name": "सशर्त प्रायिकता",
+              "description": "एक घटना घटित होने पर दूसरी घटना की प्रायिकता की गणना करें और स्वतंत्र घटनाओं की अवधारणा को समझें",
+              "keyConcepts": [
+                "सशर्त प्रायिकता सूत्र",
+                "स्वतंत्रता",
+                "आश्रित घटनाएँ",
+                "संयुक्त प्रायिकता",
+                "वृक्ष आरेख",
+                "द्विमार्गी सारणी"
+              ]
+            },
+            "ar": {
+              "name": "الاحتمال الشرطي",
+              "description": "حساب احتمال حدث ما بشرط وقوع حدث آخر، وفهم الاستقلال الإحصائي",
+              "keyConcepts": [
+                "صيغة الاحتمال الشرطي",
+                "الاستقلال",
+                "أحداث تابعة",
+                "الاحتمال المشترك",
+                "مخططات الشجرة",
+                "جداول ثنائية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Conditional probability formula",
+            "Independence",
+            "Dependent events",
+            "Joint probability",
+            "Tree diagrams",
+            "Two-way tables"
+          ]
+        },
+        {
+          "id": "bayes-theorem",
+          "translations": {
+            "en": {
+              "name": "Bayes' Theorem",
+              "description": "Apply Bayes' theorem to reverse conditional probabilities and update beliefs with new evidence in practical scenarios",
+              "keyConcepts": [
+                "Bayes' theorem formula",
+                "Prior probability",
+                "Posterior probability",
+                "False positive problem",
+                "Diagnostic testing"
+              ]
+            },
+            "ru": {
+              "name": "Теорема Байеса",
+              "description": "Применяйте теорему Байеса для обращения условных вероятностей и обновления убеждений при получении новых данных в практических сценариях",
+              "keyConcepts": [
+                "Формула теоремы Байеса",
+                "Априорная вероятность",
+                "Апостериорная вероятность",
+                "Проблема ложноположительных результатов",
+                "Диагностическое тестирование"
+              ]
+            },
+            "zh": {
+              "name": "贝叶斯定理",
+              "description": "应用贝叶斯定理逆转条件概率，在实际场景中根据新证据更新信念",
+              "keyConcepts": [
+                "贝叶斯定理公式",
+                "先验概率",
+                "后验概率",
+                "假阳性问题",
+                "诊断检验"
+              ]
+            },
+            "es": {
+              "name": "Teorema de Bayes",
+              "description": "Aplique el teorema de Bayes para invertir probabilidades condicionales y actualizar creencias con nueva evidencia en escenarios prácticos",
+              "keyConcepts": [
+                "Fórmula del teorema de Bayes",
+                "Probabilidad a priori",
+                "Probabilidad a posteriori",
+                "Problema de falsos positivos",
+                "Pruebas diagnósticas"
+              ]
+            },
+            "de": {
+              "name": "Satz von Bayes",
+              "description": "Wenden Sie den Satz von Bayes an, um bedingte Wahrscheinlichkeiten zu berechnen und Überzeugungen anhand neuer Informationen zu aktualisieren",
+              "keyConcepts": [
+                "Formel des Satzes von Bayes",
+                "A-priori-Wahrscheinlichkeit",
+                "A-posteriori-Wahrscheinlichkeit",
+                "Falsch-positiv-Problem",
+                "Diagnostische Tests"
+              ]
+            },
+            "fr": {
+              "name": "Théorème de Bayes",
+              "description": "Appliquez le théorème de Bayes pour mettre à jour les probabilités à la lumière de nouvelles informations",
+              "keyConcepts": [
+                "Formule du théorème de Bayes",
+                "Probabilité a priori",
+                "Probabilité a posteriori",
+                "Problème des faux positifs",
+                "Tests diagnostiques"
+              ]
+            },
+            "ja": {
+              "name": "ベイズの定理",
+              "description": "ベイズの定理の導出と応用、事前確率と事後確率の概念を学ぶ",
+              "keyConcepts": [
+                "ベイズの定理の公式",
+                "事前確率",
+                "事後確率",
+                "偽陽性の問題",
+                "診断検査"
+              ]
+            },
+            "cs": {
+              "name": "Bayesova věta",
+              "description": "Aplikujte Bayesovu větu k obrácení podmíněných pravděpodobností a aktualizaci přesvědčení na základě nových důkazů v praktických scénářích",
+              "keyConcepts": [
+                "Vzorec Bayesovy věty",
+                "Apriorní pravděpodobnost",
+                "Aposteriorní pravděpodobnost",
+                "Problém falešné pozitivity",
+                "Diagnostické testování"
+              ]
+            },
+            "hi": {
+              "name": "बेज़ प्रमेय",
+              "description": "व्यावहारिक परिदृश्यों में सशर्त प्रायिकताओं को उलटने और नए साक्ष्य के साथ विश्वासों को अद्यतन करने के लिए बेज़ प्रमेय लागू करें",
+              "keyConcepts": [
+                "बेज़ प्रमेय सूत्र",
+                "पूर्व प्रायिकता",
+                "पश्च प्रायिकता",
+                "मिथ्या-धनात्मक समस्या",
+                "निदानात्मक परीक्षण"
+              ]
+            },
+            "ar": {
+              "name": "نظرية بايز",
+              "description": "تطبيق نظرية بايز لتحديث الاحتمالات بناءً على أدلة جديدة وحل مسائل التشخيص",
+              "keyConcepts": [
+                "صيغة نظرية بايز",
+                "الاحتمال القبلي",
+                "الاحتمال البعدي",
+                "مشكلة الإيجابية الكاذبة",
+                "الاختبارات التشخيصية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Bayes' theorem formula",
+            "Prior probability",
+            "Posterior probability",
+            "False positive problem",
+            "Diagnostic testing"
+          ]
+        },
+        {
+          "id": "random-variables",
+          "translations": {
+            "en": {
+              "name": "Random Variables",
+              "description": "Define discrete and continuous random variables, compute expected values and variances, and understand their role in modeling uncertainty",
+              "keyConcepts": [
+                "Discrete random variable",
+                "Continuous random variable",
+                "Expected value",
+                "Variance of random variable",
+                "Linear transformations"
+              ]
+            },
+            "ru": {
+              "name": "Случайные величины",
+              "description": "Определяйте дискретные и непрерывные случайные величины, вычисляйте математические ожидания и дисперсии и понимайте их роль в моделировании неопределённости",
+              "keyConcepts": [
+                "Дискретная случайная величина",
+                "Непрерывная случайная величина",
+                "Математическое ожидание",
+                "Дисперсия случайной величины",
+                "Линейные преобразования"
+              ]
+            },
+            "zh": {
+              "name": "随机变量",
+              "description": "定义离散和连续随机变量，计算期望值和方差，理解它们在不确定性建模中的作用",
+              "keyConcepts": [
+                "离散随机变量",
+                "连续随机变量",
+                "期望值",
+                "随机变量的方差",
+                "线性变换"
+              ]
+            },
+            "es": {
+              "name": "Variables aleatorias",
+              "description": "Defina variables aleatorias discretas y continuas, calcule valores esperados y varianzas, y comprenda su papel en el modelado de la incertidumbre",
+              "keyConcepts": [
+                "Variable aleatoria discreta",
+                "Variable aleatoria continua",
+                "Valor esperado",
+                "Varianza de variable aleatoria",
+                "Transformaciones lineales"
+              ]
+            },
+            "de": {
+              "name": "Zufallsvariablen",
+              "description": "Definieren Sie diskrete und stetige Zufallsvariablen, berechnen Sie Erwartungswert und Varianz und stellen Sie Wahrscheinlichkeitsverteilungen grafisch dar",
+              "keyConcepts": [
+                "Diskrete Zufallsvariable",
+                "Stetige Zufallsvariable",
+                "Erwartungswert",
+                "Varianz der Zufallsvariable",
+                "Lineare Transformationen"
+              ]
+            },
+            "fr": {
+              "name": "Variables aléatoires",
+              "description": "Étudiez les variables aléatoires discrètes et continues et calculez leur espérance et leur variance",
+              "keyConcepts": [
+                "Variable aléatoire discrète",
+                "Variable aléatoire continue",
+                "Espérance",
+                "Variance de la variable aléatoire",
+                "Transformations linéaires"
+              ]
+            },
+            "ja": {
+              "name": "確率変数",
+              "description": "離散型・連続型確率変数、期待値と分散を学ぶ",
+              "keyConcepts": [
+                "離散確率変数",
+                "連続確率変数",
+                "期待値",
+                "確率変数の分散",
+                "線形変換"
+              ]
+            },
+            "cs": {
+              "name": "Náhodné veličiny",
+              "description": "Definujte diskrétní a spojité náhodné veličiny, vypočtěte střední hodnoty a rozptyly a pochopte jejich roli v modelování nejistoty",
+              "keyConcepts": [
+                "Diskrétní náhodná veličina",
+                "Spojitá náhodná veličina",
+                "Střední hodnota",
+                "Rozptyl náhodné veličiny",
+                "Lineární transformace"
+              ]
+            },
+            "hi": {
+              "name": "यादृच्छिक चर",
+              "description": "विविक्त और सतत यादृच्छिक चरों को परिभाषित करें, अपेक्षित मानों और प्रसरणों की गणना करें, और अनिश्चितता के प्रतिरूपण में उनकी भूमिका को समझें",
+              "keyConcepts": [
+                "विविक्त यादृच्छिक चर",
+                "सतत यादृच्छिक चर",
+                "प्रत्याशित मान",
+                "यादृच्छिक चर का प्रसरण",
+                "रैखिक रूपांतरण"
+              ]
+            },
+            "ar": {
+              "name": "المتغيرات العشوائية",
+              "description": "فهم المتغيرات العشوائية المتقطعة والمتصلة وتوزيعاتها الاحتمالية وحساب القيمة المتوقعة والتباين",
+              "keyConcepts": [
+                "متغير عشوائي منفصل",
+                "متغير عشوائي متصل",
+                "القيمة المتوقعة",
+                "تباين المتغير العشوائي",
+                "التحويلات الخطية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Discrete random variable",
+            "Continuous random variable",
+            "Expected value",
+            "Variance of random variable",
+            "Linear transformations"
+          ]
+        },
+        {
+          "id": "probability-distributions",
+          "translations": {
+            "en": {
+              "name": "Probability Distributions",
+              "description": "Study the binomial and normal distributions as fundamental models for discrete and continuous random phenomena",
+              "keyConcepts": [
+                "Binomial distribution",
+                "Binomial conditions",
+                "Normal approximation to binomial",
+                "Geometric distribution",
+                "Uniform distribution"
+              ]
+            },
+            "ru": {
+              "name": "Распределения вероятностей",
+              "description": "Изучите биномиальное и нормальное распределения как фундаментальные модели для дискретных и непрерывных случайных явлений",
+              "keyConcepts": [
+                "Биномиальное распределение",
+                "Условия биномиального распределения",
+                "Нормальное приближение к биномиальному",
+                "Геометрическое распределение",
+                "Равномерное распределение"
+              ]
+            },
+            "zh": {
+              "name": "概率分布",
+              "description": "学习二项分布和正态分布作为离散和连续随机现象的基本模型",
+              "keyConcepts": [
+                "二项分布",
+                "二项条件",
+                "二项的正态近似",
+                "几何分布",
+                "均匀分布"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones de probabilidad",
+              "description": "Estudie las distribuciones binomial y normal como modelos fundamentales para fenómenos aleatorios discretos y continuos",
+              "keyConcepts": [
+                "Distribución binomial",
+                "Condiciones binomiales",
+                "Aproximación normal a la binomial",
+                "Distribución geométrica",
+                "Distribución uniforme"
+              ]
+            },
+            "de": {
+              "name": "Wahrscheinlichkeitsverteilungen",
+              "description": "Erkunden Sie wichtige Verteilungen wie die Binomial-, Poisson- und Normalverteilung und erkennen Sie, wann welche Verteilung anzuwenden ist",
+              "keyConcepts": [
+                "Binomialverteilung",
+                "Binomialbedingungen",
+                "Normalapproximation der Binomialverteilung",
+                "Geometrische Verteilung",
+                "Gleichverteilung"
+              ]
+            },
+            "fr": {
+              "name": "Distributions de probabilité",
+              "description": "Explorez les principales distributions de probabilité : binomiale, de Poisson et normale",
+              "keyConcepts": [
+                "Distribution binomiale",
+                "Conditions binomiales",
+                "Approximation normale de la binomiale",
+                "Distribution géométrique",
+                "Distribution uniforme"
+              ]
+            },
+            "ja": {
+              "name": "確率分布",
+              "description": "二項分布、正規分布をはじめとする主要な確率分布を理解する",
+              "keyConcepts": [
+                "二項分布",
+                "二項条件",
+                "二項分布の正規近似",
+                "幾何分布",
+                "一様分布"
+              ]
+            },
+            "cs": {
+              "name": "Rozdělení pravděpodobnosti",
+              "description": "Studujte binomické a normální rozdělení jako základní modely pro diskrétní a spojité náhodné jevy",
+              "keyConcepts": [
+                "Binomické rozdělení",
+                "Binomické podmínky",
+                "Normální aproximace binomického",
+                "Geometrické rozdělení",
+                "Rovnoměrné rozdělení"
+              ]
+            },
+            "hi": {
+              "name": "प्रायिकता वितरण",
+              "description": "विविक्त और सतत यादृच्छिक घटनाओं के लिए मूलभूत प्रतिरूपों के रूप में द्विपद और सामान्य वितरणों का अध्ययन करें",
+              "keyConcepts": [
+                "द्विपद बंटन",
+                "द्विपद शर्तें",
+                "द्विपद का सामान्य सन्निकटन",
+                "ज्यामितीय बंटन",
+                "एकसमान बंटन"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعات الاحتمالية",
+              "description": "ادرس التوزيعات الاحتمالية الرئيسية — ذات الحدين والطبيعي وبواسون — وكيفية نمذجة الظواهر العشوائية",
+              "keyConcepts": [
+                "التوزيع ذو الحدين",
+                "شروط ذي الحدين",
+                "التقريب الطبيعي لذي الحدين",
+                "التوزيع الهندسي",
+                "التوزيع المنتظم"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Binomial distribution",
+            "Binomial conditions",
+            "Normal approximation to binomial",
+            "Geometric distribution",
+            "Uniform distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sampling-and-estimation",
+      "translations": {
+        "en": {
+          "name": "Sampling & Estimation",
+          "description": "Learn how to draw reliable conclusions about populations from samples using proper sampling techniques, the Central Limit Theorem, and confidence intervals"
+        },
+        "ru": {
+          "name": "Выборка и оценивание",
+          "description": "Научитесь делать надёжные выводы о генеральных совокупностях на основе выборок, используя корректные методы отбора, Центральную предельную теорему и доверительные интервалы"
+        },
+        "zh": {
+          "name": "抽样与估计",
+          "description": "学习如何使用正确的抽样技术、中心极限定理和置信区间从样本中得出关于总体的可靠结论"
+        },
+        "es": {
+          "name": "Muestreo y estimación",
+          "description": "Aprenda a obtener conclusiones confiables sobre poblaciones a partir de muestras utilizando técnicas de muestreo adecuadas, el Teorema Central del Límite e intervalos de confianza"
+        },
+        "de": {
+          "name": "Stichproben und Schätzung",
+          "description": "Verstehen Sie, wie Stichproben gezogen werden, was Stichprobenverteilungen sind und wie man aus Stichprobendaten auf Populationsparameter schließt"
+        },
+        "fr": {
+          "name": "Échantillonnage et estimation",
+          "description": "Comprenez les méthodes d'échantillonnage et les principes de l'estimation statistique"
+        },
+        "ja": {
+          "name": "標本抽出と推定",
+          "description": "標本抽出法、標本分布、中心極限定理、信頼区間、誤差の範囲を学ぶ"
+        },
+        "cs": {
+          "name": "Výběr a odhad",
+          "description": "Naučte se vyvozovat spolehlivé závěry o populacích z výběrů pomocí správných technik výběru, centrální limitní věty a intervalů spolehlivosti"
+        },
+        "hi": {
+          "name": "प्रतिचयन और अनुमान",
+          "description": "उचित प्रतिचयन तकनीकों, केंद्रीय सीमा प्रमेय और विश्वास अंतरालों का उपयोग करके प्रतिदर्शों से जनसंख्या के बारे में विश्वसनीय निष्कर्ष निकालना सीखें"
+        },
+        "ar": {
+          "name": "المعاينة والتقدير",
+          "description": "تعلّم كيف تُستخدم العينات لاستدلال معلمات المجتمع الإحصائي عبر فترات الثقة وتوزيعات المعاينة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "sampling-methods",
+          "translations": {
+            "en": {
+              "name": "Sampling Methods",
+              "description": "Compare random and non-random sampling methods, understand bias, and learn how proper sampling design ensures representative data",
+              "keyConcepts": [
+                "Simple random sample",
+                "Stratified sampling",
+                "Cluster sampling",
+                "Systematic sampling",
+                "Convenience sampling",
+                "Sampling bias"
+              ]
+            },
+            "ru": {
+              "name": "Методы выборки",
+              "description": "Сравните случайные и неслучайные методы выборки, поймите смещение и узнайте, как правильная схема выборки обеспечивает репрезентативность данных",
+              "keyConcepts": [
+                "Простая случайная выборка",
+                "Стратифицированная выборка",
+                "Кластерная выборка",
+                "Систематическая выборка",
+                "Выборка удобства",
+                "Ошибка выборки"
+              ]
+            },
+            "zh": {
+              "name": "抽样方法",
+              "description": "比较随机和非随机抽样方法，理解偏差，学习正确的抽样设计如何确保数据的代表性",
+              "keyConcepts": [
+                "简单随机抽样",
+                "分层抽样",
+                "整群抽样",
+                "系统抽样",
+                "便利抽样",
+                "抽样偏倚"
+              ]
+            },
+            "es": {
+              "name": "Métodos de muestreo",
+              "description": "Compare métodos de muestreo aleatorios y no aleatorios, comprenda el sesgo y aprenda cómo un diseño de muestreo adecuado garantiza datos representativos",
+              "keyConcepts": [
+                "Muestra aleatoria simple",
+                "Muestreo estratificado",
+                "Muestreo por conglomerados",
+                "Muestreo sistemático",
+                "Muestreo por conveniencia",
+                "Sesgo de muestreo"
+              ]
+            },
+            "de": {
+              "name": "Stichprobenverfahren",
+              "description": "Vergleichen Sie einfache Zufallsstichproben, geschichtete, Klumpen- und Gelegenheitsstichproben und ihre Auswirkungen auf die Aussagekraft der Ergebnisse",
+              "keyConcepts": [
+                "Einfache Zufallsstichprobe",
+                "Geschichtete Stichprobe",
+                "Klumpenstichprobe",
+                "Systematische Stichprobe",
+                "Gelegenheitsstichprobe",
+                "Stichprobenverzerrung"
+              ]
+            },
+            "fr": {
+              "name": "Méthodes d'échantillonnage",
+              "description": "Découvrez les principales méthodes d'échantillonnage : aléatoire simple, stratifié, par grappes et systématique",
+              "keyConcepts": [
+                "Échantillon aléatoire simple",
+                "Échantillonnage stratifié",
+                "Échantillonnage en grappes",
+                "Échantillonnage systématique",
+                "Échantillonnage de commodité",
+                "Biais d'échantillonnage"
+              ]
+            },
+            "ja": {
+              "name": "標本抽出法",
+              "description": "単純無作為抽出、層化抽出、系統抽出、クラスター抽出を学ぶ",
+              "keyConcepts": [
+                "単純無作為標本",
+                "層化抽出",
+                "クラスター抽出",
+                "系統抽出",
+                "便宜的抽出",
+                "標本偏り"
+              ]
+            },
+            "cs": {
+              "name": "Metody výběru",
+              "description": "Porovnejte náhodné a nenáhodné metody výběru, pochopte zkreslení a naučte se, jak správný design výběru zajišťuje reprezentativní data",
+              "keyConcepts": [
+                "Prostý náhodný výběr",
+                "Stratifikovaný výběr",
+                "Shlukový výběr",
+                "Systematický výběr",
+                "Výběr z pohodlí",
+                "Výběrová chyba"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिचयन विधियाँ",
+              "description": "यादृच्छिक और गैर-यादृच्छिक प्रतिचयन विधियों की तुलना करें, पूर्वाग्रह को समझें, और जानें कि उचित प्रतिचयन डिज़ाइन प्रतिनिधि डेटा कैसे सुनिश्चित करता है",
+              "keyConcepts": [
+                "सरल यादृच्छिक प्रतिदर्श",
+                "स्तरीकृत प्रतिचयन",
+                "सामूहिक प्रतिचयन",
+                "क्रमबद्ध प्रतिचयन",
+                "सुविधा प्रतिचयन",
+                "प्रतिचयन अभिनति"
+              ]
+            },
+            "ar": {
+              "name": "طرق المعاينة",
+              "description": "دراسة طرق المعاينة المختلفة: العشوائية البسيطة والطبقية والعنقودية والمنتظمة ومزاياها وعيوبها",
+              "keyConcepts": [
+                "عينة عشوائية بسيطة",
+                "المعاينة الطبقية",
+                "المعاينة العنقودية",
+                "المعاينة المنتظمة",
+                "معاينة الملاءمة",
+                "تحيز المعاينة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Simple random sample",
+            "Stratified sampling",
+            "Cluster sampling",
+            "Systematic sampling",
+            "Convenience sampling",
+            "Sampling bias"
+          ]
+        },
+        {
+          "id": "sampling-distributions",
+          "translations": {
+            "en": {
+              "name": "Sampling Distributions",
+              "description": "Understand how sample statistics vary from sample to sample and how the sampling distribution of the sample mean behaves",
+              "keyConcepts": [
+                "Sampling variability",
+                "Sampling distribution of the mean",
+                "Standard error",
+                "Unbiased estimator",
+                "Sample size effect"
+              ]
+            },
+            "ru": {
+              "name": "Выборочные распределения",
+              "description": "Поймите, как выборочные статистики варьируются от выборки к выборке и как ведёт себя выборочное распределение среднего",
+              "keyConcepts": [
+                "Выборочная изменчивость",
+                "Выборочное распределение среднего",
+                "Стандартная ошибка",
+                "Несмещённая оценка",
+                "Влияние размера выборки"
+              ]
+            },
+            "zh": {
+              "name": "抽样分布",
+              "description": "理解样本统计量如何在不同样本间变化，以及样本均值的抽样分布如何表现",
+              "keyConcepts": [
+                "抽样变异",
+                "样本均值的抽样分布",
+                "标准误",
+                "无偏估计量",
+                "样本量效应"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones muestrales",
+              "description": "Comprenda cómo los estadísticos muestrales varían de muestra a muestra y cómo se comporta la distribución muestral de la media",
+              "keyConcepts": [
+                "Variabilidad muestral",
+                "Distribución muestral de la media",
+                "Error estándar",
+                "Estimador insesgado",
+                "Efecto del tamaño de muestra"
+              ]
+            },
+            "de": {
+              "name": "Stichprobenverteilungen",
+              "description": "Verstehen Sie, wie die Verteilung von Stichprobenkennwerten aussieht und warum sie das Fundament der statistischen Inferenz bildet",
+              "keyConcepts": [
+                "Stichprobenvariabilität",
+                "Stichprobenverteilung des Mittelwerts",
+                "Standardfehler",
+                "Erwartungstreuer Schätzer",
+                "Stichprobengrößeneffekt"
+              ]
+            },
+            "fr": {
+              "name": "Distributions d'échantillonnage",
+              "description": "Étudiez la distribution de la moyenne et de la proportion d'échantillon et leurs propriétés",
+              "keyConcepts": [
+                "Variabilité d'échantillonnage",
+                "Distribution d'échantillonnage de la moyenne",
+                "Erreur type",
+                "Estimateur sans biais",
+                "Effet de la taille d'échantillon"
+              ]
+            },
+            "ja": {
+              "name": "標本分布",
+              "description": "統計量の標本分布の概念と標準誤差を理解する",
+              "keyConcepts": [
+                "標本変動",
+                "標本平均の標本分布",
+                "標準誤差",
+                "不偏推定量",
+                "標本サイズの影響"
+              ]
+            },
+            "cs": {
+              "name": "Výběrová rozdělení",
+              "description": "Pochopte, jak se výběrové statistiky liší od výběru k výběru a jak se chová výběrové rozdělení průměru",
+              "keyConcepts": [
+                "Výběrová variabilita",
+                "Výběrové rozdělení průměru",
+                "Standardní chyba",
+                "Nestranný odhad",
+                "Efekt velikosti výběru"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिचयन वितरण",
+              "description": "समझें कि प्रतिदर्श सांख्यिकी प्रतिदर्श-दर-प्रतिदर्श कैसे भिन्न होती है और प्रतिदर्श माध्य का प्रतिचयन वितरण कैसे व्यवहार करता है",
+              "keyConcepts": [
+                "प्रतिचयन परिवर्तनशीलता",
+                "माध्य का प्रतिचयन बंटन",
+                "मानक त्रुटि",
+                "निष्पक्ष आकलक",
+                "प्रतिदर्श आकार प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "توزيعات المعاينة",
+              "description": "فهم توزيع المعاينة لمتوسط العينة وخصائصه وعلاقته بحجم العينة",
+              "keyConcepts": [
+                "التباين العيني",
+                "توزيع المعاينة للمتوسط",
+                "الخطأ المعياري",
+                "مقدّر غير متحيز",
+                "تأثير حجم العينة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Sampling variability",
+            "Sampling distribution of the mean",
+            "Standard error",
+            "Unbiased estimator",
+            "Sample size effect"
+          ]
+        },
+        {
+          "id": "central-limit-theorem",
+          "translations": {
+            "en": {
+              "name": "Central Limit Theorem",
+              "description": "Master the most important theorem in statistics: how the distribution of sample means becomes approximately normal regardless of the population shape",
+              "keyConcepts": [
+                "Central Limit Theorem statement",
+                "Sample size conditions",
+                "Normal approximation",
+                "Standard error of the mean",
+                "Practical significance"
+              ]
+            },
+            "ru": {
+              "name": "Центральная предельная теорема",
+              "description": "Освойте важнейшую теорему статистики: как распределение выборочных средних становится приблизительно нормальным независимо от формы генеральной совокупности",
+              "keyConcepts": [
+                "Формулировка ЦПТ",
+                "Условия размера выборки",
+                "Нормальное приближение",
+                "Стандартная ошибка среднего",
+                "Практическая значимость"
+              ]
+            },
+            "zh": {
+              "name": "中心极限定理",
+              "description": "掌握统计学中最重要的定理：无论总体分布形态如何，样本均值的分布如何趋近正态分布",
+              "keyConcepts": [
+                "中心极限定理表述",
+                "样本量条件",
+                "正态近似",
+                "均值标准误",
+                "实际意义"
+              ]
+            },
+            "es": {
+              "name": "Teorema Central del Límite",
+              "description": "Domine el teorema más importante de la estadística: cómo la distribución de las medias muestrales se aproxima a la normal independientemente de la forma de la población",
+              "keyConcepts": [
+                "Enunciado del Teorema Central del Límite",
+                "Condiciones de tamaño de muestra",
+                "Aproximación normal",
+                "Error estándar de la media",
+                "Significancia práctica"
+              ]
+            },
+            "de": {
+              "name": "Zentraler Grenzwertsatz",
+              "description": "Beherrschen Sie den Zentralen Grenzwertsatz als Schlüsseltheorem, das erklärt, warum die Normalverteilung in der Statistik eine so zentrale Rolle spielt",
+              "keyConcepts": [
+                "Zentraler Grenzwertsatz",
+                "Stichprobengrößenbedingungen",
+                "Normalapproximation",
+                "Standardfehler des Mittelwerts",
+                "Praktische Signifikanz"
+              ]
+            },
+            "fr": {
+              "name": "Théorème central limite",
+              "description": "Comprenez le théorème central limite et son importance fondamentale pour l'inférence statistique",
+              "keyConcepts": [
+                "Énoncé du théorème central limite",
+                "Conditions de taille d'échantillon",
+                "Approximation normale",
+                "Erreur type de la moyenne",
+                "Signification pratique"
+              ]
+            },
+            "ja": {
+              "name": "中心極限定理",
+              "description": "中心極限定理の内容と統計的推測への応用を学ぶ",
+              "keyConcepts": [
+                "中心極限定理の主張",
+                "標本サイズの条件",
+                "正規近似",
+                "平均の標準誤差",
+                "実質的有意性"
+              ]
+            },
+            "cs": {
+              "name": "Centrální limitní věta",
+              "description": "Osvojte si nejdůležitější větu statistiky: jak se rozdělení výběrových průměrů blíží normálnímu rozdělení bez ohledu na tvar populace",
+              "keyConcepts": [
+                "Formulace centrální limitní věty",
+                "Podmínky velikosti výběru",
+                "Normální aproximace",
+                "Standardní chyba průměru",
+                "Praktická významnost"
+              ]
+            },
+            "hi": {
+              "name": "केंद्रीय सीमा प्रमेय",
+              "description": "सांख्यिकी के सबसे महत्वपूर्ण प्रमेय में निपुणता प्राप्त करें: जनसंख्या के आकार की परवाह किए बिना प्रतिदर्श माध्यों का वितरण लगभग सामान्य कैसे हो जाता है",
+              "keyConcepts": [
+                "केंद्रीय सीमा प्रमेय कथन",
+                "प्रतिदर्श आकार शर्तें",
+                "सामान्य सन्निकटन",
+                "माध्य की मानक त्रुटि",
+                "व्यावहारिक सार्थकता"
+              ]
+            },
+            "ar": {
+              "name": "نظرية الحد المركزي",
+              "description": "فهم نظرية الحد المركزي وكيف يقترب توزيع متوسطات العينات من التوزيع الطبيعي مع زيادة حجم العينة",
+              "keyConcepts": [
+                "نص نظرية الحد المركزي",
+                "شروط حجم العينة",
+                "التقريب الطبيعي",
+                "الخطأ المعياري للمتوسط",
+                "الدلالة العملية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Central Limit Theorem statement",
+            "Sample size conditions",
+            "Normal approximation",
+            "Standard error of the mean",
+            "Practical significance"
+          ]
+        },
+        {
+          "id": "confidence-intervals",
+          "translations": {
+            "en": {
+              "name": "Confidence Intervals",
+              "description": "Construct and interpret confidence intervals for population means and proportions, and understand what a confidence level truly represents",
+              "keyConcepts": [
+                "Confidence interval formula",
+                "Confidence level",
+                "Critical value",
+                "Point estimate",
+                "Interval interpretation"
+              ]
+            },
+            "ru": {
+              "name": "Доверительные интервалы",
+              "description": "Стройте и интерпретируйте доверительные интервалы для средних и долей генеральной совокупности и понимайте, что на самом деле означает уровень доверия",
+              "keyConcepts": [
+                "Формула доверительного интервала",
+                "Уровень доверия",
+                "Критическое значение",
+                "Точечная оценка",
+                "Интерпретация интервала"
+              ]
+            },
+            "zh": {
+              "name": "置信区间",
+              "description": "构建和解释总体均值和比例的置信区间，理解置信水平的真正含义",
+              "keyConcepts": [
+                "置信区间公式",
+                "置信水平",
+                "临界值",
+                "点估计",
+                "区间解读"
+              ]
+            },
+            "es": {
+              "name": "Intervalos de confianza",
+              "description": "Construya e interprete intervalos de confianza para medias y proporciones poblacionales, y comprenda qué representa realmente un nivel de confianza",
+              "keyConcepts": [
+                "Fórmula del intervalo de confianza",
+                "Nivel de confianza",
+                "Valor crítico",
+                "Estimación puntual",
+                "Interpretación del intervalo"
+              ]
+            },
+            "de": {
+              "name": "Konfidenzintervalle",
+              "description": "Konstruieren und interpretieren Sie Konfidenzintervalle als Werkzeug zur Schätzung unbekannter Populationsparameter mit einem bestimmten Vertrauensniveau",
+              "keyConcepts": [
+                "Konfidenzintervallformel",
+                "Konfidenzniveau",
+                "Kritischer Wert",
+                "Punktschätzung",
+                "Intervallinterpretation"
+              ]
+            },
+            "fr": {
+              "name": "Intervalles de confiance",
+              "description": "Construisez et interprétez des intervalles de confiance pour estimer des paramètres de population",
+              "keyConcepts": [
+                "Formule de l'intervalle de confiance",
+                "Niveau de confiance",
+                "Valeur critique",
+                "Estimation ponctuelle",
+                "Interprétation de l'intervalle"
+              ]
+            },
+            "ja": {
+              "name": "信頼区間",
+              "description": "信頼区間の構成方法と正しい解釈を学ぶ",
+              "keyConcepts": [
+                "信頼区間の公式",
+                "信頼水準",
+                "臨界値",
+                "点推定",
+                "区間の解釈"
+              ]
+            },
+            "cs": {
+              "name": "Intervaly spolehlivosti",
+              "description": "Sestavte a interpretujte intervaly spolehlivosti pro populační průměry a podíly a pochopte, co skutečně představuje hladina spolehlivosti",
+              "keyConcepts": [
+                "Vzorec intervalu spolehlivosti",
+                "Hladina spolehlivosti",
+                "Kritická hodnota",
+                "Bodový odhad",
+                "Interpretace intervalu"
+              ]
+            },
+            "hi": {
+              "name": "विश्वास अंतराल",
+              "description": "जनसंख्या माध्यों और अनुपातों के लिए विश्वास अंतराल बनाएँ और उनकी व्याख्या करें, और समझें कि विश्वास स्तर वास्तव में क्या दर्शाता है",
+              "keyConcepts": [
+                "विश्वास अंतराल सूत्र",
+                "विश्वास स्तर",
+                "क्रांतिक मान",
+                "बिंदु आकलन",
+                "अंतराल व्याख्या"
+              ]
+            },
+            "ar": {
+              "name": "فترات الثقة",
+              "description": "بناء وتفسير فترات الثقة لمتوسط المجتمع والنسبة، وفهم مستوى الثقة",
+              "keyConcepts": [
+                "صيغة فاصل الثقة",
+                "مستوى الثقة",
+                "القيمة الحرجة",
+                "التقدير النقطي",
+                "تفسير الفاصل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Confidence interval formula",
+            "Confidence level",
+            "Critical value",
+            "Point estimate",
+            "Interval interpretation"
+          ]
+        },
+        {
+          "id": "margin-of-error",
+          "translations": {
+            "en": {
+              "name": "Margin of Error",
+              "description": "Calculate the margin of error, understand how sample size and confidence level affect interval width, and determine required sample sizes for desired precision",
+              "keyConcepts": [
+                "Margin of error formula",
+                "Sample size determination",
+                "Width of interval",
+                "Trade-off between confidence and precision",
+                "Practical considerations"
+              ]
+            },
+            "ru": {
+              "name": "Предел погрешности",
+              "description": "Вычисляйте предел погрешности, понимайте, как размер выборки и уровень доверия влияют на ширину интервала, и определяйте необходимый объём выборки для заданной точности",
+              "keyConcepts": [
+                "Формула предела погрешности",
+                "Определение размера выборки",
+                "Ширина интервала",
+                "Компромисс между доверием и точностью",
+                "Практические соображения"
+              ]
+            },
+            "zh": {
+              "name": "误差幅度",
+              "description": "计算误差幅度，理解样本量和置信水平如何影响区间宽度，确定达到期望精度所需的样本量",
+              "keyConcepts": [
+                "误差范围公式",
+                "样本量确定",
+                "区间宽度",
+                "置信度与精度的权衡",
+                "实际考虑"
+              ]
+            },
+            "es": {
+              "name": "Margen de error",
+              "description": "Calcule el margen de error, comprenda cómo el tamaño de muestra y el nivel de confianza afectan la amplitud del intervalo, y determine los tamaños de muestra necesarios",
+              "keyConcepts": [
+                "Fórmula del margen de error",
+                "Determinación del tamaño de muestra",
+                "Amplitud del intervalo",
+                "Equilibrio entre confianza y precisión",
+                "Consideraciones prácticas"
+              ]
+            },
+            "de": {
+              "name": "Fehlermarge",
+              "description": "Berechnen Sie die Fehlermarge und verstehen Sie, welche Faktoren — Stichprobengröße, Konfidenzniveau und Streuung — ihre Größe beeinflussen",
+              "keyConcepts": [
+                "Fehlerspannenformel",
+                "Stichprobengrößenbestimmung",
+                "Intervallbreite",
+                "Abwägung zwischen Konfidenz und Präzision",
+                "Praktische Erwägungen"
+              ]
+            },
+            "fr": {
+              "name": "Marge d'erreur",
+              "description": "Calculez la marge d'erreur et comprenez les facteurs qui influencent la précision d'une estimation",
+              "keyConcepts": [
+                "Formule de la marge d'erreur",
+                "Détermination de la taille d'échantillon",
+                "Largeur de l'intervalle",
+                "Compromis confiance-précision",
+                "Considérations pratiques"
+              ]
+            },
+            "ja": {
+              "name": "誤差の範囲",
+              "description": "誤差の範囲の計算と標本サイズの決定を理解する",
+              "keyConcepts": [
+                "誤差の範囲の公式",
+                "標本サイズの決定",
+                "区間の幅",
+                "信頼度と精度のトレードオフ",
+                "実務上の考慮"
+              ]
+            },
+            "cs": {
+              "name": "Chyba odhadu",
+              "description": "Vypočtěte chybu odhadu, pochopte, jak velikost výběru a hladina spolehlivosti ovlivňují šířku intervalu, a určete potřebnou velikost výběru",
+              "keyConcepts": [
+                "Vzorec chyby odhadu",
+                "Určení velikosti výběru",
+                "Šířka intervalu",
+                "Kompromis mezi spolehlivostí a přesností",
+                "Praktické úvahy"
+              ]
+            },
+            "hi": {
+              "name": "त्रुटि सीमा",
+              "description": "त्रुटि सीमा की गणना करें, समझें कि प्रतिदर्श आकार और विश्वास स्तर अंतराल की चौड़ाई को कैसे प्रभावित करते हैं, और वांछित परिशुद्धता के लिए आवश्यक प्रतिदर्श आकार निर्धारित करें",
+              "keyConcepts": [
+                "त्रुटि सीमा सूत्र",
+                "प्रतिदर्श आकार निर्धारण",
+                "अंतराल की चौड़ाई",
+                "विश्वास और परिशुद्धता के बीच संतुलन",
+                "व्यावहारिक विचार"
+              ]
+            },
+            "ar": {
+              "name": "هامش الخطأ",
+              "description": "حساب هامش الخطأ وفهم العوامل المؤثرة فيه كحجم العينة ومستوى الثقة",
+              "keyConcepts": [
+                "صيغة هامش الخطأ",
+                "تحديد حجم العينة",
+                "عرض الفاصل",
+                "المفاضلة بين الثقة والدقة",
+                "اعتبارات عملية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Margin of error formula",
+            "Sample size determination",
+            "Width of interval",
+            "Trade-off between confidence and precision",
+            "Practical considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hypothesis-testing",
+      "translations": {
+        "en": {
+          "name": "Hypothesis Testing",
+          "description": "Learn the formal framework for making statistical decisions, from formulating hypotheses to interpreting p-values and drawing conclusions"
+        },
+        "ru": {
+          "name": "Проверка гипотез",
+          "description": "Изучите формальную основу принятия статистических решений — от формулировки гипотез до интерпретации p-значений и формулирования выводов"
+        },
+        "zh": {
+          "name": "假设检验",
+          "description": "学习做出统计决策的正式框架，从建立假设到解释p值和得出结论"
+        },
+        "es": {
+          "name": "Prueba de hipótesis",
+          "description": "Aprenda el marco formal para la toma de decisiones estadísticas, desde la formulación de hipótesis hasta la interpretación de valores p y la obtención de conclusiones"
+        },
+        "de": {
+          "name": "Hypothesentest",
+          "description": "Lernen Sie den formalen Rahmen für das Testen statistischer Behauptungen kennen, einschließlich Null- und Alternativhypothese, p-Werte und Testentscheidungen"
+        },
+        "fr": {
+          "name": "Tests d'hypothèses",
+          "description": "Maîtrisez la logique et les procédures des tests d'hypothèses statistiques"
+        },
+        "ja": {
+          "name": "仮説検定",
+          "description": "帰無仮説と対立仮説の設定、検定統計量、p値の解釈を学ぶ"
+        },
+        "cs": {
+          "name": "Testování hypotéz",
+          "description": "Naučte se formální rámec pro statistické rozhodování, od formulace hypotéz po interpretaci p-hodnot a vyvozování závěrů"
+        },
+        "hi": {
+          "name": "परिकल्पना परीक्षण",
+          "description": "सांख्यिकीय निर्णय लेने की औपचारिक रूपरेखा सीखें, परिकल्पनाओं के निर्माण से लेकर p-मानों की व्याख्या और निष्कर्ष निकालने तक"
+        },
+        "ar": {
+          "name": "اختبار الفرضيات",
+          "description": "أتقن المنهج الاستدلالي لاتخاذ القرارات الإحصائية: صياغة الفرضيات وإحصاء الاختبار والقيمة الاحتمالية وأخطاء النوعين"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "null-and-alternative-hypotheses",
+          "translations": {
+            "en": {
+              "name": "Null & Alternative Hypotheses",
+              "description": "Formulate null and alternative hypotheses correctly and understand the logical structure of hypothesis testing",
+              "keyConcepts": [
+                "Null hypothesis",
+                "Alternative hypothesis",
+                "One-tailed test",
+                "Two-tailed test",
+                "Test statistic",
+                "Statistical claim"
+              ]
+            },
+            "ru": {
+              "name": "Нулевая и альтернативная гипотезы",
+              "description": "Правильно формулируйте нулевую и альтернативную гипотезы и понимайте логическую структуру проверки гипотез",
+              "keyConcepts": [
+                "Нулевая гипотеза",
+                "Альтернативная гипотеза",
+                "Односторонний критерий",
+                "Двусторонний критерий",
+                "Тестовая статистика",
+                "Статистическое утверждение"
+              ]
+            },
+            "zh": {
+              "name": "零假设与备择假设",
+              "description": "正确地构建零假设和备择假设，理解假设检验的逻辑结构",
+              "keyConcepts": [
+                "零假设",
+                "备择假设",
+                "单尾检验",
+                "双尾检验",
+                "检验统计量",
+                "统计声明"
+              ]
+            },
+            "es": {
+              "name": "Hipótesis nula y alternativa",
+              "description": "Formule correctamente las hipótesis nula y alternativa y comprenda la estructura lógica de la prueba de hipótesis",
+              "keyConcepts": [
+                "Hipótesis nula",
+                "Hipótesis alternativa",
+                "Prueba unilateral",
+                "Prueba bilateral",
+                "Estadístico de prueba",
+                "Afirmación estadística"
+              ]
+            },
+            "de": {
+              "name": "Null- und Alternativhypothese",
+              "description": "Formulieren Sie Null- und Alternativhypothesen und verstehen Sie deren Rolle im Rahmen des Hypothesentests",
+              "keyConcepts": [
+                "Nullhypothese",
+                "Alternativhypothese",
+                "Einseitiger Test",
+                "Zweiseitiger Test",
+                "Teststatistik",
+                "Statistische Behauptung"
+              ]
+            },
+            "fr": {
+              "name": "Hypothèses nulle et alternative",
+              "description": "Formulez correctement les hypothèses nulle et alternative pour différents types de tests statistiques",
+              "keyConcepts": [
+                "Hypothèse nulle",
+                "Hypothèse alternative",
+                "Test unilatéral",
+                "Test bilatéral",
+                "Statistique de test",
+                "Affirmation statistique"
+              ]
+            },
+            "ja": {
+              "name": "帰無仮説と対立仮説",
+              "description": "帰無仮説と対立仮説の設定方法を学ぶ",
+              "keyConcepts": [
+                "帰無仮説",
+                "対立仮説",
+                "片側検定",
+                "両側検定",
+                "検定統計量",
+                "統計的主張"
+              ]
+            },
+            "cs": {
+              "name": "Nulová a alternativní hypotéza",
+              "description": "Správně formulujte nulovou a alternativní hypotézu a pochopte logickou strukturu testování hypotéz",
+              "keyConcepts": [
+                "Nulová hypotéza",
+                "Alternativní hypotéza",
+                "Jednostranný test",
+                "Oboustranný test",
+                "Testová statistika",
+                "Statistické tvrzení"
+              ]
+            },
+            "hi": {
+              "name": "शून्य और वैकल्पिक परिकल्पनाएँ",
+              "description": "शून्य और वैकल्पिक परिकल्पनाओं को सही ढंग से तैयार करें और परिकल्पना परीक्षण की तार्किक संरचना को समझें",
+              "keyConcepts": [
+                "शून्य परिकल्पना",
+                "वैकल्पिक परिकल्पना",
+                "एकतरफ़ा परीक्षण",
+                "दोतरफ़ा परीक्षण",
+                "परीक्षण सांख्यिकी",
+                "सांख्यिकीय दावा"
+              ]
+            },
+            "ar": {
+              "name": "الفرضية الصفرية والفرضية البديلة",
+              "description": "صياغة الفرضية الصفرية والبديلة بشكل صحيح والتمييز بين الاختبارات أحادية وثنائية الطرف",
+              "keyConcepts": [
+                "فرضية العدم",
+                "الفرضية البديلة",
+                "اختبار أحادي الطرف",
+                "اختبار ثنائي الطرف",
+                "إحصائية الاختبار",
+                "ادّعاء إحصائي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Null hypothesis",
+            "Alternative hypothesis",
+            "One-tailed test",
+            "Two-tailed test",
+            "Test statistic",
+            "Statistical claim"
+          ]
+        },
+        {
+          "id": "p-values",
+          "translations": {
+            "en": {
+              "name": "P-Values",
+              "description": "Calculate and interpret p-values as the probability of observing results as extreme as the data under the null hypothesis",
+              "keyConcepts": [
+                "P-value definition",
+                "P-value interpretation",
+                "Small vs large p-values",
+                "Statistical vs practical significance",
+                "Common misconceptions"
+              ]
+            },
+            "ru": {
+              "name": "P-значения",
+              "description": "Вычисляйте и интерпретируйте p-значения как вероятность наблюдения результатов, столь же экстремальных как данные, при условии истинности нулевой гипотезы",
+              "keyConcepts": [
+                "Определение p-значения",
+                "Интерпретация p-значения",
+                "Малые и большие p-значения",
+                "Статистическая и практическая значимость",
+                "Распространённые заблуждения"
+              ]
+            },
+            "zh": {
+              "name": "P值",
+              "description": "计算和解释p值，即在零假设下观察到与数据一样极端或更极端结果的概率",
+              "keyConcepts": [
+                "P值定义",
+                "P值解读",
+                "小P值与大P值",
+                "统计显著性与实际显著性",
+                "常见误解"
+              ]
+            },
+            "es": {
+              "name": "Valores p",
+              "description": "Calcule e interprete los valores p como la probabilidad de observar resultados tan extremos como los datos bajo la hipótesis nula",
+              "keyConcepts": [
+                "Definición del valor p",
+                "Interpretación del valor p",
+                "Valores p pequeños vs grandes",
+                "Significancia estadística vs práctica",
+                "Concepciones erróneas comunes"
+              ]
+            },
+            "de": {
+              "name": "P-Werte",
+              "description": "Berechnen und interpretieren Sie p-Werte als Maß für die Stärke der Evidenz gegen die Nullhypothese",
+              "keyConcepts": [
+                "P-Wert-Definition",
+                "P-Wert-Interpretation",
+                "Kleine vs. große p-Werte",
+                "Statistische vs. praktische Signifikanz",
+                "Häufige Missverständnisse"
+              ]
+            },
+            "fr": {
+              "name": "Valeurs p",
+              "description": "Calculez et interprétez les valeurs p comme mesure de la force des preuves contre l'hypothèse nulle",
+              "keyConcepts": [
+                "Définition de la valeur p",
+                "Interprétation de la valeur p",
+                "Petites vs grandes valeurs p",
+                "Signification statistique vs pratique",
+                "Idées fausses courantes"
+              ]
+            },
+            "ja": {
+              "name": "p値",
+              "description": "p値の定義、計算、解釈と誤用の回避を学ぶ",
+              "keyConcepts": [
+                "P値の定義",
+                "P値の解釈",
+                "小さいP値と大きいP値",
+                "統計的有意性と実質的有意性",
+                "よくある誤解"
+              ]
+            },
+            "cs": {
+              "name": "P-hodnoty",
+              "description": "Vypočtěte a interpretujte p-hodnoty jako pravděpodobnost pozorování výsledků stejně extrémních jako data za platnosti nulové hypotézy",
+              "keyConcepts": [
+                "Definice p-hodnoty",
+                "Interpretace p-hodnoty",
+                "Malé vs. velké p-hodnoty",
+                "Statistická vs. praktická významnost",
+                "Časté mylné představy"
+              ]
+            },
+            "hi": {
+              "name": "P-मान",
+              "description": "शून्य परिकल्पना के अंतर्गत डेटा जितने चरम परिणामों को देखने की प्रायिकता के रूप में p-मानों की गणना करें और उनकी व्याख्या करें",
+              "keyConcepts": [
+                "P-मान परिभाषा",
+                "P-मान व्याख्या",
+                "छोटे बनाम बड़े p-मान",
+                "सांख्यिकीय बनाम व्यावहारिक सार्थकता",
+                "सामान्य भ्रांतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "القيم الاحتمالية",
+              "description": "حساب وتفسير القيمة الاحتمالية (P-value) كمقياس لقوة الدليل ضد الفرضية الصفرية",
+              "keyConcepts": [
+                "تعريف القيمة الاحتمالية",
+                "تفسير القيمة الاحتمالية",
+                "قيم p صغيرة مقابل كبيرة",
+                "الدلالة الإحصائية مقابل العملية",
+                "المفاهيم الخاطئة الشائعة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "P-value definition",
+            "P-value interpretation",
+            "Small vs large p-values",
+            "Statistical vs practical significance",
+            "Common misconceptions"
+          ]
+        },
+        {
+          "id": "significance-levels",
+          "translations": {
+            "en": {
+              "name": "Significance Levels",
+              "description": "Choose appropriate significance levels, make reject or fail-to-reject decisions, and understand the relationship between alpha and p-values",
+              "keyConcepts": [
+                "Alpha level",
+                "Significance threshold",
+                "Rejecting the null",
+                "Failing to reject the null",
+                "Choosing alpha"
+              ]
+            },
+            "ru": {
+              "name": "Уровни значимости",
+              "description": "Выбирайте подходящие уровни значимости, принимайте решения об отклонении или неотклонении гипотезы и понимайте связь между альфа и p-значениями",
+              "keyConcepts": [
+                "Уровень альфа",
+                "Порог значимости",
+                "Отклонение нулевой гипотезы",
+                "Неотклонение нулевой гипотезы",
+                "Выбор уровня альфа"
+              ]
+            },
+            "zh": {
+              "name": "显著性水平",
+              "description": "选择合适的显著性水平，做出拒绝或未能拒绝的决策，理解alpha与p值之间的关系",
+              "keyConcepts": [
+                "α水平",
+                "显著性阈值",
+                "拒绝零假设",
+                "未拒绝零假设",
+                "选择α"
+              ]
+            },
+            "es": {
+              "name": "Niveles de significancia",
+              "description": "Elija niveles de significancia apropiados, tome decisiones de rechazo o no rechazo, y comprenda la relación entre alfa y los valores p",
+              "keyConcepts": [
+                "Nivel alfa",
+                "Umbral de significancia",
+                "Rechazo de la nula",
+                "No rechazo de la nula",
+                "Elección de alfa"
+              ]
+            },
+            "de": {
+              "name": "Signifikanzniveaus",
+              "description": "Verstehen Sie die Rolle des Signifikanzniveaus bei der Testentscheidung und den Zusammenhang mit Fehlern 1. und 2. Art",
+              "keyConcepts": [
+                "Alpha-Niveau",
+                "Signifikanzschwelle",
+                "Ablehnung der Nullhypothese",
+                "Nichtablehnung der Nullhypothese",
+                "Wahl von Alpha"
+              ]
+            },
+            "fr": {
+              "name": "Niveaux de significativité",
+              "description": "Choisissez et appliquez les seuils de significativité pour prendre des décisions statistiques",
+              "keyConcepts": [
+                "Niveau alpha",
+                "Seuil de signification",
+                "Rejet de l'hypothèse nulle",
+                "Non-rejet de l'hypothèse nulle",
+                "Choix d'alpha"
+              ]
+            },
+            "ja": {
+              "name": "有意水準",
+              "description": "有意水準の設定と統計的有意性の判定を理解する",
+              "keyConcepts": [
+                "有意水準α",
+                "有意性の閾値",
+                "帰無仮説の棄却",
+                "帰無仮説の非棄却",
+                "αの選択"
+              ]
+            },
+            "cs": {
+              "name": "Hladiny významnosti",
+              "description": "Zvolte vhodné hladiny významnosti, rozhodněte o zamítnutí či nezamítnutí a pochopte vztah mezi alfa a p-hodnotami",
+              "keyConcepts": [
+                "Hladina alfa",
+                "Práh významnosti",
+                "Zamítnutí nulové hypotézy",
+                "Nezamítnutí nulové hypotézy",
+                "Volba hladiny alfa"
+              ]
+            },
+            "hi": {
+              "name": "सार्थकता स्तर",
+              "description": "उपयुक्त सार्थकता स्तर चुनें, अस्वीकार या अस्वीकार-करने-में-असफल निर्णय लें, और अल्फ़ा तथा p-मानों के बीच संबंध को समझें",
+              "keyConcepts": [
+                "अल्फ़ा स्तर",
+                "सार्थकता सीमा",
+                "शून्य का निरसन",
+                "शून्य का अनिरसन",
+                "अल्फ़ा का चयन"
+              ]
+            },
+            "ar": {
+              "name": "مستويات الدلالة",
+              "description": "فهم مستوى الدلالة (ألفا) واتخاذ قرارات رفض أو قبول الفرضية الصفرية والأخطاء من النوعين الأول والثاني",
+              "keyConcepts": [
+                "مستوى ألفا",
+                "عتبة الدلالة",
+                "رفض فرضية العدم",
+                "عدم رفض فرضية العدم",
+                "اختيار ألفا"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Alpha level",
+            "Significance threshold",
+            "Rejecting the null",
+            "Failing to reject the null",
+            "Choosing alpha"
+          ]
+        },
+        {
+          "id": "type-i-and-type-ii-errors",
+          "translations": {
+            "en": {
+              "name": "Type I & Type II Errors",
+              "description": "Understand the two kinds of mistakes in hypothesis testing, their consequences, and the trade-off between them",
+              "keyConcepts": [
+                "Type I error (false positive)",
+                "Type II error (false negative)",
+                "Alpha and Type I error",
+                "Beta and Type II error",
+                "Error consequences"
+              ]
+            },
+            "ru": {
+              "name": "Ошибки I и II рода",
+              "description": "Поймите два вида ошибок при проверке гипотез, их последствия и компромисс между ними",
+              "keyConcepts": [
+                "Ошибка I рода (ложноположительная)",
+                "Ошибка II рода (ложноотрицательная)",
+                "Альфа и ошибка I рода",
+                "Бета и ошибка II рода",
+                "Последствия ошибок"
+              ]
+            },
+            "zh": {
+              "name": "第一类和第二类错误",
+              "description": "理解假设检验中的两类错误、它们的后果以及二者之间的权衡",
+              "keyConcepts": [
+                "第一类错误（假阳性）",
+                "第二类错误（假阴性）",
+                "α与第一类错误",
+                "β与第二类错误",
+                "错误后果"
+              ]
+            },
+            "es": {
+              "name": "Errores tipo I y tipo II",
+              "description": "Comprenda los dos tipos de errores en la prueba de hipótesis, sus consecuencias y el compromiso entre ambos",
+              "keyConcepts": [
+                "Error tipo I (falso positivo)",
+                "Error tipo II (falso negativo)",
+                "Alfa y error tipo I",
+                "Beta y error tipo II",
+                "Consecuencias de los errores"
+              ]
+            },
+            "de": {
+              "name": "Fehler 1. und 2. Art",
+              "description": "Verstehen Sie den Kompromiss zwischen falsch-positiven und falsch-negativen Ergebnissen und wie das Signifikanzniveau dieses Gleichgewicht steuert",
+              "keyConcepts": [
+                "Fehler 1. Art (falsch positiv)",
+                "Fehler 2. Art (falsch negativ)",
+                "Alpha und Fehler 1. Art",
+                "Beta und Fehler 2. Art",
+                "Fehlerkonsequenzen"
+              ]
+            },
+            "fr": {
+              "name": "Erreurs de type I et de type II",
+              "description": "Comprenez les risques d'erreur dans les tests d'hypothèses et la relation entre les deux types d'erreurs",
+              "keyConcepts": [
+                "Erreur de type I (faux positif)",
+                "Erreur de type II (faux négatif)",
+                "Alpha et erreur de type I",
+                "Bêta et erreur de type II",
+                "Conséquences des erreurs"
+              ]
+            },
+            "ja": {
+              "name": "第一種・第二種の過誤",
+              "description": "第一種の過誤と第二種の過誤の定義、それぞれのリスクを理解する",
+              "keyConcepts": [
+                "第一種の過誤（偽陽性）",
+                "第二種の過誤（偽陰性）",
+                "αと第一種の過誤",
+                "βと第二種の過誤",
+                "過誤の影響"
+              ]
+            },
+            "cs": {
+              "name": "Chyby I. a II. druhu",
+              "description": "Pochopte dva druhy chyb při testování hypotéz, jejich důsledky a kompromis mezi nimi",
+              "keyConcepts": [
+                "Chyba I. druhu (falešně pozitivní)",
+                "Chyba II. druhu (falešně negativní)",
+                "Alfa a chyba I. druhu",
+                "Beta a chyba II. druhu",
+                "Důsledky chyb"
+              ]
+            },
+            "hi": {
+              "name": "प्रकार I और प्रकार II त्रुटियाँ",
+              "description": "परिकल्पना परीक्षण में दो प्रकार की गलतियों, उनके परिणामों और उनके बीच के संतुलन को समझें",
+              "keyConcepts": [
+                "प्रकार I त्रुटि (मिथ्या-धनात्मक)",
+                "प्रकार II त्रुटि (मिथ्या-ऋणात्मक)",
+                "अल्फ़ा और प्रकार I त्रुटि",
+                "बीटा और प्रकार II त्रुटि",
+                "त्रुटि परिणाम"
+              ]
+            },
+            "ar": {
+              "name": "أخطاء النوع الأول والثاني",
+              "description": "ميّز بين الخطأ من النوع الأول (الرفض الخاطئ) والنوع الثاني (القبول الخاطئ) وعلاقتهما بقوة الاختبار",
+              "keyConcepts": [
+                "خطأ من النوع الأول (إيجابي كاذب)",
+                "خطأ من النوع الثاني (سلبي كاذب)",
+                "ألفا وخطأ النوع الأول",
+                "بيتا وخطأ النوع الثاني",
+                "عواقب الأخطاء"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Type I error (false positive)",
+            "Type II error (false negative)",
+            "Alpha and Type I error",
+            "Beta and Type II error",
+            "Error consequences"
+          ]
+        },
+        {
+          "id": "t-tests",
+          "translations": {
+            "en": {
+              "name": "T-Tests",
+              "description": "Conduct one-sample and two-sample t-tests to compare means when population standard deviations are unknown",
+              "keyConcepts": [
+                "Student's t-distribution",
+                "One-sample t-test",
+                "Two-sample t-test",
+                "Paired t-test",
+                "Degrees of freedom",
+                "T-test assumptions"
+              ]
+            },
+            "ru": {
+              "name": "T-критерии",
+              "description": "Проводите одновыборочные и двухвыборочные t-тесты для сравнения средних, когда стандартные отклонения генеральной совокупности неизвестны",
+              "keyConcepts": [
+                "t-распределение Стьюдента",
+                "t-критерий для одной выборки",
+                "t-критерий для двух выборок",
+                "Парный t-критерий",
+                "Степени свободы",
+                "Допущения t-критерия"
+              ]
+            },
+            "zh": {
+              "name": "t检验",
+              "description": "在总体标准差未知时进行单样本和双样本t检验来比较均值",
+              "keyConcepts": [
+                "学生t分布",
+                "单样本t检验",
+                "双样本t检验",
+                "配对t检验",
+                "自由度",
+                "t检验假设"
+              ]
+            },
+            "es": {
+              "name": "Pruebas t",
+              "description": "Realice pruebas t de una y dos muestras para comparar medias cuando las desviaciones estándar poblacionales son desconocidas",
+              "keyConcepts": [
+                "Distribución t de Student",
+                "Prueba t de una muestra",
+                "Prueba t de dos muestras",
+                "Prueba t pareada",
+                "Grados de libertad",
+                "Supuestos de la prueba t"
+              ]
+            },
+            "de": {
+              "name": "T-Tests",
+              "description": "Führen Sie Ein-Stichproben- und Zwei-Stichproben-t-Tests durch, um Hypothesen über Populationsmittelwerte bei kleinen Stichproben zu prüfen",
+              "keyConcepts": [
+                "Student-t-Verteilung",
+                "Einstichproben-t-Test",
+                "Zweistichproben-t-Test",
+                "Gepaarter t-Test",
+                "Freiheitsgrade",
+                "Annahmen des t-Tests"
+              ]
+            },
+            "fr": {
+              "name": "Tests t",
+              "description": "Appliquez les tests t pour comparer des moyennes dans des échantillons de petite taille",
+              "keyConcepts": [
+                "Distribution t de Student",
+                "Test t à un échantillon",
+                "Test t à deux échantillons",
+                "Test t apparié",
+                "Degrés de liberté",
+                "Hypothèses du test t"
+              ]
+            },
+            "ja": {
+              "name": "t検定",
+              "description": "一標本・二標本のt検定の実行と結果の解釈を学ぶ",
+              "keyConcepts": [
+                "スチューデントのt分布",
+                "1標本t検定",
+                "2標本t検定",
+                "対応のあるt検定",
+                "自由度",
+                "t検定の仮定"
+              ]
+            },
+            "cs": {
+              "name": "T-testy",
+              "description": "Proveďte jednovýběrové a dvouvýběrové t-testy pro porovnání průměrů, když jsou populační směrodatné odchylky neznámé",
+              "keyConcepts": [
+                "Studentovo t-rozdělení",
+                "Jednovýběrový t-test",
+                "Dvouvýběrový t-test",
+                "Párový t-test",
+                "Stupně volnosti",
+                "Předpoklady t-testu"
+              ]
+            },
+            "hi": {
+              "name": "T-परीक्षण",
+              "description": "जब जनसंख्या मानक विचलन अज्ञात हो तब माध्यों की तुलना के लिए एक-प्रतिदर्श और दो-प्रतिदर्श t-परीक्षण करें",
+              "keyConcepts": [
+                "स्टूडेंट का t-बंटन",
+                "एक-प्रतिदर्श t-परीक्षण",
+                "दो-प्रतिदर्श t-परीक्षण",
+                "युग्मित t-परीक्षण",
+                "स्वतंत्रता की कोटि",
+                "t-परीक्षण की मान्यताएँ"
+              ]
+            },
+            "ar": {
+              "name": "اختبارات ت",
+              "description": "إجراء اختبارات ت للعينة الواحدة وعينتين مستقلتين وعينتين مزدوجتين وتفسير نتائجها",
+              "keyConcepts": [
+                "توزيع t لستيودنت",
+                "اختبار t لعينة واحدة",
+                "اختبار t لعينتين",
+                "اختبار t المزدوج",
+                "درجات الحرية",
+                "افتراضات اختبار t"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Student's t-distribution",
+            "One-sample t-test",
+            "Two-sample t-test",
+            "Paired t-test",
+            "Degrees of freedom",
+            "T-test assumptions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-inference",
+      "translations": {
+        "en": {
+          "name": "Advanced Inference",
+          "description": "Extend your statistical toolkit with chi-square tests, analysis of variance, and practical considerations like effect size and statistical power"
+        },
+        "ru": {
+          "name": "Продвинутые методы вывода",
+          "description": "Расширьте свой статистический инструментарий с помощью критериев хи-квадрат, дисперсионного анализа и практических аспектов — размера эффекта и статистической мощности"
+        },
+        "zh": {
+          "name": "高级推断",
+          "description": "通过卡方检验、方差分析以及效应量和统计功效等实际考虑扩展你的统计工具箱"
+        },
+        "es": {
+          "name": "Inferencia avanzada",
+          "description": "Amplíe su conjunto de herramientas estadísticas con pruebas chi-cuadrado, análisis de varianza y consideraciones prácticas como el tamaño del efecto y la potencia estadística"
+        },
+        "de": {
+          "name": "Weiterführende Inferenzstatistik",
+          "description": "Erweitern Sie Ihr statistisches Repertoire um Chi-Quadrat-Tests, Varianzanalyse, nichtparametrische Verfahren und statistische Teststärke"
+        },
+        "fr": {
+          "name": "Inférence avancée",
+          "description": "Explorez des méthodes d'inférence statistique avancées pour des situations plus complexes"
+        },
+        "ja": {
+          "name": "発展的な推測",
+          "description": "カイ二乗検定、分散分析、ノンパラメトリック検定、効果量、検出力分析を学ぶ"
+        },
+        "cs": {
+          "name": "Pokročilá inference",
+          "description": "Rozšiřte svůj statistický aparát o chí-kvadrát testy, analýzu rozptylu a praktické aspekty jako velikost účinku a statistická síla"
+        },
+        "hi": {
+          "name": "उन्नत अनुमान",
+          "description": "काई-वर्ग परीक्षण, प्रसरण विश्लेषण, और प्रभाव आकार तथा सांख्यिकीय शक्ति जैसे व्यावहारिक विचारों के साथ अपने सांख्यिकीय उपकरणों का विस्तार करें"
+        },
+        "ar": {
+          "name": "الاستدلال المتقدم",
+          "description": "دراسة طرق الاستدلال الإحصائي المتقدمة بما في ذلك اختبار كاي تربيع وتحليل التباين وحجم الأثر"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "chi-square-tests",
+          "translations": {
+            "en": {
+              "name": "Chi-Square Tests",
+              "description": "Test associations between categorical variables using chi-square goodness-of-fit and chi-square tests of independence",
+              "keyConcepts": [
+                "Chi-square statistic",
+                "Goodness-of-fit test",
+                "Test of independence",
+                "Expected frequencies",
+                "Contingency table",
+                "Degrees of freedom"
+              ]
+            },
+            "ru": {
+              "name": "Критерии хи-квадрат",
+              "description": "Проверяйте связи между категориальными переменными с помощью критерия хи-квадрат согласия и критерия хи-квадрат независимости",
+              "keyConcepts": [
+                "Статистика хи-квадрат",
+                "Критерий согласия",
+                "Критерий независимости",
+                "Ожидаемые частоты",
+                "Таблица сопряжённости",
+                "Степени свободы"
+              ]
+            },
+            "zh": {
+              "name": "卡方检验",
+              "description": "使用卡方拟合优度检验和卡方独立性检验来检验分类变量之间的关联",
+              "keyConcepts": [
+                "卡方统计量",
+                "拟合优度检验",
+                "独立性检验",
+                "期望频率",
+                "列联表",
+                "自由度"
+              ]
+            },
+            "es": {
+              "name": "Pruebas chi-cuadrado",
+              "description": "Pruebe asociaciones entre variables categóricas usando la prueba de bondad de ajuste chi-cuadrado y la prueba de independencia chi-cuadrado",
+              "keyConcepts": [
+                "Estadístico chi-cuadrado",
+                "Prueba de bondad de ajuste",
+                "Prueba de independencia",
+                "Frecuencias esperadas",
+                "Tabla de contingencia",
+                "Grados de libertad"
+              ]
+            },
+            "de": {
+              "name": "Chi-Quadrat-Tests",
+              "description": "Wenden Sie den Chi-Quadrat-Test an, um Zusammenhänge zwischen kategorialen Variablen zu prüfen und beobachtete mit erwarteten Häufigkeiten zu vergleichen",
+              "keyConcepts": [
+                "Chi-Quadrat-Statistik",
+                "Anpassungstest",
+                "Unabhängigkeitstest",
+                "Erwartete Häufigkeiten",
+                "Kontingenztabelle",
+                "Freiheitsgrade"
+              ]
+            },
+            "fr": {
+              "name": "Tests du khi-deux",
+              "description": "Utilisez les tests du khi-deux pour analyser les relations entre variables catégorielles",
+              "keyConcepts": [
+                "Statistique du chi-carré",
+                "Test d'adéquation",
+                "Test d'indépendance",
+                "Fréquences attendues",
+                "Tableau de contingence",
+                "Degrés de liberté"
+              ]
+            },
+            "ja": {
+              "name": "カイ二乗検定",
+              "description": "適合度検定と独立性検定を用いたカテゴリデータの分析を学ぶ",
+              "keyConcepts": [
+                "カイ二乗統計量",
+                "適合度検定",
+                "独立性検定",
+                "期待度数",
+                "分割表",
+                "自由度"
+              ]
+            },
+            "cs": {
+              "name": "Chí-kvadrát testy",
+              "description": "Testujte asociace mezi kategoriálními proměnnými pomocí testu dobré shody a testu nezávislosti chí-kvadrát",
+              "keyConcepts": [
+                "Chí-kvadrát statistika",
+                "Test dobré shody",
+                "Test nezávislosti",
+                "Očekávané četnosti",
+                "Kontingenční tabulka",
+                "Stupně volnosti"
+              ]
+            },
+            "hi": {
+              "name": "काई-वर्ग परीक्षण",
+              "description": "काई-वर्ग अनुकूलन-की-अच्छाई और काई-वर्ग स्वतंत्रता परीक्षणों का उपयोग करके श्रेणीबद्ध चरों के बीच संबंधों का परीक्षण करें",
+              "keyConcepts": [
+                "काई-वर्ग सांख्यिकी",
+                "उपयुक्तता परीक्षण",
+                "स्वतंत्रता परीक्षण",
+                "अपेक्षित बारंबारता",
+                "आपात सारणी",
+                "स्वतंत्रता की कोटि"
+              ]
+            },
+            "ar": {
+              "name": "اختبارات كاي تربيع",
+              "description": "طبّق اختبار كاي تربيع لحسن المطابقة والاستقلال لتحليل البيانات النوعية",
+              "keyConcepts": [
+                "إحصائية مربع كاي",
+                "اختبار جودة المطابقة",
+                "اختبار الاستقلالية",
+                "التكرارات المتوقعة",
+                "جدول التوافق",
+                "درجات الحرية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Chi-square statistic",
+            "Goodness-of-fit test",
+            "Test of independence",
+            "Expected frequencies",
+            "Contingency table",
+            "Degrees of freedom"
+          ]
+        },
+        {
+          "id": "anova",
+          "translations": {
+            "en": {
+              "name": "ANOVA",
+              "description": "Compare means across three or more groups using one-way analysis of variance and understand when and why ANOVA is preferred over multiple t-tests",
+              "keyConcepts": [
+                "One-way ANOVA",
+                "F-statistic",
+                "Between-group variance",
+                "Within-group variance",
+                "ANOVA assumptions",
+                "Post-hoc tests"
+              ]
+            },
+            "ru": {
+              "name": "Дисперсионный анализ (ANOVA)",
+              "description": "Сравнивайте средние в трёх и более группах с помощью однофакторного дисперсионного анализа и понимайте, когда и почему ANOVA предпочтительнее множественных t-тестов",
+              "keyConcepts": [
+                "Однофакторный дисперсионный анализ",
+                "F-статистика",
+                "Межгрупповая дисперсия",
+                "Внутригрупповая дисперсия",
+                "Допущения ANOVA",
+                "Апостериорные тесты"
+              ]
+            },
+            "zh": {
+              "name": "方差分析",
+              "description": "使用单因素方差分析比较三个或更多组的均值，理解何时以及为何方差分析优于多次t检验",
+              "keyConcepts": [
+                "单因素方差分析",
+                "F统计量",
+                "组间方差",
+                "组内方差",
+                "方差分析假设",
+                "事后检验"
+              ]
+            },
+            "es": {
+              "name": "ANOVA",
+              "description": "Compare medias entre tres o más grupos usando el análisis de varianza de un factor y comprenda cuándo y por qué se prefiere ANOVA sobre múltiples pruebas t",
+              "keyConcepts": [
+                "ANOVA de un factor",
+                "Estadístico F",
+                "Varianza entre grupos",
+                "Varianza dentro de grupos",
+                "Supuestos del ANOVA",
+                "Pruebas post-hoc"
+              ]
+            },
+            "de": {
+              "name": "Varianzanalyse (ANOVA)",
+              "description": "Vergleichen Sie Mittelwerte von drei oder mehr Gruppen mithilfe der einfaktoriellen Varianzanalyse und verstehen Sie die Zerlegung der Gesamtstreuung",
+              "keyConcepts": [
+                "Einfaktorielle Varianzanalyse",
+                "F-Statistik",
+                "Zwischengruppenvarianz",
+                "Innergruppenvarianz",
+                "ANOVA-Annahmen",
+                "Post-hoc-Tests"
+              ]
+            },
+            "fr": {
+              "name": "ANOVA",
+              "description": "Appliquez l'analyse de la variance pour comparer les moyennes de trois groupes ou plus",
+              "keyConcepts": [
+                "ANOVA à un facteur",
+                "Statistique F",
+                "Variance intergroupe",
+                "Variance intragroupe",
+                "Hypothèses de l'ANOVA",
+                "Tests post-hoc"
+              ]
+            },
+            "ja": {
+              "name": "分散分析（ANOVA）",
+              "description": "複数群の平均を比較する一元配置分散分析を学ぶ",
+              "keyConcepts": [
+                "一元配置分散分析",
+                "F統計量",
+                "群間分散",
+                "群内分散",
+                "分散分析の仮定",
+                "事後検定"
+              ]
+            },
+            "cs": {
+              "name": "Analýza rozptylu (ANOVA)",
+              "description": "Porovnejte průměry tří a více skupin pomocí jednofaktorové analýzy rozptylu a pochopte, kdy a proč je ANOVA vhodnější než opakované t-testy",
+              "keyConcepts": [
+                "Jednofaktorová ANOVA",
+                "F-statistika",
+                "Meziskupinový rozptyl",
+                "Vnitroskupinový rozptyl",
+                "Předpoklady ANOVA",
+                "Post-hoc testy"
+              ]
+            },
+            "hi": {
+              "name": "ANOVA",
+              "description": "एकमार्गी प्रसरण विश्लेषण का उपयोग करके तीन या अधिक समूहों में माध्यों की तुलना करें और समझें कि ANOVA को कई t-परीक्षणों पर क्यों वरीयता दी जाती है",
+              "keyConcepts": [
+                "एकतरफ़ा विचरण विश्लेषण",
+                "F-सांख्यिकी",
+                "समूहों-के-बीच प्रसरण",
+                "समूह-के-भीतर प्रसरण",
+                "ANOVA की मान्यताएँ",
+                "पश्च-तदर्थ परीक्षण"
+              ]
+            },
+            "ar": {
+              "name": "تحليل التباين",
+              "description": "إجراء تحليل التباين أحادي الاتجاه لمقارنة متوسطات ثلاث مجموعات أو أكثر وتفسير جدول التحليل",
+              "keyConcepts": [
+                "تحليل التباين الأحادي",
+                "إحصائية F",
+                "التباين بين المجموعات",
+                "التباين داخل المجموعات",
+                "افتراضات تحليل التباين",
+                "اختبارات ما بعد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "One-way ANOVA",
+            "F-statistic",
+            "Between-group variance",
+            "Within-group variance",
+            "ANOVA assumptions",
+            "Post-hoc tests"
+          ]
+        },
+        {
+          "id": "nonparametric-tests",
+          "translations": {
+            "en": {
+              "name": "Nonparametric Tests",
+              "description": "Apply distribution-free statistical methods when data do not meet the assumptions required for parametric tests",
+              "keyConcepts": [
+                "Mann-Whitney U test",
+                "Wilcoxon signed-rank test",
+                "Kruskal-Wallis test",
+                "Rank-based methods",
+                "When to use nonparametric tests"
+              ]
+            },
+            "ru": {
+              "name": "Непараметрические критерии",
+              "description": "Применяйте непараметрические статистические методы, когда данные не удовлетворяют предположениям, необходимым для параметрических критериев",
+              "keyConcepts": [
+                "Критерий Манна — Уитни",
+                "Критерий знаковых рангов Уилкоксона",
+                "Критерий Краскела — Уоллиса",
+                "Ранговые методы",
+                "Когда применять непараметрические критерии"
+              ]
+            },
+            "zh": {
+              "name": "非参数检验",
+              "description": "当数据不满足参数检验所需的假设条件时，应用无分布假设的统计方法",
+              "keyConcepts": [
+                "曼-惠特尼U检验",
+                "威尔科克森符号秩检验",
+                "克鲁斯卡尔-沃利斯检验",
+                "秩方法",
+                "何时使用非参数检验"
+              ]
+            },
+            "es": {
+              "name": "Pruebas no paramétricas",
+              "description": "Aplique métodos estadísticos libres de distribución cuando los datos no cumplen los supuestos requeridos para las pruebas paramétricas",
+              "keyConcepts": [
+                "Prueba U de Mann-Whitney",
+                "Prueba de rangos con signo de Wilcoxon",
+                "Prueba de Kruskal-Wallis",
+                "Métodos basados en rangos",
+                "Cuándo usar pruebas no paramétricas"
+              ]
+            },
+            "de": {
+              "name": "Nichtparametrische Tests",
+              "description": "Lernen Sie verteilungsfreie Alternativen wie den Wilcoxon-Test und den Kruskal-Wallis-Test kennen, wenn die Voraussetzungen parametrischer Tests nicht erfüllt sind",
+              "keyConcepts": [
+                "Mann-Whitney-U-Test",
+                "Wilcoxon-Vorzeichen-Rang-Test",
+                "Kruskal-Wallis-Test",
+                "Rangbasierte Methoden",
+                "Wann nichtparametrische Tests verwenden"
+              ]
+            },
+            "fr": {
+              "name": "Tests non paramétriques",
+              "description": "Découvrez les tests statistiques qui ne reposent pas sur des hypothèses de distribution normale",
+              "keyConcepts": [
+                "Test U de Mann-Whitney",
+                "Test de Wilcoxon",
+                "Test de Kruskal-Wallis",
+                "Méthodes par rangs",
+                "Quand utiliser des tests non paramétriques"
+              ]
+            },
+            "ja": {
+              "name": "ノンパラメトリック検定",
+              "description": "分布の仮定を必要としない順位検定などの手法を概観する",
+              "keyConcepts": [
+                "マン・ホイットニーのU検定",
+                "ウィルコクソンの符号順位検定",
+                "クラスカル・ウォリス検定",
+                "順位法",
+                "ノンパラメトリック検定の使用時期"
+              ]
+            },
+            "cs": {
+              "name": "Neparametrické testy",
+              "description": "Aplikujte statistické metody nezávislé na rozdělení, když data nesplňují předpoklady parametrických testů",
+              "keyConcepts": [
+                "Mann-Whitneyho U test",
+                "Wilcoxonův test",
+                "Kruskal-Wallisův test",
+                "Metody založené na pořadí",
+                "Kdy použít neparametrické testy"
+              ]
+            },
+            "hi": {
+              "name": "अप्राचलिक परीक्षण",
+              "description": "जब डेटा प्राचलिक परीक्षणों के लिए आवश्यक पूर्वधारणाओं को पूरा नहीं करता तब वितरण-मुक्त सांख्यिकीय विधियाँ लागू करें",
+              "keyConcepts": [
+                "मान-व्हिटनी U परीक्षण",
+                "विल्कॉक्सन चिह्नित-क्रम परीक्षण",
+                "क्रस्कल-वालिस परीक्षण",
+                "क्रम-आधारित विधियाँ",
+                "अप्राचलिक परीक्षण कब उपयोग करें"
+              ]
+            },
+            "ar": {
+              "name": "الاختبارات اللامعلمية",
+              "description": "تعرّف على البدائل اللامعلمية — مان-ويتني وويلكوكسون وكروسكال-واليس — للبيانات التي لا تستوفي افتراضات الاختبارات المعلمية",
+              "keyConcepts": [
+                "اختبار مان-ويتني U",
+                "اختبار ويلكوكسون للرتب الموقعة",
+                "اختبار كروسكال-واليس",
+                "طرق قائمة على الرتب",
+                "متى نستخدم اختبارات لامعلمية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Mann-Whitney U test",
+            "Wilcoxon signed-rank test",
+            "Kruskal-Wallis test",
+            "Rank-based methods",
+            "When to use nonparametric tests"
+          ]
+        },
+        {
+          "id": "effect-size",
+          "translations": {
+            "en": {
+              "name": "Effect Size",
+              "description": "Go beyond p-values by measuring the magnitude of a statistical result using effect size metrics like Cohen's d and eta-squared",
+              "keyConcepts": [
+                "Cohen's d",
+                "Eta-squared",
+                "Small, medium, large effects",
+                "Practical significance",
+                "Reporting effect sizes"
+              ]
+            },
+            "ru": {
+              "name": "Размер эффекта",
+              "description": "Выйдите за рамки p-значений, измеряя величину статистического результата с помощью метрик размера эффекта, таких как d Коэна и эта-квадрат",
+              "keyConcepts": [
+                "d Коэна",
+                "Эта-квадрат",
+                "Малые, средние, большие эффекты",
+                "Практическая значимость",
+                "Представление размера эффекта"
+              ]
+            },
+            "zh": {
+              "name": "效应量",
+              "description": "超越p值，使用Cohen's d和eta平方等效应量指标来衡量统计结果的幅度",
+              "keyConcepts": [
+                "科恩d值",
+                "Eta平方",
+                "小、中、大效应",
+                "实际意义",
+                "报告效应量"
+              ]
+            },
+            "es": {
+              "name": "Tamaño del efecto",
+              "description": "Vaya más allá de los valores p midiendo la magnitud de un resultado estadístico con métricas como la d de Cohen y eta-cuadrado",
+              "keyConcepts": [
+                "d de Cohen",
+                "Eta cuadrado",
+                "Efectos pequeños, medianos, grandes",
+                "Significancia práctica",
+                "Informe del tamaño del efecto"
+              ]
+            },
+            "de": {
+              "name": "Effektstärke",
+              "description": "Berechnen und interpretieren Sie Effektstärken wie Cohens d und R², um die praktische Bedeutsamkeit statistischer Ergebnisse zu beurteilen",
+              "keyConcepts": [
+                "Cohens d",
+                "Eta-Quadrat",
+                "Kleine, mittlere, große Effekte",
+                "Praktische Signifikanz",
+                "Berichterstattung der Effektgröße"
+              ]
+            },
+            "fr": {
+              "name": "Taille de l'effet",
+              "description": "Calculez et interprétez les mesures de taille d'effet pour quantifier l'importance pratique des résultats",
+              "keyConcepts": [
+                "d de Cohen",
+                "Êta-carré",
+                "Effets petits, moyens, grands",
+                "Signification pratique",
+                "Communication de la taille d'effet"
+              ]
+            },
+            "ja": {
+              "name": "効果量",
+              "description": "コーエンのdなど効果量の指標の計算と解釈を学ぶ",
+              "keyConcepts": [
+                "コーエンのd",
+                "イータ二乗",
+                "小・中・大の効果",
+                "実質的有意性",
+                "効果量の報告"
+              ]
+            },
+            "cs": {
+              "name": "Velikost účinku",
+              "description": "Jděte za p-hodnoty měřením velikosti statistického výsledku pomocí metrik jako Cohenovo d a eta-kvadrát",
+              "keyConcepts": [
+                "Cohenovo d",
+                "Eta-kvadrát",
+                "Malé, střední, velké efekty",
+                "Praktická významnost",
+                "Uvádění velikosti efektu"
+              ]
+            },
+            "hi": {
+              "name": "प्रभाव आकार",
+              "description": "कोहेन के d और एटा-वर्ग जैसे प्रभाव आकार मापों का उपयोग करके सांख्यिकीय परिणाम की परिमाण को मापकर p-मानों से आगे बढ़ें",
+              "keyConcepts": [
+                "कोहेन का d",
+                "एटा-वर्ग",
+                "लघु, मध्यम, बृहत् प्रभाव",
+                "व्यावहारिक सार्थकता",
+                "प्रभाव आकार की रिपोर्टिंग"
+              ]
+            },
+            "ar": {
+              "name": "حجم الأثر",
+              "description": "حساب وتفسير مقاييس حجم الأثر كمعامل كوهين ومعامل التحديد لتقييم الأهمية العملية",
+              "keyConcepts": [
+                "d كوهين",
+                "مربع إيتا",
+                "تأثيرات صغيرة ومتوسطة وكبيرة",
+                "الدلالة العملية",
+                "الإبلاغ عن حجم التأثير"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Cohen's d",
+            "Eta-squared",
+            "Small, medium, large effects",
+            "Practical significance",
+            "Reporting effect sizes"
+          ]
+        },
+        {
+          "id": "power-analysis",
+          "translations": {
+            "en": {
+              "name": "Power Analysis",
+              "description": "Calculate and interpret statistical power, understand the factors that influence it, and plan studies with adequate sample sizes to detect meaningful effects",
+              "keyConcepts": [
+                "Statistical power",
+                "Power and sample size",
+                "Power and effect size",
+                "Power and alpha level",
+                "A priori power analysis"
+              ]
+            },
+            "ru": {
+              "name": "Анализ мощности",
+              "description": "Вычисляйте и интерпретируйте статистическую мощность, понимайте влияющие на неё факторы и планируйте исследования с достаточным объёмом выборки для обнаружения значимых эффектов",
+              "keyConcepts": [
+                "Статистическая мощность",
+                "Мощность и размер выборки",
+                "Мощность и размер эффекта",
+                "Мощность и уровень альфа",
+                "Априорный анализ мощности"
+              ]
+            },
+            "zh": {
+              "name": "功效分析",
+              "description": "计算和解释统计功效，理解影响功效的因素，并规划具有足够样本量的研究以检测有意义的效应",
+              "keyConcepts": [
+                "统计检验力",
+                "检验力与样本量",
+                "检验力与效应量",
+                "检验力与α水平",
+                "先验检验力分析"
+              ]
+            },
+            "es": {
+              "name": "Análisis de potencia",
+              "description": "Calcule e interprete la potencia estadística, comprenda los factores que la influyen y planifique estudios con tamaños de muestra adecuados para detectar efectos significativos",
+              "keyConcepts": [
+                "Potencia estadística",
+                "Potencia y tamaño de muestra",
+                "Potencia y tamaño del efecto",
+                "Potencia y nivel alfa",
+                "Análisis de potencia a priori"
+              ]
+            },
+            "de": {
+              "name": "Teststärkeanalyse",
+              "description": "Verstehen Sie die statistische Teststärke und berechnen Sie den Stichprobenumfang, der erforderlich ist, um einen Effekt bestimmter Größe mit ausreichender Sicherheit nachzuweisen",
+              "keyConcepts": [
+                "Statistische Power",
+                "Power und Stichprobengröße",
+                "Power und Effektgröße",
+                "Power und Alpha-Niveau",
+                "A-priori-Poweranalyse"
+              ]
+            },
+            "fr": {
+              "name": "Analyse de puissance",
+              "description": "Réalisez des analyses de puissance pour déterminer la taille d'échantillon nécessaire et évaluer la capacité d'un test à détecter un effet",
+              "keyConcepts": [
+                "Puissance statistique",
+                "Puissance et taille d'échantillon",
+                "Puissance et taille d'effet",
+                "Puissance et niveau alpha",
+                "Analyse de puissance a priori"
+              ]
+            },
+            "ja": {
+              "name": "検出力分析",
+              "description": "検定の検出力の概念と必要標本サイズの決定方法を学ぶ",
+              "keyConcepts": [
+                "統計的検出力",
+                "検出力と標本サイズ",
+                "検出力と効果量",
+                "検出力とα水準",
+                "事前検出力分析"
+              ]
+            },
+            "cs": {
+              "name": "Analýza síly testu",
+              "description": "Vypočtěte a interpretujte statistickou sílu, pochopte faktory, které ji ovlivňují, a plánujte studie s dostatečnou velikostí výběru",
+              "keyConcepts": [
+                "Statistická síla",
+                "Síla a velikost výběru",
+                "Síla a velikost efektu",
+                "Síla a hladina alfa",
+                "Apriorní analýza síly"
+              ]
+            },
+            "hi": {
+              "name": "शक्ति विश्लेषण",
+              "description": "सांख्यिकीय शक्ति की गणना करें और उसकी व्याख्या करें, उसे प्रभावित करने वाले कारकों को समझें, और सार्थक प्रभावों का पता लगाने के लिए पर्याप्त प्रतिदर्श आकारों के साथ अध्ययनों की योजना बनाएँ",
+              "keyConcepts": [
+                "सांख्यिकीय शक्ति",
+                "शक्ति और प्रतिदर्श आकार",
+                "शक्ति और प्रभाव आकार",
+                "शक्ति और अल्फ़ा स्तर",
+                "पूर्व-कल्पित शक्ति विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "تحليل القدرة",
+              "description": "فهم القدرة الإحصائية وعلاقتها بحجم العينة وحجم الأثر ومستوى الدلالة في تصميم الدراسات",
+              "keyConcepts": [
+                "القوة الإحصائية",
+                "القوة وحجم العينة",
+                "القوة وحجم التأثير",
+                "القوة ومستوى ألفا",
+                "تحليل القوة القبلي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Statistical power",
+            "Power and sample size",
+            "Power and effect size",
+            "Power and alpha level",
+            "A priori power analysis"
+          ]
+        }
+      ]
+    }
+  ]
+}

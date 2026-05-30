@@ -1,0 +1,4118 @@
+{
+  "id": "international-relations",
+  "translations": {
+    "en": {
+      "name": "International Relations",
+      "description": "Explore the dynamics of global politics, from diplomacy and conflict to international law and global governance, following a standard university international relations curriculum"
+    },
+    "ru": {
+      "name": "Международные отношения",
+      "description": "Исследуйте динамику мировой политики — от дипломатии и конфликтов до международного права и глобального управления, следуя стандартной университетской программе по международным отношениям"
+    },
+    "zh": {
+      "name": "国际关系",
+      "description": "探索全球政治的动态，从外交与冲突到国际法和全球治理，遵循标准大学国际关系课程体系"
+    },
+    "es": {
+      "name": "Relaciones internacionales",
+      "description": "Explore la dinámica de la política global, desde la diplomacia y los conflictos hasta el derecho internacional y la gobernanza global, siguiendo un programa universitario estándar de relaciones internacionales"
+    },
+    "de": {
+      "name": "Internationale Beziehungen",
+      "description": "Erkunden Sie die Dynamik der Weltpolitik, von Diplomatie und Konflikten bis zu Völkerrecht und Global Governance, nach einem standardmäßigen universitären Lehrplan für Internationale Beziehungen"
+    },
+    "fr": {
+      "name": "Relations internationales",
+      "description": "Explorez la dynamique de la politique mondiale, de la diplomatie et des conflits au droit international et à la gouvernance mondiale, en suivant un programme universitaire standard"
+    },
+    "ja": {
+      "name": "国際関係論",
+      "description": "外交と紛争から国際法とグローバル・ガバナンスまで、標準的な大学国際関係論カリキュラムに沿ってグローバル政治の動態を探る"
+    },
+    "cs": {
+      "name": "Mezinárodní vztahy",
+      "description": "Prozkoumejte teorie, instituce a klíčové otázky formující globální politiku a mezinárodní bezpečnost"
+    },
+    "hi": {
+      "name": "अंतर्राष्ट्रीय संबंध",
+      "description": "वैश्विक राजनीति, कूटनीति, अंतर्राष्ट्रीय संगठनों और विदेश नीति के सिद्धांतों और व्यवहारों का अध्ययन करें"
+    },
+    "ar": {
+      "name": "العلاقات الدولية",
+      "description": "استكشاف ديناميكيات السياسة العالمية من الدبلوماسية والنزاعات إلى القانون الدولي والحوكمة العالمية وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Social Sciences",
+  "iconEmoji": "🌐",
+  "iconImage": "assets/roadmaps/icons/international-relations.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "international relations",
+    "diplomacy",
+    "global politics",
+    "foreign policy",
+    "international law",
+    "conflict",
+    "globalization",
+    "security"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-ir",
+      "translations": {
+        "en": {
+          "name": "Foundations of International Relations",
+          "description": "Understand the core concepts, historical origins, and major theoretical frameworks that define the study of international relations"
+        },
+        "ru": {
+          "name": "Основы международных отношений",
+          "description": "Поймите основные концепции, исторические истоки и главные теоретические рамки, определяющие изучение международных отношений"
+        },
+        "zh": {
+          "name": "国际关系基础",
+          "description": "理解国际关系研究的核心概念、历史起源和主要理论框架"
+        },
+        "es": {
+          "name": "Fundamentos de las relaciones internacionales",
+          "description": "Comprenda los conceptos centrales, los orígenes históricos y los principales marcos teóricos que definen el estudio de las relaciones internacionales"
+        },
+        "de": {
+          "name": "Grundlagen der Internationalen Beziehungen",
+          "description": "Verstehen Sie die Kernkonzepte, historischen Ursprünge und zentralen Theorieschulen der Internationalen Beziehungen"
+        },
+        "fr": {
+          "name": "Fondements des relations internationales",
+          "description": "Explorez les grandes théories, l'histoire du système international et les approches qui expliquent le comportement des États"
+        },
+        "ja": {
+          "name": "国際関係の基礎",
+          "description": "近代国際システムの起源と国際関係論の主要な理論的枠組みを学ぶ"
+        },
+        "cs": {
+          "name": "Základy mezinárodních vztahů",
+          "description": "Pochopte hlavní teoretické přístupy a historický vývoj mezinárodních vztahů jako oboru"
+        },
+        "hi": {
+          "name": "अंतर्राष्ट्रीय संबंधों की नींव",
+          "description": "अंतर्राष्ट्रीय संबंधों के मूल सिद्धांतों, अवधारणाओं और ऐतिहासिक विकास को समझें"
+        },
+        "ar": {
+          "name": "أسس العلاقات الدولية",
+          "description": "فهم المفاهيم الجوهرية والأصول التاريخية والأُطر النظرية الرئيسية التي تحدّد دراسة العلاقات الدولية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-ir",
+          "translations": {
+            "en": {
+              "name": "What Is International Relations?",
+              "description": "Discover the scope and key questions of IR as an academic discipline, from state sovereignty to global interdependence",
+              "keyConcepts": [
+                "Sovereignty",
+                "Anarchy in international system",
+                "State and non-state actors",
+                "Westphalian system",
+                "Interdependence"
+              ]
+            },
+            "ru": {
+              "name": "Что такое международные отношения?",
+              "description": "Откройте для себя область и ключевые вопросы МО как академической дисциплины, от государственного суверенитета до глобальной взаимозависимости",
+              "keyConcepts": [
+                "Суверенитет",
+                "Анархия в международной системе",
+                "Государственные и негосударственные акторы",
+                "Вестфальская система",
+                "Взаимозависимость"
+              ]
+            },
+            "zh": {
+              "name": "什么是国际关系？",
+              "description": "了解国际关系作为学术学科的范围和关键问题，从国家主权到全球相互依存",
+              "keyConcepts": [
+                "主权",
+                "国际体系中的无政府状态",
+                "国家与非国家行为体",
+                "威斯特伐利亚体系",
+                "相互依存"
+              ]
+            },
+            "es": {
+              "name": "¿Qué son las relaciones internacionales?",
+              "description": "Descubra el alcance y las preguntas clave de las relaciones internacionales como disciplina académica, desde la soberanía estatal hasta la interdependencia global",
+              "keyConcepts": [
+                "Soberanía",
+                "Anarquía en el sistema internacional",
+                "Actores estatales y no estatales",
+                "Sistema westfaliano",
+                "Interdependencia"
+              ]
+            },
+            "de": {
+              "name": "Was sind Internationale Beziehungen?",
+              "description": "Definieren Sie das Fachgebiet, seine zentralen Fragen und die Unterscheidung zwischen Innen- und Außenpolitik",
+              "keyConcepts": [
+                "Souveränität",
+                "Anarchie im internationalen System",
+                "Staatliche und nichtstaatliche Akteure",
+                "Westfälisches System",
+                "Interdependenz"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que les relations internationales ?",
+              "description": "Découvrez le champ disciplinaire des relations internationales, ses objets d'étude et ses principaux débats théoriques",
+              "keyConcepts": [
+                "Souveraineté",
+                "Anarchie dans le système international",
+                "Acteurs étatiques et non étatiques",
+                "Système westphalien",
+                "Interdépendance"
+              ]
+            },
+            "ja": {
+              "name": "国際関係とは何か",
+              "description": "国際関係学の定義、範囲、主要な研究課題を理解する",
+              "keyConcepts": [
+                "主権",
+                "国際システムにおけるアナーキー",
+                "国家と非国家アクター",
+                "ウェストファリア体制",
+                "相互依存"
+              ]
+            },
+            "cs": {
+              "name": "Co jsou mezinárodní vztahy?",
+              "description": "Objevte rozsah a klíčové otázky mezinárodních vztahů jako akademické disciplíny od státní suverenity po globální provázanost",
+              "keyConcepts": [
+                "Suverenita",
+                "Anarchie v mezinárodním systému",
+                "Státní a nestátní aktéři",
+                "Vestfálský systém",
+                "Vzájemná závislost"
+              ]
+            },
+            "hi": {
+              "name": "अंतर्राष्ट्रीय संबंध क्या हैं?",
+              "description": "अंतर्राष्ट्रीय संबंधों के अध्ययन का दायरा, महत्व और मूल अवधारणाएँ",
+              "keyConcepts": [
+                "संप्रभुता",
+                "अंतरराष्ट्रीय व्यवस्था में अराजकता",
+                "राज्य और गैर-राज्य कर्ता",
+                "वेस्टफेलियन प्रणाली",
+                "परस्पर निर्भरता"
+              ]
+            },
+            "ar": {
+              "name": "ما العلاقات الدولية؟",
+              "description": "فهم نطاق العلاقات الدولية وفاعليها الرئيسيين والمفاهيم الأساسية كالسيادة والفوضوية",
+              "keyConcepts": [
+                "السيادة",
+                "الفوضى في النظام الدولي",
+                "الفاعلون من الدول وغير الدول",
+                "النظام الويستفالي",
+                "الاعتماد المتبادل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Sovereignty",
+            "Anarchy in international system",
+            "State and non-state actors",
+            "Westphalian system",
+            "Interdependence"
+          ]
+        },
+        {
+          "id": "history-of-international-system",
+          "translations": {
+            "en": {
+              "name": "History of the International System",
+              "description": "Trace the evolution of the international order from the Peace of Westphalia through the World Wars to the post-Cold War era",
+              "keyConcepts": [
+                "Peace of Westphalia 1648",
+                "Concert of Europe",
+                "World War I and II",
+                "Cold War bipolarity",
+                "Post-Cold War unipolarity"
+              ]
+            },
+            "ru": {
+              "name": "История международной системы",
+              "description": "Проследите эволюцию международного порядка от Вестфальского мира через мировые войны до эпохи после холодной войны",
+              "keyConcepts": [
+                "Вестфальский мир 1648",
+                "Европейский концерт",
+                "Первая и Вторая мировые войны",
+                "биполярность Холодной войны",
+                "однополярность после Холодной войны"
+              ]
+            },
+            "zh": {
+              "name": "国际体系的历史",
+              "description": "追溯国际秩序的演变，从威斯特伐利亚和约到两次世界大战再到后冷战时代",
+              "keyConcepts": [
+                "1648年威斯特伐利亚和约",
+                "欧洲协调",
+                "第一次和第二次世界大战",
+                "冷战两极格局",
+                "后冷战单极格局"
+              ]
+            },
+            "es": {
+              "name": "Historia del sistema internacional",
+              "description": "Trace la evolución del orden internacional desde la Paz de Westfalia, pasando por las guerras mundiales, hasta la era posterior a la Guerra Fría",
+              "keyConcepts": [
+                "Paz de Westfalia 1648",
+                "Concierto de Europa",
+                "Primera y Segunda Guerra Mundial",
+                "Bipolaridad de la Guerra Fría",
+                "Unipolaridad post-Guerra Fría"
+              ]
+            },
+            "de": {
+              "name": "Geschichte des internationalen Systems",
+              "description": "Verfolgen Sie die Entwicklung der internationalen Ordnung vom Westfälischen Frieden über die Weltkriege bis zur Ära nach dem Kalten Krieg",
+              "keyConcepts": [
+                "Westfälischer Frieden 1648",
+                "Europäisches Konzert",
+                "Erster und Zweiter Weltkrieg",
+                "Bipolarität des Kalten Krieges",
+                "Unipolarität nach dem Kalten Krieg"
+              ]
+            },
+            "fr": {
+              "name": "Histoire du système international",
+              "description": "Retracez l'évolution du système international, de la paix de Westphalie à l'ordre mondial contemporain",
+              "keyConcepts": [
+                "Paix de Westphalie 1648",
+                "Concert de l'Europe",
+                "Première et Seconde Guerres mondiales",
+                "Bipolarité de la Guerre froide",
+                "Unipolarité post-Guerre froide"
+              ]
+            },
+            "ja": {
+              "name": "国際システムの歴史",
+              "description": "ウェストファリア体制から現代に至る国際秩序の変遷を学ぶ",
+              "keyConcepts": [
+                "1648年ウェストファリア条約",
+                "ヨーロッパ協調",
+                "第一次・第二次世界大戦",
+                "冷戦の二極構造",
+                "冷戦後の単極構造"
+              ]
+            },
+            "cs": {
+              "name": "Dějiny mezinárodního systému",
+              "description": "Sledujte vývoj mezinárodního řádu od vestfálského míru přes světové války po éru po studené válce",
+              "keyConcepts": [
+                "Vestfálský mír 1648",
+                "Koncert Evropy",
+                "První a druhá světová válka",
+                "Bipolarita studené války",
+                "Unipolarita po studené válce"
+              ]
+            },
+            "hi": {
+              "name": "वेस्टफेलिया प्रणाली",
+              "description": "आधुनिक राज्य प्रणाली का उद्भव और संप्रभुता की अवधारणा",
+              "keyConcepts": [
+                "वेस्टफेलिया की संधि 1648",
+                "यूरोप का समन्वय",
+                "प्रथम और द्वितीय विश्व युद्ध",
+                "शीत युद्ध की द्विध्रुवीयता",
+                "शीत युद्धोत्तर एकध्रुवीयता"
+              ]
+            },
+            "ar": {
+              "name": "تاريخ النظام الدولي",
+              "description": "تتبُّع تطور النظام الدولي من صلح وستفاليا إلى الحرب الباردة والنظام المعاصر",
+              "keyConcepts": [
+                "صلح وستفاليا 1648",
+                "وفاق أوروبا",
+                "الحربان العالميتان الأولى والثانية",
+                "ثنائية القطبية في الحرب الباردة",
+                "أحادية القطبية بعد الحرب الباردة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Peace of Westphalia 1648",
+            "Concert of Europe",
+            "World War I and II",
+            "Cold War bipolarity",
+            "Post-Cold War unipolarity"
+          ]
+        },
+        {
+          "id": "realism-and-neorealism",
+          "translations": {
+            "en": {
+              "name": "Realism & Neorealism",
+              "description": "Study the oldest and most influential IR theory, which sees international politics as a struggle for power among self-interested states",
+              "keyConcepts": [
+                "Hans Morgenthau",
+                "Kenneth Waltz",
+                "Balance of power",
+                "Security dilemma",
+                "National interest"
+              ]
+            },
+            "ru": {
+              "name": "Реализм и неореализм",
+              "description": "Изучите старейшую и наиболее влиятельную теорию МО, рассматривающую международную политику как борьбу за власть между государствами, преследующими собственные интересы",
+              "keyConcepts": [
+                "Ганс Моргентау",
+                "Кеннет Уолтц",
+                "Баланс сил",
+                "Дилемма безопасности",
+                "Национальный интерес"
+              ]
+            },
+            "zh": {
+              "name": "现实主义与新现实主义",
+              "description": "研究最古老、最有影响力的国际关系理论，该理论将国际政治视为自利国家之间的权力斗争",
+              "keyConcepts": [
+                "汉斯·摩根索",
+                "肯尼斯·沃尔兹",
+                "均势",
+                "安全困境",
+                "国家利益"
+              ]
+            },
+            "es": {
+              "name": "Realismo y neorrealismo",
+              "description": "Estudie la teoría de relaciones internacionales más antigua e influyente, que concibe la política internacional como una lucha por el poder entre Estados que persiguen sus propios intereses",
+              "keyConcepts": [
+                "Hans Morgenthau",
+                "Kenneth Waltz",
+                "Equilibrio de poder",
+                "Dilema de seguridad",
+                "Interés nacional"
+              ]
+            },
+            "de": {
+              "name": "Realismus und Neorealismus",
+              "description": "Lernen Sie die einflussreichste IB-Theorieschule kennen, von Machtpolitik und Anarchie bis hin zur Gleichgewichtspolitik",
+              "keyConcepts": [
+                "Hans Morgenthau",
+                "Kenneth Waltz",
+                "Machtgleichgewicht",
+                "Sicherheitsdilemma",
+                "Nationales Interesse"
+              ]
+            },
+            "fr": {
+              "name": "Réalisme et néoréalisme",
+              "description": "Étudiez la tradition réaliste, l'équilibre des puissances, l'anarchie, le dilemme de sécurité et les contributions de Morgenthau et Waltz",
+              "keyConcepts": [
+                "Hans Morgenthau",
+                "Kenneth Waltz",
+                "Équilibre des puissances",
+                "Dilemme de sécurité",
+                "Intérêt national"
+              ]
+            },
+            "ja": {
+              "name": "リアリズムとネオリアリズム",
+              "description": "国際関係のリアリズム学派とネオリアリズムの核心的主張を理解する",
+              "keyConcepts": [
+                "ハンス・モーゲンソー",
+                "ケネス・ウォルツ",
+                "勢力均衡",
+                "安全保障のジレンマ",
+                "国益"
+              ]
+            },
+            "cs": {
+              "name": "Realismus a neorealismus",
+              "description": "Pochopte klíčové předpoklady realismu o moci, anarchii a rovnováze sil v mezinárodních vztazích",
+              "keyConcepts": [
+                "Hans Morgenthau",
+                "Kenneth Waltz",
+                "Rovnováha moci",
+                "Bezpečnostní dilema",
+                "Národní zájem"
+              ]
+            },
+            "hi": {
+              "name": "शक्ति और राष्ट्रीय हित",
+              "description": "अंतर्राष्ट्रीय राजनीति में शक्ति, राष्ट्रीय हित और सुरक्षा की भूमिका",
+              "keyConcepts": [
+                "हैंस मॉर्गेंथाउ",
+                "केनेथ वॉल्ट्ज़",
+                "शक्ति संतुलन",
+                "सुरक्षा दुविधा",
+                "राष्ट्रीय हित"
+              ]
+            },
+            "ar": {
+              "name": "الواقعية والواقعية الجديدة",
+              "description": "دراسة نظرية الواقعية في العلاقات الدولية وتركيزها على القوة والأمن والمصلحة الوطنية",
+              "keyConcepts": [
+                "هانز مورغنثاو",
+                "كينيث والتز",
+                "توازن القوى",
+                "معضلة الأمن",
+                "المصلحة الوطنية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hans Morgenthau",
+            "Kenneth Waltz",
+            "Balance of power",
+            "Security dilemma",
+            "National interest"
+          ]
+        },
+        {
+          "id": "liberalism-and-neoliberalism",
+          "translations": {
+            "en": {
+              "name": "Liberalism & Neoliberal Institutionalism",
+              "description": "Explore the liberal tradition that emphasizes cooperation, international institutions, trade, and democratic peace as paths to global stability",
+              "keyConcepts": [
+                "Immanuel Kant",
+                "Robert Keohane",
+                "Democratic peace theory",
+                "Complex interdependence",
+                "International institutions"
+              ]
+            },
+            "ru": {
+              "name": "Либерализм и неолиберальный институционализм",
+              "description": "Изучите либеральную традицию, подчёркивающую сотрудничество, международные институты, торговлю и демократический мир как пути к глобальной стабильности",
+              "keyConcepts": [
+                "Иммануил Кант",
+                "Роберт Кеохейн",
+                "Теория демократического мира",
+                "Комплексная взаимозависимость",
+                "Международные институты"
+              ]
+            },
+            "zh": {
+              "name": "自由主义与新自由制度主义",
+              "description": "探索强调合作、国际制度、贸易和民主和平作为全球稳定路径的自由主义传统",
+              "keyConcepts": [
+                "伊曼努尔·康德",
+                "罗伯特·基欧汉",
+                "民主和平论",
+                "复合相互依存",
+                "国际制度"
+              ]
+            },
+            "es": {
+              "name": "Liberalismo e institucionalismo neoliberal",
+              "description": "Explore la tradición liberal que enfatiza la cooperación, las instituciones internacionales, el comercio y la paz democrática como vías hacia la estabilidad global",
+              "keyConcepts": [
+                "Immanuel Kant",
+                "Robert Keohane",
+                "Teoría de la paz democrática",
+                "Interdependencia compleja",
+                "Instituciones internacionales"
+              ]
+            },
+            "de": {
+              "name": "Liberalismus und neoliberaler Institutionalismus",
+              "description": "Erkunden Sie die liberale Tradition, die Kooperation, internationale Institutionen, Handel und demokratischen Frieden als Wege zu globaler Stabilität betont",
+              "keyConcepts": [
+                "Immanuel Kant",
+                "Robert Keohane",
+                "Theorie des demokratischen Friedens",
+                "Komplexe Interdependenz",
+                "Internationale Institutionen"
+              ]
+            },
+            "fr": {
+              "name": "Libéralisme et néolibéralisme",
+              "description": "Explorez la théorie libérale, l'interdépendance complexe, la paix démocratique et le rôle des institutions internationales",
+              "keyConcepts": [
+                "Emmanuel Kant",
+                "Robert Keohane",
+                "Théorie de la paix démocratique",
+                "Interdépendance complexe",
+                "Institutions internationales"
+              ]
+            },
+            "ja": {
+              "name": "リベラリズムとネオリベラル制度主義",
+              "description": "リベラリズムと制度主義のアプローチを学ぶ",
+              "keyConcepts": [
+                "イマヌエル・カント",
+                "ロバート・コヘイン",
+                "民主的平和論",
+                "複合的相互依存",
+                "国際制度"
+              ]
+            },
+            "cs": {
+              "name": "Liberalismus a neoliberalismus",
+              "description": "Prozkoumejte liberální důraz na spolupráci, instituce, demokracii a vzájemnou závislost",
+              "keyConcepts": [
+                "Immanuel Kant",
+                "Robert Keohane",
+                "Teorie demokratického míru",
+                "Komplexní vzájemná závislost",
+                "Mezinárodní instituce"
+              ]
+            },
+            "hi": {
+              "name": "प्रमुख सिद्धांत: यथार्थवाद",
+              "description": "यथार्थवादी सिद्धांत, शक्ति संतुलन और अराजकता की अवधारणा",
+              "keyConcepts": [
+                "इम्मानुएल कांट",
+                "रॉबर्ट कोहेन",
+                "लोकतांत्रिक शांति सिद्धांत",
+                "जटिल परस्पर निर्भरता",
+                "अंतरराष्ट्रीय संस्थाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الليبرالية والليبرالية الجديدة",
+              "description": "استكشاف النظريات الليبرالية ودورها في تفسير التعاون الدولي والمؤسسات",
+              "keyConcepts": [
+                "إيمانويل كانط",
+                "روبرت كيوهين",
+                "نظرية السلام الديمقراطي",
+                "الاعتماد المتبادل المعقد",
+                "المؤسسات الدولية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Immanuel Kant",
+            "Robert Keohane",
+            "Democratic peace theory",
+            "Complex interdependence",
+            "International institutions"
+          ]
+        },
+        {
+          "id": "constructivism-critical-theories",
+          "translations": {
+            "en": {
+              "name": "Constructivism & Critical Theories",
+              "description": "Examine how ideas, identities, norms, and social structures shape international politics beyond material power alone",
+              "keyConcepts": [
+                "Alexander Wendt",
+                "Social construction of reality",
+                "Norms and identity",
+                "Postcolonial theory",
+                "Feminist IR theory"
+              ]
+            },
+            "ru": {
+              "name": "Конструктивизм и критические теории",
+              "description": "Исследуйте, как идеи, идентичности, нормы и социальные структуры формируют международную политику за пределами одной лишь материальной силы",
+              "keyConcepts": [
+                "Александр Вендт",
+                "Социальное конструирование реальности",
+                "Нормы и идентичность",
+                "Постколониальная теория",
+                "Феминистская теория МО"
+              ]
+            },
+            "zh": {
+              "name": "建构主义与批判理论",
+              "description": "研究观念、身份、规范和社会结构如何超越单纯的物质力量来塑造国际政治",
+              "keyConcepts": [
+                "亚历山大·温特",
+                "现实的社会建构",
+                "规范与认同",
+                "后殖民理论",
+                "女性主义国际关系理论"
+              ]
+            },
+            "es": {
+              "name": "Constructivismo y teorías críticas",
+              "description": "Examine cómo las ideas, las identidades, las normas y las estructuras sociales configuran la política internacional más allá del poder material",
+              "keyConcepts": [
+                "Alexander Wendt",
+                "Construcción social de la realidad",
+                "Normas e identidad",
+                "Teoría poscolonial",
+                "Teoría feminista de las RI"
+              ]
+            },
+            "de": {
+              "name": "Konstruktivismus und kritische Theorien",
+              "description": "Untersuchen Sie, wie Ideen, Identitäten, Normen und soziale Strukturen die internationale Politik über materielle Macht hinaus prägen",
+              "keyConcepts": [
+                "Alexander Wendt",
+                "Soziale Konstruktion der Realität",
+                "Normen und Identität",
+                "Postkoloniale Theorie",
+                "Feministische IB-Theorie"
+              ]
+            },
+            "fr": {
+              "name": "Constructivisme et théories critiques",
+              "description": "Comprenez le constructivisme social, le rôle des idées et des normes, et les approches féministes et postcoloniales",
+              "keyConcepts": [
+                "Alexander Wendt",
+                "Construction sociale de la réalité",
+                "Normes et identité",
+                "Théorie postcoloniale",
+                "Théorie féministe des RI"
+              ]
+            },
+            "ja": {
+              "name": "構成主義と批判理論",
+              "description": "構成主義、批判理論など多様な理論的視座を理解する",
+              "keyConcepts": [
+                "アレクサンダー・ウェント",
+                "現実の社会的構成",
+                "規範とアイデンティティ",
+                "ポストコロニアル理論",
+                "フェミニストIR理論"
+              ]
+            },
+            "cs": {
+              "name": "Konstruktivismus a kritické teorie",
+              "description": "Prozkoumejte, jak ideje, identity, normy a sociální struktury formují mezinárodní politiku nad rámec pouhé materiální moci",
+              "keyConcepts": [
+                "Alexander Wendt",
+                "Sociální konstrukce reality",
+                "Normy a identita",
+                "Postkoloniální teorie",
+                "Feministická teorie MV"
+              ]
+            },
+            "hi": {
+              "name": "प्रमुख सिद्धांत: उदारवाद",
+              "description": "उदारवादी सिद्धांत, लोकतांत्रिक शांति और अंतर्राष्ट्रीय सहयोग",
+              "keyConcepts": [
+                "अलेक्ज़ांडर वेंट",
+                "वास्तविकता का सामाजिक निर्माण",
+                "मानदंड और पहचान",
+                "उत्तर-औपनिवेशिक सिद्धांत",
+                "नारीवादी अंतरराष्ट्रीय संबंध सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "البنائية والنظريات النقدية",
+              "description": "فهم المقاربات البنائية والنقدية ودور الأفكار والهوية في العلاقات الدولية",
+              "keyConcepts": [
+                "ألكسندر وندت",
+                "البناء الاجتماعي للواقع",
+                "المعايير والهوية",
+                "نظرية ما بعد الاستعمار",
+                "النظرية النسوية في العلاقات الدولية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Alexander Wendt",
+            "Social construction of reality",
+            "Norms and identity",
+            "Postcolonial theory",
+            "Feminist IR theory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war-conflict-security",
+      "translations": {
+        "en": {
+          "name": "War, Conflict & Security",
+          "description": "Analyze the causes of war, the nature of armed conflict, and the evolving concept of security in the modern world"
+        },
+        "ru": {
+          "name": "Война, конфликты и безопасность",
+          "description": "Проанализируйте причины войн, природу вооружённых конфликтов и эволюцию концепции безопасности в современном мире"
+        },
+        "zh": {
+          "name": "战争、冲突与安全",
+          "description": "分析战争的原因、武装冲突的性质以及现代世界中安全概念的演变"
+        },
+        "es": {
+          "name": "Guerra, conflicto y seguridad",
+          "description": "Analice las causas de la guerra, la naturaleza del conflicto armado y la evolución del concepto de seguridad en el mundo moderno"
+        },
+        "de": {
+          "name": "Krieg, Konflikt und Sicherheit",
+          "description": "Analysieren Sie die Ursachen von Kriegen, die Natur bewaffneter Konflikte und den sich wandelnden Sicherheitsbegriff in der modernen Welt"
+        },
+        "fr": {
+          "name": "Guerre, conflit et sécurité",
+          "description": "Analysez les causes de la guerre, les armes nucléaires, le terrorisme, les conflits internes et la sécurité humaine"
+        },
+        "ja": {
+          "name": "戦争・紛争・安全保障",
+          "description": "戦争の原因、核抑止、テロリズム、現代の安全保障の課題を学ぶ"
+        },
+        "cs": {
+          "name": "Válka, konflikty a bezpečnost",
+          "description": "Prozkoumejte příčiny válek, strategie odstrašení, ozbrojené konflikty a bezpečnostní studia"
+        },
+        "hi": {
+          "name": "अंतर्राष्ट्रीय संगठन और कानून",
+          "description": "संयुक्त राष्ट्र, अंतर्राष्ट्रीय कानून और वैश्विक शासन संरचनाओं का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الحرب والنزاعات والأمن",
+          "description": "دراسة أسباب النزاعات المسلحة والردع النووي والإرهاب والتحديات الأمنية المعاصرة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "causes-of-war",
+          "translations": {
+            "en": {
+              "name": "Causes of War",
+              "description": "Investigate the structural, domestic, and individual factors that lead nations to armed conflict, from power transitions to misperception",
+              "keyConcepts": [
+                "Thucydides Trap",
+                "Power transition theory",
+                "Diversionary war theory",
+                "Levels of analysis",
+                "Bargaining model of war"
+              ]
+            },
+            "ru": {
+              "name": "Причины войн",
+              "description": "Исследуйте структурные, внутриполитические и индивидуальные факторы, приводящие государства к вооружённым конфликтам, от перехода власти до ошибочного восприятия",
+              "keyConcepts": [
+                "Ловушка Фукидида",
+                "Теория перехода власти",
+                "Теория отвлекающей войны",
+                "Уровни анализа",
+                "Торговая модель войны"
+              ]
+            },
+            "zh": {
+              "name": "战争的原因",
+              "description": "研究导致国家发生武装冲突的结构性、国内和个人因素，从权力转移到错误认知",
+              "keyConcepts": [
+                "修昔底德陷阱",
+                "权力转移理论",
+                "转移注意力战争理论",
+                "分析层次",
+                "战争的博弈模型"
+              ]
+            },
+            "es": {
+              "name": "Causas de la guerra",
+              "description": "Investigue los factores estructurales, internos e individuales que llevan a los Estados al conflicto armado, desde las transiciones de poder hasta las percepciones erróneas",
+              "keyConcepts": [
+                "Trampa de Tucídides",
+                "Teoría de transición de poder",
+                "Teoría de la guerra diversoria",
+                "Niveles de análisis",
+                "Modelo de negociación de la guerra"
+              ]
+            },
+            "de": {
+              "name": "Kriegsursachen",
+              "description": "Untersuchen Sie strukturelle, innerstaatliche und individuelle Faktoren, die Nationen in bewaffnete Konflikte führen, von Machtverschiebungen bis zu Fehlwahrnehmungen",
+              "keyConcepts": [
+                "Thukydides-Falle",
+                "Machtübergangstheorie",
+                "Ablenkungskriegstheorie",
+                "Analyseebenen",
+                "Verhandlungsmodell des Krieges"
+              ]
+            },
+            "fr": {
+              "name": "Causes de la guerre",
+              "description": "Explorez les théories sur les origines de la guerre aux niveaux individuel, étatique et systémique",
+              "keyConcepts": [
+                "Piège de Thucydide",
+                "Théorie de la transition de puissance",
+                "Théorie de la guerre de diversion",
+                "Niveaux d'analyse",
+                "Modèle de marchandage de la guerre"
+              ]
+            },
+            "ja": {
+              "name": "戦争の原因",
+              "description": "国家間戦争の構造的・国内的・個人レベルの原因を理解する",
+              "keyConcepts": [
+                "トゥキディデスの罠",
+                "パワー・トランジション理論",
+                "転嫁戦争理論",
+                "分析レベル",
+                "戦争のバーゲニング・モデル"
+              ]
+            },
+            "cs": {
+              "name": "Příčiny válek",
+              "description": "Analyzujte systémové, státní a individuální faktory, které vedou k ozbrojeným konfliktům",
+              "keyConcepts": [
+                "Thúkydidova past",
+                "Teorie přechodu moci",
+                "Teorie odváděcí války",
+                "Úrovně analýzy",
+                "Vyjednávací model války"
+              ]
+            },
+            "hi": {
+              "name": "संयुक्त राष्ट्र प्रणाली",
+              "description": "संयुक्त राष्ट्र की संरचना, अंग और भूमिका",
+              "keyConcepts": [
+                "थ्यूसिडाइड्स ट्रैप",
+                "सत्ता हस्तांतरण सिद्धांत",
+                "ध्यान भटकाने वाले युद्ध का सिद्धांत",
+                "विश्लेषण के स्तर",
+                "युद्ध का सौदेबाज़ी मॉडल"
+              ]
+            },
+            "ar": {
+              "name": "أسباب الحروب",
+              "description": "فهم النظريات المختلفة لأسباب النزاعات المسلحة على المستويات الفردية والدولية والنظامية",
+              "keyConcepts": [
+                "فخ ثيوسيديدس",
+                "نظرية انتقال القوة",
+                "نظرية الحرب التحويلية",
+                "مستويات التحليل",
+                "نموذج المساومة في الحرب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Thucydides Trap",
+            "Power transition theory",
+            "Diversionary war theory",
+            "Levels of analysis",
+            "Bargaining model of war"
+          ]
+        },
+        {
+          "id": "nuclear-weapons-deterrence",
+          "translations": {
+            "en": {
+              "name": "Nuclear Weapons & Deterrence",
+              "description": "Understand the logic of nuclear deterrence, arms races, nonproliferation regimes, and the ongoing debate over nuclear security",
+              "keyConcepts": [
+                "Mutual assured destruction (MAD)",
+                "Nuclear Non-Proliferation Treaty (NPT)",
+                "Arms control agreements",
+                "Second-strike capability",
+                "Nuclear taboo"
+              ]
+            },
+            "ru": {
+              "name": "Ядерное оружие и сдерживание",
+              "description": "Поймите логику ядерного сдерживания, гонку вооружений, режимы нераспространения и текущие дебаты о ядерной безопасности",
+              "keyConcepts": [
+                "Взаимное гарантированное уничтожение (ВГУ)",
+                "Договор о нераспространении ядерного оружия (ДНЯО)",
+                "Соглашения по контролю над вооружениями",
+                "Потенциал ответного удара",
+                "Ядерное табу"
+              ]
+            },
+            "zh": {
+              "name": "核武器与威慑",
+              "description": "理解核威慑的逻辑、军备竞赛、核不扩散体制以及围绕核安全的持续争论",
+              "keyConcepts": [
+                "相互确保毁灭（MAD）",
+                "《不扩散核武器条约》（NPT）",
+                "军备控制协议",
+                "第二次打击能力",
+                "核禁忌"
+              ]
+            },
+            "es": {
+              "name": "Armas nucleares y disuasión",
+              "description": "Comprenda la lógica de la disuasión nuclear, las carreras armamentistas, los regímenes de no proliferación y el debate vigente sobre la seguridad nuclear",
+              "keyConcepts": [
+                "Destrucción mutua asegurada (MAD)",
+                "Tratado de No Proliferación Nuclear (TNP)",
+                "Acuerdos de control de armamentos",
+                "Capacidad de segundo ataque",
+                "Tabú nuclear"
+              ]
+            },
+            "de": {
+              "name": "Atomwaffen und Abschreckung",
+              "description": "Verstehen Sie die Logik der nuklearen Abschreckung, Wettrüsten, Nichtverbreitungsregime und die anhaltende Debatte über nukleare Sicherheit",
+              "keyConcepts": [
+                "Gegenseitig gesicherte Zerstörung (MAD)",
+                "Atomwaffensperrvertrag (NPT)",
+                "Rüstungskontrollabkommen",
+                "Zweitschlagfähigkeit",
+                "Nukleares Tabu"
+              ]
+            },
+            "fr": {
+              "name": "Armes nucléaires et dissuasion",
+              "description": "Étudiez la dissuasion nucléaire, la prolifération, les traités de contrôle des armements et les défis de la non-prolifération",
+              "keyConcepts": [
+                "Destruction mutuelle assurée (MAD)",
+                "Traité sur la non-prolifération (TNP)",
+                "Accords de contrôle des armements",
+                "Capacité de seconde frappe",
+                "Tabou nucléaire"
+              ]
+            },
+            "ja": {
+              "name": "核兵器と抑止",
+              "description": "核抑止理論、相互確証破壊、核拡散防止を学ぶ",
+              "keyConcepts": [
+                "相互確証破壊（MAD）",
+                "核拡散防止条約（NPT）",
+                "軍備管理協定",
+                "第二撃能力",
+                "核のタブー"
+              ]
+            },
+            "cs": {
+              "name": "Jaderné zbraně a odstrašení",
+              "description": "Pochopte logiku jaderného odstrašení, zbrojení, režimy nešíření a debatu o jaderné bezpečnosti",
+              "keyConcepts": [
+                "Vzájemně zaručené zničení (MAD)",
+                "Smlouva o nešíření jaderných zbraní (NPT)",
+                "Dohody o kontrole zbrojení",
+                "Schopnost druhého úderu",
+                "Jaderné tabu"
+              ]
+            },
+            "hi": {
+              "name": "अंतर्राष्ट्रीय कानून",
+              "description": "अंतर्राष्ट्रीय कानून के स्रोत, सिद्धांत और प्रवर्तन",
+              "keyConcepts": [
+                "परस्पर सुनिश्चित विनाश (MAD)",
+                "परमाणु अप्रसार संधि (NPT)",
+                "हथियार नियंत्रण समझौते",
+                "द्वितीय प्रहार क्षमता",
+                "परमाणु वर्जना"
+              ]
+            },
+            "ar": {
+              "name": "الأسلحة النووية والردع",
+              "description": "دراسة نظرية الردع النووي وسباق التسلح ومعاهدات الحد من الأسلحة",
+              "keyConcepts": [
+                "التدمير المتبادل المؤكد (MAD)",
+                "معاهدة عدم انتشار الأسلحة النووية (NPT)",
+                "اتفاقيات الحد من التسلح",
+                "قدرة الضربة الثانية",
+                "المحظور النووي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Mutual assured destruction (MAD)",
+            "Nuclear Non-Proliferation Treaty (NPT)",
+            "Arms control agreements",
+            "Second-strike capability",
+            "Nuclear taboo"
+          ]
+        },
+        {
+          "id": "terrorism-asymmetric-warfare",
+          "translations": {
+            "en": {
+              "name": "Terrorism & Asymmetric Warfare",
+              "description": "Examine the rise of non-state armed groups, the strategies behind terrorism, and counterterrorism approaches in the 21st century",
+              "keyConcepts": [
+                "Asymmetric warfare",
+                "State vs non-state actors",
+                "Radicalization",
+                "Counterinsurgency (COIN)",
+                "Cyberterrorism"
+              ]
+            },
+            "ru": {
+              "name": "Терроризм и асимметричные войны",
+              "description": "Изучите рост негосударственных вооружённых группировок, стратегии терроризма и подходы к борьбе с ним в XXI веке",
+              "keyConcepts": [
+                "Асимметричная война",
+                "Государственные и негосударственные акторы",
+                "Радикализация",
+                "Контрповстанческая борьба (COIN)",
+                "Кибертерроризм"
+              ]
+            },
+            "zh": {
+              "name": "恐怖主义与非对称战争",
+              "description": "研究非国家武装团体的兴起、恐怖主义背后的战略以及21世纪的反恐方法",
+              "keyConcepts": [
+                "不对称战争",
+                "国家与非国家行为体",
+                "激进化",
+                "反叛乱（COIN）",
+                "网络恐怖主义"
+              ]
+            },
+            "es": {
+              "name": "Terrorismo y guerra asimétrica",
+              "description": "Examine el auge de los grupos armados no estatales, las estrategias detrás del terrorismo y los enfoques antiterroristas del siglo XXI",
+              "keyConcepts": [
+                "Guerra asimétrica",
+                "Actores estatales vs no estatales",
+                "Radicalización",
+                "Contrainsurgencia (COIN)",
+                "Ciberterrorismo"
+              ]
+            },
+            "de": {
+              "name": "Terrorismus und asymmetrische Kriegführung",
+              "description": "Untersuchen Sie den Aufstieg nichtstaatlicher bewaffneter Gruppen, die Strategien hinter dem Terrorismus und Ansätze der Terrorismusbekämpfung im 21. Jahrhundert",
+              "keyConcepts": [
+                "Asymmetrische Kriegführung",
+                "Staatliche vs nichtstaatliche Akteure",
+                "Radikalisierung",
+                "Aufstandsbekämpfung (COIN)",
+                "Cyberterrorismus"
+              ]
+            },
+            "fr": {
+              "name": "Terrorisme et guerre asymétrique",
+              "description": "Analysez les causes du terrorisme, les réponses antiterroristes, l'insurrection et la guerre asymétrique",
+              "keyConcepts": [
+                "Guerre asymétrique",
+                "Acteurs étatiques vs non étatiques",
+                "Radicalisation",
+                "Contre-insurrection (COIN)",
+                "Cyberterrorisme"
+              ]
+            },
+            "ja": {
+              "name": "テロリズムと非対称戦争",
+              "description": "テロリズムの種類、動機、非対称戦争の特徴を理解する",
+              "keyConcepts": [
+                "非対称戦争",
+                "国家対非国家アクター",
+                "過激化",
+                "対反乱作戦（COIN）",
+                "サイバーテロリズム"
+              ]
+            },
+            "cs": {
+              "name": "Terorismus a asymetrická válka",
+              "description": "Prozkoumejte vzestup nestátních ozbrojených skupin, strategie terorismu a protiteroristické přístupy 21. století",
+              "keyConcepts": [
+                "Asymetrická válka",
+                "Státní vs nestátní aktéři",
+                "Radikalizace",
+                "Protipovstalecké operace (COIN)",
+                "Kyberterorismus"
+              ]
+            },
+            "hi": {
+              "name": "क्षेत्रीय संगठन",
+              "description": "EU, ASEAN, AU और अन्य क्षेत्रीय संगठनों की भूमिका",
+              "keyConcepts": [
+                "असममित युद्ध",
+                "राज्य बनाम गैर-राज्य कर्ता",
+                "कट्टरपंथीकरण",
+                "उग्रवाद-विरोधी (COIN)",
+                "साइबर आतंकवाद"
+              ]
+            },
+            "ar": {
+              "name": "الإرهاب والحرب غير المتماثلة",
+              "description": "فهم الإرهاب والتمرد وأشكال الحرب غير التقليدية في العلاقات الدولية",
+              "keyConcepts": [
+                "الحرب غير المتماثلة",
+                "الفاعلون من الدول مقابل غير الدول",
+                "التطرف",
+                "مكافحة التمرد (COIN)",
+                "الإرهاب السيبراني"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Asymmetric warfare",
+            "State vs non-state actors",
+            "Radicalization",
+            "Counterinsurgency (COIN)",
+            "Cyberterrorism"
+          ]
+        },
+        {
+          "id": "civil-wars-intrastate-conflict",
+          "translations": {
+            "en": {
+              "name": "Civil Wars & Intrastate Conflict",
+              "description": "Analyze why civil wars break out, how they are sustained, and the challenges of peacebuilding and post-conflict reconstruction",
+              "keyConcepts": [
+                "Greed vs grievance debate",
+                "Ethnic conflict",
+                "Failed states",
+                "Peacebuilding",
+                "Truth and reconciliation"
+              ]
+            },
+            "ru": {
+              "name": "Гражданские войны и внутригосударственные конфликты",
+              "description": "Проанализируйте, почему начинаются гражданские войны, как они поддерживаются, и проблемы миростроительства и постконфликтного восстановления",
+              "keyConcepts": [
+                "Дебаты жадность и обида",
+                "Этнический конфликт",
+                "Несостоявшиеся государства",
+                "Миростроительство",
+                "Истина и примирение"
+              ]
+            },
+            "zh": {
+              "name": "内战与国内冲突",
+              "description": "分析内战爆发的原因、其持续机制以及和平建设和冲突后重建的挑战",
+              "keyConcepts": [
+                "贪婪与不满之争",
+                "民族冲突",
+                "失败国家",
+                "和平建设",
+                "真相与和解"
+              ]
+            },
+            "es": {
+              "name": "Guerras civiles y conflictos intraestatales",
+              "description": "Analice por qué estallan las guerras civiles, cómo se sostienen y los desafíos de la construcción de paz y la reconstrucción posconflicto",
+              "keyConcepts": [
+                "Debate codicia vs agravio",
+                "Conflicto étnico",
+                "Estados fallidos",
+                "Construcción de paz",
+                "Verdad y reconciliación"
+              ]
+            },
+            "de": {
+              "name": "Bürgerkriege und innerstaatliche Konflikte",
+              "description": "Analysieren Sie, warum Bürgerkriege ausbrechen, wie sie aufrechterhalten werden und die Herausforderungen der Friedenskonsolidierung und des Wiederaufbaus",
+              "keyConcepts": [
+                "Gier-gegen-Beschwerde-Debatte",
+                "Ethnischer Konflikt",
+                "Gescheiterte Staaten",
+                "Friedensaufbau",
+                "Wahrheit und Versöhnung"
+              ]
+            },
+            "fr": {
+              "name": "Guerres civiles et conflits internes",
+              "description": "Étudiez les causes des conflits internes, les interventions, la consolidation de la paix et la justice transitionnelle",
+              "keyConcepts": [
+                "Débat cupidité vs grief",
+                "Conflit ethnique",
+                "États faillis",
+                "Consolidation de la paix",
+                "Vérité et réconciliation"
+              ]
+            },
+            "ja": {
+              "name": "内戦と国内紛争",
+              "description": "内戦の発生要因と紛争解決のメカニズムを学ぶ",
+              "keyConcepts": [
+                "欲望対不満論争",
+                "民族紛争",
+                "破綻国家",
+                "平和構築",
+                "真実と和解"
+              ]
+            },
+            "cs": {
+              "name": "Občanské války a vnitrostátní konflikty",
+              "description": "Analyzujte, proč občanské války propukají, jak se udržují a výzvy budování míru a poválečné obnovy",
+              "keyConcepts": [
+                "Debata chamtivost vs křivda",
+                "Etnický konflikt",
+                "Zhroucené státy",
+                "Budování míru",
+                "Pravda a usmíření"
+              ]
+            },
+            "hi": {
+              "name": "मानवाधिकार",
+              "description": "अंतर्राष्ट्रीय मानवाधिकार ढाँचा और प्रवर्तन तंत्र",
+              "keyConcepts": [
+                "लालच बनाम शिकायत बहस",
+                "जातीय संघर्ष",
+                "विफल राज्य",
+                "शांति निर्माण",
+                "सत्य और सुलह"
+              ]
+            },
+            "ar": {
+              "name": "الحروب الأهلية والنزاعات الداخلية",
+              "description": "دراسة أسباب الحروب الأهلية وديناميكياتها وآثارها الإقليمية والدولية",
+              "keyConcepts": [
+                "جدل الجشع مقابل المظالم",
+                "الصراع العرقي",
+                "الدول الفاشلة",
+                "بناء السلام",
+                "الحقيقة والمصالحة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Greed vs grievance debate",
+            "Ethnic conflict",
+            "Failed states",
+            "Peacebuilding",
+            "Truth and reconciliation"
+          ]
+        },
+        {
+          "id": "human-security",
+          "translations": {
+            "en": {
+              "name": "Human Security & New Threats",
+              "description": "Explore the broadened concept of security that includes pandemics, climate change, cybersecurity, and threats to individuals beyond traditional military concerns",
+              "keyConcepts": [
+                "Human security concept",
+                "Responsibility to Protect (R2P)",
+                "Climate security",
+                "Pandemic preparedness",
+                "Cyber warfare"
+              ]
+            },
+            "ru": {
+              "name": "Безопасность человека и новые угрозы",
+              "description": "Изучите расширенную концепцию безопасности, включающую пандемии, изменение климата, кибербезопасность и угрозы для людей помимо традиционных военных вопросов",
+              "keyConcepts": [
+                "Концепция человеческой безопасности",
+                "Обязанность защищать (R2P)",
+                "Климатическая безопасность",
+                "Готовность к пандемиям",
+                "Кибервойна"
+              ]
+            },
+            "zh": {
+              "name": "人类安全与新威胁",
+              "description": "探索扩展的安全概念，包括流行病、气候变化、网络安全以及超越传统军事关切的个人威胁",
+              "keyConcepts": [
+                "人类安全概念",
+                "保护责任（R2P）",
+                "气候安全",
+                "大流行防备",
+                "网络战"
+              ]
+            },
+            "es": {
+              "name": "Seguridad humana y nuevas amenazas",
+              "description": "Explore el concepto ampliado de seguridad que incluye pandemias, cambio climático, ciberseguridad y amenazas a las personas más allá de las preocupaciones militares tradicionales",
+              "keyConcepts": [
+                "Concepto de seguridad humana",
+                "Responsabilidad de Proteger (R2P)",
+                "Seguridad climática",
+                "Preparación ante pandemias",
+                "Guerra cibernética"
+              ]
+            },
+            "de": {
+              "name": "Menschliche Sicherheit und neue Bedrohungen",
+              "description": "Erkunden Sie den erweiterten Sicherheitsbegriff, der Pandemien, Klimawandel, Cybersicherheit und Bedrohungen für Individuen jenseits traditioneller militärischer Belange umfasst",
+              "keyConcepts": [
+                "Konzept der menschlichen Sicherheit",
+                "Schutzverantwortung (R2P)",
+                "Klimasicherheit",
+                "Pandemieversorge",
+                "Cyberkrieg"
+              ]
+            },
+            "fr": {
+              "name": "Sécurité humaine",
+              "description": "Explorez le concept de sécurité humaine, les menaces non traditionnelles et la protection des populations civiles",
+              "keyConcepts": [
+                "Concept de sécurité humaine",
+                "Responsabilité de Protéger (R2P)",
+                "Sécurité climatique",
+                "Préparation aux pandémies",
+                "Cyberguerre"
+              ]
+            },
+            "ja": {
+              "name": "人間の安全保障と新たな脅威",
+              "description": "伝統的安全保障を超えた人間の安全保障概念と新しい脅威を理解する",
+              "keyConcepts": [
+                "人間の安全保障概念",
+                "保護する責任（R2P）",
+                "気候安全保障",
+                "パンデミックへの備え",
+                "サイバー戦争"
+              ]
+            },
+            "cs": {
+              "name": "Lidská bezpečnost a nové hrozby",
+              "description": "Prozkoumejte rozšířený pojem bezpečnosti zahrnující pandemie, klimatické změny, kybernetickou bezpečnost a hrozby pro jednotlivce",
+              "keyConcepts": [
+                "Koncept lidské bezpečnosti",
+                "Odpovědnost chránit (R2P)",
+                "Klimatická bezpečnost",
+                "Připravenost na pandemie",
+                "Kybernetická válka"
+              ]
+            },
+            "hi": {
+              "name": "अंतर्राष्ट्रीय न्यायालय",
+              "description": "अंतर्राष्ट्रीय न्यायालय और अंतर्राष्ट्रीय आपराधिक न्यायालय",
+              "keyConcepts": [
+                "मानव सुरक्षा अवधारणा",
+                "सुरक्षा की जिम्मेदारी (R2P)",
+                "जलवायु सुरक्षा",
+                "महामारी तैयारी",
+                "साइबर युद्ध"
+              ]
+            },
+            "ar": {
+              "name": "الأمن البشري",
+              "description": "استكشاف مفهوم الأمن البشري وعمليات حفظ السلام والتدخل الإنساني",
+              "keyConcepts": [
+                "مفهوم الأمن البشري",
+                "مسؤولية الحماية (R2P)",
+                "الأمن المناخي",
+                "الاستعداد للجوائح",
+                "الحرب السيبرانية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Human security concept",
+            "Responsibility to Protect (R2P)",
+            "Climate security",
+            "Pandemic preparedness",
+            "Cyber warfare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international-organizations",
+      "translations": {
+        "en": {
+          "name": "International Organizations & Law",
+          "description": "Study the architecture of global governance, from the United Nations and regional bodies to the role of international law in regulating state behavior"
+        },
+        "ru": {
+          "name": "Международные организации и право",
+          "description": "Изучите архитектуру глобального управления — от Организации Объединённых Наций и региональных органов до роли международного права в регулировании поведения государств"
+        },
+        "zh": {
+          "name": "国际组织与法律",
+          "description": "研究全球治理架构，从联合国和区域机构到国际法在规范国家行为中的作用"
+        },
+        "es": {
+          "name": "Organizaciones internacionales y derecho",
+          "description": "Estudie la arquitectura de la gobernanza global, desde las Naciones Unidas y los organismos regionales hasta el papel del derecho internacional en la regulación del comportamiento estatal"
+        },
+        "de": {
+          "name": "Internationale Organisationen und Recht",
+          "description": "Untersuchen Sie die Architektur der Global Governance, von den Vereinten Nationen und regionalen Organisationen bis zur Rolle des Völkerrechts bei der Regulierung staatlichen Verhaltens"
+        },
+        "fr": {
+          "name": "Organisations internationales",
+          "description": "Étudiez la structure et le rôle de l'ONU, des organisations régionales, du droit international et des droits de l'homme"
+        },
+        "ja": {
+          "name": "国際機関と国際法",
+          "description": "国連システム、地域機関、国際法、人権の役割を学ぶ"
+        },
+        "cs": {
+          "name": "Mezinárodní organizace",
+          "description": "Pochopte roli OSN, regionálních organizací a mezinárodního práva ve světové politice"
+        },
+        "hi": {
+          "name": "सुरक्षा अध्ययन",
+          "description": "अंतर्राष्ट्रीय सुरक्षा, युद्ध, शांति और संघर्ष समाधान के विषयों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "المنظمات الدولية",
+          "description": "فهم دور المنظمات الدولية في الحوكمة العالمية من الأمم المتحدة إلى المنظمات الإقليمية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "united-nations-system",
+          "translations": {
+            "en": {
+              "name": "The United Nations System",
+              "description": "Understand the structure, functions, and limitations of the UN, including the Security Council, General Assembly, and specialized agencies",
+              "keyConcepts": [
+                "UN Security Council",
+                "Veto power (P5)",
+                "UN General Assembly",
+                "UN peacekeeping operations",
+                "WHO, UNESCO, UNHCR"
+              ]
+            },
+            "ru": {
+              "name": "Система Организации Объединённых Наций",
+              "description": "Поймите структуру, функции и ограничения ООН, включая Совет Безопасности, Генеральную Ассамблею и специализированные учреждения",
+              "keyConcepts": [
+                "Совет Безопасности ООН",
+                "Право вето (P5)",
+                "Генеральная Ассамблея ООН",
+                "Миротворческие операции ООН",
+                "ВОЗ, ЮНЕСКО, УВКБ"
+              ]
+            },
+            "zh": {
+              "name": "联合国体系",
+              "description": "了解联合国的结构、职能和局限性，包括安全理事会、大会和专门机构",
+              "keyConcepts": [
+                "联合国安理会",
+                "否决权（P5）",
+                "联合国大会",
+                "联合国维和行动",
+                "世卫组织、联合国教科文组织、联合国难民署"
+              ]
+            },
+            "es": {
+              "name": "El sistema de las Naciones Unidas",
+              "description": "Comprenda la estructura, las funciones y las limitaciones de la ONU, incluyendo el Consejo de Seguridad, la Asamblea General y los organismos especializados",
+              "keyConcepts": [
+                "Consejo de Seguridad de la ONU",
+                "Poder de veto (P5)",
+                "Asamblea General de la ONU",
+                "Operaciones de paz de la ONU",
+                "OMS, UNESCO, ACNUR"
+              ]
+            },
+            "de": {
+              "name": "Das System der Vereinten Nationen",
+              "description": "Verstehen Sie Struktur, Funktionen und Grenzen der UN, einschließlich Sicherheitsrat, Generalversammlung und Sonderorganisationen",
+              "keyConcepts": [
+                "UN-Sicherheitsrat",
+                "Vetorecht (P5)",
+                "UN-Generalversammlung",
+                "UN-Friedensmissionen",
+                "WHO, UNESCO, UNHCR"
+              ]
+            },
+            "fr": {
+              "name": "Le système des Nations unies",
+              "description": "Comprenez la structure de l'ONU, le Conseil de sécurité, l'Assemblée générale, les opérations de maintien de la paix et les réformes",
+              "keyConcepts": [
+                "Conseil de sécurité de l'ONU",
+                "Droit de veto (P5)",
+                "Assemblée générale de l'ONU",
+                "Opérations de maintien de la paix de l'ONU",
+                "OMS, UNESCO, HCR"
+              ]
+            },
+            "ja": {
+              "name": "国連システム",
+              "description": "国連の組織構造、安全保障理事会、総会の機能を理解する",
+              "keyConcepts": [
+                "国連安全保障理事会",
+                "拒否権（P5）",
+                "国連総会",
+                "国連平和維持活動",
+                "WHO、UNESCO、UNHCR"
+              ]
+            },
+            "cs": {
+              "name": "Systém Organizace spojených národů",
+              "description": "Pochopte strukturu, funkce a omezení OSN včetně Rady bezpečnosti, Valného shromáždění a specializovaných agentur",
+              "keyConcepts": [
+                "Rada bezpečnosti OSN",
+                "Právo veta (P5)",
+                "Valné shromáždění OSN",
+                "Mírové operace OSN",
+                "WHO, UNESCO, UNHCR"
+              ]
+            },
+            "hi": {
+              "name": "युद्ध और सशस्त्र संघर्ष",
+              "description": "युद्ध के कारण, प्रकार और आधुनिक सशस्त्र संघर्ष",
+              "keyConcepts": [
+                "संयुक्त राष्ट्र सुरक्षा परिषद",
+                "वीटो शक्ति (P5)",
+                "संयुक्त राष्ट्र महासभा",
+                "संयुक्त राष्ट्र शांति अभियान",
+                "WHO, UNESCO, UNHCR"
+              ]
+            },
+            "ar": {
+              "name": "منظومة الأمم المتحدة",
+              "description": "فهم هيكل الأمم المتحدة وأجهزتها الرئيسية ودورها في الأمن والتنمية وحقوق الإنسان",
+              "keyConcepts": [
+                "مجلس الأمن الدولي",
+                "حق النقض (P5)",
+                "الجمعية العامة للأمم المتحدة",
+                "عمليات حفظ السلام الأممية",
+                "منظمة الصحة العالمية، اليونسكو، المفوضية السامية للاجئين"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "UN Security Council",
+            "Veto power (P5)",
+            "UN General Assembly",
+            "UN peacekeeping operations",
+            "WHO, UNESCO, UNHCR"
+          ]
+        },
+        {
+          "id": "regional-organizations",
+          "translations": {
+            "en": {
+              "name": "Regional Organizations",
+              "description": "Explore how regional bodies like the EU, NATO, ASEAN, and the African Union shape security, trade, and cooperation within their regions",
+              "keyConcepts": [
+                "European Union (EU)",
+                "NATO",
+                "ASEAN",
+                "African Union (AU)",
+                "Regional integration"
+              ]
+            },
+            "ru": {
+              "name": "Региональные организации",
+              "description": "Изучите, как региональные органы — ЕС, НАТО, АСЕАН и Африканский союз — формируют безопасность, торговлю и сотрудничество в своих регионах",
+              "keyConcepts": [
+                "Европейский союз (ЕС)",
+                "НАТО",
+                "АСЕАН",
+                "Африканский союз (АС)",
+                "Региональная интеграция"
+              ]
+            },
+            "zh": {
+              "name": "区域组织",
+              "description": "探索欧盟、北约、东盟和非盟等区域组织如何在各自区域内塑造安全、贸易和合作",
+              "keyConcepts": [
+                "欧盟（EU）",
+                "北约（NATO）",
+                "东盟（ASEAN）",
+                "非盟（AU）",
+                "区域一体化"
+              ]
+            },
+            "es": {
+              "name": "Organizaciones regionales",
+              "description": "Explore cómo organismos regionales como la UE, la OTAN, la ASEAN y la Unión Africana configuran la seguridad, el comercio y la cooperación dentro de sus regiones",
+              "keyConcepts": [
+                "Unión Europea (UE)",
+                "OTAN",
+                "ASEAN",
+                "Unión Africana (UA)",
+                "Integración regional"
+              ]
+            },
+            "de": {
+              "name": "Regionale Organisationen",
+              "description": "Untersuchen Sie die Europäische Union, die Afrikanische Union, die NATO und andere regionale Bündnisse und ihren Einfluss auf die Weltpolitik",
+              "keyConcepts": [
+                "Europäische Union (EU)",
+                "NATO",
+                "ASEAN",
+                "Afrikanische Union (AU)",
+                "Regionale Integration"
+              ]
+            },
+            "fr": {
+              "name": "Organisations régionales",
+              "description": "Explorez l'UE, l'OTAN, l'UA, l'ASEAN et d'autres organisations régionales et leur rôle dans la sécurité et la coopération",
+              "keyConcepts": [
+                "Union européenne (UE)",
+                "OTAN",
+                "ASEAN",
+                "Union africaine (UA)",
+                "Intégration régionale"
+              ]
+            },
+            "ja": {
+              "name": "地域的国際機関",
+              "description": "EU、ASEAN、AUなど地域機関の役割と機能を学ぶ",
+              "keyConcepts": [
+                "欧州連合（EU）",
+                "NATO",
+                "ASEAN",
+                "アフリカ連合（AU）",
+                "地域統合"
+              ]
+            },
+            "cs": {
+              "name": "Regionální organizace",
+              "description": "Pochopte roli EU, NATO, AU, ASEAN a dalších regionálních organizací ve světové politice",
+              "keyConcepts": [
+                "Evropská unie (EU)",
+                "NATO",
+                "ASEAN",
+                "Africká unie (AU)",
+                "Regionální integrace"
+              ]
+            },
+            "hi": {
+              "name": "परमाणु प्रसार",
+              "description": "परमाणु हथियार, प्रसार और निरस्त्रीकरण प्रयास",
+              "keyConcepts": [
+                "यूरोपीय संघ (EU)",
+                "नाटो",
+                "आसियान",
+                "अफ्रीकी संघ (AU)",
+                "क्षेत्रीय एकीकरण"
+              ]
+            },
+            "ar": {
+              "name": "المنظمات الإقليمية",
+              "description": "دراسة الاتحاد الأوروبي والاتحاد الأفريقي ورابطة آسيان ومنظمات إقليمية أخرى",
+              "keyConcepts": [
+                "الاتحاد الأوروبي (EU)",
+                "حلف الناتو",
+                "آسيان",
+                "الاتحاد الأفريقي (AU)",
+                "التكامل الإقليمي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "European Union (EU)",
+            "NATO",
+            "ASEAN",
+            "African Union (AU)",
+            "Regional integration"
+          ]
+        },
+        {
+          "id": "international-law-foundations",
+          "translations": {
+            "en": {
+              "name": "International Law",
+              "description": "Learn the sources, principles, and enforcement mechanisms of international law, including treaties, customary law, and the International Court of Justice",
+              "keyConcepts": [
+                "Treaty law",
+                "Customary international law",
+                "International Court of Justice (ICJ)",
+                "Jus cogens",
+                "State responsibility"
+              ]
+            },
+            "ru": {
+              "name": "Международное право",
+              "description": "Изучите источники, принципы и механизмы применения международного права, включая договоры, обычное право и Международный суд ООН",
+              "keyConcepts": [
+                "Договорное право",
+                "Обычное международное право",
+                "Международный суд ООН (МС)",
+                "Jus cogens",
+                "Ответственность государств"
+              ]
+            },
+            "zh": {
+              "name": "国际法",
+              "description": "学习国际法的渊源、原则和执行机制，包括条约、习惯法和国际法院",
+              "keyConcepts": [
+                "条约法",
+                "国际习惯法",
+                "国际法院（ICJ）",
+                "强行法",
+                "国家责任"
+              ]
+            },
+            "es": {
+              "name": "Derecho internacional",
+              "description": "Aprenda las fuentes, los principios y los mecanismos de aplicación del derecho internacional, incluyendo los tratados, el derecho consuetudinario y la Corte Internacional de Justicia",
+              "keyConcepts": [
+                "Derecho de tratados",
+                "Derecho internacional consuetudinario",
+                "Corte Internacional de Justicia (CIJ)",
+                "Jus cogens",
+                "Responsabilidad del Estado"
+              ]
+            },
+            "de": {
+              "name": "Völkerrecht",
+              "description": "Lernen Sie Quellen, Grundsätze und Durchsetzungsmechanismen des Völkerrechts kennen, einschließlich Verträge, Gewohnheitsrecht und den Internationalen Gerichtshof",
+              "keyConcepts": [
+                "Vertragsrecht",
+                "Völkergewohnheitsrecht",
+                "Internationaler Gerichtshof (IGH)",
+                "Jus cogens",
+                "Staatenverantwortlichkeit"
+              ]
+            },
+            "fr": {
+              "name": "Fondements du droit international",
+              "description": "Étudiez les sources du droit international, les traités, le droit coutumier et le rôle de la Cour internationale de justice",
+              "keyConcepts": [
+                "Droit des traités",
+                "Droit international coutumier",
+                "Cour internationale de justice (CIJ)",
+                "Jus cogens",
+                "Responsabilité de l'État"
+              ]
+            },
+            "ja": {
+              "name": "国際法",
+              "description": "国際法の法源、原則、履行メカニズムを理解する",
+              "keyConcepts": [
+                "条約法",
+                "国際慣習法",
+                "国際司法裁判所（ICJ）",
+                "強行規範",
+                "国家責任"
+              ]
+            },
+            "cs": {
+              "name": "Mezinárodní právo",
+              "description": "Seznamte se se zdroji, principy a mechanismy vymáhání mezinárodního práva včetně smluv a Mezinárodního soudního dvora",
+              "keyConcepts": [
+                "Smluvní právo",
+                "Mezinárodní obyčejové právo",
+                "Mezinárodní soudní dvůr (ICJ)",
+                "Jus cogens",
+                "Odpovědnost státu"
+              ]
+            },
+            "hi": {
+              "name": "आतंकवाद",
+              "description": "अंतर्राष्ट्रीय आतंकवाद, उसके कारण और आतंकवाद विरोधी रणनीतियाँ",
+              "keyConcepts": [
+                "संधि कानून",
+                "प्रथागत अंतरराष्ट्रीय कानून",
+                "अंतरराष्ट्रीय न्यायालय (ICJ)",
+                "अनिवार्य मानदंड",
+                "राज्य की जिम्मेदारी"
+              ]
+            },
+            "ar": {
+              "name": "أسس القانون الدولي",
+              "description": "فهم مصادر القانون الدولي والمعاهدات والعُرف الدولي ودور المحاكم الدولية",
+              "keyConcepts": [
+                "قانون المعاهدات",
+                "القانون الدولي العرفي",
+                "محكمة العدل الدولية (ICJ)",
+                "القواعد الآمرة",
+                "مسؤولية الدولة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Treaty law",
+            "Customary international law",
+            "International Court of Justice (ICJ)",
+            "Jus cogens",
+            "State responsibility"
+          ]
+        },
+        {
+          "id": "human-rights-regimes",
+          "translations": {
+            "en": {
+              "name": "Human Rights in World Politics",
+              "description": "Examine the international human rights framework, its evolution since 1948, and the tension between universal rights and state sovereignty",
+              "keyConcepts": [
+                "Universal Declaration of Human Rights",
+                "International Criminal Court (ICC)",
+                "Geneva Conventions",
+                "Humanitarian intervention",
+                "Cultural relativism vs universalism"
+              ]
+            },
+            "ru": {
+              "name": "Права человека в мировой политике",
+              "description": "Изучите международную систему прав человека, её эволюцию с 1948 года и противоречие между универсальными правами и государственным суверенитетом",
+              "keyConcepts": [
+                "Всеобщая декларация прав человека",
+                "Международный уголовный суд (МУС)",
+                "Женевские конвенции",
+                "Гуманитарная интервенция",
+                "Культурный релятивизм и универсализм"
+              ]
+            },
+            "zh": {
+              "name": "世界政治中的人权",
+              "description": "研究国际人权框架、自1948年以来的演变以及普世权利与国家主权之间的张力",
+              "keyConcepts": [
+                "世界人权宣言",
+                "国际刑事法院（ICC）",
+                "日内瓦公约",
+                "人道主义干预",
+                "文化相对主义与普世主义"
+              ]
+            },
+            "es": {
+              "name": "Los derechos humanos en la política mundial",
+              "description": "Examine el marco internacional de derechos humanos, su evolución desde 1948 y la tensión entre los derechos universales y la soberanía estatal",
+              "keyConcepts": [
+                "Declaración Universal de los Derechos Humanos",
+                "Corte Penal Internacional (CPI)",
+                "Convenios de Ginebra",
+                "Intervención humanitaria",
+                "Relativismo cultural vs universalismo"
+              ]
+            },
+            "de": {
+              "name": "Menschenrechte in der Weltpolitik",
+              "description": "Untersuchen Sie das internationale Menschenrechtsregime, seine Entwicklung seit 1948 und das Spannungsfeld zwischen universellen Rechten und staatlicher Souveränität",
+              "keyConcepts": [
+                "Allgemeine Erklärung der Menschenrechte",
+                "Internationaler Strafgerichtshof (IStGH)",
+                "Genfer Konventionen",
+                "Humanitäre Intervention",
+                "Kulturrelativismus vs Universalismus"
+              ]
+            },
+            "fr": {
+              "name": "Régimes des droits de l'homme",
+              "description": "Explorez la Déclaration universelle, les conventions sur les droits de l'homme et les mécanismes internationaux de protection",
+              "keyConcepts": [
+                "Déclaration universelle des droits de l'homme",
+                "Cour pénale internationale (CPI)",
+                "Conventions de Genève",
+                "Intervention humanitaire",
+                "Relativisme culturel vs universalisme"
+              ]
+            },
+            "ja": {
+              "name": "世界政治における人権",
+              "description": "国際人権体制の発展と課題を学ぶ",
+              "keyConcepts": [
+                "世界人権宣言",
+                "国際刑事裁判所（ICC）",
+                "ジュネーヴ諸条約",
+                "人道的介入",
+                "文化相対主義と普遍主義"
+              ]
+            },
+            "cs": {
+              "name": "Lidská práva ve světové politice",
+              "description": "Prozkoumejte mezinárodní rámec lidských práv, jeho vývoj od roku 1948 a napětí mezi univerzálními právy a suverenitou států",
+              "keyConcepts": [
+                "Všeobecná deklarace lidských práv",
+                "Mezinárodní trestní soud (ICC)",
+                "Ženevské úmluvy",
+                "Humanitární intervence",
+                "Kulturní relativismus vs univerzalismus"
+              ]
+            },
+            "hi": {
+              "name": "शांति स्थापना",
+              "description": "शांति स्थापना, शांति निर्माण और संघर्ष समाधान के दृष्टिकोण",
+              "keyConcepts": [
+                "मानवाधिकारों की सार्वभौमिक घोषणा",
+                "अंतरराष्ट्रीय आपराधिक न्यायालय (ICC)",
+                "जिनेवा कन्वेंशन",
+                "मानवीय हस्तक्षेप",
+                "सांस्कृतिक सापेक्षवाद बनाम सार्वभौमवाद"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة حقوق الإنسان",
+              "description": "دراسة الإعلان العالمي لحقوق الإنسان والعهود الدولية وآليات الحماية",
+              "keyConcepts": [
+                "الإعلان العالمي لحقوق الإنسان",
+                "المحكمة الجنائية الدولية (ICC)",
+                "اتفاقيات جنيف",
+                "التدخل الإنساني",
+                "النسبية الثقافية مقابل العالمية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Universal Declaration of Human Rights",
+            "International Criminal Court (ICC)",
+            "Geneva Conventions",
+            "Humanitarian intervention",
+            "Cultural relativism vs universalism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international-political-economy",
+      "translations": {
+        "en": {
+          "name": "International Political Economy",
+          "description": "Investigate how politics and economics intersect at the global level, from trade and finance to development and inequality between nations"
+        },
+        "ru": {
+          "name": "Международная политическая экономия",
+          "description": "Исследуйте, как политика и экономика пересекаются на глобальном уровне — от торговли и финансов до развития и неравенства между государствами"
+        },
+        "zh": {
+          "name": "国际政治经济学",
+          "description": "研究政治与经济如何在全球层面交汇，从贸易和金融到国家间的发展和不平等"
+        },
+        "es": {
+          "name": "Economía política internacional",
+          "description": "Investigue cómo la política y la economía se intersecan a nivel global, desde el comercio y las finanzas hasta el desarrollo y la desigualdad entre naciones"
+        },
+        "de": {
+          "name": "Internationale Politische Ökonomie",
+          "description": "Analysieren Sie das Zusammenspiel von Politik und Wirtschaft in den internationalen Beziehungen, vom Handel bis zur Entwicklungszusammenarbeit"
+        },
+        "fr": {
+          "name": "Économie politique internationale",
+          "description": "Analysez l'interaction entre politique et économie mondiales, les systèmes commerciaux, la finance et le développement"
+        },
+        "ja": {
+          "name": "国際政治経済",
+          "description": "グローバル貿易、金融、開発、グローバリゼーションを学ぶ"
+        },
+        "cs": {
+          "name": "Mezinárodní politická ekonomie",
+          "description": "Prozkoumejte globální obchod, finanční instituce, rozvoj a ekonomickou globalizaci"
+        },
+        "hi": {
+          "name": "अंतर्राष्ट्रीय राजनीतिक अर्थव्यवस्था",
+          "description": "वैश्विक व्यापार, वित्त, विकास और आर्थिक वैश्वीकरण का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الاقتصاد السياسي الدولي",
+          "description": "دراسة التفاعل بين السياسة والاقتصاد على المستوى الدولي بما في ذلك التجارة والتنمية والعولمة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "global-trade-systems",
+          "translations": {
+            "en": {
+              "name": "Global Trade & the WTO",
+              "description": "Understand the principles of free trade, protectionism, and how the World Trade Organization governs international commerce",
+              "keyConcepts": [
+                "Comparative advantage",
+                "World Trade Organization (WTO)",
+                "Tariffs and trade barriers",
+                "Free trade agreements",
+                "Trade wars"
+              ]
+            },
+            "ru": {
+              "name": "Мировая торговля и ВТО",
+              "description": "Поймите принципы свободной торговли, протекционизма и то, как Всемирная торговая организация регулирует международную коммерцию",
+              "keyConcepts": [
+                "Сравнительное преимущество",
+                "Всемирная торговая организация (ВТО)",
+                "Тарифы и торговые барьеры",
+                "Соглашения о свободной торговле",
+                "Торговые войны"
+              ]
+            },
+            "zh": {
+              "name": "全球贸易与世贸组织",
+              "description": "理解自由贸易和保护主义的原则，以及世界贸易组织如何管理国际商务",
+              "keyConcepts": [
+                "比较优势",
+                "世界贸易组织（WTO）",
+                "关税与贸易壁垒",
+                "自由贸易协定",
+                "贸易战"
+              ]
+            },
+            "es": {
+              "name": "Comercio global y la OMC",
+              "description": "Comprenda los principios del libre comercio, el proteccionismo y cómo la Organización Mundial del Comercio regula el comercio internacional",
+              "keyConcepts": [
+                "Ventaja comparativa",
+                "Organización Mundial del Comercio (OMC)",
+                "Aranceles y barreras comerciales",
+                "Tratados de libre comercio",
+                "Guerras comerciales"
+              ]
+            },
+            "de": {
+              "name": "Welthandel und die WTO",
+              "description": "Verstehen Sie die Prinzipien des Freihandels, Protektionismus und wie die Welthandelsorganisation den internationalen Handel regelt",
+              "keyConcepts": [
+                "Komparativer Vorteil",
+                "Welthandelsorganisation (WTO)",
+                "Zölle und Handelsbarrieren",
+                "Freihandelsabkommen",
+                "Handelskriege"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes commerciaux mondiaux",
+              "description": "Étudiez les théories du commerce, le libre-échange et le protectionnisme, l'OMC et les accords commerciaux régionaux",
+              "keyConcepts": [
+                "Avantage comparatif",
+                "Organisation mondiale du commerce (OMC)",
+                "Droits de douane et barrières commerciales",
+                "Accords de libre-échange",
+                "Guerres commerciales"
+              ]
+            },
+            "ja": {
+              "name": "グローバル貿易とWTO",
+              "description": "自由貿易と保護主義、WTOの役割を理解する",
+              "keyConcepts": [
+                "比較優位",
+                "世界貿易機関（WTO）",
+                "関税と貿易障壁",
+                "自由貿易協定",
+                "貿易戦争"
+              ]
+            },
+            "cs": {
+              "name": "Světový obchod a WTO",
+              "description": "Pochopte principy volného obchodu, protekcionismu a jak Světová obchodní organizace řídí mezinárodní obchod",
+              "keyConcepts": [
+                "Komparativní výhoda",
+                "Světová obchodní organizace (WTO)",
+                "Cla a obchodní bariéry",
+                "Dohody o volném obchodu",
+                "Obchodní války"
+              ]
+            },
+            "hi": {
+              "name": "अंतर्राष्ट्रीय व्यापार",
+              "description": "व्यापार सिद्धांत, मुक्त व्यापार, संरक्षणवाद और WTO",
+              "keyConcepts": [
+                "तुलनात्मक लाभ",
+                "विश्व व्यापार संगठन (WTO)",
+                "शुल्क और व्यापार बाधाएँ",
+                "मुक्त व्यापार समझौते",
+                "व्यापार युद्ध"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة التجارة العالمية",
+              "description": "فهم نظريات التجارة الدولية ومنظمة التجارة العالمية واتفاقيات التجارة الحرة",
+              "keyConcepts": [
+                "الميزة النسبية",
+                "منظمة التجارة العالمية (WTO)",
+                "التعريفات والحواجز التجارية",
+                "اتفاقيات التجارة الحرة",
+                "الحروب التجارية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Comparative advantage",
+            "World Trade Organization (WTO)",
+            "Tariffs and trade barriers",
+            "Free trade agreements",
+            "Trade wars"
+          ]
+        },
+        {
+          "id": "global-finance",
+          "translations": {
+            "en": {
+              "name": "Global Finance & Monetary Systems",
+              "description": "Study the international monetary system, the role of the IMF and World Bank, exchange rates, and the politics of financial crises",
+              "keyConcepts": [
+                "Bretton Woods system",
+                "International Monetary Fund (IMF)",
+                "World Bank",
+                "Exchange rate regimes",
+                "Financial contagion"
+              ]
+            },
+            "ru": {
+              "name": "Мировые финансы и валютные системы",
+              "description": "Изучите международную валютную систему, роль МВФ и Всемирного банка, обменные курсы и политику финансовых кризисов",
+              "keyConcepts": [
+                "Бреттон-Вудская система",
+                "Международный валютный фонд (МВФ)",
+                "Всемирный банк",
+                "Режимы обменных курсов",
+                "Финансовое заражение"
+              ]
+            },
+            "zh": {
+              "name": "全球金融与货币体系",
+              "description": "研究国际货币体系、国际货币基金组织和世界银行的角色、汇率以及金融危机的政治因素",
+              "keyConcepts": [
+                "布雷顿森林体系",
+                "国际货币基金组织（IMF）",
+                "世界银行",
+                "汇率制度",
+                "金融传染"
+              ]
+            },
+            "es": {
+              "name": "Finanzas globales y sistemas monetarios",
+              "description": "Estudie el sistema monetario internacional, el papel del FMI y el Banco Mundial, los tipos de cambio y la política de las crisis financieras",
+              "keyConcepts": [
+                "Sistema de Bretton Woods",
+                "Fondo Monetario Internacional (FMI)",
+                "Banco Mundial",
+                "Regímenes cambiarios",
+                "Contagio financiero"
+              ]
+            },
+            "de": {
+              "name": "Globale Finanzen und Währungssysteme",
+              "description": "Untersuchen Sie das internationale Währungssystem, die Rolle von IWF und Weltbank, Wechselkurse und die Politik der Finanzkrisen",
+              "keyConcepts": [
+                "Bretton-Woods-System",
+                "Internationaler Währungsfonds (IWF)",
+                "Weltbank",
+                "Wechselkurssysteme",
+                "Finanzielle Ansteckung"
+              ]
+            },
+            "fr": {
+              "name": "Finance mondiale",
+              "description": "Explorez le FMI, la Banque mondiale, les crises financières et l'architecture financière internationale",
+              "keyConcepts": [
+                "Système de Bretton Woods",
+                "Fonds monétaire international (FMI)",
+                "Banque mondiale",
+                "Régimes de taux de change",
+                "Contagion financière"
+              ]
+            },
+            "ja": {
+              "name": "国際金融と通貨制度",
+              "description": "国際通貨制度、IMF、金融危機について学ぶ",
+              "keyConcepts": [
+                "ブレトンウッズ体制",
+                "国際通貨基金（IMF）",
+                "世界銀行",
+                "為替レート制度",
+                "金融伝染"
+              ]
+            },
+            "cs": {
+              "name": "Světové finance a měnové systémy",
+              "description": "Studujte mezinárodní měnový systém, roli MMF a Světové banky, směnné kurzy a politiku finančních krizí",
+              "keyConcepts": [
+                "Brettonwoodský systém",
+                "Mezinárodní měnový fond (MMF)",
+                "Světová banka",
+                "Režimy směnných kurzů",
+                "Finanční nákaza"
+              ]
+            },
+            "hi": {
+              "name": "अंतर्राष्ट्रीय वित्त",
+              "description": "अंतर्राष्ट्रीय मुद्रा प्रणाली, IMF और विश्व बैंक",
+              "keyConcepts": [
+                "ब्रेटन वुड्स प्रणाली",
+                "अंतरराष्ट्रीय मुद्रा कोष (IMF)",
+                "विश्व बैंक",
+                "विनिमय दर व्यवस्थाएँ",
+                "वित्तीय संक्रमण"
+              ]
+            },
+            "ar": {
+              "name": "التمويل العالمي",
+              "description": "فهم النظام المالي الدولي وأسعار الصرف والأزمات المالية وصندوق النقد الدولي",
+              "keyConcepts": [
+                "نظام بريتون وودز",
+                "صندوق النقد الدولي (IMF)",
+                "البنك الدولي",
+                "أنظمة سعر الصرف",
+                "العدوى المالية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Bretton Woods system",
+            "International Monetary Fund (IMF)",
+            "World Bank",
+            "Exchange rate regimes",
+            "Financial contagion"
+          ]
+        },
+        {
+          "id": "development-global-south",
+          "translations": {
+            "en": {
+              "name": "Development & the Global South",
+              "description": "Explore theories of economic development, the legacy of colonialism, foreign aid debates, and the rise of emerging economies",
+              "keyConcepts": [
+                "Modernization theory",
+                "Dependency theory",
+                "Washington Consensus",
+                "Sustainable Development Goals (SDGs)",
+                "BRICS nations"
+              ]
+            },
+            "ru": {
+              "name": "Развитие и Глобальный Юг",
+              "description": "Изучите теории экономического развития, наследие колониализма, дебаты о зарубежной помощи и подъём развивающихся экономик",
+              "keyConcepts": [
+                "Теория модернизации",
+                "Теория зависимости",
+                "Вашингтонский консенсус",
+                "Цели устойчивого развития (ЦУР)",
+                "Страны БРИКС"
+              ]
+            },
+            "zh": {
+              "name": "发展与全球南方",
+              "description": "探索经济发展理论、殖民主义遗产、外援争论和新兴经济体的崛起",
+              "keyConcepts": [
+                "现代化理论",
+                "依附理论",
+                "华盛顿共识",
+                "可持续发展目标（SDGs）",
+                "金砖国家"
+              ]
+            },
+            "es": {
+              "name": "Desarrollo y el Sur Global",
+              "description": "Explore las teorías del desarrollo económico, el legado del colonialismo, los debates sobre la ayuda exterior y el auge de las economías emergentes",
+              "keyConcepts": [
+                "Teoría de la modernización",
+                "Teoría de la dependencia",
+                "Consenso de Washington",
+                "Objetivos de Desarrollo Sostenible (ODS)",
+                "Naciones BRICS"
+              ]
+            },
+            "de": {
+              "name": "Entwicklung und der Globale Süden",
+              "description": "Erkunden Sie Theorien wirtschaftlicher Entwicklung, das Erbe des Kolonialismus, Debatten über Entwicklungshilfe und den Aufstieg von Schwellenländern",
+              "keyConcepts": [
+                "Modernisierungstheorie",
+                "Dependenztheorie",
+                "Washington-Konsens",
+                "Ziele für nachhaltige Entwicklung (SDGs)",
+                "BRICS-Staaten"
+              ]
+            },
+            "fr": {
+              "name": "Développement et Sud global",
+              "description": "Analysez les théories du développement, la pauvreté mondiale, l'aide au développement et les objectifs de développement durable",
+              "keyConcepts": [
+                "Théorie de la modernisation",
+                "Théorie de la dépendance",
+                "Consensus de Washington",
+                "Objectifs de développement durable (ODD)",
+                "Nations BRICS"
+              ]
+            },
+            "ja": {
+              "name": "開発とグローバルサウス",
+              "description": "南北問題、開発援助、経済発展の課題を理解する",
+              "keyConcepts": [
+                "近代化理論",
+                "従属理論",
+                "ワシントン・コンセンサス",
+                "持続可能な開発目標（SDGs）",
+                "BRICS諸国"
+              ]
+            },
+            "cs": {
+              "name": "Rozvoj a globální Jih",
+              "description": "Prozkoumejte teorie ekonomického rozvoje, dědictví kolonialismu, debaty o zahraniční pomoci a vzestup rozvíjejících se ekonomik",
+              "keyConcepts": [
+                "Teorie modernizace",
+                "Teorie závislosti",
+                "Washingtonský konsenzus",
+                "Cíle udržitelného rozvoje (SDGs)",
+                "Státy BRICS"
+              ]
+            },
+            "hi": {
+              "name": "वैश्वीकरण",
+              "description": "आर्थिक वैश्वीकरण के प्रभाव, लाभ और चुनौतियाँ",
+              "keyConcepts": [
+                "आधुनिकीकरण सिद्धांत",
+                "निर्भरता सिद्धांत",
+                "वाशिंगटन सहमति",
+                "सतत विकास लक्ष्य (SDGs)",
+                "ब्रिक्स राष्ट्र"
+              ]
+            },
+            "ar": {
+              "name": "التنمية والجنوب العالمي",
+              "description": "دراسة نظريات التنمية والفجوة بين الشمال والجنوب وأهداف التنمية المستدامة",
+              "keyConcepts": [
+                "نظرية التحديث",
+                "نظرية التبعية",
+                "إجماع واشنطن",
+                "أهداف التنمية المستدامة (SDGs)",
+                "دول البريكس"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Modernization theory",
+            "Dependency theory",
+            "Washington Consensus",
+            "Sustainable Development Goals (SDGs)",
+            "BRICS nations"
+          ]
+        },
+        {
+          "id": "globalization-debates",
+          "translations": {
+            "en": {
+              "name": "Globalization & Its Discontents",
+              "description": "Assess the economic, cultural, and political dimensions of globalization, and why it has generated both integration and backlash worldwide",
+              "keyConcepts": [
+                "Economic globalization",
+                "Cultural homogenization",
+                "Anti-globalization movements",
+                "Global supply chains",
+                "Populism and nationalism"
+              ]
+            },
+            "ru": {
+              "name": "Глобализация и её противоречия",
+              "description": "Оцените экономические, культурные и политические аспекты глобализации и то, почему она вызвала как интеграцию, так и противодействие по всему миру",
+              "keyConcepts": [
+                "Экономическая глобализация",
+                "Культурная гомогенизация",
+                "Антиглобалистские движения",
+                "Глобальные цепочки поставок",
+                "Популизм и национализм"
+              ]
+            },
+            "zh": {
+              "name": "全球化及其不满",
+              "description": "评估全球化的经济、文化和政治维度，以及为什么它在全球同时引发了整合和反弹",
+              "keyConcepts": [
+                "经济全球化",
+                "文化同质化",
+                "反全球化运动",
+                "全球供应链",
+                "民粹主义与民族主义"
+              ]
+            },
+            "es": {
+              "name": "La globalización y sus descontentos",
+              "description": "Evalúe las dimensiones económica, cultural y política de la globalización, y por qué ha generado tanto integración como rechazo a nivel mundial",
+              "keyConcepts": [
+                "Globalización económica",
+                "Homogeneización cultural",
+                "Movimientos antiglobalización",
+                "Cadenas de suministro globales",
+                "Populismo y nacionalismo"
+              ]
+            },
+            "de": {
+              "name": "Globalisierungsdebatten",
+              "description": "Analysieren Sie die wirtschaftlichen, kulturellen und politischen Dimensionen der Globalisierung und ihre Befürworter wie Kritiker",
+              "keyConcepts": [
+                "Wirtschaftliche Globalisierung",
+                "Kulturelle Homogenisierung",
+                "Antiglobalisierungsbewegungen",
+                "Globale Lieferketten",
+                "Populismus und Nationalismus"
+              ]
+            },
+            "fr": {
+              "name": "Débats sur la mondialisation",
+              "description": "Étudiez les forces de la mondialisation, le rôle des multinationales, les chaînes de valeur mondiales et les réactions antimondialisation",
+              "keyConcepts": [
+                "Mondialisation économique",
+                "Homogénéisation culturelle",
+                "Mouvements altermondialistes",
+                "Chaînes d'approvisionnement mondiales",
+                "Populisme et nationalisme"
+              ]
+            },
+            "ja": {
+              "name": "グローバリゼーションとその不満",
+              "description": "グローバリゼーションの多面的影響と批判を学ぶ",
+              "keyConcepts": [
+                "経済のグローバル化",
+                "文化の均質化",
+                "反グローバリゼーション運動",
+                "グローバル・サプライチェーン",
+                "ポピュリズムとナショナリズム"
+              ]
+            },
+            "cs": {
+              "name": "Globalizace a její rozpory",
+              "description": "Zhodnoťte ekonomické, kulturní a politické rozměry globalizace a proč vyvolala integraci i odpor po celém světě",
+              "keyConcepts": [
+                "Ekonomická globalizace",
+                "Kulturní homogenizace",
+                "Antiglobalizační hnutí",
+                "Globální dodavatelské řetězce",
+                "Populismus a nacionalismus"
+              ]
+            },
+            "hi": {
+              "name": "विकास और असमानता",
+              "description": "वैश्विक विकास, गरीबी और उत्तर-दक्षिण विभाजन",
+              "keyConcepts": [
+                "आर्थिक वैश्वीकरण",
+                "सांस्कृतिक समरूपीकरण",
+                "वैश्वीकरण-विरोधी आंदोलन",
+                "वैश्विक आपूर्ति श्रृंखलाएँ",
+                "लोकलुभावनवाद और राष्ट्रवाद"
+              ]
+            },
+            "ar": {
+              "name": "مناقشات العولمة",
+              "description": "استكشاف الجدل حول العولمة الاقتصادية وآثارها الاجتماعية والسياسية",
+              "keyConcepts": [
+                "العولمة الاقتصادية",
+                "التجانس الثقافي",
+                "حركات مناهضة العولمة",
+                "سلاسل الإمداد العالمية",
+                "الشعبوية والقومية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Economic globalization",
+            "Cultural homogenization",
+            "Anti-globalization movements",
+            "Global supply chains",
+            "Populism and nationalism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy-foreign-policy",
+      "translations": {
+        "en": {
+          "name": "Diplomacy & Foreign Policy",
+          "description": "Learn how states conduct their relations with one another through diplomacy, negotiation, and the formulation of foreign policy"
+        },
+        "ru": {
+          "name": "Дипломатия и внешняя политика",
+          "description": "Узнайте, как государства ведут отношения друг с другом через дипломатию, переговоры и формирование внешней политики"
+        },
+        "zh": {
+          "name": "外交与对外政策",
+          "description": "学习国家如何通过外交、谈判和对外政策制定来处理彼此关系"
+        },
+        "es": {
+          "name": "Diplomacia y política exterior",
+          "description": "Aprenda cómo los Estados conducen sus relaciones entre sí mediante la diplomacia, la negociación y la formulación de la política exterior"
+        },
+        "de": {
+          "name": "Diplomatie und Außenpolitik",
+          "description": "Lernen Sie, wie Staaten ihre Beziehungen zueinander durch Diplomatie, Verhandlungen und die Formulierung von Außenpolitik gestalten"
+        },
+        "fr": {
+          "name": "Diplomatie et politique étrangère",
+          "description": "Comprenez la pratique diplomatique, l'analyse de la politique étrangère, les sanctions et le soft power"
+        },
+        "ja": {
+          "name": "外交と対外政策",
+          "description": "外交の実践、対外政策分析、経済的手段を学ぶ"
+        },
+        "cs": {
+          "name": "Diplomacie a zahraniční politika",
+          "description": "Pochopte nástroje diplomacie, rozhodovací procesy a analýzu zahraniční politiky"
+        },
+        "hi": {
+          "name": "विदेश नीति विश्लेषण",
+          "description": "विदेश नीति निर्माण प्रक्रिया, प्रमुख शक्तियों की नीतियाँ और कूटनीति का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الدبلوماسية والسياسة الخارجية",
+          "description": "فهم كيفية صنع السياسة الخارجية وأدوات الدبلوماسية واستراتيجيات الدول"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "art-of-diplomacy",
+          "translations": {
+            "en": {
+              "name": "The Art of Diplomacy",
+              "description": "Explore the history, practices, and evolving forms of diplomacy, from ambassadors and embassies to summit meetings and back-channel negotiations",
+              "keyConcepts": [
+                "Bilateral and multilateral diplomacy",
+                "Track I and Track II diplomacy",
+                "Vienna Convention on Diplomatic Relations",
+                "Summit diplomacy",
+                "Public diplomacy"
+              ]
+            },
+            "ru": {
+              "name": "Искусство дипломатии",
+              "description": "Изучите историю, практику и эволюцию форм дипломатии — от послов и посольств до саммитов и тайных переговоров",
+              "keyConcepts": [
+                "Двусторонняя и многосторонняя дипломатия",
+                "Дипломатия первого и второго треков",
+                "Венская конвенция о дипломатических сношениях",
+                "Дипломатия саммитов",
+                "Публичная дипломатия"
+              ]
+            },
+            "zh": {
+              "name": "外交的艺术",
+              "description": "探索外交的历史、实践和演变形式，从大使和使馆到峰会和秘密谈判",
+              "keyConcepts": [
+                "双边与多边外交",
+                "第一轨道与第二轨道外交",
+                "《维也纳外交关系公约》",
+                "峰会外交",
+                "公共外交"
+              ]
+            },
+            "es": {
+              "name": "El arte de la diplomacia",
+              "description": "Explore la historia, las prácticas y las formas evolutivas de la diplomacia, desde embajadores y embajadas hasta cumbres y negociaciones secretas",
+              "keyConcepts": [
+                "Diplomacia bilateral y multilateral",
+                "Diplomacia de vía I y vía II",
+                "Convención de Viena sobre Relaciones Diplomáticas",
+                "Diplomacia de cumbres",
+                "Diplomacia pública"
+              ]
+            },
+            "de": {
+              "name": "Die Kunst der Diplomatie",
+              "description": "Erkunden Sie Geschichte, Praktiken und sich wandelnde Formen der Diplomatie, von Botschaftern und Botschaften bis zu Gipfeltreffen und Hintergrundverhandlungen",
+              "keyConcepts": [
+                "Bilaterale und multilaterale Diplomatie",
+                "Track-I- und Track-II-Diplomatie",
+                "Wiener Übereinkommen über diplomatische Beziehungen",
+                "Gipfeldiplomatie",
+                "Öffentliche Diplomatie"
+              ]
+            },
+            "fr": {
+              "name": "L'art de la diplomatie",
+              "description": "Explorez la diplomatie bilatérale et multilatérale, les négociations, les protocoles et les outils diplomatiques",
+              "keyConcepts": [
+                "Diplomatie bilatérale et multilatérale",
+                "Diplomatie de voie I et de voie II",
+                "Convention de Vienne sur les relations diplomatiques",
+                "Diplomatie de sommets",
+                "Diplomatie publique"
+              ]
+            },
+            "ja": {
+              "name": "外交の技術",
+              "description": "二国間・多国間外交の実践と外交交渉の技法を理解する",
+              "keyConcepts": [
+                "二国間・多国間外交",
+                "トラックI・トラックII外交",
+                "外交関係に関するウィーン条約",
+                "首脳外交",
+                "パブリック・ディプロマシー"
+              ]
+            },
+            "cs": {
+              "name": "Umění diplomacie",
+              "description": "Prozkoumejte historii, praxi a vyvíjející se formy diplomacie od velvyslanců přes summity po zákulisní jednání",
+              "keyConcepts": [
+                "Bilaterální a multilaterální diplomacie",
+                "Diplomacie I. a II. kolejí",
+                "Vídeňská úmluva o diplomatických stycích",
+                "Summitová diplomacie",
+                "Veřejná diplomacie"
+              ]
+            },
+            "hi": {
+              "name": "विदेश नीति निर्माण",
+              "description": "विदेश नीति निर्माण के मॉडल, कारक और निर्णय प्रक्रिया",
+              "keyConcepts": [
+                "द्विपक्षीय और बहुपक्षीय कूटनीति",
+                "ट्रैक I और ट्रैक II कूटनीति",
+                "राजनयिक संबंधों पर वियना कन्वेंशन",
+                "शिखर कूटनीति",
+                "जन कूटनीति"
+              ]
+            },
+            "ar": {
+              "name": "فن الدبلوماسية",
+              "description": "فهم أنواع الدبلوماسية وتقنيات التفاوض والدبلوماسية متعددة الأطراف والثنائية",
+              "keyConcepts": [
+                "الدبلوماسية الثنائية والمتعددة",
+                "دبلوماسية المسار الأول والثاني",
+                "اتفاقية فيينا للعلاقات الدبلوماسية",
+                "دبلوماسية القمم",
+                "الدبلوماسية العامة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bilateral and multilateral diplomacy",
+            "Track I and Track II diplomacy",
+            "Vienna Convention on Diplomatic Relations",
+            "Summit diplomacy",
+            "Public diplomacy"
+          ]
+        },
+        {
+          "id": "foreign-policy-analysis",
+          "translations": {
+            "en": {
+              "name": "Foreign Policy Analysis",
+              "description": "Study how domestic politics, bureaucracies, leaders, and public opinion shape the foreign policy decisions of states",
+              "keyConcepts": [
+                "Rational actor model",
+                "Bureaucratic politics model",
+                "Groupthink",
+                "Two-level games",
+                "Rally around the flag effect"
+              ]
+            },
+            "ru": {
+              "name": "Анализ внешней политики",
+              "description": "Изучите, как внутренняя политика, бюрократия, лидеры и общественное мнение формируют внешнеполитические решения государств",
+              "keyConcepts": [
+                "Модель рационального актора",
+                "Модель бюрократической политики",
+                "Групповое мышление",
+                "Двухуровневые игры",
+                "Эффект сплочения вокруг флага"
+              ]
+            },
+            "zh": {
+              "name": "外交政策分析",
+              "description": "研究国内政治、官僚体制、领导人和公众舆论如何影响国家的外交政策决策",
+              "keyConcepts": [
+                "理性行为体模型",
+                "官僚政治模型",
+                "群体思维",
+                "双层博弈",
+                "团结在旗帜下效应"
+              ]
+            },
+            "es": {
+              "name": "Análisis de política exterior",
+              "description": "Estudie cómo la política interna, las burocracias, los líderes y la opinión pública configuran las decisiones de política exterior de los Estados",
+              "keyConcepts": [
+                "Modelo del actor racional",
+                "Modelo de política burocrática",
+                "Pensamiento grupal",
+                "Juegos de dos niveles",
+                "Efecto de agrupamiento en torno a la bandera"
+              ]
+            },
+            "de": {
+              "name": "Außenpolitikanalyse",
+              "description": "Untersuchen Sie, wie Staaten außenpolitische Entscheidungen treffen, und analysieren Sie die Rolle von Führungspersönlichkeiten, Bürokratien und öffentlicher Meinung",
+              "keyConcepts": [
+                "Modell des rationalen Akteurs",
+                "Bürokratisches Politikmodell",
+                "Gruppendenken",
+                "Zwei-Ebenen-Spiel",
+                "Rally-around-the-Flag-Effekt"
+              ]
+            },
+            "fr": {
+              "name": "Analyse de la politique étrangère",
+              "description": "Étudiez les modèles de prise de décision, l'acteur rationnel, la politique bureaucratique et le rôle de l'opinion publique",
+              "keyConcepts": [
+                "Modèle de l'acteur rationnel",
+                "Modèle de politique bureaucratique",
+                "Pensée de groupe",
+                "Jeux à deux niveaux",
+                "Effet de ralliement au drapeau"
+              ]
+            },
+            "ja": {
+              "name": "対外政策分析",
+              "description": "対外政策の決定過程に影響する要因と分析モデルを学ぶ",
+              "keyConcepts": [
+                "合理的行為者モデル",
+                "官僚政治モデル",
+                "集団思考",
+                "二段階ゲーム",
+                "旗の下に結集効果"
+              ]
+            },
+            "cs": {
+              "name": "Analýza zahraniční politiky",
+              "description": "Pochopte modely rozhodování, roli institucí a vnitropolitických faktorů v zahraniční politice",
+              "keyConcepts": [
+                "Model racionálního aktéra",
+                "Model byrokratické politiky",
+                "Skupinové myšlení",
+                "Dvouúrovňové hry",
+                "Efekt sjednocení za vlajkou"
+              ]
+            },
+            "hi": {
+              "name": "अमेरिकी विदेश नीति",
+              "description": "अमेरिकी विदेश नीति का इतिहास, सिद्धांत और समकालीन मुद्दे",
+              "keyConcepts": [
+                "तर्कसंगत कर्ता मॉडल",
+                "नौकरशाही राजनीति मॉडल",
+                "समूह चिंतन",
+                "दो-स्तरीय खेल",
+                "झंडे के इर्द-गिर्द एकजुटता प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "تحليل السياسة الخارجية",
+              "description": "دراسة عملية صنع القرار في السياسة الخارجية ونماذجها والعوامل المؤثرة فيها",
+              "keyConcepts": [
+                "نموذج الفاعل العقلاني",
+                "نموذج السياسة البيروقراطية",
+                "التفكير الجماعي",
+                "ألعاب المستويين",
+                "تأثير الالتفاف حول العلم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Rational actor model",
+            "Bureaucratic politics model",
+            "Groupthink",
+            "Two-level games",
+            "Rally around the flag effect"
+          ]
+        },
+        {
+          "id": "sanctions-economic-statecraft",
+          "translations": {
+            "en": {
+              "name": "Sanctions & Economic Statecraft",
+              "description": "Analyze how states use economic tools like sanctions, embargoes, and aid as instruments of foreign policy and coercion",
+              "keyConcepts": [
+                "Economic sanctions",
+                "Trade embargoes",
+                "Smart sanctions",
+                "Sanctions effectiveness debate",
+                "Weaponization of finance"
+              ]
+            },
+            "ru": {
+              "name": "Санкции и экономическая дипломатия",
+              "description": "Проанализируйте, как государства используют экономические инструменты — санкции, эмбарго и помощь — в качестве средств внешней политики и принуждения",
+              "keyConcepts": [
+                "Экономические санкции",
+                "Торговые эмбарго",
+                "Умные санкции",
+                "Дебаты об эффективности санкций",
+                "Оружизация финансов"
+              ]
+            },
+            "zh": {
+              "name": "制裁与经济治国术",
+              "description": "分析国家如何将制裁、禁运和援助等经济工具用作外交政策和强制手段",
+              "keyConcepts": [
+                "经济制裁",
+                "贸易禁运",
+                "精准制裁",
+                "制裁有效性争论",
+                "金融武器化"
+              ]
+            },
+            "es": {
+              "name": "Sanciones y diplomacia económica",
+              "description": "Analice cómo los Estados utilizan herramientas económicas como sanciones, embargos y ayuda como instrumentos de política exterior y coerción",
+              "keyConcepts": [
+                "Sanciones económicas",
+                "Embargos comerciales",
+                "Sanciones inteligentes",
+                "Debate sobre la eficacia de las sanciones",
+                "Armamentización de las finanzas"
+              ]
+            },
+            "de": {
+              "name": "Sanktionen und Wirtschaftsdiplomatie",
+              "description": "Analysieren Sie, wie Staaten wirtschaftliche Instrumente wie Sanktionen, Embargos und Hilfe als Mittel der Außenpolitik und des Drucks einsetzen",
+              "keyConcepts": [
+                "Wirtschaftssanktionen",
+                "Handelsembargos",
+                "Intelligente Sanktionen",
+                "Debatte über Sanktionswirksamkeit",
+                "Instrumentalisierung der Finanzwelt"
+              ]
+            },
+            "fr": {
+              "name": "Sanctions et diplomatie économique",
+              "description": "Analysez les sanctions économiques, l'aide étrangère et les instruments économiques de la politique étrangère",
+              "keyConcepts": [
+                "Sanctions économiques",
+                "Embargos commerciaux",
+                "Sanctions ciblées",
+                "Débat sur l'efficacité des sanctions",
+                "Instrumentalisation de la finance"
+              ]
+            },
+            "ja": {
+              "name": "制裁と経済的手段",
+              "description": "経済制裁、貿易制限などの経済的外交手段を理解する",
+              "keyConcepts": [
+                "経済制裁",
+                "貿易禁輸",
+                "スマート制裁",
+                "制裁の有効性論争",
+                "金融の兵器化"
+              ]
+            },
+            "cs": {
+              "name": "Sankce a ekonomická diplomacie",
+              "description": "Analyzujte, jak státy využívají ekonomické nástroje jako sankce, embarga a pomoc jako prostředky zahraniční politiky",
+              "keyConcepts": [
+                "Ekonomické sankce",
+                "Obchodní embarga",
+                "Chytré sankce",
+                "Debata o účinnosti sankcí",
+                "Zbraňizace financí"
+              ]
+            },
+            "hi": {
+              "name": "प्रमुख शक्तियों की नीतियाँ",
+              "description": "चीन, रूस, EU और अन्य प्रमुख शक्तियों की विदेश नीतियाँ",
+              "keyConcepts": [
+                "आर्थिक प्रतिबंध",
+                "व्यापार प्रतिबंध",
+                "स्मार्ट प्रतिबंध",
+                "प्रतिबंधों की प्रभावशीलता बहस",
+                "वित्त का हथियारीकरण"
+              ]
+            },
+            "ar": {
+              "name": "العقوبات وفن الحكم الاقتصادي",
+              "description": "فهم استخدام العقوبات الاقتصادية والمساعدات كأدوات للسياسة الخارجية",
+              "keyConcepts": [
+                "العقوبات الاقتصادية",
+                "الحظر التجاري",
+                "العقوبات الذكية",
+                "جدل فعالية العقوبات",
+                "تسليح التمويل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Economic sanctions",
+            "Trade embargoes",
+            "Smart sanctions",
+            "Sanctions effectiveness debate",
+            "Weaponization of finance"
+          ]
+        },
+        {
+          "id": "soft-power-public-diplomacy",
+          "translations": {
+            "en": {
+              "name": "Soft Power & Public Diplomacy",
+              "description": "Discover how culture, values, and media are used to influence foreign publics and build international prestige without military force",
+              "keyConcepts": [
+                "Joseph Nye's soft power",
+                "Sharp power",
+                "Nation branding",
+                "Cultural diplomacy",
+                "Digital diplomacy"
+              ]
+            },
+            "ru": {
+              "name": "Мягкая сила и публичная дипломатия",
+              "description": "Узнайте, как культура, ценности и СМИ используются для влияния на зарубежную аудиторию и укрепления международного престижа без применения военной силы",
+              "keyConcepts": [
+                "Мягкая сила Джозефа Ная",
+                "Острая сила",
+                "Национальный брендинг",
+                "Культурная дипломатия",
+                "Цифровая дипломатия"
+              ]
+            },
+            "zh": {
+              "name": "软实力与公共外交",
+              "description": "了解文化、价值观和媒体如何被用来影响外国公众并在不使用军事力量的情况下建立国际声望",
+              "keyConcepts": [
+                "约瑟夫·奈的软实力",
+                "锐实力",
+                "国家品牌",
+                "文化外交",
+                "数字外交"
+              ]
+            },
+            "es": {
+              "name": "Poder blando y diplomacia pública",
+              "description": "Descubra cómo la cultura, los valores y los medios se utilizan para influir en públicos extranjeros y construir prestigio internacional sin el uso de la fuerza militar",
+              "keyConcepts": [
+                "Poder blando de Joseph Nye",
+                "Poder agudo",
+                "Marca país",
+                "Diplomacia cultural",
+                "Diplomacia digital"
+              ]
+            },
+            "de": {
+              "name": "Soft Power und öffentliche Diplomatie",
+              "description": "Entdecken Sie, wie Kultur, Werte und Medien genutzt werden, um ausländische Öffentlichkeiten zu beeinflussen und internationales Ansehen ohne militärische Gewalt aufzubauen",
+              "keyConcepts": [
+                "Joseph Nyes Soft Power",
+                "Sharp Power",
+                "Nation Branding",
+                "Kulturdiplomatie",
+                "Digitale Diplomatie"
+              ]
+            },
+            "fr": {
+              "name": "Soft power et diplomatie publique",
+              "description": "Comprenez le soft power, la diplomatie culturelle, la diplomatie numérique et le rôle des médias dans les relations internationales",
+              "keyConcepts": [
+                "Le soft power de Joseph Nye",
+                "Sharp power",
+                "Image de marque nationale",
+                "Diplomatie culturelle",
+                "Diplomatie numérique"
+              ]
+            },
+            "ja": {
+              "name": "ソフトパワーとパブリック・ディプロマシー",
+              "description": "ソフトパワーの概念とパブリック・ディプロマシーの実践を学ぶ",
+              "keyConcepts": [
+                "ジョセフ・ナイのソフトパワー",
+                "シャープパワー",
+                "国家ブランディング",
+                "文化外交",
+                "デジタル外交"
+              ]
+            },
+            "cs": {
+              "name": "Měkká moc a veřejná diplomacie",
+              "description": "Prozkoumejte využití kultury, hodnot a komunikace jako nástrojů mezinárodního vlivu",
+              "keyConcepts": [
+                "Měkká moc Josepha Nye",
+                "Ostrá moc",
+                "Nation branding",
+                "Kulturní diplomacie",
+                "Digitální diplomacie"
+              ]
+            },
+            "hi": {
+              "name": "कूटनीति और वार्ता",
+              "description": "कूटनीतिक उपकरण, वार्ता रणनीतियाँ और बहुपक्षीय कूटनीति",
+              "keyConcepts": [
+                "जोसेफ नाय की सॉफ्ट पावर",
+                "शार्प पावर",
+                "राष्ट्र ब्रांडिंग",
+                "सांस्कृतिक कूटनीति",
+                "डिजिटल कूटनीति"
+              ]
+            },
+            "ar": {
+              "name": "القوة الناعمة والدبلوماسية العامة",
+              "description": "استكشاف القوة الناعمة والدبلوماسية الثقافية ودور وسائل الإعلام في العلاقات الدولية",
+              "keyConcepts": [
+                "القوة الناعمة لجوزيف ناي",
+                "القوة الحادة",
+                "العلامة التجارية للدولة",
+                "الدبلوماسية الثقافية",
+                "الدبلوماسية الرقمية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Joseph Nye's soft power",
+            "Sharp power",
+            "Nation branding",
+            "Cultural diplomacy",
+            "Digital diplomacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global-governance-challenges",
+      "translations": {
+        "en": {
+          "name": "Global Governance & Challenges",
+          "description": "Examine the collective efforts to address transnational challenges including climate change, migration, health, and the governance gaps of the 21st century"
+        },
+        "ru": {
+          "name": "Глобальное управление и вызовы",
+          "description": "Изучите коллективные усилия по решению транснациональных проблем, включая изменение климата, миграцию, здравоохранение и пробелы в управлении XXI века"
+        },
+        "zh": {
+          "name": "全球治理与挑战",
+          "description": "研究应对跨国挑战的集体努力，包括气候变化、移民、健康以及21世纪的治理缺口"
+        },
+        "es": {
+          "name": "Gobernanza global y desafíos",
+          "description": "Examine los esfuerzos colectivos para abordar desafíos transnacionales como el cambio climático, la migración, la salud y las brechas de gobernanza del siglo XXI"
+        },
+        "de": {
+          "name": "Global Governance und Herausforderungen",
+          "description": "Untersuchen Sie die kollektiven Bemühungen zur Bewältigung transnationaler Herausforderungen wie Klimawandel, Migration, Gesundheit und die Governance-Lücken des 21. Jahrhunderts"
+        },
+        "fr": {
+          "name": "Défis de la gouvernance mondiale",
+          "description": "Examinez les enjeux transnationaux : changement climatique, migrations, santé mondiale et cyberespace"
+        },
+        "ja": {
+          "name": "グローバル・ガバナンスと課題",
+          "description": "気候変動、移民、グローバルヘルス、テクノロジーに関する国際的課題を学ぶ"
+        },
+        "cs": {
+          "name": "Globální správa a výzvy",
+          "description": "Prozkoumejte lidská práva, životní prostředí, terorismus a další přeshraniční problémy současného světa"
+        },
+        "hi": {
+          "name": "वैश्विक मुद्दे और चुनौतियाँ",
+          "description": "जलवायु परिवर्तन, प्रवासन, स्वास्थ्य और अन्य समकालीन वैश्विक चुनौतियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "تحديات الحوكمة العالمية",
+          "description": "دراسة التحديات العالمية الراهنة كالمناخ والهجرة والصحة والتكنولوجيا"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "climate-environmental-politics",
+          "translations": {
+            "en": {
+              "name": "Climate & Environmental Politics",
+              "description": "Analyze international climate negotiations, environmental treaties, and the political economy of transitioning to a sustainable future",
+              "keyConcepts": [
+                "Paris Agreement",
+                "Kyoto Protocol",
+                "UNFCCC",
+                "Carbon trading",
+                "Climate justice"
+              ]
+            },
+            "ru": {
+              "name": "Климатическая и экологическая политика",
+              "description": "Проанализируйте международные климатические переговоры, экологические договоры и политическую экономию перехода к устойчивому будущему",
+              "keyConcepts": [
+                "Парижское соглашение",
+                "Киотский протокол",
+                "РКИК ООН",
+                "Торговля углеродными квотами",
+                "Климатическая справедливость"
+              ]
+            },
+            "zh": {
+              "name": "气候与环境政治",
+              "description": "分析国际气候谈判、环境条约以及向可持续未来转型的政治经济学",
+              "keyConcepts": [
+                "巴黎协定",
+                "京都议定书",
+                "联合国气候变化框架公约",
+                "碳交易",
+                "气候正义"
+              ]
+            },
+            "es": {
+              "name": "Política climática y ambiental",
+              "description": "Analice las negociaciones climáticas internacionales, los tratados ambientales y la economía política de la transición hacia un futuro sostenible",
+              "keyConcepts": [
+                "Acuerdo de París",
+                "Protocolo de Kioto",
+                "CMNUCC",
+                "Comercio de carbono",
+                "Justicia climática"
+              ]
+            },
+            "de": {
+              "name": "Klima- und Umweltpolitik",
+              "description": "Analysieren Sie internationale Klimaverhandlungen, Umweltabkommen und die politische Ökonomie des Übergangs zu einer nachhaltigen Zukunft",
+              "keyConcepts": [
+                "Pariser Abkommen",
+                "Kyoto-Protokoll",
+                "UNFCCC",
+                "Emissionshandel",
+                "Klimagerechtigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Politique climatique et environnementale",
+              "description": "Étudiez la gouvernance climatique internationale, l'Accord de Paris, les négociations COP et la diplomatie climatique",
+              "keyConcepts": [
+                "Accord de Paris",
+                "Protocole de Kyoto",
+                "CCNUCC",
+                "Commerce du carbone",
+                "Justice climatique"
+              ]
+            },
+            "ja": {
+              "name": "気候変動と環境政治",
+              "description": "気候変動に関する国際交渉と環境ガバナンスを理解する",
+              "keyConcepts": [
+                "パリ協定",
+                "京都議定書",
+                "国連気候変動枠組条約",
+                "炭素取引",
+                "気候正義"
+              ]
+            },
+            "cs": {
+              "name": "Klimatická a environmentální politika",
+              "description": "Analyzujte mezinárodní klimatická jednání, environmentální smlouvy a politickou ekonomii přechodu k udržitelnosti",
+              "keyConcepts": [
+                "Pařížská dohoda",
+                "Kjótský protokol",
+                "UNFCCC",
+                "Obchodování s emisemi",
+                "Klimatická spravedlnost"
+              ]
+            },
+            "hi": {
+              "name": "जलवायु और पर्यावरण",
+              "description": "जलवायु परिवर्तन की अंतर्राष्ट्रीय राजनीति और पर्यावरण समझौते",
+              "keyConcepts": [
+                "पेरिस समझौता",
+                "क्योटो प्रोटोकॉल",
+                "UNFCCC",
+                "कार्बन व्यापार",
+                "जलवायु न्याय"
+              ]
+            },
+            "ar": {
+              "name": "سياسات المناخ والبيئة",
+              "description": "فهم سياسات المناخ الدولية واتفاقية باريس وتحديات التعاون البيئي العالمي",
+              "keyConcepts": [
+                "اتفاقية باريس",
+                "بروتوكول كيوتو",
+                "اتفاقية الأمم المتحدة الإطارية بشأن المناخ",
+                "تجارة الكربون",
+                "العدالة المناخية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Paris Agreement",
+            "Kyoto Protocol",
+            "UNFCCC",
+            "Carbon trading",
+            "Climate justice"
+          ]
+        },
+        {
+          "id": "migration-refugees",
+          "translations": {
+            "en": {
+              "name": "Migration & Refugee Politics",
+              "description": "Study the causes and consequences of international migration, refugee crises, and the political debates surrounding borders and asylum",
+              "keyConcepts": [
+                "1951 Refugee Convention",
+                "UNHCR",
+                "Push and pull factors",
+                "Asylum policy",
+                "Border security vs human rights"
+              ]
+            },
+            "ru": {
+              "name": "Миграция и политика в отношении беженцев",
+              "description": "Изучите причины и последствия международной миграции, кризисы беженцев и политические дебаты вокруг границ и убежища",
+              "keyConcepts": [
+                "Конвенция о беженцах 1951 года",
+                "УВКБ ООН",
+                "Факторы выталкивания и притяжения",
+                "Политика убежища",
+                "Безопасность границ и права человека"
+              ]
+            },
+            "zh": {
+              "name": "移民与难民政治",
+              "description": "研究国际移民的原因和后果、难民危机以及围绕边境和庇护的政治争论",
+              "keyConcepts": [
+                "1951年难民公约",
+                "联合国难民署",
+                "推拉因素",
+                "庇护政策",
+                "边境安全与人权"
+              ]
+            },
+            "es": {
+              "name": "Migración y política de refugiados",
+              "description": "Estudie las causas y consecuencias de la migración internacional, las crisis de refugiados y los debates políticos en torno a las fronteras y el asilo",
+              "keyConcepts": [
+                "Convención de Refugiados de 1951",
+                "ACNUR",
+                "Factores de expulsión y atracción",
+                "Política de asilo",
+                "Seguridad fronteriza vs derechos humanos"
+              ]
+            },
+            "de": {
+              "name": "Migration und Flüchtlingspolitik",
+              "description": "Untersuchen Sie Ursachen und Folgen internationaler Migration, Flüchtlingskrisen und die politischen Debatten um Grenzen und Asyl",
+              "keyConcepts": [
+                "Genfer Flüchtlingskonvention 1951",
+                "UNHCR",
+                "Push- und Pull-Faktoren",
+                "Asylpolitik",
+                "Grenzsicherheit vs Menschenrechte"
+              ]
+            },
+            "fr": {
+              "name": "Migrations et réfugiés",
+              "description": "Explorez les migrations internationales, le droit des réfugiés, les déplacements forcés et les politiques d'immigration",
+              "keyConcepts": [
+                "Convention de 1951 relative aux réfugiés",
+                "HCR",
+                "Facteurs d'attraction et de répulsion",
+                "Politique d'asile",
+                "Sécurité des frontières vs droits de l'homme"
+              ]
+            },
+            "ja": {
+              "name": "移民と難民の政治",
+              "description": "国際移民の要因、難民問題、移民政策を学ぶ",
+              "keyConcepts": [
+                "1951年難民条約",
+                "UNHCR",
+                "プッシュ・プル要因",
+                "庇護政策",
+                "国境安全保障と人権"
+              ]
+            },
+            "cs": {
+              "name": "Migrace a uprchlictví",
+              "description": "Prozkoumejte příčiny a důsledky mezinárodní migrace, uprchlické krize a azylovou politiku",
+              "keyConcepts": [
+                "Úmluva o uprchlících z roku 1951",
+                "UNHCR",
+                "Push a pull faktory",
+                "Azylová politika",
+                "Bezpečnost hranic vs lidská práva"
+              ]
+            },
+            "hi": {
+              "name": "प्रवासन और शरणार्थी",
+              "description": "अंतर्राष्ट्रीय प्रवासन, शरणार्थी संकट और नीतिगत प्रतिक्रियाएँ",
+              "keyConcepts": [
+                "1951 शरणार्थी सम्मेलन",
+                "UNHCR",
+                "धकेलने और खींचने वाले कारक",
+                "शरण नीति",
+                "सीमा सुरक्षा बनाम मानवाधिकार"
+              ]
+            },
+            "ar": {
+              "name": "الهجرة واللاجئون",
+              "description": "دراسة أسباب الهجرة وأزمات اللاجئين والاستجابات الدولية وسياسات الهجرة",
+              "keyConcepts": [
+                "اتفاقية اللاجئين 1951",
+                "المفوضية السامية للاجئين",
+                "عوامل الدفع والجذب",
+                "سياسة اللجوء",
+                "أمن الحدود مقابل حقوق الإنسان"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "1951 Refugee Convention",
+            "UNHCR",
+            "Push and pull factors",
+            "Asylum policy",
+            "Border security vs human rights"
+          ]
+        },
+        {
+          "id": "global-health-governance",
+          "translations": {
+            "en": {
+              "name": "Global Health Governance",
+              "description": "Explore how the international community responds to pandemics, health inequities, and the politics of global health institutions",
+              "keyConcepts": [
+                "World Health Organization (WHO)",
+                "Pandemic preparedness",
+                "Vaccine diplomacy",
+                "Health equity",
+                "International Health Regulations"
+              ]
+            },
+            "ru": {
+              "name": "Глобальное управление здравоохранением",
+              "description": "Изучите, как международное сообщество реагирует на пандемии, неравенство в здравоохранении и политику глобальных институтов здоровья",
+              "keyConcepts": [
+                "Всемирная организация здравоохранения (ВОЗ)",
+                "Готовность к пандемиям",
+                "Вакцинная дипломатия",
+                "Справедливость в здравоохранении",
+                "Международные медико-санитарные правила"
+              ]
+            },
+            "zh": {
+              "name": "全球卫生治理",
+              "description": "探索国际社会如何应对流行病、卫生不平等以及全球卫生机构的政治",
+              "keyConcepts": [
+                "世界卫生组织（WHO）",
+                "大流行防备",
+                "疫苗外交",
+                "卫生公平",
+                "国际卫生条例"
+              ]
+            },
+            "es": {
+              "name": "Gobernanza de la salud global",
+              "description": "Explore cómo la comunidad internacional responde a las pandemias, las inequidades en salud y la política de las instituciones de salud global",
+              "keyConcepts": [
+                "Organización Mundial de la Salud (OMS)",
+                "Preparación ante pandemias",
+                "Diplomacia de vacunas",
+                "Equidad en salud",
+                "Reglamento Sanitario Internacional"
+              ]
+            },
+            "de": {
+              "name": "Globale Gesundheitspolitik",
+              "description": "Erkunden Sie, wie die internationale Gemeinschaft auf Pandemien, gesundheitliche Ungleichheiten und die Politik globaler Gesundheitsinstitutionen reagiert",
+              "keyConcepts": [
+                "Weltgesundheitsorganisation (WHO)",
+                "Pandemieversorge",
+                "Impfdiplomatie",
+                "Gesundheitsgerechtigkeit",
+                "Internationale Gesundheitsvorschriften"
+              ]
+            },
+            "fr": {
+              "name": "Gouvernance de la santé mondiale",
+              "description": "Analysez l'OMS, la diplomatie sanitaire, la réponse aux pandémies et les enjeux de santé mondiale",
+              "keyConcepts": [
+                "Organisation mondiale de la santé (OMS)",
+                "Préparation aux pandémies",
+                "Diplomatie vaccinale",
+                "Équité en santé",
+                "Règlement sanitaire international"
+              ]
+            },
+            "ja": {
+              "name": "グローバルヘルス・ガバナンス",
+              "description": "WHOの役割、パンデミック対策、保健分野の国際協力を理解する",
+              "keyConcepts": [
+                "世界保健機関（WHO）",
+                "パンデミックへの備え",
+                "ワクチン外交",
+                "健康の公平性",
+                "国際保健規則"
+              ]
+            },
+            "cs": {
+              "name": "Globální správa zdraví",
+              "description": "Prozkoumejte, jak mezinárodní společenství reaguje na pandemie, zdravotní nerovnosti a politiku globálních zdravotnických institucí",
+              "keyConcepts": [
+                "Světová zdravotnická organizace (WHO)",
+                "Připravenost na pandemie",
+                "Vakcinační diplomacie",
+                "Zdravotní spravedlnost",
+                "Mezinárodní zdravotnické předpisy"
+              ]
+            },
+            "hi": {
+              "name": "वैश्विक स्वास्थ्य",
+              "description": "महामारी, स्वास्थ्य सुरक्षा और वैश्विक स्वास्थ्य शासन",
+              "keyConcepts": [
+                "विश्व स्वास्थ्य संगठन (WHO)",
+                "महामारी तैयारी",
+                "वैक्सीन कूटनीति",
+                "स्वास्थ्य समानता",
+                "अंतरराष्ट्रीय स्वास्थ्य विनियम"
+              ]
+            },
+            "ar": {
+              "name": "حوكمة الصحة العالمية",
+              "description": "دراسة الحوكمة الصحية العالمية ودور منظمة الصحة العالمية والاستجابة للأوبئة",
+              "keyConcepts": [
+                "منظمة الصحة العالمية (WHO)",
+                "الاستعداد للجوائح",
+                "دبلوماسية اللقاحات",
+                "المساواة الصحية",
+                "اللوائح الصحية الدولية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "World Health Organization (WHO)",
+            "Pandemic preparedness",
+            "Vaccine diplomacy",
+            "Health equity",
+            "International Health Regulations"
+          ]
+        },
+        {
+          "id": "technology-information-warfare",
+          "translations": {
+            "en": {
+              "name": "Technology & Information Warfare",
+              "description": "Assess how emerging technologies, social media, and information warfare are reshaping international relations in the digital age",
+              "keyConcepts": [
+                "Disinformation campaigns",
+                "Artificial intelligence in warfare",
+                "Digital sovereignty",
+                "Cyber espionage",
+                "Autonomous weapons debate"
+              ]
+            },
+            "ru": {
+              "name": "Технологии и информационные войны",
+              "description": "Оцените, как новые технологии, социальные сети и информационные войны трансформируют международные отношения в цифровую эпоху",
+              "keyConcepts": [
+                "Дезинформационные кампании",
+                "Искусственный интеллект в войне",
+                "Цифровой суверенитет",
+                "Кибершпионаж",
+                "Дебаты об автономном оружии"
+              ]
+            },
+            "zh": {
+              "name": "技术与信息战",
+              "description": "评估新兴技术、社交媒体和信息战如何在数字时代重塑国际关系",
+              "keyConcepts": [
+                "虚假信息行动",
+                "战争中的人工智能",
+                "数字主权",
+                "网络间谍",
+                "自主武器争论"
+              ]
+            },
+            "es": {
+              "name": "Tecnología y guerra de la información",
+              "description": "Evalúe cómo las tecnologías emergentes, las redes sociales y la guerra de la información están transformando las relaciones internacionales en la era digital",
+              "keyConcepts": [
+                "Campañas de desinformación",
+                "Inteligencia artificial en la guerra",
+                "Soberanía digital",
+                "Ciberespionaje",
+                "Debate sobre armas autónomas"
+              ]
+            },
+            "de": {
+              "name": "Technologie und Informationskrieg",
+              "description": "Bewerten Sie, wie neue Technologien, soziale Medien und Informationskriegsführung die internationalen Beziehungen im digitalen Zeitalter verändern",
+              "keyConcepts": [
+                "Desinformationskampagnen",
+                "Künstliche Intelligenz in der Kriegführung",
+                "Digitale Souveränität",
+                "Cyberspionage",
+                "Debatte über autonome Waffen"
+              ]
+            },
+            "fr": {
+              "name": "Technologie et guerre de l'information",
+              "description": "Étudiez la gouvernance d'Internet, les cybermenaces, la désinformation et la régulation technologique mondiale",
+              "keyConcepts": [
+                "Campagnes de désinformation",
+                "Intelligence artificielle dans la guerre",
+                "Souveraineté numérique",
+                "Cyberespionnage",
+                "Débat sur les armes autonomes"
+              ]
+            },
+            "ja": {
+              "name": "テクノロジーと情報戦",
+              "description": "サイバー安全保障、情報戦、テクノロジーのガバナンスを学ぶ",
+              "keyConcepts": [
+                "偽情報キャンペーン",
+                "戦争における人工知能",
+                "デジタル主権",
+                "サイバースパイ活動",
+                "自律型兵器の議論"
+              ]
+            },
+            "cs": {
+              "name": "Technologie a informační válka",
+              "description": "Zhodnoťte, jak nové technologie, sociální média a informační válka přetvářejí mezinárodní vztahy v digitálním věku",
+              "keyConcepts": [
+                "Dezinformační kampaně",
+                "Umělá inteligence ve válce",
+                "Digitální suverenita",
+                "Kybernetická špionáž",
+                "Debata o autonomních zbraních"
+              ]
+            },
+            "hi": {
+              "name": "सूचना युग और मीडिया",
+              "description": "सूचना युद्ध, सोशल मीडिया और अंतर्राष्ट्रीय संबंधों पर प्रभाव",
+              "keyConcepts": [
+                "दुष्प्रचार अभियान",
+                "युद्ध में कृत्रिम बुद्धिमत्ता",
+                "डिजिटल संप्रभुता",
+                "साइबर जासूसी",
+                "स्वायत्त हथियार बहस"
+              ]
+            },
+            "ar": {
+              "name": "التكنولوجيا وحرب المعلومات",
+              "description": "فهم التهديدات السيبرانية وحوكمة الإنترنت وتأثير التكنولوجيا على الأمن الدولي",
+              "keyConcepts": [
+                "حملات التضليل",
+                "الذكاء الاصطناعي في الحرب",
+                "السيادة الرقمية",
+                "التجسس السيبراني",
+                "جدل الأسلحة المستقلة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Disinformation campaigns",
+            "Artificial intelligence in warfare",
+            "Digital sovereignty",
+            "Cyber espionage",
+            "Autonomous weapons debate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contemporary-world-order",
+      "translations": {
+        "en": {
+          "name": "The Contemporary World Order",
+          "description": "Analyze the current state of international relations, from great power competition and multipolarity to the future of the rules-based international order"
+        },
+        "ru": {
+          "name": "Современный мировой порядок",
+          "description": "Проанализируйте текущее состояние международных отношений — от конкуренции великих держав и многополярности до будущего миропорядка, основанного на правилах"
+        },
+        "zh": {
+          "name": "当代世界秩序",
+          "description": "分析国际关系的现状，从大国竞争和多极化到基于规则的国际秩序的未来"
+        },
+        "es": {
+          "name": "El orden mundial contemporáneo",
+          "description": "Analice el estado actual de las relaciones internacionales, desde la competencia entre grandes potencias y la multipolaridad hasta el futuro del orden internacional basado en reglas"
+        },
+        "de": {
+          "name": "Die heutige Weltordnung",
+          "description": "Analysieren Sie den aktuellen Stand der internationalen Beziehungen, vom Großmachtwettbewerb und der Multipolarität bis zur Zukunft der regelbasierten internationalen Ordnung"
+        },
+        "fr": {
+          "name": "L'ordre mondial contemporain",
+          "description": "Analysez les rivalités géopolitiques actuelles, les crises régionales et les scénarios d'évolution de l'ordre mondial"
+        },
+        "ja": {
+          "name": "現代の世界秩序",
+          "description": "米中戦略競争、ロシアと欧州安全保障、中東地政学、世界秩序の未来を探る"
+        },
+        "cs": {
+          "name": "Současný světový řád",
+          "description": "Analyzujte proměny mocenské rovnováhy, vzestup nových velmocí a budoucnost mezinárodního řádu"
+        },
+        "hi": {
+          "name": "समकालीन भू-राजनीति",
+          "description": "वर्तमान भू-राजनीतिक रुझानों, क्षेत्रीय संघर्षों और भविष्य की चुनौतियों का विश्लेषण करें"
+        },
+        "ar": {
+          "name": "النظام العالمي المعاصر",
+          "description": "تحليل التحولات الجيوسياسية الراهنة والتنافسات الكبرى ومستقبل النظام الدولي"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "us-china-rivalry",
+          "translations": {
+            "en": {
+              "name": "US-China Strategic Competition",
+              "description": "Examine the defining great power rivalry of the 21st century, spanning trade, technology, military, and ideological dimensions",
+              "keyConcepts": [
+                "Thucydides Trap applied",
+                "Belt and Road Initiative",
+                "Indo-Pacific strategy",
+                "Tech decoupling",
+                "Taiwan Strait tensions"
+              ]
+            },
+            "ru": {
+              "name": "Стратегическое соперничество США и Китая",
+              "description": "Изучите определяющее соперничество великих держав XXI века, охватывающее торговлю, технологии, военную и идеологическую сферы",
+              "keyConcepts": [
+                "Применение ловушки Фукидида",
+                "Инициатива «Пояс и путь»",
+                "Индо-Тихоокеанская стратегия",
+                "Технологическое разделение",
+                "Напряжённость в Тайваньском проливе"
+              ]
+            },
+            "zh": {
+              "name": "中美战略竞争",
+              "description": "研究21世纪决定性的大国竞争，涵盖贸易、技术、军事和意识形态维度",
+              "keyConcepts": [
+                "修昔底德陷阱的应用",
+                "一带一路倡议",
+                "印太战略",
+                "技术脱钩",
+                "台海紧张局势"
+              ]
+            },
+            "es": {
+              "name": "Competencia estratégica entre EE. UU. y China",
+              "description": "Examine la rivalidad entre grandes potencias que define el siglo XXI, abarcando las dimensiones comercial, tecnológica, militar e ideológica",
+              "keyConcepts": [
+                "Trampa de Tucídides aplicada",
+                "Iniciativa de la Franja y la Ruta",
+                "Estrategia Indo-Pacífica",
+                "Desacoplamiento tecnológico",
+                "Tensiones en el estrecho de Taiwán"
+              ]
+            },
+            "de": {
+              "name": "Strategischer Wettbewerb zwischen USA und China",
+              "description": "Untersuchen Sie die bestimmende Großmachtrivalität des 21. Jahrhunderts in den Bereichen Handel, Technologie, Militär und Ideologie",
+              "keyConcepts": [
+                "Angewandte Thukydides-Falle",
+                "Neue Seidenstraße",
+                "Indo-Pazifik-Strategie",
+                "Technologische Entkopplung",
+                "Spannungen in der Taiwanstraße"
+              ]
+            },
+            "fr": {
+              "name": "Rivalité États-Unis–Chine",
+              "description": "Étudiez la montée en puissance de la Chine, la compétition sino-américaine et ses implications pour l'ordre mondial",
+              "keyConcepts": [
+                "Piège de Thucydide appliqué",
+                "Initiative Ceinture et Route",
+                "Stratégie indo-pacifique",
+                "Découplage technologique",
+                "Tensions dans le détroit de Taïwan"
+              ]
+            },
+            "ja": {
+              "name": "米中戦略競争",
+              "description": "米中関係の発展、貿易摩擦、地政学的競争を理解する",
+              "keyConcepts": [
+                "トゥキディデスの罠の適用",
+                "一帯一路",
+                "インド太平洋戦略",
+                "技術デカップリング",
+                "台湾海峡の緊張"
+              ]
+            },
+            "cs": {
+              "name": "Strategická soutěž USA a Číny",
+              "description": "Prozkoumejte určující mocenskou rivalitu 21. století zahrnující obchod, technologie, armádu i ideologii",
+              "keyConcepts": [
+                "Aplikovaná Thúkydidova past",
+                "Iniciativa Pásma a cesty",
+                "Indicko-pacifická strategie",
+                "Technologické odpojení",
+                "Napětí v Tchajwanském průlivu"
+              ]
+            },
+            "hi": {
+              "name": "एशिया-प्रशांत भू-राजनीति",
+              "description": "चीन का उदय, भारत-प्रशांत रणनीति और क्षेत्रीय गतिशीलता",
+              "keyConcepts": [
+                "थ्यूसिडाइड्स ट्रैप का अनुप्रयोग",
+                "बेल्ट एंड रोड पहल",
+                "इंडो-पैसिफिक रणनीति",
+                "तकनीकी विच्छेदन",
+                "ताइवान जलडमरूमध्य तनाव"
+              ]
+            },
+            "ar": {
+              "name": "التنافس الأمريكي الصيني",
+              "description": "تحليل التنافس الاستراتيجي بين الولايات المتحدة والصين وتأثيره على النظام الدولي",
+              "keyConcepts": [
+                "تطبيق فخ ثيوسيديدس",
+                "مبادرة الحزام والطريق",
+                "استراتيجية المحيطين الهندي والهادئ",
+                "الفصل التكنولوجي",
+                "توترات مضيق تايوان"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Thucydides Trap applied",
+            "Belt and Road Initiative",
+            "Indo-Pacific strategy",
+            "Tech decoupling",
+            "Taiwan Strait tensions"
+          ]
+        },
+        {
+          "id": "russia-european-security",
+          "translations": {
+            "en": {
+              "name": "Russia & European Security",
+              "description": "Analyze Russia's role in reshaping European security, NATO expansion debates, and the challenges of maintaining stability on the continent",
+              "keyConcepts": [
+                "NATO enlargement",
+                "Energy as geopolitical tool",
+                "Hybrid warfare",
+                "European strategic autonomy",
+                "Post-Soviet space"
+              ]
+            },
+            "ru": {
+              "name": "Россия и европейская безопасность",
+              "description": "Проанализируйте роль России в изменении европейской безопасности, дебаты о расширении НАТО и проблемы поддержания стабильности на континенте",
+              "keyConcepts": [
+                "Расширение НАТО",
+                "Энергоресурсы как геополитический инструмент",
+                "Гибридная война",
+                "Европейская стратегическая автономия",
+                "Постсоветское пространство"
+              ]
+            },
+            "zh": {
+              "name": "俄罗斯与欧洲安全",
+              "description": "分析俄罗斯在重塑欧洲安全中的角色、北约扩张争论以及维护大陆稳定的挑战",
+              "keyConcepts": [
+                "北约扩张",
+                "能源作为地缘政治工具",
+                "混合战争",
+                "欧洲战略自主",
+                "后苏联空间"
+              ]
+            },
+            "es": {
+              "name": "Rusia y la seguridad europea",
+              "description": "Analice el papel de Rusia en la reconfiguración de la seguridad europea, los debates sobre la expansión de la OTAN y los desafíos para mantener la estabilidad en el continente",
+              "keyConcepts": [
+                "Ampliación de la OTAN",
+                "Energía como herramienta geopolítica",
+                "Guerra híbrida",
+                "Autonomía estratégica europea",
+                "Espacio postsoviético"
+              ]
+            },
+            "de": {
+              "name": "Russland und die europäische Sicherheit",
+              "description": "Analysieren Sie Russlands Rolle bei der Neugestaltung der europäischen Sicherheit, die NATO-Erweiterungsdebatten und die Herausforderungen der Stabilität auf dem Kontinent",
+              "keyConcepts": [
+                "NATO-Erweiterung",
+                "Energie als geopolitisches Instrument",
+                "Hybride Kriegführung",
+                "Europäische strategische Autonomie",
+                "Postsowjetischer Raum"
+              ]
+            },
+            "fr": {
+              "name": "Russie et sécurité européenne",
+              "description": "Analysez la politique étrangère russe, l'architecture de sécurité européenne et les tensions Est-Ouest",
+              "keyConcepts": [
+                "Élargissement de l'OTAN",
+                "L'énergie comme outil géopolitique",
+                "Guerre hybride",
+                "Autonomie stratégique européenne",
+                "Espace post-soviétique"
+              ]
+            },
+            "ja": {
+              "name": "ロシアと欧州安全保障",
+              "description": "ロシアの対外政策と欧州安全保障の課題を学ぶ",
+              "keyConcepts": [
+                "NATOの拡大",
+                "地政学的手段としてのエネルギー",
+                "ハイブリッド戦争",
+                "欧州の戦略的自律",
+                "旧ソ連空間"
+              ]
+            },
+            "cs": {
+              "name": "Rusko a evropská bezpečnost",
+              "description": "Analyzujte roli Ruska v přetváření evropské bezpečnosti, debaty o rozšíření NATO a výzvy stability na kontinentu",
+              "keyConcepts": [
+                "Rozšíření NATO",
+                "Energie jako geopolitický nástroj",
+                "Hybridní válka",
+                "Evropská strategická autonomie",
+                "Postsovětský prostor"
+              ]
+            },
+            "hi": {
+              "name": "मध्य पूर्व",
+              "description": "मध्य पूर्व के संघर्ष, गठबंधन और क्षेत्रीय शक्ति गतिशीलता",
+              "keyConcepts": [
+                "नाटो का विस्तार",
+                "भू-राजनीतिक उपकरण के रूप में ऊर्जा",
+                "संकर युद्ध",
+                "यूरोपीय सामरिक स्वायत्तता",
+                "सोवियत-उत्तर क्षेत्र"
+              ]
+            },
+            "ar": {
+              "name": "روسيا والأمن الأوروبي",
+              "description": "دراسة السياسة الخارجية الروسية وحلف الناتو والأمن الأوروبي المعاصر",
+              "keyConcepts": [
+                "توسع الناتو",
+                "الطاقة كأداة جيوسياسية",
+                "الحرب الهجينة",
+                "الاستقلالية الاستراتيجية الأوروبية",
+                "الفضاء ما بعد السوفييتي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "NATO enlargement",
+            "Energy as geopolitical tool",
+            "Hybrid warfare",
+            "European strategic autonomy",
+            "Post-Soviet space"
+          ]
+        },
+        {
+          "id": "middle-east-geopolitics",
+          "translations": {
+            "en": {
+              "name": "Middle East Geopolitics",
+              "description": "Explore the complex web of alliances, conflicts, and resources that make the Middle East a focal point of international relations",
+              "keyConcepts": [
+                "Arab-Israeli conflict",
+                "Iran nuclear issue",
+                "Oil and petropolitics",
+                "Sunni-Shia divide",
+                "Abraham Accords"
+              ]
+            },
+            "ru": {
+              "name": "Геополитика Ближнего Востока",
+              "description": "Изучите сложную сеть союзов, конфликтов и ресурсов, делающих Ближний Восток центром международных отношений",
+              "keyConcepts": [
+                "Арабо-израильский конфликт",
+                "Иранская ядерная проблема",
+                "Нефть и нефтяная политика",
+                "Суннитско-шиитский раскол",
+                "Соглашения Авраама"
+              ]
+            },
+            "zh": {
+              "name": "中东地缘政治",
+              "description": "探索使中东成为国际关系焦点的复杂联盟网络、冲突和资源",
+              "keyConcepts": [
+                "阿以冲突",
+                "伊朗核问题",
+                "石油与石油政治",
+                "逊尼派-什叶派分歧",
+                "亚伯拉罕协议"
+              ]
+            },
+            "es": {
+              "name": "Geopolítica del Medio Oriente",
+              "description": "Explore la compleja red de alianzas, conflictos y recursos que hacen del Medio Oriente un punto focal de las relaciones internacionales",
+              "keyConcepts": [
+                "Conflicto árabe-israelí",
+                "Cuestión nuclear iraní",
+                "Petróleo y petropolítica",
+                "División suní-chií",
+                "Acuerdos de Abraham"
+              ]
+            },
+            "de": {
+              "name": "Geopolitik des Nahen Ostens",
+              "description": "Erkunden Sie das komplexe Geflecht aus Allianzen, Konflikten und Ressourcen, das den Nahen Osten zu einem Brennpunkt der internationalen Beziehungen macht",
+              "keyConcepts": [
+                "Arabisch-israelischer Konflikt",
+                "Iranisches Atomprogramm",
+                "Öl und Petropolitik",
+                "Sunnitisch-schiitische Spaltung",
+                "Abraham-Abkommen"
+              ]
+            },
+            "fr": {
+              "name": "Géopolitique du Moyen-Orient",
+              "description": "Explorez les conflits, les alliances et les dynamiques de pouvoir au Moyen-Orient et en Afrique du Nord",
+              "keyConcepts": [
+                "Conflit israélo-arabe",
+                "Dossier nucléaire iranien",
+                "Pétrole et pétropolitique",
+                "Clivage sunnite-chiite",
+                "Accords d'Abraham"
+              ]
+            },
+            "ja": {
+              "name": "中東地政学",
+              "description": "中東地域の紛争、資源政治、大国の関与を理解する",
+              "keyConcepts": [
+                "アラブ・イスラエル紛争",
+                "イラン核問題",
+                "石油と石油政治",
+                "スンニ派・シーア派対立",
+                "アブラハム合意"
+              ]
+            },
+            "cs": {
+              "name": "Geopolitika Blízkého východu",
+              "description": "Prozkoumejte složitou síť aliancí, konfliktů a zdrojů, které činí Blízký východ ohniskem mezinárodních vztahů",
+              "keyConcepts": [
+                "Arabsko-izraelský konflikt",
+                "Íránská jaderná otázka",
+                "Ropa a petropolitika",
+                "Sunnitsko-šíitské rozdělení",
+                "Abrahámovské dohody"
+              ]
+            },
+            "hi": {
+              "name": "यूरोपीय सुरक्षा",
+              "description": "NATO, EU सुरक्षा नीति और यूरोपीय सुरक्षा वास्तुकला",
+              "keyConcepts": [
+                "अरब-इज़राइल संघर्ष",
+                "ईरान परमाणु मुद्दा",
+                "तेल और तेल राजनीति",
+                "सुन्नी-शिया विभाजन",
+                "अब्राहम समझौते"
+              ]
+            },
+            "ar": {
+              "name": "الجيوسياسة في الشرق الأوسط",
+              "description": "فهم النزاعات والتحالفات والتحولات السياسية في منطقة الشرق الأوسط",
+              "keyConcepts": [
+                "الصراع العربي الإسرائيلي",
+                "الملف النووي الإيراني",
+                "النفط وسياسة النفط",
+                "الانقسام السني الشيعي",
+                "اتفاقيات أبراهام"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Arab-Israeli conflict",
+            "Iran nuclear issue",
+            "Oil and petropolitics",
+            "Sunni-Shia divide",
+            "Abraham Accords"
+          ]
+        },
+        {
+          "id": "future-world-order",
+          "translations": {
+            "en": {
+              "name": "The Future of World Order",
+              "description": "Debate whether the liberal international order will endure, fracture, or be replaced as new powers rise and global challenges intensify",
+              "keyConcepts": [
+                "Multipolarity",
+                "Liberal international order",
+                "Declining hegemony debate",
+                "Global South rising",
+                "Polycrisis"
+              ]
+            },
+            "ru": {
+              "name": "Будущее мирового порядка",
+              "description": "Обсудите, сохранится ли либеральный международный порядок, распадётся или будет заменён по мере подъёма новых держав и усиления глобальных вызовов",
+              "keyConcepts": [
+                "Многополярность",
+                "Либеральный международный порядок",
+                "Дебаты об упадке гегемонии",
+                "Подъём глобального Юга",
+                "Поликризис"
+              ]
+            },
+            "zh": {
+              "name": "世界秩序的未来",
+              "description": "讨论随着新兴大国崛起和全球挑战加剧，自由国际秩序将持续、瓦解还是被取代",
+              "keyConcepts": [
+                "多极化",
+                "自由主义国际秩序",
+                "霸权衰落争论",
+                "全球南方崛起",
+                "多重危机"
+              ]
+            },
+            "es": {
+              "name": "El futuro del orden mundial",
+              "description": "Debata si el orden internacional liberal perdurará, se fracturará o será reemplazado a medida que surjan nuevas potencias y se intensifiquen los desafíos globales",
+              "keyConcepts": [
+                "Multipolaridad",
+                "Orden internacional liberal",
+                "Debate sobre el declive hegemónico",
+                "Ascenso del Sur Global",
+                "Policrisis"
+              ]
+            },
+            "de": {
+              "name": "Die Zukunft der Weltordnung",
+              "description": "Diskutieren Sie, ob die liberale internationale Ordnung Bestand haben, zersplittern oder ersetzt wird, während neue Mächte aufsteigen und globale Herausforderungen zunehmen",
+              "keyConcepts": [
+                "Multipolarität",
+                "Liberale internationale Ordnung",
+                "Debatte über den Hegemonieverfall",
+                "Aufstieg des Globalen Südens",
+                "Polykrise"
+              ]
+            },
+            "fr": {
+              "name": "L'avenir de l'ordre mondial",
+              "description": "Examinez les scénarios d'évolution du système international : multipolarité, multilatéralisme et nouveaux défis mondiaux",
+              "keyConcepts": [
+                "Multipolarité",
+                "Ordre international libéral",
+                "Débat sur le déclin hégémonique",
+                "Montée du Sud global",
+                "Polycrise"
+              ]
+            },
+            "ja": {
+              "name": "世界秩序の未来",
+              "description": "リベラル秩序の課題、多極化、グローバル・ガバナンスの改革を探る",
+              "keyConcepts": [
+                "多極化",
+                "リベラル国際秩序",
+                "覇権衰退論争",
+                "グローバル・サウスの台頭",
+                "複合危機"
+              ]
+            },
+            "cs": {
+              "name": "Budoucnost světového řádu",
+              "description": "Zamyslete se nad budoucími scénáři mezinárodního systému a výzvami 21. století",
+              "keyConcepts": [
+                "Multipolarita",
+                "Liberální mezinárodní řád",
+                "Debata o úpadku hegemonie",
+                "Vzestup globálního Jihu",
+                "Polykrize"
+              ]
+            },
+            "hi": {
+              "name": "अफ़्रीकी भू-राजनीति",
+              "description": "अफ़्रीकी महाद्वीप की राजनीतिक गतिशीलता और विकास चुनौतियाँ",
+              "keyConcepts": [
+                "बहुध्रुवीयता",
+                "उदार अंतरराष्ट्रीय व्यवस्था",
+                "आधिपत्य पतन बहस",
+                "वैश्विक दक्षिण का उदय",
+                "बहुसंकट"
+              ]
+            },
+            "ar": {
+              "name": "مستقبل النظام العالمي",
+              "description": "استشراف مستقبل النظام الدولي وسيناريوهات التعددية القطبية والتعاون العالمي",
+              "keyConcepts": [
+                "تعدد الأقطاب",
+                "النظام الدولي الليبرالي",
+                "جدل تراجع الهيمنة",
+                "صعود الجنوب العالمي",
+                "الأزمات المتعددة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Multipolarity",
+            "Liberal international order",
+            "Declining hegemony debate",
+            "Global South rising",
+            "Polycrisis"
+          ]
+        }
+      ]
+    }
+  ]
+}

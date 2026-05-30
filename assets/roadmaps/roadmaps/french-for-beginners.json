@@ -1,0 +1,3912 @@
+{
+  "id": "french-for-beginners",
+  "translations": {
+    "en": {
+      "name": "French for Beginners",
+      "description": "Build a solid foundation in French language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+    },
+    "ru": {
+      "name": "Французский для начинающих",
+      "description": "Заложите прочную основу владения французским языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+    },
+    "zh": {
+      "name": "法语入门",
+      "description": "建立扎实的法语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+    },
+    "es": {
+      "name": "Francés para principiantes",
+      "description": "Construya una base sólida en francés, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar de primer semestre"
+    },
+    "de": {
+      "name": "Französisch für Anfänger",
+      "description": "Bauen Sie solide Grundkenntnisse im Französischen auf, von Aussprache und Grammatik bis hin zur Alltagskonversation, nach einem standardmäßigen Universitätslehrplan des ersten Semesters"
+    },
+    "fr": {
+      "name": "Français pour débutants",
+      "description": "Construisez des bases solides en français, de la prononciation et la grammaire à la conversation quotidienne, en suivant un programme universitaire standard de premier semestre"
+    },
+    "ja": {
+      "name": "フランス語入門",
+      "description": "発音と文法から日常会話まで、標準的な大学一年次カリキュラムに沿ってフランス語の基礎力を築く"
+    },
+    "cs": {
+      "name": "Francouzština pro začátečníky",
+      "description": "Osvojte si základy francouzské výslovnosti, gramatiky a slovní zásoby pro každodenní komunikaci"
+    },
+    "hi": {
+      "name": "शुरुआती फ़्रेंच",
+      "description": "आवश्यक शब्दावली, व्याकरण, उच्चारण और वार्तालाप कौशल के साथ फ़्रेंच भाषा की बुनियाद सीखें"
+    },
+    "ar": {
+      "name": "الفرنسية للمبتدئين",
+      "description": "بناء أساس متين في اللغة الفرنسية من النطق والقواعد إلى المحادثة اليومية وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+    }
+  },
+  "category": "Languages",
+  "iconEmoji": "🇫🇷",
+  "iconImage": "assets/roadmaps/icons/french-for-beginners.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "french",
+    "language learning",
+    "grammar",
+    "vocabulary",
+    "conversation",
+    "pronunciation",
+    "conjugation",
+    "beginner"
+  ],
+  "sections": [
+    {
+      "id": "pronunciation-and-greetings",
+      "translations": {
+        "en": {
+          "name": "Pronunciation & Greetings",
+          "description": "Learn the French sound system, essential greetings, and basic polite expressions for everyday interactions"
+        },
+        "ru": {
+          "name": "Произношение и приветствия",
+          "description": "Изучите звуковую систему французского языка, основные приветствия и базовые вежливые выражения для повседневного общения"
+        },
+        "zh": {
+          "name": "发音与问候",
+          "description": "学习法语语音系统、基本问候语以及日常交流中的基本礼貌用语"
+        },
+        "es": {
+          "name": "Pronunciación y saludos",
+          "description": "Aprenda el sistema fonético del francés, los saludos esenciales y las expresiones de cortesía básicas para la interacción cotidiana"
+        },
+        "de": {
+          "name": "Aussprache und Begrüßungen",
+          "description": "Lernen Sie das französische Lautsystem, grundlegende Begrüßungsformeln und höfliche Ausdrücke für alltägliche Situationen"
+        },
+        "fr": {
+          "name": "Prononciation et salutations",
+          "description": "Maîtrisez les sons du français, l'alphabet, les accents et les premières expressions pour communiquer"
+        },
+        "ja": {
+          "name": "発音と挨拶",
+          "description": "フランス語の音声体系を学び、基本的な挨拶を習得する"
+        },
+        "cs": {
+          "name": "Výslovnost a pozdravy",
+          "description": "Naučte se francouzskou abecedu, základní výslovnostní pravidla a nejběžnější pozdravy"
+        },
+        "hi": {
+          "name": "फ़्रेंच मूल बातें और उच्चारण",
+          "description": "फ़्रेंच वर्णमाला, उच्चारण नियम और बुनियादी अभिवादन सीखें"
+        },
+        "ar": {
+          "name": "النطق والتحيات",
+          "description": "تعلُّم النظام الصوتي الفرنسي والتحيات الأساسية وعبارات المجاملة للتواصل اليومي"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "french-alphabet-and-sounds",
+          "translations": {
+            "en": {
+              "name": "The French Alphabet & Sounds",
+              "description": "Master the 26 letters of the French alphabet, their pronunciation, and how they differ from English sounds",
+              "keyConcepts": [
+                "French alphabet",
+                "Vowel sounds",
+                "Consonant sounds",
+                "Silent letters"
+              ]
+            },
+            "ru": {
+              "name": "Французский алфавит и звуки",
+              "description": "Освойте 26 букв французского алфавита, их произношение и отличия от английских звуков",
+              "keyConcepts": [
+                "Французский алфавит",
+                "Гласные звуки",
+                "Согласные звуки",
+                "Немые буквы"
+              ]
+            },
+            "zh": {
+              "name": "法语字母表与语音",
+              "description": "掌握法语26个字母的发音及其与英语发音的区别",
+              "keyConcepts": [
+                "法语字母表",
+                "元音发音",
+                "辅音发音",
+                "不发音字母"
+              ]
+            },
+            "es": {
+              "name": "El alfabeto y los sonidos del francés",
+              "description": "Domine las 26 letras del alfabeto francés, su pronunciación y en qué se diferencian de los sonidos del inglés",
+              "keyConcepts": [
+                "Alfabeto francés",
+                "Sonidos vocálicos",
+                "Sonidos consonánticos",
+                "Letras mudas"
+              ]
+            },
+            "de": {
+              "name": "Das französische Alphabet und seine Laute",
+              "description": "Erlernen Sie die 26 Buchstaben des französischen Alphabets, ihre Aussprache und die Unterschiede zum Englischen",
+              "keyConcepts": [
+                "Französisches Alphabet",
+                "Vokallaute",
+                "Konsonantenlaute",
+                "Stumme Buchstaben"
+              ]
+            },
+            "fr": {
+              "name": "L'alphabet et les sons du français",
+              "description": "Apprenez les 26 lettres, les voyelles nasales, les combinaisons de lettres et les sons distinctifs du français",
+              "keyConcepts": [
+                "Alphabet français",
+                "Sons voyelles",
+                "Sons consonnes",
+                "Lettres muettes"
+              ]
+            },
+            "ja": {
+              "name": "フランス語のアルファベットと発音",
+              "description": "フランス語のアルファベットと基本的な発音規則を学ぶ",
+              "keyConcepts": [
+                "フランス語のアルファベット",
+                "母音の発音",
+                "子音の発音",
+                "黙字"
+              ]
+            },
+            "cs": {
+              "name": "Francouzská abeceda a hlásky",
+              "description": "Osvojte si 26 písmen francouzské abecedy, jejich výslovnost a odlišnosti od anglických hlásek",
+              "keyConcepts": [
+                "Francouzská abeceda",
+                "Samohláskové zvuky",
+                "Souhláskové zvuky",
+                "Němá písmena"
+              ]
+            },
+            "hi": {
+              "name": "फ़्रेंच वर्णमाला और ध्वनियाँ",
+              "description": "फ़्रेंच वर्णमाला, स्वर ध्वनियाँ और उच्चारण के मूल नियम",
+              "keyConcepts": [
+                "फ्रेंच वर्णमाला",
+                "स्वर ध्वनियाँ",
+                "व्यंजन ध्वनियाँ",
+                "मूक अक्षर"
+              ]
+            },
+            "ar": {
+              "name": "الأبجدية الفرنسية والأصوات",
+              "description": "إتقان الأبجدية الفرنسية وعلامات التشكيل والقواعد الصوتية الأساسية",
+              "keyConcepts": [
+                "الأبجدية الفرنسية",
+                "أصوات الحروف المتحركة",
+                "أصوات الحروف الساكنة",
+                "الحروف الصامتة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "French alphabet",
+            "Vowel sounds",
+            "Consonant sounds",
+            "Silent letters"
+          ]
+        },
+        {
+          "id": "nasal-vowels-and-accents",
+          "translations": {
+            "en": {
+              "name": "Nasal Vowels & Accent Marks",
+              "description": "Understand the four French nasal vowels and learn the five accent marks that modify pronunciation and meaning",
+              "keyConcepts": [
+                "Nasal vowels (an, en, in, on)",
+                "Accent aigu",
+                "Accent grave",
+                "Accent circonflexe",
+                "Cédille and tréma"
+              ]
+            },
+            "ru": {
+              "name": "Носовые гласные и диакритические знаки",
+              "description": "Разберитесь в четырёх французских носовых гласных и изучите пять диакритических знаков, влияющих на произношение и значение",
+              "keyConcepts": [
+                "Носовые гласные (an, en, in, on)",
+                "Аксан эгю",
+                "Аксан грав",
+                "Аксан сирконфлекс",
+                "Седиль и трема"
+              ]
+            },
+            "zh": {
+              "name": "鼻元音与重音符号",
+              "description": "理解法语的四个鼻元音，学习影响发音和含义的五种重音符号",
+              "keyConcepts": [
+                "鼻元音（an, en, in, on）",
+                "尖音符",
+                "钝音符",
+                "长音符",
+                "软音符和分音符"
+              ]
+            },
+            "es": {
+              "name": "Vocales nasales y acentos",
+              "description": "Comprenda las cuatro vocales nasales francesas y aprenda los cinco signos diacríticos que modifican la pronunciación y el significado",
+              "keyConcepts": [
+                "Vocales nasales (an, en, in, on)",
+                "Acento agudo",
+                "Acento grave",
+                "Acento circunflejo",
+                "Cedilla y diéresis"
+              ]
+            },
+            "de": {
+              "name": "Nasalvokale und Akzentzeichen",
+              "description": "Verstehen Sie die vier französischen Nasalvokale und lernen Sie die fünf Akzentzeichen kennen, die Aussprache und Bedeutung verändern",
+              "keyConcepts": [
+                "Nasalvokale (an, en, in, on)",
+                "Accent aigu",
+                "Accent grave",
+                "Accent circonflexe",
+                "Cédille und Tréma"
+              ]
+            },
+            "fr": {
+              "name": "Voyelles nasales et accents",
+              "description": "Maîtrisez les voyelles nasales françaises et les cinq accents (aigu, grave, circonflexe, tréma, cédille)",
+              "keyConcepts": [
+                "Voyelles nasales (an, en, in, on)",
+                "Accent aigu",
+                "Accent grave",
+                "Accent circonflexe",
+                "Cédille et tréma"
+              ]
+            },
+            "ja": {
+              "name": "鼻母音とアクセント記号",
+              "description": "フランス語特有の鼻母音とアクセント記号の使い方を習得する",
+              "keyConcepts": [
+                "鼻母音（an, en, in, on）",
+                "アクサンテギュ",
+                "アクサングラーヴ",
+                "アクサンシルコンフレクス",
+                "セディーユとトレマ"
+              ]
+            },
+            "cs": {
+              "name": "Nosové samohlásky a diakritika",
+              "description": "Pochopte čtyři francouzské nosové samohlásky a naučte se pět diakritických znaků ovlivňujících výslovnost a význam",
+              "keyConcepts": [
+                "Nosové samohlásky (an, en, in, on)",
+                "Accent aigu",
+                "Accent grave",
+                "Accent circonflexe",
+                "Cédille a tréma"
+              ]
+            },
+            "hi": {
+              "name": "अभिवादन और परिचय",
+              "description": "फ़्रेंच में अभिवादन, विदाई और आत्म-परिचय सीखें",
+              "keyConcepts": [
+                "नासिक स्वर (an, en, in, on)",
+                "एक्सेंट एग्यू",
+                "एक्सेंट ग्राव",
+                "एक्सेंट सिरकॉनफ्लेक्स",
+                "सेडिय और ट्रेमा"
+              ]
+            },
+            "ar": {
+              "name": "الحروف المتحركة الأنفية والتشكيل",
+              "description": "تعلُّم الأصوات الأنفية الفرنسية وأنواع علامات التشكيل وتأثيرها على النطق",
+              "keyConcepts": [
+                "حروف العلة الأنفية (an, en, in, on)",
+                "النبرة الحادة",
+                "النبرة المنخفضة",
+                "النبرة المحيطية",
+                "السيديل والتريما"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Nasal vowels (an, en, in, on)",
+            "Accent aigu",
+            "Accent grave",
+            "Accent circonflexe",
+            "Cédille and tréma"
+          ]
+        },
+        {
+          "id": "liaison-and-elision",
+          "translations": {
+            "en": {
+              "name": "Liaison & Elision",
+              "description": "Learn the essential linking rules that connect French words in speech, including mandatory liaisons and vowel elisions",
+              "keyConcepts": [
+                "Mandatory liaison",
+                "Forbidden liaison",
+                "Elision with l' and d'",
+                "Enchaînement"
+              ]
+            },
+            "ru": {
+              "name": "Связывание и элизия",
+              "description": "Изучите основные правила связывания французских слов в речи, включая обязательные связывания и элизию гласных",
+              "keyConcepts": [
+                "Обязательное связывание",
+                "Запрещённое связывание",
+                "Элизия с l' и d'",
+                "Анше́нман"
+              ]
+            },
+            "zh": {
+              "name": "联诵与省音",
+              "description": "学习法语口语中连接词语的基本规则，包括必须联诵和元音省略",
+              "keyConcepts": [
+                "必须联诵",
+                "禁止联诵",
+                "省音（l' 和 d'）",
+                "连音"
+              ]
+            },
+            "es": {
+              "name": "Enlace y elisión",
+              "description": "Aprenda las reglas esenciales de enlace que conectan las palabras francesas en el habla, incluyendo las liaisons obligatorias y las elisiones vocálicas",
+              "keyConcepts": [
+                "Enlace obligatorio",
+                "Enlace prohibido",
+                "Elisión con l' y d'",
+                "Encadenamiento"
+              ]
+            },
+            "de": {
+              "name": "Liaison und Elision",
+              "description": "Lernen Sie die wichtigen Bindungsregeln, die französische Wörter in der gesprochenen Sprache verbinden, einschließlich obligatorischer Liaisons und Vokalelisionen",
+              "keyConcepts": [
+                "Obligatorische Liaison",
+                "Verbotene Liaison",
+                "Elision mit l' und d'",
+                "Enchaînement"
+              ]
+            },
+            "fr": {
+              "name": "Liaison et élision",
+              "description": "Comprenez les phénomènes de liaison, d'élision et le rythme naturel de la langue française parlée",
+              "keyConcepts": [
+                "Liaison obligatoire",
+                "Liaison interdite",
+                "Élision avec l' et d'",
+                "Enchaînement"
+              ]
+            },
+            "ja": {
+              "name": "リエゾンとエリジオン",
+              "description": "リエゾンとエリジオンの規則を理解し自然な発音を目指す",
+              "keyConcepts": [
+                "必須リエゾン",
+                "禁止リエゾン",
+                "エリジオン（l' と d'）",
+                "アンシェヌマン"
+              ]
+            },
+            "cs": {
+              "name": "Vázání a elize",
+              "description": "Naučte se pravidla vázání slov ve francouzské řeči včetně povinných liaisonů a samohláskových elizí",
+              "keyConcepts": [
+                "Povinný liaison",
+                "Zakázaný liaison",
+                "Elize s l' a d'",
+                "Enchaînement"
+              ]
+            },
+            "hi": {
+              "name": "संख्याएँ और गिनती",
+              "description": "फ़्रेंच में संख्याएँ, गिनती और बुनियादी गणित",
+              "keyConcepts": [
+                "अनिवार्य लिएज़ों",
+                "निषिद्ध लिएज़ों",
+                "l' और d' के साथ एलिज़न",
+                "आंशेनमां"
+              ]
+            },
+            "ar": {
+              "name": "الوصل والحذف",
+              "description": "فهم قواعد الربط الصوتي بين الكلمات وحذف الحروف المتحركة في الفرنسية",
+              "keyConcepts": [
+                "الوصل الإلزامي",
+                "الوصل الممنوع",
+                "الحذف مع l' و d'",
+                "الربط الصوتي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Mandatory liaison",
+            "Forbidden liaison",
+            "Elision with l' and d'",
+            "Enchaînement"
+          ]
+        },
+        {
+          "id": "basic-greetings-and-farewells",
+          "translations": {
+            "en": {
+              "name": "Basic Greetings & Farewells",
+              "description": "Master essential French greetings, farewells, and polite expressions for both formal and informal situations",
+              "keyConcepts": [
+                "Bonjour and bonsoir",
+                "Tu vs. vous distinction",
+                "Common farewell phrases",
+                "Polite expressions (s'il vous plaît, merci)"
+              ]
+            },
+            "ru": {
+              "name": "Основные приветствия и прощания",
+              "description": "Освойте основные французские приветствия, прощания и вежливые выражения для формального и неформального общения",
+              "keyConcepts": [
+                "Bonjour и bonsoir",
+                "Различие между tu и vous",
+                "Распространённые прощальные фразы",
+                "Вежливые выражения (s'il vous plaît, merci)"
+              ]
+            },
+            "zh": {
+              "name": "基本问候与告别",
+              "description": "掌握法语基本问候语、告别语以及正式和非正式场合的礼貌用语",
+              "keyConcepts": [
+                "Bonjour 和 bonsoir",
+                "tu 与 vous 的区别",
+                "常见告别用语",
+                "礼貌用语（s'il vous plaît, merci）"
+              ]
+            },
+            "es": {
+              "name": "Saludos y despedidas básicos",
+              "description": "Domine los saludos, despedidas y expresiones de cortesía esenciales del francés para situaciones formales e informales",
+              "keyConcepts": [
+                "Bonjour y bonsoir",
+                "Distinción entre tu y vous",
+                "Frases de despedida comunes",
+                "Expresiones de cortesía (s'il vous plaît, merci)"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Begrüßungen und Verabschiedungen",
+              "description": "Beherrschen Sie die wichtigsten französischen Begrüßungen, Verabschiedungen und Höflichkeitsformeln für formelle und informelle Situationen",
+              "keyConcepts": [
+                "Bonjour und bonsoir",
+                "Unterschied zwischen tu und vous",
+                "Gängige Abschiedsformeln",
+                "Höflichkeitsausdrücke (s'il vous plaît, merci)"
+              ]
+            },
+            "fr": {
+              "name": "Salutations et formules de congé",
+              "description": "Apprenez les salutations courantes, les présentations, les formules de politesse et les expressions de congé",
+              "keyConcepts": [
+                "Bonjour et bonsoir",
+                "Distinction tu / vous",
+                "Formules d'adieu courantes",
+                "Expressions polies (s'il vous plaît, merci)"
+              ]
+            },
+            "ja": {
+              "name": "基本的な挨拶と別れの表現",
+              "description": "日常で使うフランス語の挨拶と別れの表現を学ぶ",
+              "keyConcepts": [
+                "Bonjour と bonsoir",
+                "tu と vous の使い分け",
+                "よく使う別れの表現",
+                "丁寧な表現（s'il vous plaît, merci）"
+              ]
+            },
+            "cs": {
+              "name": "Základní pozdravy a rozloučení",
+              "description": "Osvojte si běžné francouzské pozdravy, rozloučení a zdvořilostní výrazy pro formální i neformální situace",
+              "keyConcepts": [
+                "Bonjour a bonsoir",
+                "Rozdíl mezi tu a vous",
+                "Běžné fráze na rozloučenou",
+                "Zdvořilostní výrazy (s'il vous plaît, merci)"
+              ]
+            },
+            "hi": {
+              "name": "दिन, महीने और मौसम",
+              "description": "सप्ताह के दिन, महीने, मौसम और तारीखें फ़्रेंच में",
+              "keyConcepts": [
+                "Bonjour और bonsoir",
+                "tu और vous का अंतर",
+                "सामान्य विदाई वाक्यांश",
+                "विनम्र अभिव्यक्तियाँ (s'il vous plaît, merci)"
+              ]
+            },
+            "ar": {
+              "name": "التحيات الأساسية والوداع",
+              "description": "تعلُّم التحيات الرسمية وغير الرسمية وعبارات الوداع والمجاملة",
+              "keyConcepts": [
+                "Bonjour و bonsoir",
+                "الفرق بين tu و vous",
+                "عبارات الوداع الشائعة",
+                "التعبيرات المهذبة (s'il vous plaît, merci)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bonjour and bonsoir",
+            "Tu vs. vous distinction",
+            "Common farewell phrases",
+            "Polite expressions (s'il vous plaît, merci)"
+          ]
+        },
+        {
+          "id": "numbers-and-basic-phrases",
+          "translations": {
+            "en": {
+              "name": "Numbers & Basic Phrases",
+              "description": "Learn French numbers from 0 to 100 and essential everyday phrases for immediate practical use",
+              "keyConcepts": [
+                "Numbers 0–20",
+                "Numbers 21–100",
+                "Essential survival phrases",
+                "Days of the week"
+              ]
+            },
+            "ru": {
+              "name": "Числа и базовые фразы",
+              "description": "Выучите французские числа от 0 до 100 и основные повседневные фразы для немедленного практического использования",
+              "keyConcepts": [
+                "Числа от 0 до 20",
+                "Числа от 21 до 100",
+                "Основные фразы для выживания",
+                "Дни недели"
+              ]
+            },
+            "zh": {
+              "name": "数字与基本短语",
+              "description": "学习法语0到100的数字以及可立即使用的基本日常短语",
+              "keyConcepts": [
+                "数字0–20",
+                "数字21–100",
+                "基本生存用语",
+                "星期几"
+              ]
+            },
+            "es": {
+              "name": "Números y frases básicas",
+              "description": "Aprenda los números del 0 al 100 en francés y frases cotidianas esenciales de uso práctico inmediato",
+              "keyConcepts": [
+                "Números del 0 al 20",
+                "Números del 21 al 100",
+                "Frases esenciales de supervivencia",
+                "Días de la semana"
+              ]
+            },
+            "de": {
+              "name": "Zahlen und grundlegende Redewendungen",
+              "description": "Lernen Sie die französischen Zahlen von 0 bis 100 und grundlegende Alltagsphrasen für den sofortigen praktischen Gebrauch",
+              "keyConcepts": [
+                "Zahlen 0–20",
+                "Zahlen 21–100",
+                "Wichtigste Überlebensphrasen",
+                "Wochentage"
+              ]
+            },
+            "fr": {
+              "name": "Chiffres et expressions de base",
+              "description": "Maîtrisez les nombres, l'heure et les expressions essentielles du quotidien en français",
+              "keyConcepts": [
+                "Nombres de 0 à 20",
+                "Nombres de 21 à 100",
+                "Phrases de survie essentielles",
+                "Jours de la semaine"
+              ]
+            },
+            "ja": {
+              "name": "数字と基本フレーズ",
+              "description": "フランス語の数字と基本的な日常フレーズを覚える",
+              "keyConcepts": [
+                "数字0〜20",
+                "数字21〜100",
+                "基本的なサバイバルフレーズ",
+                "曜日"
+              ]
+            },
+            "cs": {
+              "name": "Čísla a základní fráze",
+              "description": "Naučte se francouzská čísla od 0 do 100 a základní každodenní fráze pro okamžité praktické použití",
+              "keyConcepts": [
+                "Čísla 0–20",
+                "Čísla 21–100",
+                "Základní fráze pro přežití",
+                "Dny v týdnu"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य फ़्रेंच वाक्यांश",
+              "description": "रोज़मर्रा की बातचीत के लिए आवश्यक फ़्रेंच वाक्यांश",
+              "keyConcepts": [
+                "संख्या 0–20",
+                "संख्या 21–100",
+                "आवश्यक बुनियादी वाक्यांश",
+                "सप्ताह के दिन"
+              ]
+            },
+            "ar": {
+              "name": "الأعداد والعبارات الأساسية",
+              "description": "إتقان الأعداد الفرنسية والعبارات الأولى الضرورية للتواصل الأساسي",
+              "keyConcepts": [
+                "الأرقام من 0 إلى 20",
+                "الأرقام من 21 إلى 100",
+                "عبارات البقاء الأساسية",
+                "أيام الأسبوع"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Numbers 0–20",
+            "Numbers 21–100",
+            "Essential survival phrases",
+            "Days of the week"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles-and-gender",
+      "translations": {
+        "en": {
+          "name": "Articles & Gender",
+          "description": "Understand the French noun gender system and master the use of definite, indefinite, and partitive articles"
+        },
+        "ru": {
+          "name": "Артикли и род",
+          "description": "Разберитесь в системе рода французских существительных и освойте использование определённых, неопределённых и частичных артиклей"
+        },
+        "zh": {
+          "name": "冠词与性别",
+          "description": "理解法语名词性别系统，掌握定冠词、不定冠词和部分冠词的用法"
+        },
+        "es": {
+          "name": "Artículos y género",
+          "description": "Comprenda el sistema de género de los sustantivos franceses y domine el uso de los artículos definidos, indefinidos y partitivos"
+        },
+        "de": {
+          "name": "Artikel und Genus",
+          "description": "Verstehen Sie das französische Genus-System und beherrschen Sie den Gebrauch bestimmter, unbestimmter und Teilungsartikel"
+        },
+        "fr": {
+          "name": "Articles et genre",
+          "description": "Apprenez le système de genre des noms français, les articles définis, indéfinis et partitifs"
+        },
+        "ja": {
+          "name": "冠詞と名詞の性",
+          "description": "フランス語の名詞の性と数、冠詞の用法を学ぶ"
+        },
+        "cs": {
+          "name": "Členy a rod",
+          "description": "Pochopte systém mužského a ženského rodu a používání členů ve francouzštině"
+        },
+        "hi": {
+          "name": "संज्ञाएँ, सर्वनाम और लेख",
+          "description": "फ़्रेंच संज्ञाओं का लिंग, लेख और व्यक्तिवाचक सर्वनाम सीखें"
+        },
+        "ar": {
+          "name": "الأدوات والجنس النحوي",
+          "description": "فهم نظام الجنس النحوي الفرنسي وإتقان أنواع الأدوات المختلفة وقواعد الصفات"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "noun-gender-masculine-feminine",
+          "translations": {
+            "en": {
+              "name": "Noun Gender: Masculine & Feminine",
+              "description": "Learn how French nouns are classified as masculine or feminine and discover common patterns for predicting gender",
+              "keyConcepts": [
+                "Masculine nouns (le)",
+                "Feminine nouns (la)",
+                "Gender-predicting suffixes",
+                "Exceptions and irregular genders"
+              ]
+            },
+            "ru": {
+              "name": "Род существительных: мужской и женский",
+              "description": "Узнайте, как французские существительные делятся на мужской и женский род, и откройте закономерности определения рода",
+              "keyConcepts": [
+                "Мужской род (le)",
+                "Женский род (la)",
+                "Суффиксы-подсказки рода",
+                "Исключения и нестандартный род"
+              ]
+            },
+            "zh": {
+              "name": "名词性别：阳性与阴性",
+              "description": "学习法语名词如何分为阳性和阴性，发现预测名词性别的常见规律",
+              "keyConcepts": [
+                "阳性名词（le）",
+                "阴性名词（la）",
+                "预测性别的后缀",
+                "例外和不规则性别"
+              ]
+            },
+            "es": {
+              "name": "Género del sustantivo: masculino y femenino",
+              "description": "Aprenda cómo los sustantivos franceses se clasifican en masculinos o femeninos y descubra patrones comunes para predecir el género",
+              "keyConcepts": [
+                "Sustantivos masculinos (le)",
+                "Sustantivos femeninos (la)",
+                "Sufijos que predicen el género",
+                "Excepciones y géneros irregulares"
+              ]
+            },
+            "de": {
+              "name": "Substantivgenus: Maskulinum und Femininum",
+              "description": "Lernen Sie, wie französische Substantive als maskulin oder feminin eingeordnet werden, und entdecken Sie gängige Muster zur Vorhersage des Genus",
+              "keyConcepts": [
+                "Maskuline Nomen (le)",
+                "Feminine Nomen (la)",
+                "Genus-anzeigende Suffixe",
+                "Ausnahmen und unregelmäßiges Genus"
+              ]
+            },
+            "fr": {
+              "name": "Genre des noms : masculin et féminin",
+              "description": "Comprenez le système de genre en français et les principales règles pour déterminer le genre d'un nom",
+              "keyConcepts": [
+                "Noms masculins (le)",
+                "Noms féminins (la)",
+                "Suffixes prédictifs du genre",
+                "Exceptions et genres irréguliers"
+              ]
+            },
+            "ja": {
+              "name": "名詞の性：男性名詞と女性名詞",
+              "description": "男性名詞と女性名詞の見分け方と規則を学ぶ",
+              "keyConcepts": [
+                "男性名詞（le）",
+                "女性名詞（la）",
+                "性を予測できる接尾辞",
+                "例外と不規則な性"
+              ]
+            },
+            "cs": {
+              "name": "Rod podstatných jmen: mužský a ženský",
+              "description": "Naučte se, jak se francouzská podstatná jména dělí na mužská a ženská, a objevte vzory pro rozpoznání rodu",
+              "keyConcepts": [
+                "Mužský rod (le)",
+                "Ženský rod (la)",
+                "Přípony napovídající rod",
+                "Výjimky a nepravidelné rody"
+              ]
+            },
+            "hi": {
+              "name": "लिंग और लेख",
+              "description": "फ़्रेंच संज्ञाओं का लिंग और निश्चित/अनिश्चित लेख",
+              "keyConcepts": [
+                "पुल्लिंग संज्ञाएँ (le)",
+                "स्त्रीलिंग संज्ञाएँ (la)",
+                "लिंग-सूचक प्रत्यय",
+                "अपवाद और अनियमित लिंग"
+              ]
+            },
+            "ar": {
+              "name": "جنس الأسماء: المذكر والمؤنث",
+              "description": "تعلُّم نظام المذكر والمؤنث في الفرنسية والأنماط الشائعة للتعرف على الجنس",
+              "keyConcepts": [
+                "الأسماء المذكرة (le)",
+                "الأسماء المؤنثة (la)",
+                "اللواحق الدالة على الجنس",
+                "الاستثناءات والأجناس الشاذة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Masculine nouns (le)",
+            "Feminine nouns (la)",
+            "Gender-predicting suffixes",
+            "Exceptions and irregular genders"
+          ]
+        },
+        {
+          "id": "definite-and-indefinite-articles",
+          "translations": {
+            "en": {
+              "name": "Definite & Indefinite Articles",
+              "description": "Master the French definite articles (le, la, les) and indefinite articles (un, une, des) and when to use each",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Article contraction (au, du)",
+                "General vs. specific reference"
+              ]
+            },
+            "ru": {
+              "name": "Определённые и неопределённые артикли",
+              "description": "Освойте французские определённые артикли (le, la, les) и неопределённые артикли (un, une, des), а также правила их употребления",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Слитные артикли (au, du)",
+                "Общее и конкретное указание"
+              ]
+            },
+            "zh": {
+              "name": "定冠词与不定冠词",
+              "description": "掌握法语定冠词（le, la, les）和不定冠词（un, une, des）及其使用场合",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "缩合冠词（au, du）",
+                "泛指与特指"
+              ]
+            },
+            "es": {
+              "name": "Artículos definidos e indefinidos",
+              "description": "Domine los artículos definidos franceses (le, la, les) e indefinidos (un, une, des) y cuándo usar cada uno",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Contracción de artículos (au, du)",
+                "Referencia general vs. específica"
+              ]
+            },
+            "de": {
+              "name": "Bestimmte und unbestimmte Artikel",
+              "description": "Beherrschen Sie die bestimmten Artikel (le, la, les) und unbestimmten Artikel (un, une, des) und ihren kontextabhängigen Gebrauch",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Artikelkontraktion (au, du)",
+                "Allgemeiner vs. spezifischer Bezug"
+              ]
+            },
+            "fr": {
+              "name": "Articles définis et indéfinis",
+              "description": "Apprenez les articles définis (le, la, les) et indéfinis (un, une, des) et leurs emplois",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Contraction d'articles (au, du)",
+                "Référence générale vs. spécifique"
+              ]
+            },
+            "ja": {
+              "name": "定冠詞と不定冠詞",
+              "description": "定冠詞と不定冠詞の使い分けを理解する",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "冠詞の縮約（au, du）",
+                "総称と特定の用法"
+              ]
+            },
+            "cs": {
+              "name": "Určité a neurčité členy",
+              "description": "Osvojte si francouzské určité členy (le, la, les) a neurčité členy (un, une, des) a jejich správné použití",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "Stahování členů (au, du)",
+                "Obecný vs. konkrétní odkaz"
+              ]
+            },
+            "hi": {
+              "name": "बहुवचन बनाना",
+              "description": "फ़्रेंच में बहुवचन बनाने के नियम और अपवाद",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "आर्टिकल संकुचन (au, du)",
+                "सामान्य बनाम विशिष्ट संदर्भ"
+              ]
+            },
+            "ar": {
+              "name": "أدوات التعريف والتنكير",
+              "description": "إتقان استخدام le وla وles وun وune وdes ومعرفة متى تُستخدم كل منها",
+              "keyConcepts": [
+                "Le, la, l', les",
+                "Un, une, des",
+                "دمج أدوات التعريف (au, du)",
+                "الإشارة العامة مقابل الخاصة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Le, la, l', les",
+            "Un, une, des",
+            "Article contraction (au, du)",
+            "General vs. specific reference"
+          ]
+        },
+        {
+          "id": "partitive-articles",
+          "translations": {
+            "en": {
+              "name": "Partitive Articles",
+              "description": "Understand the partitive articles (du, de la, de l', des) used to express unspecified quantities of uncountable nouns",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Partitive vs. definite",
+                "De after negation",
+                "Food and drink contexts"
+              ]
+            },
+            "ru": {
+              "name": "Частичные артикли",
+              "description": "Разберитесь в частичных артиклях (du, de la, de l', des), используемых для выражения неопределённого количества неисчисляемых существительных",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Частичный и определённый артикль",
+                "De после отрицания",
+                "Контексты еды и напитков"
+              ]
+            },
+            "zh": {
+              "name": "部分冠词",
+              "description": "理解部分冠词（du, de la, de l', des）的用法，用于表示不可数名词的不确定数量",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "部分冠词与定冠词的区别",
+                "否定后用de",
+                "食物和饮品语境"
+              ]
+            },
+            "es": {
+              "name": "Artículos partitivos",
+              "description": "Comprenda los artículos partitivos (du, de la, de l', des) utilizados para expresar cantidades indeterminadas de sustantivos incontables",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Artículo partitivo vs. definido",
+                "De después de negación",
+                "Contextos de comida y bebida"
+              ]
+            },
+            "de": {
+              "name": "Teilungsartikel",
+              "description": "Verstehen Sie die Teilungsartikel (du, de la, de l', des) für unbestimmte Mengen bei nicht zählbaren Substantiven",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Teilungsartikel vs. bestimmter Artikel",
+                "De nach Verneinung",
+                "Kontexte zu Essen und Trinken"
+              ]
+            },
+            "fr": {
+              "name": "Articles partitifs",
+              "description": "Maîtrisez les articles partitifs (du, de la, de l', des) pour exprimer des quantités indéterminées",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Partitif vs. défini",
+                "De après la négation",
+                "Contextes alimentaires"
+              ]
+            },
+            "ja": {
+              "name": "部分冠詞",
+              "description": "部分冠詞の用法と不定量の表現を学ぶ",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "部分冠詞と定冠詞の違い",
+                "否定後のde",
+                "食べ物と飲み物の文脈"
+              ]
+            },
+            "cs": {
+              "name": "Dělivé členy",
+              "description": "Naučte se používat du, de la, des pro vyjádření neurčitého množství",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "Dělivý vs. určitý člen",
+                "De po záporu",
+                "Kontexty jídla a pití"
+              ]
+            },
+            "hi": {
+              "name": "व्यक्तिवाचक सर्वनाम",
+              "description": "फ़्रेंच में कर्ता और कर्म सर्वनाम",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "आंशिक बनाम निश्चित आर्टिकल",
+                "निषेध के बाद de",
+                "भोजन और पेय संदर्भ"
+              ]
+            },
+            "ar": {
+              "name": "أدوات التبعيض",
+              "description": "تعلُّم استخدام du وde la وdes للتعبير عن كمية غير محددة",
+              "keyConcepts": [
+                "Du, de la, de l'",
+                "أداة التجزئة مقابل التعريف",
+                "De بعد النفي",
+                "سياقات الطعام والشراب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Du, de la, de l'",
+            "Partitive vs. definite",
+            "De after negation",
+            "Food and drink contexts"
+          ]
+        },
+        {
+          "id": "plural-nouns-and-adjective-agreement",
+          "translations": {
+            "en": {
+              "name": "Plural Nouns & Adjective Agreement",
+              "description": "Learn the rules for forming plurals in French and how adjectives must agree in gender and number with their nouns",
+              "keyConcepts": [
+                "Regular plural formation (-s)",
+                "Irregular plurals (-aux, -eux)",
+                "Adjective feminine forms",
+                "Adjective placement (before/after noun)"
+              ]
+            },
+            "ru": {
+              "name": "Множественное число существительных и согласование прилагательных",
+              "description": "Изучите правила образования множественного числа во французском языке и согласование прилагательных в роде и числе с существительными",
+              "keyConcepts": [
+                "Правильное образование множественного числа (-s)",
+                "Неправильное множественное число (-aux, -eux)",
+                "Женский род прилагательных",
+                "Место прилагательного (до/после существительного)"
+              ]
+            },
+            "zh": {
+              "name": "复数名词与形容词配合",
+              "description": "学习法语名词复数的构成规则以及形容词如何在性和数上与名词保持一致",
+              "keyConcepts": [
+                "规则复数构成（-s）",
+                "不规则复数（-aux, -eux）",
+                "形容词的阴性形式",
+                "形容词的位置（名词前/后）"
+              ]
+            },
+            "es": {
+              "name": "Sustantivos en plural y concordancia de adjetivos",
+              "description": "Aprenda las reglas para formar plurales en francés y cómo los adjetivos deben concordar en género y número con sus sustantivos",
+              "keyConcepts": [
+                "Formación regular del plural (-s)",
+                "Plurales irregulares (-aux, -eux)",
+                "Formas femeninas del adjetivo",
+                "Posición del adjetivo (antes/después del sustantivo)"
+              ]
+            },
+            "de": {
+              "name": "Pluralbildung und Adjektivanpassung",
+              "description": "Lernen Sie die Regeln zur Pluralbildung im Französischen und die Anpassung der Adjektive in Genus und Numerus an ihre Substantive",
+              "keyConcepts": [
+                "Reguläre Pluralbildung (-s)",
+                "Unregelmäßige Plurale (-aux, -eux)",
+                "Feminine Adjektivformen",
+                "Adjektivstellung (vor/nach dem Nomen)"
+              ]
+            },
+            "fr": {
+              "name": "Pluriel des noms et accord des adjectifs",
+              "description": "Apprenez la formation du pluriel et les règles d'accord des adjectifs en genre et en nombre",
+              "keyConcepts": [
+                "Formation régulière du pluriel (-s)",
+                "Pluriels irréguliers (-aux, -eux)",
+                "Formes féminines de l'adjectif",
+                "Place de l'adjectif (avant/après le nom)"
+              ]
+            },
+            "ja": {
+              "name": "名詞の複数形と形容詞の一致",
+              "description": "名詞の複数形の作り方と形容詞の性数一致を習得する",
+              "keyConcepts": [
+                "規則的な複数形（-s）",
+                "不規則な複数形（-aux, -eux）",
+                "形容詞の女性形",
+                "形容詞の位置（名詞の前/後）"
+              ]
+            },
+            "cs": {
+              "name": "Množné číslo a shoda přídavných jmen",
+              "description": "Naučte se pravidla tvorby množného čísla a shodu přídavných jmen v rodě a čísle s podstatnými jmény",
+              "keyConcepts": [
+                "Pravidelné tvoření množného čísla (-s)",
+                "Nepravidelné množné číslo (-aux, -eux)",
+                "Ženské tvary přídavných jmen",
+                "Pozice přídavného jména (před/za podstatným jménem)"
+              ]
+            },
+            "hi": {
+              "name": "स्वत्ववाचक और संकेतवाचक",
+              "description": "स्वत्ववाचक विशेषण और संकेतवाचक सर्वनाम",
+              "keyConcepts": [
+                "नियमित बहुवचन निर्माण (-s)",
+                "अनियमित बहुवचन (-aux, -eux)",
+                "विशेषण के स्त्रीलिंग रूप",
+                "विशेषण की स्थिति (संज्ञा से पहले/बाद)"
+              ]
+            },
+            "ar": {
+              "name": "جمع الأسماء ومطابقة الصفات",
+              "description": "إتقان قواعد الجمع ومطابقة الصفات للأسماء في الجنس والعدد",
+              "keyConcepts": [
+                "تكوين الجمع المنتظم (-s)",
+                "الجموع الشاذة (-aux, -eux)",
+                "صيغ المؤنث للصفات",
+                "موضع الصفة (قبل/بعد الاسم)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Regular plural formation (-s)",
+            "Irregular plurals (-aux, -eux)",
+            "Adjective feminine forms",
+            "Adjective placement (before/after noun)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "present-tense-verbs",
+      "translations": {
+        "en": {
+          "name": "Present Tense Verbs",
+          "description": "Master the conjugation of regular and key irregular verbs in the present tense to express habitual actions and current states"
+        },
+        "ru": {
+          "name": "Глаголы в настоящем времени",
+          "description": "Освойте спряжение правильных и ключевых неправильных глаголов в настоящем времени для выражения привычных действий и текущих состояний"
+        },
+        "zh": {
+          "name": "现在时动词",
+          "description": "掌握规则动词和重要不规则动词的现在时变位，以表达习惯性动作和当前状态"
+        },
+        "es": {
+          "name": "Verbos en presente",
+          "description": "Domine la conjugación de verbos regulares e irregulares clave en presente para expresar acciones habituales y estados actuales"
+        },
+        "de": {
+          "name": "Verben im Präsens",
+          "description": "Beherrschen Sie die Konjugation regelmäßiger und wichtiger unregelmäßiger Verben im Präsens für Gewohnheiten und aktuelle Zustände"
+        },
+        "fr": {
+          "name": "Verbes au présent",
+          "description": "Maîtrisez la conjugaison des verbes réguliers et irréguliers les plus courants au présent de l'indicatif"
+        },
+        "ja": {
+          "name": "現在形の動詞",
+          "description": "フランス語の動詞活用の基本を学ぶ"
+        },
+        "cs": {
+          "name": "Přítomný čas sloves",
+          "description": "Osvojte si časování pravidelných i nepravidelných sloves v přítomném čase"
+        },
+        "hi": {
+          "name": "क्रियाएँ और वर्तमान काल",
+          "description": "फ़्रेंच क्रिया संयुग्मन और वर्तमान काल में प्रमुख क्रियाओं का अभ्यास करें"
+        },
+        "ar": {
+          "name": "الأفعال في الزمن الحاضر",
+          "description": "إتقان تصريف مجموعات الأفعال الفرنسية الثلاث والأفعال غير المنتظمة في الزمن الحاضر"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "er-verb-conjugation",
+          "translations": {
+            "en": {
+              "name": "-ER Verb Conjugation",
+              "description": "Learn to conjugate the largest group of French verbs: regular -er verbs like parler, aimer, and habiter",
+              "keyConcepts": [
+                "Regular -er endings",
+                "Subject pronouns (je, tu, il/elle)",
+                "Stem identification",
+                "Common -er verbs"
+              ]
+            },
+            "ru": {
+              "name": "Спряжение глаголов на -ER",
+              "description": "Научитесь спрягать самую большую группу французских глаголов: правильные глаголы на -er, такие как parler, aimer и habiter",
+              "keyConcepts": [
+                "Правильные окончания -er",
+                "Личные местоимения (je, tu, il/elle)",
+                "Определение основы",
+                "Распространённые глаголы на -er"
+              ]
+            },
+            "zh": {
+              "name": "-ER 动词变位",
+              "description": "学习法语中最大一组动词的变位：以-er结尾的规则动词，如parler、aimer和habiter",
+              "keyConcepts": [
+                "规则-er动词词尾",
+                "主语代词（je, tu, il/elle）",
+                "词干识别",
+                "常见-er动词"
+              ]
+            },
+            "es": {
+              "name": "Conjugación de verbos en -ER",
+              "description": "Aprenda a conjugar el grupo más grande de verbos franceses: los verbos regulares en -er como parler, aimer y habiter",
+              "keyConcepts": [
+                "Terminaciones regulares en -er",
+                "Pronombres sujeto (je, tu, il/elle)",
+                "Identificación de la raíz",
+                "Verbos comunes en -er"
+              ]
+            },
+            "de": {
+              "name": "Konjugation der Verben auf -er",
+              "description": "Lernen Sie die Konjugation der größten Gruppe französischer Verben: regelmäßige Verben auf -er wie parler, aimer und habiter",
+              "keyConcepts": [
+                "Regelmäßige -er-Endungen",
+                "Subjektpronomen (je, tu, il/elle)",
+                "Stammbestimmung",
+                "Häufige -er-Verben"
+              ]
+            },
+            "fr": {
+              "name": "Conjugaison des verbes en -er",
+              "description": "Apprenez à conjuguer les verbes du premier groupe en -er, le groupe le plus nombreux en français",
+              "keyConcepts": [
+                "Terminaisons régulières en -er",
+                "Pronoms sujets (je, tu, il/elle)",
+                "Identification du radical",
+                "Verbes courants en -er"
+              ]
+            },
+            "ja": {
+              "name": "第一群（-er）動詞の活用",
+              "description": "規則的な-er動詞の現在形活用パターンを学ぶ",
+              "keyConcepts": [
+                "規則的な-er語尾",
+                "主語代名詞（je, tu, il/elle）",
+                "語幹の見分け方",
+                "よく使う-er動詞"
+              ]
+            },
+            "cs": {
+              "name": "Časování sloves na -er",
+              "description": "Naučte se časovat nejpočetnější skupinu francouzských sloves: pravidelná slovesa na -er jako parler, aimer a habiter",
+              "keyConcepts": [
+                "Pravidelné koncovky -er",
+                "Podmětová zájmena (je, tu, il/elle)",
+                "Určení kmene",
+                "Běžná slovesa na -er"
+              ]
+            },
+            "hi": {
+              "name": "-er क्रियाएँ",
+              "description": "नियमित -er क्रियाओं का संयुग्मन और प्रयोग",
+              "keyConcepts": [
+                "-er के नियमित अंत",
+                "कर्ता सर्वनाम (je, tu, il/elle)",
+                "धातु की पहचान",
+                "सामान्य -er क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "تصريف أفعال المجموعة الأولى (-er)",
+              "description": "تعلُّم تصريف الأفعال المنتهية بـ -er وهي أكبر مجموعة أفعال في الفرنسية",
+              "keyConcepts": [
+                "نهايات -er المنتظمة",
+                "ضمائر الفاعل (je, tu, il/elle)",
+                "تحديد الجذر",
+                "أفعال -er الشائعة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Regular -er endings",
+            "Subject pronouns (je, tu, il/elle)",
+            "Stem identification",
+            "Common -er verbs"
+          ]
+        },
+        {
+          "id": "ir-and-re-verb-conjugation",
+          "translations": {
+            "en": {
+              "name": "-IR & -RE Verb Conjugation",
+              "description": "Master the conjugation patterns for regular -ir verbs (finir, choisir) and -re verbs (vendre, attendre)",
+              "keyConcepts": [
+                "Regular -ir endings",
+                "Regular -re endings",
+                "Comparing verb groups",
+                "Common -ir and -re verbs"
+              ]
+            },
+            "ru": {
+              "name": "Спряжение глаголов на -IR и -RE",
+              "description": "Освойте модели спряжения правильных глаголов на -ir (finir, choisir) и -re (vendre, attendre)",
+              "keyConcepts": [
+                "Правильные окончания -ir",
+                "Правильные окончания -re",
+                "Сравнение групп глаголов",
+                "Распространённые глаголы на -ir и -re"
+              ]
+            },
+            "zh": {
+              "name": "-IR 与 -RE 动词变位",
+              "description": "掌握规则-ir动词（finir, choisir）和-re动词（vendre, attendre）的变位规律",
+              "keyConcepts": [
+                "规则-ir动词词尾",
+                "规则-re动词词尾",
+                "动词组的比较",
+                "常见-ir和-re动词"
+              ]
+            },
+            "es": {
+              "name": "Conjugación de verbos en -IR y -RE",
+              "description": "Domine los patrones de conjugación de los verbos regulares en -ir (finir, choisir) y en -re (vendre, attendre)",
+              "keyConcepts": [
+                "Terminaciones regulares en -ir",
+                "Terminaciones regulares en -re",
+                "Comparación de grupos verbales",
+                "Verbos comunes en -ir y -re"
+              ]
+            },
+            "de": {
+              "name": "Konjugation der Verben auf -ir und -re",
+              "description": "Beherrschen Sie die Konjugationsmuster regelmäßiger Verben auf -ir (finir, choisir) und -re (vendre, attendre)",
+              "keyConcepts": [
+                "Regelmäßige -ir-Endungen",
+                "Regelmäßige -re-Endungen",
+                "Vergleich der Verbgruppen",
+                "Häufige -ir- und -re-Verben"
+              ]
+            },
+            "fr": {
+              "name": "Conjugaison des verbes en -ir et -re",
+              "description": "Maîtrisez la conjugaison des verbes du deuxième et du troisième groupe au présent",
+              "keyConcepts": [
+                "Terminaisons régulières en -ir",
+                "Terminaisons régulières en -re",
+                "Comparaison des groupes verbaux",
+                "Verbes courants en -ir et -re"
+              ]
+            },
+            "ja": {
+              "name": "第二群（-ir）・第三群（-re）動詞の活用",
+              "description": "-ir動詞と-re動詞の現在形活用を習得する",
+              "keyConcepts": [
+                "規則的な-ir語尾",
+                "規則的な-re語尾",
+                "動詞グループの比較",
+                "よく使う-irと-re動詞"
+              ]
+            },
+            "cs": {
+              "name": "Časování sloves na -ir a -re",
+              "description": "Osvojte si časování pravidelných sloves na -ir (finir, choisir) a -re (vendre, attendre)",
+              "keyConcepts": [
+                "Pravidelné koncovky -ir",
+                "Pravidelné koncovky -re",
+                "Porovnání slovesných skupin",
+                "Běžná slovesa na -ir a -re"
+              ]
+            },
+            "hi": {
+              "name": "-ir और -re क्रियाएँ",
+              "description": "नियमित -ir और -re क्रियाओं का संयुग्मन",
+              "keyConcepts": [
+                "नियमित -ir अंत",
+                "नियमित -re अंत",
+                "क्रिया समूहों की तुलना",
+                "सामान्य -ir और -re क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "تصريف أفعال -ir و-re",
+              "description": "تعلُّم تصريف الأفعال المنتهية بـ -ir و-re في الزمن الحاضر",
+              "keyConcepts": [
+                "نهايات -ir المنتظمة",
+                "نهايات -re المنتظمة",
+                "مقارنة مجموعات الأفعال",
+                "أفعال -ir و -re الشائعة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Regular -ir endings",
+            "Regular -re endings",
+            "Comparing verb groups",
+            "Common -ir and -re verbs"
+          ]
+        },
+        {
+          "id": "etre-and-avoir",
+          "translations": {
+            "en": {
+              "name": "Être & Avoir",
+              "description": "Master the two most important French verbs — être (to be) and avoir (to have) — and their many uses beyond simple meanings",
+              "keyConcepts": [
+                "Full conjugation of être",
+                "Full conjugation of avoir",
+                "Avoir expressions (faim, soif, ans)",
+                "Être for descriptions and professions"
+              ]
+            },
+            "ru": {
+              "name": "Être и avoir",
+              "description": "Освойте два важнейших французских глагола — être (быть) и avoir (иметь) — и их многочисленные употребления помимо основных значений",
+              "keyConcepts": [
+                "Полное спряжение être",
+                "Полное спряжение avoir",
+                "Выражения с avoir (faim, soif, ans)",
+                "Être для описаний и профессий"
+              ]
+            },
+            "zh": {
+              "name": "Être 与 avoir",
+              "description": "掌握法语中两个最重要的动词——être（是）和avoir（有）——及其超越基本含义的多种用法",
+              "keyConcepts": [
+                "être的完整变位",
+                "avoir的完整变位",
+                "avoir表达（faim, soif, ans）",
+                "être用于描述和职业"
+              ]
+            },
+            "es": {
+              "name": "Être y avoir",
+              "description": "Domine los dos verbos franceses más importantes — être (ser/estar) y avoir (tener) — y sus múltiples usos más allá de sus significados básicos",
+              "keyConcepts": [
+                "Conjugación completa de être",
+                "Conjugación completa de avoir",
+                "Expresiones con avoir (faim, soif, ans)",
+                "Être para descripciones y profesiones"
+              ]
+            },
+            "de": {
+              "name": "Être und avoir",
+              "description": "Beherrschen Sie die beiden wichtigsten französischen Verben — être (sein) und avoir (haben) — und ihre vielfältigen Verwendungen",
+              "keyConcepts": [
+                "Vollständige Konjugation von être",
+                "Vollständige Konjugation von avoir",
+                "Avoir-Ausdrücke (faim, soif, ans)",
+                "Être für Beschreibungen und Berufe"
+              ]
+            },
+            "fr": {
+              "name": "Être et avoir",
+              "description": "Apprenez les conjugaisons irrégulières des deux verbes les plus importants du français : être et avoir",
+              "keyConcepts": [
+                "Conjugaison complète d'être",
+                "Conjugaison complète d'avoir",
+                "Expressions avec avoir (faim, soif, ans)",
+                "Être pour les descriptions et professions"
+              ]
+            },
+            "ja": {
+              "name": "êtreとavoir",
+              "description": "最も重要な不規則動詞êtreとavoirの活用を覚える",
+              "keyConcepts": [
+                "êtreの活用全体",
+                "avoirの活用全体",
+                "avoir表現（faim, soif, ans）",
+                "êtreの描写と職業での用法"
+              ]
+            },
+            "cs": {
+              "name": "Être a avoir",
+              "description": "Osvojte si dvě nejdůležitější francouzská slovesa — être (být) a avoir (mít) — a jejich mnohostranné použití",
+              "keyConcepts": [
+                "Úplné časování être",
+                "Úplné časování avoir",
+                "Výrazy s avoir (faim, soif, ans)",
+                "Être pro popisy a povolání"
+              ]
+            },
+            "hi": {
+              "name": "être और avoir",
+              "description": "दो सबसे महत्वपूर्ण अनियमित क्रियाओं में महारत",
+              "keyConcepts": [
+                "être का पूर्ण रूपांतरण",
+                "avoir का पूर्ण रूपांतरण",
+                "avoir अभिव्यक्तियाँ (faim, soif, ans)",
+                "विवरण और पेशों के लिए être"
+              ]
+            },
+            "ar": {
+              "name": "فعلا être وavoir",
+              "description": "إتقان الفعلين الأكثر أهمية في الفرنسية: être (يكون) وavoir (يملك)",
+              "keyConcepts": [
+                "التصريف الكامل لـ être",
+                "التصريف الكامل لـ avoir",
+                "تعبيرات avoir (faim, soif, ans)",
+                "être للوصف والمهن"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Full conjugation of être",
+            "Full conjugation of avoir",
+            "Avoir expressions (faim, soif, ans)",
+            "Être for descriptions and professions"
+          ]
+        },
+        {
+          "id": "common-irregular-verbs",
+          "translations": {
+            "en": {
+              "name": "Common Irregular Verbs",
+              "description": "Learn the present tense forms of essential irregular verbs: aller, faire, pouvoir, vouloir, devoir, and savoir",
+              "keyConcepts": [
+                "Aller (to go)",
+                "Faire (to do/make)",
+                "Pouvoir and vouloir (can/want)",
+                "Devoir and savoir (must/know)"
+              ]
+            },
+            "ru": {
+              "name": "Распространённые неправильные глаголы",
+              "description": "Выучите формы настоящего времени основных неправильных глаголов: aller, faire, pouvoir, vouloir, devoir и savoir",
+              "keyConcepts": [
+                "Aller (идти)",
+                "Faire (делать)",
+                "Pouvoir и vouloir (мочь/хотеть)",
+                "Devoir и savoir (должен/знать)"
+              ]
+            },
+            "zh": {
+              "name": "常见不规则动词",
+              "description": "学习重要不规则动词的现在时形式：aller、faire、pouvoir、vouloir、devoir和savoir",
+              "keyConcepts": [
+                "Aller（去）",
+                "Faire（做）",
+                "Pouvoir 和 vouloir（能/想）",
+                "Devoir 和 savoir（必须/知道）"
+              ]
+            },
+            "es": {
+              "name": "Verbos irregulares comunes",
+              "description": "Aprenda las formas del presente de los verbos irregulares esenciales: aller, faire, pouvoir, vouloir, devoir y savoir",
+              "keyConcepts": [
+                "Aller (ir)",
+                "Faire (hacer)",
+                "Pouvoir y vouloir (poder/querer)",
+                "Devoir y savoir (deber/saber)"
+              ]
+            },
+            "de": {
+              "name": "Häufige unregelmäßige Verben",
+              "description": "Lernen Sie die Präsensformen wichtiger unregelmäßiger Verben: aller, faire, pouvoir, vouloir, devoir und savoir",
+              "keyConcepts": [
+                "Aller (gehen)",
+                "Faire (tun/machen)",
+                "Pouvoir und vouloir (können/wollen)",
+                "Devoir und savoir (müssen/wissen)"
+              ]
+            },
+            "fr": {
+              "name": "Verbes irréguliers courants",
+              "description": "Maîtrisez les conjugaisons irrégulières des verbes fréquents : aller, faire, pouvoir, vouloir, devoir, savoir",
+              "keyConcepts": [
+                "Aller (aller)",
+                "Faire (faire)",
+                "Pouvoir et vouloir",
+                "Devoir et savoir"
+              ]
+            },
+            "ja": {
+              "name": "よく使う不規則動詞",
+              "description": "aller、faire、prendreなど頻出不規則動詞の活用を学ぶ",
+              "keyConcepts": [
+                "Aller（行く）",
+                "Faire（する）",
+                "Pouvoir と vouloir（できる/したい）",
+                "Devoir と savoir（しなければならない/知る）"
+              ]
+            },
+            "cs": {
+              "name": "Běžná nepravidelná slovesa",
+              "description": "Naučte se tvary přítomného času klíčových nepravidelných sloves: aller, faire, pouvoir, vouloir, devoir a savoir",
+              "keyConcepts": [
+                "Aller (jít)",
+                "Faire (dělat)",
+                "Pouvoir a vouloir (moci/chtít)",
+                "Devoir a savoir (muset/vědět)"
+              ]
+            },
+            "hi": {
+              "name": "अनियमित क्रियाएँ",
+              "description": "सामान्य अनियमित क्रियाओं जैसे aller, faire, venir का अध्ययन",
+              "keyConcepts": [
+                "Aller (जाना)",
+                "Faire (करना)",
+                "Pouvoir और vouloir (सकना/चाहना)",
+                "Devoir और savoir (अवश्य/जानना)"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال غير المنتظمة الشائعة",
+              "description": "تعلُّم الأفعال غير المنتظمة الأكثر استخداماً مثل aller وfaire وpouvoir وvouloir",
+              "keyConcepts": [
+                "Aller (يذهب)",
+                "Faire (يفعل/يصنع)",
+                "Pouvoir و vouloir (يستطيع/يريد)",
+                "Devoir و savoir (يجب/يعرف)"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Aller (to go)",
+            "Faire (to do/make)",
+            "Pouvoir and vouloir (can/want)",
+            "Devoir and savoir (must/know)"
+          ]
+        },
+        {
+          "id": "reflexive-verbs",
+          "translations": {
+            "en": {
+              "name": "Reflexive Verbs",
+              "description": "Understand how reflexive verbs work in French, including daily routine verbs like se lever, se laver, and s'habiller",
+              "keyConcepts": [
+                "Reflexive pronouns (me, te, se)",
+                "Daily routine verbs",
+                "Conjugation with reflexive pronouns",
+                "Reciprocal verbs"
+              ]
+            },
+            "ru": {
+              "name": "Возвратные глаголы",
+              "description": "Поймите, как работают возвратные глаголы во французском языке, включая глаголы повседневных действий: se lever, se laver и s'habiller",
+              "keyConcepts": [
+                "Возвратные местоимения (me, te, se)",
+                "Глаголы повседневного распорядка",
+                "Спряжение с возвратными местоимениями",
+                "Взаимные глаголы"
+              ]
+            },
+            "zh": {
+              "name": "自反动词",
+              "description": "理解法语自反动词的用法，包括日常生活动词如se lever、se laver和s'habiller",
+              "keyConcepts": [
+                "自反代词（me, te, se）",
+                "日常生活动词",
+                "自反代词的变位",
+                "相互动词"
+              ]
+            },
+            "es": {
+              "name": "Verbos reflexivos",
+              "description": "Comprenda cómo funcionan los verbos reflexivos en francés, incluyendo verbos de la rutina diaria como se lever, se laver y s'habiller",
+              "keyConcepts": [
+                "Pronombres reflexivos (me, te, se)",
+                "Verbos de rutina diaria",
+                "Conjugación con pronombres reflexivos",
+                "Verbos recíprocos"
+              ]
+            },
+            "de": {
+              "name": "Reflexive Verben",
+              "description": "Verstehen Sie die Funktionsweise reflexiver Verben im Französischen, einschließlich Verben des Tagesablaufs wie se lever, se laver und s'habiller",
+              "keyConcepts": [
+                "Reflexivpronomen (me, te, se)",
+                "Verben des Tagesablaufs",
+                "Konjugation mit Reflexivpronomen",
+                "Reziproke Verben"
+              ]
+            },
+            "fr": {
+              "name": "Verbes pronominaux",
+              "description": "Apprenez les verbes pronominaux, leur conjugaison et leur emploi pour les activités quotidiennes",
+              "keyConcepts": [
+                "Pronoms réfléchis (me, te, se)",
+                "Verbes du quotidien",
+                "Conjugaison avec pronoms réfléchis",
+                "Verbes réciproques"
+              ]
+            },
+            "ja": {
+              "name": "代名動詞",
+              "description": "se leverなど代名動詞の活用と用法を理解する",
+              "keyConcepts": [
+                "再帰代名詞（me, te, se）",
+                "日課の動詞",
+                "再帰代名詞を使った活用",
+                "相互動詞"
+              ]
+            },
+            "cs": {
+              "name": "Zvratná slovesa",
+              "description": "Naučte se používat zvratná slovesa pro popis denních činností a rutin",
+              "keyConcepts": [
+                "Zvratná zájmena (me, te, se)",
+                "Slovesa denní rutiny",
+                "Časování se zvratnými zájmeny",
+                "Reciproční slovesa"
+              ]
+            },
+            "hi": {
+              "name": "नकारात्मक और प्रश्नवाचक वाक्य",
+              "description": "फ़्रेंच में नकारात्मक वाक्य बनाना और प्रश्न पूछना",
+              "keyConcepts": [
+                "निजवाचक सर्वनाम (me, te, se)",
+                "दैनिक दिनचर्या क्रियाएँ",
+                "निजवाचक सर्वनाम के साथ रूपांतरण",
+                "पारस्परिक क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال الانعكاسية",
+              "description": "فهم الأفعال الانعكاسية وتصريفها واستخداماتها في الروتين اليومي",
+              "keyConcepts": [
+                "الضمائر الانعكاسية (me, te, se)",
+                "أفعال الروتين اليومي",
+                "التصريف مع الضمائر الانعكاسية",
+                "الأفعال التبادلية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Reflexive pronouns (me, te, se)",
+            "Daily routine verbs",
+            "Conjugation with reflexive pronouns",
+            "Reciprocal verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-life-vocabulary",
+      "translations": {
+        "en": {
+          "name": "Daily Life Vocabulary",
+          "description": "Build practical vocabulary for everyday situations including food, family, home, and describing people and places"
+        },
+        "ru": {
+          "name": "Лексика повседневной жизни",
+          "description": "Пополните практический словарный запас для повседневных ситуаций: еда, семья, дом, описание людей и мест"
+        },
+        "zh": {
+          "name": "日常生活词汇",
+          "description": "积累日常生活实用词汇，涵盖饮食、家庭、住所以及描述人物和地点"
+        },
+        "es": {
+          "name": "Vocabulario de la vida cotidiana",
+          "description": "Amplíe su vocabulario práctico para situaciones cotidianas: comida, familia, hogar y descripción de personas y lugares"
+        },
+        "de": {
+          "name": "Alltagswortschatz",
+          "description": "Erwerben Sie praktischen Wortschatz für den Alltag, darunter Essen, Familie, Wohnen und die Beschreibung von Personen und Orten"
+        },
+        "fr": {
+          "name": "Vocabulaire de la vie quotidienne",
+          "description": "Développez un vocabulaire essentiel pour les situations courantes : alimentation, famille, logement et descriptions"
+        },
+        "ja": {
+          "name": "日常生活の語彙",
+          "description": "食事、家族、住まいなど日常場面のフランス語語彙を身につける"
+        },
+        "cs": {
+          "name": "Slovní zásoba pro každodenní život",
+          "description": "Rozšiřte si slovní zásobu pro běžné situace: jídlo, nakupování, cestování a rodinu"
+        },
+        "hi": {
+          "name": "विशेषण और क्रियाविशेषण",
+          "description": "फ़्रेंच विशेषणों और क्रियाविशेषणों का सही प्रयोग और स्थान सीखें"
+        },
+        "ar": {
+          "name": "مفردات الحياة اليومية",
+          "description": "بناء مفردات عملية للمواقف اليومية كالطعام والعائلة والمنزل والوصف"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "food-meals-and-restaurants",
+          "translations": {
+            "en": {
+              "name": "Food, Meals & Restaurants",
+              "description": "Learn vocabulary for French meals, common foods, beverages, and how to order at a restaurant or café",
+              "keyConcepts": [
+                "Breakfast, lunch, dinner vocabulary",
+                "Common foods and drinks",
+                "Ordering phrases",
+                "French dining culture"
+              ]
+            },
+            "ru": {
+              "name": "Еда, приёмы пищи и рестораны",
+              "description": "Изучите лексику французских приёмов пищи, распространённых блюд, напитков и правила заказа в ресторане или кафе",
+              "keyConcepts": [
+                "Лексика: завтрак, обед, ужин",
+                "Распространённые блюда и напитки",
+                "Фразы для заказа",
+                "Французская культура питания"
+              ]
+            },
+            "zh": {
+              "name": "食物、餐饮与餐厅",
+              "description": "学习法语餐食词汇、常见食物、饮品以及如何在餐厅或咖啡馆点餐",
+              "keyConcepts": [
+                "早餐、午餐、晚餐词汇",
+                "常见食物和饮品",
+                "点餐用语",
+                "法国饮食文化"
+              ]
+            },
+            "es": {
+              "name": "Comida, comidas y restaurantes",
+              "description": "Aprenda vocabulario de las comidas francesas, alimentos y bebidas comunes, y cómo pedir en un restaurante o café",
+              "keyConcepts": [
+                "Vocabulario de desayuno, almuerzo, cena",
+                "Alimentos y bebidas comunes",
+                "Frases para pedir",
+                "Cultura gastronómica francesa"
+              ]
+            },
+            "de": {
+              "name": "Essen, Mahlzeiten und Restaurants",
+              "description": "Lernen Sie Wortschatz für französische Mahlzeiten, gängige Lebensmittel, Getränke und die Bestellung im Restaurant oder Café",
+              "keyConcepts": [
+                "Vokabular: Frühstück, Mittagessen, Abendessen",
+                "Häufige Speisen und Getränke",
+                "Bestellsätze",
+                "Französische Esskultur"
+              ]
+            },
+            "fr": {
+              "name": "Alimentation, repas et restaurant",
+              "description": "Maîtrisez le vocabulaire de la nourriture, des boissons, des repas et les expressions pour commander au restaurant",
+              "keyConcepts": [
+                "Vocabulaire des repas",
+                "Aliments et boissons courants",
+                "Phrases pour commander",
+                "Culture gastronomique française"
+              ]
+            },
+            "ja": {
+              "name": "食事・料理・レストラン",
+              "description": "食品、料理名、レストランでの注文表現を学ぶ",
+              "keyConcepts": [
+                "朝食・昼食・夕食の語彙",
+                "よくある食べ物と飲み物",
+                "注文のフレーズ",
+                "フランスの食文化"
+              ]
+            },
+            "cs": {
+              "name": "Jídlo, stravování a restaurace",
+              "description": "Naučte se slovní zásobu pro francouzská jídla, běžné potraviny, nápoje a objednávání v restauraci nebo kavárně",
+              "keyConcepts": [
+                "Slovní zásoba: snídaně, oběd, večeře",
+                "Běžné potraviny a nápoje",
+                "Fráze pro objednávání",
+                "Francouzská kulinářská kultura"
+              ]
+            },
+            "hi": {
+              "name": "विशेषणों का मिलान",
+              "description": "विशेषणों का संज्ञा के लिंग और वचन से मिलान",
+              "keyConcepts": [
+                "नाश्ता, दोपहर का भोजन, रात्रि भोजन शब्दावली",
+                "सामान्य भोजन और पेय",
+                "ऑर्डर करने के वाक्यांश",
+                "फ्रेंच भोजन संस्कृति"
+              ]
+            },
+            "ar": {
+              "name": "الطعام والوجبات والمطاعم",
+              "description": "إتقان مفردات الأطعمة والمشروبات والوجبات والطلب في المطعم",
+              "keyConcepts": [
+                "مفردات الإفطار والغداء والعشاء",
+                "الأطعمة والمشروبات الشائعة",
+                "عبارات الطلب",
+                "ثقافة الطعام الفرنسية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Breakfast, lunch, dinner vocabulary",
+            "Common foods and drinks",
+            "Ordering phrases",
+            "French dining culture"
+          ]
+        },
+        {
+          "id": "family-and-relationships",
+          "translations": {
+            "en": {
+              "name": "Family & Relationships",
+              "description": "Learn vocabulary for family members, relationships, and how to describe your family in French",
+              "keyConcepts": [
+                "Immediate family members",
+                "Extended family vocabulary",
+                "Possessive adjectives (mon, ma, mes)",
+                "Describing family relationships"
+              ]
+            },
+            "ru": {
+              "name": "Семья и отношения",
+              "description": "Изучите лексику для обозначения членов семьи, родственных связей и способы описания своей семьи на французском",
+              "keyConcepts": [
+                "Ближайшие родственники",
+                "Лексика дальнего родства",
+                "Притяжательные прилагательные (mon, ma, mes)",
+                "Описание семейных связей"
+              ]
+            },
+            "zh": {
+              "name": "家庭与人际关系",
+              "description": "学习家庭成员、人际关系的词汇以及如何用法语描述自己的家庭",
+              "keyConcepts": [
+                "直系亲属",
+                "大家庭词汇",
+                "物主形容词（mon, ma, mes）",
+                "描述家庭关系"
+              ]
+            },
+            "es": {
+              "name": "Familia y relaciones",
+              "description": "Aprenda vocabulario de los miembros de la familia, las relaciones y cómo describir a su familia en francés",
+              "keyConcepts": [
+                "Familiares cercanos",
+                "Vocabulario de familia extendida",
+                "Adjetivos posesivos (mon, ma, mes)",
+                "Descripción de relaciones familiares"
+              ]
+            },
+            "de": {
+              "name": "Familie und Beziehungen",
+              "description": "Lernen Sie Wortschatz für Familienmitglieder, Beziehungen und wie man auf Französisch über seine Familie spricht",
+              "keyConcepts": [
+                "Engste Familienmitglieder",
+                "Vokabular der erweiterten Familie",
+                "Possessivadjektive (mon, ma, mes)",
+                "Familienverhältnisse beschreiben"
+              ]
+            },
+            "fr": {
+              "name": "Famille et relations",
+              "description": "Apprenez le vocabulaire de la famille, des relations et les termes pour décrire les liens familiaux",
+              "keyConcepts": [
+                "Membres de la famille proche",
+                "Vocabulaire de la famille élargie",
+                "Adjectifs possessifs (mon, ma, mes)",
+                "Décrire les liens familiaux"
+              ]
+            },
+            "ja": {
+              "name": "家族と人間関係",
+              "description": "家族関係を表す語彙と人間関係の表現を覚える",
+              "keyConcepts": [
+                "近親者",
+                "親戚の語彙",
+                "所有形容詞（mon, ma, mes）",
+                "家族関係の説明"
+              ]
+            },
+            "cs": {
+              "name": "Rodina a vztahy",
+              "description": "Naučte se slovní zásobu pro členy rodiny, vztahy a popis vaší rodiny ve francouzštině",
+              "keyConcepts": [
+                "Nejbližší rodina",
+                "Slovní zásoba vzdálenější rodiny",
+                "Přivlastňovací přídavná jména (mon, ma, mes)",
+                "Popis rodinných vztahů"
+              ]
+            },
+            "hi": {
+              "name": "विशेषणों का स्थान",
+              "description": "फ़्रेंच में विशेषणों की स्थिति के नियम",
+              "keyConcepts": [
+                "निकट परिवार के सदस्य",
+                "विस्तृत परिवार शब्दावली",
+                "संबंधवाचक विशेषण (mon, ma, mes)",
+                "पारिवारिक संबंधों का वर्णन"
+              ]
+            },
+            "ar": {
+              "name": "العائلة والعلاقات",
+              "description": "تعلُّم مفردات أفراد العائلة والعلاقات الاجتماعية",
+              "keyConcepts": [
+                "أفراد الأسرة المباشرون",
+                "مفردات العائلة الممتدة",
+                "صفات الملكية (mon, ma, mes)",
+                "وصف العلاقات الأسرية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Immediate family members",
+            "Extended family vocabulary",
+            "Possessive adjectives (mon, ma, mes)",
+            "Describing family relationships"
+          ]
+        },
+        {
+          "id": "home-and-rooms",
+          "translations": {
+            "en": {
+              "name": "Home & Rooms",
+              "description": "Learn vocabulary for rooms in a house, furniture, and how to describe where you live",
+              "keyConcepts": [
+                "Rooms in a house",
+                "Common furniture",
+                "Prepositions of place",
+                "Describing living situations"
+              ]
+            },
+            "ru": {
+              "name": "Дом и комнаты",
+              "description": "Изучите лексику комнат в доме, мебели и способы описания вашего жилья",
+              "keyConcepts": [
+                "Комнаты в доме",
+                "Распространённая мебель",
+                "Предлоги места",
+                "Описание условий жизни"
+              ]
+            },
+            "zh": {
+              "name": "住所与房间",
+              "description": "学习房屋各房间、家具的词汇以及如何描述你的住所",
+              "keyConcepts": [
+                "房间名称",
+                "常见家具",
+                "地点介词",
+                "描述居住状况"
+              ]
+            },
+            "es": {
+              "name": "Hogar y habitaciones",
+              "description": "Aprenda vocabulario de las habitaciones de una casa, el mobiliario y cómo describir dónde vive",
+              "keyConcepts": [
+                "Habitaciones de una casa",
+                "Muebles comunes",
+                "Preposiciones de lugar",
+                "Describir situaciones de vivienda"
+              ]
+            },
+            "de": {
+              "name": "Zuhause und Räume",
+              "description": "Lernen Sie Wortschatz für Räume im Haus, Möbel und die Beschreibung der eigenen Wohnsituation",
+              "keyConcepts": [
+                "Räume im Haus",
+                "Gängige Möbelstücke",
+                "Ortspräpositionen",
+                "Wohnsituationen beschreiben"
+              ]
+            },
+            "fr": {
+              "name": "Logement et pièces de la maison",
+              "description": "Maîtrisez le vocabulaire de la maison, des pièces, des meubles et des tâches ménagères",
+              "keyConcepts": [
+                "Pièces de la maison",
+                "Meubles courants",
+                "Prépositions de lieu",
+                "Décrire son logement"
+              ]
+            },
+            "ja": {
+              "name": "住まいと部屋",
+              "description": "住居、部屋、家具に関するフランス語語彙を習得する",
+              "keyConcepts": [
+                "家の部屋",
+                "一般的な家具",
+                "場所の前置詞",
+                "住まいの説明"
+              ]
+            },
+            "cs": {
+              "name": "Domov a pokoje",
+              "description": "Naučte se slovní zásobu pro místnosti v domě, nábytek a popis místa, kde bydlíte",
+              "keyConcepts": [
+                "Místnosti v domě",
+                "Běžný nábytek",
+                "Předložky místa",
+                "Popis bydlení"
+              ]
+            },
+            "hi": {
+              "name": "तुलनात्मक और उत्तमावस्था",
+              "description": "तुलनात्मक और उत्तमावस्था विशेषण बनाना",
+              "keyConcepts": [
+                "घर के कमरे",
+                "सामान्य फ़र्नीचर",
+                "स्थान के पूर्वसर्ग",
+                "रहने की स्थितियों का वर्णन"
+              ]
+            },
+            "ar": {
+              "name": "المنزل والغرف",
+              "description": "تعلُّم مفردات المسكن والغرف والأثاث والأنشطة المنزلية",
+              "keyConcepts": [
+                "غرف المنزل",
+                "الأثاث الشائع",
+                "حروف الجر المكانية",
+                "وصف ظروف السكن"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Rooms in a house",
+            "Common furniture",
+            "Prepositions of place",
+            "Describing living situations"
+          ]
+        },
+        {
+          "id": "describing-people-and-places",
+          "translations": {
+            "en": {
+              "name": "Describing People & Places",
+              "description": "Build vocabulary for physical descriptions, personality traits, colors, and describing locations and cities",
+              "keyConcepts": [
+                "Physical description adjectives",
+                "Personality trait adjectives",
+                "Colors and sizes",
+                "City and nature vocabulary"
+              ]
+            },
+            "ru": {
+              "name": "Описание людей и мест",
+              "description": "Пополните словарный запас для описания внешности, черт характера, цветов и описания мест и городов",
+              "keyConcepts": [
+                "Прилагательные внешности",
+                "Прилагательные характера",
+                "Цвета и размеры",
+                "Лексика города и природы"
+              ]
+            },
+            "zh": {
+              "name": "描述人物与地点",
+              "description": "积累用于描述外貌、性格特征、颜色以及描述地点和城市的词汇",
+              "keyConcepts": [
+                "外貌描述形容词",
+                "性格特征形容词",
+                "颜色和大小",
+                "城市和自然词汇"
+              ]
+            },
+            "es": {
+              "name": "Descripción de personas y lugares",
+              "description": "Amplíe su vocabulario para descripciones físicas, rasgos de personalidad, colores y descripción de lugares y ciudades",
+              "keyConcepts": [
+                "Adjetivos de descripción física",
+                "Adjetivos de rasgos de personalidad",
+                "Colores y tamaños",
+                "Vocabulario de ciudad y naturaleza"
+              ]
+            },
+            "de": {
+              "name": "Personen und Orte beschreiben",
+              "description": "Erwerben Sie Wortschatz für äußere Beschreibungen, Charaktereigenschaften, Farben sowie die Beschreibung von Orten und Städten",
+              "keyConcepts": [
+                "Adjektive zur Personenbeschreibung",
+                "Adjektive zu Persönlichkeitsmerkmalen",
+                "Farben und Größen",
+                "Stadt- und Naturvokabular"
+              ]
+            },
+            "fr": {
+              "name": "Décrire des personnes et des lieux",
+              "description": "Apprenez à décrire des personnes physiquement et moralement, et à parler de lieux et d'environnements",
+              "keyConcepts": [
+                "Adjectifs de description physique",
+                "Adjectifs de traits de personnalité",
+                "Couleurs et tailles",
+                "Vocabulaire de la ville et de la nature"
+              ]
+            },
+            "ja": {
+              "name": "人や場所の描写",
+              "description": "外見や性格、場所の特徴を描写する表現を学ぶ",
+              "keyConcepts": [
+                "外見を表す形容詞",
+                "性格を表す形容詞",
+                "色とサイズ",
+                "都市と自然の語彙"
+              ]
+            },
+            "cs": {
+              "name": "Popis osob a míst",
+              "description": "Rozšiřte si slovní zásobu pro fyzický popis, povahové rysy, barvy a popis míst a měst",
+              "keyConcepts": [
+                "Přídavná jména fyzického popisu",
+                "Přídavná jména osobnostních rysů",
+                "Barvy a velikosti",
+                "Slovní zásoba města a přírody"
+              ]
+            },
+            "hi": {
+              "name": "क्रियाविशेषण",
+              "description": "क्रियाविशेषणों का निर्माण और प्रयोग",
+              "keyConcepts": [
+                "शारीरिक विवरण विशेषण",
+                "व्यक्तित्व विशेषता विशेषण",
+                "रंग और आकार",
+                "शहर और प्रकृति शब्दावली"
+              ]
+            },
+            "ar": {
+              "name": "وصف الأشخاص والأماكن",
+              "description": "بناء مفردات وصف المظهر والشخصية والأماكن",
+              "keyConcepts": [
+                "صفات الوصف الجسدي",
+                "صفات السمات الشخصية",
+                "الألوان والأحجام",
+                "مفردات المدينة والطبيعة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Physical description adjectives",
+            "Personality trait adjectives",
+            "Colors and sizes",
+            "City and nature vocabulary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions-and-negation",
+      "translations": {
+        "en": {
+          "name": "Questions & Negation",
+          "description": "Learn the different ways to ask questions in French and how to form negative sentences with various structures"
+        },
+        "ru": {
+          "name": "Вопросы и отрицание",
+          "description": "Изучите различные способы задавать вопросы на французском языке и образовывать отрицательные предложения с различными конструкциями"
+        },
+        "zh": {
+          "name": "疑问句与否定句",
+          "description": "学习法语中提问的不同方式以及如何用各种结构构造否定句"
+        },
+        "es": {
+          "name": "Preguntas y negación",
+          "description": "Aprenda las distintas formas de hacer preguntas en francés y cómo construir oraciones negativas con diversas estructuras"
+        },
+        "de": {
+          "name": "Fragen und Verneinung",
+          "description": "Lernen Sie die verschiedenen Möglichkeiten, auf Französisch Fragen zu stellen, und die Bildung von Verneinungen mit unterschiedlichen Strukturen"
+        },
+        "fr": {
+          "name": "Questions et négation",
+          "description": "Apprenez à poser des questions et à former des phrases négatives en français"
+        },
+        "ja": {
+          "name": "疑問文と否定",
+          "description": "フランス語の疑問文と否定表現を習得する"
+        },
+        "cs": {
+          "name": "Otázky a zápor",
+          "description": "Naučte se tvořit otázky a záporné věty ve francouzštině"
+        },
+        "hi": {
+          "name": "दैनिक जीवन की शब्दावली",
+          "description": "परिवार, भोजन, खरीदारी और दैनिक गतिविधियों से संबंधित शब्दावली सीखें"
+        },
+        "ar": {
+          "name": "الأسئلة والنفي",
+          "description": "تعلُّم تكوين الأسئلة بأنواعها المختلفة وأساليب النفي في الفرنسية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "yes-no-questions",
+          "translations": {
+            "en": {
+              "name": "Yes/No Questions",
+              "description": "Master three ways to form yes/no questions in French: intonation, est-ce que, and inversion",
+              "keyConcepts": [
+                "Rising intonation questions",
+                "Est-ce que construction",
+                "Subject-verb inversion",
+                "N'est-ce pas tag questions"
+              ]
+            },
+            "ru": {
+              "name": "Общие вопросы (да/нет)",
+              "description": "Освойте три способа образования общих вопросов во французском языке: интонация, est-ce que и инверсия",
+              "keyConcepts": [
+                "Вопросы с восходящей интонацией",
+                "Конструкция est-ce que",
+                "Инверсия подлежащего и сказуемого",
+                "Разделительные вопросы n'est-ce pas"
+              ]
+            },
+            "zh": {
+              "name": "是非疑问句",
+              "description": "掌握法语中构造是非疑问句的三种方式：语调、est-ce que和倒装",
+              "keyConcepts": [
+                "升调疑问句",
+                "Est-ce que 结构",
+                "主谓倒装",
+                "N'est-ce pas 附加疑问"
+              ]
+            },
+            "es": {
+              "name": "Preguntas de sí/no",
+              "description": "Domine tres formas de formular preguntas de sí/no en francés: entonación, est-ce que e inversión",
+              "keyConcepts": [
+                "Preguntas con entonación ascendente",
+                "Construcción est-ce que",
+                "Inversión sujeto-verbo",
+                "Preguntas coletilla n'est-ce pas"
+              ]
+            },
+            "de": {
+              "name": "Ja/Nein-Fragen",
+              "description": "Beherrschen Sie drei Möglichkeiten, im Französischen Ja/Nein-Fragen zu bilden: Intonation, est-ce que und Inversion",
+              "keyConcepts": [
+                "Fragen mit steigender Intonation",
+                "Est-ce que-Konstruktion",
+                "Subjekt-Verb-Inversion",
+                "Frageanhängsel n'est-ce pas"
+              ]
+            },
+            "fr": {
+              "name": "Questions oui/non",
+              "description": "Maîtrisez les trois formes de questions fermées : intonation, est-ce que et inversion du sujet",
+              "keyConcepts": [
+                "Questions par intonation montante",
+                "Construction est-ce que",
+                "Inversion sujet-verbe",
+                "Questions tag n'est-ce pas"
+              ]
+            },
+            "ja": {
+              "name": "はい・いいえの疑問文",
+              "description": "三つの方法でフランス語のはい・いいえ疑問文を作る",
+              "keyConcepts": [
+                "上昇イントネーションの疑問文",
+                "Est-ce que構文",
+                "主語と動詞の倒置",
+                "N'est-ce pasの付加疑問"
+              ]
+            },
+            "cs": {
+              "name": "Otázky ano/ne",
+              "description": "Osvojte si tři způsoby tvorby otázek ano/ne ve francouzštině: intonací, est-ce que a inverzí",
+              "keyConcepts": [
+                "Otázky se stoupající intonací",
+                "Konstrukce est-ce que",
+                "Inverze podmětu a přísudku",
+                "Dovětky n'est-ce pas"
+              ]
+            },
+            "hi": {
+              "name": "परिवार और रिश्ते",
+              "description": "परिवार के सदस्यों और रिश्तों के लिए फ़्रेंच शब्दावली",
+              "keyConcepts": [
+                "आरोही स्वर प्रश्न",
+                "Est-ce que संरचना",
+                "कर्ता-क्रिया उलटाव",
+                "N'est-ce pas प्रश्नसूचक पुच्छक"
+              ]
+            },
+            "ar": {
+              "name": "أسئلة نعم/لا",
+              "description": "تعلُّم الطرق المختلفة لتكوين أسئلة نعم/لا في الفرنسية",
+              "keyConcepts": [
+                "الأسئلة بنبرة صاعدة",
+                "بنية est-ce que",
+                "قلب الفاعل والفعل",
+                "أسئلة التأكيد n'est-ce pas"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Rising intonation questions",
+            "Est-ce que construction",
+            "Subject-verb inversion",
+            "N'est-ce pas tag questions"
+          ]
+        },
+        {
+          "id": "question-words",
+          "translations": {
+            "en": {
+              "name": "Question Words (Interrogatives)",
+              "description": "Learn essential French question words: qui, que, où, quand, comment, pourquoi, combien, and quel",
+              "keyConcepts": [
+                "Qui and que (who/what)",
+                "Où and quand (where/when)",
+                "Comment and pourquoi (how/why)",
+                "Quel/quelle (which)"
+              ]
+            },
+            "ru": {
+              "name": "Вопросительные слова",
+              "description": "Изучите основные французские вопросительные слова: qui, que, où, quand, comment, pourquoi, combien и quel",
+              "keyConcepts": [
+                "Qui и que (кто/что)",
+                "Où и quand (где/когда)",
+                "Comment и pourquoi (как/почему)",
+                "Quel/quelle (какой)"
+              ]
+            },
+            "zh": {
+              "name": "疑问词",
+              "description": "学习法语基本疑问词：qui、que、où、quand、comment、pourquoi、combien和quel",
+              "keyConcepts": [
+                "Qui 和 que（谁/什么）",
+                "Où 和 quand（哪里/何时）",
+                "Comment 和 pourquoi（如何/为什么）",
+                "Quel/quelle（哪个）"
+              ]
+            },
+            "es": {
+              "name": "Palabras interrogativas",
+              "description": "Aprenda las palabras interrogativas esenciales del francés: qui, que, où, quand, comment, pourquoi, combien y quel",
+              "keyConcepts": [
+                "Qui y que (quién/qué)",
+                "Où y quand (dónde/cuándo)",
+                "Comment y pourquoi (cómo/por qué)",
+                "Quel/quelle (cuál)"
+              ]
+            },
+            "de": {
+              "name": "Fragewörter (Interrogativpronomen)",
+              "description": "Lernen Sie die wichtigsten französischen Fragewörter: qui, que, où, quand, comment, pourquoi, combien und quel",
+              "keyConcepts": [
+                "Qui und que (wer/was)",
+                "Où und quand (wo/wann)",
+                "Comment und pourquoi (wie/warum)",
+                "Quel/quelle (welcher)"
+              ]
+            },
+            "fr": {
+              "name": "Mots interrogatifs",
+              "description": "Apprenez les mots interrogatifs (qui, que, où, quand, comment, pourquoi, combien) et la formation des questions ouvertes",
+              "keyConcepts": [
+                "Qui et que (qui/quoi)",
+                "Où et quand",
+                "Comment et pourquoi",
+                "Quel/quelle"
+              ]
+            },
+            "ja": {
+              "name": "疑問詞",
+              "description": "qui、quoi、où、quandなどの疑問詞の使い方を学ぶ",
+              "keyConcepts": [
+                "Qui と que（誰/何）",
+                "Où と quand（どこ/いつ）",
+                "Comment と pourquoi（どう/なぜ）",
+                "Quel/quelle（どの）"
+              ]
+            },
+            "cs": {
+              "name": "Tázací slova",
+              "description": "Naučte se používat qui, que, où, quand, comment, pourquoi a combien",
+              "keyConcepts": [
+                "Qui a que (kdo/co)",
+                "Où a quand (kde/kdy)",
+                "Comment a pourquoi (jak/proč)",
+                "Quel/quelle (který)"
+              ]
+            },
+            "hi": {
+              "name": "भोजन और रेस्तरां",
+              "description": "खाद्य पदार्थ, पेय और रेस्तरां में ऑर्डर करना",
+              "keyConcepts": [
+                "Qui और que (कौन/क्या)",
+                "Où और quand (कहाँ/कब)",
+                "Comment और pourquoi (कैसे/क्यों)",
+                "Quel/quelle (कौन सा)"
+              ]
+            },
+            "ar": {
+              "name": "أدوات الاستفهام",
+              "description": "إتقان أدوات الاستفهام الفرنسية: qui وque وoù وquand وcomment وpourquoi وcombien",
+              "keyConcepts": [
+                "Qui و que (من/ماذا)",
+                "Où و quand (أين/متى)",
+                "Comment و pourquoi (كيف/لماذا)",
+                "Quel/quelle (أي)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Qui and que (who/what)",
+            "Où and quand (where/when)",
+            "Comment and pourquoi (how/why)",
+            "Quel/quelle (which)"
+          ]
+        },
+        {
+          "id": "basic-negation",
+          "translations": {
+            "en": {
+              "name": "Basic Negation (ne...pas)",
+              "description": "Learn to form negative sentences using ne...pas and understand its placement around conjugated verbs",
+              "keyConcepts": [
+                "Ne...pas structure",
+                "Negation with conjugated verbs",
+                "Negation with infinitives",
+                "Dropping ne in informal speech"
+              ]
+            },
+            "ru": {
+              "name": "Базовое отрицание (ne...pas)",
+              "description": "Научитесь образовывать отрицательные предложения с помощью ne...pas и разберитесь с его расположением вокруг спрягаемых глаголов",
+              "keyConcepts": [
+                "Конструкция ne...pas",
+                "Отрицание с личными глаголами",
+                "Отрицание с инфинитивом",
+                "Опущение ne в разговорной речи"
+              ]
+            },
+            "zh": {
+              "name": "基本否定句（ne...pas）",
+              "description": "学习使用ne...pas构造否定句，理解其在变位动词周围的位置",
+              "keyConcepts": [
+                "Ne...pas 结构",
+                "变位动词的否定",
+                "不定式的否定",
+                "口语中省略ne"
+              ]
+            },
+            "es": {
+              "name": "Negación básica (ne...pas)",
+              "description": "Aprenda a formar oraciones negativas usando ne...pas y comprenda su posición alrededor de los verbos conjugados",
+              "keyConcepts": [
+                "Estructura ne...pas",
+                "Negación con verbos conjugados",
+                "Negación con infinitivos",
+                "Omisión de ne en el habla informal"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Verneinung (ne...pas)",
+              "description": "Lernen Sie die Bildung verneinter Sätze mit ne...pas und die Stellung um das konjugierte Verb",
+              "keyConcepts": [
+                "Ne...pas-Struktur",
+                "Verneinung bei konjugierten Verben",
+                "Verneinung beim Infinitiv",
+                "Weglassen von ne in der Umgangssprache"
+              ]
+            },
+            "fr": {
+              "name": "Négation de base",
+              "description": "Formez les phrases négatives avec ne...pas et comprenez la structure de la négation simple",
+              "keyConcepts": [
+                "Structure ne...pas",
+                "Négation avec verbes conjugués",
+                "Négation avec l'infinitif",
+                "Chute du ne à l'oral"
+              ]
+            },
+            "ja": {
+              "name": "基本的な否定（ne...pas）",
+              "description": "ne...pasを使った基本的な否定文の作り方を習得する",
+              "keyConcepts": [
+                "Ne...pas構造",
+                "活用動詞の否定",
+                "不定詞の否定",
+                "口語でのneの省略"
+              ]
+            },
+            "cs": {
+              "name": "Základní zápor (ne...pas)",
+              "description": "Naučte se tvořit záporné věty pomocí ne...pas a pochopte jejich umístění kolem časovaných sloves",
+              "keyConcepts": [
+                "Struktura ne...pas",
+                "Zápor u časovaných sloves",
+                "Zápor s infinitivem",
+                "Vynechání ne v neformální řeči"
+              ]
+            },
+            "hi": {
+              "name": "खरीदारी और कपड़े",
+              "description": "खरीदारी, कपड़े और रंगों से संबंधित शब्दावली",
+              "keyConcepts": [
+                "Ne...pas संरचना",
+                "रूपांतरित क्रियाओं के साथ निषेध",
+                "अनंतवाचक क्रियाओं के साथ निषेध",
+                "अनौपचारिक बोलचाल में ne छोड़ना"
+              ]
+            },
+            "ar": {
+              "name": "النفي الأساسي",
+              "description": "تعلُّم بنية النفي ne...pas وموضعها في الجملة",
+              "keyConcepts": [
+                "بنية ne...pas",
+                "النفي مع الأفعال المصرفة",
+                "النفي مع المصدر",
+                "حذف ne في الكلام غير الرسمي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Ne...pas structure",
+            "Negation with conjugated verbs",
+            "Negation with infinitives",
+            "Dropping ne in informal speech"
+          ]
+        },
+        {
+          "id": "advanced-negation-patterns",
+          "translations": {
+            "en": {
+              "name": "Advanced Negation Patterns",
+              "description": "Expand your negation toolkit with ne...jamais, ne...rien, ne...personne, ne...plus, and ne...que",
+              "keyConcepts": [
+                "Ne...jamais (never)",
+                "Ne...rien (nothing)",
+                "Ne...personne (nobody)",
+                "Ne...plus and ne...que"
+              ]
+            },
+            "ru": {
+              "name": "Расширенные модели отрицания",
+              "description": "Расширьте набор отрицательных конструкций: ne...jamais, ne...rien, ne...personne, ne...plus и ne...que",
+              "keyConcepts": [
+                "Ne...jamais (никогда)",
+                "Ne...rien (ничего)",
+                "Ne...personne (никто)",
+                "Ne...plus и ne...que"
+              ]
+            },
+            "zh": {
+              "name": "高级否定结构",
+              "description": "扩展否定表达方式：ne...jamais、ne...rien、ne...personne、ne...plus和ne...que",
+              "keyConcepts": [
+                "Ne...jamais（从不）",
+                "Ne...rien（什么都不）",
+                "Ne...personne（没有人）",
+                "Ne...plus 和 ne...que"
+              ]
+            },
+            "es": {
+              "name": "Patrones avanzados de negación",
+              "description": "Amplíe su repertorio de negación con ne...jamais, ne...rien, ne...personne, ne...plus y ne...que",
+              "keyConcepts": [
+                "Ne...jamais (nunca)",
+                "Ne...rien (nada)",
+                "Ne...personne (nadie)",
+                "Ne...plus y ne...que"
+              ]
+            },
+            "de": {
+              "name": "Erweiterte Verneinungsmuster",
+              "description": "Erweitern Sie Ihre Verneinungskompetenz mit ne...jamais, ne...rien, ne...personne, ne...plus und ne...que",
+              "keyConcepts": [
+                "Ne...jamais (nie)",
+                "Ne...rien (nichts)",
+                "Ne...personne (niemand)",
+                "Ne...plus und ne...que"
+              ]
+            },
+            "fr": {
+              "name": "Formes avancées de négation",
+              "description": "Maîtrisez ne...jamais, ne...rien, ne...personne, ne...plus et les autres expressions négatives",
+              "keyConcepts": [
+                "Ne...jamais (jamais)",
+                "Ne...rien (rien)",
+                "Ne...personne (personne)",
+                "Ne...plus et ne...que"
+              ]
+            },
+            "ja": {
+              "name": "発展的な否定パターン",
+              "description": "ne...jamais、ne...rienなど様々な否定表現を学ぶ",
+              "keyConcepts": [
+                "Ne...jamais（決して〜ない）",
+                "Ne...rien（何も〜ない）",
+                "Ne...personne（誰も〜ない）",
+                "Ne...plus と ne...que"
+              ]
+            },
+            "cs": {
+              "name": "Pokročilé záporné tvary",
+              "description": "Rozšiřte si záporné výrazy o ne...jamais, ne...rien, ne...personne, ne...plus a ne...que",
+              "keyConcepts": [
+                "Ne...jamais (nikdy)",
+                "Ne...rien (nic)",
+                "Ne...personne (nikdo)",
+                "Ne...plus a ne...que"
+              ]
+            },
+            "hi": {
+              "name": "घर और दैनिक दिनचर्या",
+              "description": "घर के कमरे, फर्नीचर और दैनिक गतिविधियाँ",
+              "keyConcepts": [
+                "Ne...jamais (कभी नहीं)",
+                "Ne...rien (कुछ नहीं)",
+                "Ne...personne (कोई नहीं)",
+                "Ne...plus और ne...que"
+              ]
+            },
+            "ar": {
+              "name": "أنماط النفي المتقدمة",
+              "description": "إتقان أنماط النفي الأخرى: ne...jamais وne...rien وne...personne وne...plus",
+              "keyConcepts": [
+                "Ne...jamais (أبدًا)",
+                "Ne...rien (لا شيء)",
+                "Ne...personne (لا أحد)",
+                "Ne...plus و ne...que"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ne...jamais (never)",
+            "Ne...rien (nothing)",
+            "Ne...personne (nobody)",
+            "Ne...plus and ne...que"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-tense-and-storytelling",
+      "translations": {
+        "en": {
+          "name": "Past Tense & Storytelling",
+          "description": "Learn to talk about past events using the passé composé and imparfait, and develop skills for narrating stories"
+        },
+        "ru": {
+          "name": "Прошедшее время и повествование",
+          "description": "Научитесь рассказывать о прошлых событиях, используя passé composé и imparfait, и развивайте навыки повествования"
+        },
+        "zh": {
+          "name": "过去时与叙事",
+          "description": "学习使用复合过去时和未完成过去时谈论过去的事件，培养叙述故事的能力"
+        },
+        "es": {
+          "name": "Pasado y narración",
+          "description": "Aprenda a hablar sobre eventos pasados usando el passé composé y el imperfecto, y desarrolle habilidades narrativas"
+        },
+        "de": {
+          "name": "Vergangenheitsform und Erzählen",
+          "description": "Lernen Sie mit dem passé composé und dem Imparfait, über vergangene Ereignisse zu berichten und Geschichten zu erzählen"
+        },
+        "fr": {
+          "name": "Passé et récit",
+          "description": "Découvrez le passé composé et l'imparfait, apprenez à les distinguer et à raconter des histoires au passé"
+        },
+        "ja": {
+          "name": "過去時制と物語",
+          "description": "複合過去と半過去を学び、過去の出来事を語る力を身につける"
+        },
+        "cs": {
+          "name": "Minulý čas a vyprávění",
+          "description": "Osvojte si passé composé a imparfait pro vyprávění o minulých událostech"
+        },
+        "hi": {
+          "name": "भूतकाल और भविष्य काल",
+          "description": "फ़्रेंच में भूतकाल (passé composé) और भविष्य काल सीखें"
+        },
+        "ar": {
+          "name": "الزمن الماضي وسرد القصص",
+          "description": "تعلُّم الماضي المركب والماضي الناقص واستخدامهما في سرد الأحداث والقصص"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "passe-compose-with-avoir",
+          "translations": {
+            "en": {
+              "name": "Passé Composé with Avoir",
+              "description": "Learn to form the passé composé with avoir as the auxiliary verb, including regular and common irregular past participles",
+              "keyConcepts": [
+                "Avoir as auxiliary verb",
+                "Regular past participles (-é, -i, -u)",
+                "Irregular past participles (fait, pris, eu)",
+                "Negation in passé composé"
+              ]
+            },
+            "ru": {
+              "name": "Passé composé с avoir",
+              "description": "Научитесь образовывать passé composé с вспомогательным глаголом avoir, включая правильные и распространённые неправильные причастия прошедшего времени",
+              "keyConcepts": [
+                "Avoir как вспомогательный глагол",
+                "Правильные причастия (-é, -i, -u)",
+                "Неправильные причастия (fait, pris, eu)",
+                "Отрицание в passé composé"
+              ]
+            },
+            "zh": {
+              "name": "以avoir构成的复合过去时",
+              "description": "学习以avoir为助动词构成复合过去时，包括规则和常见不规则过去分词",
+              "keyConcepts": [
+                "avoir作助动词",
+                "规则过去分词（-é, -i, -u）",
+                "不规则过去分词（fait, pris, eu）",
+                "复合过去时中的否定"
+              ]
+            },
+            "es": {
+              "name": "Passé composé con avoir",
+              "description": "Aprenda a formar el passé composé con avoir como verbo auxiliar, incluyendo participios pasados regulares e irregulares comunes",
+              "keyConcepts": [
+                "Avoir como verbo auxiliar",
+                "Participios regulares (-é, -i, -u)",
+                "Participios irregulares (fait, pris, eu)",
+                "Negación en passé composé"
+              ]
+            },
+            "de": {
+              "name": "Passé composé mit avoir",
+              "description": "Lernen Sie die gebräuchlichste Vergangenheitsform des Französischen: das passé composé mit avoir als Hilfsverb und regelmäßigen Partizipien",
+              "keyConcepts": [
+                "Avoir als Hilfsverb",
+                "Regelmäßige Partizipien (-é, -i, -u)",
+                "Unregelmäßige Partizipien (fait, pris, eu)",
+                "Verneinung im Passé composé"
+              ]
+            },
+            "fr": {
+              "name": "Le passé composé avec avoir",
+              "description": "Apprenez à former le passé composé avec l'auxiliaire avoir et les participes passés réguliers et irréguliers",
+              "keyConcepts": [
+                "Avoir comme auxiliaire",
+                "Participes passés réguliers (-é, -i, -u)",
+                "Participes passés irréguliers (fait, pris, eu)",
+                "Négation au passé composé"
+              ]
+            },
+            "ja": {
+              "name": "複合過去（avoir使用）",
+              "description": "avoirを助動詞とする複合過去の作り方と過去分詞を学ぶ",
+              "keyConcepts": [
+                "助動詞としてのavoir",
+                "規則過去分詞（-é, -i, -u）",
+                "不規則過去分詞（fait, pris, eu）",
+                "複合過去の否定"
+              ]
+            },
+            "cs": {
+              "name": "Passé composé s avoir",
+              "description": "Naučte se tvořit passé composé s pomocným slovesem avoir včetně pravidelných i nepravidelných příčestí",
+              "keyConcepts": [
+                "Avoir jako pomocné sloveso",
+                "Pravidelná příčestí (-é, -i, -u)",
+                "Nepravidelná příčestí (fait, pris, eu)",
+                "Zápor v passé composé"
+              ]
+            },
+            "hi": {
+              "name": "Passé composé",
+              "description": "avoir और être के साथ passé composé बनाना",
+              "keyConcepts": [
+                "सहायक क्रिया के रूप में avoir",
+                "नियमित भूतकालिक कृदंत (-é, -i, -u)",
+                "अनियमित भूतकालिक कृदंत (fait, pris, eu)",
+                "Passé composé में निषेध"
+              ]
+            },
+            "ar": {
+              "name": "الماضي المركب مع avoir",
+              "description": "تعلُّم تكوين الماضي المركب باستخدام الفعل المساعد avoir واسم المفعول",
+              "keyConcepts": [
+                "avoir كفعل مساعد",
+                "اسم المفعول المنتظم (-é, -i, -u)",
+                "اسم المفعول الشاذ (fait, pris, eu)",
+                "النفي في الماضي المركب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Avoir as auxiliary verb",
+            "Regular past participles (-é, -i, -u)",
+            "Irregular past participles (fait, pris, eu)",
+            "Negation in passé composé"
+          ]
+        },
+        {
+          "id": "passe-compose-with-etre",
+          "translations": {
+            "en": {
+              "name": "Passé Composé with Être",
+              "description": "Master the passé composé with être for movement and reflexive verbs, including past participle agreement rules",
+              "keyConcepts": [
+                "DR MRS VANDERTRAMP verbs",
+                "Past participle agreement",
+                "Reflexive verbs in passé composé",
+                "Être vs. avoir selection"
+              ]
+            },
+            "ru": {
+              "name": "Passé composé с être",
+              "description": "Освойте passé composé с être для глаголов движения и возвратных глаголов, включая правила согласования причастий",
+              "keyConcepts": [
+                "Глаголы DR MRS VANDERTRAMP",
+                "Согласование причастия",
+                "Возвратные глаголы в passé composé",
+                "Выбор между être и avoir"
+              ]
+            },
+            "zh": {
+              "name": "以être构成的复合过去时",
+              "description": "掌握以être为助动词构成的复合过去时，用于位移动词和自反动词，包括过去分词配合规则",
+              "keyConcepts": [
+                "DR MRS VANDERTRAMP动词",
+                "过去分词的配合",
+                "复合过去时中的自反动词",
+                "être与avoir的选择"
+              ]
+            },
+            "es": {
+              "name": "Passé composé con être",
+              "description": "Domine el passé composé con être para verbos de movimiento y reflexivos, incluyendo las reglas de concordancia del participio pasado",
+              "keyConcepts": [
+                "Verbos DR MRS VANDERTRAMP",
+                "Concordancia del participio pasado",
+                "Verbos reflexivos en passé composé",
+                "Selección de être vs. avoir"
+              ]
+            },
+            "de": {
+              "name": "Passé composé mit être",
+              "description": "Beherrschen Sie die Verben, die das passé composé mit être bilden, einschließlich Bewegungsverben und reflexiver Verben",
+              "keyConcepts": [
+                "DR MRS VANDERTRAMP-Verben",
+                "Angleichung des Partizips",
+                "Reflexive Verben im Passé composé",
+                "Wahl zwischen être und avoir"
+              ]
+            },
+            "fr": {
+              "name": "Le passé composé avec être",
+              "description": "Maîtrisez le passé composé avec être pour les verbes de mouvement et les verbes pronominaux, avec l'accord du participe passé",
+              "keyConcepts": [
+                "Verbes DR MRS VANDERTRAMP",
+                "Accord du participe passé",
+                "Verbes pronominaux au passé composé",
+                "Choix entre être et avoir"
+              ]
+            },
+            "ja": {
+              "name": "複合過去（être使用）",
+              "description": "êtreを助動詞とする複合過去と過去分詞の性数一致を理解する",
+              "keyConcepts": [
+                "DR MRS VANDERTRAMP動詞",
+                "過去分詞の一致",
+                "複合過去の再帰動詞",
+                "êtreとavoirの使い分け"
+              ]
+            },
+            "cs": {
+              "name": "Passé composé s être",
+              "description": "Osvojte si passé composé s être pro slovesa pohybu a zvratná slovesa včetně pravidel shody příčestí",
+              "keyConcepts": [
+                "Slovesa DR MRS VANDERTRAMP",
+                "Shoda příčestí",
+                "Zvratná slovesa v passé composé",
+                "Volba être vs. avoir"
+              ]
+            },
+            "hi": {
+              "name": "Imparfait",
+              "description": "अपूर्ण भूतकाल का निर्माण और प्रयोग",
+              "keyConcepts": [
+                "DR MRS VANDERTRAMP क्रियाएँ",
+                "भूतकालिक कृदंत का मेल",
+                "Passé composé में निजवाचक क्रियाएँ",
+                "Être बनाम avoir का चयन"
+              ]
+            },
+            "ar": {
+              "name": "الماضي المركب مع être",
+              "description": "إتقان الأفعال التي تستخدم être كفعل مساعد ومطابقة اسم المفعول",
+              "keyConcepts": [
+                "أفعال DR MRS VANDERTRAMP",
+                "مطابقة اسم المفعول",
+                "الأفعال الانعكاسية في الماضي المركب",
+                "الاختيار بين être و avoir"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "DR MRS VANDERTRAMP verbs",
+            "Past participle agreement",
+            "Reflexive verbs in passé composé",
+            "Être vs. avoir selection"
+          ]
+        },
+        {
+          "id": "imparfait",
+          "translations": {
+            "en": {
+              "name": "The Imparfait",
+              "description": "Learn to form and use the imparfait for habitual past actions, descriptions, and background information in narratives",
+              "keyConcepts": [
+                "Imparfait stem formation",
+                "Imparfait endings",
+                "Habitual actions (used to)",
+                "Descriptions in the past"
+              ]
+            },
+            "ru": {
+              "name": "Imparfait (незавершённое прошедшее)",
+              "description": "Научитесь образовывать и использовать imparfait для привычных действий в прошлом, описаний и фоновой информации в повествовании",
+              "keyConcepts": [
+                "Основа имперфекта",
+                "Окончания имперфекта",
+                "Привычные действия (бывало)",
+                "Описания в прошлом"
+              ]
+            },
+            "zh": {
+              "name": "未完成过去时",
+              "description": "学习未完成过去时的构成和使用，用于过去的习惯性动作、描述和叙事中的背景信息",
+              "keyConcepts": [
+                "未完成过去时的词干",
+                "未完成过去时的词尾",
+                "习惯性动作（过去常常）",
+                "过去的描述"
+              ]
+            },
+            "es": {
+              "name": "El imperfecto",
+              "description": "Aprenda a formar y usar el imperfecto para acciones habituales pasadas, descripciones e información de fondo en narraciones",
+              "keyConcepts": [
+                "Formación del radical del imparfait",
+                "Terminaciones del imparfait",
+                "Acciones habituales (solía)",
+                "Descripciones en el pasado"
+              ]
+            },
+            "de": {
+              "name": "Das Imparfait",
+              "description": "Lernen Sie Bildung und Gebrauch des Imparfaits für gewohnheitsmäßige Handlungen, Beschreibungen und Hintergrundinformationen in Erzählungen",
+              "keyConcepts": [
+                "Stammbildung des Imparfait",
+                "Endungen des Imparfait",
+                "Gewohnheitshandlungen (damals)",
+                "Beschreibungen in der Vergangenheit"
+              ]
+            },
+            "fr": {
+              "name": "L'imparfait",
+              "description": "Apprenez la formation de l'imparfait et ses emplois pour les descriptions, les habitudes et les actions en cours dans le passé",
+              "keyConcepts": [
+                "Formation du radical de l'imparfait",
+                "Terminaisons de l'imparfait",
+                "Actions habituelles",
+                "Descriptions au passé"
+              ]
+            },
+            "ja": {
+              "name": "半過去",
+              "description": "半過去の活用と継続的・習慣的過去の表現を学ぶ",
+              "keyConcepts": [
+                "半過去の語幹形成",
+                "半過去の語尾",
+                "習慣的動作（〜していた）",
+                "過去の描写"
+              ]
+            },
+            "cs": {
+              "name": "Imperfektum",
+              "description": "Pochopte tvoření a použití imperfekta pro popis zvyků a okolností v minulosti",
+              "keyConcepts": [
+                "Tvoření kmene imparfait",
+                "Koncovky imparfait",
+                "Zvykové činnosti (dříve)",
+                "Popisy v minulosti"
+              ]
+            },
+            "hi": {
+              "name": "भविष्य काल",
+              "description": "सरल भविष्य काल और futur proche का प्रयोग",
+              "keyConcepts": [
+                "Imparfait की धातु रचना",
+                "Imparfait के अंत",
+                "आदतन क्रियाएँ (करता था)",
+                "अतीत में विवरण"
+              ]
+            },
+            "ar": {
+              "name": "الماضي الناقص (l'imparfait)",
+              "description": "فهم تكوين الماضي الناقص واستخداماته للوصف والعادات والخلفية",
+              "keyConcepts": [
+                "تكوين جذع الماضي المستمر",
+                "نهايات الماضي المستمر",
+                "الأفعال المعتادة (كان يفعل)",
+                "الوصف في الماضي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Imparfait stem formation",
+            "Imparfait endings",
+            "Habitual actions (used to)",
+            "Descriptions in the past"
+          ]
+        },
+        {
+          "id": "passe-compose-vs-imparfait",
+          "translations": {
+            "en": {
+              "name": "Passé Composé vs. Imparfait",
+              "description": "Understand when to use passé composé versus imparfait and how they work together in storytelling",
+              "keyConcepts": [
+                "Completed vs. ongoing actions",
+                "Background vs. foreground events",
+                "Time markers for each tense",
+                "Combining tenses in narratives"
+              ]
+            },
+            "ru": {
+              "name": "Passé composé и imparfait: сравнение",
+              "description": "Разберитесь, когда использовать passé composé, а когда imparfait, и как они взаимодействуют в повествовании",
+              "keyConcepts": [
+                "Завершённые и продолжающиеся действия",
+                "Фоновые и главные события",
+                "Временные маркеры для каждого времени",
+                "Сочетание времён в повествовании"
+              ]
+            },
+            "zh": {
+              "name": "复合过去时与未完成过去时的对比",
+              "description": "理解何时使用复合过去时和未完成过去时，以及它们如何在叙事中配合使用",
+              "keyConcepts": [
+                "完成动作与持续动作",
+                "背景事件与前景事件",
+                "各时态的时间标志",
+                "叙事中时态的搭配"
+              ]
+            },
+            "es": {
+              "name": "Passé composé vs. imperfecto",
+              "description": "Comprenda cuándo usar el passé composé y cuándo el imperfecto, y cómo funcionan juntos en la narración",
+              "keyConcepts": [
+                "Acciones completadas vs. en curso",
+                "Eventos de fondo vs. primer plano",
+                "Marcadores temporales para cada tiempo",
+                "Combinación de tiempos en la narrativa"
+              ]
+            },
+            "de": {
+              "name": "Passé composé vs. Imparfait",
+              "description": "Verstehen Sie, wann passé composé und wann Imparfait verwendet wird und wie beide Zeiten in Erzählungen zusammenwirken",
+              "keyConcepts": [
+                "Abgeschlossene vs. andauernde Handlungen",
+                "Hintergrund- vs. Vordergrungereignisse",
+                "Zeitangaben für jede Zeitform",
+                "Zeitformen im Erzählen kombinieren"
+              ]
+            },
+            "fr": {
+              "name": "Passé composé ou imparfait",
+              "description": "Comprenez les différences d'emploi entre le passé composé et l'imparfait et apprenez à les utiliser ensemble dans un récit",
+              "keyConcepts": [
+                "Actions achevées vs. en cours",
+                "Arrière-plan vs. premier plan",
+                "Marqueurs temporels pour chaque temps",
+                "Combiner les temps dans le récit"
+              ]
+            },
+            "ja": {
+              "name": "複合過去と半過去の使い分け",
+              "description": "複合過去と半過去の適切な使い分けを理解する",
+              "keyConcepts": [
+                "完了した行為と進行中の行為",
+                "背景と前景の出来事",
+                "各時制の時間表現",
+                "語りにおける時制の組み合わせ"
+              ]
+            },
+            "cs": {
+              "name": "Passé composé vs. imperfektum",
+              "description": "Naučte se rozlišovat a kombinovat oba minulé časy při vyprávění příběhů",
+              "keyConcepts": [
+                "Dokončené vs. probíhající děje",
+                "Děje na pozadí vs. v popředí",
+                "Časové ukazatele pro každý čas",
+                "Kombinace časů ve vyprávění"
+              ]
+            },
+            "hi": {
+              "name": "काल का चयन",
+              "description": "विभिन्न कालों के बीच सही चयन कैसे करें",
+              "keyConcepts": [
+                "पूर्ण बनाम चालू क्रियाएँ",
+                "पृष्ठभूमि बनाम अग्रभूमि घटनाएँ",
+                "प्रत्येक काल के समय चिह्नक",
+                "कथा में कालों का संयोजन"
+              ]
+            },
+            "ar": {
+              "name": "الماضي المركب مقابل الماضي الناقص",
+              "description": "تعلُّم متى يُستخدم كل من الماضي المركب والماضي الناقص في السرد",
+              "keyConcepts": [
+                "الأفعال المكتملة مقابل المستمرة",
+                "أحداث الخلفية مقابل الصدارة",
+                "علامات الزمن لكل صيغة",
+                "الجمع بين الأزمنة في السرد"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Completed vs. ongoing actions",
+            "Background vs. foreground events",
+            "Time markers for each tense",
+            "Combining tenses in narratives"
+          ]
+        },
+        {
+          "id": "telling-a-story-in-french",
+          "translations": {
+            "en": {
+              "name": "Telling a Story in French",
+              "description": "Practice combining past tenses with time expressions and connectors to narrate a coherent story in French",
+              "keyConcepts": [
+                "Temporal connectors (d'abord, ensuite, puis)",
+                "Setting the scene with imparfait",
+                "Advancing action with passé composé",
+                "Sequencing events"
+              ]
+            },
+            "ru": {
+              "name": "Рассказ истории на французском",
+              "description": "Практикуйтесь в сочетании прошедших времён с временными выражениями и связующими словами для связного повествования на французском",
+              "keyConcepts": [
+                "Временные связки (d'abord, ensuite, puis)",
+                "Описание обстановки через имперфект",
+                "Развитие действия через passé composé",
+                "Последовательность событий"
+              ]
+            },
+            "zh": {
+              "name": "用法语讲故事",
+              "description": "练习将过去时态与时间表达和连接词结合起来，用法语叙述一个连贯的故事",
+              "keyConcepts": [
+                "时间连接词（d'abord, ensuite, puis）",
+                "用未完成过去时营造场景",
+                "用复合过去时推进情节",
+                "事件排序"
+              ]
+            },
+            "es": {
+              "name": "Contar una historia en francés",
+              "description": "Practique la combinación de tiempos pasados con expresiones temporales y conectores para narrar una historia coherente en francés",
+              "keyConcepts": [
+                "Conectores temporales (d'abord, ensuite, puis)",
+                "Ambientación con imparfait",
+                "Avance de la acción con passé composé",
+                "Secuenciación de eventos"
+              ]
+            },
+            "de": {
+              "name": "Auf Französisch erzählen",
+              "description": "Üben Sie die Kombination von Vergangenheitsformen mit Zeitausdrücken und Konnektoren, um eine zusammenhängende Geschichte auf Französisch zu erzählen",
+              "keyConcepts": [
+                "Zeitliche Verknüpfungen (d'abord, ensuite, puis)",
+                "Szene setzen mit Imparfait",
+                "Handlung vorantreiben mit Passé composé",
+                "Ereignisse ordnen"
+              ]
+            },
+            "fr": {
+              "name": "Raconter une histoire en français",
+              "description": "Pratiquez la narration en combinant le passé composé et l'imparfait avec les marqueurs temporels et les connecteurs logiques",
+              "keyConcepts": [
+                "Connecteurs temporels (d'abord, ensuite, puis)",
+                "Planter le décor avec l'imparfait",
+                "Faire avancer l'action avec le passé composé",
+                "Enchaîner les événements"
+              ]
+            },
+            "ja": {
+              "name": "フランス語で物語を語る",
+              "description": "過去時制を使ってフランス語で物語を構成し語る練習をする",
+              "keyConcepts": [
+                "時系列の接続詞（d'abord, ensuite, puis）",
+                "半過去で場面を設定する",
+                "複合過去で話を展開する",
+                "出来事の順序付け"
+              ]
+            },
+            "cs": {
+              "name": "Vyprávění příběhu ve francouzštině",
+              "description": "Procvičte si kombinování minulých časů s časovými výrazy a spojkami pro souvislé vyprávění",
+              "keyConcepts": [
+                "Časové spojky (d'abord, ensuite, puis)",
+                "Líčení scény imparfaitem",
+                "Posouvání děje passé composé",
+                "Řazení událostí"
+              ]
+            },
+            "hi": {
+              "name": "फ़्रेंच में कहानी सुनाना",
+              "description": "फ़्रेंच में एक सुसंगत कहानी सुनाने के लिए भूतकालिक क्रियारूपों को समय अभिव्यक्तियों और संयोजकों के साथ मिलाकर उपयोग करने का अभ्यास करें",
+              "keyConcepts": [
+                "समय संयोजक (d'abord, ensuite, puis)",
+                "Imparfait से दृश्य निर्माण",
+                "Passé composé से कार्यवाही आगे बढ़ाना",
+                "घटनाओं का क्रम"
+              ]
+            },
+            "ar": {
+              "name": "سرد قصة بالفرنسية",
+              "description": "تطبيق أزمنة الماضي في سرد القصص والروايات الشخصية",
+              "keyConcepts": [
+                "الروابط الزمنية (d'abord, ensuite, puis)",
+                "تهيئة المشهد بالماضي المستمر",
+                "تقدم الأحداث بالماضي المركب",
+                "ترتيب الأحداث"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Temporal connectors (d'abord, ensuite, puis)",
+            "Setting the scene with imparfait",
+            "Advancing action with passé composé",
+            "Sequencing events"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultural-communication-and-review",
+      "translations": {
+        "en": {
+          "name": "Cultural Communication & Review",
+          "description": "Explore French cultural norms in communication, practice integrated conversation skills, and consolidate all learned material"
+        },
+        "ru": {
+          "name": "Культурная коммуникация и повторение",
+          "description": "Изучите французские культурные нормы общения, практикуйте комплексные разговорные навыки и закрепите весь изученный материал"
+        },
+        "zh": {
+          "name": "文化交际与复习",
+          "description": "探索法语文化交际规范，练习综合会话技能，巩固所有已学内容"
+        },
+        "es": {
+          "name": "Comunicación cultural y repaso",
+          "description": "Explore las normas culturales francesas en la comunicación, practique habilidades conversacionales integradas y consolide todo el material aprendido"
+        },
+        "de": {
+          "name": "Kulturelle Kommunikation und Wiederholung",
+          "description": "Erkunden Sie französische Umgangsformen, üben Sie integrierte Gesprächsfähigkeiten und festigen Sie den gesamten Lernstoff"
+        },
+        "fr": {
+          "name": "Communication culturelle et révision",
+          "description": "Développez des compétences conversationnelles pratiques et découvrez les aspects culturels de la communication en français"
+        },
+        "ja": {
+          "name": "文化的コミュニケーションと復習",
+          "description": "フランス語圏の文化を理解し、会話力の総仕上げをする"
+        },
+        "cs": {
+          "name": "Kulturní komunikace a opakování",
+          "description": "Poznejte francouzskou kulturu a procvičte si všechny dosud naučené dovednosti"
+        },
+        "hi": {
+          "name": "वार्तालाप कौशल",
+          "description": "वास्तविक जीवन की स्थितियों के लिए फ़्रेंच वार्तालाप कौशल विकसित करें"
+        },
+        "ar": {
+          "name": "التواصل الثقافي والمراجعة",
+          "description": "تعلُّم آداب التواصل الفرنسية والتخطيط والسفر ومراجعة شاملة للمحادثة"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "french-social-etiquette",
+          "translations": {
+            "en": {
+              "name": "French Social Etiquette",
+              "description": "Understand key French cultural customs including la bise, dining etiquette, tu/vous usage, and polite register differences",
+              "keyConcepts": [
+                "La bise greeting custom",
+                "Formal vs. informal register",
+                "French dining etiquette",
+                "Cultural dos and don'ts"
+              ]
+            },
+            "ru": {
+              "name": "Французский социальный этикет",
+              "description": "Разберитесь в ключевых французских культурных обычаях, включая la bise, застольный этикет, употребление tu/vous и различия регистров вежливости",
+              "keyConcepts": [
+                "Обычай приветственного поцелуя la bise",
+                "Формальный и неформальный стиль речи",
+                "Французский застольный этикет",
+                "Правила культурного поведения"
+              ]
+            },
+            "zh": {
+              "name": "法国社交礼仪",
+              "description": "了解法国关键文化习俗，包括贴面礼、餐桌礼仪、tu/vous的使用和礼貌语体差异",
+              "keyConcepts": [
+                "法式贴面礼",
+                "正式与非正式语域",
+                "法国用餐礼仪",
+                "文化注意事项"
+              ]
+            },
+            "es": {
+              "name": "Etiqueta social francesa",
+              "description": "Comprenda las principales costumbres culturales francesas, incluyendo la bise, la etiqueta en la mesa, el uso de tu/vous y las diferencias de registro formal",
+              "keyConcepts": [
+                "Costumbre del saludo la bise",
+                "Registro formal vs. informal",
+                "Etiqueta francesa en la mesa",
+                "Lo que se debe y no se debe hacer"
+              ]
+            },
+            "de": {
+              "name": "Französische Umgangsformen",
+              "description": "Verstehen Sie wichtige französische Gepflogenheiten wie la bise, Tischmanieren, den Gebrauch von tu/vous und Unterschiede im Höflichkeitsregister",
+              "keyConcepts": [
+                "Der Bise-Brauch",
+                "Formelles vs. informelles Register",
+                "Französische Tischsitten",
+                "Kulturelle Verhaltensregeln"
+              ]
+            },
+            "fr": {
+              "name": "Savoir-vivre à la française",
+              "description": "Découvrez les règles de politesse, les conventions sociales, le tutoiement et le vouvoiement en contexte",
+              "keyConcepts": [
+                "La coutume de la bise",
+                "Registre formel vs. informel",
+                "Étiquette à table",
+                "Les à faire et à ne pas faire"
+              ]
+            },
+            "ja": {
+              "name": "フランスの社会的マナー",
+              "description": "フランスの社交マナー、あいさつの習慣、文化的ルールを理解する",
+              "keyConcepts": [
+                "ビズの挨拶習慣",
+                "フォーマルとインフォーマルの使い分け",
+                "フランスの食事マナー",
+                "文化的なマナー"
+              ]
+            },
+            "cs": {
+              "name": "Francouzská společenská etiketa",
+              "description": "Pochopte klíčové francouzské kulturní zvyklosti včetně la bise, stolní etikety a použití tu/vous",
+              "keyConcepts": [
+                "Zvyk pozdravního polibku la bise",
+                "Formální vs. neformální rejstřík",
+                "Francouzská stolní etiketa",
+                "Kulturní zásady chování"
+              ]
+            },
+            "hi": {
+              "name": "औपचारिक बनाम अनौपचारिक भाषा",
+              "description": "tu और vous का अंतर और औपचारिक/अनौपचारिक शैली",
+              "keyConcepts": [
+                "ला बीज़ अभिवादन परंपरा",
+                "औपचारिक बनाम अनौपचारिक भाषा शैली",
+                "फ्रेंच भोजन शिष्टाचार",
+                "सांस्कृतिक क्या करें और क्या न करें"
+              ]
+            },
+            "ar": {
+              "name": "آداب التواصل الاجتماعي الفرنسية",
+              "description": "تعلُّم قواعد المجاملة والسلوك الاجتماعي في الثقافة الفرنسية",
+              "keyConcepts": [
+                "عادة التحية بالقبلة la bise",
+                "الأسلوب الرسمي مقابل غير الرسمي",
+                "آداب الطعام الفرنسية",
+                "ما يجب فعله وما يجب تجنبه ثقافيًا"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "La bise greeting custom",
+            "Formal vs. informal register",
+            "French dining etiquette",
+            "Cultural dos and don'ts"
+          ]
+        },
+        {
+          "id": "making-plans-and-invitations",
+          "translations": {
+            "en": {
+              "name": "Making Plans & Invitations",
+              "description": "Practice making, accepting, and declining invitations, arranging meetings, and discussing schedules in French",
+              "keyConcepts": [
+                "Inviting someone (on pourrait...)",
+                "Accepting and declining phrases",
+                "Discussing schedules and times",
+                "Near future (aller + infinitive)"
+              ]
+            },
+            "ru": {
+              "name": "Планирование и приглашения",
+              "description": "Практикуйтесь в составлении, принятии и отклонении приглашений, организации встреч и обсуждении расписания на французском",
+              "keyConcepts": [
+                "Приглашение (on pourrait...)",
+                "Фразы принятия и отказа",
+                "Обсуждение расписания и времени",
+                "Ближайшее будущее (aller + инфинитив)"
+              ]
+            },
+            "zh": {
+              "name": "制定计划与邀请",
+              "description": "练习用法语发出、接受和拒绝邀请，安排会面以及讨论日程",
+              "keyConcepts": [
+                "邀请某人（on pourrait...）",
+                "接受和拒绝的用语",
+                "讨论日程和时间",
+                "近期将来时（aller + 不定式）"
+              ]
+            },
+            "es": {
+              "name": "Hacer planes e invitaciones",
+              "description": "Practique cómo hacer, aceptar y rechazar invitaciones, organizar encuentros y hablar sobre horarios en francés",
+              "keyConcepts": [
+                "Invitar a alguien (on pourrait...)",
+                "Frases para aceptar y rechazar",
+                "Discutir horarios y tiempos",
+                "Futuro próximo (aller + infinitivo)"
+              ]
+            },
+            "de": {
+              "name": "Verabredungen und Einladungen",
+              "description": "Üben Sie das Aussprechen, Annehmen und Ablehnen von Einladungen, das Vereinbaren von Treffen und die Besprechung von Terminen auf Französisch",
+              "keyConcepts": [
+                "Jemanden einladen (on pourrait...)",
+                "Zusage- und Absageformeln",
+                "Terminplanung besprechen",
+                "Nahes Futur (aller + Infinitiv)"
+              ]
+            },
+            "fr": {
+              "name": "Faire des projets et inviter",
+              "description": "Apprenez à proposer des activités, accepter ou refuser des invitations et organiser des sorties en français",
+              "keyConcepts": [
+                "Inviter quelqu'un (on pourrait...)",
+                "Phrases pour accepter et refuser",
+                "Discuter des horaires",
+                "Futur proche (aller + infinitif)"
+              ]
+            },
+            "ja": {
+              "name": "予定を立てる・誘う",
+              "description": "予定の調整、誘い方、承諾・断りの表現を学ぶ",
+              "keyConcepts": [
+                "誘い方（on pourrait...）",
+                "承諾と辞退の表現",
+                "予定と時間の話し合い",
+                "近接未来（aller + 不定詞）"
+              ]
+            },
+            "cs": {
+              "name": "Plánování a pozvánky",
+              "description": "Procvičte si přijímání a odmítání pozvánek, domlouvání schůzek a diskusi o rozvrhu ve francouzštině",
+              "keyConcepts": [
+                "Pozvání (on pourrait...)",
+                "Fráze pro přijetí a odmítnutí",
+                "Diskuze o rozvrhu a čase",
+                "Blízká budoucnost (aller + infinitiv)"
+              ]
+            },
+            "hi": {
+              "name": "फ़ोन और ईमेल",
+              "description": "फ़्रेंच में फ़ोन पर बातचीत और ईमेल लेखन",
+              "keyConcepts": [
+                "किसी को आमंत्रित करना (on pourrait...)",
+                "स्वीकार और अस्वीकार के वाक्यांश",
+                "कार्यक्रम और समय पर चर्चा",
+                "निकट भविष्य (aller + कृदंत)"
+              ]
+            },
+            "ar": {
+              "name": "وضع الخطط والدعوات",
+              "description": "إتقان عبارات التخطيط وتوجيه الدعوات والقبول والاعتذار",
+              "keyConcepts": [
+                "دعوة شخص (on pourrait...)",
+                "عبارات القبول والرفض",
+                "مناقشة الجداول والأوقات",
+                "المستقبل القريب (aller + المصدر)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Inviting someone (on pourrait...)",
+            "Accepting and declining phrases",
+            "Discussing schedules and times",
+            "Near future (aller + infinitive)"
+          ]
+        },
+        {
+          "id": "travel-and-directions",
+          "translations": {
+            "en": {
+              "name": "Travel & Directions",
+              "description": "Learn essential vocabulary and phrases for traveling in France, asking for and giving directions, and using public transport",
+              "keyConcepts": [
+                "Direction vocabulary (gauche, droite, tout droit)",
+                "Transportation vocabulary",
+                "Asking for directions politely",
+                "Buying tickets and navigating"
+              ]
+            },
+            "ru": {
+              "name": "Путешествия и ориентирование",
+              "description": "Изучите необходимую лексику и фразы для путешествий по Франции, умение спрашивать и объяснять дорогу, пользоваться общественным транспортом",
+              "keyConcepts": [
+                "Лексика направлений (gauche, droite, tout droit)",
+                "Транспортная лексика",
+                "Вежливо спросить дорогу",
+                "Покупка билетов и навигация"
+              ]
+            },
+            "zh": {
+              "name": "旅行与问路",
+              "description": "学习在法国旅行、问路和指路以及使用公共交通的基本词汇和短语",
+              "keyConcepts": [
+                "方向词汇（gauche, droite, tout droit）",
+                "交通词汇",
+                "礼貌地问路",
+                "买票和导航"
+              ]
+            },
+            "es": {
+              "name": "Viajes e indicaciones",
+              "description": "Aprenda vocabulario y frases esenciales para viajar por Francia, pedir y dar indicaciones, y usar el transporte público",
+              "keyConcepts": [
+                "Vocabulario de direcciones (gauche, droite, tout droit)",
+                "Vocabulario de transporte",
+                "Preguntar direcciones educadamente",
+                "Comprar billetes y orientarse"
+              ]
+            },
+            "de": {
+              "name": "Reisen und Wegbeschreibungen",
+              "description": "Lernen Sie grundlegenden Wortschatz und Redewendungen für Reisen in Frankreich, das Erfragen und Geben von Wegbeschreibungen und die Nutzung öffentlicher Verkehrsmittel",
+              "keyConcepts": [
+                "Richtungsvokabular (gauche, droite, tout droit)",
+                "Verkehrsmittelvokabular",
+                "Höflich nach dem Weg fragen",
+                "Tickets kaufen und sich orientieren"
+              ]
+            },
+            "fr": {
+              "name": "Voyages et directions",
+              "description": "Maîtrisez le vocabulaire des transports, les indications de direction et les situations de voyage courantes",
+              "keyConcepts": [
+                "Vocabulaire des directions (gauche, droite, tout droit)",
+                "Vocabulaire des transports",
+                "Demander son chemin poliment",
+                "Acheter des billets et se repérer"
+              ]
+            },
+            "ja": {
+              "name": "旅行と道案内",
+              "description": "旅行と移動、道案内に関するフランス語表現を習得する",
+              "keyConcepts": [
+                "方向の語彙（gauche, droite, tout droit）",
+                "交通手段の語彙",
+                "丁寧に道を尋ねる",
+                "チケット購入とナビゲーション"
+              ]
+            },
+            "cs": {
+              "name": "Cestování a orientace",
+              "description": "Naučte se slovní zásobu a fráze pro cestování po Francii, ptaní na cestu a používání veřejné dopravy",
+              "keyConcepts": [
+                "Slovní zásoba směrů (gauche, droite, tout droit)",
+                "Dopravní slovní zásoba",
+                "Zdvořile se zeptat na cestu",
+                "Nákup jízdenek a orientace"
+              ]
+            },
+            "hi": {
+              "name": "राय और भावनाएँ व्यक्त करना",
+              "description": "फ़्रेंच में अपनी राय और भावनाएँ व्यक्त करना सीखें",
+              "keyConcepts": [
+                "दिशा शब्दावली (gauche, droite, tout droit)",
+                "परिवहन शब्दावली",
+                "विनम्रता से रास्ता पूछना",
+                "टिकट खरीदना और रास्ता खोजना"
+              ]
+            },
+            "ar": {
+              "name": "السفر والاتجاهات",
+              "description": "تعلُّم مفردات السفر والسؤال عن الاتجاهات واستخدام وسائل النقل",
+              "keyConcepts": [
+                "مفردات الاتجاهات (gauche, droite, tout droit)",
+                "مفردات وسائل النقل",
+                "السؤال عن الطريق بأدب",
+                "شراء التذاكر والتنقل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Direction vocabulary (gauche, droite, tout droit)",
+            "Transportation vocabulary",
+            "Asking for directions politely",
+            "Buying tickets and navigating"
+          ]
+        },
+        {
+          "id": "comprehensive-review-and-conversation",
+          "translations": {
+            "en": {
+              "name": "Comprehensive Review & Conversation",
+              "description": "Consolidate all grammar and vocabulary from the course through integrated conversation practice and review exercises",
+              "keyConcepts": [
+                "Grammar review across all tenses",
+                "Vocabulary consolidation",
+                "Integrated conversation scenarios",
+                "Self-assessment strategies"
+              ]
+            },
+            "ru": {
+              "name": "Комплексное повторение и разговорная практика",
+              "description": "Закрепите всю грамматику и лексику курса с помощью комплексной разговорной практики и повторительных упражнений",
+              "keyConcepts": [
+                "Повторение грамматики всех времён",
+                "Закрепление лексики",
+                "Комплексные разговорные сценарии",
+                "Стратегии самооценки"
+              ]
+            },
+            "zh": {
+              "name": "综合复习与会话",
+              "description": "通过综合会话练习和复习练习巩固课程中的所有语法和词汇",
+              "keyConcepts": [
+                "所有时态语法复习",
+                "词汇巩固",
+                "综合会话场景",
+                "自我评估策略"
+              ]
+            },
+            "es": {
+              "name": "Repaso integral y conversación",
+              "description": "Consolide toda la gramática y el vocabulario del curso mediante práctica conversacional integrada y ejercicios de repaso",
+              "keyConcepts": [
+                "Repaso gramatical de todos los tiempos",
+                "Consolidación del vocabulario",
+                "Escenarios de conversación integrados",
+                "Estrategias de autoevaluación"
+              ]
+            },
+            "de": {
+              "name": "Umfassende Wiederholung und Konversation",
+              "description": "Festigen Sie die gesamte Grammatik und den Wortschatz des Kurses durch integrierte Konversationsübungen und Wiederholungsaufgaben",
+              "keyConcepts": [
+                "Grammatikwiederholung aller Zeitformen",
+                "Wortschatzfestigung",
+                "Integrierte Gesprächsszenarien",
+                "Selbstbewertungsstrategien"
+              ]
+            },
+            "fr": {
+              "name": "Révision complète et conversation",
+              "description": "Révisez tous les thèmes du semestre et pratiquez la conversation dans des mises en situation variées",
+              "keyConcepts": [
+                "Révision grammaticale de tous les temps",
+                "Consolidation du vocabulaire",
+                "Scénarios de conversation intégrés",
+                "Stratégies d'auto-évaluation"
+              ]
+            },
+            "ja": {
+              "name": "総合復習と会話練習",
+              "description": "学んだ内容を総合的に復習し、実践的な会話練習を行う",
+              "keyConcepts": [
+                "全時制の文法復習",
+                "語彙の定着",
+                "統合的な会話シナリオ",
+                "自己評価の戦略"
+              ]
+            },
+            "cs": {
+              "name": "Závěrečné opakování a konverzace",
+              "description": "Upevněte si veškerou gramatiku a slovní zásobu z kurzu pomocí integrovaných konverzačních cvičení",
+              "keyConcepts": [
+                "Gramatické opakování všech časů",
+                "Upevnění slovní zásoby",
+                "Integrované konverzační scénáře",
+                "Strategie sebehodnocení"
+              ]
+            },
+            "hi": {
+              "name": "फ़्रेंच संस्कृति और शिष्टाचार",
+              "description": "फ़्रेंच सांस्कृतिक मानदंड, शिष्टाचार और सामाजिक रीति-रिवाज",
+              "keyConcepts": [
+                "सभी कालों की व्याकरण समीक्षा",
+                "शब्दावली सुदृढ़ीकरण",
+                "एकीकृत वार्तालाप परिदृश्य",
+                "आत्म-मूल्यांकन रणनीतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "المراجعة الشاملة والمحادثة",
+              "description": "مراجعة جميع المهارات المكتسبة وتطبيقها في محادثات متكاملة",
+              "keyConcepts": [
+                "مراجعة القواعد عبر جميع الأزمنة",
+                "تعزيز المفردات",
+                "سيناريوهات محادثة متكاملة",
+                "استراتيجيات التقييم الذاتي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Grammar review across all tenses",
+            "Vocabulary consolidation",
+            "Integrated conversation scenarios",
+            "Self-assessment strategies"
+          ]
+        }
+      ]
+    }
+  ]
+}

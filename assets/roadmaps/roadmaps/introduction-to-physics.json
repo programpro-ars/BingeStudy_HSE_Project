@@ -1,0 +1,4067 @@
+{
+  "id": "introduction-to-physics",
+  "translations": {
+    "en": {
+      "name": "Introduction to Physics",
+      "description": "Explore the fundamental laws governing motion, energy, waves, heat, and electromagnetism in this comprehensive introductory physics course"
+    },
+    "ru": {
+      "name": "Введение в физику",
+      "description": "Изучите фундаментальные законы, управляющие движением, энергией, волнами, теплотой и электромагнетизмом в этом всестороннем вводном курсе физики"
+    },
+    "zh": {
+      "name": "物理学导论",
+      "description": "在这门综合性物理入门课程中，探索支配运动、能量、波动、热学和电磁学的基本定律"
+    },
+    "es": {
+      "name": "Introducción a la física",
+      "description": "Explore las leyes fundamentales que rigen el movimiento, la energía, las ondas, el calor y el electromagnetismo en este curso introductorio integral de física"
+    },
+    "de": {
+      "name": "Einführung in die Physik",
+      "description": "Erkunden Sie die grundlegenden Gesetze, die Bewegung, Energie, Wellen, Wärme und Elektromagnetismus bestimmen, in diesem umfassenden Einführungskurs in die Physik"
+    },
+    "fr": {
+      "name": "Introduction à la physique",
+      "description": "Explorez les lois fondamentales régissant le mouvement, l'énergie, les ondes, la chaleur et l'électromagnétisme dans ce cours d'introduction complet à la physique"
+    },
+    "ja": {
+      "name": "物理学入門",
+      "description": "運動、エネルギー、波動、熱、電磁気学を支配する基本法則を、包括的な物理学入門コースで学ぶ"
+    },
+    "cs": {
+      "name": "Úvod do fyziky",
+      "description": "Prozkoumejte základní zákony řídící pohyb, energii, vlnění, teplo a elektromagnetismus v tomto komplexním úvodním kurzu fyziky"
+    },
+    "hi": {
+      "name": "भौतिक विज्ञान का परिचय",
+      "description": "इस व्यापक परिचयात्मक भौतिकी पाठ्यक्रम में गति, ऊर्जा, तरंगों, ऊष्मा और विद्युत चुंबकत्व को नियंत्रित करने वाले मूलभूत नियमों का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مقدمة في الفيزياء",
+      "description": "استكشف القوانين الأساسية التي تحكم الحركة والطاقة والموجات والحرارة والكهرومغناطيسية في هذا المقرر التمهيدي الشامل في الفيزياء"
+    }
+  },
+  "category": "Science",
+  "iconEmoji": "⚛️",
+  "iconImage": "assets/roadmaps/icons/introduction-to-physics.png",
+  "estimatedHours": 14,
+  "difficulty": "Intermediate",
+  "tags": [
+    "physics",
+    "mechanics",
+    "forces",
+    "energy",
+    "waves",
+    "thermodynamics",
+    "electricity",
+    "magnetism",
+    "science"
+  ],
+  "sections": [
+    {
+      "id": "classical-mechanics-motion",
+      "translations": {
+        "en": {
+          "name": "Classical Mechanics & Motion",
+          "description": "Understand the fundamental concepts of motion, including displacement, velocity, acceleration, and projectile motion"
+        },
+        "ru": {
+          "name": "Классическая механика и движение",
+          "description": "Изучите фундаментальные понятия движения, включая перемещение, скорость, ускорение и движение снаряда"
+        },
+        "zh": {
+          "name": "经典力学与运动",
+          "description": "理解运动的基本概念，包括位移、速度、加速度和抛体运动"
+        },
+        "es": {
+          "name": "Mecánica clásica y movimiento",
+          "description": "Comprenda los conceptos fundamentales del movimiento, incluyendo desplazamiento, velocidad, aceleración y movimiento de proyectiles"
+        },
+        "de": {
+          "name": "Klassische Mechanik und Bewegung",
+          "description": "Verstehen Sie die grundlegenden Konzepte der Bewegung, einschließlich Verschiebung, Geschwindigkeit, Beschleunigung und Wurfbewegung"
+        },
+        "fr": {
+          "name": "Mécanique classique et mouvement",
+          "description": "Étudiez les principes fondamentaux du mouvement, y compris le déplacement, la vitesse, l'accélération et les trajectoires"
+        },
+        "ja": {
+          "name": "古典力学と運動",
+          "description": "運動学、ニュートンの法則、摩擦力や重力の応用を含む古典力学の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Klasická mechanika a pohyb",
+          "description": "Porozumějte základním pojmům pohybu, včetně posunutí, rychlosti, zrychlení a pohybu projektilu"
+        },
+        "hi": {
+          "name": "शास्त्रीय यांत्रिकी और गति",
+          "description": "गति की मूलभूत अवधारणाओं को समझें, जिसमें विस्थापन, वेग, त्वरण और प्रक्षेप्य गति शामिल हैं"
+        },
+        "ar": {
+          "name": "الميكانيكا الكلاسيكية والحركة",
+          "description": "افهم المفاهيم الأساسية للحركة، بما في ذلك الإزاحة والسرعة والتسارع وحركة المقذوفات"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "units-measurements",
+          "translations": {
+            "en": {
+              "name": "Units & Measurements",
+              "description": "Learn the SI system of units, dimensional analysis, and the importance of precise measurement in physics",
+              "keyConcepts": [
+                "SI units",
+                "dimensional analysis",
+                "significant figures",
+                "unit conversion"
+              ]
+            },
+            "ru": {
+              "name": "Единицы измерения и измерения",
+              "description": "Изучите систему единиц СИ, размерный анализ и значение точных измерений в физике",
+              "keyConcepts": [
+                "Единицы СИ",
+                "размерный анализ",
+                "значащие цифры",
+                "перевод единиц"
+              ]
+            },
+            "zh": {
+              "name": "单位与测量",
+              "description": "学习国际单位制、量纲分析以及精确测量在物理学中的重要性",
+              "keyConcepts": [
+                "国际单位制",
+                "量纲分析",
+                "有效数字",
+                "单位换算"
+              ]
+            },
+            "es": {
+              "name": "Unidades y mediciones",
+              "description": "Aprenda el sistema internacional de unidades, el análisis dimensional y la importancia de la medición precisa en física",
+              "keyConcepts": [
+                "Unidades del SI",
+                "análisis dimensional",
+                "cifras significativas",
+                "conversión de unidades"
+              ]
+            },
+            "de": {
+              "name": "Einheiten und Messungen",
+              "description": "Erlernen Sie das SI-Einheitensystem, die Dimensionsanalyse und die Bedeutung präziser Messungen in der Physik",
+              "keyConcepts": [
+                "SI-Einheiten",
+                "Dimensionsanalyse",
+                "signifikante Stellen",
+                "Einheitenumrechnung"
+              ]
+            },
+            "fr": {
+              "name": "Unités et mesures",
+              "description": "Apprenez le système international d'unités, l'analyse dimensionnelle et les techniques de mesure en physique",
+              "keyConcepts": [
+                "Unités SI",
+                "analyse dimensionnelle",
+                "chiffres significatifs",
+                "conversion d'unités"
+              ]
+            },
+            "ja": {
+              "name": "単位と測定",
+              "description": "SI単位系、次元解析、有効数字、単位変換の基礎を学ぶ",
+              "keyConcepts": [
+                "SI単位",
+                "次元解析",
+                "有効数字",
+                "単位変換"
+              ]
+            },
+            "cs": {
+              "name": "Jednotky a měření",
+              "description": "Naučte se soustavu jednotek SI, rozměrovou analýzu a význam přesného měření ve fyzice",
+              "keyConcepts": [
+                "Jednotky SI",
+                "rozměrová analýza",
+                "platné číslice",
+                "převod jednotek"
+              ]
+            },
+            "hi": {
+              "name": "इकाइयाँ और मापन",
+              "description": "SI इकाई प्रणाली, विमीय विश्लेषण और भौतिकी में सटीक मापन के महत्व को सीखें",
+              "keyConcepts": [
+                "SI इकाइयाँ",
+                "विमीय विश्लेषण",
+                "सार्थक अंक",
+                "इकाई रूपांतरण"
+              ]
+            },
+            "ar": {
+              "name": "الوحدات والقياسات",
+              "description": "تعلّم النظام الدولي للوحدات وتحليل الأبعاد والأرقام المعنوية كأساس لجميع الحسابات الفيزيائية",
+              "keyConcepts": [
+                "وحدات النظام الدولي",
+                "التحليل البُعدي",
+                "الأرقام المعنوية",
+                "تحويل الوحدات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "SI units",
+            "dimensional analysis",
+            "significant figures",
+            "unit conversion"
+          ]
+        },
+        {
+          "id": "displacement-velocity",
+          "translations": {
+            "en": {
+              "name": "Displacement & Velocity",
+              "description": "Understand the difference between distance and displacement, speed and velocity, and how to represent motion graphically",
+              "keyConcepts": [
+                "displacement",
+                "velocity",
+                "speed",
+                "position-time graphs",
+                "average vs instantaneous velocity"
+              ]
+            },
+            "ru": {
+              "name": "Перемещение и скорость",
+              "description": "Поймите разницу между расстоянием и перемещением, скоростью и вектором скорости, и как графически представить движение",
+              "keyConcepts": [
+                "перемещение",
+                "скорость (вектор)",
+                "скорость (скаляр)",
+                "графики зависимости положения от времени",
+                "средняя и мгновенная скорость"
+              ]
+            },
+            "zh": {
+              "name": "位移与速度",
+              "description": "理解路程与位移、速率与速度之间的区别，以及如何用图形表示运动",
+              "keyConcepts": [
+                "位移",
+                "速度（矢量）",
+                "速率",
+                "位置-时间图",
+                "平均速度与瞬时速度"
+              ]
+            },
+            "es": {
+              "name": "Desplazamiento y velocidad",
+              "description": "Comprenda la diferencia entre distancia y desplazamiento, rapidez y velocidad, y cómo representar el movimiento gráficamente",
+              "keyConcepts": [
+                "desplazamiento",
+                "velocidad vectorial",
+                "rapidez",
+                "gráficas posición-tiempo",
+                "velocidad media vs instantánea"
+              ]
+            },
+            "de": {
+              "name": "Verschiebung und Geschwindigkeit",
+              "description": "Verstehen Sie den Unterschied zwischen Strecke und Verschiebung, Tempo und Geschwindigkeit, und wie Bewegung grafisch dargestellt wird",
+              "keyConcepts": [
+                "Verschiebung",
+                "Geschwindigkeit (Vektor)",
+                "Geschwindigkeit (Betrag)",
+                "Weg-Zeit-Diagramme",
+                "Durchschnitts- vs. Momentangeschwindigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Déplacement et vitesse",
+              "description": "Comprenez les concepts de déplacement, de vitesse moyenne et instantanée, et de mouvement rectiligne",
+              "keyConcepts": [
+                "déplacement",
+                "vitesse vectorielle",
+                "vitesse scalaire",
+                "graphiques position-temps",
+                "vitesse moyenne vs instantanée"
+              ]
+            },
+            "ja": {
+              "name": "変位と速度",
+              "description": "変位、速さと速度、平均速度と瞬間速度の違いを理解する",
+              "keyConcepts": [
+                "変位",
+                "速度",
+                "速さ",
+                "位置-時間グラフ",
+                "平均速度と瞬間速度"
+              ]
+            },
+            "cs": {
+              "name": "Posunutí a rychlost",
+              "description": "Pochopte rozdíl mezi vzdáleností a posunutím, rychlostí skalární a vektorovou a jak graficky znázornit pohyb",
+              "keyConcepts": [
+                "posunutí",
+                "rychlost (vektor)",
+                "rychlost (skalár)",
+                "grafy polohy a času",
+                "průměrná vs. okamžitá rychlost"
+              ]
+            },
+            "hi": {
+              "name": "विस्थापन और वेग",
+              "description": "दूरी और विस्थापन, चाल और वेग के बीच अंतर समझें, और गति को ग्राफ़ीय रूप से कैसे प्रदर्शित करें",
+              "keyConcepts": [
+                "विस्थापन",
+                "वेग",
+                "चाल",
+                "स्थिति-समय ग्राफ़",
+                "औसत बनाम तात्क्षणिक वेग"
+              ]
+            },
+            "ar": {
+              "name": "الإزاحة والسرعة",
+              "description": "التمييز بين المسافة والإزاحة وبين السرعة القياسية والسرعة المتجهة، وفهم الحركة في بُعد واحد",
+              "keyConcepts": [
+                "الإزاحة",
+                "السرعة المتجهة",
+                "السرعة القياسية",
+                "رسوم الموقع-الزمن",
+                "السرعة المتوسطة مقابل اللحظية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "displacement",
+            "velocity",
+            "speed",
+            "position-time graphs",
+            "average vs instantaneous velocity"
+          ]
+        },
+        {
+          "id": "acceleration-kinematics",
+          "translations": {
+            "en": {
+              "name": "Acceleration & Kinematics",
+              "description": "Study uniformly accelerated motion and derive the kinematic equations that describe it",
+              "keyConcepts": [
+                "acceleration",
+                "kinematic equations",
+                "free fall",
+                "velocity-time graphs"
+              ]
+            },
+            "ru": {
+              "name": "Ускорение и кинематика",
+              "description": "Изучите равноускоренное движение и выведите кинематические уравнения, описывающие его",
+              "keyConcepts": [
+                "ускорение",
+                "кинематические уравнения",
+                "свободное падение",
+                "графики скорости от времени"
+              ]
+            },
+            "zh": {
+              "name": "加速度与运动学",
+              "description": "研究匀变速运动并推导描述该运动的运动学方程",
+              "keyConcepts": [
+                "加速度",
+                "运动学方程",
+                "自由落体",
+                "速度-时间图"
+              ]
+            },
+            "es": {
+              "name": "Aceleración y cinemática",
+              "description": "Estudie el movimiento uniformemente acelerado y derive las ecuaciones cinemáticas que lo describen",
+              "keyConcepts": [
+                "aceleración",
+                "ecuaciones cinemáticas",
+                "caída libre",
+                "gráficas velocidad-tiempo"
+              ]
+            },
+            "de": {
+              "name": "Beschleunigung und Kinematik",
+              "description": "Untersuchen Sie gleichmäßig beschleunigte Bewegung und leiten Sie die kinematischen Gleichungen her, die sie beschreiben",
+              "keyConcepts": [
+                "Beschleunigung",
+                "kinematische Gleichungen",
+                "freier Fall",
+                "Geschwindigkeit-Zeit-Diagramme"
+              ]
+            },
+            "fr": {
+              "name": "Accélération et cinématique",
+              "description": "Étudiez l'accélération et les équations de la cinématique pour décrire le mouvement uniformément accéléré",
+              "keyConcepts": [
+                "accélération",
+                "équations cinématiques",
+                "chute libre",
+                "graphiques vitesse-temps"
+              ]
+            },
+            "ja": {
+              "name": "加速度と運動学",
+              "description": "等加速度直線運動の方程式と運動グラフの読み取りを学ぶ",
+              "keyConcepts": [
+                "加速度",
+                "運動学の方程式",
+                "自由落下",
+                "速度-時間グラフ"
+              ]
+            },
+            "cs": {
+              "name": "Zrychlení a kinematika",
+              "description": "Studujte rovnoměrně zrychlený pohyb a odvoďte kinematické rovnice, které jej popisují",
+              "keyConcepts": [
+                "zrychlení",
+                "kinematické rovnice",
+                "volný pád",
+                "grafy rychlosti a času"
+              ]
+            },
+            "hi": {
+              "name": "त्वरण और गतिकी",
+              "description": "एकसमान त्वरित गति का अध्ययन करें और उसका वर्णन करने वाले गतिकी समीकरणों को व्युत्पन्न करें",
+              "keyConcepts": [
+                "त्वरण",
+                "गतिकी समीकरण",
+                "मुक्त पतन",
+                "वेग-समय ग्राफ़"
+              ]
+            },
+            "ar": {
+              "name": "التسارع والحركية",
+              "description": "دراسة التسارع المنتظم ومعادلات الحركة الكينماتيكية وتطبيقها على مسائل السقوط الحر",
+              "keyConcepts": [
+                "التسارع",
+                "معادلات الحركة",
+                "السقوط الحر",
+                "رسوم السرعة-الزمن"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "acceleration",
+            "kinematic equations",
+            "free fall",
+            "velocity-time graphs"
+          ]
+        },
+        {
+          "id": "projectile-motion",
+          "translations": {
+            "en": {
+              "name": "Projectile Motion",
+              "description": "Analyze two-dimensional motion of objects launched at an angle under the influence of gravity",
+              "keyConcepts": [
+                "projectile trajectory",
+                "range",
+                "maximum height",
+                "horizontal and vertical components"
+              ]
+            },
+            "ru": {
+              "name": "Движение снаряда",
+              "description": "Проанализируйте двумерное движение тел, брошенных под углом под действием силы тяжести",
+              "keyConcepts": [
+                "траектория снаряда",
+                "дальность полёта",
+                "максимальная высота",
+                "горизонтальная и вертикальная составляющие"
+              ]
+            },
+            "zh": {
+              "name": "抛体运动",
+              "description": "分析在重力作用下以一定角度发射的物体的二维运动",
+              "keyConcepts": [
+                "抛体轨迹",
+                "射程",
+                "最大高度",
+                "水平与竖直分量"
+              ]
+            },
+            "es": {
+              "name": "Movimiento de proyectiles",
+              "description": "Analice el movimiento bidimensional de objetos lanzados en ángulo bajo la influencia de la gravedad",
+              "keyConcepts": [
+                "trayectoria de proyectil",
+                "alcance",
+                "altura máxima",
+                "componentes horizontal y vertical"
+              ]
+            },
+            "de": {
+              "name": "Wurfbewegung",
+              "description": "Analysieren Sie die zweidimensionale Bewegung von Objekten, die unter dem Einfluss der Schwerkraft in einem Winkel abgeschossen werden",
+              "keyConcepts": [
+                "Wurfparabel",
+                "Reichweite",
+                "maximale Höhe",
+                "horizontale und vertikale Komponenten"
+              ]
+            },
+            "fr": {
+              "name": "Mouvement de projectile",
+              "description": "Analysez le mouvement des projectiles en décomposant le mouvement en composantes horizontale et verticale",
+              "keyConcepts": [
+                "trajectoire de projectile",
+                "portée",
+                "hauteur maximale",
+                "composantes horizontale et verticale"
+              ]
+            },
+            "ja": {
+              "name": "放物運動",
+              "description": "二次元の放物運動を分析し、水平成分と鉛直成分に分解して問題を解く",
+              "keyConcepts": [
+                "放物線軌道",
+                "飛距離",
+                "最大高度",
+                "水平成分と鉛直成分"
+              ]
+            },
+            "cs": {
+              "name": "Pohyb projektilu",
+              "description": "Analyzujte dvourozměrný pohyb těles vržených pod úhlem v gravitačním poli",
+              "keyConcepts": [
+                "trajektorie projektilu",
+                "dostřel",
+                "maximální výška",
+                "horizontální a vertikální složky"
+              ]
+            },
+            "hi": {
+              "name": "प्रक्षेप्य गति",
+              "description": "गुरुत्वाकर्षण के प्रभाव में किसी कोण पर प्रक्षेपित वस्तुओं की द्विविमीय गति का विश्लेषण करें",
+              "keyConcepts": [
+                "प्रक्षेप्य पथ",
+                "परास",
+                "अधिकतम ऊँचाई",
+                "क्षैतिज और ऊर्ध्वाधर घटक"
+              ]
+            },
+            "ar": {
+              "name": "حركة المقذوفات",
+              "description": "تحليل حركة المقذوفات كمزيج من حركة أفقية منتظمة وحركة رأسية متسارعة تحت تأثير الجاذبية",
+              "keyConcepts": [
+                "مسار المقذوف",
+                "المدى",
+                "الارتفاع الأقصى",
+                "المركّبتان الأفقية والرأسية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "projectile trajectory",
+            "range",
+            "maximum height",
+            "horizontal and vertical components"
+          ]
+        },
+        {
+          "id": "circular-motion",
+          "translations": {
+            "en": {
+              "name": "Circular Motion",
+              "description": "Explore uniform circular motion, centripetal acceleration, and the forces required to maintain circular paths",
+              "keyConcepts": [
+                "centripetal acceleration",
+                "centripetal force",
+                "angular velocity",
+                "period and frequency"
+              ]
+            },
+            "ru": {
+              "name": "Движение по окружности",
+              "description": "Изучите равномерное движение по окружности, центростремительное ускорение и силы, необходимые для поддержания кругового движения",
+              "keyConcepts": [
+                "центростремительное ускорение",
+                "центростремительная сила",
+                "угловая скорость",
+                "период и частота"
+              ]
+            },
+            "zh": {
+              "name": "圆周运动",
+              "description": "探索匀速圆周运动、向心加速度以及维持圆周运动轨迹所需的力",
+              "keyConcepts": [
+                "向心加速度",
+                "向心力",
+                "角速度",
+                "周期与频率"
+              ]
+            },
+            "es": {
+              "name": "Movimiento circular",
+              "description": "Explore el movimiento circular uniforme, la aceleración centrípeta y las fuerzas necesarias para mantener trayectorias circulares",
+              "keyConcepts": [
+                "aceleración centrípeta",
+                "fuerza centrípeta",
+                "velocidad angular",
+                "período y frecuencia"
+              ]
+            },
+            "de": {
+              "name": "Kreisbewegung",
+              "description": "Erkunden Sie die gleichförmige Kreisbewegung, die Zentripetalbeschleunigung und die Kräfte, die zur Aufrechterhaltung kreisförmiger Bahnen erforderlich sind",
+              "keyConcepts": [
+                "Zentripetalbeschleunigung",
+                "Zentripetalkraft",
+                "Winkelgeschwindigkeit",
+                "Periode und Frequenz"
+              ]
+            },
+            "fr": {
+              "name": "Mouvement circulaire",
+              "description": "Explorez le mouvement circulaire uniforme, l'accélération centripète et les forces associées",
+              "keyConcepts": [
+                "accélération centripète",
+                "force centripète",
+                "vitesse angulaire",
+                "période et fréquence"
+              ]
+            },
+            "ja": {
+              "name": "円運動",
+              "description": "等速円運動、向心加速度、向心力の概念を理解する",
+              "keyConcepts": [
+                "向心加速度",
+                "向心力",
+                "角速度",
+                "周期と振動数"
+              ]
+            },
+            "cs": {
+              "name": "Pohyb po kružnici",
+              "description": "Prozkoumejte rovnoměrný pohyb po kružnici, dostředivé zrychlení a síly potřebné k udržení kruhové dráhy",
+              "keyConcepts": [
+                "dostředivé zrychlení",
+                "dostředivá síla",
+                "úhlová rychlost",
+                "perioda a frekvence"
+              ]
+            },
+            "hi": {
+              "name": "वृत्तीय गति",
+              "description": "एकसमान वृत्तीय गति, अभिकेंद्री त्वरण और वृत्तीय पथ बनाए रखने के लिए आवश्यक बलों का अन्वेषण करें",
+              "keyConcepts": [
+                "अभिकेन्द्रीय त्वरण",
+                "अभिकेन्द्रीय बल",
+                "कोणीय वेग",
+                "आवर्तकाल और आवृत्ति"
+              ]
+            },
+            "ar": {
+              "name": "الحركة الدائرية",
+              "description": "فهم التسارع المركزي والقوة الجاذبة المركزية في الحركة الدائرية المنتظمة وتطبيقاتها",
+              "keyConcepts": [
+                "التسارع المركزي",
+                "القوة الجاذبة المركزية",
+                "السرعة الزاوية",
+                "الدورة والتردد"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "centripetal acceleration",
+            "centripetal force",
+            "angular velocity",
+            "period and frequency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forces-newtons-laws",
+      "translations": {
+        "en": {
+          "name": "Forces & Newton's Laws",
+          "description": "Master Newton's three laws of motion and learn how to analyze forces acting on objects"
+        },
+        "ru": {
+          "name": "Силы и законы Ньютона",
+          "description": "Освойте три закона движения Ньютона и научитесь анализировать силы, действующие на тела"
+        },
+        "zh": {
+          "name": "力与牛顿定律",
+          "description": "掌握牛顿三大运动定律，学习如何分析作用在物体上的力"
+        },
+        "es": {
+          "name": "Fuerzas y leyes de Newton",
+          "description": "Domine las tres leyes del movimiento de Newton y aprenda a analizar las fuerzas que actúan sobre los objetos"
+        },
+        "de": {
+          "name": "Kräfte und Newtonsche Gesetze",
+          "description": "Beherrschen Sie Newtons drei Bewegungsgesetze und lernen Sie, die auf Objekte wirkenden Kräfte zu analysieren"
+        },
+        "fr": {
+          "name": "Forces et lois de Newton",
+          "description": "Maîtrisez les trois lois de Newton et leur application à l'analyse des forces et du mouvement"
+        },
+        "ja": {
+          "name": "力とニュートンの法則",
+          "description": "ニュートンの三法則、慣性、摩擦力、抗力の概念と応用を学ぶ"
+        },
+        "cs": {
+          "name": "Síly a Newtonovy zákony",
+          "description": "Osvojte si tři Newtonovy zákony pohybu a naučte se analyzovat síly působící na tělesa"
+        },
+        "hi": {
+          "name": "बल और न्यूटन के नियम",
+          "description": "न्यूटन के गति के तीन नियमों में निपुणता प्राप्त करें और वस्तुओं पर लगने वाले बलों का विश्लेषण करना सीखें"
+        },
+        "ar": {
+          "name": "القوى وقوانين نيوتن",
+          "description": "ادرس قوانين نيوتن الثلاثة للحركة وتطبيقاتها على الاحتكاك والجاذبية والقوى في الحياة اليومية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "newtons-first-law",
+          "translations": {
+            "en": {
+              "name": "Newton's First Law & Inertia",
+              "description": "Learn the law of inertia and understand why objects resist changes in their state of motion",
+              "keyConcepts": [
+                "inertia",
+                "net force",
+                "equilibrium",
+                "reference frames"
+              ]
+            },
+            "ru": {
+              "name": "Первый закон Ньютона и инерция",
+              "description": "Изучите закон инерции и поймите, почему тела сопротивляются изменению своего состояния движения",
+              "keyConcepts": [
+                "инерция",
+                "результирующая сила",
+                "равновесие",
+                "системы отсчёта"
+              ]
+            },
+            "zh": {
+              "name": "牛顿第一定律与惯性",
+              "description": "学习惯性定律，理解物体为什么会抵抗运动状态的改变",
+              "keyConcepts": [
+                "惯性",
+                "合力",
+                "平衡",
+                "参考系"
+              ]
+            },
+            "es": {
+              "name": "Primera ley de Newton e inercia",
+              "description": "Aprenda la ley de la inercia y comprenda por qué los objetos resisten cambios en su estado de movimiento",
+              "keyConcepts": [
+                "inercia",
+                "fuerza neta",
+                "equilibrio",
+                "marcos de referencia"
+              ]
+            },
+            "de": {
+              "name": "Erstes Newtonsches Gesetz und Trägheit",
+              "description": "Erlernen Sie das Trägheitsgesetz und verstehen Sie, warum Objekte Änderungen ihres Bewegungszustands widerstehen",
+              "keyConcepts": [
+                "Trägheit",
+                "Gesamtkraft",
+                "Gleichgewicht",
+                "Bezugssysteme"
+              ]
+            },
+            "fr": {
+              "name": "Première loi de Newton et inertie",
+              "description": "Comprenez le principe d'inertie et les conditions d'équilibre d'un corps au repos ou en mouvement rectiligne uniforme",
+              "keyConcepts": [
+                "inertie",
+                "force résultante",
+                "équilibre",
+                "référentiels"
+              ]
+            },
+            "ja": {
+              "name": "ニュートンの第一法則と慣性",
+              "description": "慣性の法則を理解し、力がつり合った状態の物体の振る舞いを分析する",
+              "keyConcepts": [
+                "慣性",
+                "合力",
+                "平衡",
+                "慣性系"
+              ]
+            },
+            "cs": {
+              "name": "Newtonův první zákon a setrvačnost",
+              "description": "Naučte se zákon setrvačnosti a pochopte, proč tělesa odolávají změnám svého pohybového stavu",
+              "keyConcepts": [
+                "setrvačnost",
+                "výsledná síla",
+                "rovnováha",
+                "vztažné soustavy"
+              ]
+            },
+            "hi": {
+              "name": "न्यूटन का पहला नियम और जड़त्व",
+              "description": "जड़त्व का नियम सीखें और समझें कि वस्तुएँ अपनी गति की अवस्था में परिवर्तन का प्रतिरोध क्यों करती हैं",
+              "keyConcepts": [
+                "जड़त्व",
+                "नेट बल",
+                "संतुलन",
+                "निर्देश तंत्र"
+              ]
+            },
+            "ar": {
+              "name": "قانون نيوتن الأول والقصور الذاتي",
+              "description": "فهم مبدأ القصور الذاتي وقانون نيوتن الأول، وكيف يبقى الجسم في حالة سكون أو حركة منتظمة ما لم تؤثر عليه قوة خارجية",
+              "keyConcepts": [
+                "القصور الذاتي",
+                "القوة المحصلة",
+                "التوازن",
+                "الأطر المرجعية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "inertia",
+            "net force",
+            "equilibrium",
+            "reference frames"
+          ]
+        },
+        {
+          "id": "newtons-second-law",
+          "translations": {
+            "en": {
+              "name": "Newton's Second Law",
+              "description": "Explore the relationship between force, mass, and acceleration, and learn to apply F = ma",
+              "keyConcepts": [
+                "F = ma",
+                "net force",
+                "mass vs weight",
+                "free-body diagrams"
+              ]
+            },
+            "ru": {
+              "name": "Второй закон Ньютона",
+              "description": "Изучите взаимосвязь между силой, массой и ускорением и научитесь применять закон F = ma",
+              "keyConcepts": [
+                "F = ma",
+                "результирующая сила",
+                "масса и вес",
+                "диаграммы свободного тела"
+              ]
+            },
+            "zh": {
+              "name": "牛顿第二定律",
+              "description": "探索力、质量和加速度之间的关系，学习应用 F = ma",
+              "keyConcepts": [
+                "F = ma",
+                "合力",
+                "质量与重力",
+                "受力分析图"
+              ]
+            },
+            "es": {
+              "name": "Segunda ley de Newton",
+              "description": "Explore la relación entre fuerza, masa y aceleración, y aprenda a aplicar F = ma",
+              "keyConcepts": [
+                "F = ma",
+                "fuerza neta",
+                "masa vs peso",
+                "diagramas de cuerpo libre"
+              ]
+            },
+            "de": {
+              "name": "Zweites Newtonsches Gesetz",
+              "description": "Erforschen Sie den Zusammenhang zwischen Kraft, Masse und Beschleunigung und lernen Sie, F = ma anzuwenden",
+              "keyConcepts": [
+                "F = ma",
+                "Gesamtkraft",
+                "Masse vs. Gewicht",
+                "Freikörperbilder"
+              ]
+            },
+            "fr": {
+              "name": "Deuxième loi de Newton",
+              "description": "Appliquez la relation fondamentale de la dynamique F = ma pour résoudre des problèmes de forces et d'accélération",
+              "keyConcepts": [
+                "F = ma",
+                "force résultante",
+                "masse vs poids",
+                "diagrammes de corps libre"
+              ]
+            },
+            "ja": {
+              "name": "ニュートンの第二法則",
+              "description": "F=maの法則と自由物体図を用いた問題解決を学ぶ",
+              "keyConcepts": [
+                "F = ma",
+                "合力",
+                "質量と重量",
+                "自由体図"
+              ]
+            },
+            "cs": {
+              "name": "Newtonův druhý zákon",
+              "description": "Prozkoumejte vztah mezi silou, hmotností a zrychlením a naučte se aplikovat F = ma",
+              "keyConcepts": [
+                "F = ma",
+                "výsledná síla",
+                "hmotnost vs. tíha",
+                "diagramy volného tělesa"
+              ]
+            },
+            "hi": {
+              "name": "न्यूटन का दूसरा नियम",
+              "description": "बल, द्रव्यमान और त्वरण के बीच संबंध का अन्वेषण करें, और F = ma लागू करना सीखें",
+              "keyConcepts": [
+                "F = ma",
+                "नेट बल",
+                "द्रव्यमान बनाम भार",
+                "मुक्त-वस्तु आरेख"
+              ]
+            },
+            "ar": {
+              "name": "قانون نيوتن الثاني",
+              "description": "دراسة العلاقة بين القوة والكتلة والتسارع (F=ma)، ورسم مخططات الجسم الحر وحل مسائل الديناميكا",
+              "keyConcepts": [
+                "F = ma",
+                "القوة المحصلة",
+                "الكتلة مقابل الوزن",
+                "مخططات الجسم الحر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "F = ma",
+            "net force",
+            "mass vs weight",
+            "free-body diagrams"
+          ]
+        },
+        {
+          "id": "newtons-third-law",
+          "translations": {
+            "en": {
+              "name": "Newton's Third Law & Applications",
+              "description": "Understand action-reaction pairs and apply Newton's laws to real-world scenarios",
+              "keyConcepts": [
+                "action-reaction pairs",
+                "tension",
+                "normal force",
+                "applied force problems"
+              ]
+            },
+            "ru": {
+              "name": "Третий закон Ньютона и его применение",
+              "description": "Поймите пары действие-противодействие и применяйте законы Ньютона к реальным задачам",
+              "keyConcepts": [
+                "пары действие-противодействие",
+                "натяжение",
+                "сила нормальной реакции",
+                "задачи на приложенные силы"
+              ]
+            },
+            "zh": {
+              "name": "牛顿第三定律与应用",
+              "description": "理解作用力与反作用力，并将牛顿定律应用于实际场景",
+              "keyConcepts": [
+                "作用力与反作用力",
+                "张力",
+                "法向力",
+                "外力问题"
+              ]
+            },
+            "es": {
+              "name": "Tercera ley de Newton y aplicaciones",
+              "description": "Comprenda los pares de acción y reacción y aplique las leyes de Newton a escenarios reales",
+              "keyConcepts": [
+                "pares acción-reacción",
+                "tensión",
+                "fuerza normal",
+                "problemas de fuerzas aplicadas"
+              ]
+            },
+            "de": {
+              "name": "Drittes Newtonsches Gesetz und Anwendungen",
+              "description": "Verstehen Sie Actio-Reactio-Paare und wenden Sie die Newtonschen Gesetze auf reale Szenarien an",
+              "keyConcepts": [
+                "Actio und Reactio",
+                "Seilkraft",
+                "Normalkraft",
+                "Aufgaben mit angewandten Kräften"
+              ]
+            },
+            "fr": {
+              "name": "Troisième loi de Newton et applications",
+              "description": "Étudiez le principe d'action-réaction et ses applications dans des situations concrètes",
+              "keyConcepts": [
+                "paires action-réaction",
+                "tension",
+                "force normale",
+                "problèmes de forces appliquées"
+              ]
+            },
+            "ja": {
+              "name": "ニュートンの第三法則と応用",
+              "description": "作用・反作用の法則を理解し、多物体系の力学問題に適用する",
+              "keyConcepts": [
+                "作用・反作用の対",
+                "張力",
+                "垂直抗力",
+                "外力の問題"
+              ]
+            },
+            "cs": {
+              "name": "Newtonův třetí zákon a aplikace",
+              "description": "Pochopte páry akce a reakce a aplikujte Newtonovy zákony na reálné situace",
+              "keyConcepts": [
+                "páry akce-reakce",
+                "tahová síla",
+                "normálová síla",
+                "úlohy s působícími silami"
+              ]
+            },
+            "hi": {
+              "name": "न्यूटन का तीसरा नियम और अनुप्रयोग",
+              "description": "क्रिया-प्रतिक्रिया युग्मों को समझें और न्यूटन के नियमों को वास्तविक परिदृश्यों पर लागू करें",
+              "keyConcepts": [
+                "क्रिया-प्रतिक्रिया युग्म",
+                "तनाव",
+                "अभिलम्ब बल",
+                "अनुप्रयुक्त बल की समस्याएँ"
+              ]
+            },
+            "ar": {
+              "name": "قانون نيوتن الثالث وتطبيقاته",
+              "description": "فهم أزواج الفعل ورد الفعل وتطبيق قوانين نيوتن الثلاثة على أنظمة فيزيائية متنوعة",
+              "keyConcepts": [
+                "أزواج الفعل وردّ الفعل",
+                "الشد",
+                "القوة العمودية",
+                "مسائل القوى المطبّقة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "action-reaction pairs",
+            "tension",
+            "normal force",
+            "applied force problems"
+          ]
+        },
+        {
+          "id": "friction-drag",
+          "translations": {
+            "en": {
+              "name": "Friction & Drag Forces",
+              "description": "Study static and kinetic friction, air resistance, and their effects on motion",
+              "keyConcepts": [
+                "static friction",
+                "kinetic friction",
+                "coefficient of friction",
+                "air resistance",
+                "terminal velocity"
+              ]
+            },
+            "ru": {
+              "name": "Трение и силы сопротивления",
+              "description": "Изучите статическое и кинетическое трение, сопротивление воздуха и их влияние на движение",
+              "keyConcepts": [
+                "трение покоя",
+                "трение скольжения",
+                "коэффициент трения",
+                "сопротивление воздуха",
+                "конечная скорость"
+              ]
+            },
+            "zh": {
+              "name": "摩擦力与阻力",
+              "description": "研究静摩擦力和动摩擦力、空气阻力及其对运动的影响",
+              "keyConcepts": [
+                "静摩擦力",
+                "动摩擦力",
+                "摩擦系数",
+                "空气阻力",
+                "终端速度"
+              ]
+            },
+            "es": {
+              "name": "Fricción y fuerzas de arrastre",
+              "description": "Estudie la fricción estática y cinética, la resistencia del aire y sus efectos sobre el movimiento",
+              "keyConcepts": [
+                "fricción estática",
+                "fricción cinética",
+                "coeficiente de fricción",
+                "resistencia del aire",
+                "velocidad terminal"
+              ]
+            },
+            "de": {
+              "name": "Reibung und Widerstandskräfte",
+              "description": "Untersuchen Sie Haft- und Gleitreibung, Luftwiderstand und deren Auswirkungen auf die Bewegung",
+              "keyConcepts": [
+                "Haftreibung",
+                "Gleitreibung",
+                "Reibungskoeffizient",
+                "Luftwiderstand",
+                "Endgeschwindigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Frottement et forces de traînée",
+              "description": "Analysez les forces de frottement statique et cinétique ainsi que la résistance de l'air et des fluides",
+              "keyConcepts": [
+                "frottement statique",
+                "frottement cinétique",
+                "coefficient de frottement",
+                "résistance de l'air",
+                "vitesse terminale"
+              ]
+            },
+            "ja": {
+              "name": "摩擦力と抗力",
+              "description": "静止摩擦力と動摩擦力、空気抵抗と終端速度を理解する",
+              "keyConcepts": [
+                "静止摩擦",
+                "動摩擦",
+                "摩擦係数",
+                "空気抵抗",
+                "終端速度"
+              ]
+            },
+            "cs": {
+              "name": "Tření a odporové síly",
+              "description": "Studujte statické a kinetické tření, odpor vzduchu a jejich vliv na pohyb",
+              "keyConcepts": [
+                "statické tření",
+                "kinetické tření",
+                "součinitel tření",
+                "odpor vzduchu",
+                "mezní rychlost"
+              ]
+            },
+            "hi": {
+              "name": "घर्षण और खिंचाव बल",
+              "description": "स्थैतिक और गतिज घर्षण, वायु प्रतिरोध और गति पर उनके प्रभावों का अध्ययन करें",
+              "keyConcepts": [
+                "स्थैतिक घर्षण",
+                "गतिज घर्षण",
+                "घर्षण गुणांक",
+                "वायु प्रतिरोध",
+                "सीमांत वेग"
+              ]
+            },
+            "ar": {
+              "name": "الاحتكاك وقوى السحب",
+              "description": "دراسة الاحتكاك السكوني والحركي ومقاومة الهواء وتأثيرها على الحركة في الأنظمة الواقعية",
+              "keyConcepts": [
+                "الاحتكاك السكوني",
+                "الاحتكاك الحركي",
+                "معامل الاحتكاك",
+                "مقاومة الهواء",
+                "السرعة الحدية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "static friction",
+            "kinetic friction",
+            "coefficient of friction",
+            "air resistance",
+            "terminal velocity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy-work",
+      "translations": {
+        "en": {
+          "name": "Energy & Work",
+          "description": "Learn the concepts of work, kinetic and potential energy, and the law of conservation of energy"
+        },
+        "ru": {
+          "name": "Энергия и работа",
+          "description": "Изучите понятия работы, кинетической и потенциальной энергии и закон сохранения энергии"
+        },
+        "zh": {
+          "name": "能量与功",
+          "description": "学习功、动能和势能的概念以及能量守恒定律"
+        },
+        "es": {
+          "name": "Energía y trabajo",
+          "description": "Estudie los conceptos de trabajo, energía cinética y potencial, y la ley de conservación de la energía"
+        },
+        "de": {
+          "name": "Energie und Arbeit",
+          "description": "Erlernen Sie die Konzepte von Arbeit, kinetischer und potenzieller Energie sowie den Energieerhaltungssatz"
+        },
+        "fr": {
+          "name": "Énergie et travail",
+          "description": "Explorez les concepts de travail, d'énergie et de puissance, ainsi que les principes de conservation de l'énergie"
+        },
+        "ja": {
+          "name": "エネルギーと仕事",
+          "description": "仕事、仕事率、運動エネルギー、位置エネルギー、エネルギー保存則を学ぶ"
+        },
+        "cs": {
+          "name": "Energie a práce",
+          "description": "Naučte se pojmy práce, kinetické a potenciální energie a zákon zachování energie"
+        },
+        "hi": {
+          "name": "ऊर्जा और कार्य",
+          "description": "कार्य, गतिज और स्थितिज ऊर्जा और ऊर्जा संरक्षण के नियम की अवधारणाएँ सीखें"
+        },
+        "ar": {
+          "name": "الطاقة والشغل",
+          "description": "فهم مفاهيم الشغل والطاقة والقدرة ومبدأ حفظ الطاقة وتطبيقاتها في الأنظمة الميكانيكية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "work-power",
+          "translations": {
+            "en": {
+              "name": "Work & Power",
+              "description": "Define work done by a force and understand power as the rate of doing work",
+              "keyConcepts": [
+                "work",
+                "joule",
+                "power",
+                "watt",
+                "work done by variable forces"
+              ]
+            },
+            "ru": {
+              "name": "Работа и мощность",
+              "description": "Определите работу, совершаемую силой, и поймите мощность как скорость совершения работы",
+              "keyConcepts": [
+                "работа",
+                "джоуль",
+                "мощность",
+                "ватт",
+                "работа переменной силы"
+              ]
+            },
+            "zh": {
+              "name": "功与功率",
+              "description": "定义力所做的功，并理解功率作为做功速率的含义",
+              "keyConcepts": [
+                "功",
+                "焦耳",
+                "功率",
+                "瓦特",
+                "变力做功"
+              ]
+            },
+            "es": {
+              "name": "Trabajo y potencia",
+              "description": "Defina el trabajo realizado por una fuerza y comprenda la potencia como la tasa de realización de trabajo",
+              "keyConcepts": [
+                "trabajo",
+                "julio",
+                "potencia",
+                "vatio",
+                "trabajo realizado por fuerzas variables"
+              ]
+            },
+            "de": {
+              "name": "Arbeit und Leistung",
+              "description": "Definieren Sie die von einer Kraft verrichtete Arbeit und verstehen Sie Leistung als die Rate der Arbeitsverrichtung",
+              "keyConcepts": [
+                "Arbeit",
+                "Joule",
+                "Leistung",
+                "Watt",
+                "Arbeit bei veränderlicher Kraft"
+              ]
+            },
+            "fr": {
+              "name": "Travail et puissance",
+              "description": "Comprenez les définitions physiques du travail et de la puissance et appliquez-les à des systèmes mécaniques",
+              "keyConcepts": [
+                "travail",
+                "joule",
+                "puissance",
+                "watt",
+                "travail d'une force variable"
+              ]
+            },
+            "ja": {
+              "name": "仕事と仕事率",
+              "description": "仕事の定義、仕事-エネルギー定理、仕事率の概念を学ぶ",
+              "keyConcepts": [
+                "仕事",
+                "ジュール",
+                "仕事率",
+                "ワット",
+                "変力による仕事"
+              ]
+            },
+            "cs": {
+              "name": "Práce a výkon",
+              "description": "Definujte práci vykonanou silou a pochopte výkon jako rychlost konání práce",
+              "keyConcepts": [
+                "práce",
+                "joule",
+                "výkon",
+                "watt",
+                "práce proměnné síly"
+              ]
+            },
+            "hi": {
+              "name": "कार्य और शक्ति",
+              "description": "बल द्वारा किए गए कार्य को परिभाषित करें और शक्ति को कार्य करने की दर के रूप में समझें",
+              "keyConcepts": [
+                "कार्य",
+                "जूल",
+                "शक्ति",
+                "वॉट",
+                "परिवर्ती बल द्वारा कार्य"
+              ]
+            },
+            "ar": {
+              "name": "الشغل والقدرة",
+              "description": "حساب الشغل المبذول بواسطة القوى الثابتة والمتغيرة، وفهم القدرة كمعدل إنجاز الشغل",
+              "keyConcepts": [
+                "الشغل",
+                "الجول",
+                "القدرة",
+                "الواط",
+                "الشغل بقوى متغيرة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "work",
+            "joule",
+            "power",
+            "watt",
+            "work done by variable forces"
+          ]
+        },
+        {
+          "id": "kinetic-potential-energy",
+          "translations": {
+            "en": {
+              "name": "Kinetic & Potential Energy",
+              "description": "Distinguish between kinetic energy and various forms of potential energy including gravitational and elastic",
+              "keyConcepts": [
+                "kinetic energy",
+                "gravitational potential energy",
+                "elastic potential energy",
+                "work-energy theorem"
+              ]
+            },
+            "ru": {
+              "name": "Кинетическая и потенциальная энергия",
+              "description": "Различайте кинетическую энергию и различные формы потенциальной энергии, включая гравитационную и упругую",
+              "keyConcepts": [
+                "кинетическая энергия",
+                "гравитационная потенциальная энергия",
+                "упругая потенциальная энергия",
+                "теорема о кинетической энергии"
+              ]
+            },
+            "zh": {
+              "name": "动能与势能",
+              "description": "区分动能和各种形式的势能，包括重力势能和弹性势能",
+              "keyConcepts": [
+                "动能",
+                "重力势能",
+                "弹性势能",
+                "动能定理"
+              ]
+            },
+            "es": {
+              "name": "Energía cinética y potencial",
+              "description": "Distinga entre la energía cinética y las diversas formas de energía potencial, incluyendo la gravitatoria y la elástica",
+              "keyConcepts": [
+                "energía cinética",
+                "energía potencial gravitatoria",
+                "energía potencial elástica",
+                "teorema trabajo-energía"
+              ]
+            },
+            "de": {
+              "name": "Kinetische und potenzielle Energie",
+              "description": "Unterscheiden Sie zwischen kinetischer Energie und verschiedenen Formen potenzieller Energie, einschließlich Gravitations- und elastischer Energie",
+              "keyConcepts": [
+                "kinetische Energie",
+                "Gravitationspotentialenergie",
+                "elastische potentielle Energie",
+                "Arbeit-Energie-Theorem"
+              ]
+            },
+            "fr": {
+              "name": "Énergie cinétique et potentielle",
+              "description": "Étudiez les formes d'énergie cinétique et potentielle et les transformations entre elles",
+              "keyConcepts": [
+                "énergie cinétique",
+                "énergie potentielle gravitationnelle",
+                "énergie potentielle élastique",
+                "théorème de l'énergie cinétique"
+              ]
+            },
+            "ja": {
+              "name": "運動エネルギーと位置エネルギー",
+              "description": "運動エネルギー、重力による位置エネルギー、弾性位置エネルギーを学ぶ",
+              "keyConcepts": [
+                "運動エネルギー",
+                "重力ポテンシャルエネルギー",
+                "弾性ポテンシャルエネルギー",
+                "仕事-エネルギーの定理"
+              ]
+            },
+            "cs": {
+              "name": "Kinetická a potenciální energie",
+              "description": "Rozlišujte mezi kinetickou energií a různými formami potenciální energie včetně gravitační a pružné",
+              "keyConcepts": [
+                "kinetická energie",
+                "gravitační potenciální energie",
+                "elastická potenciální energie",
+                "věta o práci a energii"
+              ]
+            },
+            "hi": {
+              "name": "गतिज और स्थितिज ऊर्जा",
+              "description": "गतिज ऊर्जा और स्थितिज ऊर्जा के विभिन्न रूपों — गुरुत्वीय और प्रत्यास्थ — में अंतर करें",
+              "keyConcepts": [
+                "गतिज ऊर्जा",
+                "गुरुत्वीय स्थितिज ऊर्जा",
+                "प्रत्यास्थ स्थितिज ऊर्जा",
+                "कार्य-ऊर्जा प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "الطاقة الحركية والكامنة",
+              "description": "افهم أشكال الطاقة الميكانيكية وكيفية التحويل بين الطاقة الحركية والطاقة الكامنة",
+              "keyConcepts": [
+                "الطاقة الحركية",
+                "طاقة الوضع الجاذبية",
+                "طاقة الوضع المرنة",
+                "نظرية الشغل والطاقة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "kinetic energy",
+            "gravitational potential energy",
+            "elastic potential energy",
+            "work-energy theorem"
+          ]
+        },
+        {
+          "id": "conservation-of-energy",
+          "translations": {
+            "en": {
+              "name": "Conservation of Energy",
+              "description": "Apply the law of conservation of energy to mechanical systems and understand energy transformations",
+              "keyConcepts": [
+                "conservation of energy",
+                "mechanical energy",
+                "energy dissipation",
+                "conservative forces"
+              ]
+            },
+            "ru": {
+              "name": "Закон сохранения энергии",
+              "description": "Примените закон сохранения энергии к механическим системам и поймите преобразования энергии",
+              "keyConcepts": [
+                "закон сохранения энергии",
+                "механическая энергия",
+                "рассеяние энергии",
+                "консервативные силы"
+              ]
+            },
+            "zh": {
+              "name": "能量守恒",
+              "description": "将能量守恒定律应用于力学系统并理解能量转化",
+              "keyConcepts": [
+                "能量守恒",
+                "机械能",
+                "能量耗散",
+                "保守力"
+              ]
+            },
+            "es": {
+              "name": "Conservación de la energía",
+              "description": "Aplique la ley de conservación de la energía a sistemas mecánicos y comprenda las transformaciones energéticas",
+              "keyConcepts": [
+                "conservación de la energía",
+                "energía mecánica",
+                "disipación de energía",
+                "fuerzas conservativas"
+              ]
+            },
+            "de": {
+              "name": "Energieerhaltung",
+              "description": "Wenden Sie den Energieerhaltungssatz auf mechanische Systeme an und verstehen Sie Energieumwandlungen",
+              "keyConcepts": [
+                "Energieerhaltung",
+                "mechanische Energie",
+                "Energiedissipation",
+                "konservative Kräfte"
+              ]
+            },
+            "fr": {
+              "name": "Conservation de l'énergie",
+              "description": "Appliquez le principe de conservation de l'énergie pour résoudre des problèmes de mécanique",
+              "keyConcepts": [
+                "conservation de l'énergie",
+                "énergie mécanique",
+                "dissipation d'énergie",
+                "forces conservatives"
+              ]
+            },
+            "ja": {
+              "name": "エネルギー保存則",
+              "description": "力学的エネルギー保存則を理解し、さまざまな系に適用する",
+              "keyConcepts": [
+                "エネルギー保存則",
+                "力学的エネルギー",
+                "エネルギー散逸",
+                "保存力"
+              ]
+            },
+            "cs": {
+              "name": "Zákon zachování energie",
+              "description": "Aplikujte zákon zachování energie na mechanické systémy a pochopte přeměny energie",
+              "keyConcepts": [
+                "zákon zachování energie",
+                "mechanická energie",
+                "disipace energie",
+                "konzervativní síly"
+              ]
+            },
+            "hi": {
+              "name": "ऊर्जा संरक्षण",
+              "description": "ऊर्जा संरक्षण के नियम को यांत्रिक प्रणालियों पर लागू करें और ऊर्जा रूपांतरणों को समझें",
+              "keyConcepts": [
+                "ऊर्जा संरक्षण",
+                "यांत्रिक ऊर्जा",
+                "ऊर्जा क्षय",
+                "संरक्षी बल"
+              ]
+            },
+            "ar": {
+              "name": "حفظ الطاقة",
+              "description": "طبّق مبدأ حفظ الطاقة الميكانيكية على مسائل متنوعة تشمل القوى المحافظة وغير المحافظة",
+              "keyConcepts": [
+                "حفظ الطاقة",
+                "الطاقة الميكانيكية",
+                "تبديد الطاقة",
+                "القوى المحافظة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "conservation of energy",
+            "mechanical energy",
+            "energy dissipation",
+            "conservative forces"
+          ]
+        },
+        {
+          "id": "simple-machines",
+          "translations": {
+            "en": {
+              "name": "Simple Machines & Efficiency",
+              "description": "Explore levers, pulleys, inclined planes, and the concept of mechanical advantage and efficiency",
+              "keyConcepts": [
+                "lever",
+                "pulley",
+                "inclined plane",
+                "mechanical advantage",
+                "efficiency"
+              ]
+            },
+            "ru": {
+              "name": "Простые механизмы и эффективность",
+              "description": "Изучите рычаги, блоки, наклонные плоскости и понятия механического преимущества и коэффициента полезного действия",
+              "keyConcepts": [
+                "рычаг",
+                "блок",
+                "наклонная плоскость",
+                "механическое преимущество",
+                "КПД"
+              ]
+            },
+            "zh": {
+              "name": "简单机械与效率",
+              "description": "探索杠杆、滑轮、斜面以及机械增益和效率的概念",
+              "keyConcepts": [
+                "杠杆",
+                "滑轮",
+                "斜面",
+                "机械利益",
+                "效率"
+              ]
+            },
+            "es": {
+              "name": "Máquinas simples y eficiencia",
+              "description": "Explore palancas, poleas, planos inclinados y los conceptos de ventaja mecánica y eficiencia",
+              "keyConcepts": [
+                "palanca",
+                "polea",
+                "plano inclinado",
+                "ventaja mecánica",
+                "eficiencia"
+              ]
+            },
+            "de": {
+              "name": "Einfache Maschinen und Effizienz",
+              "description": "Erkunden Sie Hebel, Flaschenzüge, schiefe Ebenen und die Konzepte des mechanischen Vorteils und der Effizienz",
+              "keyConcepts": [
+                "Hebel",
+                "Flaschenzug",
+                "schiefe Ebene",
+                "mechanischer Vorteil",
+                "Wirkungsgrad"
+              ]
+            },
+            "fr": {
+              "name": "Machines simples et rendement",
+              "description": "Découvrez les machines simples — levier, poulie, plan incliné — et les concepts d'avantage mécanique et de rendement",
+              "keyConcepts": [
+                "levier",
+                "poulie",
+                "plan incliné",
+                "avantage mécanique",
+                "rendement"
+              ]
+            },
+            "ja": {
+              "name": "単純機械と効率",
+              "description": "てこ、滑車、斜面など、単純機械の仕組みと効率を学ぶ",
+              "keyConcepts": [
+                "てこ",
+                "滑車",
+                "斜面",
+                "力学的利得",
+                "効率"
+              ]
+            },
+            "cs": {
+              "name": "Jednoduché stroje a účinnost",
+              "description": "Prozkoumejte páky, kladky, nakloněné roviny a pojmy mechanické výhody a účinnosti",
+              "keyConcepts": [
+                "páka",
+                "kladka",
+                "nakloněná rovina",
+                "mechanická výhoda",
+                "účinnost"
+              ]
+            },
+            "hi": {
+              "name": "सरल मशीनें और दक्षता",
+              "description": "उत्तोलक, घिरनी, आनत तल और यांत्रिक लाभ तथा दक्षता की अवधारणाओं का अन्वेषण करें",
+              "keyConcepts": [
+                "उत्तोलक",
+                "घिरनी",
+                "आनत तल",
+                "यांत्रिक लाभ",
+                "दक्षता"
+              ]
+            },
+            "ar": {
+              "name": "الآلات البسيطة والكفاءة",
+              "description": "دراسة أنواع الآلات البسيطة كالرافعة والبكرة والمستوى المائل، وحساب الميزة الميكانيكية والكفاءة",
+              "keyConcepts": [
+                "الرافعة",
+                "البكرة",
+                "المستوى المائل",
+                "الميزة الميكانيكية",
+                "الكفاءة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "lever",
+            "pulley",
+            "inclined plane",
+            "mechanical advantage",
+            "efficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "momentum-collisions",
+      "translations": {
+        "en": {
+          "name": "Momentum & Collisions",
+          "description": "Study linear momentum, impulse, and the conservation of momentum in collision scenarios"
+        },
+        "ru": {
+          "name": "Импульс и столкновения",
+          "description": "Изучите линейный импульс, импульс силы и закон сохранения импульса в задачах на столкновения"
+        },
+        "zh": {
+          "name": "动量与碰撞",
+          "description": "研究线动量、冲量以及碰撞情景中的动量守恒"
+        },
+        "es": {
+          "name": "Cantidad de movimiento y colisiones",
+          "description": "Estudie la cantidad de movimiento lineal, el impulso y la conservación de la cantidad de movimiento en escenarios de colisión"
+        },
+        "de": {
+          "name": "Impuls und Stöße",
+          "description": "Untersuchen Sie den linearen Impuls, den Kraftstoß und die Impulserhaltung bei Stoßvorgängen"
+        },
+        "fr": {
+          "name": "Quantité de mouvement et collisions",
+          "description": "Étudiez la conservation de la quantité de mouvement et analysez les différents types de collisions"
+        },
+        "ja": {
+          "name": "運動量と衝突",
+          "description": "運動量と力積、運動量保存則、弾性・非弾性衝突、重心を学ぶ"
+        },
+        "cs": {
+          "name": "Hybnost a srážky",
+          "description": "Studujte lineární hybnost, impuls a zákon zachování hybnosti při srážkách"
+        },
+        "hi": {
+          "name": "संवेग और टक्कर",
+          "description": "रैखिक संवेग, आवेग और टक्कर परिदृश्यों में संवेग के संरक्षण का अध्ययन करें"
+        },
+        "ar": {
+          "name": "كمية الحركة والتصادمات",
+          "description": "فهم مفهوم كمية الحركة الخطية والدفع ومبدأ حفظ كمية الحركة وتطبيقها على أنواع التصادمات المختلفة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "linear-momentum-impulse",
+          "translations": {
+            "en": {
+              "name": "Linear Momentum & Impulse",
+              "description": "Define momentum and impulse, and understand the impulse-momentum theorem",
+              "keyConcepts": [
+                "momentum",
+                "impulse",
+                "impulse-momentum theorem",
+                "force and time"
+              ]
+            },
+            "ru": {
+              "name": "Линейный импульс и импульс силы",
+              "description": "Определите импульс тела и импульс силы и поймите теорему об импульсе",
+              "keyConcepts": [
+                "импульс",
+                "импульс силы",
+                "теорема об импульсе",
+                "сила и время"
+              ]
+            },
+            "zh": {
+              "name": "线动量与冲量",
+              "description": "定义动量和冲量，理解动量定理",
+              "keyConcepts": [
+                "动量",
+                "冲量",
+                "动量定理",
+                "力与时间"
+              ]
+            },
+            "es": {
+              "name": "Cantidad de movimiento lineal e impulso",
+              "description": "Defina la cantidad de movimiento y el impulso, y comprenda el teorema del impulso y la cantidad de movimiento",
+              "keyConcepts": [
+                "cantidad de movimiento",
+                "impulso",
+                "teorema impulso-cantidad de movimiento",
+                "fuerza y tiempo"
+              ]
+            },
+            "de": {
+              "name": "Linearer Impuls und Kraftstoß",
+              "description": "Definieren Sie Impuls und Kraftstoß und verstehen Sie den Impuls-Kraft-Stoß-Satz",
+              "keyConcepts": [
+                "Impuls",
+                "Kraftstoß",
+                "Impulserhaltungssatz",
+                "Kraft und Zeit"
+              ]
+            },
+            "fr": {
+              "name": "Quantité de mouvement linéaire et impulsion",
+              "description": "Comprenez les concepts de quantité de mouvement et d'impulsion et leur relation avec les forces",
+              "keyConcepts": [
+                "quantité de mouvement",
+                "impulsion",
+                "théorème de l'impulsion",
+                "force et temps"
+              ]
+            },
+            "ja": {
+              "name": "運動量と力積",
+              "description": "運動量の定義、力積と運動量変化の関係を学ぶ",
+              "keyConcepts": [
+                "運動量",
+                "力積",
+                "力積-運動量の定理",
+                "力と時間"
+              ]
+            },
+            "cs": {
+              "name": "Lineární hybnost a impuls",
+              "description": "Definujte hybnost a impuls a pochopte větu o impulsu hybnosti",
+              "keyConcepts": [
+                "hybnost",
+                "impuls síly",
+                "věta o hybnosti",
+                "síla a čas"
+              ]
+            },
+            "hi": {
+              "name": "रैखिक संवेग और आवेग",
+              "description": "संवेग और आवेग को परिभाषित करें, और आवेग-संवेग प्रमेय को समझें",
+              "keyConcepts": [
+                "संवेग",
+                "आवेग",
+                "आवेग-संवेग प्रमेय",
+                "बल और समय"
+              ]
+            },
+            "ar": {
+              "name": "كمية الحركة الخطية والدفع",
+              "description": "تعريف كمية الحركة الخطية والدفع والعلاقة بينهما، وتطبيقهما على مسائل القوة والزمن",
+              "keyConcepts": [
+                "كمية الحركة",
+                "الدفع",
+                "نظرية الدفع وكمية الحركة",
+                "القوة والزمن"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "momentum",
+            "impulse",
+            "impulse-momentum theorem",
+            "force and time"
+          ]
+        },
+        {
+          "id": "conservation-of-momentum",
+          "translations": {
+            "en": {
+              "name": "Conservation of Momentum",
+              "description": "Apply the law of conservation of momentum to isolated systems and multi-object interactions",
+              "keyConcepts": [
+                "conservation of momentum",
+                "isolated systems",
+                "internal vs external forces",
+                "recoil"
+              ]
+            },
+            "ru": {
+              "name": "Закон сохранения импульса",
+              "description": "Примените закон сохранения импульса к замкнутым системам и взаимодействиям нескольких тел",
+              "keyConcepts": [
+                "закон сохранения импульса",
+                "изолированные системы",
+                "внутренние и внешние силы",
+                "отдача"
+              ]
+            },
+            "zh": {
+              "name": "动量守恒",
+              "description": "将动量守恒定律应用于孤立系统和多体相互作用",
+              "keyConcepts": [
+                "动量守恒",
+                "孤立系统",
+                "内力与外力",
+                "反冲"
+              ]
+            },
+            "es": {
+              "name": "Conservación de la cantidad de movimiento",
+              "description": "Aplique la ley de conservación de la cantidad de movimiento a sistemas aislados e interacciones entre múltiples objetos",
+              "keyConcepts": [
+                "conservación de la cantidad de movimiento",
+                "sistemas aislados",
+                "fuerzas internas vs externas",
+                "retroceso"
+              ]
+            },
+            "de": {
+              "name": "Impulserhaltung",
+              "description": "Wenden Sie den Impulserhaltungssatz auf abgeschlossene Systeme und Wechselwirkungen mehrerer Körper an",
+              "keyConcepts": [
+                "Impulserhaltung",
+                "isolierte Systeme",
+                "innere vs. äußere Kräfte",
+                "Rückstoß"
+              ]
+            },
+            "fr": {
+              "name": "Conservation de la quantité de mouvement",
+              "description": "Appliquez le principe de conservation de la quantité de mouvement dans des systèmes isolés",
+              "keyConcepts": [
+                "conservation de la quantité de mouvement",
+                "systèmes isolés",
+                "forces internes vs externes",
+                "recul"
+              ]
+            },
+            "ja": {
+              "name": "運動量保存則",
+              "description": "運動量保存則の条件と適用を理解する",
+              "keyConcepts": [
+                "運動量保存則",
+                "孤立系",
+                "内力と外力",
+                "反動"
+              ]
+            },
+            "cs": {
+              "name": "Zákon zachování hybnosti",
+              "description": "Aplikujte zákon zachování hybnosti na izolované soustavy a interakce více těles",
+              "keyConcepts": [
+                "zákon zachování hybnosti",
+                "izolované soustavy",
+                "vnitřní vs. vnější síly",
+                "zpětný ráz"
+              ]
+            },
+            "hi": {
+              "name": "संवेग संरक्षण",
+              "description": "पृथक प्रणालियों और बहु-वस्तु अन्योन्यक्रियाओं पर संवेग संरक्षण का नियम लागू करें",
+              "keyConcepts": [
+                "संवेग संरक्षण",
+                "विलग निकाय",
+                "आंतरिक बनाम बाह्य बल",
+                "प्रतिक्षेप"
+              ]
+            },
+            "ar": {
+              "name": "حفظ كمية الحركة",
+              "description": "فهم مبدأ حفظ كمية الحركة في الأنظمة المعزولة وتطبيقه على التصادمات والانفجارات",
+              "keyConcepts": [
+                "حفظ كمية الحركة",
+                "الأنظمة المعزولة",
+                "القوى الداخلية مقابل الخارجية",
+                "الارتداد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "conservation of momentum",
+            "isolated systems",
+            "internal vs external forces",
+            "recoil"
+          ]
+        },
+        {
+          "id": "elastic-inelastic-collisions",
+          "translations": {
+            "en": {
+              "name": "Elastic & Inelastic Collisions",
+              "description": "Distinguish between elastic and inelastic collisions and solve collision problems in one and two dimensions",
+              "keyConcepts": [
+                "elastic collision",
+                "inelastic collision",
+                "perfectly inelastic collision",
+                "kinetic energy in collisions"
+              ]
+            },
+            "ru": {
+              "name": "Упругие и неупругие столкновения",
+              "description": "Различайте упругие и неупругие столкновения и решайте задачи на столкновения в одном и двух измерениях",
+              "keyConcepts": [
+                "упругое столкновение",
+                "неупругое столкновение",
+                "абсолютно неупругое столкновение",
+                "кинетическая энергия при столкновениях"
+              ]
+            },
+            "zh": {
+              "name": "弹性与非弹性碰撞",
+              "description": "区分弹性碰撞和非弹性碰撞，求解一维和二维碰撞问题",
+              "keyConcepts": [
+                "弹性碰撞",
+                "非弹性碰撞",
+                "完全非弹性碰撞",
+                "碰撞中的动能"
+              ]
+            },
+            "es": {
+              "name": "Colisiones elásticas e inelásticas",
+              "description": "Distinga entre colisiones elásticas e inelásticas y resuelva problemas de colisión en una y dos dimensiones",
+              "keyConcepts": [
+                "colisión elástica",
+                "colisión inelástica",
+                "colisión perfectamente inelástica",
+                "energía cinética en colisiones"
+              ]
+            },
+            "de": {
+              "name": "Elastische und inelastische Stöße",
+              "description": "Unterscheiden Sie zwischen elastischen und inelastischen Stößen und lösen Sie Stoßprobleme in einer und zwei Dimensionen",
+              "keyConcepts": [
+                "elastischer Stoß",
+                "unelastischer Stoß",
+                "vollkommen unelastischer Stoß",
+                "kinetische Energie bei Stößen"
+              ]
+            },
+            "fr": {
+              "name": "Collisions élastiques et inélastiques",
+              "description": "Analysez les collisions élastiques et inélastiques et calculez les vitesses finales des objets",
+              "keyConcepts": [
+                "collision élastique",
+                "collision inélastique",
+                "collision parfaitement inélastique",
+                "énergie cinétique dans les collisions"
+              ]
+            },
+            "ja": {
+              "name": "弾性衝突と非弾性衝突",
+              "description": "弾性衝突と完全非弾性衝突のエネルギーと運動量の関係を分析する",
+              "keyConcepts": [
+                "弾性衝突",
+                "非弾性衝突",
+                "完全非弾性衝突",
+                "衝突における運動エネルギー"
+              ]
+            },
+            "cs": {
+              "name": "Pružné a nepružné srážky",
+              "description": "Rozlišujte mezi pružnými a nepružnými srážkami a řešte úlohy o srážkách v jednom i dvou rozměrech",
+              "keyConcepts": [
+                "pružná srážka",
+                "nepružná srážka",
+                "dokonale nepružná srážka",
+                "kinetická energie při srážkách"
+              ]
+            },
+            "hi": {
+              "name": "प्रत्यास्थ और अप्रत्यास्थ टक्कर",
+              "description": "प्रत्यास्थ और अप्रत्यास्थ टक्करों में अंतर करें और एक तथा दो विमाओं में टक्कर की समस्याएँ हल करें",
+              "keyConcepts": [
+                "प्रत्यास्थ टक्कर",
+                "अप्रत्यास्थ टक्कर",
+                "पूर्ण अप्रत्यास्थ टक्कर",
+                "टक्करों में गतिज ऊर्जा"
+              ]
+            },
+            "ar": {
+              "name": "التصادمات المرنة وغير المرنة",
+              "description": "التمييز بين التصادمات المرنة وغير المرنة والتامة اللدونة، وحساب السرعات بعد التصادم",
+              "keyConcepts": [
+                "التصادم المرن",
+                "التصادم غير المرن",
+                "التصادم غير المرن تمامًا",
+                "الطاقة الحركية في التصادمات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "elastic collision",
+            "inelastic collision",
+            "perfectly inelastic collision",
+            "kinetic energy in collisions"
+          ]
+        },
+        {
+          "id": "center-of-mass",
+          "translations": {
+            "en": {
+              "name": "Center of Mass",
+              "description": "Locate the center of mass of a system and understand its motion under external forces",
+              "keyConcepts": [
+                "center of mass",
+                "center of gravity",
+                "system motion",
+                "mass distribution"
+              ]
+            },
+            "ru": {
+              "name": "Центр масс",
+              "description": "Определите положение центра масс системы и поймите его движение под действием внешних сил",
+              "keyConcepts": [
+                "центр масс",
+                "центр тяжести",
+                "движение системы",
+                "распределение масс"
+              ]
+            },
+            "zh": {
+              "name": "质心",
+              "description": "确定系统质心的位置并理解其在外力作用下的运动",
+              "keyConcepts": [
+                "质心",
+                "重心",
+                "系统运动",
+                "质量分布"
+              ]
+            },
+            "es": {
+              "name": "Centro de masa",
+              "description": "Localice el centro de masa de un sistema y comprenda su movimiento bajo fuerzas externas",
+              "keyConcepts": [
+                "centro de masa",
+                "centro de gravedad",
+                "movimiento del sistema",
+                "distribución de masa"
+              ]
+            },
+            "de": {
+              "name": "Schwerpunkt",
+              "description": "Bestimmen Sie den Schwerpunkt eines Systems und verstehen Sie seine Bewegung unter dem Einfluss äußerer Kräfte",
+              "keyConcepts": [
+                "Massenmittelpunkt",
+                "Schwerpunkt",
+                "Systembewegung",
+                "Massenverteilung"
+              ]
+            },
+            "fr": {
+              "name": "Centre de masse",
+              "description": "Localisez le centre de masse de systèmes de particules et analysez son mouvement",
+              "keyConcepts": [
+                "centre de masse",
+                "centre de gravité",
+                "mouvement du système",
+                "distribution de masse"
+              ]
+            },
+            "ja": {
+              "name": "重心",
+              "description": "重心の概念と計算方法を学び、多物体系の運動を分析する",
+              "keyConcepts": [
+                "重心",
+                "重力中心",
+                "系の運動",
+                "質量分布"
+              ]
+            },
+            "cs": {
+              "name": "Těžiště",
+              "description": "Určete polohu těžiště soustavy a pochopte jeho pohyb pod vlivem vnějších sil",
+              "keyConcepts": [
+                "těžiště",
+                "centrum tíže",
+                "pohyb soustavy",
+                "rozložení hmotnosti"
+              ]
+            },
+            "hi": {
+              "name": "द्रव्यमान केंद्र",
+              "description": "किसी प्रणाली के द्रव्यमान केंद्र का स्थान निर्धारित करें और बाहरी बलों के अंतर्गत उसकी गति को समझें",
+              "keyConcepts": [
+                "द्रव्यमान केंद्र",
+                "गुरुत्व केंद्र",
+                "निकाय गति",
+                "द्रव्यमान वितरण"
+              ]
+            },
+            "ar": {
+              "name": "مركز الكتلة",
+              "description": "حساب مركز كتلة الأنظمة المكونة من عدة أجسام وفهم حركته وعلاقته بالقوى الخارجية",
+              "keyConcepts": [
+                "مركز الكتلة",
+                "مركز الثقل",
+                "حركة المنظومة",
+                "توزيع الكتلة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "center of mass",
+            "center of gravity",
+            "system motion",
+            "mass distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waves-sound",
+      "translations": {
+        "en": {
+          "name": "Waves & Sound",
+          "description": "Investigate the properties of mechanical waves, sound propagation, and wave phenomena"
+        },
+        "ru": {
+          "name": "Волны и звук",
+          "description": "Исследуйте свойства механических волн, распространение звука и волновые явления"
+        },
+        "zh": {
+          "name": "波动与声学",
+          "description": "研究机械波的性质、声音的传播以及波动现象"
+        },
+        "es": {
+          "name": "Ondas y sonido",
+          "description": "Investigue las propiedades de las ondas mecánicas, la propagación del sonido y los fenómenos ondulatorios"
+        },
+        "de": {
+          "name": "Wellen und Schall",
+          "description": "Untersuchen Sie die Eigenschaften mechanischer Wellen, die Schallausbreitung und Wellenphänomene"
+        },
+        "fr": {
+          "name": "Ondes et son",
+          "description": "Explorez les propriétés des ondes mécaniques et les phénomènes associés au son"
+        },
+        "ja": {
+          "name": "波動と音",
+          "description": "波の性質、音波の物理学、共鳴現象、ドップラー効果を学ぶ"
+        },
+        "cs": {
+          "name": "Vlnění a zvuk",
+          "description": "Zkoumejte vlastnosti mechanických vln, šíření zvuku a vlnové jevy"
+        },
+        "hi": {
+          "name": "तरंगें और ध्वनि",
+          "description": "यांत्रिक तरंगों के गुणों, ध्वनि के प्रसारण और तरंग घटनाओं की जाँच करें"
+        },
+        "ar": {
+          "name": "الموجات والصوت",
+          "description": "استكشف خصائص الموجات والظواهر الموجية بما في ذلك الصوت وتأثير دوبلر والتداخل والرنين"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "wave-properties",
+          "translations": {
+            "en": {
+              "name": "Wave Properties",
+              "description": "Learn the fundamental characteristics of waves including amplitude, wavelength, frequency, and wave speed",
+              "keyConcepts": [
+                "amplitude",
+                "wavelength",
+                "frequency",
+                "wave speed",
+                "transverse vs longitudinal waves"
+              ]
+            },
+            "ru": {
+              "name": "Свойства волн",
+              "description": "Изучите фундаментальные характеристики волн, включая амплитуду, длину волны, частоту и скорость волны",
+              "keyConcepts": [
+                "амплитуда",
+                "длина волны",
+                "частота",
+                "скорость волны",
+                "поперечные и продольные волны"
+              ]
+            },
+            "zh": {
+              "name": "波的性质",
+              "description": "学习波的基本特征，包括振幅、波长、频率和波速",
+              "keyConcepts": [
+                "振幅",
+                "波长",
+                "频率",
+                "波速",
+                "横波与纵波"
+              ]
+            },
+            "es": {
+              "name": "Propiedades de las ondas",
+              "description": "Aprenda las características fundamentales de las ondas, incluyendo amplitud, longitud de onda, frecuencia y velocidad de onda",
+              "keyConcepts": [
+                "amplitud",
+                "longitud de onda",
+                "frecuencia",
+                "velocidad de onda",
+                "ondas transversales vs longitudinales"
+              ]
+            },
+            "de": {
+              "name": "Welleneigenschaften",
+              "description": "Erlernen Sie die grundlegenden Eigenschaften von Wellen, einschließlich Amplitude, Wellenlänge, Frequenz und Ausbreitungsgeschwindigkeit",
+              "keyConcepts": [
+                "Amplitude",
+                "Wellenlänge",
+                "Frequenz",
+                "Wellengeschwindigkeit",
+                "Transversal- vs. Longitudinalwellen"
+              ]
+            },
+            "fr": {
+              "name": "Propriétés des ondes",
+              "description": "Étudiez les caractéristiques fondamentales des ondes : longueur d'onde, fréquence, amplitude et vitesse",
+              "keyConcepts": [
+                "amplitude",
+                "longueur d'onde",
+                "fréquence",
+                "vitesse de l'onde",
+                "ondes transversales vs longitudinales"
+              ]
+            },
+            "ja": {
+              "name": "波の性質",
+              "description": "振幅、周波数、波長、波速の関係、横波と縦波の違いを学ぶ",
+              "keyConcepts": [
+                "振幅",
+                "波長",
+                "振動数",
+                "波の速さ",
+                "横波と縦波"
+              ]
+            },
+            "cs": {
+              "name": "Vlastnosti vln",
+              "description": "Naučte se základní charakteristiky vln včetně amplitudy, vlnové délky, frekvence a rychlosti vlny",
+              "keyConcepts": [
+                "amplituda",
+                "vlnová délka",
+                "frekvence",
+                "rychlost vlny",
+                "příčné vs. podélné vlny"
+              ]
+            },
+            "hi": {
+              "name": "तरंग गुण",
+              "description": "तरंगों की मूलभूत विशेषताएँ सीखें जिसमें आयाम, तरंगदैर्ध्य, आवृत्ति और तरंग गति शामिल हैं",
+              "keyConcepts": [
+                "आयाम",
+                "तरंगदैर्ध्य",
+                "आवृत्ति",
+                "तरंग वेग",
+                "अनुप्रस्थ बनाम अनुदैर्ध्य तरंगें"
+              ]
+            },
+            "ar": {
+              "name": "خصائص الموجات",
+              "description": "فهم الخصائص الأساسية للموجات: الطول الموجي والتردد والسعة والسرعة، والتمييز بين الموجات الطولية والمستعرضة",
+              "keyConcepts": [
+                "السعة",
+                "الطول الموجي",
+                "التردد",
+                "سرعة الموجة",
+                "الموجات المستعرضة مقابل الطولية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "amplitude",
+            "wavelength",
+            "frequency",
+            "wave speed",
+            "transverse vs longitudinal waves"
+          ]
+        },
+        {
+          "id": "wave-phenomena",
+          "translations": {
+            "en": {
+              "name": "Wave Phenomena",
+              "description": "Explore reflection, refraction, diffraction, and interference of waves",
+              "keyConcepts": [
+                "reflection",
+                "refraction",
+                "diffraction",
+                "constructive interference",
+                "destructive interference"
+              ]
+            },
+            "ru": {
+              "name": "Волновые явления",
+              "description": "Изучите отражение, преломление, дифракцию и интерференцию волн",
+              "keyConcepts": [
+                "отражение",
+                "преломление",
+                "дифракция",
+                "конструктивная интерференция",
+                "деструктивная интерференция"
+              ]
+            },
+            "zh": {
+              "name": "波动现象",
+              "description": "探索波的反射、折射、衍射和干涉",
+              "keyConcepts": [
+                "反射",
+                "折射",
+                "衍射",
+                "相长干涉",
+                "相消干涉"
+              ]
+            },
+            "es": {
+              "name": "Fenómenos ondulatorios",
+              "description": "Explore la reflexión, la refracción, la difracción y la interferencia de las ondas",
+              "keyConcepts": [
+                "reflexión",
+                "refracción",
+                "difracción",
+                "interferencia constructiva",
+                "interferencia destructiva"
+              ]
+            },
+            "de": {
+              "name": "Wellenphänomene",
+              "description": "Erkunden Sie Reflexion, Brechung, Beugung und Interferenz von Wellen",
+              "keyConcepts": [
+                "Reflexion",
+                "Brechung",
+                "Beugung",
+                "konstruktive Interferenz",
+                "destruktive Interferenz"
+              ]
+            },
+            "fr": {
+              "name": "Phénomènes ondulatoires",
+              "description": "Découvrez la réflexion, la réfraction, la diffraction et l'interférence des ondes",
+              "keyConcepts": [
+                "réflexion",
+                "réfraction",
+                "diffraction",
+                "interférence constructive",
+                "interférence destructive"
+              ]
+            },
+            "ja": {
+              "name": "波動現象",
+              "description": "反射、屈折、回折、干渉などの波動現象を理解する",
+              "keyConcepts": [
+                "反射",
+                "屈折",
+                "回折",
+                "強め合いの干渉",
+                "弱め合いの干渉"
+              ]
+            },
+            "cs": {
+              "name": "Vlnové jevy",
+              "description": "Prozkoumejte odraz, lom, ohyb a interferenci vln",
+              "keyConcepts": [
+                "odraz",
+                "lom",
+                "difrakce",
+                "konstruktivní interference",
+                "destruktivní interference"
+              ]
+            },
+            "hi": {
+              "name": "तरंग घटनाएँ",
+              "description": "तरंगों के परावर्तन, अपवर्तन, विवर्तन और व्यतिकरण का अन्वेषण करें",
+              "keyConcepts": [
+                "परावर्तन",
+                "अपवर्तन",
+                "विवर्तन",
+                "रचनात्मक व्यतिकरण",
+                "विनाशकारी व्यतिकरण"
+              ]
+            },
+            "ar": {
+              "name": "الظواهر الموجية",
+              "description": "دراسة ظواهر الانعكاس والانكسار والحيود والتداخل وتطبيقاتها على الموجات المختلفة",
+              "keyConcepts": [
+                "الانعكاس",
+                "الانكسار",
+                "الحيود",
+                "التداخل البنّاء",
+                "التداخل الهدّام"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "reflection",
+            "refraction",
+            "diffraction",
+            "constructive interference",
+            "destructive interference"
+          ]
+        },
+        {
+          "id": "sound-waves",
+          "translations": {
+            "en": {
+              "name": "Sound Waves",
+              "description": "Understand how sound is produced, transmitted through media, and perceived by the human ear",
+              "keyConcepts": [
+                "sound production",
+                "speed of sound",
+                "intensity",
+                "decibels",
+                "pitch"
+              ]
+            },
+            "ru": {
+              "name": "Звуковые волны",
+              "description": "Поймите, как звук создаётся, передаётся через среды и воспринимается человеческим ухом",
+              "keyConcepts": [
+                "образование звука",
+                "скорость звука",
+                "интенсивность",
+                "децибелы",
+                "высота тона"
+              ]
+            },
+            "zh": {
+              "name": "声波",
+              "description": "理解声音如何产生、在介质中传播以及被人耳感知",
+              "keyConcepts": [
+                "声音产生",
+                "声速",
+                "强度",
+                "分贝",
+                "音调"
+              ]
+            },
+            "es": {
+              "name": "Ondas sonoras",
+              "description": "Comprenda cómo se produce el sonido, se transmite a través de medios y se percibe por el oído humano",
+              "keyConcepts": [
+                "producción del sonido",
+                "velocidad del sonido",
+                "intensidad",
+                "decibelios",
+                "tono"
+              ]
+            },
+            "de": {
+              "name": "Schallwellen",
+              "description": "Verstehen Sie, wie Schall erzeugt, durch Medien übertragen und vom menschlichen Ohr wahrgenommen wird",
+              "keyConcepts": [
+                "Schallerzeugung",
+                "Schallgeschwindigkeit",
+                "Intensität",
+                "Dezibel",
+                "Tonhöhe"
+              ]
+            },
+            "fr": {
+              "name": "Ondes sonores",
+              "description": "Étudiez la nature, la propagation et les propriétés des ondes sonores dans différents milieux",
+              "keyConcepts": [
+                "production du son",
+                "vitesse du son",
+                "intensité",
+                "décibels",
+                "hauteur du son"
+              ]
+            },
+            "ja": {
+              "name": "音波",
+              "description": "音の伝播、音速、音の強さとデシベル、共鳴を理解する",
+              "keyConcepts": [
+                "音の発生",
+                "音速",
+                "音の強さ",
+                "デシベル",
+                "音の高さ"
+              ]
+            },
+            "cs": {
+              "name": "Zvukové vlny",
+              "description": "Pochopte, jak zvuk vzniká, šíří se prostředím a je vnímán lidským uchem",
+              "keyConcepts": [
+                "vznik zvuku",
+                "rychlost zvuku",
+                "intenzita",
+                "decibely",
+                "výška tónu"
+              ]
+            },
+            "hi": {
+              "name": "ध्वनि तरंगें",
+              "description": "समझें कि ध्वनि कैसे उत्पन्न होती है, माध्यमों से कैसे प्रसारित होती है, और मानव कान द्वारा कैसे ग्रहण की जाती है",
+              "keyConcepts": [
+                "ध्वनि उत्पादन",
+                "ध्वनि की चाल",
+                "तीव्रता",
+                "डेसिबल",
+                "तारत्व"
+              ]
+            },
+            "ar": {
+              "name": "الموجات الصوتية",
+              "description": "فهم طبيعة الصوت كموجة طولية ميكانيكية، ودراسة خصائصه كالشدة والتردد والنبرة",
+              "keyConcepts": [
+                "إنتاج الصوت",
+                "سرعة الصوت",
+                "الشدة",
+                "الديسيبل",
+                "درجة الصوت"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "sound production",
+            "speed of sound",
+            "intensity",
+            "decibels",
+            "pitch"
+          ]
+        },
+        {
+          "id": "doppler-effect",
+          "translations": {
+            "en": {
+              "name": "Doppler Effect & Resonance",
+              "description": "Study the Doppler effect for moving sources and observers, and the phenomenon of resonance",
+              "keyConcepts": [
+                "Doppler effect",
+                "frequency shift",
+                "resonance",
+                "standing waves",
+                "harmonics"
+              ]
+            },
+            "ru": {
+              "name": "Эффект Доплера и резонанс",
+              "description": "Изучите эффект Доплера для движущихся источников и наблюдателей и явление резонанса",
+              "keyConcepts": [
+                "эффект Доплера",
+                "сдвиг частоты",
+                "резонанс",
+                "стоячие волны",
+                "гармоники"
+              ]
+            },
+            "zh": {
+              "name": "多普勒效应与共振",
+              "description": "研究运动声源和观察者的多普勒效应以及共振现象",
+              "keyConcepts": [
+                "多普勒效应",
+                "频移",
+                "共振",
+                "驻波",
+                "谐波"
+              ]
+            },
+            "es": {
+              "name": "Efecto Doppler y resonancia",
+              "description": "Estudie el efecto Doppler para fuentes y observadores en movimiento, y el fenómeno de la resonancia",
+              "keyConcepts": [
+                "efecto Doppler",
+                "desplazamiento de frecuencia",
+                "resonancia",
+                "ondas estacionarias",
+                "armónicos"
+              ]
+            },
+            "de": {
+              "name": "Dopplereffekt und Resonanz",
+              "description": "Untersuchen Sie den Dopplereffekt bei bewegten Quellen und Beobachtern sowie das Phänomen der Resonanz",
+              "keyConcepts": [
+                "Doppler-Effekt",
+                "Frequenzverschiebung",
+                "Resonanz",
+                "stehende Wellen",
+                "Obertöne"
+              ]
+            },
+            "fr": {
+              "name": "Effet Doppler et résonance",
+              "description": "Comprenez l'effet Doppler et le phénomène de résonance et leurs applications pratiques",
+              "keyConcepts": [
+                "effet Doppler",
+                "décalage de fréquence",
+                "résonance",
+                "ondes stationnaires",
+                "harmoniques"
+              ]
+            },
+            "ja": {
+              "name": "ドップラー効果",
+              "description": "音源や観測者の運動による周波数変化を定量的に理解する",
+              "keyConcepts": [
+                "ドップラー効果",
+                "周波数シフト",
+                "共鳴",
+                "定在波",
+                "倍音"
+              ]
+            },
+            "cs": {
+              "name": "Dopplerův jev a rezonance",
+              "description": "Studujte Dopplerův jev u pohybujících se zdrojů a pozorovatelů a jev rezonance",
+              "keyConcepts": [
+                "Dopplerův jev",
+                "frekvenční posun",
+                "rezonance",
+                "stojaté vlny",
+                "harmonické"
+              ]
+            },
+            "hi": {
+              "name": "डॉपलर प्रभाव और अनुनाद",
+              "description": "गतिमान स्रोतों और प्रेक्षकों के लिए डॉपलर प्रभाव और अनुनाद की घटना का अध्ययन करें",
+              "keyConcepts": [
+                "डॉप्लर प्रभाव",
+                "आवृत्ति विस्थापन",
+                "अनुनाद",
+                "अप्रगामी तरंगें",
+                "संनादी"
+              ]
+            },
+            "ar": {
+              "name": "تأثير دوبلر والرنين",
+              "description": "دراسة تأثير دوبلر في تغيّر التردد المُلاحَظ بسبب الحركة النسبية، وظاهرة الرنين والترددات الطبيعية",
+              "keyConcepts": [
+                "تأثير دوبلر",
+                "انزياح التردد",
+                "الرنين",
+                "الموجات الموقوفة",
+                "التوافقيات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Doppler effect",
+            "frequency shift",
+            "resonance",
+            "standing waves",
+            "harmonics"
+          ]
+        },
+        {
+          "id": "superposition-standing-waves",
+          "translations": {
+            "en": {
+              "name": "Superposition & Standing Waves",
+              "description": "Analyze the principle of superposition and the formation of standing waves in strings and pipes",
+              "keyConcepts": [
+                "superposition principle",
+                "standing waves",
+                "nodes and antinodes",
+                "fundamental frequency"
+              ]
+            },
+            "ru": {
+              "name": "Суперпозиция и стоячие волны",
+              "description": "Проанализируйте принцип суперпозиции и образование стоячих волн в струнах и трубах",
+              "keyConcepts": [
+                "принцип суперпозиции",
+                "стоячие волны",
+                "узлы и пучности",
+                "основная частота"
+              ]
+            },
+            "zh": {
+              "name": "叠加与驻波",
+              "description": "分析叠加原理以及弦和管中驻波的形成",
+              "keyConcepts": [
+                "叠加原理",
+                "驻波",
+                "节点与波腹",
+                "基频"
+              ]
+            },
+            "es": {
+              "name": "Superposición y ondas estacionarias",
+              "description": "Analice el principio de superposición y la formación de ondas estacionarias en cuerdas y tubos",
+              "keyConcepts": [
+                "principio de superposición",
+                "ondas estacionarias",
+                "nodos y antinodos",
+                "frecuencia fundamental"
+              ]
+            },
+            "de": {
+              "name": "Superposition und stehende Wellen",
+              "description": "Analysieren Sie das Superpositionsprinzip und die Entstehung stehender Wellen in Saiten und Rohren",
+              "keyConcepts": [
+                "Superpositionsprinzip",
+                "stehende Wellen",
+                "Knoten und Schwingungsbäuche",
+                "Grundfrequenz"
+              ]
+            },
+            "fr": {
+              "name": "Superposition et ondes stationnaires",
+              "description": "Analysez le principe de superposition et la formation des ondes stationnaires",
+              "keyConcepts": [
+                "principe de superposition",
+                "ondes stationnaires",
+                "nœuds et ventres",
+                "fréquence fondamentale"
+              ]
+            },
+            "ja": {
+              "name": "重ね合わせと定在波",
+              "description": "波の重ね合わせの原理と定在波の形成条件を学ぶ",
+              "keyConcepts": [
+                "重ね合わせの原理",
+                "定在波",
+                "節と腹",
+                "基本振動数"
+              ]
+            },
+            "cs": {
+              "name": "Superpozice a stojaté vlny",
+              "description": "Analyzujte princip superpozice a vznik stojatých vln na strunách a v trubicích",
+              "keyConcepts": [
+                "princip superpozice",
+                "stojaté vlny",
+                "uzly a kmitny",
+                "základní frekvence"
+              ]
+            },
+            "hi": {
+              "name": "अध्यारोपण और अप्रगामी तरंगें",
+              "description": "अध्यारोपण के सिद्धांत और तारों तथा नलियों में अप्रगामी तरंगों के निर्माण का विश्लेषण करें",
+              "keyConcepts": [
+                "अध्यारोपण सिद्धांत",
+                "अप्रगामी तरंगें",
+                "निस्पंद और प्रस्पंद",
+                "मूल आवृत्ति"
+              ]
+            },
+            "ar": {
+              "name": "التراكب والموجات الموقوفة",
+              "description": "فهم مبدأ التراكب وتكوّن الموجات الموقوفة والعُقد والبطون في الأوتار والأنابيب",
+              "keyConcepts": [
+                "مبدأ التراكب",
+                "الموجات الموقوفة",
+                "العقد والبطون",
+                "التردد الأساسي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "superposition principle",
+            "standing waves",
+            "nodes and antinodes",
+            "fundamental frequency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thermodynamics",
+      "translations": {
+        "en": {
+          "name": "Thermodynamics",
+          "description": "Explore the laws of thermodynamics, heat transfer, and the behavior of ideal gases"
+        },
+        "ru": {
+          "name": "Термодинамика",
+          "description": "Изучите законы термодинамики, теплопередачу и поведение идеальных газов"
+        },
+        "zh": {
+          "name": "热力学",
+          "description": "探索热力学定律、热传递以及理想气体的行为"
+        },
+        "es": {
+          "name": "Termodinámica",
+          "description": "Explore las leyes de la termodinámica, la transferencia de calor y el comportamiento de los gases ideales"
+        },
+        "de": {
+          "name": "Thermodynamik",
+          "description": "Erkunden Sie die Hauptsätze der Thermodynamik, den Wärmetransport und das Verhalten idealer Gase"
+        },
+        "fr": {
+          "name": "Thermodynamique",
+          "description": "Explorez les lois de la thermodynamique, les transferts de chaleur et le comportement des gaz"
+        },
+        "ja": {
+          "name": "熱力学",
+          "description": "温度、熱、熱力学の法則、エントロピーと熱機関の概念を学ぶ"
+        },
+        "cs": {
+          "name": "Termodynamika",
+          "description": "Prozkoumejte zákony termodynamiky, přenos tepla a chování ideálních plynů"
+        },
+        "hi": {
+          "name": "ऊष्मागतिकी",
+          "description": "ऊष्मागतिकी के नियमों, ऊष्मा स्थानांतरण और आदर्श गैसों के व्यवहार का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الديناميكا الحرارية",
+          "description": "دراسة قوانين الديناميكا الحرارية وانتقال الحرارة وسلوك الغازات المثالية والعمليات الحرارية"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "temperature-heat",
+          "translations": {
+            "en": {
+              "name": "Temperature & Heat",
+              "description": "Distinguish between temperature and heat, and learn about thermal equilibrium and heat capacity",
+              "keyConcepts": [
+                "temperature scales",
+                "thermal equilibrium",
+                "specific heat capacity",
+                "calorimetry",
+                "latent heat"
+              ]
+            },
+            "ru": {
+              "name": "Температура и теплота",
+              "description": "Различайте температуру и теплоту, изучите тепловое равновесие и теплоёмкость",
+              "keyConcepts": [
+                "температурные шкалы",
+                "тепловое равновесие",
+                "удельная теплоёмкость",
+                "калориметрия",
+                "скрытая теплота"
+              ]
+            },
+            "zh": {
+              "name": "温度与热量",
+              "description": "区分温度和热量，了解热平衡和热容",
+              "keyConcepts": [
+                "温标",
+                "热平衡",
+                "比热容",
+                "量热法",
+                "潜热"
+              ]
+            },
+            "es": {
+              "name": "Temperatura y calor",
+              "description": "Distinga entre temperatura y calor, y aprenda sobre el equilibrio térmico y la capacidad calorífica",
+              "keyConcepts": [
+                "escalas de temperatura",
+                "equilibrio térmico",
+                "calor específico",
+                "calorimetría",
+                "calor latente"
+              ]
+            },
+            "de": {
+              "name": "Temperatur und Wärme",
+              "description": "Unterscheiden Sie zwischen Temperatur und Wärme und lernen Sie thermisches Gleichgewicht und Wärmekapazität kennen",
+              "keyConcepts": [
+                "Temperaturskalen",
+                "thermisches Gleichgewicht",
+                "spezifische Wärmekapazität",
+                "Kalorimetrie",
+                "latente Wärme"
+              ]
+            },
+            "fr": {
+              "name": "Température et chaleur",
+              "description": "Comprenez les concepts de température, de chaleur et d'équilibre thermique",
+              "keyConcepts": [
+                "échelles de température",
+                "équilibre thermique",
+                "capacité thermique massique",
+                "calorimétrie",
+                "chaleur latente"
+              ]
+            },
+            "ja": {
+              "name": "温度と熱",
+              "description": "温度スケール、比熱容量、潜熱、熱伝導・対流・放射を学ぶ",
+              "keyConcepts": [
+                "温度目盛",
+                "熱平衡",
+                "比熱",
+                "熱量測定",
+                "潜熱"
+              ]
+            },
+            "cs": {
+              "name": "Teplota a teplo",
+              "description": "Rozlišujte mezi teplotou a teplem a naučte se o tepelné rovnováze a tepelné kapacitě",
+              "keyConcepts": [
+                "teplotní stupnice",
+                "tepelná rovnováha",
+                "měrná tepelná kapacita",
+                "kalorimetrie",
+                "skupenské teplo"
+              ]
+            },
+            "hi": {
+              "name": "तापमान और ऊष्मा",
+              "description": "तापमान और ऊष्मा में अंतर करें, और तापीय साम्यावस्था तथा ऊष्मा धारिता के बारे में सीखें",
+              "keyConcepts": [
+                "तापमान पैमाने",
+                "ऊष्मीय साम्यावस्था",
+                "विशिष्ट ऊष्मा धारिता",
+                "कैलोरीमिति",
+                "गुप्त ऊष्मा"
+              ]
+            },
+            "ar": {
+              "name": "درجة الحرارة والحرارة",
+              "description": "التمييز بين درجة الحرارة والحرارة، ودراسة مقاييس الحرارة والتوازن الحراري والسعة الحرارية",
+              "keyConcepts": [
+                "مقاييس الحرارة",
+                "التوازن الحراري",
+                "السعة الحرارية النوعية",
+                "قياس الحرارة",
+                "الحرارة الكامنة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "temperature scales",
+            "thermal equilibrium",
+            "specific heat capacity",
+            "calorimetry",
+            "latent heat"
+          ]
+        },
+        {
+          "id": "heat-transfer-mechanisms",
+          "translations": {
+            "en": {
+              "name": "Heat Transfer Mechanisms",
+              "description": "Study conduction, convection, and radiation as the three modes of heat transfer",
+              "keyConcepts": [
+                "conduction",
+                "convection",
+                "radiation",
+                "thermal conductivity",
+                "Stefan-Boltzmann law"
+              ]
+            },
+            "ru": {
+              "name": "Механизмы теплопередачи",
+              "description": "Изучите теплопроводность, конвекцию и излучение как три способа теплопередачи",
+              "keyConcepts": [
+                "теплопроводность",
+                "конвекция",
+                "излучение",
+                "коэффициент теплопроводности",
+                "закон Стефана — Больцмана"
+              ]
+            },
+            "zh": {
+              "name": "热传递机制",
+              "description": "研究热传导、对流和辐射作为热传递的三种方式",
+              "keyConcepts": [
+                "传导",
+                "对流",
+                "辐射",
+                "导热系数",
+                "斯特藩-玻尔兹曼定律"
+              ]
+            },
+            "es": {
+              "name": "Mecanismos de transferencia de calor",
+              "description": "Estudie la conducción, la convección y la radiación como los tres modos de transferencia de calor",
+              "keyConcepts": [
+                "conducción",
+                "convección",
+                "radiación",
+                "conductividad térmica",
+                "ley de Stefan-Boltzmann"
+              ]
+            },
+            "de": {
+              "name": "Mechanismen der Wärmeübertragung",
+              "description": "Untersuchen Sie Wärmeleitung, Konvektion und Strahlung als die drei Arten der Wärmeübertragung",
+              "keyConcepts": [
+                "Wärmeleitung",
+                "Konvektion",
+                "Wärmestrahlung",
+                "Wärmeleitfähigkeit",
+                "Stefan-Boltzmann-Gesetz"
+              ]
+            },
+            "fr": {
+              "name": "Mécanismes de transfert de chaleur",
+              "description": "Étudiez les trois modes de transfert thermique : conduction, convection et rayonnement",
+              "keyConcepts": [
+                "conduction",
+                "convection",
+                "rayonnement",
+                "conductivité thermique",
+                "loi de Stefan-Boltzmann"
+              ]
+            },
+            "ja": {
+              "name": "熱伝達のメカニズム",
+              "description": "伝導、対流、放射の三つの熱伝達メカニズムを理解する",
+              "keyConcepts": [
+                "伝導",
+                "対流",
+                "放射",
+                "熱伝導率",
+                "シュテファン＝ボルツマンの法則"
+              ]
+            },
+            "cs": {
+              "name": "Mechanismy přenosu tepla",
+              "description": "Studujte vedení, proudění a záření jako tři způsoby přenosu tepla",
+              "keyConcepts": [
+                "vedení tepla",
+                "proudění",
+                "záření",
+                "tepelná vodivost",
+                "Stefan-Boltzmannův zákon"
+              ]
+            },
+            "hi": {
+              "name": "ऊष्मा स्थानांतरण की विधियाँ",
+              "description": "ऊष्मा स्थानांतरण की तीन विधियों — चालन, संवहन और विकिरण — का अध्ययन करें",
+              "keyConcepts": [
+                "चालन",
+                "संवहन",
+                "विकिरण",
+                "ऊष्मा चालकता",
+                "स्टेफ़न-बोल्ट्ज़मान नियम"
+              ]
+            },
+            "ar": {
+              "name": "آليات انتقال الحرارة",
+              "description": "دراسة آليات انتقال الحرارة الثلاث: التوصيل والحمل والإشعاع، وتطبيقاتها العملية",
+              "keyConcepts": [
+                "التوصيل",
+                "الحمل",
+                "الإشعاع",
+                "الموصلية الحرارية",
+                "قانون ستيفان-بولتزمان"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "conduction",
+            "convection",
+            "radiation",
+            "thermal conductivity",
+            "Stefan-Boltzmann law"
+          ]
+        },
+        {
+          "id": "laws-of-thermodynamics",
+          "translations": {
+            "en": {
+              "name": "Laws of Thermodynamics",
+              "description": "Understand the zeroth, first, and second laws of thermodynamics and their implications",
+              "keyConcepts": [
+                "zeroth law",
+                "first law",
+                "second law",
+                "entropy",
+                "internal energy"
+              ]
+            },
+            "ru": {
+              "name": "Законы термодинамики",
+              "description": "Поймите нулевое, первое и второе начала термодинамики и их следствия",
+              "keyConcepts": [
+                "нулевой закон",
+                "первый закон",
+                "второй закон",
+                "энтропия",
+                "внутренняя энергия"
+              ]
+            },
+            "zh": {
+              "name": "热力学定律",
+              "description": "理解热力学第零定律、第一定律和第二定律及其含义",
+              "keyConcepts": [
+                "热力学第零定律",
+                "热力学第一定律",
+                "热力学第二定律",
+                "熵",
+                "内能"
+              ]
+            },
+            "es": {
+              "name": "Leyes de la termodinámica",
+              "description": "Comprenda la ley cero, la primera y la segunda ley de la termodinámica y sus implicaciones",
+              "keyConcepts": [
+                "ley cero",
+                "primera ley",
+                "segunda ley",
+                "entropía",
+                "energía interna"
+              ]
+            },
+            "de": {
+              "name": "Hauptsätze der Thermodynamik",
+              "description": "Verstehen Sie den nullten, ersten und zweiten Hauptsatz der Thermodynamik und ihre Bedeutung",
+              "keyConcepts": [
+                "nullter Hauptsatz",
+                "erster Hauptsatz",
+                "zweiter Hauptsatz",
+                "Entropie",
+                "innere Energie"
+              ]
+            },
+            "fr": {
+              "name": "Lois de la thermodynamique",
+              "description": "Maîtrisez les quatre lois de la thermodynamique et leurs implications pour les systèmes physiques",
+              "keyConcepts": [
+                "principe zéro",
+                "premier principe",
+                "deuxième principe",
+                "entropie",
+                "énergie interne"
+              ]
+            },
+            "ja": {
+              "name": "熱力学の法則",
+              "description": "熱力学の第一法則（エネルギー保存）と第二法則（エントロピー）を学ぶ",
+              "keyConcepts": [
+                "熱力学第零法則",
+                "熱力学第一法則",
+                "熱力学第二法則",
+                "エントロピー",
+                "内部エネルギー"
+              ]
+            },
+            "cs": {
+              "name": "Zákony termodynamiky",
+              "description": "Pochopte nultý, první a druhý zákon termodynamiky a jejich důsledky",
+              "keyConcepts": [
+                "nultý zákon",
+                "první zákon",
+                "druhý zákon",
+                "entropie",
+                "vnitřní energie"
+              ]
+            },
+            "hi": {
+              "name": "ऊष्मागतिकी के नियम",
+              "description": "ऊष्मागतिकी के शून्यवें, प्रथम और द्वितीय नियमों और उनके निहितार्थों को समझें",
+              "keyConcepts": [
+                "शून्यवाँ नियम",
+                "प्रथम नियम",
+                "द्वितीय नियम",
+                "एन्ट्रॉपी",
+                "आंतरिक ऊर्जा"
+              ]
+            },
+            "ar": {
+              "name": "قوانين الديناميكا الحرارية",
+              "description": "افهم القوانين الأربعة للديناميكا الحرارية وتطبيقاتها على الأنظمة الحرارية والمحركات",
+              "keyConcepts": [
+                "القانون الصفري",
+                "القانون الأول",
+                "القانون الثاني",
+                "الإنتروبيا",
+                "الطاقة الداخلية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "zeroth law",
+            "first law",
+            "second law",
+            "entropy",
+            "internal energy"
+          ]
+        },
+        {
+          "id": "ideal-gas-law",
+          "translations": {
+            "en": {
+              "name": "Ideal Gas Law & Kinetic Theory",
+              "description": "Apply the ideal gas law and kinetic molecular theory to explain gas behavior",
+              "keyConcepts": [
+                "ideal gas law",
+                "PV = nRT",
+                "kinetic molecular theory",
+                "Boltzmann constant",
+                "gas processes"
+              ]
+            },
+            "ru": {
+              "name": "Закон идеального газа и кинетическая теория",
+              "description": "Примените закон идеального газа и молекулярно-кинетическую теорию для объяснения поведения газов",
+              "keyConcepts": [
+                "закон идеального газа",
+                "PV = nRT",
+                "молекулярно-кинетическая теория",
+                "постоянная Больцмана",
+                "газовые процессы"
+              ]
+            },
+            "zh": {
+              "name": "理想气体定律与分子动理论",
+              "description": "应用理想气体定律和分子动理论来解释气体行为",
+              "keyConcepts": [
+                "理想气体定律",
+                "PV = nRT",
+                "分子运动论",
+                "玻尔兹曼常数",
+                "气体过程"
+              ]
+            },
+            "es": {
+              "name": "Ley de los gases ideales y teoría cinética",
+              "description": "Aplique la ley de los gases ideales y la teoría cinético-molecular para explicar el comportamiento de los gases",
+              "keyConcepts": [
+                "ley del gas ideal",
+                "PV = nRT",
+                "teoría cinético-molecular",
+                "constante de Boltzmann",
+                "procesos gaseosos"
+              ]
+            },
+            "de": {
+              "name": "Ideale Gasgleichung und kinetische Theorie",
+              "description": "Wenden Sie die ideale Gasgleichung und die kinetische Gastheorie zur Erklärung des Gasverhaltens an",
+              "keyConcepts": [
+                "ideales Gasgesetz",
+                "PV = nRT",
+                "kinetische Gastheorie",
+                "Boltzmann-Konstante",
+                "Gasprozesse"
+              ]
+            },
+            "fr": {
+              "name": "Loi des gaz parfaits et théorie cinétique",
+              "description": "Appliquez la loi des gaz parfaits et comprenez la théorie cinétique des gaz",
+              "keyConcepts": [
+                "loi des gaz parfaits",
+                "PV = nRT",
+                "théorie cinétique des gaz",
+                "constante de Boltzmann",
+                "processus gazeux"
+              ]
+            },
+            "ja": {
+              "name": "理想気体の法則",
+              "description": "理想気体の状態方程式と気体の分子運動論を理解する",
+              "keyConcepts": [
+                "理想気体の状態方程式",
+                "PV = nRT",
+                "気体分子運動論",
+                "ボルツマン定数",
+                "気体の過程"
+              ]
+            },
+            "cs": {
+              "name": "Stavová rovnice ideálního plynu a kinetická teorie",
+              "description": "Aplikujte stavovou rovnici ideálního plynu a kinetickou teorii plynů k vysvětlení chování plynů",
+              "keyConcepts": [
+                "stavová rovnice ideálního plynu",
+                "PV = nRT",
+                "kinetická teorie plynů",
+                "Boltzmannova konstanta",
+                "plynové procesy"
+              ]
+            },
+            "hi": {
+              "name": "आदर्श गैस नियम और गतिज सिद्धांत",
+              "description": "गैसों के व्यवहार को समझाने के लिए आदर्श गैस नियम और गतिज आणविक सिद्धांत लागू करें",
+              "keyConcepts": [
+                "आदर्श गैस नियम",
+                "PV = nRT",
+                "गतिज अणुगति सिद्धांत",
+                "बोल्ट्ज़मान स्थिरांक",
+                "गैस प्रक्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "قانون الغاز المثالي والنظرية الحركية",
+              "description": "فهم قانون الغاز المثالي (PV=nRT) والنظرية الحركية للغازات وعلاقة الضغط بالحركة الجزيئية",
+              "keyConcepts": [
+                "قانون الغاز المثالي",
+                "PV = nRT",
+                "النظرية الحركية للغازات",
+                "ثابت بولتزمان",
+                "العمليات الغازية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "ideal gas law",
+            "PV = nRT",
+            "kinetic molecular theory",
+            "Boltzmann constant",
+            "gas processes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electricity-magnetism",
+      "translations": {
+        "en": {
+          "name": "Electricity & Magnetism",
+          "description": "Discover the fundamental principles of electric charges, circuits, magnetic fields, and electromagnetic induction"
+        },
+        "ru": {
+          "name": "Электричество и магнетизм",
+          "description": "Откройте для себя фундаментальные принципы электрических зарядов, цепей, магнитных полей и электромагнитной индукции"
+        },
+        "zh": {
+          "name": "电学与磁学",
+          "description": "探索电荷、电路、磁场和电磁感应的基本原理"
+        },
+        "es": {
+          "name": "Electricidad y magnetismo",
+          "description": "Descubra los principios fundamentales de las cargas eléctricas, los circuitos, los campos magnéticos y la inducción electromagnética"
+        },
+        "de": {
+          "name": "Elektrizität und Magnetismus",
+          "description": "Entdecken Sie die grundlegenden Prinzipien elektrischer Ladungen, Schaltkreise, Magnetfelder und der elektromagnetischen Induktion"
+        },
+        "fr": {
+          "name": "Électricité et magnétisme",
+          "description": "Découvrez les principes fondamentaux de l'électrostatique, des circuits et de l'électromagnétisme"
+        },
+        "ja": {
+          "name": "電気と磁気",
+          "description": "電荷、電場、回路、磁気現象、電磁誘導の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Elektřina a magnetismus",
+          "description": "Objevte základní principy elektrických nábojů, obvodů, magnetických polí a elektromagnetické indukce"
+        },
+        "hi": {
+          "name": "विद्युत और चुंबकत्व",
+          "description": "विद्युत आवेशों, परिपथों, चुंबकीय क्षेत्रों और विद्युत चुंबकीय प्रेरण के मूलभूत सिद्धांतों की खोज करें"
+        },
+        "ar": {
+          "name": "الكهرباء والمغناطيسية",
+          "description": "دراسة الشحنات الكهربائية والحقول والدوائر الكهربائية والمغناطيسية والعلاقة بينهما"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "electric-charge-force",
+          "translations": {
+            "en": {
+              "name": "Electric Charge & Coulomb's Law",
+              "description": "Learn about electric charge, Coulomb's law, and the behavior of charged particles",
+              "keyConcepts": [
+                "electric charge",
+                "Coulomb's law",
+                "electrostatic force",
+                "conductors and insulators"
+              ]
+            },
+            "ru": {
+              "name": "Электрический заряд и закон Кулона",
+              "description": "Изучите электрический заряд, закон Кулона и поведение заряженных частиц",
+              "keyConcepts": [
+                "электрический заряд",
+                "закон Кулона",
+                "электростатическая сила",
+                "проводники и диэлектрики"
+              ]
+            },
+            "zh": {
+              "name": "电荷与库仑定律",
+              "description": "学习电荷、库仑定律以及带电粒子的行为",
+              "keyConcepts": [
+                "电荷",
+                "库仑定律",
+                "静电力",
+                "导体与绝缘体"
+              ]
+            },
+            "es": {
+              "name": "Carga eléctrica y ley de Coulomb",
+              "description": "Aprenda sobre la carga eléctrica, la ley de Coulomb y el comportamiento de las partículas cargadas",
+              "keyConcepts": [
+                "carga eléctrica",
+                "ley de Coulomb",
+                "fuerza electrostática",
+                "conductores y aislantes"
+              ]
+            },
+            "de": {
+              "name": "Elektrische Ladung und Coulombsches Gesetz",
+              "description": "Erfahren Sie mehr über elektrische Ladung, das Coulombsche Gesetz und das Verhalten geladener Teilchen",
+              "keyConcepts": [
+                "elektrische Ladung",
+                "Coulomb-Gesetz",
+                "elektrostatische Kraft",
+                "Leiter und Isolatoren"
+              ]
+            },
+            "fr": {
+              "name": "Charge électrique et loi de Coulomb",
+              "description": "Étudiez la nature de la charge électrique et la loi de Coulomb régissant les forces électrostatiques",
+              "keyConcepts": [
+                "charge électrique",
+                "loi de Coulomb",
+                "force électrostatique",
+                "conducteurs et isolants"
+              ]
+            },
+            "ja": {
+              "name": "電荷とクーロンの法則",
+              "description": "電荷の性質、クーロンの法則、電気力の計算を学ぶ",
+              "keyConcepts": [
+                "電荷",
+                "クーロンの法則",
+                "静電気力",
+                "導体と絶縁体"
+              ]
+            },
+            "cs": {
+              "name": "Elektrický náboj a Coulombův zákon",
+              "description": "Naučte se o elektrickém náboji, Coulombovu zákonu a chování nabitých částic",
+              "keyConcepts": [
+                "elektrický náboj",
+                "Coulombův zákon",
+                "elektrostatická síla",
+                "vodiče a izolanty"
+              ]
+            },
+            "hi": {
+              "name": "विद्युत आवेश और कूलॉम का नियम",
+              "description": "विद्युत आवेश, कूलॉम के नियम और आवेशित कणों के व्यवहार के बारे में सीखें",
+              "keyConcepts": [
+                "विद्युत आवेश",
+                "कूलॉम का नियम",
+                "स्थिरवैद्युत बल",
+                "चालक और विद्युतरोधी"
+              ]
+            },
+            "ar": {
+              "name": "الشحنة الكهربائية وقانون كولوم",
+              "description": "تعرّف على طبيعة الشحنة الكهربائية وقانون كولوم للقوة بين الشحنات والمجال الكهربائي",
+              "keyConcepts": [
+                "الشحنة الكهربائية",
+                "قانون كولوم",
+                "القوة الكهروسكونية",
+                "الموصلات والعوازل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "electric charge",
+            "Coulomb's law",
+            "electrostatic force",
+            "conductors and insulators"
+          ]
+        },
+        {
+          "id": "electric-fields-potential",
+          "translations": {
+            "en": {
+              "name": "Electric Fields & Potential",
+              "description": "Understand electric fields, electric potential, and voltage in various charge configurations",
+              "keyConcepts": [
+                "electric field",
+                "field lines",
+                "electric potential",
+                "voltage",
+                "equipotential surfaces"
+              ]
+            },
+            "ru": {
+              "name": "Электрические поля и потенциал",
+              "description": "Поймите электрические поля, электрический потенциал и напряжение в различных конфигурациях зарядов",
+              "keyConcepts": [
+                "электрическое поле",
+                "силовые линии",
+                "электрический потенциал",
+                "напряжение",
+                "эквипотенциальные поверхности"
+              ]
+            },
+            "zh": {
+              "name": "电场与电势",
+              "description": "理解各种电荷配置中的电场、电势和电压",
+              "keyConcepts": [
+                "电场",
+                "电力线",
+                "电势",
+                "电压",
+                "等势面"
+              ]
+            },
+            "es": {
+              "name": "Campos eléctricos y potencial",
+              "description": "Comprenda los campos eléctricos, el potencial eléctrico y el voltaje en diversas configuraciones de cargas",
+              "keyConcepts": [
+                "campo eléctrico",
+                "líneas de campo",
+                "potencial eléctrico",
+                "voltaje",
+                "superficies equipotenciales"
+              ]
+            },
+            "de": {
+              "name": "Elektrische Felder und Potenzial",
+              "description": "Verstehen Sie elektrische Felder, elektrisches Potenzial und Spannung in verschiedenen Ladungskonfigurationen",
+              "keyConcepts": [
+                "elektrisches Feld",
+                "Feldlinien",
+                "elektrisches Potential",
+                "Spannung",
+                "Äquipotentialflächen"
+              ]
+            },
+            "fr": {
+              "name": "Champs et potentiels électriques",
+              "description": "Comprenez les concepts de champ électrique et de potentiel électrique et leurs applications",
+              "keyConcepts": [
+                "champ électrique",
+                "lignes de champ",
+                "potentiel électrique",
+                "tension",
+                "surfaces équipotentielles"
+              ]
+            },
+            "ja": {
+              "name": "電場と電位",
+              "description": "電場の概念、電位差、等電位面、電場と電位の関係を学ぶ",
+              "keyConcepts": [
+                "電場",
+                "電気力線",
+                "電位",
+                "電圧",
+                "等電位面"
+              ]
+            },
+            "cs": {
+              "name": "Elektrická pole a potenciál",
+              "description": "Pochopte elektrická pole, elektrický potenciál a napětí v různých konfiguracích nábojů",
+              "keyConcepts": [
+                "elektrické pole",
+                "siločáry",
+                "elektrický potenciál",
+                "napětí",
+                "ekvipotenciální plochy"
+              ]
+            },
+            "hi": {
+              "name": "विद्युत क्षेत्र और विभव",
+              "description": "विभिन्न आवेश विन्यासों में विद्युत क्षेत्र, विद्युत विभव और वोल्टेज को समझें",
+              "keyConcepts": [
+                "विद्युत क्षेत्र",
+                "क्षेत्र रेखाएँ",
+                "विद्युत विभव",
+                "वोल्टेज",
+                "समविभव पृष्ठ"
+              ]
+            },
+            "ar": {
+              "name": "الحقول الكهربائية والجهد",
+              "description": "فهم مفهوم الحقل الكهربائي والجهد الكهربائي وطاقة الوضع الكهربائية والعلاقة بينها",
+              "keyConcepts": [
+                "الحقل الكهربائي",
+                "خطوط المجال",
+                "الجهد الكهربائي",
+                "الفولطية",
+                "السطوح متساوية الجهد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "electric field",
+            "field lines",
+            "electric potential",
+            "voltage",
+            "equipotential surfaces"
+          ]
+        },
+        {
+          "id": "dc-circuits",
+          "translations": {
+            "en": {
+              "name": "DC Circuits",
+              "description": "Analyze direct current circuits using Ohm's law and Kirchhoff's rules for series and parallel connections",
+              "keyConcepts": [
+                "Ohm's law",
+                "resistance",
+                "series circuits",
+                "parallel circuits",
+                "Kirchhoff's rules"
+              ]
+            },
+            "ru": {
+              "name": "Цепи постоянного тока",
+              "description": "Анализируйте цепи постоянного тока с помощью закона Ома и правил Кирхгофа для последовательного и параллельного соединения",
+              "keyConcepts": [
+                "закон Ома",
+                "сопротивление",
+                "последовательные цепи",
+                "параллельные цепи",
+                "правила Кирхгофа"
+              ]
+            },
+            "zh": {
+              "name": "直流电路",
+              "description": "使用欧姆定律和基尔霍夫定则分析串联和并联直流电路",
+              "keyConcepts": [
+                "欧姆定律",
+                "电阻",
+                "串联电路",
+                "并联电路",
+                "基尔霍夫定律"
+              ]
+            },
+            "es": {
+              "name": "Circuitos de corriente continua",
+              "description": "Analice circuitos de corriente continua utilizando la ley de Ohm y las reglas de Kirchhoff para conexiones en serie y en paralelo",
+              "keyConcepts": [
+                "ley de Ohm",
+                "resistencia",
+                "circuitos en serie",
+                "circuitos en paralelo",
+                "leyes de Kirchhoff"
+              ]
+            },
+            "de": {
+              "name": "Gleichstromkreise",
+              "description": "Analysieren Sie Gleichstromkreise mithilfe des Ohmschen Gesetzes und der Kirchhoffschen Regeln für Reihen- und Parallelschaltungen",
+              "keyConcepts": [
+                "Ohm'sches Gesetz",
+                "Widerstand",
+                "Reihenschaltung",
+                "Parallelschaltung",
+                "Kirchhoff'sche Regeln"
+              ]
+            },
+            "fr": {
+              "name": "Circuits à courant continu",
+              "description": "Analysez les circuits à courant continu en utilisant les lois d'Ohm et de Kirchhoff",
+              "keyConcepts": [
+                "loi d'Ohm",
+                "résistance",
+                "circuits en série",
+                "circuits en parallèle",
+                "lois de Kirchhoff"
+              ]
+            },
+            "ja": {
+              "name": "直流回路",
+              "description": "オームの法則、直列・並列回路、キルヒホッフの法則を用いた回路解析を学ぶ",
+              "keyConcepts": [
+                "オームの法則",
+                "抵抗",
+                "直列回路",
+                "並列回路",
+                "キルヒホッフの法則"
+              ]
+            },
+            "cs": {
+              "name": "Obvody stejnosměrného proudu",
+              "description": "Analyzujte obvody stejnosměrného proudu pomocí Ohmova zákona a Kirchhoffových pravidel pro sériové a paralelní zapojení",
+              "keyConcepts": [
+                "Ohmův zákon",
+                "odpor",
+                "sériové obvody",
+                "paralelní obvody",
+                "Kirchhoffovy zákony"
+              ]
+            },
+            "hi": {
+              "name": "दिष्ट धारा परिपथ",
+              "description": "श्रेणी और समांतर संयोजनों के लिए ओम के नियम और किरचॉफ़ के नियमों का उपयोग करके दिष्ट धारा परिपथों का विश्लेषण करें",
+              "keyConcepts": [
+                "ओम का नियम",
+                "प्रतिरोध",
+                "श्रेणी परिपथ",
+                "समानांतर परिपथ",
+                "किरचॉफ़ के नियम"
+              ]
+            },
+            "ar": {
+              "name": "دوائر التيار المستمر",
+              "description": "تحليل دوائر التيار المستمر باستخدام قانون أوم وقوانين كيرشوف وحساب المقاومات على التوالي والتوازي",
+              "keyConcepts": [
+                "قانون أوم",
+                "المقاومة",
+                "الدوائر التوالي",
+                "الدوائر التوازي",
+                "قوانين كيرشوف"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ohm's law",
+            "resistance",
+            "series circuits",
+            "parallel circuits",
+            "Kirchhoff's rules"
+          ]
+        },
+        {
+          "id": "magnetic-fields",
+          "translations": {
+            "en": {
+              "name": "Magnetic Fields & Forces",
+              "description": "Explore the properties of magnets, magnetic fields, and forces on moving charges and current-carrying wires",
+              "keyConcepts": [
+                "magnetic field",
+                "Lorentz force",
+                "right-hand rule",
+                "magnetic force on current"
+              ]
+            },
+            "ru": {
+              "name": "Магнитные поля и силы",
+              "description": "Изучите свойства магнитов, магнитных полей и силы, действующие на движущиеся заряды и проводники с током",
+              "keyConcepts": [
+                "магнитное поле",
+                "сила Лоренца",
+                "правило правой руки",
+                "магнитная сила на ток"
+              ]
+            },
+            "zh": {
+              "name": "磁场与磁力",
+              "description": "探索磁体的性质、磁场以及运动电荷和载流导线所受的力",
+              "keyConcepts": [
+                "磁场",
+                "洛伦兹力",
+                "右手定则",
+                "电流的磁力"
+              ]
+            },
+            "es": {
+              "name": "Campos magnéticos y fuerzas",
+              "description": "Explore las propiedades de los imanes, los campos magnéticos y las fuerzas sobre cargas en movimiento y conductores con corriente",
+              "keyConcepts": [
+                "campo magnético",
+                "fuerza de Lorentz",
+                "regla de la mano derecha",
+                "fuerza magnética sobre corriente"
+              ]
+            },
+            "de": {
+              "name": "Magnetfelder und Kräfte",
+              "description": "Erkunden Sie die Eigenschaften von Magneten, Magnetfeldern und die Kräfte auf bewegte Ladungen und stromführende Leiter",
+              "keyConcepts": [
+                "Magnetfeld",
+                "Lorentzkraft",
+                "Rechte-Hand-Regel",
+                "Magnetkraft auf Strom"
+              ]
+            },
+            "fr": {
+              "name": "Champs magnétiques et forces",
+              "description": "Explorez les champs magnétiques, la force de Lorentz et les interactions entre courants et aimants",
+              "keyConcepts": [
+                "champ magnétique",
+                "force de Lorentz",
+                "règle de la main droite",
+                "force magnétique sur un courant"
+              ]
+            },
+            "ja": {
+              "name": "磁場と磁力",
+              "description": "磁場の性質、荷電粒子や電流に働く磁力を理解する",
+              "keyConcepts": [
+                "磁場",
+                "ローレンツ力",
+                "右手の法則",
+                "電流に働く磁力"
+              ]
+            },
+            "cs": {
+              "name": "Magnetická pole a síly",
+              "description": "Prozkoumejte vlastnosti magnetů, magnetických polí a sil působících na pohybující se náboje a vodiče s proudem",
+              "keyConcepts": [
+                "magnetické pole",
+                "Lorentzova síla",
+                "pravidlo pravé ruky",
+                "magnetická síla na proud"
+              ]
+            },
+            "hi": {
+              "name": "चुंबकीय क्षेत्र और बल",
+              "description": "चुंबकों के गुणों, चुंबकीय क्षेत्रों और गतिमान आवेशों तथा धारावाही तारों पर बलों का अन्वेषण करें",
+              "keyConcepts": [
+                "चुंबकीय क्षेत्र",
+                "लॉरेंत्स बल",
+                "दक्षिण-हस्त नियम",
+                "धारा पर चुंबकीय बल"
+              ]
+            },
+            "ar": {
+              "name": "المجالات والقوى المغناطيسية",
+              "description": "ادرس مصادر المجالات المغناطيسية والقوة المغناطيسية على الشحنات المتحركة والتيارات الكهربائية",
+              "keyConcepts": [
+                "الحقل المغناطيسي",
+                "قوة لورنتز",
+                "قاعدة اليد اليمنى",
+                "القوة المغناطيسية على التيار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "magnetic field",
+            "Lorentz force",
+            "right-hand rule",
+            "magnetic force on current"
+          ]
+        },
+        {
+          "id": "electromagnetic-induction",
+          "translations": {
+            "en": {
+              "name": "Electromagnetic Induction",
+              "description": "Study Faraday's law, Lenz's law, and how changing magnetic fields generate electric currents",
+              "keyConcepts": [
+                "Faraday's law",
+                "Lenz's law",
+                "magnetic flux",
+                "induced EMF",
+                "generators"
+              ]
+            },
+            "ru": {
+              "name": "Электромагнитная индукция",
+              "description": "Изучите закон Фарадея, закон Ленца и то, как изменяющиеся магнитные поля порождают электрические токи",
+              "keyConcepts": [
+                "закон Фарадея",
+                "закон Ленца",
+                "магнитный поток",
+                "индуцированная ЭДС",
+                "генераторы"
+              ]
+            },
+            "zh": {
+              "name": "电磁感应",
+              "description": "研究法拉第定律、楞次定律以及变化的磁场如何产生电流",
+              "keyConcepts": [
+                "法拉第定律",
+                "楞次定律",
+                "磁通量",
+                "感应电动势",
+                "发电机"
+              ]
+            },
+            "es": {
+              "name": "Inducción electromagnética",
+              "description": "Estudie la ley de Faraday, la ley de Lenz y cómo los campos magnéticos variables generan corrientes eléctricas",
+              "keyConcepts": [
+                "ley de Faraday",
+                "ley de Lenz",
+                "flujo magnético",
+                "FEM inducida",
+                "generadores"
+              ]
+            },
+            "de": {
+              "name": "Elektromagnetische Induktion",
+              "description": "Untersuchen Sie das Faradaysche Gesetz, die Lenzsche Regel und wie sich ändernde Magnetfelder elektrische Ströme erzeugen",
+              "keyConcepts": [
+                "Faradaysches Gesetz",
+                "Lenz'sche Regel",
+                "magnetischer Fluss",
+                "induzierte EMK",
+                "Generatoren"
+              ]
+            },
+            "fr": {
+              "name": "Induction électromagnétique",
+              "description": "Étudiez la loi de Faraday, la loi de Lenz et les principes de l'induction électromagnétique",
+              "keyConcepts": [
+                "loi de Faraday",
+                "loi de Lenz",
+                "flux magnétique",
+                "FEM induite",
+                "générateurs"
+              ]
+            },
+            "ja": {
+              "name": "電磁誘導",
+              "description": "ファラデーの法則、レンツの法則、誘導起電力と発電の原理を学ぶ",
+              "keyConcepts": [
+                "ファラデーの法則",
+                "レンツの法則",
+                "磁束",
+                "誘導起電力",
+                "発電機"
+              ]
+            },
+            "cs": {
+              "name": "Elektromagnetická indukce",
+              "description": "Studujte Faradayův zákon, Lenzův zákon a jak změny magnetického pole vytvářejí elektrické proudy",
+              "keyConcepts": [
+                "Faradayův zákon",
+                "Lenzův zákon",
+                "magnetický tok",
+                "indukované EMF",
+                "generátory"
+              ]
+            },
+            "hi": {
+              "name": "विद्युत चुंबकीय प्रेरण",
+              "description": "फैराडे के नियम, लेंज़ के नियम और बदलते चुंबकीय क्षेत्र विद्युत धारा कैसे उत्पन्न करते हैं, इसका अध्ययन करें",
+              "keyConcepts": [
+                "फैराडे का नियम",
+                "लेंज़ का नियम",
+                "चुंबकीय फ्लक्स",
+                "प्रेरित विद्युत वाहक बल",
+                "जनित्र"
+              ]
+            },
+            "ar": {
+              "name": "الحث الكهرومغناطيسي",
+              "description": "افهم قانون فاراداي وقانون لنز وكيف يولّد المجال المغناطيسي المتغير قوة دافعة كهربائية",
+              "keyConcepts": [
+                "قانون فاراداي",
+                "قانون لنز",
+                "التدفق المغناطيسي",
+                "القوة الدافعة الكهربائية المستحثة",
+                "المولدات"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Faraday's law",
+            "Lenz's law",
+            "magnetic flux",
+            "induced EMF",
+            "generators"
+          ]
+        }
+      ]
+    }
+  ]
+}

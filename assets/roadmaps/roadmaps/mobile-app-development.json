@@ -1,0 +1,4600 @@
+{
+  "id": "mobile-app-development",
+  "translations": {
+    "en": {
+      "name": "Mobile App Development",
+      "description": "Learn to build modern mobile applications from concept to deployment, covering UI design, platform APIs, and cross-platform frameworks in a comprehensive introductory course"
+    },
+    "ru": {
+      "name": "Разработка мобильных приложений",
+      "description": "Научитесь создавать современные мобильные приложения от концепции до публикации, охватывая дизайн интерфейсов, платформенные API и кроссплатформенные фреймворки в комплексном вводном курсе"
+    },
+    "zh": {
+      "name": "移动应用开发",
+      "description": "学习从概念到部署构建现代移动应用程序，涵盖UI设计、平台API和跨平台框架的综合入门课程"
+    },
+    "es": {
+      "name": "Desarrollo de aplicaciones móviles",
+      "description": "Aprenda a crear aplicaciones móviles modernas desde el concepto hasta el despliegue, abarcando diseño de interfaces, APIs de plataforma y frameworks multiplataforma en un curso introductorio integral"
+    },
+    "de": {
+      "name": "Mobile App-Entwicklung",
+      "description": "Lernen Sie, moderne mobile Anwendungen von der Konzeption bis zur Veröffentlichung zu entwickeln, mit Schwerpunkt auf UI-Design, Plattform-APIs und plattformübergreifenden Frameworks"
+    },
+    "fr": {
+      "name": "Développement d'applications mobiles",
+      "description": "Apprenez à concevoir, développer et publier des applications mobiles modernes, de la conception de l'interface à la mise en production"
+    },
+    "ja": {
+      "name": "モバイルアプリ開発",
+      "description": "UI設計、プラットフォームAPI、クロスプラットフォームフレームワークを網羅し、構想から配信までモダンなモバイルアプリケーションの開発を学ぶ"
+    },
+    "cs": {
+      "name": "Vývoj mobilních aplikací",
+      "description": "Naučte se navrhovat, vyvíjet, testovat a publikovat mobilní aplikace od základů uživatelského rozhraní po pokročilé funkce zařízení"
+    },
+    "hi": {
+      "name": "मोबाइल ऐप विकास",
+      "description": "एक व्यापक परिचयात्मक पाठ्यक्रम में अवधारणा से तैनाती तक, UI डिज़ाइन, प्लेटफ़ॉर्म API और क्रॉस-प्लेटफ़ॉर्म फ्रेमवर्क को कवर करते हुए आधुनिक मोबाइल अनुप्रयोग बनाना सीखें"
+    },
+    "ar": {
+      "name": "تطوير تطبيقات الهاتف المحمول",
+      "description": "تعلّم بناء تطبيقات الهاتف المحمول الحديثة من الفكرة إلى النشر، مع تغطية تصميم واجهة المستخدم وواجهات برمجة المنصات وأطر العمل متعددة المنصات"
+    }
+  },
+  "category": "Technology",
+  "iconEmoji": "📲",
+  "iconImage": "assets/roadmaps/icons/mobile-app-development.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "mobile development",
+    "iOS",
+    "Android",
+    "Flutter",
+    "React Native",
+    "app design",
+    "programming",
+    "UI/UX"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-mobile-development",
+      "translations": {
+        "en": {
+          "name": "Foundations of Mobile Development",
+          "description": "Understand the mobile ecosystem, compare development approaches, and learn the fundamental principles that guide mobile application design"
+        },
+        "ru": {
+          "name": "Основы мобильной разработки",
+          "description": "Поймите мобильную экосистему, сравните подходы к разработке и изучите фундаментальные принципы, определяющие дизайн мобильных приложений"
+        },
+        "zh": {
+          "name": "移动开发基础",
+          "description": "了解移动生态系统，比较不同的开发方式，学习指导移动应用设计的基本原则"
+        },
+        "es": {
+          "name": "Fundamentos del desarrollo móvil",
+          "description": "Comprenda el ecosistema móvil, compare enfoques de desarrollo y aprenda los principios fundamentales que guían el diseño de aplicaciones móviles"
+        },
+        "de": {
+          "name": "Grundlagen der mobilen Entwicklung",
+          "description": "Verstehen Sie das mobile Ökosystem, vergleichen Sie Entwicklungsansätze und erlernen Sie die grundlegenden Prinzipien des Designs mobiler Anwendungen"
+        },
+        "fr": {
+          "name": "Fondements du développement mobile",
+          "description": "Découvrez l'écosystème mobile, les approches de développement et les principes architecturaux essentiels"
+        },
+        "ja": {
+          "name": "モバイル開発の基礎",
+          "description": "モバイルプラットフォームの特徴、開発環境、アプリの基本構造を理解する"
+        },
+        "cs": {
+          "name": "Základy vývoje mobilních aplikací",
+          "description": "Pochopte mobilní ekosystém, přístupy k vývoji, principy UI designu a architektonické vzory"
+        },
+        "hi": {
+          "name": "मोबाइल विकास की नींव",
+          "description": "मोबाइल पारिस्थितिकी तंत्र को समझें, विकास दृष्टिकोणों की तुलना करें, और मोबाइल अनुप्रयोग डिज़ाइन का मार्गदर्शन करने वाले मूलभूत सिद्धांत सीखें"
+        },
+        "ar": {
+          "name": "أسس تطوير تطبيقات الهاتف المحمول",
+          "description": "افهم منظومة الهاتف المحمول وقارن بين مناهج التطوير وتعلّم المبادئ الأساسية لتصميم التطبيقات"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "mobile-ecosystem-overview",
+          "translations": {
+            "en": {
+              "name": "The Mobile Ecosystem",
+              "description": "Explore the landscape of mobile platforms including iOS, Android, and emerging technologies, and understand how mobile computing has transformed software development",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "mobile market share",
+                "app stores",
+                "mobile-first design"
+              ]
+            },
+            "ru": {
+              "name": "Мобильная экосистема",
+              "description": "Изучите ландшафт мобильных платформ, включая iOS, Android и новые технологии, и поймите, как мобильные вычисления преобразовали разработку программного обеспечения",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "доля мобильного рынка",
+                "магазины приложений",
+                "дизайн mobile-first"
+              ]
+            },
+            "zh": {
+              "name": "移动生态系统",
+              "description": "探索包括iOS、Android和新兴技术在内的移动平台格局，理解移动计算如何改变了软件开发",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "移动市场份额",
+                "应用商店",
+                "移动优先设计"
+              ]
+            },
+            "es": {
+              "name": "El ecosistema móvil",
+              "description": "Explore el panorama de las plataformas móviles incluyendo iOS, Android y tecnologías emergentes, y comprenda cómo la computación móvil ha transformado el desarrollo de software",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "cuota de mercado móvil",
+                "tiendas de aplicaciones",
+                "diseño mobile-first"
+              ]
+            },
+            "de": {
+              "name": "Das mobile Ökosystem",
+              "description": "Verschaffen Sie sich einen Überblick über die iOS- und Android-Plattformen, ihre Marktanteile, App Stores und die verschiedenen Entwicklungsansätze",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "Mobilmarktanteil",
+                "App-Stores",
+                "Mobile-First-Design"
+              ]
+            },
+            "fr": {
+              "name": "L'écosystème mobile",
+              "description": "Explorez les plateformes mobiles, les magasins d'applications et les tendances du marché mobile",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "part de marché mobile",
+                "magasins d'applications",
+                "conception mobile-first"
+              ]
+            },
+            "ja": {
+              "name": "モバイルエコシステムの概要",
+              "description": "iOS・Androidプラットフォームのエコシステムと市場動向を理解する",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "モバイル市場シェア",
+                "アプリストア",
+                "モバイルファーストデザイン"
+              ]
+            },
+            "cs": {
+              "name": "Mobilní ekosystém",
+              "description": "Prozkoumejte platformy iOS a Android, distribuce aplikací a klíčové trendy v mobilním prostředí",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "podíl mobilního trhu",
+                "obchody s aplikacemi",
+                "design mobile-first"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल पारिस्थितिकी तंत्र",
+              "description": "iOS, Android और उभरती तकनीकों सहित मोबाइल प्लेटफ़ॉर्मों के परिदृश्य का अन्वेषण करें, और समझें कि मोबाइल कंप्यूटिंग ने सॉफ़्टवेयर विकास को कैसे बदला है",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "मोबाइल बाज़ार हिस्सेदारी",
+                "ऐप स्टोर",
+                "मोबाइल-फ़र्स्ट डिज़ाइन"
+              ]
+            },
+            "ar": {
+              "name": "النظام البيئي للأجهزة المحمولة",
+              "description": "فهم المشهد الحالي لتطوير تطبيقات الأجهزة المحمولة بما في ذلك منصات iOS وAndroid وأدوات التطوير",
+              "keyConcepts": [
+                "iOS",
+                "Android",
+                "حصة سوق الهواتف",
+                "متاجر التطبيقات",
+                "تصميم الأولوية للهاتف"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "iOS",
+            "Android",
+            "mobile market share",
+            "app stores",
+            "mobile-first design"
+          ]
+        },
+        {
+          "id": "native-vs-cross-platform",
+          "translations": {
+            "en": {
+              "name": "Native vs. Cross-Platform Development",
+              "description": "Compare native development with Swift and Kotlin to cross-platform solutions like Flutter and React Native, evaluating trade-offs in performance, cost, and code reuse",
+              "keyConcepts": [
+                "native development",
+                "cross-platform frameworks",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "ru": {
+              "name": "Нативная vs. кроссплатформенная разработка",
+              "description": "Сравните нативную разработку на Swift и Kotlin с кроссплатформенными решениями, такими как Flutter и React Native, оценивая компромиссы в производительности, стоимости и повторном использовании кода",
+              "keyConcepts": [
+                "нативная разработка",
+                "кроссплатформенные фреймворки",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "zh": {
+              "name": "原生开发与跨平台开发",
+              "description": "将Swift和Kotlin的原生开发与Flutter和React Native等跨平台方案进行比较，评估性能、成本和代码复用之间的权衡",
+              "keyConcepts": [
+                "原生开发",
+                "跨平台框架",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "es": {
+              "name": "Desarrollo nativo vs. multiplataforma",
+              "description": "Compare el desarrollo nativo con Swift y Kotlin con soluciones multiplataforma como Flutter y React Native, evaluando los compromisos en rendimiento, costo y reutilización de código",
+              "keyConcepts": [
+                "desarrollo nativo",
+                "frameworks multiplataforma",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "de": {
+              "name": "Nativ vs. plattformübergreifend",
+              "description": "Vergleichen Sie native Entwicklung mit plattformübergreifenden Frameworks wie Flutter und React Native und verstehen Sie die Kompromisse bei Leistung und Entwicklungsgeschwindigkeit",
+              "keyConcepts": [
+                "native Entwicklung",
+                "plattformübergreifende Frameworks",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "fr": {
+              "name": "Développement natif vs multiplateforme",
+              "description": "Comparez les approches native et multiplateforme et choisissez la stratégie adaptée à votre projet",
+              "keyConcepts": [
+                "développement natif",
+                "frameworks multiplateformes",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "ja": {
+              "name": "ネイティブ開発とクロスプラットフォーム開発",
+              "description": "ネイティブ開発とクロスプラットフォーム開発の利点、欠点、選定基準を学ぶ",
+              "keyConcepts": [
+                "ネイティブ開発",
+                "クロスプラットフォームフレームワーク",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "cs": {
+              "name": "Nativní versus multiplatformní vývoj",
+              "description": "Porovnejte nativní a multiplatformní přístupy k vývoji a pochopte výhody a nevýhody každého z nich",
+              "keyConcepts": [
+                "nativní vývoj",
+                "multiplatformní frameworky",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "hi": {
+              "name": "नेटिव बनाम क्रॉस-प्लेटफ़ॉर्म विकास",
+              "description": "Swift और Kotlin के साथ नेटिव विकास की तुलना Flutter और React Native जैसे क्रॉस-प्लेटफ़ॉर्म समाधानों से करें, प्रदर्शन, लागत और कोड पुनरुपयोग में समझौतों का मूल्यांकन करें",
+              "keyConcepts": [
+                "नेटिव विकास",
+                "क्रॉस-प्लेटफ़ॉर्म फ़्रेमवर्क",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            },
+            "ar": {
+              "name": "التطوير الأصلي مقابل متعدد المنصات",
+              "description": "مقارنة مناهج التطوير الأصلي والمتعدد المنصات ومزايا وعيوب كل منهما وأطر العمل الرئيسية",
+              "keyConcepts": [
+                "التطوير الأصلي",
+                "أطر العمل متعددة المنصات",
+                "Flutter",
+                "React Native",
+                "Swift",
+                "Kotlin"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "native development",
+            "cross-platform frameworks",
+            "Flutter",
+            "React Native",
+            "Swift",
+            "Kotlin"
+          ]
+        },
+        {
+          "id": "mobile-ui-principles",
+          "translations": {
+            "en": {
+              "name": "Mobile UI Principles",
+              "description": "Learn the core principles of mobile user interface design including touch targets, screen density, gestures, and the differences between mobile and desktop interaction models",
+              "keyConcepts": [
+                "touch targets",
+                "screen density",
+                "gestures",
+                "thumb zone",
+                "mobile-first"
+              ]
+            },
+            "ru": {
+              "name": "Принципы мобильного интерфейса",
+              "description": "Изучите основные принципы дизайна мобильного пользовательского интерфейса, включая области касания, плотность экрана, жесты и различия между мобильными и настольными моделями взаимодействия",
+              "keyConcepts": [
+                "области нажатия",
+                "плотность экрана",
+                "жесты",
+                "зона большого пальца",
+                "mobile-first"
+              ]
+            },
+            "zh": {
+              "name": "移动UI设计原则",
+              "description": "学习移动用户界面设计的核心原则，包括触摸目标、屏幕密度、手势以及移动端与桌面端交互模型的差异",
+              "keyConcepts": [
+                "触摸目标",
+                "屏幕密度",
+                "手势操作",
+                "拇指区域",
+                "移动优先"
+              ]
+            },
+            "es": {
+              "name": "Principios de UI móvil",
+              "description": "Aprenda los principios fundamentales del diseño de interfaces móviles, incluyendo áreas táctiles, densidad de pantalla, gestos y las diferencias entre los modelos de interacción móvil y de escritorio",
+              "keyConcepts": [
+                "áreas táctiles",
+                "densidad de pantalla",
+                "gestos",
+                "zona del pulgar",
+                "mobile-first"
+              ]
+            },
+            "de": {
+              "name": "Mobile UI-Prinzipien",
+              "description": "Erlernen Sie die grundlegenden Designprinzipien für mobile Benutzeroberflächen, einschließlich Touch-Interaktion, Bildschirmgrößen und plattformspezifischer Richtlinien",
+              "keyConcepts": [
+                "Touch-Ziele",
+                "Bildschirmdichte",
+                "Gesten",
+                "Daumenzone",
+                "Mobile-First"
+              ]
+            },
+            "fr": {
+              "name": "Principes d'interface mobile",
+              "description": "Apprenez les principes fondamentaux de conception d'interfaces utilisateur pour les appareils mobiles",
+              "keyConcepts": [
+                "cibles tactiles",
+                "densité d'écran",
+                "gestes",
+                "zone du pouce",
+                "mobile-first"
+              ]
+            },
+            "ja": {
+              "name": "モバイルUIの原則",
+              "description": "モバイル特有のUI/UXデザイン原則とユーザー体験の考え方を学ぶ",
+              "keyConcepts": [
+                "タッチターゲット",
+                "画面密度",
+                "ジェスチャー",
+                "サムゾーン",
+                "モバイルファースト"
+              ]
+            },
+            "cs": {
+              "name": "Principy mobilního UI",
+              "description": "Naučte se základní principy návrhu uživatelského rozhraní pro mobilní zařízení včetně dotykové interakce a responzivity",
+              "keyConcepts": [
+                "dotykové cíle",
+                "hustota obrazovky",
+                "gesta",
+                "zóna palce",
+                "mobile-first"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल UI सिद्धांत",
+              "description": "मोबाइल उपयोगकर्ता इंटरफ़ेस डिज़ाइन के मूल सिद्धांत सीखें जिसमें स्पर्श लक्ष्य, स्क्रीन घनत्व, जेस्चर और मोबाइल तथा डेस्कटॉप इंटरैक्शन मॉडल के बीच अंतर शामिल हैं",
+              "keyConcepts": [
+                "टच लक्ष्य",
+                "स्क्रीन घनत्व",
+                "जेस्चर",
+                "अँगूठा क्षेत्र",
+                "मोबाइल-फ़र्स्ट"
+              ]
+            },
+            "ar": {
+              "name": "مبادئ واجهة المستخدم للأجهزة المحمولة",
+              "description": "فهم مبادئ تصميم واجهات المستخدم الخاصة بالأجهزة المحمولة كاللمس وأحجام الشاشات والتنقل",
+              "keyConcepts": [
+                "أهداف اللمس",
+                "كثافة الشاشة",
+                "الإيماءات",
+                "منطقة الإبهام",
+                "الأولوية للهاتف"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "touch targets",
+            "screen density",
+            "gestures",
+            "thumb zone",
+            "mobile-first"
+          ]
+        },
+        {
+          "id": "app-architecture-patterns",
+          "translations": {
+            "en": {
+              "name": "App Architecture Patterns",
+              "description": "Understand the foundational architectural patterns used in mobile development including MVC, MVVM, and clean architecture, and learn why structure matters for maintainable apps",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "clean architecture",
+                "separation of concerns",
+                "dependency injection"
+              ]
+            },
+            "ru": {
+              "name": "Архитектурные шаблоны приложений",
+              "description": "Поймите фундаментальные архитектурные паттерны, используемые в мобильной разработке, включая MVC, MVVM и чистую архитектуру, и узнайте, почему структура важна для поддерживаемых приложений",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "чистая архитектура",
+                "разделение ответственности",
+                "внедрение зависимостей"
+              ]
+            },
+            "zh": {
+              "name": "应用架构模式",
+              "description": "理解移动开发中使用的基础架构模式，包括MVC、MVVM和整洁架构，了解为什么良好的结构对可维护的应用至关重要",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "整洁架构",
+                "关注点分离",
+                "依赖注入"
+              ]
+            },
+            "es": {
+              "name": "Patrones de arquitectura de aplicaciones",
+              "description": "Comprenda los patrones arquitectónicos fundamentales del desarrollo móvil, incluyendo MVC, MVVM y arquitectura limpia, y por qué la estructura importa para aplicaciones mantenibles",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "arquitectura limpia",
+                "separación de responsabilidades",
+                "inyección de dependencias"
+              ]
+            },
+            "de": {
+              "name": "App-Architekturmuster",
+              "description": "Verstehen Sie gängige Architekturmuster wie MVC, MVVM und Clean Architecture und deren Eignung für die mobile Entwicklung",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "Clean Architecture",
+                "Trennung der Zuständigkeiten",
+                "Dependency Injection"
+              ]
+            },
+            "fr": {
+              "name": "Patrons d'architecture d'application",
+              "description": "Étudiez les patrons architecturaux courants : MVC, MVVM, Clean Architecture et leurs variantes",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "architecture propre",
+                "séparation des responsabilités",
+                "injection de dépendances"
+              ]
+            },
+            "ja": {
+              "name": "アプリアーキテクチャパターン",
+              "description": "MVC、MVVM、クリーンアーキテクチャなど、モバイルアプリの設計パターンを理解する",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "クリーンアーキテクチャ",
+                "関心の分離",
+                "依存性注入"
+              ]
+            },
+            "cs": {
+              "name": "Architektonické vzory aplikací",
+              "description": "Studujte běžné architektonické vzory pro mobilní aplikace jako MVC, MVVM a čistou architekturu",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "čistá architektura",
+                "oddělení odpovědností",
+                "injekce závislostí"
+              ]
+            },
+            "hi": {
+              "name": "ऐप आर्किटेक्चर पैटर्न",
+              "description": "MVC, MVVM और क्लीन आर्किटेक्चर सहित मोबाइल विकास में उपयोग किए जाने वाले मूलभूत आर्किटेक्चरल पैटर्न समझें, और जानें कि रखरखाव योग्य ऐप्स के लिए संरचना क्यों महत्वपूर्ण है",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "क्लीन आर्किटेक्चर",
+                "चिंताओं का पृथक्करण",
+                "निर्भरता अंतःक्षेपण"
+              ]
+            },
+            "ar": {
+              "name": "أنماط هندسة التطبيقات",
+              "description": "دراسة أنماط التصميم المعماري الشائعة لتطبيقات الأجهزة المحمولة مثل MVC وMVVM وClean Architecture",
+              "keyConcepts": [
+                "MVC",
+                "MVVM",
+                "العمارة النظيفة",
+                "فصل المسؤوليات",
+                "حقن التبعيات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "MVC",
+            "MVVM",
+            "clean architecture",
+            "separation of concerns",
+            "dependency injection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "user-interface-design",
+      "translations": {
+        "en": {
+          "name": "User Interface Design",
+          "description": "Master the building blocks of mobile interfaces including UI components, responsive layouts, navigation, accessibility, and platform design guidelines"
+        },
+        "ru": {
+          "name": "Дизайн пользовательского интерфейса",
+          "description": "Освойте строительные блоки мобильных интерфейсов, включая компоненты UI, адаптивные макеты, навигацию, доступность и руководства по дизайну платформ"
+        },
+        "zh": {
+          "name": "用户界面设计",
+          "description": "掌握移动界面的构建模块，包括UI组件、响应式布局、导航、无障碍性和平台设计指南"
+        },
+        "es": {
+          "name": "Diseño de interfaz de usuario",
+          "description": "Domine los elementos básicos de las interfaces móviles, incluyendo componentes de UI, diseños responsivos, navegación, accesibilidad y guías de diseño de plataforma"
+        },
+        "de": {
+          "name": "Benutzeroberflächendesign",
+          "description": "Beherrschen Sie die Gestaltung mobiler Benutzeroberflächen mit UI-Komponenten, responsiven Layouts und Navigationsmustern für ein optimales Nutzererlebnis"
+        },
+        "fr": {
+          "name": "Conception d'interface utilisateur",
+          "description": "Maîtrisez la conception d'interfaces mobiles attrayantes, accessibles et fonctionnelles"
+        },
+        "ja": {
+          "name": "ユーザーインターフェース設計",
+          "description": "モバイルUI/UXの原則、レイアウト設計、プラットフォーム固有のデザインガイドラインを学ぶ"
+        },
+        "cs": {
+          "name": "Návrh uživatelského rozhraní",
+          "description": "Osvojte si komponenty mobilního UI, responzivní rozložení, navigační vzory a principy přístupnosti"
+        },
+        "hi": {
+          "name": "उपयोगकर्ता इंटरफ़ेस डिज़ाइन",
+          "description": "UI घटकों, प्रतिक्रियाशील लेआउट, नेविगेशन, सुगम्यता और प्लेटफ़ॉर्म डिज़ाइन दिशानिर्देशों सहित मोबाइल इंटरफ़ेस के निर्माण खंडों में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "تصميم واجهة المستخدم",
+          "description": "تعلّم تصميم واجهات مستخدم جذابة وسهلة الاستخدام لتطبيقات الأجهزة المحمولة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "mobile-ui-components",
+          "translations": {
+            "en": {
+              "name": "Mobile UI Components",
+              "description": "Learn the standard mobile UI elements including buttons, text fields, switches, sliders, cards, and lists that form the foundation of every mobile interface",
+              "keyConcepts": [
+                "buttons",
+                "text fields",
+                "switches",
+                "lists",
+                "cards",
+                "dialogs"
+              ]
+            },
+            "ru": {
+              "name": "Компоненты мобильного интерфейса",
+              "description": "Изучите стандартные элементы мобильного UI, включая кнопки, текстовые поля, переключатели, слайдеры, карточки и списки, составляющие основу каждого мобильного интерфейса",
+              "keyConcepts": [
+                "кнопки",
+                "текстовые поля",
+                "переключатели",
+                "списки",
+                "карточки",
+                "диалоги"
+              ]
+            },
+            "zh": {
+              "name": "移动UI组件",
+              "description": "学习标准的移动UI元素，包括按钮、文本框、开关、滑块、卡片和列表，它们构成了每个移动界面的基础",
+              "keyConcepts": [
+                "按钮",
+                "文本框",
+                "开关",
+                "列表",
+                "卡片",
+                "对话框"
+              ]
+            },
+            "es": {
+              "name": "Componentes de UI móvil",
+              "description": "Aprenda los elementos estándar de UI móvil, incluyendo botones, campos de texto, interruptores, deslizadores, tarjetas y listas que forman la base de toda interfaz móvil",
+              "keyConcepts": [
+                "botones",
+                "campos de texto",
+                "interruptores",
+                "listas",
+                "tarjetas",
+                "diálogos"
+              ]
+            },
+            "de": {
+              "name": "Mobile UI-Komponenten",
+              "description": "Erlernen Sie die grundlegenden UI-Bausteine wie Textfelder, Schaltflächen, Bilder und Eingabeelemente und deren korrekte Verwendung",
+              "keyConcepts": [
+                "Schaltflächen",
+                "Textfelder",
+                "Schalter",
+                "Listen",
+                "Karten",
+                "Dialoge"
+              ]
+            },
+            "fr": {
+              "name": "Composants d'interface mobile",
+              "description": "Découvrez les composants d'interface standard et leur utilisation appropriée dans les applications mobiles",
+              "keyConcepts": [
+                "boutons",
+                "champs de texte",
+                "interrupteurs",
+                "listes",
+                "cartes",
+                "boîtes de dialogue"
+              ]
+            },
+            "ja": {
+              "name": "モバイルUIコンポーネント",
+              "description": "ボタン、リスト、フォーム、ダイアログなど基本的なUIコンポーネントを学ぶ",
+              "keyConcepts": [
+                "ボタン",
+                "テキストフィールド",
+                "スイッチ",
+                "リスト",
+                "カード",
+                "ダイアログ"
+              ]
+            },
+            "cs": {
+              "name": "Komponenty mobilního UI",
+              "description": "Naučte se používat základní prvky uživatelského rozhraní: tlačítka, seznamy, formuláře, dialogy a další widgety",
+              "keyConcepts": [
+                "tlačítka",
+                "textová pole",
+                "přepínače",
+                "seznamy",
+                "karty",
+                "dialogy"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल UI घटक",
+              "description": "बटन, टेक्स्ट फ़ील्ड, स्विच, स्लाइडर, कार्ड और सूचियों सहित मानक मोबाइल UI तत्व सीखें जो हर मोबाइल इंटरफ़ेस की नींव बनाते हैं",
+              "keyConcepts": [
+                "बटन",
+                "टेक्स्ट फ़ील्ड",
+                "स्विच",
+                "सूचियाँ",
+                "कार्ड",
+                "डायलॉग"
+              ]
+            },
+            "ar": {
+              "name": "مكونات واجهة المستخدم المحمولة",
+              "description": "دراسة المكونات الأساسية لواجهات تطبيقات الأجهزة المحمولة كالأزرار والقوائم والنماذج والبطاقات",
+              "keyConcepts": [
+                "الأزرار",
+                "حقول النص",
+                "المفاتيح",
+                "القوائم",
+                "البطاقات",
+                "مربعات الحوار"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "buttons",
+            "text fields",
+            "switches",
+            "lists",
+            "cards",
+            "dialogs"
+          ]
+        },
+        {
+          "id": "responsive-layouts",
+          "translations": {
+            "en": {
+              "name": "Responsive Layouts",
+              "description": "Design flexible layouts that adapt to different screen sizes, orientations, and device form factors using constraint-based and flex layout systems",
+              "keyConcepts": [
+                "constraint layouts",
+                "flex layouts",
+                "safe areas",
+                "screen orientation",
+                "adaptive design"
+              ]
+            },
+            "ru": {
+              "name": "Адаптивные макеты",
+              "description": "Проектируйте гибкие макеты, адаптирующиеся к различным размерам экранов, ориентациям и форм-факторам устройств с помощью систем компоновки на основе ограничений и флекс-макетов",
+              "keyConcepts": [
+                "макеты с ограничениями",
+                "гибкие макеты",
+                "безопасные зоны",
+                "ориентация экрана",
+                "адаптивный дизайн"
+              ]
+            },
+            "zh": {
+              "name": "响应式布局",
+              "description": "使用基于约束和弹性布局系统设计灵活的布局，以适应不同的屏幕尺寸、方向和设备形态",
+              "keyConcepts": [
+                "约束布局",
+                "弹性布局",
+                "安全区域",
+                "屏幕方向",
+                "自适应设计"
+              ]
+            },
+            "es": {
+              "name": "Diseños responsivos",
+              "description": "Diseñe layouts flexibles que se adapten a diferentes tamaños de pantalla, orientaciones y factores de forma usando sistemas de layout basados en restricciones y flex",
+              "keyConcepts": [
+                "diseños con restricciones",
+                "diseños flexibles",
+                "áreas seguras",
+                "orientación de pantalla",
+                "diseño adaptativo"
+              ]
+            },
+            "de": {
+              "name": "Responsive Layouts",
+              "description": "Erstellen Sie flexible Layouts, die sich an verschiedene Bildschirmgrößen, Ausrichtungen und Gerätetypen nahtlos anpassen",
+              "keyConcepts": [
+                "Constraint-Layouts",
+                "Flex-Layouts",
+                "sichere Bereiche",
+                "Bildschirmausrichtung",
+                "adaptives Design"
+              ]
+            },
+            "fr": {
+              "name": "Mises en page adaptatives",
+              "description": "Créez des mises en page flexibles qui s'adaptent à différentes tailles et orientations d'écran",
+              "keyConcepts": [
+                "mises en page contraintes",
+                "mises en page flexibles",
+                "zones sûres",
+                "orientation de l'écran",
+                "conception adaptative"
+              ]
+            },
+            "ja": {
+              "name": "レスポンシブレイアウト",
+              "description": "さまざまな画面サイズに対応するレイアウト設計の手法を学ぶ",
+              "keyConcepts": [
+                "制約レイアウト",
+                "フレックスレイアウト",
+                "セーフエリア",
+                "画面の向き",
+                "アダプティブデザイン"
+              ]
+            },
+            "cs": {
+              "name": "Responzivní rozložení",
+              "description": "Navrhujte flexibilní rozložení, která se přizpůsobí různým velikostem obrazovek a orientacím zařízení",
+              "keyConcepts": [
+                "rozložení s omezeními",
+                "flexibilní rozložení",
+                "bezpečné oblasti",
+                "orientace obrazovky",
+                "adaptivní design"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिक्रियाशील लेआउट",
+              "description": "बाधा-आधारित और फ्लेक्स लेआउट प्रणालियों का उपयोग करके विभिन्न स्क्रीन आकारों, अभिविन्यासों और डिवाइस फ़ॉर्म फ़ैक्टरों के अनुकूल लचीले लेआउट डिज़ाइन करें",
+              "keyConcepts": [
+                "कंस्ट्रेंट लेआउट",
+                "फ़्लेक्स लेआउट",
+                "सुरक्षित क्षेत्र",
+                "स्क्रीन ओरिएंटेशन",
+                "अनुकूली डिज़ाइन"
+              ]
+            },
+            "ar": {
+              "name": "التخطيطات المتجاوبة",
+              "description": "تصميم تخطيطات تتكيف مع أحجام الشاشات المختلفة واتجاهاتها ودقة عرضها",
+              "keyConcepts": [
+                "التخطيطات المقيدة",
+                "التخطيطات المرنة",
+                "المناطق الآمنة",
+                "اتجاه الشاشة",
+                "التصميم التكيفي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "constraint layouts",
+            "flex layouts",
+            "safe areas",
+            "screen orientation",
+            "adaptive design"
+          ]
+        },
+        {
+          "id": "navigation-patterns",
+          "translations": {
+            "en": {
+              "name": "Navigation Patterns",
+              "description": "Implement common mobile navigation strategies including tab bars, navigation stacks, drawers, and bottom sheets to create intuitive user flows",
+              "keyConcepts": [
+                "tab navigation",
+                "stack navigation",
+                "drawer navigation",
+                "bottom sheets",
+                "deep linking"
+              ]
+            },
+            "ru": {
+              "name": "Паттерны навигации",
+              "description": "Реализуйте распространённые стратегии мобильной навигации, включая вкладки, стеки навигации, выдвижные меню и нижние панели для создания интуитивных пользовательских маршрутов",
+              "keyConcepts": [
+                "навигация по вкладкам",
+                "стековая навигация",
+                "боковое меню",
+                "нижние панели",
+                "глубокие ссылки"
+              ]
+            },
+            "zh": {
+              "name": "导航模式",
+              "description": "实现常见的移动导航策略，包括标签栏、导航堆栈、抽屉菜单和底部弹出面板，以创建直观的用户流程",
+              "keyConcepts": [
+                "标签导航",
+                "堆栈导航",
+                "抽屉导航",
+                "底部面板",
+                "深层链接"
+              ]
+            },
+            "es": {
+              "name": "Patrones de navegación",
+              "description": "Implemente estrategias comunes de navegación móvil incluyendo barras de pestañas, pilas de navegación, menús laterales y hojas inferiores para crear flujos de usuario intuitivos",
+              "keyConcepts": [
+                "navegación por pestañas",
+                "navegación en pila",
+                "menú lateral",
+                "hojas inferiores",
+                "enlaces profundos"
+              ]
+            },
+            "de": {
+              "name": "Navigationsmuster",
+              "description": "Implementieren Sie gängige mobile Navigationsmuster wie Tab-Navigation, Seitenleisten, modale Ansichten und hierarchische Navigation",
+              "keyConcepts": [
+                "Tab-Navigation",
+                "Stack-Navigation",
+                "Drawer-Navigation",
+                "Bottom Sheets",
+                "Deep Linking"
+              ]
+            },
+            "fr": {
+              "name": "Patrons de navigation",
+              "description": "Implémentez des modèles de navigation intuitifs : onglets, tiroir latéral, pile de navigation",
+              "keyConcepts": [
+                "navigation par onglets",
+                "navigation en pile",
+                "menu latéral",
+                "feuilles inférieures",
+                "liens profonds"
+              ]
+            },
+            "ja": {
+              "name": "ナビゲーションパターン",
+              "description": "タブ、ドロワー、スタック、モーダルなど、主要なナビゲーションパターンを実装する",
+              "keyConcepts": [
+                "タブナビゲーション",
+                "スタックナビゲーション",
+                "ドロワーナビゲーション",
+                "ボトムシート",
+                "ディープリンク"
+              ]
+            },
+            "cs": {
+              "name": "Navigační vzory",
+              "description": "Implementujte běžné navigační vzory včetně zásobníku, záložek, šuplíku a vnořené navigace",
+              "keyConcepts": [
+                "navigace kartami",
+                "zásobníková navigace",
+                "postranní nabídka",
+                "spodní panely",
+                "hluboké odkazy"
+              ]
+            },
+            "hi": {
+              "name": "नेविगेशन पैटर्न",
+              "description": "सहज उपयोगकर्ता प्रवाह बनाने के लिए टैब बार, नेविगेशन स्टैक, ड्रॉअर और बॉटम शीट सहित सामान्य मोबाइल नेविगेशन रणनीतियाँ लागू करें",
+              "keyConcepts": [
+                "टैब नेविगेशन",
+                "स्टैक नेविगेशन",
+                "ड्रॉअर नेविगेशन",
+                "बॉटम शीट",
+                "डीप लिंकिंग"
+              ]
+            },
+            "ar": {
+              "name": "أنماط التنقل",
+              "description": "تنفيذ أنماط التنقل الشائعة في التطبيقات كالتبويب والقائمة الجانبية والتنقل المتداخل",
+              "keyConcepts": [
+                "التنقل بالتبويبات",
+                "التنقل بالمكدس",
+                "القائمة الجانبية",
+                "الأوراق السفلية",
+                "الربط العميق"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "tab navigation",
+            "stack navigation",
+            "drawer navigation",
+            "bottom sheets",
+            "deep linking"
+          ]
+        },
+        {
+          "id": "mobile-accessibility",
+          "translations": {
+            "en": {
+              "name": "Mobile Accessibility",
+              "description": "Ensure your apps are usable by everyone by implementing screen reader support, dynamic type, color contrast, and other accessibility features",
+              "keyConcepts": [
+                "screen readers",
+                "VoiceOver",
+                "TalkBack",
+                "dynamic type",
+                "color contrast",
+                "semantic labels"
+              ]
+            },
+            "ru": {
+              "name": "Доступность мобильных приложений",
+              "description": "Обеспечьте удобство использования ваших приложений для всех пользователей, реализуя поддержку программ чтения экрана, динамический шрифт, цветовой контраст и другие функции доступности",
+              "keyConcepts": [
+                "программы чтения с экрана",
+                "VoiceOver",
+                "TalkBack",
+                "динамический размер шрифта",
+                "контрастность цветов",
+                "семантические метки"
+              ]
+            },
+            "zh": {
+              "name": "移动无障碍",
+              "description": "通过实现屏幕阅读器支持、动态字体、颜色对比度和其他无障碍功能，确保您的应用程序可供所有人使用",
+              "keyConcepts": [
+                "屏幕阅读器",
+                "VoiceOver",
+                "TalkBack",
+                "动态字体",
+                "颜色对比度",
+                "语义标签"
+              ]
+            },
+            "es": {
+              "name": "Accesibilidad móvil",
+              "description": "Asegure que sus aplicaciones sean utilizables por todos implementando soporte para lectores de pantalla, tipografía dinámica, contraste de color y otras funciones de accesibilidad",
+              "keyConcepts": [
+                "lectores de pantalla",
+                "VoiceOver",
+                "TalkBack",
+                "tipo dinámico",
+                "contraste de color",
+                "etiquetas semánticas"
+              ]
+            },
+            "de": {
+              "name": "Mobile Barrierefreiheit",
+              "description": "Gestalten Sie barrierefreie Apps, die für Nutzer mit verschiedenen Einschränkungen zugänglich sind, und implementieren Sie Unterstützung für Bildschirmlesegeräte und alternative Eingabemethoden",
+              "keyConcepts": [
+                "Bildschirmleser",
+                "VoiceOver",
+                "TalkBack",
+                "dynamische Schrift",
+                "Farbkontrast",
+                "semantische Labels"
+              ]
+            },
+            "fr": {
+              "name": "Accessibilité mobile",
+              "description": "Rendez vos applications accessibles à tous les utilisateurs en suivant les bonnes pratiques d'accessibilité",
+              "keyConcepts": [
+                "lecteurs d'écran",
+                "VoiceOver",
+                "TalkBack",
+                "taille dynamique",
+                "contraste des couleurs",
+                "étiquettes sémantiques"
+              ]
+            },
+            "ja": {
+              "name": "モバイルアクセシビリティ",
+              "description": "スクリーンリーダー、コントラスト、タッチターゲットなどのアクセシビリティ対応を学ぶ",
+              "keyConcepts": [
+                "スクリーンリーダー",
+                "VoiceOver",
+                "TalkBack",
+                "ダイナミックタイプ",
+                "色のコントラスト",
+                "セマンティックラベル"
+              ]
+            },
+            "cs": {
+              "name": "Přístupnost mobilních aplikací",
+              "description": "Navrhujte aplikace přístupné všem uživatelům včetně podpory odečítaček obrazovky a dostatečného kontrastu",
+              "keyConcepts": [
+                "čtečky obrazovky",
+                "VoiceOver",
+                "TalkBack",
+                "dynamické písmo",
+                "barevný kontrast",
+                "sémantické popisky"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल सुगम्यता",
+              "description": "स्क्रीन रीडर सहायता, डायनेमिक टाइप, रंग विपर्यास और अन्य सुगम्यता सुविधाओं को लागू करके सुनिश्चित करें कि आपके ऐप्स सभी के लिए उपयोग योग्य हैं",
+              "keyConcepts": [
+                "स्क्रीन रीडर",
+                "VoiceOver",
+                "TalkBack",
+                "डायनामिक टाइप",
+                "रंग कंट्रास्ट",
+                "सिमेंटिक लेबल"
+              ]
+            },
+            "ar": {
+              "name": "إمكانية الوصول في التطبيقات المحمولة",
+              "description": "تطبيق معايير إمكانية الوصول لجعل التطبيقات قابلة للاستخدام من قبل ذوي الاحتياجات الخاصة",
+              "keyConcepts": [
+                "قارئات الشاشة",
+                "VoiceOver",
+                "TalkBack",
+                "الخط الديناميكي",
+                "تباين الألوان",
+                "التسميات الدلالية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "screen readers",
+            "VoiceOver",
+            "TalkBack",
+            "dynamic type",
+            "color contrast",
+            "semantic labels"
+          ]
+        },
+        {
+          "id": "material-design-hig",
+          "translations": {
+            "en": {
+              "name": "Material Design & Human Interface Guidelines",
+              "description": "Study Google's Material Design and Apple's Human Interface Guidelines to build apps that feel native and consistent on each platform",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "platform conventions",
+                "design tokens",
+                "theming"
+              ]
+            },
+            "ru": {
+              "name": "Material Design и Human Interface Guidelines",
+              "description": "Изучите Material Design от Google и Human Interface Guidelines от Apple, чтобы создавать приложения, которые выглядят нативными и единообразными на каждой платформе",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "платформенные соглашения",
+                "дизайн-токены",
+                "темизация"
+              ]
+            },
+            "zh": {
+              "name": "Material Design与人机界面指南",
+              "description": "研究Google的Material Design和Apple的人机界面指南，构建在每个平台上都原生且一致的应用",
+              "keyConcepts": [
+                "Material Design",
+                "人机界面指南",
+                "平台规范",
+                "设计令牌",
+                "主题化"
+              ]
+            },
+            "es": {
+              "name": "Material Design y Human Interface Guidelines",
+              "description": "Estudie Material Design de Google y las Human Interface Guidelines de Apple para crear aplicaciones que se sientan nativas y consistentes en cada plataforma",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "convenciones de plataforma",
+                "tokens de diseño",
+                "tematización"
+              ]
+            },
+            "de": {
+              "name": "Material Design und Human Interface Guidelines",
+              "description": "Verstehen Sie die Designrichtlinien von Google (Material Design) und Apple (Human Interface Guidelines) und setzen Sie plattformgerechte Oberflächen um",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "Plattformkonventionen",
+                "Design-Token",
+                "Theming"
+              ]
+            },
+            "fr": {
+              "name": "Material Design et Human Interface Guidelines",
+              "description": "Appliquez les directives de conception de Google et Apple pour créer des expériences natives cohérentes",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "conventions de plateforme",
+                "jetons de design",
+                "thématisation"
+              ]
+            },
+            "ja": {
+              "name": "Material DesignとHuman Interface Guidelines",
+              "description": "GoogleとAppleのデザインガイドラインの原則を理解し適用する",
+              "keyConcepts": [
+                "マテリアルデザイン",
+                "ヒューマンインターフェースガイドライン",
+                "プラットフォーム慣例",
+                "デザイントークン",
+                "テーマ設定"
+              ]
+            },
+            "cs": {
+              "name": "Material Design a Human Interface Guidelines",
+              "description": "Pochopte designové systémy Google Material Design a Apple Human Interface Guidelines a jejich aplikaci",
+              "keyConcepts": [
+                "Material Design",
+                "Human Interface Guidelines",
+                "konvence platformy",
+                "designové tokeny",
+                "tématizace"
+              ]
+            },
+            "hi": {
+              "name": "मटीरियल डिज़ाइन और ह्यूमन इंटरफ़ेस गाइडलाइंस",
+              "description": "Google के मटीरियल डिज़ाइन और Apple के ह्यूमन इंटरफ़ेस गाइडलाइंस का अध्ययन करें ताकि ऐसे ऐप्स बनाएँ जो प्रत्येक प्लेटफ़ॉर्म पर नेटिव और सुसंगत लगें",
+              "keyConcepts": [
+                "मटीरियल डिज़ाइन",
+                "ह्यूमन इंटरफ़ेस गाइडलाइंस",
+                "प्लेटफ़ॉर्म परंपराएँ",
+                "डिज़ाइन टोकन",
+                "थीमिंग"
+              ]
+            },
+            "ar": {
+              "name": "ماتيريال ديزاين وإرشادات الواجهة البشرية",
+              "description": "فهم أنظمة التصميم الرسمية لمنصتي Android (Material Design) وiOS (HIG) وتطبيقهما",
+              "keyConcepts": [
+                "Material Design",
+                "إرشادات واجهة المستخدم",
+                "اصطلاحات المنصة",
+                "رموز التصميم",
+                "التخصيص بالسمات"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Material Design",
+            "Human Interface Guidelines",
+            "platform conventions",
+            "design tokens",
+            "theming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-programming-concepts",
+      "translations": {
+        "en": {
+          "name": "Core Programming Concepts",
+          "description": "Master essential programming patterns for mobile apps including state management, asynchronous programming, data persistence, and API integration"
+        },
+        "ru": {
+          "name": "Основные концепции программирования",
+          "description": "Освойте ключевые паттерны программирования для мобильных приложений, включая управление состоянием, асинхронное программирование, сохранение данных и интеграцию с API"
+        },
+        "zh": {
+          "name": "核心编程概念",
+          "description": "掌握移动应用的核心编程模式，包括状态管理、异步编程、数据持久化和API集成"
+        },
+        "es": {
+          "name": "Conceptos fundamentales de programación",
+          "description": "Domine los patrones de programación esenciales para aplicaciones móviles, incluyendo gestión de estado, programación asíncrona, persistencia de datos e integración con APIs"
+        },
+        "de": {
+          "name": "Grundlegende Programmierkonzepte",
+          "description": "Beherrschen Sie die für die mobile Entwicklung essenziellen Programmierkonzepte: State Management, asynchrone Programmierung, Datenpersistenz und API-Integration"
+        },
+        "fr": {
+          "name": "Concepts de programmation essentiels",
+          "description": "Maîtrisez les concepts de programmation fondamentaux pour le développement d'applications mobiles"
+        },
+        "ja": {
+          "name": "プログラミングの基本概念",
+          "description": "状態管理、非同期プログラミング、データの永続化、API統合の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Základní programátorské koncepty",
+          "description": "Osvojte si správu stavu, asynchronní programování, perzistenci dat a integraci API"
+        },
+        "hi": {
+          "name": "मूल प्रोग्रामिंग अवधारणाएँ",
+          "description": "स्टेट प्रबंधन, अतुल्यकालिक प्रोग्रामिंग, डेटा स्थायित्व और API एकीकरण सहित मोबाइल ऐप्स के लिए आवश्यक प्रोग्रामिंग पैटर्न में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "مفاهيم البرمجة الأساسية",
+          "description": "إتقان المفاهيم البرمجية الأساسية لتطوير تطبيقات الأجهزة المحمولة كإدارة الحالة والبرمجة غير المتزامنة"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "state-management",
+          "translations": {
+            "en": {
+              "name": "State Management",
+              "description": "Understand how to manage application state effectively using patterns like setState, Provider, BLoC, Redux, and learn the difference between local and global state",
+              "keyConcepts": [
+                "local state",
+                "global state",
+                "setState",
+                "Provider",
+                "BLoC pattern",
+                "Redux"
+              ]
+            },
+            "ru": {
+              "name": "Управление состоянием",
+              "description": "Поймите, как эффективно управлять состоянием приложения с помощью таких паттернов, как setState, Provider, BLoC, Redux, и узнайте разницу между локальным и глобальным состоянием",
+              "keyConcepts": [
+                "локальное состояние",
+                "глобальное состояние",
+                "setState",
+                "Provider",
+                "паттерн BLoC",
+                "Redux"
+              ]
+            },
+            "zh": {
+              "name": "状态管理",
+              "description": "了解如何使用setState、Provider、BLoC、Redux等模式有效管理应用状态，学习本地状态与全局状态的区别",
+              "keyConcepts": [
+                "局部状态",
+                "全局状态",
+                "setState",
+                "Provider",
+                "BLoC模式",
+                "Redux"
+              ]
+            },
+            "es": {
+              "name": "Gestión de estado",
+              "description": "Comprenda cómo gestionar el estado de la aplicación eficazmente usando patrones como setState, Provider, BLoC y Redux, y la diferencia entre estado local y global",
+              "keyConcepts": [
+                "estado local",
+                "estado global",
+                "setState",
+                "Provider",
+                "patrón BLoC",
+                "Redux"
+              ]
+            },
+            "de": {
+              "name": "State Management",
+              "description": "Verstehen Sie verschiedene Ansätze zur Zustandsverwaltung in mobilen Apps und wählen Sie die richtige Lösung für Ihre Anwendung",
+              "keyConcepts": [
+                "lokaler Zustand",
+                "globaler Zustand",
+                "setState",
+                "Provider",
+                "BLoC-Muster",
+                "Redux"
+              ]
+            },
+            "fr": {
+              "name": "Gestion de l'état",
+              "description": "Explorez les stratégies de gestion de l'état de l'application et le flux de données",
+              "keyConcepts": [
+                "état local",
+                "état global",
+                "setState",
+                "Provider",
+                "patron BLoC",
+                "Redux"
+              ]
+            },
+            "ja": {
+              "name": "状態管理",
+              "description": "アプリの状態管理パターンとライブラリの概念を理解する",
+              "keyConcepts": [
+                "ローカル状態",
+                "グローバル状態",
+                "setState",
+                "Provider",
+                "BLoCパターン",
+                "Redux"
+              ]
+            },
+            "cs": {
+              "name": "Správa stavu",
+              "description": "Pochopte různé přístupy ke správě stavu v mobilních aplikacích a jejich výhody a nevýhody",
+              "keyConcepts": [
+                "lokální stav",
+                "globální stav",
+                "setState",
+                "Provider",
+                "vzor BLoC",
+                "Redux"
+              ]
+            },
+            "hi": {
+              "name": "स्टेट प्रबंधन",
+              "description": "setState, Provider, BLoC, Redux जैसे पैटर्न का उपयोग करके अनुप्रयोग स्टेट को प्रभावी ढंग से प्रबंधित करना समझें, और स्थानीय तथा वैश्विक स्टेट के बीच अंतर सीखें",
+              "keyConcepts": [
+                "स्थानीय स्टेट",
+                "वैश्विक स्टेट",
+                "setState",
+                "Provider",
+                "BLoC पैटर्न",
+                "Redux"
+              ]
+            },
+            "ar": {
+              "name": "إدارة الحالة",
+              "description": "فهم أنماط إدارة الحالة في تطبيقات الأجهزة المحمولة والمكتبات والأطر الشائعة لذلك",
+              "keyConcepts": [
+                "الحالة المحلية",
+                "الحالة العامة",
+                "setState",
+                "Provider",
+                "نمط BLoC",
+                "Redux"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "local state",
+            "global state",
+            "setState",
+            "Provider",
+            "BLoC pattern",
+            "Redux"
+          ]
+        },
+        {
+          "id": "asynchronous-programming",
+          "translations": {
+            "en": {
+              "name": "Asynchronous Programming",
+              "description": "Learn to handle time-consuming operations like network requests and file I/O without blocking the UI, using async/await, Futures, Promises, and callbacks",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "callbacks",
+                "event loop",
+                "error handling"
+              ]
+            },
+            "ru": {
+              "name": "Асинхронное программирование",
+              "description": "Научитесь обрабатывать длительные операции, такие как сетевые запросы и файловый ввод-вывод, без блокировки интерфейса, используя async/await, Futures, Promises и обратные вызовы",
+              "keyConcepts": [
+                "async/await",
+                "Future",
+                "Promise",
+                "обратные вызовы",
+                "цикл событий",
+                "обработка ошибок"
+              ]
+            },
+            "zh": {
+              "name": "异步编程",
+              "description": "学习使用async/await、Future、Promise和回调函数处理网络请求和文件I/O等耗时操作，而不阻塞UI",
+              "keyConcepts": [
+                "async/await",
+                "Future",
+                "Promise",
+                "回调函数",
+                "事件循环",
+                "错误处理"
+              ]
+            },
+            "es": {
+              "name": "Programación asíncrona",
+              "description": "Aprenda a manejar operaciones que consumen tiempo como peticiones de red y E/S de archivos sin bloquear la interfaz, usando async/await, Futures, Promises y callbacks",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "callbacks",
+                "bucle de eventos",
+                "manejo de errores"
+              ]
+            },
+            "de": {
+              "name": "Asynchrone Programmierung",
+              "description": "Beherrschen Sie asynchrone Programmierkonzepte wie Promises, async/await und Streams für reaktive und performante Apps",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "Callbacks",
+                "Event-Loop",
+                "Fehlerbehandlung"
+              ]
+            },
+            "fr": {
+              "name": "Programmation asynchrone",
+              "description": "Maîtrisez les patterns asynchrones : futures, async/await, streams et programmation réactive",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "callbacks",
+                "boucle d'événements",
+                "gestion des erreurs"
+              ]
+            },
+            "ja": {
+              "name": "非同期プログラミング",
+              "description": "Future/Promise、async/await、非同期処理のエラーハンドリングを学ぶ",
+              "keyConcepts": [
+                "async/await",
+                "Future",
+                "Promise",
+                "コールバック",
+                "イベントループ",
+                "エラーハンドリング"
+              ]
+            },
+            "cs": {
+              "name": "Asynchronní programování",
+              "description": "Naučte se pracovat s asynchronními operacemi, futures, streamy a reaktivním programováním",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "zpětná volání",
+                "smyčka událostí",
+                "zpracování chyb"
+              ]
+            },
+            "hi": {
+              "name": "अतुल्यकालिक प्रोग्रामिंग",
+              "description": "async/await, Futures, Promises और कॉलबैक का उपयोग करके, UI को अवरुद्ध किए बिना नेटवर्क अनुरोधों और फ़ाइल I/O जैसे समय-साध्य संचालनों को संभालना सीखें",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "कॉलबैक",
+                "इवेंट लूप",
+                "त्रुटि प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "البرمجة غير المتزامنة",
+              "description": "إتقان البرمجة غير المتزامنة باستخدام async/await والتدفقات والمستقبليات للعمليات طويلة المدة",
+              "keyConcepts": [
+                "async/await",
+                "Futures",
+                "Promises",
+                "عمليات الاستدعاء",
+                "حلقة الأحداث",
+                "معالجة الأخطاء"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "async/await",
+            "Futures",
+            "Promises",
+            "callbacks",
+            "event loop",
+            "error handling"
+          ]
+        },
+        {
+          "id": "data-persistence",
+          "translations": {
+            "en": {
+              "name": "Data Persistence",
+              "description": "Store data locally on the device using key-value storage, SQLite databases, and object-relational mapping tools to provide offline functionality",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "key-value storage",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "ru": {
+              "name": "Сохранение данных",
+              "description": "Сохраняйте данные локально на устройстве с помощью хранилища ключ-значение, баз данных SQLite и ORM-инструментов для обеспечения функциональности в офлайн-режиме",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "хранилище ключ-значение",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "zh": {
+              "name": "数据持久化",
+              "description": "使用键值存储、SQLite数据库和对象关系映射工具在设备本地存储数据，提供离线功能",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "键值存储",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "es": {
+              "name": "Persistencia de datos",
+              "description": "Almacene datos localmente en el dispositivo usando almacenamiento clave-valor, bases de datos SQLite y herramientas ORM para proporcionar funcionalidad sin conexión",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "almacenamiento clave-valor",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "de": {
+              "name": "Datenpersistenz",
+              "description": "Erlernen Sie Strategien zur lokalen Datenspeicherung, von Key-Value-Stores über SQLite-Datenbanken bis hin zu strukturierten Dateiformaten",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "Schlüssel-Wert-Speicher",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "fr": {
+              "name": "Persistance des données",
+              "description": "Implémentez le stockage local de données avec des bases de données, des fichiers et des préférences",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "stockage clé-valeur",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "ja": {
+              "name": "データの永続化",
+              "description": "ローカルストレージ、データベース、キーバリューストアを用いたデータの保存を学ぶ",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "キーバリューストレージ",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "cs": {
+              "name": "Perzistence dat",
+              "description": "Studujte metody lokálního ukládání dat včetně klíč-hodnota úložišť, SQLite databází a souborového systému",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "úložiště klíč-hodnota",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "hi": {
+              "name": "डेटा स्थायित्व",
+              "description": "ऑफ़लाइन कार्यक्षमता प्रदान करने के लिए की-वैल्यू स्टोरेज, SQLite डेटाबेस और ऑब्जेक्ट-रिलेशनल मैपिंग टूल का उपयोग करके डिवाइस पर स्थानीय रूप से डेटा संग्रहीत करें",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "की-वैल्यू स्टोरेज",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            },
+            "ar": {
+              "name": "استمرارية البيانات",
+              "description": "تعلّم تقنيات تخزين البيانات محلياً باستخدام قواعد البيانات والتخزين المحلي والملفات",
+              "keyConcepts": [
+                "SharedPreferences",
+                "SQLite",
+                "تخزين المفتاح والقيمة",
+                "ORM",
+                "Core Data",
+                "Hive"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "SharedPreferences",
+            "SQLite",
+            "key-value storage",
+            "ORM",
+            "Core Data",
+            "Hive"
+          ]
+        },
+        {
+          "id": "api-integration-basics",
+          "translations": {
+            "en": {
+              "name": "API Integration",
+              "description": "Connect your mobile app to external services by making HTTP requests, parsing response data, and handling loading and error states gracefully",
+              "keyConcepts": [
+                "HTTP requests",
+                "GET and POST",
+                "response parsing",
+                "loading states",
+                "error handling"
+              ]
+            },
+            "ru": {
+              "name": "Интеграция с API",
+              "description": "Подключите ваше мобильное приложение к внешним сервисам, выполняя HTTP-запросы, обрабатывая данные ответов и корректно управляя состояниями загрузки и ошибок",
+              "keyConcepts": [
+                "HTTP-запросы",
+                "GET и POST",
+                "разбор ответов",
+                "состояния загрузки",
+                "обработка ошибок"
+              ]
+            },
+            "zh": {
+              "name": "API集成",
+              "description": "通过发起HTTP请求、解析响应数据以及优雅地处理加载和错误状态，将移动应用连接到外部服务",
+              "keyConcepts": [
+                "HTTP请求",
+                "GET和POST",
+                "响应解析",
+                "加载状态",
+                "错误处理"
+              ]
+            },
+            "es": {
+              "name": "Integración con APIs",
+              "description": "Conecte su aplicación móvil a servicios externos realizando peticiones HTTP, analizando datos de respuesta y gestionando estados de carga y error de forma elegante",
+              "keyConcepts": [
+                "solicitudes HTTP",
+                "GET y POST",
+                "análisis de respuestas",
+                "estados de carga",
+                "manejo de errores"
+              ]
+            },
+            "de": {
+              "name": "API-Integration",
+              "description": "Verbinden Sie Ihre App mit Backend-Diensten über REST-APIs, verarbeiten Sie JSON-Daten und implementieren Sie Fehlerbehandlung für Netzwerkanfragen",
+              "keyConcepts": [
+                "HTTP-Anfragen",
+                "GET und POST",
+                "Antwortanalyse",
+                "Ladezustände",
+                "Fehlerbehandlung"
+              ]
+            },
+            "fr": {
+              "name": "Intégration d'API",
+              "description": "Connectez votre application à des services distants via des API REST et GraphQL",
+              "keyConcepts": [
+                "requêtes HTTP",
+                "GET et POST",
+                "analyse des réponses",
+                "états de chargement",
+                "gestion des erreurs"
+              ]
+            },
+            "ja": {
+              "name": "API統合",
+              "description": "外部APIとの通信、HTTPリクエストの発行と応答の処理を学ぶ",
+              "keyConcepts": [
+                "HTTPリクエスト",
+                "GETとPOST",
+                "レスポンス解析",
+                "ローディング状態",
+                "エラーハンドリング"
+              ]
+            },
+            "cs": {
+              "name": "Integrace API",
+              "description": "Naučte se integrovat mobilní aplikace s backendovými službami prostřednictvím REST API a dalších protokolů",
+              "keyConcepts": [
+                "HTTP požadavky",
+                "GET a POST",
+                "parsování odpovědí",
+                "stavy načítání",
+                "zpracování chyb"
+              ]
+            },
+            "hi": {
+              "name": "API एकीकरण",
+              "description": "HTTP अनुरोध करके, प्रतिक्रिया डेटा को पार्स करके, और लोडिंग तथा त्रुटि स्थितियों को सुचारू रूप से संभालकर अपने मोबाइल ऐप को बाहरी सेवाओं से जोड़ें",
+              "keyConcepts": [
+                "HTTP अनुरोध",
+                "GET और POST",
+                "रिस्पॉन्स पार्सिंग",
+                "लोडिंग स्थिति",
+                "त्रुटि प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "تكامل واجهات البرمجة",
+              "description": "ربط التطبيق بخدمات الواجهات البرمجية الخارجية وإدارة الطلبات والاستجابات",
+              "keyConcepts": [
+                "طلبات HTTP",
+                "GET وPOST",
+                "تحليل الاستجابات",
+                "حالات التحميل",
+                "معالجة الأخطاء"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "HTTP requests",
+            "GET and POST",
+            "response parsing",
+            "loading states",
+            "error handling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "networking-backend-integration",
+      "translations": {
+        "en": {
+          "name": "Networking & Backend Integration",
+          "description": "Dive deeper into networking concepts including RESTful API design, JSON parsing, authentication, real-time data synchronization, and offline-first strategies"
+        },
+        "ru": {
+          "name": "Сетевое взаимодействие и серверная интеграция",
+          "description": "Углубитесь в сетевые концепции, включая проектирование RESTful API, парсинг JSON, аутентификацию, синхронизацию данных в реальном времени и стратегии работы в офлайн-режиме"
+        },
+        "zh": {
+          "name": "网络与后端集成",
+          "description": "深入学习网络概念，包括RESTful API设计、JSON解析、身份认证、实时数据同步和离线优先策略"
+        },
+        "es": {
+          "name": "Redes e integración con el backend",
+          "description": "Profundice en conceptos de redes incluyendo diseño de APIs RESTful, análisis de JSON, autenticación, sincronización de datos en tiempo real y estrategias offline-first"
+        },
+        "de": {
+          "name": "Netzwerk und Backend-Integration",
+          "description": "Verbinden Sie Ihre mobile App mit Backend-Diensten für dynamische Inhalte, Benutzerauthentifizierung und Echtzeit-Datensynchronisierung"
+        },
+        "fr": {
+          "name": "Réseau et intégration backend",
+          "description": "Approfondissez l'intégration avec les services backend, l'authentification et la synchronisation des données"
+        },
+        "ja": {
+          "name": "ネットワーキングとバックエンド統合",
+          "description": "RESTful API、JSONの解析、認証、リアルタイムデータ、オフラインサポートを学ぶ"
+        },
+        "cs": {
+          "name": "Síťová komunikace a integrace backendu",
+          "description": "Studujte návrh RESTful API, parsování JSON, autentizaci, real-time data a offline podporu"
+        },
+        "hi": {
+          "name": "नेटवर्किंग और बैकएंड एकीकरण",
+          "description": "RESTful API डिज़ाइन, JSON पार्सिंग, प्रमाणीकरण, रीयल-टाइम डेटा सिंक्रनाइज़ेशन और ऑफ़लाइन-प्रथम रणनीतियों सहित नेटवर्किंग अवधारणाओं में गहराई से उतरें"
+        },
+        "ar": {
+          "name": "الشبكات والتكامل مع الخادم",
+          "description": "تعلّم التواصل مع الخوادم الخلفية والتعامل مع البيانات في الوقت الحقيقي ودعم العمل دون اتصال"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "restful-api-design",
+          "translations": {
+            "en": {
+              "name": "RESTful APIs",
+              "description": "Understand REST architecture principles, HTTP methods, status codes, and endpoint design patterns for building clean and predictable API interactions",
+              "keyConcepts": [
+                "REST principles",
+                "HTTP methods",
+                "status codes",
+                "endpoints",
+                "CRUD operations"
+              ]
+            },
+            "ru": {
+              "name": "RESTful API",
+              "description": "Поймите принципы архитектуры REST, HTTP-методы, коды статуса и шаблоны проектирования конечных точек для построения чистых и предсказуемых взаимодействий с API",
+              "keyConcepts": [
+                "принципы REST",
+                "HTTP-методы",
+                "коды состояния",
+                "конечные точки",
+                "операции CRUD"
+              ]
+            },
+            "zh": {
+              "name": "RESTful API",
+              "description": "理解REST架构原则、HTTP方法、状态码和端点设计模式，以构建清晰且可预测的API交互",
+              "keyConcepts": [
+                "REST原则",
+                "HTTP方法",
+                "状态码",
+                "端点",
+                "CRUD操作"
+              ]
+            },
+            "es": {
+              "name": "APIs RESTful",
+              "description": "Comprenda los principios de la arquitectura REST, los métodos HTTP, los códigos de estado y los patrones de diseño de endpoints para construir interacciones limpias y predecibles con APIs",
+              "keyConcepts": [
+                "principios REST",
+                "métodos HTTP",
+                "códigos de estado",
+                "endpoints",
+                "operaciones CRUD"
+              ]
+            },
+            "de": {
+              "name": "RESTful APIs",
+              "description": "Verstehen Sie die Prinzipien von RESTful APIs und lernen Sie, HTTP-Methoden, Statuscodes und Endpunkte korrekt zu verwenden",
+              "keyConcepts": [
+                "REST-Prinzipien",
+                "HTTP-Methoden",
+                "Statuscodes",
+                "Endpunkte",
+                "CRUD-Operationen"
+              ]
+            },
+            "fr": {
+              "name": "API RESTful",
+              "description": "Consommez des API RESTful en gérant les requêtes HTTP, les codes de réponse et la pagination",
+              "keyConcepts": [
+                "principes REST",
+                "méthodes HTTP",
+                "codes d'état",
+                "points de terminaison",
+                "opérations CRUD"
+              ]
+            },
+            "ja": {
+              "name": "RESTful API",
+              "description": "RESTful APIの設計原則とHTTPメソッドの使い方を理解する",
+              "keyConcepts": [
+                "REST原則",
+                "HTTPメソッド",
+                "ステータスコード",
+                "エンドポイント",
+                "CRUD操作"
+              ]
+            },
+            "cs": {
+              "name": "RESTful API",
+              "description": "Pochopte principy návrhu REST API, HTTP metody, stavové kódy a osvědčené postupy",
+              "keyConcepts": [
+                "principy REST",
+                "HTTP metody",
+                "stavové kódy",
+                "koncové body",
+                "operace CRUD"
+              ]
+            },
+            "hi": {
+              "name": "RESTful API",
+              "description": "REST आर्किटेक्चर सिद्धांत, HTTP विधियाँ, स्टेटस कोड और स्वच्छ तथा पूर्वानुमेय API इंटरैक्शन बनाने के लिए एंडपॉइंट डिज़ाइन पैटर्न समझें",
+              "keyConcepts": [
+                "REST सिद्धांत",
+                "HTTP विधियाँ",
+                "स्टेटस कोड",
+                "एंडपॉइंट",
+                "CRUD ऑपरेशन"
+              ]
+            },
+            "ar": {
+              "name": "واجهات RESTful البرمجية",
+              "description": "فهم مبادئ REST وتنفيذ طلبات HTTP والتعامل مع الاستجابات وأكواد الحالة",
+              "keyConcepts": [
+                "مبادئ REST",
+                "طرق HTTP",
+                "رموز الحالة",
+                "نقاط النهاية",
+                "عمليات CRUD"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "REST principles",
+            "HTTP methods",
+            "status codes",
+            "endpoints",
+            "CRUD operations"
+          ]
+        },
+        {
+          "id": "json-data-serialization",
+          "translations": {
+            "en": {
+              "name": "JSON Parsing & Serialization",
+              "description": "Learn to convert between JSON data and native objects, handle nested structures, and use code generation tools for type-safe data models",
+              "keyConcepts": [
+                "JSON encoding",
+                "JSON decoding",
+                "data models",
+                "nested objects",
+                "code generation"
+              ]
+            },
+            "ru": {
+              "name": "Парсинг и сериализация JSON",
+              "description": "Научитесь преобразовывать данные JSON в нативные объекты и обратно, обрабатывать вложенные структуры и использовать инструменты генерации кода для типобезопасных моделей данных",
+              "keyConcepts": [
+                "JSON-кодирование",
+                "JSON-декодирование",
+                "модели данных",
+                "вложенные объекты",
+                "генерация кода"
+              ]
+            },
+            "zh": {
+              "name": "JSON解析与序列化",
+              "description": "学习在JSON数据和原生对象之间转换，处理嵌套结构，使用代码生成工具创建类型安全的数据模型",
+              "keyConcepts": [
+                "JSON编码",
+                "JSON解码",
+                "数据模型",
+                "嵌套对象",
+                "代码生成"
+              ]
+            },
+            "es": {
+              "name": "Análisis y serialización de JSON",
+              "description": "Aprenda a convertir entre datos JSON y objetos nativos, manejar estructuras anidadas y usar herramientas de generación de código para modelos de datos con seguridad de tipos",
+              "keyConcepts": [
+                "codificación JSON",
+                "decodificación JSON",
+                "modelos de datos",
+                "objetos anidados",
+                "generación de código"
+              ]
+            },
+            "de": {
+              "name": "JSON-Parsing und Serialisierung",
+              "description": "Verarbeiten Sie JSON-Daten effizient: Parsen Sie API-Antworten in Datenobjekte und serialisieren Sie Daten für die Übertragung",
+              "keyConcepts": [
+                "JSON-Kodierung",
+                "JSON-Dekodierung",
+                "Datenmodelle",
+                "verschachtelte Objekte",
+                "Codegenerierung"
+              ]
+            },
+            "fr": {
+              "name": "Analyse et sérialisation JSON",
+              "description": "Parsez et sérialisez des données JSON pour la communication entre l'application et le serveur",
+              "keyConcepts": [
+                "encodage JSON",
+                "décodage JSON",
+                "modèles de données",
+                "objets imbriqués",
+                "génération de code"
+              ]
+            },
+            "ja": {
+              "name": "JSONの解析とシリアライゼーション",
+              "description": "JSONデータの解析、データモデルへのマッピングを学ぶ",
+              "keyConcepts": [
+                "JSONエンコード",
+                "JSONデコード",
+                "データモデル",
+                "ネストされたオブジェクト",
+                "コード生成"
+              ]
+            },
+            "cs": {
+              "name": "Parsování a serializace JSON",
+              "description": "Naučte se parsovat a serializovat data ve formátu JSON pro komunikaci s webovými službami",
+              "keyConcepts": [
+                "kódování JSON",
+                "dekódování JSON",
+                "datové modely",
+                "vnořené objekty",
+                "generování kódu"
+              ]
+            },
+            "hi": {
+              "name": "JSON पार्सिंग और क्रमांकन",
+              "description": "JSON डेटा और नेटिव ऑब्जेक्ट्स के बीच रूपांतरण करना, नेस्टेड संरचनाओं को संभालना, और टाइप-सुरक्षित डेटा मॉडल के लिए कोड जनरेशन टूल का उपयोग करना सीखें",
+              "keyConcepts": [
+                "JSON एन्कोडिंग",
+                "JSON डिकोडिंग",
+                "डेटा मॉडल",
+                "नेस्टेड ऑब्जेक्ट",
+                "कोड जनरेशन"
+              ]
+            },
+            "ar": {
+              "name": "تحليل JSON والتسلسل",
+              "description": "تحويل بيانات JSON إلى كائنات برمجية والعكس باستخدام تقنيات التحليل والتسلسل",
+              "keyConcepts": [
+                "ترميز JSON",
+                "فك ترميز JSON",
+                "نماذج البيانات",
+                "الكائنات المتداخلة",
+                "توليد الشفرة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "JSON encoding",
+            "JSON decoding",
+            "data models",
+            "nested objects",
+            "code generation"
+          ]
+        },
+        {
+          "id": "authentication-authorization",
+          "translations": {
+            "en": {
+              "name": "Authentication & Authorization",
+              "description": "Implement secure user authentication using tokens, OAuth 2.0, biometrics, and secure storage, and understand role-based access control",
+              "keyConcepts": [
+                "JWT tokens",
+                "OAuth 2.0",
+                "biometric authentication",
+                "secure storage",
+                "session management"
+              ]
+            },
+            "ru": {
+              "name": "Аутентификация и авторизация",
+              "description": "Реализуйте безопасную аутентификацию пользователей с помощью токенов, OAuth 2.0, биометрии и безопасного хранилища, и поймите управление доступом на основе ролей",
+              "keyConcepts": [
+                "JWT-токены",
+                "OAuth 2.0",
+                "биометрическая аутентификация",
+                "безопасное хранилище",
+                "управление сессиями"
+              ]
+            },
+            "zh": {
+              "name": "身份认证与授权",
+              "description": "使用令牌、OAuth 2.0、生物识别和安全存储实现安全的用户认证，理解基于角色的访问控制",
+              "keyConcepts": [
+                "JWT令牌",
+                "OAuth 2.0",
+                "生物识别认证",
+                "安全存储",
+                "会话管理"
+              ]
+            },
+            "es": {
+              "name": "Autenticación y autorización",
+              "description": "Implemente autenticación segura de usuarios usando tokens, OAuth 2.0, biometría y almacenamiento seguro, y comprenda el control de acceso basado en roles",
+              "keyConcepts": [
+                "tokens JWT",
+                "OAuth 2.0",
+                "autenticación biométrica",
+                "almacenamiento seguro",
+                "gestión de sesiones"
+              ]
+            },
+            "de": {
+              "name": "Authentifizierung und Autorisierung",
+              "description": "Implementieren Sie sichere Benutzeranmeldung mit Tokens, OAuth und biometrischer Authentifizierung und verwalten Sie Zugriffsberechtigungen",
+              "keyConcepts": [
+                "JWT-Token",
+                "OAuth 2.0",
+                "biometrische Authentifizierung",
+                "sichere Speicherung",
+                "Sitzungsverwaltung"
+              ]
+            },
+            "fr": {
+              "name": "Authentification et autorisation",
+              "description": "Implémentez des systèmes d'authentification sécurisés : OAuth, JWT et authentification biométrique",
+              "keyConcepts": [
+                "jetons JWT",
+                "OAuth 2.0",
+                "authentification biométrique",
+                "stockage sécurisé",
+                "gestion des sessions"
+              ]
+            },
+            "ja": {
+              "name": "認証と認可",
+              "description": "OAuth、JWT、セッション管理など、モバイルアプリの認証方式を学ぶ",
+              "keyConcepts": [
+                "JWTトークン",
+                "OAuth 2.0",
+                "生体認証",
+                "セキュアストレージ",
+                "セッション管理"
+              ]
+            },
+            "cs": {
+              "name": "Autentizace a autorizace",
+              "description": "Implementujte bezpečnou autentizaci uživatelů pomocí tokenů, OAuth a biometrických metod",
+              "keyConcepts": [
+                "JWT tokeny",
+                "OAuth 2.0",
+                "biometrická autentizace",
+                "bezpečné úložiště",
+                "správa relací"
+              ]
+            },
+            "hi": {
+              "name": "प्रमाणीकरण और प्राधिकरण",
+              "description": "टोकन, OAuth 2.0, बायोमेट्रिक्स और सुरक्षित भंडारण का उपयोग करके सुरक्षित उपयोगकर्ता प्रमाणीकरण लागू करें, और भूमिका-आधारित अभिगम नियंत्रण को समझें",
+              "keyConcepts": [
+                "JWT टोकन",
+                "OAuth 2.0",
+                "बायोमेट्रिक प्रमाणीकरण",
+                "सुरक्षित भंडारण",
+                "सत्र प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "المصادقة والتفويض",
+              "description": "تنفيذ أنظمة تسجيل الدخول والتحقق من الهوية وإدارة الصلاحيات باستخدام OAuth وJWT والمزيد",
+              "keyConcepts": [
+                "رموز JWT",
+                "OAuth 2.0",
+                "المصادقة البيومترية",
+                "التخزين الآمن",
+                "إدارة الجلسات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "JWT tokens",
+            "OAuth 2.0",
+            "biometric authentication",
+            "secure storage",
+            "session management"
+          ]
+        },
+        {
+          "id": "real-time-data",
+          "translations": {
+            "en": {
+              "name": "Real-Time Data",
+              "description": "Implement live data updates in your app using WebSockets, server-sent events, and real-time database services like Firebase Realtime Database",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "server-sent events",
+                "real-time sync",
+                "data streams"
+              ]
+            },
+            "ru": {
+              "name": "Данные в реальном времени",
+              "description": "Реализуйте обновление данных в реальном времени в вашем приложении с помощью WebSocket, серверных событий и сервисов баз данных реального времени, таких как Firebase Realtime Database",
+              "keyConcepts": [
+                "WebSocket",
+                "Firebase",
+                "события сервера",
+                "синхронизация в реальном времени",
+                "потоки данных"
+              ]
+            },
+            "zh": {
+              "name": "实时数据",
+              "description": "使用WebSocket、服务器推送事件和Firebase Realtime Database等实时数据库服务在应用中实现实时数据更新",
+              "keyConcepts": [
+                "WebSocket",
+                "Firebase",
+                "服务器推送事件",
+                "实时同步",
+                "数据流"
+              ]
+            },
+            "es": {
+              "name": "Datos en tiempo real",
+              "description": "Implemente actualizaciones de datos en vivo en su aplicación usando WebSockets, eventos enviados por el servidor y servicios de bases de datos en tiempo real como Firebase",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "eventos enviados por servidor",
+                "sincronización en tiempo real",
+                "flujos de datos"
+              ]
+            },
+            "de": {
+              "name": "Echtzeitdaten",
+              "description": "Nutzen Sie WebSockets, Server-Sent Events und Echtzeit-Datenbanken für Live-Updates und synchronisierte Benutzererlebnisse",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "Server-Sent Events",
+                "Echtzeitsynchronisierung",
+                "Datenströme"
+              ]
+            },
+            "fr": {
+              "name": "Données en temps réel",
+              "description": "Intégrez des flux de données en temps réel avec WebSockets, Server-Sent Events et Firebase",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "événements serveur",
+                "synchronisation en temps réel",
+                "flux de données"
+              ]
+            },
+            "ja": {
+              "name": "リアルタイムデータ",
+              "description": "WebSocket、Server-Sent Events、リアルタイムデータベースの活用を学ぶ",
+              "keyConcepts": [
+                "WebSocket",
+                "Firebase",
+                "サーバー送信イベント",
+                "リアルタイム同期",
+                "データストリーム"
+              ]
+            },
+            "cs": {
+              "name": "Data v reálném čase",
+              "description": "Studujte technologie pro přenos dat v reálném čase včetně WebSocketů a streamování",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "server-sent events",
+                "synchronizace v reálném čase",
+                "datové proudy"
+              ]
+            },
+            "hi": {
+              "name": "रीयल-टाइम डेटा",
+              "description": "WebSockets, सर्वर-सेंट इवेंट्स और Firebase Realtime Database जैसी रीयल-टाइम डेटाबेस सेवाओं का उपयोग करके अपने ऐप में लाइव डेटा अपडेट लागू करें",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "सर्वर-सेंट इवेंट",
+                "रियल-टाइम सिंक",
+                "डेटा स्ट्रीम"
+              ]
+            },
+            "ar": {
+              "name": "البيانات في الوقت الحقيقي",
+              "description": "تنفيذ اتصالات الوقت الحقيقي باستخدام WebSocket وFirebase والتحديثات المباشرة",
+              "keyConcepts": [
+                "WebSockets",
+                "Firebase",
+                "أحداث الخادم",
+                "المزامنة الفورية",
+                "تدفقات البيانات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "WebSockets",
+            "Firebase",
+            "server-sent events",
+            "real-time sync",
+            "data streams"
+          ]
+        },
+        {
+          "id": "offline-support",
+          "translations": {
+            "en": {
+              "name": "Offline Support & Caching",
+              "description": "Build resilient apps that work without an internet connection by implementing caching strategies, request queuing, and data synchronization on reconnect",
+              "keyConcepts": [
+                "caching strategies",
+                "request queuing",
+                "data synchronization",
+                "connectivity detection",
+                "offline-first"
+              ]
+            },
+            "ru": {
+              "name": "Офлайн-режим и кэширование",
+              "description": "Создавайте устойчивые приложения, работающие без интернет-соединения, реализуя стратегии кэширования, очередь запросов и синхронизацию данных при восстановлении связи",
+              "keyConcepts": [
+                "стратегии кэширования",
+                "очередь запросов",
+                "синхронизация данных",
+                "определение подключения",
+                "подход offline-first"
+              ]
+            },
+            "zh": {
+              "name": "离线支持与缓存",
+              "description": "通过实现缓存策略、请求队列和重新连接时的数据同步，构建在无网络连接时也能工作的弹性应用",
+              "keyConcepts": [
+                "缓存策略",
+                "请求队列",
+                "数据同步",
+                "连接检测",
+                "离线优先"
+              ]
+            },
+            "es": {
+              "name": "Soporte sin conexión y caché",
+              "description": "Construya aplicaciones resilientes que funcionen sin conexión a internet implementando estrategias de caché, encolamiento de peticiones y sincronización de datos al reconectarse",
+              "keyConcepts": [
+                "estrategias de caché",
+                "cola de solicitudes",
+                "sincronización de datos",
+                "detección de conectividad",
+                "offline-first"
+              ]
+            },
+            "de": {
+              "name": "Offline-Unterstützung und Caching",
+              "description": "Entwickeln Sie Apps, die auch ohne Internetverbindung funktionieren, indem Sie Caching-Strategien und Offline-Datensynchronisierung implementieren",
+              "keyConcepts": [
+                "Caching-Strategien",
+                "Anfragewarteschlange",
+                "Datensynchronisierung",
+                "Konnektivitätserkennung",
+                "Offline-First"
+              ]
+            },
+            "fr": {
+              "name": "Support hors ligne et mise en cache",
+              "description": "Concevez des applications fonctionnelles hors ligne avec des stratégies de mise en cache et de synchronisation",
+              "keyConcepts": [
+                "stratégies de cache",
+                "mise en file des requêtes",
+                "synchronisation des données",
+                "détection de connectivité",
+                "offline-first"
+              ]
+            },
+            "ja": {
+              "name": "オフラインサポートとキャッシング",
+              "description": "オフライン対応のアーキテクチャとデータ同期の戦略を学ぶ",
+              "keyConcepts": [
+                "キャッシュ戦略",
+                "リクエストキューイング",
+                "データ同期",
+                "接続検出",
+                "オフラインファースト"
+              ]
+            },
+            "cs": {
+              "name": "Offline podpora a cachování",
+              "description": "Navrhujte aplikace, které fungují i bez připojení k internetu, s vhodnou strategií cachování a synchronizace",
+              "keyConcepts": [
+                "strategie ukládání do mezipaměti",
+                "řazení požadavků do fronty",
+                "synchronizace dat",
+                "detekce připojení",
+                "offline-first"
+              ]
+            },
+            "hi": {
+              "name": "ऑफ़लाइन सहायता और कैशिंग",
+              "description": "कैशिंग रणनीतियों, अनुरोध कतारबद्ध करने और पुनः कनेक्ट होने पर डेटा सिंक्रनाइज़ेशन को लागू करके इंटरनेट कनेक्शन के बिना काम करने वाले लचीले ऐप्स बनाएँ",
+              "keyConcepts": [
+                "कैशिंग रणनीतियाँ",
+                "अनुरोध कतार",
+                "डेटा सिंक्रनाइज़ेशन",
+                "कनेक्टिविटी पहचान",
+                "ऑफ़लाइन-फ़र्स्ट"
+              ]
+            },
+            "ar": {
+              "name": "دعم العمل دون اتصال والتخزين المؤقت",
+              "description": "بناء تطبيقات تعمل دون اتصال بالإنترنت مع مزامنة البيانات والتخزين المؤقت الذكي",
+              "keyConcepts": [
+                "استراتيجيات التخزين المؤقت",
+                "صف الطلبات",
+                "مزامنة البيانات",
+                "كشف الاتصال",
+                "الأولوية للوضع دون اتصال"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "caching strategies",
+            "request queuing",
+            "data synchronization",
+            "connectivity detection",
+            "offline-first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "device-features-platform-apis",
+      "translations": {
+        "en": {
+          "name": "Device Features & Platform APIs",
+          "description": "Access native device capabilities including camera, GPS, sensors, push notifications, and runtime permissions to build feature-rich mobile experiences"
+        },
+        "ru": {
+          "name": "Функции устройства и платформенные API",
+          "description": "Получите доступ к нативным возможностям устройства, включая камеру, GPS, сенсоры, push-уведомления и системные разрешения, для создания многофункциональных мобильных приложений"
+        },
+        "zh": {
+          "name": "设备功能与平台API",
+          "description": "访问原生设备功能，包括摄像头、GPS、传感器、推送通知和运行时权限，以构建功能丰富的移动体验"
+        },
+        "es": {
+          "name": "Funciones del dispositivo y APIs de plataforma",
+          "description": "Acceda a las capacidades nativas del dispositivo incluyendo cámara, GPS, sensores, notificaciones push y permisos en tiempo de ejecución para crear experiencias móviles ricas"
+        },
+        "de": {
+          "name": "Gerätefunktionen und Plattform-APIs",
+          "description": "Greifen Sie auf gerätespezifische Funktionen wie Kamera, Standort, Sensoren und Push-Benachrichtigungen zu, die mobile Apps besonders leistungsfähig machen"
+        },
+        "fr": {
+          "name": "Fonctionnalités de l'appareil et API de plateforme",
+          "description": "Exploitez les capteurs, la caméra, la géolocalisation et les API spécifiques de chaque plateforme"
+        },
+        "ja": {
+          "name": "デバイス機能とプラットフォームAPI",
+          "description": "カメラ、位置情報、センサー、プッシュ通知、権限管理を学ぶ"
+        },
+        "cs": {
+          "name": "Funkce zařízení a platformová API",
+          "description": "Naučte se pracovat s kamerou, polohou, senzory, push notifikacemi a oprávněními"
+        },
+        "hi": {
+          "name": "डिवाइस सुविधाएँ और प्लेटफ़ॉर्म API",
+          "description": "सुविधा-संपन्न मोबाइल अनुभव बनाने के लिए कैमरा, GPS, सेंसर, पुश सूचनाएँ और रनटाइम अनुमतियों सहित नेटिव डिवाइस क्षमताओं तक पहुँचें"
+        },
+        "ar": {
+          "name": "ميزات الجهاز وواجهات برمجة المنصة",
+          "description": "استخدم إمكانيات الجهاز — الكاميرا والموقع والمستشعرات والإشعارات — عبر واجهات برمجة المنصة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "camera-media",
+          "translations": {
+            "en": {
+              "name": "Camera & Media",
+              "description": "Capture photos and videos, access the device gallery, and process media files using platform camera APIs and image manipulation libraries",
+              "keyConcepts": [
+                "camera API",
+                "photo capture",
+                "video recording",
+                "image picker",
+                "media compression"
+              ]
+            },
+            "ru": {
+              "name": "Камера и медиафайлы",
+              "description": "Снимайте фото и видео, получайте доступ к галерее устройства и обрабатывайте медиафайлы с помощью платформенных API камеры и библиотек обработки изображений",
+              "keyConcepts": [
+                "API камеры",
+                "захват фото",
+                "запись видео",
+                "выбор изображений",
+                "сжатие медиа"
+              ]
+            },
+            "zh": {
+              "name": "摄像头与媒体",
+              "description": "使用平台相机API和图像处理库拍摄照片和视频、访问设备相册并处理媒体文件",
+              "keyConcepts": [
+                "相机API",
+                "照片拍摄",
+                "视频录制",
+                "图片选择器",
+                "媒体压缩"
+              ]
+            },
+            "es": {
+              "name": "Cámara y medios",
+              "description": "Capture fotos y videos, acceda a la galería del dispositivo y procese archivos multimedia usando APIs de cámara de plataforma y bibliotecas de manipulación de imágenes",
+              "keyConcepts": [
+                "API de cámara",
+                "captura de fotos",
+                "grabación de video",
+                "selector de imágenes",
+                "compresión de medios"
+              ]
+            },
+            "de": {
+              "name": "Kamera und Medien",
+              "description": "Integrieren Sie Kamerazugriff, Fotobibliothek und Medienverarbeitungsfunktionen in Ihre mobile Anwendung",
+              "keyConcepts": [
+                "Kamera-API",
+                "Fotoaufnahme",
+                "Videoaufnahme",
+                "Bildauswahl",
+                "Medienkompression"
+              ]
+            },
+            "fr": {
+              "name": "Caméra et médias",
+              "description": "Intégrez la capture photo et vidéo et la gestion des fichiers multimédias dans votre application",
+              "keyConcepts": [
+                "API caméra",
+                "capture photo",
+                "enregistrement vidéo",
+                "sélecteur d'images",
+                "compression multimédia"
+              ]
+            },
+            "ja": {
+              "name": "カメラとメディア",
+              "description": "カメラAPI、画像の撮影・選択・処理・表示の実装を学ぶ",
+              "keyConcepts": [
+                "カメラAPI",
+                "写真撮影",
+                "動画録画",
+                "画像ピッカー",
+                "メディア圧縮"
+              ]
+            },
+            "cs": {
+              "name": "Kamera a média",
+              "description": "Integrujte funkce fotoaparátu a práci s multimédii do mobilních aplikací",
+              "keyConcepts": [
+                "API fotoaparátu",
+                "pořízení fotografie",
+                "nahrávání videa",
+                "výběr obrázků",
+                "komprese médií"
+              ]
+            },
+            "hi": {
+              "name": "कैमरा और मीडिया",
+              "description": "प्लेटफ़ॉर्म कैमरा API और इमेज मैनिपुलेशन लाइब्रेरी का उपयोग करके फ़ोटो और वीडियो कैप्चर करें, डिवाइस गैलरी तक पहुँचें, और मीडिया फ़ाइलों को प्रोसेस करें",
+              "keyConcepts": [
+                "कैमरा API",
+                "फ़ोटो कैप्चर",
+                "वीडियो रिकॉर्डिंग",
+                "इमेज पिकर",
+                "मीडिया कंप्रेशन"
+              ]
+            },
+            "ar": {
+              "name": "الكاميرا والوسائط",
+              "description": "التعامل مع الكاميرا والتقاط الصور والفيديو ومعالجة الوسائط المتعددة في التطبيقات",
+              "keyConcepts": [
+                "واجهة برمجة الكاميرا",
+                "التقاط الصور",
+                "تسجيل الفيديو",
+                "منتقي الصور",
+                "ضغط الوسائط"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "camera API",
+            "photo capture",
+            "video recording",
+            "image picker",
+            "media compression"
+          ]
+        },
+        {
+          "id": "location-maps",
+          "translations": {
+            "en": {
+              "name": "Location & Maps",
+              "description": "Integrate GPS location services and interactive maps into your app, including geocoding, geofencing, and real-time location tracking",
+              "keyConcepts": [
+                "GPS",
+                "geocoding",
+                "geofencing",
+                "Google Maps",
+                "Apple Maps",
+                "location permissions"
+              ]
+            },
+            "ru": {
+              "name": "Геолокация и карты",
+              "description": "Интегрируйте службы GPS-геолокации и интерактивные карты в ваше приложение, включая геокодирование, геофенсинг и отслеживание местоположения в реальном времени",
+              "keyConcepts": [
+                "GPS",
+                "геокодирование",
+                "геозоны",
+                "Google Maps",
+                "Apple Maps",
+                "разрешения на геолокацию"
+              ]
+            },
+            "zh": {
+              "name": "定位与地图",
+              "description": "将GPS定位服务和交互式地图集成到应用中，包括地理编码、地理围栏和实时位置追踪",
+              "keyConcepts": [
+                "GPS",
+                "地理编码",
+                "地理围栏",
+                "Google Maps",
+                "Apple Maps",
+                "位置权限"
+              ]
+            },
+            "es": {
+              "name": "Ubicación y mapas",
+              "description": "Integre servicios de ubicación GPS y mapas interactivos en su aplicación, incluyendo geocodificación, geocercas y seguimiento de ubicación en tiempo real",
+              "keyConcepts": [
+                "GPS",
+                "geocodificación",
+                "geovallas",
+                "Google Maps",
+                "Apple Maps",
+                "permisos de ubicación"
+              ]
+            },
+            "de": {
+              "name": "Standort und Karten",
+              "description": "Implementieren Sie standortbasierte Dienste mit GPS, Geofencing und Kartenintegration für ortsbezogene Funktionen",
+              "keyConcepts": [
+                "GPS",
+                "Geokodierung",
+                "Geofencing",
+                "Google Maps",
+                "Apple Maps",
+                "Standortberechtigungen"
+              ]
+            },
+            "fr": {
+              "name": "Localisation et cartes",
+              "description": "Ajoutez la géolocalisation et l'affichage de cartes interactives à vos applications",
+              "keyConcepts": [
+                "GPS",
+                "géocodage",
+                "géorepérage",
+                "Google Maps",
+                "Apple Maps",
+                "autorisations de localisation"
+              ]
+            },
+            "ja": {
+              "name": "位置情報と地図",
+              "description": "GPS位置情報の取得と地図表示の実装を学ぶ",
+              "keyConcepts": [
+                "GPS",
+                "ジオコーディング",
+                "ジオフェンシング",
+                "Google Maps",
+                "Apple Maps",
+                "位置情報の権限"
+              ]
+            },
+            "cs": {
+              "name": "Poloha a mapy",
+              "description": "Implementujte služby určování polohy a integraci map do mobilních aplikací",
+              "keyConcepts": [
+                "GPS",
+                "geokódování",
+                "geofencing",
+                "Google Maps",
+                "Apple Maps",
+                "oprávnění polohy"
+              ]
+            },
+            "hi": {
+              "name": "स्थान और मानचित्र",
+              "description": "जियोकोडिंग, जियोफ़ेंसिंग और रीयल-टाइम स्थान ट्रैकिंग सहित GPS स्थान सेवाओं और इंटरैक्टिव मानचित्रों को अपने ऐप में एकीकृत करें",
+              "keyConcepts": [
+                "GPS",
+                "जियोकोडिंग",
+                "जियोफ़ेंसिंग",
+                "Google Maps",
+                "Apple Maps",
+                "स्थान अनुमतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الموقع والخرائط",
+              "description": "استخدام خدمات تحديد الموقع الجغرافي وعرض الخرائط التفاعلية والعلامات والمسارات",
+              "keyConcepts": [
+                "GPS",
+                "الترميز الجغرافي",
+                "السياج الجغرافي",
+                "خرائط Google",
+                "خرائط Apple",
+                "أذونات الموقع"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "GPS",
+            "geocoding",
+            "geofencing",
+            "Google Maps",
+            "Apple Maps",
+            "location permissions"
+          ]
+        },
+        {
+          "id": "sensors-device-hardware",
+          "translations": {
+            "en": {
+              "name": "Sensors & Device Hardware",
+              "description": "Access device sensors such as accelerometer, gyroscope, and proximity sensor, and learn to use hardware features like haptic feedback and Bluetooth",
+              "keyConcepts": [
+                "accelerometer",
+                "gyroscope",
+                "proximity sensor",
+                "haptic feedback",
+                "Bluetooth"
+              ]
+            },
+            "ru": {
+              "name": "Сенсоры и оборудование устройства",
+              "description": "Получите доступ к датчикам устройства, таким как акселерометр, гироскоп и датчик приближения, и научитесь использовать аппаратные функции, такие как тактильная обратная связь и Bluetooth",
+              "keyConcepts": [
+                "акселерометр",
+                "гироскоп",
+                "датчик приближения",
+                "тактильная обратная связь",
+                "Bluetooth"
+              ]
+            },
+            "zh": {
+              "name": "传感器与设备硬件",
+              "description": "访问加速度计、陀螺仪和接近传感器等设备传感器，学习使用触觉反馈和蓝牙等硬件功能",
+              "keyConcepts": [
+                "加速度计",
+                "陀螺仪",
+                "距离传感器",
+                "触觉反馈",
+                "蓝牙"
+              ]
+            },
+            "es": {
+              "name": "Sensores y hardware del dispositivo",
+              "description": "Acceda a los sensores del dispositivo como acelerómetro, giroscopio y sensor de proximidad, y aprenda a usar funciones de hardware como retroalimentación háptica y Bluetooth",
+              "keyConcepts": [
+                "acelerómetro",
+                "giroscopio",
+                "sensor de proximidad",
+                "retroalimentación háptica",
+                "Bluetooth"
+              ]
+            },
+            "de": {
+              "name": "Sensoren und Gerätehardware",
+              "description": "Nutzen Sie Beschleunigungssensor, Gyroskop, Bluetooth und andere Hardwarefunktionen für erweiterte mobile Erlebnisse",
+              "keyConcepts": [
+                "Beschleunigungssensor",
+                "Gyroskop",
+                "Näherungssensor",
+                "haptisches Feedback",
+                "Bluetooth"
+              ]
+            },
+            "fr": {
+              "name": "Capteurs et matériel",
+              "description": "Accédez aux capteurs de l'appareil : accéléromètre, gyroscope, capteur de proximité et autres",
+              "keyConcepts": [
+                "accéléromètre",
+                "gyroscope",
+                "capteur de proximité",
+                "retour haptique",
+                "Bluetooth"
+              ]
+            },
+            "ja": {
+              "name": "センサーとデバイスハードウェア",
+              "description": "加速度計、ジャイロスコープ、生体認証などのデバイスセンサーの活用を学ぶ",
+              "keyConcepts": [
+                "加速度センサー",
+                "ジャイロスコープ",
+                "近接センサー",
+                "ハプティックフィードバック",
+                "Bluetooth"
+              ]
+            },
+            "cs": {
+              "name": "Senzory a hardware zařízení",
+              "description": "Pracujte se senzory zařízení včetně akcelerometru, gyroskopu a dalšího hardwaru",
+              "keyConcepts": [
+                "akcelerometr",
+                "gyroskop",
+                "snímač přiblížení",
+                "haptická odezva",
+                "Bluetooth"
+              ]
+            },
+            "hi": {
+              "name": "सेंसर और डिवाइस हार्डवेयर",
+              "description": "एक्सेलेरोमीटर, जायरोस्कोप और प्रॉक्सिमिटी सेंसर जैसे डिवाइस सेंसरों तक पहुँचें, और हैप्टिक फ़ीडबैक तथा ब्लूटूथ जैसी हार्डवेयर सुविधाओं का उपयोग करना सीखें",
+              "keyConcepts": [
+                "एक्सीलेरोमीटर",
+                "जायरोस्कोप",
+                "प्रॉक्सिमिटी सेंसर",
+                "हैप्टिक फ़ीडबैक",
+                "ब्लूटूथ"
+              ]
+            },
+            "ar": {
+              "name": "المستشعرات ومكونات الجهاز",
+              "description": "استخدم مستشعرات الجهاز — مقياس التسارع والجيروسكوب والبصمة — لإنشاء تجارب تفاعلية",
+              "keyConcepts": [
+                "مقياس التسارع",
+                "الجيروسكوب",
+                "مستشعر القرب",
+                "التغذية اللمسية",
+                "البلوتوث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "accelerometer",
+            "gyroscope",
+            "proximity sensor",
+            "haptic feedback",
+            "Bluetooth"
+          ]
+        },
+        {
+          "id": "push-notifications",
+          "translations": {
+            "en": {
+              "name": "Push Notifications",
+              "description": "Implement local and remote push notifications to re-engage users, including notification channels, rich notifications, and scheduled alerts",
+              "keyConcepts": [
+                "local notifications",
+                "remote notifications",
+                "FCM",
+                "APNs",
+                "notification channels",
+                "rich notifications"
+              ]
+            },
+            "ru": {
+              "name": "Push-уведомления",
+              "description": "Реализуйте локальные и удалённые push-уведомления для повторного вовлечения пользователей, включая каналы уведомлений, расширенные уведомления и запланированные оповещения",
+              "keyConcepts": [
+                "локальные уведомления",
+                "удалённые уведомления",
+                "FCM",
+                "APNs",
+                "каналы уведомлений",
+                "расширенные уведомления"
+              ]
+            },
+            "zh": {
+              "name": "推送通知",
+              "description": "实现本地和远程推送通知以重新吸引用户，包括通知渠道、富通知和定时提醒",
+              "keyConcepts": [
+                "本地通知",
+                "远程通知",
+                "FCM",
+                "APNs",
+                "通知渠道",
+                "富通知"
+              ]
+            },
+            "es": {
+              "name": "Notificaciones push",
+              "description": "Implemente notificaciones push locales y remotas para reactivar usuarios, incluyendo canales de notificación, notificaciones enriquecidas y alertas programadas",
+              "keyConcepts": [
+                "notificaciones locales",
+                "notificaciones remotas",
+                "FCM",
+                "APNs",
+                "canales de notificación",
+                "notificaciones enriquecidas"
+              ]
+            },
+            "de": {
+              "name": "Push-Benachrichtigungen",
+              "description": "Konfigurieren und verwalten Sie Push-Benachrichtigungen mit Plattformdiensten wie APNs und Firebase Cloud Messaging",
+              "keyConcepts": [
+                "lokale Benachrichtigungen",
+                "Remote-Benachrichtigungen",
+                "FCM",
+                "APNs",
+                "Benachrichtigungskanäle",
+                "Rich Notifications"
+              ]
+            },
+            "fr": {
+              "name": "Notifications push",
+              "description": "Implémentez les notifications push pour maintenir l'engagement des utilisateurs",
+              "keyConcepts": [
+                "notifications locales",
+                "notifications distantes",
+                "FCM",
+                "APNs",
+                "canaux de notification",
+                "notifications enrichies"
+              ]
+            },
+            "ja": {
+              "name": "プッシュ通知",
+              "description": "ローカル通知とリモートプッシュ通知の実装方法を学ぶ",
+              "keyConcepts": [
+                "ローカル通知",
+                "リモート通知",
+                "FCM",
+                "APNs",
+                "通知チャンネル",
+                "リッチ通知"
+              ]
+            },
+            "cs": {
+              "name": "Push notifikace",
+              "description": "Implementujte push notifikace pro zapojení uživatelů a včasné doručování informací",
+              "keyConcepts": [
+                "místní oznámení",
+                "vzdálená oznámení",
+                "FCM",
+                "APNs",
+                "kanály oznámení",
+                "rozšířená oznámení"
+              ]
+            },
+            "hi": {
+              "name": "पुश सूचनाएँ",
+              "description": "सूचना चैनलों, रिच सूचनाओं और शेड्यूल किए गए अलर्ट सहित उपयोगकर्ताओं को पुनः संलग्न करने के लिए स्थानीय और रिमोट पुश सूचनाएँ लागू करें",
+              "keyConcepts": [
+                "स्थानीय सूचनाएँ",
+                "रिमोट सूचनाएँ",
+                "FCM",
+                "APNs",
+                "नोटिफ़िकेशन चैनल",
+                "रिच नोटिफ़िकेशन"
+              ]
+            },
+            "ar": {
+              "name": "الإشعارات الفورية",
+              "description": "تنفيذ نظام الإشعارات الفورية لإرسال تنبيهات للمستخدمين حتى عند إغلاق التطبيق",
+              "keyConcepts": [
+                "الإشعارات المحلية",
+                "الإشعارات عن بُعد",
+                "FCM",
+                "APNs",
+                "قنوات الإشعارات",
+                "الإشعارات الغنية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "local notifications",
+            "remote notifications",
+            "FCM",
+            "APNs",
+            "notification channels",
+            "rich notifications"
+          ]
+        },
+        {
+          "id": "permissions-privacy",
+          "translations": {
+            "en": {
+              "name": "Permissions & Privacy",
+              "description": "Handle runtime permissions gracefully, understand platform privacy policies, and implement best practices for user data protection and consent",
+              "keyConcepts": [
+                "runtime permissions",
+                "privacy policies",
+                "App Tracking Transparency",
+                "GDPR",
+                "data minimization"
+              ]
+            },
+            "ru": {
+              "name": "Разрешения и конфиденциальность",
+              "description": "Корректно обрабатывайте разрешения во время выполнения, поймите политики конфиденциальности платформ и внедрите лучшие практики защиты данных пользователей и получения согласия",
+              "keyConcepts": [
+                "разрешения во время выполнения",
+                "политика конфиденциальности",
+                "App Tracking Transparency",
+                "GDPR",
+                "минимизация данных"
+              ]
+            },
+            "zh": {
+              "name": "权限与隐私",
+              "description": "优雅地处理运行时权限，理解平台隐私政策，实施用户数据保护和授权同意的最佳实践",
+              "keyConcepts": [
+                "运行时权限",
+                "隐私政策",
+                "应用追踪透明度",
+                "GDPR",
+                "数据最小化"
+              ]
+            },
+            "es": {
+              "name": "Permisos y privacidad",
+              "description": "Gestione los permisos en tiempo de ejecución de forma elegante, comprenda las políticas de privacidad de las plataformas e implemente las mejores prácticas de protección de datos y consentimiento del usuario",
+              "keyConcepts": [
+                "permisos en tiempo de ejecución",
+                "políticas de privacidad",
+                "App Tracking Transparency",
+                "RGPD",
+                "minimización de datos"
+              ]
+            },
+            "de": {
+              "name": "Berechtigungen und Datenschutz",
+              "description": "Verwalten Sie App-Berechtigungen korrekt und implementieren Sie Datenschutzrichtlinien gemäß den Anforderungen von iOS und Android",
+              "keyConcepts": [
+                "Laufzeitberechtigungen",
+                "Datenschutzrichtlinien",
+                "App Tracking Transparency",
+                "DSGVO",
+                "Datenminimierung"
+              ]
+            },
+            "fr": {
+              "name": "Autorisations et confidentialité",
+              "description": "Gérez les autorisations de l'application et respectez les exigences de confidentialité des données",
+              "keyConcepts": [
+                "autorisations à l'exécution",
+                "politiques de confidentialité",
+                "App Tracking Transparency",
+                "RGPD",
+                "minimisation des données"
+              ]
+            },
+            "ja": {
+              "name": "権限とプライバシー",
+              "description": "実行時の権限リクエスト、プライバシーポリシー、データ保護の実装を学ぶ",
+              "keyConcepts": [
+                "実行時パーミッション",
+                "プライバシーポリシー",
+                "App Tracking Transparency",
+                "GDPR",
+                "データ最小化"
+              ]
+            },
+            "cs": {
+              "name": "Oprávnění a soukromí",
+              "description": "Správně spravujte oprávnění aplikace a dodržujte požadavky na ochranu soukromí uživatelů",
+              "keyConcepts": [
+                "oprávnění za běhu",
+                "zásady ochrany osobních údajů",
+                "App Tracking Transparency",
+                "GDPR",
+                "minimalizace dat"
+              ]
+            },
+            "hi": {
+              "name": "अनुमतियाँ और गोपनीयता",
+              "description": "रनटाइम अनुमतियों को सुचारू रूप से संभालें, प्लेटफ़ॉर्म गोपनीयता नीतियों को समझें, और उपयोगकर्ता डेटा सुरक्षा तथा सहमति के लिए सर्वोत्तम प्रथाओं को लागू करें",
+              "keyConcepts": [
+                "रनटाइम अनुमतियाँ",
+                "गोपनीयता नीतियाँ",
+                "ऐप ट्रैकिंग ट्रांसपेरेंसी",
+                "GDPR",
+                "डेटा न्यूनीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الأذونات والخصوصية",
+              "description": "إدارة أذونات التطبيق وحماية بيانات المستخدم والامتثال لمتطلبات الخصوصية",
+              "keyConcepts": [
+                "أذونات وقت التشغيل",
+                "سياسات الخصوصية",
+                "شفافية تتبع التطبيقات",
+                "GDPR",
+                "تقليل البيانات"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "runtime permissions",
+            "privacy policies",
+            "App Tracking Transparency",
+            "GDPR",
+            "data minimization"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testing-quality-assurance",
+      "translations": {
+        "en": {
+          "name": "Testing & Quality Assurance",
+          "description": "Ensure app reliability through unit testing, widget testing, integration testing, debugging techniques, and performance optimization strategies"
+        },
+        "ru": {
+          "name": "Тестирование и обеспечение качества",
+          "description": "Обеспечьте надёжность приложения с помощью модульного тестирования, тестирования виджетов, интеграционного тестирования, техник отладки и стратегий оптимизации производительности"
+        },
+        "zh": {
+          "name": "测试与质量保证",
+          "description": "通过单元测试、组件测试、集成测试、调试技术和性能优化策略确保应用可靠性"
+        },
+        "es": {
+          "name": "Pruebas y aseguramiento de calidad",
+          "description": "Garantice la fiabilidad de la aplicación mediante pruebas unitarias, pruebas de widgets, pruebas de integración, técnicas de depuración y estrategias de optimización del rendimiento"
+        },
+        "de": {
+          "name": "Testen und Qualitätssicherung",
+          "description": "Stellen Sie die Qualität Ihrer App durch umfassende Teststrategien sicher, von Unit-Tests über UI-Tests bis hin zu Leistungsoptimierung"
+        },
+        "fr": {
+          "name": "Tests et assurance qualité",
+          "description": "Assurez la qualité de votre application grâce à des stratégies de test complètes"
+        },
+        "ja": {
+          "name": "テストと品質保証",
+          "description": "ユニットテスト、UIテスト、統合テスト、デバッグ、パフォーマンス最適化を学ぶ"
+        },
+        "cs": {
+          "name": "Testování a zajištění kvality",
+          "description": "Osvojte si techniky testování mobilních aplikací od unit testů po integrační testy a ladění výkonu"
+        },
+        "hi": {
+          "name": "परीक्षण और गुणवत्ता आश्वासन",
+          "description": "यूनिट परीक्षण, विजेट परीक्षण, एकीकरण परीक्षण, डीबगिंग तकनीकों और प्रदर्शन अनुकूलन रणनीतियों के माध्यम से ऐप की विश्वसनीयता सुनिश्चित करें"
+        },
+        "ar": {
+          "name": "الاختبار وضمان الجودة",
+          "description": "طبّق استراتيجيات اختبار شاملة — وحدات واختبارات تكامل وواجهة مستخدم — لضمان جودة التطبيق"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "unit-testing",
+          "translations": {
+            "en": {
+              "name": "Unit Testing",
+              "description": "Write automated tests for individual functions, classes, and business logic to catch bugs early and ensure code correctness",
+              "keyConcepts": [
+                "test cases",
+                "assertions",
+                "mocking",
+                "test-driven development",
+                "code coverage"
+              ]
+            },
+            "ru": {
+              "name": "Модульное тестирование",
+              "description": "Пишите автоматизированные тесты для отдельных функций, классов и бизнес-логики, чтобы выявлять ошибки на ранней стадии и обеспечивать корректность кода",
+              "keyConcepts": [
+                "тестовые случаи",
+                "утверждения",
+                "мокирование",
+                "разработка через тестирование",
+                "покрытие кода"
+              ]
+            },
+            "zh": {
+              "name": "单元测试",
+              "description": "为单个函数、类和业务逻辑编写自动化测试，以尽早发现缺陷并确保代码正确性",
+              "keyConcepts": [
+                "测试用例",
+                "断言",
+                "模拟对象",
+                "测试驱动开发",
+                "代码覆盖率"
+              ]
+            },
+            "es": {
+              "name": "Pruebas unitarias",
+              "description": "Escriba pruebas automatizadas para funciones individuales, clases y lógica de negocio para detectar errores tempranamente y asegurar la corrección del código",
+              "keyConcepts": [
+                "casos de prueba",
+                "aserciones",
+                "simulación",
+                "desarrollo dirigido por pruebas",
+                "cobertura de código"
+              ]
+            },
+            "de": {
+              "name": "Unit-Tests",
+              "description": "Schreiben Sie Unit-Tests für Geschäftslogik und Datenverarbeitung, um korrektes Verhalten auf Komponentenebene sicherzustellen",
+              "keyConcepts": [
+                "Testfälle",
+                "Assertions",
+                "Mocking",
+                "testgetriebene Entwicklung",
+                "Codeabdeckung"
+              ]
+            },
+            "fr": {
+              "name": "Tests unitaires",
+              "description": "Écrivez des tests unitaires efficaces pour valider la logique métier de votre application",
+              "keyConcepts": [
+                "cas de test",
+                "assertions",
+                "simulation",
+                "développement piloté par les tests",
+                "couverture de code"
+              ]
+            },
+            "ja": {
+              "name": "ユニットテスト",
+              "description": "テスト駆動開発、モック、テストカバレッジの概念と実践を学ぶ",
+              "keyConcepts": [
+                "テストケース",
+                "アサーション",
+                "モック",
+                "テスト駆動開発",
+                "コードカバレッジ"
+              ]
+            },
+            "cs": {
+              "name": "Unit testování",
+              "description": "Pište jednotkové testy pro ověření logiky aplikace a zajištění spolehlivého kódu",
+              "keyConcepts": [
+                "testovací případy",
+                "aserce",
+                "mockování",
+                "vývoj řízený testy",
+                "pokrytí kódu"
+              ]
+            },
+            "hi": {
+              "name": "यूनिट परीक्षण",
+              "description": "बग को शीघ्र पकड़ने और कोड की शुद्धता सुनिश्चित करने के लिए व्यक्तिगत फ़ंक्शन, कक्षाओं और व्यावसायिक तर्क के लिए स्वचालित परीक्षण लिखें",
+              "keyConcepts": [
+                "टेस्ट केस",
+                "अभिकथन",
+                "मॉकिंग",
+                "टेस्ट-ड्रिवन डेवलपमेंट",
+                "कोड कवरेज"
+              ]
+            },
+            "ar": {
+              "name": "اختبار الوحدات",
+              "description": "كتابة اختبارات وحدات فعالة لاختبار المنطق البرمجي بشكل معزول عن التبعيات الخارجية",
+              "keyConcepts": [
+                "حالات الاختبار",
+                "التأكيدات",
+                "المحاكاة",
+                "التطوير المبني على الاختبار",
+                "تغطية الشفرة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "test cases",
+            "assertions",
+            "mocking",
+            "test-driven development",
+            "code coverage"
+          ]
+        },
+        {
+          "id": "widget-ui-testing",
+          "translations": {
+            "en": {
+              "name": "Widget & UI Testing",
+              "description": "Test user interface components in isolation to verify they render correctly and respond to user interactions as expected",
+              "keyConcepts": [
+                "widget tests",
+                "UI assertions",
+                "finder methods",
+                "pump and settle",
+                "golden tests"
+              ]
+            },
+            "ru": {
+              "name": "Тестирование виджетов и UI",
+              "description": "Тестируйте компоненты пользовательского интерфейса изолированно, чтобы убедиться, что они отображаются корректно и реагируют на действия пользователя как ожидается",
+              "keyConcepts": [
+                "тесты виджетов",
+                "UI-утверждения",
+                "методы поиска",
+                "pump and settle",
+                "золотые тесты"
+              ]
+            },
+            "zh": {
+              "name": "组件与UI测试",
+              "description": "独立测试用户界面组件，验证它们是否正确渲染并按预期响应用户交互",
+              "keyConcepts": [
+                "组件测试",
+                "UI断言",
+                "查找方法",
+                "pump and settle",
+                "黄金测试"
+              ]
+            },
+            "es": {
+              "name": "Pruebas de widgets y UI",
+              "description": "Pruebe componentes de interfaz de usuario de forma aislada para verificar que se renderizan correctamente y responden a las interacciones del usuario como se espera",
+              "keyConcepts": [
+                "pruebas de widgets",
+                "aserciones de UI",
+                "métodos de búsqueda",
+                "pump and settle",
+                "pruebas doradas"
+              ]
+            },
+            "de": {
+              "name": "Widget- und UI-Tests",
+              "description": "Erstellen Sie automatisierte Tests für UI-Komponenten, um sicherzustellen, dass die Benutzeroberfläche wie erwartet dargestellt wird und funktioniert",
+              "keyConcepts": [
+                "Widget-Tests",
+                "UI-Assertions",
+                "Finder-Methoden",
+                "Pump and Settle",
+                "Golden Tests"
+              ]
+            },
+            "fr": {
+              "name": "Tests de widgets et d'interface",
+              "description": "Testez les composants d'interface utilisateur et les interactions pour garantir un rendu correct",
+              "keyConcepts": [
+                "tests de widgets",
+                "assertions UI",
+                "méthodes de recherche",
+                "pump and settle",
+                "tests de référence"
+              ]
+            },
+            "ja": {
+              "name": "ウィジェット・UIテスト",
+              "description": "UIコンポーネントのテストと自動化の手法を学ぶ",
+              "keyConcepts": [
+                "ウィジェットテスト",
+                "UIアサーション",
+                "ファインダーメソッド",
+                "pump and settle",
+                "ゴールデンテスト"
+              ]
+            },
+            "cs": {
+              "name": "Testování widgetů a UI",
+              "description": "Testujte komponenty uživatelského rozhraní a interakce pro zajištění správného vizuálního chování",
+              "keyConcepts": [
+                "testy widgetů",
+                "UI aserce",
+                "vyhledávací metody",
+                "pump and settle",
+                "zlaté testy"
+              ]
+            },
+            "hi": {
+              "name": "विजेट और UI परीक्षण",
+              "description": "उपयोगकर्ता इंटरफ़ेस घटकों को पृथक रूप से परीक्षित करें ताकि सत्यापित हो सके कि वे सही ढंग से रेंडर होते हैं और उपयोगकर्ता इंटरैक्शन पर अपेक्षानुसार प्रतिक्रिया करते हैं",
+              "keyConcepts": [
+                "विजेट टेस्ट",
+                "UI अभिकथन",
+                "फ़ाइंडर मेथड",
+                "pump and settle",
+                "गोल्डन टेस्ट"
+              ]
+            },
+            "ar": {
+              "name": "اختبار الودجات وواجهة المستخدم",
+              "description": "اختبار مكونات واجهة المستخدم والتحقق من سلوكها وتفاعلها مع المستخدم",
+              "keyConcepts": [
+                "اختبارات الأدوات",
+                "تأكيدات واجهة المستخدم",
+                "طرق البحث",
+                "pump and settle",
+                "الاختبارات المرجعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "widget tests",
+            "UI assertions",
+            "finder methods",
+            "pump and settle",
+            "golden tests"
+          ]
+        },
+        {
+          "id": "integration-testing",
+          "translations": {
+            "en": {
+              "name": "Integration Testing",
+              "description": "Run end-to-end tests that simulate real user workflows across multiple screens to validate complete app functionality",
+              "keyConcepts": [
+                "end-to-end testing",
+                "test automation",
+                "test drivers",
+                "CI integration",
+                "test suites"
+              ]
+            },
+            "ru": {
+              "name": "Интеграционное тестирование",
+              "description": "Запускайте сквозные тесты, имитирующие реальные пользовательские сценарии на нескольких экранах, для проверки полной функциональности приложения",
+              "keyConcepts": [
+                "сквозное тестирование",
+                "автоматизация тестирования",
+                "драйверы тестов",
+                "интеграция с CI",
+                "наборы тестов"
+              ]
+            },
+            "zh": {
+              "name": "集成测试",
+              "description": "运行端到端测试，模拟跨多个屏幕的真实用户工作流，以验证完整的应用功能",
+              "keyConcepts": [
+                "端到端测试",
+                "测试自动化",
+                "测试驱动器",
+                "CI集成",
+                "测试套件"
+              ]
+            },
+            "es": {
+              "name": "Pruebas de integración",
+              "description": "Ejecute pruebas de extremo a extremo que simulen flujos de trabajo reales de usuario en múltiples pantallas para validar la funcionalidad completa de la aplicación",
+              "keyConcepts": [
+                "pruebas de extremo a extremo",
+                "automatización de pruebas",
+                "controladores de prueba",
+                "integración CI",
+                "suites de prueba"
+              ]
+            },
+            "de": {
+              "name": "Integrationstests",
+              "description": "Erstellen Sie End-to-End-Tests, die vollständige Benutzerszenarien simulieren und die Zusammenarbeit aller App-Komponenten überprüfen",
+              "keyConcepts": [
+                "End-to-End-Tests",
+                "Testautomatisierung",
+                "Testtreiber",
+                "CI-Integration",
+                "Testsuiten"
+              ]
+            },
+            "fr": {
+              "name": "Tests d'intégration",
+              "description": "Validez le fonctionnement de bout en bout de votre application avec des tests d'intégration",
+              "keyConcepts": [
+                "tests de bout en bout",
+                "automatisation des tests",
+                "pilotes de test",
+                "intégration CI",
+                "suites de tests"
+              ]
+            },
+            "ja": {
+              "name": "統合テスト",
+              "description": "エンドツーエンドテストとシステム全体の動作検証を学ぶ",
+              "keyConcepts": [
+                "エンドツーエンドテスト",
+                "テスト自動化",
+                "テストドライバー",
+                "CI連携",
+                "テストスイート"
+              ]
+            },
+            "cs": {
+              "name": "Integrační testování",
+              "description": "Provádějte end-to-end testy ověřující spolupráci různých částí aplikace",
+              "keyConcepts": [
+                "end-to-end testování",
+                "automatizace testování",
+                "testovací ovladače",
+                "integrace CI",
+                "testovací sady"
+              ]
+            },
+            "hi": {
+              "name": "एकीकरण परीक्षण",
+              "description": "पूर्ण ऐप कार्यक्षमता को मान्य करने के लिए कई स्क्रीनों पर वास्तविक उपयोगकर्ता कार्यप्रवाहों का अनुकरण करने वाले एंड-टू-एंड परीक्षण चलाएँ",
+              "keyConcepts": [
+                "एंड-टू-एंड टेस्टिंग",
+                "टेस्ट ऑटोमेशन",
+                "टेस्ट ड्राइवर",
+                "CI इंटीग्रेशन",
+                "टेस्ट सूट"
+              ]
+            },
+            "ar": {
+              "name": "اختبار التكامل",
+              "description": "كتابة اختبارات تكامل شاملة تتحقق من عمل التطبيق ككل مع جميع مكوناته",
+              "keyConcepts": [
+                "الاختبار الشامل",
+                "أتمتة الاختبار",
+                "محركات الاختبار",
+                "تكامل CI",
+                "مجموعات الاختبار"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "end-to-end testing",
+            "test automation",
+            "test drivers",
+            "CI integration",
+            "test suites"
+          ]
+        },
+        {
+          "id": "debugging-techniques",
+          "translations": {
+            "en": {
+              "name": "Debugging Techniques",
+              "description": "Master debugging tools and strategies including breakpoints, logging, profiling, and platform-specific inspectors to diagnose and fix issues efficiently",
+              "keyConcepts": [
+                "breakpoints",
+                "logging",
+                "DevTools",
+                "stack traces",
+                "memory profiling"
+              ]
+            },
+            "ru": {
+              "name": "Техники отладки",
+              "description": "Освойте инструменты и стратегии отладки, включая точки останова, логирование, профилирование и платформенные инспекторы для эффективной диагностики и исправления проблем",
+              "keyConcepts": [
+                "точки останова",
+                "логирование",
+                "DevTools",
+                "стек вызовов",
+                "профилирование памяти"
+              ]
+            },
+            "zh": {
+              "name": "调试技术",
+              "description": "掌握调试工具和策略，包括断点、日志记录、性能分析和平台专用检查器，以高效诊断和修复问题",
+              "keyConcepts": [
+                "断点",
+                "日志记录",
+                "开发者工具",
+                "堆栈跟踪",
+                "内存分析"
+              ]
+            },
+            "es": {
+              "name": "Técnicas de depuración",
+              "description": "Domine herramientas y estrategias de depuración incluyendo puntos de interrupción, registro, perfilado e inspectores específicos de plataforma para diagnosticar y solucionar problemas eficientemente",
+              "keyConcepts": [
+                "puntos de interrupción",
+                "registro de eventos",
+                "DevTools",
+                "trazas de pila",
+                "perfilado de memoria"
+              ]
+            },
+            "de": {
+              "name": "Debugging-Techniken",
+              "description": "Nutzen Sie Debugging-Werkzeuge und Breakpoints effektiv, um Fehler zu lokalisieren und die Ursache von Problemen systematisch zu identifizieren",
+              "keyConcepts": [
+                "Haltepunkte",
+                "Protokollierung",
+                "DevTools",
+                "Stacktraces",
+                "Speicherprofiling"
+              ]
+            },
+            "fr": {
+              "name": "Techniques de débogage",
+              "description": "Maîtrisez les outils et techniques de débogage pour résoudre efficacement les problèmes",
+              "keyConcepts": [
+                "points d'arrêt",
+                "journalisation",
+                "DevTools",
+                "traces de pile",
+                "profilage mémoire"
+              ]
+            },
+            "ja": {
+              "name": "デバッグ技法",
+              "description": "ブレークポイント、ログ、プロファイラーを用いたデバッグ手法を学ぶ",
+              "keyConcepts": [
+                "ブレークポイント",
+                "ロギング",
+                "DevTools",
+                "スタックトレース",
+                "メモリプロファイリング"
+              ]
+            },
+            "cs": {
+              "name": "Techniky ladění",
+              "description": "Naučte se efektivně nacházet a opravovat chyby pomocí nástrojů pro ladění a profilování",
+              "keyConcepts": [
+                "body přerušení",
+                "logování",
+                "DevTools",
+                "zásobníkové stopy",
+                "profilování paměti"
+              ]
+            },
+            "hi": {
+              "name": "डीबगिंग तकनीकें",
+              "description": "समस्याओं का कुशलतापूर्वक निदान और समाधान करने के लिए ब्रेकपॉइंट, लॉगिंग, प्रोफ़ाइलिंग और प्लेटफ़ॉर्म-विशिष्ट इंस्पेक्टर सहित डीबगिंग टूल और रणनीतियों में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "ब्रेकपॉइंट",
+                "लॉगिंग",
+                "DevTools",
+                "स्टैक ट्रेस",
+                "मेमोरी प्रोफ़ाइलिंग"
+              ]
+            },
+            "ar": {
+              "name": "تقنيات التصحيح",
+              "description": "استخدام أدوات التصحيح والتسجيل وتتبّع الأخطاء لتشخيص المشكلات وحلها بكفاءة",
+              "keyConcepts": [
+                "نقاط التوقف",
+                "التسجيل",
+                "أدوات المطور",
+                "تتبع المكدس",
+                "تحليل الذاكرة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "breakpoints",
+            "logging",
+            "DevTools",
+            "stack traces",
+            "memory profiling"
+          ]
+        },
+        {
+          "id": "performance-optimization",
+          "translations": {
+            "en": {
+              "name": "Performance Optimization",
+              "description": "Identify and resolve performance bottlenecks including slow renders, memory leaks, excessive rebuilds, and large app sizes to deliver smooth user experiences",
+              "keyConcepts": [
+                "frame rate",
+                "memory leaks",
+                "lazy loading",
+                "build optimization",
+                "app size reduction"
+              ]
+            },
+            "ru": {
+              "name": "Оптимизация производительности",
+              "description": "Выявляйте и устраняйте узкие места производительности, включая медленную отрисовку, утечки памяти, избыточные перестроения и большой размер приложения, для обеспечения плавного пользовательского опыта",
+              "keyConcepts": [
+                "частота кадров",
+                "утечки памяти",
+                "ленивая загрузка",
+                "оптимизация сборки",
+                "уменьшение размера приложения"
+              ]
+            },
+            "zh": {
+              "name": "性能优化",
+              "description": "识别和解决性能瓶颈，包括渲染缓慢、内存泄漏、过度重建和应用体积过大，以提供流畅的用户体验",
+              "keyConcepts": [
+                "帧率",
+                "内存泄漏",
+                "延迟加载",
+                "构建优化",
+                "应用体积缩减"
+              ]
+            },
+            "es": {
+              "name": "Optimización del rendimiento",
+              "description": "Identifique y resuelva cuellos de botella de rendimiento incluyendo renderizado lento, fugas de memoria, reconstrucciones excesivas y tamaño excesivo de la aplicación",
+              "keyConcepts": [
+                "tasa de fotogramas",
+                "fugas de memoria",
+                "carga diferida",
+                "optimización de compilación",
+                "reducción del tamaño de la app"
+              ]
+            },
+            "de": {
+              "name": "Leistungsoptimierung",
+              "description": "Identifizieren und beheben Sie Leistungsengpässe mithilfe von Profiling-Werkzeugen und optimieren Sie Rendering, Speichernutzung und Netzwerkanfragen",
+              "keyConcepts": [
+                "Bildrate",
+                "Speicherlecks",
+                "Lazy Loading",
+                "Build-Optimierung",
+                "App-Größenreduzierung"
+              ]
+            },
+            "fr": {
+              "name": "Optimisation des performances",
+              "description": "Identifiez et résolvez les goulots d'étranglement pour améliorer la fluidité et la réactivité de l'application",
+              "keyConcepts": [
+                "fréquence d'images",
+                "fuites mémoire",
+                "chargement différé",
+                "optimisation de build",
+                "réduction de la taille de l'app"
+              ]
+            },
+            "ja": {
+              "name": "パフォーマンス最適化",
+              "description": "メモリ管理、レンダリング性能、ネットワーク最適化の手法を学ぶ",
+              "keyConcepts": [
+                "フレームレート",
+                "メモリリーク",
+                "遅延読み込み",
+                "ビルド最適化",
+                "アプリサイズ削減"
+              ]
+            },
+            "cs": {
+              "name": "Optimalizace výkonu",
+              "description": "Identifikujte a řešte výkonnostní problémy pro plynulý a responzivní uživatelský zážitek",
+              "keyConcepts": [
+                "snímková frekvence",
+                "úniky paměti",
+                "líné načítání",
+                "optimalizace sestavení",
+                "zmenšení velikosti aplikace"
+              ]
+            },
+            "hi": {
+              "name": "प्रदर्शन अनुकूलन",
+              "description": "सुचारू उपयोगकर्ता अनुभव प्रदान करने के लिए धीमी रेंडरिंग, मेमोरी लीक, अत्यधिक रीबिल्ड और बड़े ऐप आकार सहित प्रदर्शन बाधाओं की पहचान करें और उन्हें हल करें",
+              "keyConcepts": [
+                "फ़्रेम रेट",
+                "मेमोरी लीक",
+                "लेज़ी लोडिंग",
+                "बिल्ड ऑप्टिमाइज़ेशन",
+                "ऐप साइज़ में कमी"
+              ]
+            },
+            "ar": {
+              "name": "تحسين الأداء",
+              "description": "تحسين أداء التطبيق من حيث السرعة واستهلاك الذاكرة وعمر البطارية وسلاسة الواجهة",
+              "keyConcepts": [
+                "معدل الإطارات",
+                "تسرب الذاكرة",
+                "التحميل الكسول",
+                "تحسين البناء",
+                "تقليص حجم التطبيق"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "frame rate",
+            "memory leaks",
+            "lazy loading",
+            "build optimization",
+            "app size reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publishing-maintenance",
+      "translations": {
+        "en": {
+          "name": "Publishing & Maintenance",
+          "description": "Learn the complete lifecycle of publishing a mobile app including store guidelines, CI/CD pipelines, analytics, monetization strategies, and ongoing maintenance"
+        },
+        "ru": {
+          "name": "Публикация и поддержка",
+          "description": "Изучите полный жизненный цикл публикации мобильного приложения, включая правила магазинов, конвейеры CI/CD, аналитику, стратегии монетизации и постоянное сопровождение"
+        },
+        "zh": {
+          "name": "发布与维护",
+          "description": "学习移动应用发布的完整生命周期，包括商店指南、CI/CD流水线、数据分析、盈利策略和持续维护"
+        },
+        "es": {
+          "name": "Publicación y mantenimiento",
+          "description": "Aprenda el ciclo de vida completo de publicación de una aplicación móvil, incluyendo directrices de las tiendas, pipelines de CI/CD, analítica, estrategias de monetización y mantenimiento continuo"
+        },
+        "de": {
+          "name": "Veröffentlichung und Wartung",
+          "description": "Führen Sie Ihre App durch den gesamten Veröffentlichungsprozess, von den App-Store-Richtlinien über CI/CD bis zur langfristigen Wartung"
+        },
+        "fr": {
+          "name": "Publication et maintenance",
+          "description": "Publiez votre application sur les magasins d'applications et assurez sa maintenance à long terme"
+        },
+        "ja": {
+          "name": "公開と保守",
+          "description": "ストアガイドライン、CI/CD、分析、マネタイズ、長期メンテナンスを学ぶ"
+        },
+        "cs": {
+          "name": "Publikování a údržba",
+          "description": "Naučte se publikovat aplikace v obchodech, nastavit CI/CD, sledovat analytiku a plánovat dlouhodobou údržbu"
+        },
+        "hi": {
+          "name": "प्रकाशन और रखरखाव",
+          "description": "स्टोर दिशानिर्देशों, CI/CD पाइपलाइनों, एनालिटिक्स, मुद्रीकरण रणनीतियों और चालू रखरखाव सहित मोबाइल ऐप प्रकाशित करने का संपूर्ण जीवनचक्र सीखें"
+        },
+        "ar": {
+          "name": "النشر والصيانة",
+          "description": "تعلّم عملية نشر التطبيقات على متاجر التطبيقات وصيانتها وتحديثها على المدى الطويل"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "app-store-guidelines",
+          "translations": {
+            "en": {
+              "name": "App Store Guidelines & Submission",
+              "description": "Navigate the Apple App Store and Google Play Store review processes, understand their guidelines, and prepare your app for a successful submission",
+              "keyConcepts": [
+                "App Store review",
+                "Google Play policies",
+                "app metadata",
+                "screenshots",
+                "app signing"
+              ]
+            },
+            "ru": {
+              "name": "Правила магазинов и подача приложения",
+              "description": "Ориентируйтесь в процессах рецензирования Apple App Store и Google Play Store, поймите их правила и подготовьте ваше приложение к успешной публикации",
+              "keyConcepts": [
+                "обзор App Store",
+                "политики Google Play",
+                "метаданные приложения",
+                "скриншоты",
+                "подписание приложения"
+              ]
+            },
+            "zh": {
+              "name": "应用商店指南与提交",
+              "description": "了解Apple App Store和Google Play Store的审核流程，理解其指南，为成功提交应用做好准备",
+              "keyConcepts": [
+                "App Store审核",
+                "Google Play政策",
+                "应用元数据",
+                "截图",
+                "应用签名"
+              ]
+            },
+            "es": {
+              "name": "Directrices de tiendas y envío de aplicaciones",
+              "description": "Navegue los procesos de revisión de Apple App Store y Google Play Store, comprenda sus directrices y prepare su aplicación para un envío exitoso",
+              "keyConcepts": [
+                "revisión del App Store",
+                "políticas de Google Play",
+                "metadatos de la app",
+                "capturas de pantalla",
+                "firma de la app"
+              ]
+            },
+            "de": {
+              "name": "App-Store-Richtlinien und Einreichung",
+              "description": "Navigieren Sie durch die Einreichungsprozesse für Apples App Store und Googles Play Store, einschließlich Richtlinien, Prüfverfahren und Metadaten",
+              "keyConcepts": [
+                "App-Store-Prüfung",
+                "Google-Play-Richtlinien",
+                "App-Metadaten",
+                "Screenshots",
+                "App-Signierung"
+              ]
+            },
+            "fr": {
+              "name": "Directives des magasins et soumission",
+              "description": "Suivez les directives de l'App Store et du Google Play Store pour une soumission réussie",
+              "keyConcepts": [
+                "examen de l'App Store",
+                "politiques de Google Play",
+                "métadonnées de l'app",
+                "captures d'écran",
+                "signature de l'app"
+              ]
+            },
+            "ja": {
+              "name": "ストアガイドラインと申請",
+              "description": "App StoreとGoogle Playの審査基準、申請手順、メタデータの準備を学ぶ",
+              "keyConcepts": [
+                "App Storeの審査",
+                "Google Playのポリシー",
+                "アプリメタデータ",
+                "スクリーンショット",
+                "アプリ署名"
+              ]
+            },
+            "cs": {
+              "name": "Pravidla obchodu a publikování",
+              "description": "Pochopte pravidla App Store a Google Play a proces odesílání a schvalování aplikací",
+              "keyConcepts": [
+                "recenze App Store",
+                "zásady Google Play",
+                "metadata aplikace",
+                "snímky obrazovky",
+                "podepisování aplikace"
+              ]
+            },
+            "hi": {
+              "name": "ऐप स्टोर दिशानिर्देश और सबमिशन",
+              "description": "Apple App Store और Google Play Store की समीक्षा प्रक्रियाओं को समझें, उनके दिशानिर्देशों को जानें, और सफल सबमिशन के लिए अपने ऐप को तैयार करें",
+              "keyConcepts": [
+                "App Store समीक्षा",
+                "Google Play नीतियाँ",
+                "ऐप मेटाडेटा",
+                "स्क्रीनशॉट",
+                "ऐप साइनिंग"
+              ]
+            },
+            "ar": {
+              "name": "إرشادات متجر التطبيقات والتقديم",
+              "description": "فهم متطلبات وإرشادات متجري App Store وGoogle Play وعملية تقديم التطبيق للمراجعة",
+              "keyConcepts": [
+                "مراجعة App Store",
+                "سياسات Google Play",
+                "بيانات التطبيق الوصفية",
+                "لقطات الشاشة",
+                "توقيع التطبيق"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "App Store review",
+            "Google Play policies",
+            "app metadata",
+            "screenshots",
+            "app signing"
+          ]
+        },
+        {
+          "id": "ci-cd-mobile",
+          "translations": {
+            "en": {
+              "name": "CI/CD for Mobile Apps",
+              "description": "Set up continuous integration and continuous delivery pipelines to automate building, testing, and deploying your mobile application",
+              "keyConcepts": [
+                "continuous integration",
+                "continuous delivery",
+                "build automation",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "ru": {
+              "name": "CI/CD для мобильных приложений",
+              "description": "Настройте конвейеры непрерывной интеграции и доставки для автоматизации сборки, тестирования и развёртывания вашего мобильного приложения",
+              "keyConcepts": [
+                "непрерывная интеграция",
+                "непрерывная доставка",
+                "автоматизация сборки",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "zh": {
+              "name": "移动应用的CI/CD",
+              "description": "建立持续集成和持续交付流水线，以自动化移动应用的构建、测试和部署",
+              "keyConcepts": [
+                "持续集成",
+                "持续交付",
+                "构建自动化",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "es": {
+              "name": "CI/CD para aplicaciones móviles",
+              "description": "Configure pipelines de integración y entrega continuas para automatizar la compilación, las pruebas y el despliegue de su aplicación móvil",
+              "keyConcepts": [
+                "integración continua",
+                "entrega continua",
+                "automatización de compilación",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "de": {
+              "name": "CI/CD für mobile Apps",
+              "description": "Richten Sie automatisierte Build-, Test- und Bereitstellungspipelines ein, die den App-Veröffentlichungsprozess beschleunigen und zuverlässiger machen",
+              "keyConcepts": [
+                "kontinuierliche Integration",
+                "kontinuierliche Auslieferung",
+                "Build-Automatisierung",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "fr": {
+              "name": "CI/CD pour applications mobiles",
+              "description": "Mettez en place des pipelines d'intégration et de déploiement continus pour vos applications mobiles",
+              "keyConcepts": [
+                "intégration continue",
+                "livraison continue",
+                "automatisation du build",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "ja": {
+              "name": "モバイルCI/CD",
+              "description": "継続的インテグレーションとデプロイメントのパイプライン構築を学ぶ",
+              "keyConcepts": [
+                "継続的インテグレーション",
+                "継続的デリバリー",
+                "ビルド自動化",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "cs": {
+              "name": "CI/CD pro mobilní aplikace",
+              "description": "Nastavte průběžnou integraci a nasazování pro automatizaci sestavení, testování a distribuce",
+              "keyConcepts": [
+                "průběžná integrace",
+                "průběžné doručování",
+                "automatizace sestavení",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल ऐप्स के लिए CI/CD",
+              "description": "अपने मोबाइल अनुप्रयोग के निर्माण, परीक्षण और तैनाती को स्वचालित करने के लिए सतत एकीकरण और सतत वितरण पाइपलाइन स्थापित करें",
+              "keyConcepts": [
+                "सतत एकीकरण",
+                "सतत वितरण",
+                "बिल्ड ऑटोमेशन",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            },
+            "ar": {
+              "name": "التكامل والنشر المستمر لتطبيقات الهاتف",
+              "description": "أعدّ خطوط أنابيب التكامل والنشر المستمر لأتمتة البناء والاختبار وتوزيع التطبيقات",
+              "keyConcepts": [
+                "التكامل المستمر",
+                "التسليم المستمر",
+                "أتمتة البناء",
+                "Fastlane",
+                "GitHub Actions",
+                "Codemagic"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "continuous integration",
+            "continuous delivery",
+            "build automation",
+            "Fastlane",
+            "GitHub Actions",
+            "Codemagic"
+          ]
+        },
+        {
+          "id": "analytics-crash-reporting",
+          "translations": {
+            "en": {
+              "name": "Analytics & Crash Reporting",
+              "description": "Integrate analytics and crash reporting tools to track user behavior, monitor app stability, and make data-driven decisions for improvement",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "user events",
+                "crash logs",
+                "A/B testing"
+              ]
+            },
+            "ru": {
+              "name": "Аналитика и отчёты об ошибках",
+              "description": "Интегрируйте инструменты аналитики и отчётов о сбоях для отслеживания поведения пользователей, мониторинга стабильности приложения и принятия решений на основе данных",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "пользовательские события",
+                "журналы сбоев",
+                "A/B-тестирование"
+              ]
+            },
+            "zh": {
+              "name": "数据分析与崩溃报告",
+              "description": "集成分析和崩溃报告工具，以追踪用户行为、监控应用稳定性并做出数据驱动的改进决策",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "用户事件",
+                "崩溃日志",
+                "A/B测试"
+              ]
+            },
+            "es": {
+              "name": "Analítica e informes de errores",
+              "description": "Integre herramientas de analítica e informes de fallos para rastrear el comportamiento del usuario, monitorear la estabilidad de la aplicación y tomar decisiones basadas en datos",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "eventos de usuario",
+                "registros de fallos",
+                "pruebas A/B"
+              ]
+            },
+            "de": {
+              "name": "Analyse und Absturzberichte",
+              "description": "Integrieren Sie Analyse- und Crash-Reporting-Werkzeuge, um das Nutzerverhalten zu verstehen und Fehler nach dem Launch schnell zu beheben",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "Benutzerereignisse",
+                "Absturzprotokolle",
+                "A/B-Tests"
+              ]
+            },
+            "fr": {
+              "name": "Analytique et rapports de plantage",
+              "description": "Intégrez des outils d'analyse d'utilisation et de suivi des plantages pour améliorer votre application",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "événements utilisateur",
+                "journaux de plantages",
+                "tests A/B"
+              ]
+            },
+            "ja": {
+              "name": "分析とクラッシュレポート",
+              "description": "ユーザー分析、クラッシュレポート、パフォーマンスモニタリングの導入を学ぶ",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "ユーザーイベント",
+                "クラッシュログ",
+                "A/Bテスト"
+              ]
+            },
+            "cs": {
+              "name": "Analytika a hlášení chyb",
+              "description": "Integrujte analytické nástroje a sledování pádů pro pochopení chování uživatelů a zlepšení stability",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "uživatelské události",
+                "záznamy pádů",
+                "A/B testování"
+              ]
+            },
+            "hi": {
+              "name": "एनालिटिक्स और क्रैश रिपोर्टिंग",
+              "description": "उपयोगकर्ता व्यवहार ट्रैक करने, ऐप स्थिरता की निगरानी करने और सुधार के लिए डेटा-आधारित निर्णय लेने के लिए एनालिटिक्स और क्रैश रिपोर्टिंग टूल एकीकृत करें",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "उपयोगकर्ता इवेंट",
+                "क्रैश लॉग",
+                "A/B टेस्टिंग"
+              ]
+            },
+            "ar": {
+              "name": "التحليلات وتقارير الأعطال",
+              "description": "دمج أدوات تحليل الاستخدام ومراقبة الأعطال لتحسين تجربة المستخدم واستقرار التطبيق",
+              "keyConcepts": [
+                "Firebase Analytics",
+                "Crashlytics",
+                "أحداث المستخدم",
+                "سجلات الأعطال",
+                "اختبار A/B"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Firebase Analytics",
+            "Crashlytics",
+            "user events",
+            "crash logs",
+            "A/B testing"
+          ]
+        },
+        {
+          "id": "monetization-strategies",
+          "translations": {
+            "en": {
+              "name": "Monetization Strategies",
+              "description": "Explore revenue models for mobile apps including in-app purchases, subscriptions, advertising, and freemium strategies",
+              "keyConcepts": [
+                "in-app purchases",
+                "subscriptions",
+                "ad integration",
+                "freemium model",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "ru": {
+              "name": "Стратегии монетизации",
+              "description": "Изучите модели дохода для мобильных приложений, включая встроенные покупки, подписки, рекламу и стратегию freemium",
+              "keyConcepts": [
+                "встроенные покупки",
+                "подписки",
+                "интеграция рекламы",
+                "модель freemium",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "zh": {
+              "name": "盈利策略",
+              "description": "探索移动应用的收入模式，包括应用内购买、订阅、广告和免费增值策略",
+              "keyConcepts": [
+                "应用内购买",
+                "订阅",
+                "广告集成",
+                "免费增值模式",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "es": {
+              "name": "Estrategias de monetización",
+              "description": "Explore modelos de ingresos para aplicaciones móviles incluyendo compras dentro de la aplicación, suscripciones, publicidad y estrategias freemium",
+              "keyConcepts": [
+                "compras dentro de la app",
+                "suscripciones",
+                "integración de publicidad",
+                "modelo freemium",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "de": {
+              "name": "Monetarisierungsstrategien",
+              "description": "Erkunden Sie verschiedene Monetarisierungsmodelle wie Freemium, In-App-Käufe, Abonnements und Werbung und wählen Sie die passende Strategie",
+              "keyConcepts": [
+                "In-App-Käufe",
+                "Abonnements",
+                "Werbeintegration",
+                "Freemium-Modell",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "fr": {
+              "name": "Stratégies de monétisation",
+              "description": "Explorez les modèles de revenus : achats intégrés, abonnements, publicité et freemium",
+              "keyConcepts": [
+                "achats intégrés",
+                "abonnements",
+                "intégration publicitaire",
+                "modèle freemium",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "ja": {
+              "name": "マネタイズ戦略",
+              "description": "アプリ内課金、サブスクリプション、広告などの収益化モデルを学ぶ",
+              "keyConcepts": [
+                "アプリ内課金",
+                "サブスクリプション",
+                "広告統合",
+                "フリーミアムモデル",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "cs": {
+              "name": "Strategie monetizace",
+              "description": "Prozkoumejte modely monetizace včetně předplatného, nákupů v aplikaci, reklam a prémiových verzí",
+              "keyConcepts": [
+                "nákupy v aplikaci",
+                "předplatné",
+                "integrace reklamy",
+                "model freemium",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "hi": {
+              "name": "मुद्रीकरण रणनीतियाँ",
+              "description": "इन-ऐप खरीदारी, सदस्यता, विज्ञापन और फ्रीमियम रणनीतियों सहित मोबाइल ऐप्स के लिए राजस्व मॉडल का अन्वेषण करें",
+              "keyConcepts": [
+                "इन-ऐप खरीदारी",
+                "सब्सक्रिप्शन",
+                "विज्ञापन एकीकरण",
+                "फ्रीमियम मॉडल",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجيات تحقيق الإيرادات",
+              "description": "استكشاف نماذج تحقيق الإيرادات من التطبيقات كالاشتراكات والمشتريات داخل التطبيق والإعلانات",
+              "keyConcepts": [
+                "المشتريات داخل التطبيق",
+                "الاشتراكات",
+                "تكامل الإعلانات",
+                "نموذج فريميوم",
+                "StoreKit",
+                "Google Play Billing"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "in-app purchases",
+            "subscriptions",
+            "ad integration",
+            "freemium model",
+            "StoreKit",
+            "Google Play Billing"
+          ]
+        },
+        {
+          "id": "app-updates-maintenance",
+          "translations": {
+            "en": {
+              "name": "App Updates & Long-Term Maintenance",
+              "description": "Plan for ongoing app maintenance including versioning strategies, backward compatibility, dependency management, and handling OS updates",
+              "keyConcepts": [
+                "semantic versioning",
+                "backward compatibility",
+                "dependency updates",
+                "deprecation handling",
+                "OS migration"
+              ]
+            },
+            "ru": {
+              "name": "Обновления и долгосрочная поддержка",
+              "description": "Планируйте постоянное обслуживание приложения, включая стратегии версионирования, обратную совместимость, управление зависимостями и обработку обновлений ОС",
+              "keyConcepts": [
+                "семантическое версионирование",
+                "обратная совместимость",
+                "обновление зависимостей",
+                "обработка устаревших API",
+                "миграция ОС"
+              ]
+            },
+            "zh": {
+              "name": "应用更新与长期维护",
+              "description": "规划持续的应用维护，包括版本策略、向后兼容性、依赖管理和处理操作系统更新",
+              "keyConcepts": [
+                "语义化版本",
+                "向后兼容",
+                "依赖更新",
+                "废弃处理",
+                "系统迁移"
+              ]
+            },
+            "es": {
+              "name": "Actualizaciones y mantenimiento a largo plazo",
+              "description": "Planifique el mantenimiento continuo de la aplicación incluyendo estrategias de versionado, compatibilidad hacia atrás, gestión de dependencias y manejo de actualizaciones del sistema operativo",
+              "keyConcepts": [
+                "versionado semántico",
+                "compatibilidad con versiones anteriores",
+                "actualización de dependencias",
+                "manejo de obsolescencia",
+                "migración de SO"
+              ]
+            },
+            "de": {
+              "name": "App-Updates und langfristige Wartung",
+              "description": "Planen und veröffentlichen Sie App-Updates, verwalten Sie Abwärtskompatibilität und entwickeln Sie eine nachhaltige Wartungsstrategie",
+              "keyConcepts": [
+                "semantische Versionierung",
+                "Rückwärtskompatibilität",
+                "Abhängigkeitsupdates",
+                "Umgang mit veralteten APIs",
+                "OS-Migration"
+              ]
+            },
+            "fr": {
+              "name": "Mises à jour et maintenance à long terme",
+              "description": "Planifiez les mises à jour régulières et la maintenance continue de votre application",
+              "keyConcepts": [
+                "versionnage sémantique",
+                "compatibilité ascendante",
+                "mise à jour des dépendances",
+                "gestion de la dépréciation",
+                "migration de système d'exploitation"
+              ]
+            },
+            "ja": {
+              "name": "アプリの更新と長期メンテナンス",
+              "description": "バージョン管理、機能リリース、技術的負債の管理と長期保守を学ぶ",
+              "keyConcepts": [
+                "セマンティックバージョニング",
+                "後方互換性",
+                "依存関係の更新",
+                "非推奨の対応",
+                "OS移行"
+              ]
+            },
+            "cs": {
+              "name": "Aktualizace a dlouhodobá údržba",
+              "description": "Plánujte aktualizace, správu verzí a dlouhodobou údržbu aplikace pro udržení spokojenosti uživatelů",
+              "keyConcepts": [
+                "sémantické verzování",
+                "zpětná kompatibilita",
+                "aktualizace závislostí",
+                "zpracování zastaralých API",
+                "migrace OS"
+              ]
+            },
+            "hi": {
+              "name": "ऐप अपडेट और दीर्घकालिक रखरखाव",
+              "description": "संस्करण रणनीतियों, पश्चगामी संगतता, निर्भरता प्रबंधन और OS अपडेट को संभालने सहित चालू ऐप रखरखाव की योजना बनाएँ",
+              "keyConcepts": [
+                "सिमेंटिक वर्शनिंग",
+                "पश्चगामी संगतता",
+                "निर्भरता अपडेट",
+                "पदावनति प्रबंधन",
+                "OS माइग्रेशन"
+              ]
+            },
+            "ar": {
+              "name": "تحديثات التطبيق والصيانة طويلة المدى",
+              "description": "إدارة دورة حياة التطبيق من خلال التحديثات المنتظمة وإصلاح الأخطاء والتوافق مع إصدارات النظام الجديدة",
+              "keyConcepts": [
+                "الإصدار الدلالي",
+                "التوافق مع الإصدارات السابقة",
+                "تحديث التبعيات",
+                "التعامل مع الوظائف المهملة",
+                "ترحيل نظام التشغيل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "semantic versioning",
+            "backward compatibility",
+            "dependency updates",
+            "deprecation handling",
+            "OS migration"
+          ]
+        }
+      ]
+    }
+  ]
+}

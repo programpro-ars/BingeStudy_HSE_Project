@@ -1,0 +1,2012 @@
+{
+  "id": "ielts-prep",
+  "translations": {
+    "en": {
+      "name": "IELTS Prep",
+      "description": "Master the vocabulary, grammar, reading, and writing skills needed to achieve a high band score on the IELTS exam"
+    },
+    "ru": {
+      "name": "Подготовка к IELTS",
+      "description": "Освойте лексику, грамматику, чтение и письмо для высокого балла на экзамене IELTS"
+    },
+    "zh": {
+      "name": "雅思备考",
+      "description": "掌握在雅思考试中获得高分所需的词汇、语法、阅读和写作技能"
+    },
+    "es": {
+      "name": "Preparación para el IELTS",
+      "description": "Domine el vocabulario, la gramática, la lectura y la escritura necesarios para obtener una banda alta en el examen IELTS"
+    },
+    "de": {
+      "name": "IELTS-Vorbereitung",
+      "description": "Beherrschen Sie Wortschatz, Grammatik, Lese- und Schreibfähigkeiten für eine hohe Punktzahl bei der IELTS-Prüfung"
+    },
+    "fr": {
+      "name": "Préparation à l'IELTS",
+      "description": "Maîtrisez le vocabulaire, la grammaire, la lecture et l'écriture nécessaires pour obtenir un score élevé à l'examen IELTS"
+    },
+    "ja": {
+      "name": "IELTS対策",
+      "description": "IELTS試験で高いバンドスコアを達成するために必要な語彙、文法、読解、ライティングスキルを習得する"
+    },
+    "cs": {
+      "name": "Příprava na IELTS",
+      "description": "Osvojte si slovní zásobu, gramatiku, čtení a psaní potřebné k dosažení vysokého skóre v testu IELTS"
+    },
+    "hi": {
+      "name": "IELTS तैयारी",
+      "description": "IELTS परीक्षा में उच्च बैंड स्कोर प्राप्त करने के लिए आवश्यक शब्दावली, व्याकरण, पठन और लेखन कौशल में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "التحضير لاختبار IELTS",
+      "description": "إتقان المفردات والقواعد والقراءة والكتابة اللازمة لتحقيق درجة عالية في اختبار IELTS"
+    }
+  },
+  "category": "Exams",
+  "iconEmoji": "🌍",
+  "iconImage": "assets/roadmaps/icons/ielts-prep.png",
+  "estimatedHours": 55,
+  "difficulty": "Intermediate",
+  "tags": [
+    "IELTS",
+    "English",
+    "language proficiency",
+    "British Council",
+    "academic English",
+    "test prep",
+    "immigration"
+  ],
+  "sections": [
+    {
+      "id": "ielts-overview",
+      "translations": {
+        "en": {
+          "name": "Test Overview & Format",
+          "description": "Understand the IELTS test structure, band scoring system, and differences between Academic and General Training"
+        },
+        "ru": {
+          "name": "Обзор и формат теста",
+          "description": "Разберитесь в структуре IELTS, шкале баллов и различиях между Academic и General Training"
+        },
+        "zh": {
+          "name": "考试概览与格式",
+          "description": "了解雅思考试结构、评分系统以及学术类和培训类的区别"
+        },
+        "es": {
+          "name": "Resumen y formato del examen",
+          "description": "Comprenda la estructura del IELTS, el sistema de bandas de puntuación y las diferencias entre Academic y General Training"
+        },
+        "de": {
+          "name": "Testüberblick und Format",
+          "description": "Verstehen Sie den Aufbau des IELTS, das Bewertungssystem und die Unterschiede zwischen Academic und General Training"
+        },
+        "fr": {
+          "name": "Aperçu et format du test",
+          "description": "Comprenez la structure du test IELTS, le système de notation par bandes et les différences entre Academic et General Training"
+        },
+        "ja": {
+          "name": "テスト概要と形式",
+          "description": "IELTSの試験構造、バンドスコア制度、アカデミックとジェネラルトレーニングの違いを理解する"
+        },
+        "cs": {
+          "name": "Přehled a formát testu",
+          "description": "Pochopte strukturu testu IELTS, systém bodování a rozdíly mezi Academic a General Training"
+        },
+        "hi": {
+          "name": "परीक्षा अवलोकन और प्रारूप",
+          "description": "IELTS परीक्षा की संरचना, बैंड स्कोरिंग प्रणाली और Academic तथा General Training के अंतर को समझें"
+        },
+        "ar": {
+          "name": "نظرة عامة على الاختبار وشكله",
+          "description": "فهم هيكل اختبار IELTS ونظام تقييم النطاقات والفروق بين النسخة الأكاديمية والتدريب العام"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "ielts-format-bands",
+          "translations": {
+            "en": {
+              "name": "Format, Band Scores & Question Types",
+              "description": "Learn the four IELTS modules, band scores 1-9, Academic vs General differences, and common question formats",
+              "keyConcepts": [
+                "four modules overview",
+                "band score calculation 1-9",
+                "Academic vs General Training",
+                "overall band score",
+                "common score requirements",
+                "question format types"
+              ]
+            },
+            "ru": {
+              "name": "Формат, баллы и типы вопросов",
+              "description": "Изучите четыре модуля IELTS, баллы 1-9, различия Academic/General и форматы вопросов",
+              "keyConcepts": [
+                "обзор четырёх модулей",
+                "расчёт баллов 1–9",
+                "Academic и General Training",
+                "общий балл",
+                "типичные требования к баллам",
+                "форматы вопросов"
+              ]
+            },
+            "zh": {
+              "name": "格式、分数与题型",
+              "description": "了解雅思四个模块、1-9分评分、学术类/培训类区别和常见题型",
+              "keyConcepts": [
+                "四大模块概览",
+                "1-9分评分计算",
+                "学术类与培训类",
+                "总分",
+                "常见分数要求",
+                "题型格式"
+              ]
+            },
+            "es": {
+              "name": "Formato, bandas de puntuación y tipos de preguntas",
+              "description": "Conozca los cuatro módulos del IELTS, las bandas de 1 a 9, las diferencias entre Academic y General y los formatos de preguntas",
+              "keyConcepts": [
+                "resumen de los cuatro módulos",
+                "cálculo de bandas 1-9",
+                "Academic vs General Training",
+                "puntuación global",
+                "requisitos de puntuación comunes",
+                "tipos de formato de preguntas"
+              ]
+            },
+            "de": {
+              "name": "Format, Bewertungsbänder und Fragetypen",
+              "description": "Lernen Sie die vier IELTS-Module, die Bandpunktzahl von 1 bis 9, die Unterschiede zwischen Academic und General und die gängigen Frageformate kennen",
+              "keyConcepts": [
+                "Überblick über vier Module",
+                "Bandberechnung 1–9",
+                "Academic vs General Training",
+                "Gesamtbandpunktzahl",
+                "gängige Punktanforderungen",
+                "Frageformate"
+              ]
+            },
+            "fr": {
+              "name": "Format, scores et types de questions",
+              "description": "Découvrez les quatre modules de l'IELTS, les bandes de 1 à 9, les différences Academic/General et les formats de questions courants",
+              "keyConcepts": [
+                "aperçu des quatre modules",
+                "calcul des bandes 1-9",
+                "Academic vs General Training",
+                "score global",
+                "exigences de score courantes",
+                "types de format de questions"
+              ]
+            },
+            "ja": {
+              "name": "形式・バンドスコア・出題タイプ",
+              "description": "IELTSの四モジュール、1〜9のバンドスコア、アカデミックとジェネラルの違い、一般的な出題形式を学ぶ",
+              "keyConcepts": [
+                "4モジュール概要",
+                "バンドスコア計算 1-9",
+                "アカデミック vs ジェネラルトレーニング",
+                "総合バンドスコア",
+                "一般的なスコア要件",
+                "出題形式の種類"
+              ]
+            },
+            "cs": {
+              "name": "Formát, bodové pásmo a typy otázek",
+              "description": "Poznejte čtyři moduly IELTS, bodování 1–9, rozdíly Academic vs. General a běžné formáty otázek",
+              "keyConcepts": [
+                "přehled čtyř modulů",
+                "výpočet bodového pásma 1–9",
+                "Academic vs General Training",
+                "celkové bodové pásmo",
+                "běžné bodové požadavky",
+                "typy formátu otázek"
+              ]
+            },
+            "hi": {
+              "name": "IELTS परीक्षा संरचना",
+              "description": "IELTS के चार अनुभाग, समय सीमा और प्रश्न प्रारूप",
+              "keyConcepts": [
+                "चार मॉड्यूल का अवलोकन",
+                "बैंड स्कोर गणना 1-9",
+                "Academic बनाम General Training",
+                "समग्र बैंड स्कोर",
+                "सामान्य स्कोर आवश्यकताएँ",
+                "प्रश्न प्रारूप के प्रकार"
+              ]
+            },
+            "ar": {
+              "name": "شكل اختبار IELTS ونظام النطاقات",
+              "description": "التعرُّف على الأقسام الأربعة ومقياس النطاقات من 1 إلى 9 والفروق بين النسخة الأكاديمية والتدريب العام",
+              "keyConcepts": [
+                "نظرة عامة على الأقسام الأربعة",
+                "حساب النطاق 1-9",
+                "الأكاديمي مقابل التدريب العام",
+                "النطاق الإجمالي",
+                "متطلبات الدرجات الشائعة",
+                "أنواع صيغ الأسئلة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "four modules overview",
+            "band score calculation 1-9",
+            "Academic vs General Training",
+            "overall band score",
+            "common score requirements",
+            "question format types"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "ielts-vocabulary",
+      "translations": {
+        "en": {
+          "name": "IELTS Vocabulary",
+          "description": "Build the academic and general vocabulary essential for achieving a high IELTS band score"
+        },
+        "ru": {
+          "name": "Лексика IELTS",
+          "description": "Наращивайте академическую и общую лексику для высокого балла IELTS"
+        },
+        "zh": {
+          "name": "雅思词汇",
+          "description": "积累获得高分所需的学术和通用词汇"
+        },
+        "es": {
+          "name": "Vocabulario del IELTS",
+          "description": "Amplíe el vocabulario académico y general esencial para obtener una banda alta en el IELTS"
+        },
+        "de": {
+          "name": "IELTS-Wortschatz",
+          "description": "Bauen Sie den akademischen und allgemeinen Wortschatz auf, der für eine hohe IELTS-Bandpunktzahl unverzichtbar ist"
+        },
+        "fr": {
+          "name": "Vocabulaire de l'IELTS",
+          "description": "Développez le vocabulaire académique et général indispensable pour obtenir un score IELTS élevé"
+        },
+        "ja": {
+          "name": "IELTS語彙",
+          "description": "高いIELTSバンドスコアの達成に不可欠な学術語彙と一般語彙を築く"
+        },
+        "cs": {
+          "name": "Slovní zásoba IELTS",
+          "description": "Budujte akademickou a obecnou slovní zásobu nezbytnou pro dosažení vysokého skóre IELTS"
+        },
+        "hi": {
+          "name": "श्रवण कौशल",
+          "description": "IELTS श्रवण अनुभाग के लिए सुनने की रणनीतियाँ और अभ्यास"
+        },
+        "ar": {
+          "name": "مفردات IELTS",
+          "description": "بناء المفردات الأكاديمية والعامة اللازمة لجميع أقسام IELTS"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "ielts-topic-vocabulary",
+          "translations": {
+            "en": {
+              "name": "Common IELTS Topics Vocabulary",
+              "description": "Master vocabulary for the most frequently tested IELTS topics: education, environment, health, technology, and society",
+              "keyConcepts": [
+                "education vocabulary",
+                "environment and climate",
+                "health and medicine",
+                "technology and innovation",
+                "society and culture",
+                "crime and law"
+              ]
+            },
+            "ru": {
+              "name": "Лексика частых тем IELTS",
+              "description": "Освойте лексику частых тем: образование, экология, здоровье, технологии и общество",
+              "keyConcepts": [
+                "лексика образования",
+                "окружающая среда и климат",
+                "здоровье и медицина",
+                "технологии и инновации",
+                "общество и культура",
+                "преступность и право"
+              ]
+            },
+            "zh": {
+              "name": "常见雅思话题词汇",
+              "description": "掌握最常考话题词汇：教育、环境、健康、科技和社会",
+              "keyConcepts": [
+                "教育词汇",
+                "环境与气候",
+                "健康与医学",
+                "科技与创新",
+                "社会与文化",
+                "犯罪与法律"
+              ]
+            },
+            "es": {
+              "name": "Vocabulario de temas comunes del IELTS",
+              "description": "Domine el vocabulario de los temas más frecuentes del IELTS: educación, medio ambiente, salud, tecnología y sociedad",
+              "keyConcepts": [
+                "vocabulario de educación",
+                "medio ambiente y clima",
+                "salud y medicina",
+                "tecnología e innovación",
+                "sociedad y cultura",
+                "crimen y derecho"
+              ]
+            },
+            "de": {
+              "name": "Wortschatz zu häufigen IELTS-Themen",
+              "description": "Beherrschen Sie den Wortschatz der am häufigsten geprüften IELTS-Themen: Bildung, Umwelt, Gesundheit, Technologie und Gesellschaft",
+              "keyConcepts": [
+                "Bildungswortschatz",
+                "Umwelt und Klima",
+                "Gesundheit und Medizin",
+                "Technologie und Innovation",
+                "Gesellschaft und Kultur",
+                "Kriminalität und Recht"
+              ]
+            },
+            "fr": {
+              "name": "Vocabulaire des thèmes courants de l'IELTS",
+              "description": "Maîtrisez le vocabulaire des thèmes les plus fréquents : éducation, environnement, santé, technologie et société",
+              "keyConcepts": [
+                "vocabulaire de l'éducation",
+                "environnement et climat",
+                "santé et médecine",
+                "technologie et innovation",
+                "société et culture",
+                "criminalité et droit"
+              ]
+            },
+            "ja": {
+              "name": "頻出IELTSトピックの語彙",
+              "description": "教育、環境、健康、テクノロジー、社会など最も頻出するIELTSトピックの語彙を習得する",
+              "keyConcepts": [
+                "教育語彙",
+                "環境と気候",
+                "健康と医学",
+                "技術と革新",
+                "社会と文化",
+                "犯罪と法律"
+              ]
+            },
+            "cs": {
+              "name": "Slovní zásoba častých témat IELTS",
+              "description": "Osvojte si slovíčka pro nejčastější témata: vzdělávání, životní prostředí, zdraví, technologie a společnost",
+              "keyConcepts": [
+                "slovní zásoba vzdělávání",
+                "životní prostředí a klima",
+                "zdraví a medicína",
+                "technologie a inovace",
+                "společnost a kultura",
+                "kriminalita a právo"
+              ]
+            },
+            "hi": {
+              "name": "श्रवण प्रश्न प्रकार",
+              "description": "IELTS श्रवण में आने वाले विभिन्न प्रश्न प्रकार और रणनीतियाँ",
+              "keyConcepts": [
+                "शिक्षा शब्दावली",
+                "पर्यावरण और जलवायु",
+                "स्वास्थ्य और चिकित्सा",
+                "प्रौद्योगिकी और नवाचार",
+                "समाज और संस्कृति",
+                "अपराध और कानून"
+              ]
+            },
+            "ar": {
+              "name": "مفردات الموضوعات",
+              "description": "بناء مفردات موضوعات IELTS الشائعة كالتعليم والصحة والتكنولوجيا والبيئة",
+              "keyConcepts": [
+                "مفردات التعليم",
+                "البيئة والمناخ",
+                "الصحة والطب",
+                "التكنولوجيا والابتكار",
+                "المجتمع والثقافة",
+                "الجريمة والقانون"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "education vocabulary",
+            "environment and climate",
+            "health and medicine",
+            "technology and innovation",
+            "society and culture",
+            "crime and law"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "ielts-synonyms-paraphrasing",
+          "translations": {
+            "en": {
+              "name": "Synonyms & Paraphrasing",
+              "description": "Learn synonym recognition and paraphrasing skills — the single most important skill for IELTS reading and writing",
+              "keyConcepts": [
+                "synonym recognition",
+                "paraphrase detection",
+                "word substitution",
+                "sentence-level paraphrasing",
+                "avoiding repetition in writing"
+              ]
+            },
+            "ru": {
+              "name": "Синонимы и перефразирование",
+              "description": "Освойте распознавание синонимов и перефразирование — ключевой навык для чтения и письма IELTS",
+              "keyConcepts": [
+                "распознавание синонимов",
+                "обнаружение перефразирования",
+                "замена слов",
+                "перефразирование на уровне предложений",
+                "избежание повторов в письме"
+              ]
+            },
+            "zh": {
+              "name": "同义词与改述",
+              "description": "学习同义词识别和改述技巧——雅思阅读和写作中最重要的技能",
+              "keyConcepts": [
+                "同义词识别",
+                "释义检测",
+                "词汇替换",
+                "句子层面的释义",
+                "写作中避免重复"
+              ]
+            },
+            "es": {
+              "name": "Sinónimos y paráfrasis",
+              "description": "Aprenda a reconocer sinónimos y a parafrasear, la habilidad más importante para la lectura y la escritura del IELTS",
+              "keyConcepts": [
+                "reconocimiento de sinónimos",
+                "detección de paráfrasis",
+                "sustitución de palabras",
+                "paráfrasis a nivel de oración",
+                "evitar repeticiones al escribir"
+              ]
+            },
+            "de": {
+              "name": "Synonyme und Paraphrasierung",
+              "description": "Erlernen Sie Synonymerkennung und Paraphrasierung — die wichtigste Einzelfertigkeit für Lesen und Schreiben im IELTS",
+              "keyConcepts": [
+                "Synonymerkennung",
+                "Paraphrasenerkennung",
+                "Wortsubstitution",
+                "Paraphrasierung auf Satzebene",
+                "Wiederholungsvermeidung beim Schreiben"
+              ]
+            },
+            "fr": {
+              "name": "Synonymes et reformulation",
+              "description": "Apprenez la reconnaissance des synonymes et les techniques de reformulation — la compétence la plus importante pour la lecture et l'écriture IELTS",
+              "keyConcepts": [
+                "reconnaissance de synonymes",
+                "détection de paraphrases",
+                "substitution de mots",
+                "paraphrase au niveau de la phrase",
+                "éviter les répétitions à l'écrit"
+              ]
+            },
+            "ja": {
+              "name": "同義語と言い換え",
+              "description": "同義語の認識と言い換えスキルを学ぶ——IELTSリーディングとライティングで最も重要なスキル",
+              "keyConcepts": [
+                "同義語認識",
+                "言い換え検出",
+                "語句の置き換え",
+                "文レベルの言い換え",
+                "ライティングでの反復回避"
+              ]
+            },
+            "cs": {
+              "name": "Synonyma a parafrázování",
+              "description": "Naučte se rozpoznávat synonyma a parafrázovat — nejdůležitější dovednost pro čtení a psaní IELTS",
+              "keyConcepts": [
+                "rozpoznávání synonym",
+                "detekce parafrází",
+                "nahrazování slov",
+                "parafrázování na úrovni vět",
+                "vyhýbání se opakování v psaní"
+              ]
+            },
+            "hi": {
+              "name": "नोट-टेकिंग कौशल",
+              "description": "सुनते समय प्रभावी नोट्स लेने की तकनीकें",
+              "keyConcepts": [
+                "पर्यायवाची पहचान",
+                "व्याख्या पहचान",
+                "शब्द प्रतिस्थापन",
+                "वाक्य-स्तरीय व्याख्या",
+                "लेखन में दोहराव से बचना"
+              ]
+            },
+            "ar": {
+              "name": "المترادفات وإعادة الصياغة",
+              "description": "إتقان المترادفات وتقنيات إعادة الصياغة الأساسية لتحقيق درجات عالية",
+              "keyConcepts": [
+                "التعرف على المرادفات",
+                "اكتشاف إعادة الصياغة",
+                "استبدال الكلمات",
+                "إعادة صياغة على مستوى الجملة",
+                "تجنب التكرار في الكتابة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "synonym recognition",
+            "paraphrase detection",
+            "word substitution",
+            "sentence-level paraphrasing",
+            "avoiding repetition in writing"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ielts-collocations",
+          "translations": {
+            "en": {
+              "name": "Collocations & Word Formation",
+              "description": "Learn natural word combinations and word formation patterns to sound more fluent and score higher on lexical resource",
+              "keyConcepts": [
+                "verb-noun collocations",
+                "adjective-noun collocations",
+                "prefixes and suffixes",
+                "noun from verb formation",
+                "adjective from noun formation",
+                "common word families"
+              ]
+            },
+            "ru": {
+              "name": "Коллокации и словообразование",
+              "description": "Изучите естественные сочетания слов и словообразование для более высокой оценки лексики",
+              "keyConcepts": [
+                "глагольно-именные коллокации",
+                "прилагательно-именные коллокации",
+                "приставки и суффиксы",
+                "образование существительных от глаголов",
+                "образование прилагательных от существительных",
+                "распространённые словообразовательные гнёзда"
+              ]
+            },
+            "zh": {
+              "name": "搭配与构词",
+              "description": "学习自然的词汇搭配和构词规律，提高词汇资源得分",
+              "keyConcepts": [
+                "动词-名词搭配",
+                "形容词-名词搭配",
+                "前缀和后缀",
+                "由动词构成名词",
+                "由名词构成形容词",
+                "常见词族"
+              ]
+            },
+            "es": {
+              "name": "Colocaciones y formación de palabras",
+              "description": "Aprenda combinaciones naturales de palabras y patrones de formación de palabras para sonar más fluido y obtener mayor puntuación en recursos léxicos",
+              "keyConcepts": [
+                "colocaciones verbo-sustantivo",
+                "colocaciones adjetivo-sustantivo",
+                "prefijos y sufijos",
+                "sustantivo a partir de verbo",
+                "adjetivo a partir de sustantivo",
+                "familias de palabras comunes"
+              ]
+            },
+            "de": {
+              "name": "Kollokationen und Wortbildung",
+              "description": "Lernen Sie natürliche Wortverbindungen und Wortbildungsmuster, um flüssiger zu klingen und eine höhere Wortschatzbewertung zu erzielen",
+              "keyConcepts": [
+                "Verb-Nomen-Kollokationen",
+                "Adjektiv-Nomen-Kollokationen",
+                "Präfixe und Suffixe",
+                "Nomenbildung aus Verben",
+                "Adjektivbildung aus Nomen",
+                "gängige Wortfamilien"
+              ]
+            },
+            "fr": {
+              "name": "Collocations et formation des mots",
+              "description": "Apprenez les combinaisons de mots naturelles et les schémas de formation pour paraître plus fluide et améliorer votre score lexical",
+              "keyConcepts": [
+                "collocations verbe-nom",
+                "collocations adjectif-nom",
+                "préfixes et suffixes",
+                "nom dérivé du verbe",
+                "adjectif dérivé du nom",
+                "familles de mots courantes"
+              ]
+            },
+            "ja": {
+              "name": "コロケーションと語形成",
+              "description": "自然な語の組み合わせと語形成パターンを学び、語彙資源のスコアを向上させる",
+              "keyConcepts": [
+                "動詞＋名詞コロケーション",
+                "形容詞＋名詞コロケーション",
+                "接頭辞と接尾辞",
+                "動詞からの名詞形成",
+                "名詞からの形容詞形成",
+                "主要な語族"
+              ]
+            },
+            "cs": {
+              "name": "Kolokace a tvoření slov",
+              "description": "Naučte se přirozené slovní spojení a vzorce tvoření slov pro plynulejší projev a vyšší skóre",
+              "keyConcepts": [
+                "kolokace sloveso-podstatné jméno",
+                "kolokace přídavné-podstatné jméno",
+                "předpony a přípony",
+                "tvorba podstatných jmen ze sloves",
+                "tvorba přídavných jmen z podstatných",
+                "běžné slovní rodiny"
+              ]
+            },
+            "hi": {
+              "name": "उच्चारण और लहज़ा",
+              "description": "विभिन्न अंग्रेज़ी लहज़ों को समझना और मुख्य शब्दों की पहचान",
+              "keyConcepts": [
+                "क्रिया-संज्ञा सहप्रयोग",
+                "विशेषण-संज्ञा सहप्रयोग",
+                "उपसर्ग और प्रत्यय",
+                "क्रिया से संज्ञा निर्माण",
+                "संज्ञा से विशेषण निर्माण",
+                "सामान्य शब्द परिवार"
+              ]
+            },
+            "ar": {
+              "name": "المتلازمات اللفظية",
+              "description": "تعلُّم المتلازمات اللفظية الطبيعية والعبارات الاصطلاحية المهمة في IELTS",
+              "keyConcepts": [
+                "متلازمات فعل-اسم",
+                "متلازمات صفة-اسم",
+                "السوابق واللواحق",
+                "تكوين الاسم من الفعل",
+                "تكوين الصفة من الاسم",
+                "عائلات الكلمات الشائعة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "verb-noun collocations",
+            "adjective-noun collocations",
+            "prefixes and suffixes",
+            "noun from verb formation",
+            "adjective from noun formation",
+            "common word families"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "ielts-grammar",
+      "translations": {
+        "en": {
+          "name": "Grammar for IELTS",
+          "description": "Master the grammar structures that IELTS examiners look for in writing and that appear in reading passages"
+        },
+        "ru": {
+          "name": "Грамматика для IELTS",
+          "description": "Освойте грамматические конструкции, которые оценивают экзаменаторы в письме и которые встречаются в текстах"
+        },
+        "zh": {
+          "name": "雅思语法",
+          "description": "掌握雅思考官在写作中关注的以及阅读文章中出现的语法结构"
+        },
+        "es": {
+          "name": "Gramática para el IELTS",
+          "description": "Domine las estructuras gramaticales que los examinadores del IELTS buscan en la escritura y que aparecen en los textos de lectura"
+        },
+        "de": {
+          "name": "Grammatik für IELTS",
+          "description": "Beherrschen Sie die grammatischen Strukturen, die IELTS-Prüfer im schriftlichen Ausdruck bewerten und die in Lesetexten vorkommen"
+        },
+        "fr": {
+          "name": "Grammaire pour l'IELTS",
+          "description": "Maîtrisez les structures grammaticales recherchées par les examinateurs à l'écrit et présentes dans les textes de lecture"
+        },
+        "ja": {
+          "name": "IELTS文法",
+          "description": "ライティングで試験官が重視し、リーディング文章に登場する文法構造を習得する"
+        },
+        "cs": {
+          "name": "Gramatika pro IELTS",
+          "description": "Osvojte si gramatické struktury, které zkoušející hodnotí v psaní a které se objevují v textech"
+        },
+        "hi": {
+          "name": "पठन कौशल",
+          "description": "IELTS पठन अनुभाग के लिए तीव्र और गहन पठन रणनीतियाँ"
+        },
+        "ar": {
+          "name": "قواعد IELTS",
+          "description": "إتقان التراكيب النحوية الأساسية والمتقدمة التي ترفع درجة IELTS"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "ielts-tenses-voice",
+          "translations": {
+            "en": {
+              "name": "Tenses & Passive Voice",
+              "description": "Master all English tenses and the passive voice, which is essential for IELTS Task 1 descriptions and academic writing",
+              "keyConcepts": [
+                "present simple and continuous",
+                "past tenses",
+                "present perfect usage",
+                "future forms",
+                "passive voice formation",
+                "passive in academic contexts"
+              ]
+            },
+            "ru": {
+              "name": "Времена и пассивный залог",
+              "description": "Освойте все времена и пассивный залог, необходимый для описаний Task 1 и академического письма",
+              "keyConcepts": [
+                "настоящее простое и длительное",
+                "прошедшие времена",
+                "использование Present Perfect",
+                "формы будущего времени",
+                "образование пассивного залога",
+                "пассив в академическом контексте"
+              ]
+            },
+            "zh": {
+              "name": "时态与被动语态",
+              "description": "掌握所有英语时态和被动语态——雅思任务1描述和学术写作的关键",
+              "keyConcepts": [
+                "一般现在时与现在进行时",
+                "过去时态",
+                "现在完成时用法",
+                "将来时形式",
+                "被动语态构成",
+                "学术语境中的被动语态"
+              ]
+            },
+            "es": {
+              "name": "Tiempos verbales y voz pasiva",
+              "description": "Domine todos los tiempos verbales del inglés y la voz pasiva, esencial para las descripciones del Task 1 y la escritura académica",
+              "keyConcepts": [
+                "presente simple y continuo",
+                "tiempos pasados",
+                "uso del presente perfecto",
+                "formas de futuro",
+                "formación de voz pasiva",
+                "pasiva en contextos académicos"
+              ]
+            },
+            "de": {
+              "name": "Zeitformen und Passiv",
+              "description": "Beherrschen Sie alle englischen Zeitformen und das Passiv, das für Task-1-Beschreibungen und akademisches Schreiben unverzichtbar ist",
+              "keyConcepts": [
+                "Simple Present und Present Continuous",
+                "Vergangenheitsformen",
+                "Present-Perfect-Gebrauch",
+                "Zukunftsformen",
+                "Bildung des Passivs",
+                "Passiv im akademischen Kontext"
+              ]
+            },
+            "fr": {
+              "name": "Temps verbaux et voix passive",
+              "description": "Maîtrisez tous les temps de l'anglais et la voix passive, indispensables pour les descriptions du Task 1 et la rédaction académique",
+              "keyConcepts": [
+                "présent simple et continu",
+                "temps du passé",
+                "emploi du present perfect",
+                "formes du futur",
+                "formation de la voix passive",
+                "passif en contexte académique"
+              ]
+            },
+            "ja": {
+              "name": "時制と受動態",
+              "description": "すべての英語時制と受動態を習得する——Task 1の記述と学術的ライティングに不可欠",
+              "keyConcepts": [
+                "現在形と現在進行形",
+                "過去時制",
+                "現在完了形の用法",
+                "未来表現",
+                "受動態の構成",
+                "学術文脈での受動態"
+              ]
+            },
+            "cs": {
+              "name": "Časy a trpný rod",
+              "description": "Osvojte si všechny anglické časy a trpný rod, který je nezbytný pro popis dat v Task 1",
+              "keyConcepts": [
+                "přítomný prostý a průběhový",
+                "minulé časy",
+                "použití předpřítomného času",
+                "tvary budoucího času",
+                "tvorba trpného rodu",
+                "trpný rod v akademickém kontextu"
+              ]
+            },
+            "hi": {
+              "name": "तीव्र पठन तकनीकें",
+              "description": "स्किमिंग, स्कैनिंग और समय प्रबंधन की रणनीतियाँ",
+              "keyConcepts": [
+                "वर्तमान सरल और सतत",
+                "भूतकाल",
+                "वर्तमान पूर्ण का उपयोग",
+                "भविष्यकालिक रूप",
+                "कर्मवाच्य निर्माण",
+                "शैक्षणिक संदर्भ में कर्मवाच्य"
+              ]
+            },
+            "ar": {
+              "name": "الأزمنة وصيغة المبني للمجهول",
+              "description": "مراجعة الأزمنة الإنجليزية والمبني للمجهول وأخطاء الأزمنة الشائعة في IELTS",
+              "keyConcepts": [
+                "المضارع البسيط والمستمر",
+                "أزمنة الماضي",
+                "استخدام المضارع التام",
+                "صيغ المستقبل",
+                "تكوين المبني للمجهول",
+                "المبني للمجهول في السياق الأكاديمي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "present simple and continuous",
+            "past tenses",
+            "present perfect usage",
+            "future forms",
+            "passive voice formation",
+            "passive in academic contexts"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ielts-complex-sentences",
+          "translations": {
+            "en": {
+              "name": "Complex Sentences & Clauses",
+              "description": "Build grammatical range by mastering relative clauses, conditionals, reported speech, and adverbial clauses",
+              "keyConcepts": [
+                "relative clauses",
+                "conditional sentences",
+                "reported speech",
+                "adverbial clauses of reason and result",
+                "concession clauses",
+                "participle clauses"
+              ]
+            },
+            "ru": {
+              "name": "Сложные предложения и придаточные",
+              "description": "Расширьте грамматический диапазон: относительные придаточные, условные, косвенная речь",
+              "keyConcepts": [
+                "определительные придаточные",
+                "условные предложения",
+                "косвенная речь",
+                "обстоятельственные придаточные причины и следствия",
+                "уступительные придаточные",
+                "причастные обороты"
+              ]
+            },
+            "zh": {
+              "name": "复杂句与从句",
+              "description": "掌握关系从句、条件句、转述语和状语从句以扩展语法范围",
+              "keyConcepts": [
+                "定语从句",
+                "条件句",
+                "间接引语",
+                "原因与结果状语从句",
+                "让步从句",
+                "分词从句"
+              ]
+            },
+            "es": {
+              "name": "Oraciones complejas y cláusulas",
+              "description": "Amplíe su rango gramatical dominando las cláusulas relativas, condicionales, el estilo indirecto y las cláusulas adverbiales",
+              "keyConcepts": [
+                "oraciones de relativo",
+                "oraciones condicionales",
+                "discurso indirecto",
+                "cláusulas adverbiales de causa y resultado",
+                "cláusulas concesivas",
+                "cláusulas de participio"
+              ]
+            },
+            "de": {
+              "name": "Komplexe Sätze und Nebensätze",
+              "description": "Erweitern Sie Ihre grammatische Bandbreite durch Relativsätze, Konditionalsätze, indirekte Rede und Adverbialsätze",
+              "keyConcepts": [
+                "Relativsätze",
+                "Konditionalsätze",
+                "indirekte Rede",
+                "Adverbialsätze des Grundes und der Folge",
+                "Konzessivsätze",
+                "Partizipialsätze"
+              ]
+            },
+            "fr": {
+              "name": "Phrases complexes et propositions",
+              "description": "Élargissez votre répertoire grammatical en maîtrisant les propositions relatives, les conditionnels, le discours rapporté et les propositions adverbiales",
+              "keyConcepts": [
+                "propositions relatives",
+                "phrases conditionnelles",
+                "discours indirect",
+                "propositions adverbiales de cause et de conséquence",
+                "propositions concessives",
+                "propositions participiales"
+              ]
+            },
+            "ja": {
+              "name": "複文と従属節",
+              "description": "関係節、条件文、間接話法、副詞節を身につけて文法的幅を広げる",
+              "keyConcepts": [
+                "関係詞節",
+                "条件文",
+                "間接話法",
+                "理由・結果の副詞節",
+                "譲歩節",
+                "分詞構文"
+              ]
+            },
+            "cs": {
+              "name": "Složité věty a vedlejší věty",
+              "description": "Rozšiřte gramatický repertoár o vztažné věty, podmínkové věty, nepřímou řeč a příslovečné věty",
+              "keyConcepts": [
+                "vztažné věty",
+                "podmínkové věty",
+                "nepřímá řeč",
+                "příslovečné věty příčiny a důsledku",
+                "přípustkové věty",
+                "příčestí ve větách"
+              ]
+            },
+            "hi": {
+              "name": "पठन प्रश्न प्रकार",
+              "description": "सही/गलत, मिलान, शीर्षक चयन और अन्य प्रश्न प्रकार",
+              "keyConcepts": [
+                "संबंधवाचक उपवाक्य",
+                "शर्तवाचक वाक्य",
+                "अप्रत्यक्ष कथन",
+                "कारण और परिणाम क्रियाविशेषण उपवाक्य",
+                "रियायती उपवाक्य",
+                "कृदंत उपवाक्य"
+              ]
+            },
+            "ar": {
+              "name": "الجمل المركبة",
+              "description": "تعلُّم بناء جمل مركبة بأدوات الربط والجمل النسبية والشرطية",
+              "keyConcepts": [
+                "جمل الوصل",
+                "الجمل الشرطية",
+                "الكلام المنقول",
+                "جمل ظرفية للسبب والنتيجة",
+                "جمل الاستدراك",
+                "جمل اسم الفاعل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "relative clauses",
+            "conditional sentences",
+            "reported speech",
+            "adverbial clauses of reason and result",
+            "concession clauses",
+            "participle clauses"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ielts-common-errors",
+          "translations": {
+            "en": {
+              "name": "Common Grammar Errors",
+              "description": "Identify and fix the most common grammar mistakes that cost IELTS candidates band points in writing",
+              "keyConcepts": [
+                "subject-verb agreement",
+                "article errors",
+                "preposition mistakes",
+                "run-on sentences",
+                "comma splices",
+                "countable vs uncountable errors"
+              ]
+            },
+            "ru": {
+              "name": "Частые грамматические ошибки",
+              "description": "Выявляйте и исправляйте типичные ошибки, которые снижают баллы за письмо",
+              "keyConcepts": [
+                "согласование подлежащего и сказуемого",
+                "ошибки с артиклями",
+                "ошибки с предлогами",
+                "слитные предложения",
+                "неправильное использование запятой",
+                "исчисляемые и неисчисляемые существительные"
+              ]
+            },
+            "zh": {
+              "name": "常见语法错误",
+              "description": "识别和纠正雅思写作中最常导致扣分的语法错误",
+              "keyConcepts": [
+                "主谓一致",
+                "冠词错误",
+                "介词误用",
+                "连写句",
+                "逗号拼接",
+                "可数与不可数名词错误"
+              ]
+            },
+            "es": {
+              "name": "Errores gramaticales comunes",
+              "description": "Identifique y corrija los errores gramaticales más frecuentes que cuestan puntos en la escritura del IELTS",
+              "keyConcepts": [
+                "concordancia sujeto-verbo",
+                "errores con artículos",
+                "errores de preposición",
+                "oraciones seguidas sin puntuación",
+                "comas indebidas",
+                "errores de contable e incontable"
+              ]
+            },
+            "de": {
+              "name": "Häufige Grammatikfehler",
+              "description": "Erkennen und beheben Sie die häufigsten Grammatikfehler, die IELTS-Kandidaten Bandpunkte im Schreiben kosten",
+              "keyConcepts": [
+                "Subjekt-Verb-Kongruenz",
+                "Artikelfehler",
+                "Präpositionsfehler",
+                "Satzreihen ohne Trennung",
+                "Kommafehler",
+                "Fehler bei zählbar und unzählbar"
+              ]
+            },
+            "fr": {
+              "name": "Erreurs grammaticales courantes",
+              "description": "Identifiez et corrigez les erreurs grammaticales les plus fréquentes qui coûtent des points aux candidats IELTS à l'écrit",
+              "keyConcepts": [
+                "accord sujet-verbe",
+                "erreurs d'articles",
+                "erreurs de prépositions",
+                "phrases en continu",
+                "virgules fautives",
+                "erreurs dénombrable et indénombrable"
+              ]
+            },
+            "ja": {
+              "name": "よくある文法ミス",
+              "description": "IELTSライティングでバンドスコアを下げる最も一般的な文法ミスを特定し修正する",
+              "keyConcepts": [
+                "主語と動詞の一致",
+                "冠詞の誤り",
+                "前置詞の間違い",
+                "連続文",
+                "カンマ接合",
+                "可算・不可算名詞の誤り"
+              ]
+            },
+            "cs": {
+              "name": "Časté gramatické chyby",
+              "description": "Rozpoznejte a opravte nejčastější gramatické chyby, které snižují skóre za psaní v IELTS",
+              "keyConcepts": [
+                "shoda podmětu s přísudkem",
+                "chyby u členů",
+                "chyby v předložkách",
+                "souvětí bez interpunkce",
+                "chybné čárky",
+                "chyby počitatelné vs nepočitatelné"
+              ]
+            },
+            "hi": {
+              "name": "शब्दावली और संदर्भ",
+              "description": "अकादमिक शब्दावली और संदर्भ से अर्थ निकालना",
+              "keyConcepts": [
+                "कर्ता-क्रिया सामंजस्य",
+                "आर्टिकल त्रुटियाँ",
+                "पूर्वसर्ग की गलतियाँ",
+                "बिना विराम के जुड़े वाक्य",
+                "अल्पविराम दोष",
+                "गणनीय बनाम अगणनीय त्रुटियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الأخطاء الشائعة",
+              "description": "التعرُّف على الأخطاء النحوية الشائعة وتجنُّبها لتحسين درجة IELTS",
+              "keyConcepts": [
+                "مطابقة الفاعل والفعل",
+                "أخطاء أدوات التعريف",
+                "أخطاء حروف الجر",
+                "جمل متصلة بلا فصل",
+                "فاصلات خاطئة",
+                "أخطاء المعدود وغير المعدود"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "subject-verb agreement",
+            "article errors",
+            "preposition mistakes",
+            "run-on sentences",
+            "comma splices",
+            "countable vs uncountable errors"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "ielts-reading",
+      "translations": {
+        "en": {
+          "name": "Reading Comprehension",
+          "description": "Develop the reading skills and strategies needed to handle IELTS Academic reading passages efficiently"
+        },
+        "ru": {
+          "name": "Понимание прочитанного",
+          "description": "Развивайте навыки чтения и стратегии для работы с текстами IELTS Academic"
+        },
+        "zh": {
+          "name": "阅读理解",
+          "description": "培养高效处理雅思学术阅读文章所需的阅读技能和策略"
+        },
+        "es": {
+          "name": "Comprensión lectora",
+          "description": "Desarrolle las habilidades y estrategias de lectura necesarias para manejar eficientemente los textos del IELTS Academic"
+        },
+        "de": {
+          "name": "Leseverständnis",
+          "description": "Entwickeln Sie die Lesekompetenzen und Strategien für den effizienten Umgang mit IELTS-Academic-Lesetexten"
+        },
+        "fr": {
+          "name": "Compréhension écrite",
+          "description": "Développez les compétences et stratégies de lecture nécessaires pour traiter efficacement les textes IELTS Academic"
+        },
+        "ja": {
+          "name": "リーディング",
+          "description": "IELTSアカデミックのリーディング文章を効率的に処理するための読解力と戦略を養う"
+        },
+        "cs": {
+          "name": "Porozumění čtenému",
+          "description": "Rozvíjejte čtenářské dovednosti a strategie potřebné pro efektivní práci s akademickými texty IELTS"
+        },
+        "hi": {
+          "name": "लेखन कौशल",
+          "description": "IELTS लेखन कार्य 1 और कार्य 2 के लिए संरचित लेखन कौशल विकसित करें"
+        },
+        "ar": {
+          "name": "القراءة في IELTS",
+          "description": "تطوير استراتيجيات الفهم القرائي والتقنيات اللازمة لقسم القراءة في IELTS"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "ielts-tfng",
+          "translations": {
+            "en": {
+              "name": "True / False / Not Given",
+              "description": "Master the most challenging IELTS reading question type: distinguishing between True, False, and Not Given answers",
+              "keyConcepts": [
+                "True vs False distinction",
+                "False vs Not Given distinction",
+                "finding evidence in text",
+                "paraphrase recognition",
+                "opinion vs fact questions"
+              ]
+            },
+            "ru": {
+              "name": "True / False / Not Given",
+              "description": "Освойте самый сложный тип вопросов: различение True, False и Not Given",
+              "keyConcepts": [
+                "различие True и False",
+                "различие False и Not Given",
+                "поиск доказательств в тексте",
+                "распознавание перефразирования",
+                "вопросы мнение или факт"
+              ]
+            },
+            "zh": {
+              "name": "是 / 非 / 未提及",
+              "description": "掌握最具挑战性的雅思阅读题型：区分True、False和Not Given",
+              "keyConcepts": [
+                "True与False的区别",
+                "False与Not Given的区别",
+                "在文中找证据",
+                "释义识别",
+                "观点与事实题"
+              ]
+            },
+            "es": {
+              "name": "Verdadero / Falso / No mencionado",
+              "description": "Domine el tipo de pregunta más desafiante de la lectura del IELTS: distinguir entre respuestas Verdadero, Falso y No mencionado",
+              "keyConcepts": [
+                "distinción True vs False",
+                "distinción False vs Not Given",
+                "encontrar evidencia en el texto",
+                "reconocimiento de paráfrasis",
+                "preguntas de opinión vs hecho"
+              ]
+            },
+            "de": {
+              "name": "Richtig / Falsch / Nicht angegeben",
+              "description": "Beherrschen Sie den anspruchsvollsten IELTS-Lesefragetyp: die Unterscheidung zwischen Richtig, Falsch und Nicht angegeben",
+              "keyConcepts": [
+                "Unterschied True vs False",
+                "Unterschied False vs Not Given",
+                "Belege im Text finden",
+                "Paraphrasenerkennung",
+                "Meinung vs Fakten-Fragen"
+              ]
+            },
+            "fr": {
+              "name": "Vrai / Faux / Non mentionné",
+              "description": "Maîtrisez le type de question le plus difficile de la lecture IELTS : distinguer les réponses Vrai, Faux et Non mentionné",
+              "keyConcepts": [
+                "distinction True vs False",
+                "distinction False vs Not Given",
+                "trouver des preuves dans le texte",
+                "reconnaissance de paraphrases",
+                "questions opinion vs fait"
+              ]
+            },
+            "ja": {
+              "name": "True / False / Not Given",
+              "description": "最も難しいIELTSリーディング問題タイプ——True、False、Not Givenの回答を見分ける力を習得する",
+              "keyConcepts": [
+                "TrueとFalseの区別",
+                "FalseとNot Givenの区別",
+                "テキスト中の根拠発見",
+                "言い換え認識",
+                "意見と事実の設問"
+              ]
+            },
+            "cs": {
+              "name": "True / False / Not Given",
+              "description": "Osvojte si nejobtížnější typ otázky v IELTS čtení: rozlišování mezi True, False a Not Given",
+              "keyConcepts": [
+                "rozdíl True vs False",
+                "rozdíl False vs Not Given",
+                "hledání důkazů v textu",
+                "rozpoznávání parafrází",
+                "otázky názor vs fakt"
+              ]
+            },
+            "hi": {
+              "name": "कार्य 1: रिपोर्ट लेखन",
+              "description": "ग्राफ, चार्ट और आरेखों का वर्णन और विश्लेषण",
+              "keyConcepts": [
+                "True बनाम False का अंतर",
+                "False बनाम Not Given का अंतर",
+                "पाठ में प्रमाण खोजना",
+                "व्याख्या पहचान",
+                "राय बनाम तथ्य प्रश्न"
+              ]
+            },
+            "ar": {
+              "name": "أسئلة صواب/خطأ/غير مذكور",
+              "description": "إتقان استراتيجيات الإجابة عن أسئلة True/False/Not Given وYes/No/Not Given",
+              "keyConcepts": [
+                "التمييز بين True و False",
+                "التمييز بين False و Not Given",
+                "إيجاد الأدلة في النص",
+                "التعرف على إعادة الصياغة",
+                "أسئلة الرأي مقابل الحقيقة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "True vs False distinction",
+            "False vs Not Given distinction",
+            "finding evidence in text",
+            "paraphrase recognition",
+            "opinion vs fact questions"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ielts-matching-completion",
+          "translations": {
+            "en": {
+              "name": "Matching & Completion Tasks",
+              "description": "Learn strategies for matching headings, matching information, sentence completion, and summary completion questions",
+              "keyConcepts": [
+                "matching headings strategy",
+                "matching information to paragraphs",
+                "sentence completion techniques",
+                "summary completion",
+                "choosing from a list"
+              ]
+            },
+            "ru": {
+              "name": "Задания на сопоставление и заполнение",
+              "description": "Освойте стратегии для заголовков, сопоставления информации и заполнения пропусков",
+              "keyConcepts": [
+                "стратегия сопоставления заголовков",
+                "соотнесение информации с абзацами",
+                "техники завершения предложений",
+                "завершение краткого изложения",
+                "выбор из списка"
+              ]
+            },
+            "zh": {
+              "name": "匹配与填空题",
+              "description": "学习标题匹配、信息匹配、句子填空和摘要填空的策略",
+              "keyConcepts": [
+                "标题匹配策略",
+                "信息与段落匹配",
+                "句子补全技巧",
+                "摘要补全",
+                "从列表中选择"
+              ]
+            },
+            "es": {
+              "name": "Tareas de emparejamiento y completar",
+              "description": "Aprenda estrategias para emparejar encabezados, emparejar información, completar oraciones y completar resúmenes",
+              "keyConcepts": [
+                "estrategia para emparejar encabezados",
+                "emparejar información con párrafos",
+                "técnicas de completar oraciones",
+                "completar resúmenes",
+                "elegir de una lista"
+              ]
+            },
+            "de": {
+              "name": "Zuordnungs- und Ergänzungsaufgaben",
+              "description": "Lernen Sie Strategien für das Zuordnen von Überschriften, Informationen, Satzergänzungen und Zusammenfassungsergänzungen",
+              "keyConcepts": [
+                "Strategie zum Zuordnen von Überschriften",
+                "Informationen Absätzen zuordnen",
+                "Techniken zur Satzergänzung",
+                "Zusammenfassungsergänzung",
+                "Auswahl aus einer Liste"
+              ]
+            },
+            "fr": {
+              "name": "Appariement et exercices à compléter",
+              "description": "Apprenez les stratégies pour les titres à apparier, l'appariement d'informations, la complétion de phrases et de résumés",
+              "keyConcepts": [
+                "stratégie d'appariement de titres",
+                "associer les informations aux paragraphes",
+                "techniques de complétion de phrases",
+                "complétion de résumé",
+                "choix dans une liste"
+              ]
+            },
+            "ja": {
+              "name": "マッチングと補完問題",
+              "description": "見出しのマッチング、情報のマッチング、文の補完、要約の補完の戦略を学ぶ",
+              "keyConcepts": [
+                "見出しマッチング戦略",
+                "段落への情報マッチング",
+                "文完成テクニック",
+                "要約完成",
+                "リストからの選択"
+              ]
+            },
+            "cs": {
+              "name": "Přiřazování a doplňování",
+              "description": "Naučte se strategie pro přiřazování nadpisů, informací, doplňování vět a shrnutí",
+              "keyConcepts": [
+                "strategie přiřazování nadpisů",
+                "přiřazování informací k odstavcům",
+                "techniky doplňování vět",
+                "doplňování shrnutí",
+                "výběr ze seznamu"
+              ]
+            },
+            "hi": {
+              "name": "कार्य 2: निबंध लेखन",
+              "description": "तर्कपूर्ण, चर्चा और समस्या-समाधान निबंध लेखन",
+              "keyConcepts": [
+                "शीर्षक मिलान रणनीति",
+                "पैराग्राफ से जानकारी मिलान",
+                "वाक्य पूर्ति तकनीक",
+                "सारांश पूर्ति",
+                "सूची से चयन"
+              ]
+            },
+            "ar": {
+              "name": "المطابقة وإكمال الجمل",
+              "description": "تعلُّم تقنيات مطابقة العناوين والمعلومات وإكمال الملخصات والجمل",
+              "keyConcepts": [
+                "استراتيجية مطابقة العناوين",
+                "مطابقة المعلومات بالفقرات",
+                "تقنيات إكمال الجمل",
+                "إكمال الملخص",
+                "الاختيار من قائمة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "matching headings strategy",
+            "matching information to paragraphs",
+            "sentence completion techniques",
+            "summary completion",
+            "choosing from a list"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ielts-reading-skills",
+          "translations": {
+            "en": {
+              "name": "Skimming, Scanning & Inference",
+              "description": "Develop core reading skills: skimming for gist, scanning for details, and making inferences from academic texts",
+              "keyConcepts": [
+                "skimming for main idea",
+                "scanning for specific data",
+                "inference from context",
+                "understanding text organization",
+                "keyword location strategy"
+              ]
+            },
+            "ru": {
+              "name": "Беглое чтение, сканирование и выводы",
+              "description": "Развивайте навыки беглого чтения, поиска деталей и умозаключений из академических текстов",
+              "keyConcepts": [
+                "просмотр для определения основной идеи",
+                "сканирование для поиска данных",
+                "вывод из контекста",
+                "понимание структуры текста",
+                "стратегия поиска ключевых слов"
+              ]
+            },
+            "zh": {
+              "name": "略读、扫读与推断",
+              "description": "培养核心阅读技能：略读概要、扫读细节和从学术文章中推断",
+              "keyConcepts": [
+                "略读获取主旨",
+                "扫读查找具体信息",
+                "从上下文推断",
+                "理解文章结构",
+                "关键词定位策略"
+              ]
+            },
+            "es": {
+              "name": "Lectura rápida, escaneo e inferencia",
+              "description": "Desarrolle habilidades fundamentales de lectura: lectura rápida para captar la idea general, escaneo de detalles e inferencia a partir de textos académicos",
+              "keyConcepts": [
+                "lectura rápida para la idea principal",
+                "búsqueda de datos específicos",
+                "inferencia a partir del contexto",
+                "comprensión de la organización del texto",
+                "estrategia de localización de palabras clave"
+              ]
+            },
+            "de": {
+              "name": "Überfliegendes Lesen, Scannen und Schlussfolgern",
+              "description": "Entwickeln Sie grundlegende Lesekompetenzen: Überfliegen für die Kernaussage, Scannen nach Details und Schlussfolgern aus akademischen Texten",
+              "keyConcepts": [
+                "Überfliegen für Hauptgedanken",
+                "Scannen nach bestimmten Daten",
+                "Schlussfolgerung aus dem Kontext",
+                "Textaufbau verstehen",
+                "Strategie zur Schlüsselwortsuche"
+              ]
+            },
+            "fr": {
+              "name": "Survol, balayage et inférence",
+              "description": "Développez les compétences fondamentales : survol pour l'idée générale, balayage pour les détails et inférence à partir de textes académiques",
+              "keyConcepts": [
+                "survol pour l'idée principale",
+                "repérage de données spécifiques",
+                "inférence à partir du contexte",
+                "compréhension de l'organisation du texte",
+                "stratégie de localisation des mots-clés"
+              ]
+            },
+            "ja": {
+              "name": "スキミング・スキャニング・推論",
+              "description": "概要把握のスキミング、詳細検索のスキャニング、学術文章からの推論という核心的読解技能を養う",
+              "keyConcepts": [
+                "主旨のスキミング",
+                "特定情報のスキャニング",
+                "文脈からの推論",
+                "テキスト構成の理解",
+                "キーワード発見戦略"
+              ]
+            },
+            "cs": {
+              "name": "Zběžné čtení, skenování a dedukce",
+              "description": "Rozvíjejte základní čtenářské dovednosti: čtení pro podstatu, hledání detailů a vyvozování závěrů",
+              "keyConcepts": [
+                "skimming pro hlavní myšlenku",
+                "scanning pro konkrétní údaje",
+                "odvozování z kontextu",
+                "porozumění organizaci textu",
+                "strategie lokalizace klíčových slov"
+              ]
+            },
+            "hi": {
+              "name": "व्याकरण और सुसंगतता",
+              "description": "जटिल वाक्य संरचना, संयोजक और तार्किक प्रवाह",
+              "keyConcepts": [
+                "मुख्य विचार के लिए स्किमिंग",
+                "विशिष्ट डेटा के लिए स्कैनिंग",
+                "संदर्भ से अनुमान",
+                "पाठ संरचना की समझ",
+                "कीवर्ड खोज रणनीति"
+              ]
+            },
+            "ar": {
+              "name": "مهارات القراءة المتقدمة",
+              "description": "تطوير مهارات القراءة السريعة والمسح الضوئي وإدارة الوقت في قسم القراءة",
+              "keyConcepts": [
+                "القراءة السريعة للفكرة الرئيسية",
+                "المسح بحثاً عن بيانات محددة",
+                "الاستنتاج من السياق",
+                "فهم تنظيم النص",
+                "استراتيجية تحديد الكلمات المفتاحية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "skimming for main idea",
+            "scanning for specific data",
+            "inference from context",
+            "understanding text organization",
+            "keyword location strategy"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "ielts-writing",
+      "translations": {
+        "en": {
+          "name": "Academic Writing",
+          "description": "Master IELTS Writing Task 1 data descriptions and Task 2 essay writing with examiner-approved structures"
+        },
+        "ru": {
+          "name": "Академическое письмо",
+          "description": "Освойте описание данных Task 1 и написание эссе Task 2 с одобренными экзаменаторами структурами"
+        },
+        "zh": {
+          "name": "学术写作",
+          "description": "掌握雅思写作任务1数据描述和任务2论文写作的考官认可结构"
+        },
+        "es": {
+          "name": "Escritura académica",
+          "description": "Domine la descripción de datos del Task 1 y la redacción de ensayos del Task 2 con estructuras aprobadas por los examinadores"
+        },
+        "de": {
+          "name": "Akademisches Schreiben",
+          "description": "Beherrschen Sie die Datenbeschreibung in Task 1 und das Aufsatzschreiben in Task 2 mit prüfergerechten Strukturen"
+        },
+        "fr": {
+          "name": "Rédaction académique",
+          "description": "Maîtrisez la description de données du Task 1 et la rédaction d'essais du Task 2 avec des structures approuvées par les examinateurs"
+        },
+        "ja": {
+          "name": "アカデミックライティング",
+          "description": "試験官承認の構成でIELTSライティングTask 1のデータ記述とTask 2のエッセイ作成を習得する"
+        },
+        "cs": {
+          "name": "Akademické psaní",
+          "description": "Osvojte si popis dat v Task 1 a psaní esejí v Task 2 s osvědčenými strukturami"
+        },
+        "hi": {
+          "name": "बोलने के कौशल",
+          "description": "IELTS बोलने के अनुभाग के तीन भागों के लिए तैयारी करें"
+        },
+        "ar": {
+          "name": "الكتابة في IELTS",
+          "description": "إتقان مهمتَي الكتابة في IELTS: وصف البيانات والمقال الجدلي"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "ielts-task1-data",
+          "translations": {
+            "en": {
+              "name": "Task 1: Describing Data & Processes",
+              "description": "Learn to describe line graphs, bar charts, pie charts, tables, process diagrams, and maps using appropriate language",
+              "keyConcepts": [
+                "trend description language",
+                "comparison vocabulary",
+                "overview paragraph importance",
+                "process sequence language",
+                "map change description",
+                "data selection and grouping"
+              ]
+            },
+            "ru": {
+              "name": "Task 1: Описание данных и процессов",
+              "description": "Научитесь описывать графики, диаграммы, таблицы, процессы и карты подходящим языком",
+              "keyConcepts": [
+                "язык описания тенденций",
+                "лексика сравнения",
+                "важность обзорного абзаца",
+                "язык описания процессов",
+                "описание изменений на карте",
+                "отбор и группировка данных"
+              ]
+            },
+            "zh": {
+              "name": "任务1：描述数据与流程",
+              "description": "学习用适当的语言描述折线图、柱状图、饼图、表格、流程图和地图",
+              "keyConcepts": [
+                "趋势描述语言",
+                "比较词汇",
+                "概述段的重要性",
+                "过程描述语言",
+                "地图变化描述",
+                "数据筛选与分组"
+              ]
+            },
+            "es": {
+              "name": "Task 1: Descripción de datos y procesos",
+              "description": "Aprenda a describir gráficos de líneas, gráficos de barras, gráficos circulares, tablas, diagramas de procesos y mapas con un lenguaje apropiado",
+              "keyConcepts": [
+                "lenguaje para describir tendencias",
+                "vocabulario de comparación",
+                "importancia del párrafo de resumen",
+                "lenguaje para secuencias de procesos",
+                "descripción de cambios en mapas",
+                "selección y agrupación de datos"
+              ]
+            },
+            "de": {
+              "name": "Task 1: Daten und Prozesse beschreiben",
+              "description": "Lernen Sie, Liniendiagramme, Balkendiagramme, Kreisdiagramme, Tabellen, Prozessdiagramme und Karten mit angemessener Sprache zu beschreiben",
+              "keyConcepts": [
+                "Sprache zur Trendbeschreibung",
+                "Vergleichsvokabular",
+                "Bedeutung des Überblicksabsatzes",
+                "Sprache für Prozessabläufe",
+                "Beschreibung von Kartenveränderungen",
+                "Datenauswahl und -gruppierung"
+              ]
+            },
+            "fr": {
+              "name": "Task 1 : Description de données et de processus",
+              "description": "Apprenez à décrire les graphiques, diagrammes, tableaux, processus et cartes avec un vocabulaire approprié",
+              "keyConcepts": [
+                "langage de description de tendances",
+                "vocabulaire de comparaison",
+                "importance du paragraphe de vue d'ensemble",
+                "langage de séquence de processus",
+                "description de changements sur cartes",
+                "sélection et regroupement de données"
+              ]
+            },
+            "ja": {
+              "name": "Task 1：データとプロセスの記述",
+              "description": "折れ線グラフ、棒グラフ、円グラフ、表、プロセス図、地図を適切な表現で記述する方法を学ぶ",
+              "keyConcepts": [
+                "傾向記述の表現",
+                "比較語彙",
+                "概要段落の重要性",
+                "プロセス記述の表現",
+                "地図変化の記述",
+                "データ選択とグループ化"
+              ]
+            },
+            "cs": {
+              "name": "Task 1: Popis dat a procesů",
+              "description": "Naučte se popisovat spojnicové grafy, sloupcové grafy, koláčové grafy, tabulky, procesní diagramy a mapy",
+              "keyConcepts": [
+                "jazyk popisu trendů",
+                "slovní zásoba pro srovnání",
+                "důležitost přehledového odstavce",
+                "jazyk pro popis procesů",
+                "popis změn na mapě",
+                "výběr a seskupení dat"
+              ]
+            },
+            "hi": {
+              "name": "भाग 1: परिचय",
+              "description": "परिचित विषयों पर सामान्य प्रश्नों का उत्तर देना",
+              "keyConcepts": [
+                "प्रवृत्ति वर्णन भाषा",
+                "तुलना शब्दावली",
+                "अवलोकन पैराग्राफ का महत्व",
+                "प्रक्रिया अनुक्रम भाषा",
+                "मानचित्र परिवर्तन वर्णन",
+                "डेटा चयन और समूहीकरण"
+              ]
+            },
+            "ar": {
+              "name": "مهمة الكتابة الأولى: البيانات",
+              "description": "تعلُّم وصف الرسوم البيانية والجداول والمخططات باستخدام لغة أكاديمية مناسبة",
+              "keyConcepts": [
+                "لغة وصف الاتجاهات",
+                "مفردات المقارنة",
+                "أهمية فقرة النظرة العامة",
+                "لغة تسلسل العمليات",
+                "وصف تغييرات الخرائط",
+                "اختيار البيانات وتجميعها"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "trend description language",
+            "comparison vocabulary",
+            "overview paragraph importance",
+            "process sequence language",
+            "map change description",
+            "data selection and grouping"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "ielts-task2-essays",
+          "translations": {
+            "en": {
+              "name": "Task 2: Essay Types & Structure",
+              "description": "Master all IELTS essay types: opinion, discussion, problem-solution, advantages-disadvantages, and two-part questions",
+              "keyConcepts": [
+                "opinion essay structure",
+                "discussion essay structure",
+                "problem-solution essay",
+                "advantages-disadvantages essay",
+                "thesis statement writing",
+                "body paragraph development"
+              ]
+            },
+            "ru": {
+              "name": "Task 2: Типы и структура эссе",
+              "description": "Освойте все типы эссе: мнение, обсуждение, проблема-решение, плюсы-минусы и двойные вопросы",
+              "keyConcepts": [
+                "структура эссе-мнения",
+                "структура дискуссионного эссе",
+                "эссе проблема-решение",
+                "эссе преимущества-недостатки",
+                "написание тезиса",
+                "развитие основного абзаца"
+              ]
+            },
+            "zh": {
+              "name": "任务2：论文类型与结构",
+              "description": "掌握所有雅思论文类型：观点、讨论、问题解决、利弊和双部分问题",
+              "keyConcepts": [
+                "观点型作文结构",
+                "讨论型作文结构",
+                "问题-解决型作文",
+                "优缺点型作文",
+                "论点陈述写作",
+                "主体段落展开"
+              ]
+            },
+            "es": {
+              "name": "Task 2: Tipos y estructura de ensayos",
+              "description": "Domine todos los tipos de ensayos del IELTS: opinión, discusión, problema-solución, ventajas-desventajas y preguntas de dos partes",
+              "keyConcepts": [
+                "estructura del ensayo de opinión",
+                "estructura del ensayo de discusión",
+                "ensayo problema-solución",
+                "ensayo ventajas-desventajas",
+                "redacción de la tesis",
+                "desarrollo del párrafo del cuerpo"
+              ]
+            },
+            "de": {
+              "name": "Task 2: Aufsatztypen und Aufbau",
+              "description": "Beherrschen Sie alle IELTS-Aufsatztypen: Meinung, Diskussion, Problem-Lösung, Vor- und Nachteile und zweiteilige Fragen",
+              "keyConcepts": [
+                "Aufbau des Meinungsaufsatzes",
+                "Aufbau des Diskussionsaufsatzes",
+                "Problem-Lösung-Aufsatz",
+                "Vor- und Nachteile-Aufsatz",
+                "Thesenformulierung",
+                "Entwicklung des Hauptabsatzes"
+              ]
+            },
+            "fr": {
+              "name": "Task 2 : Types et structure d'essais",
+              "description": "Maîtrisez tous les types d'essais IELTS : opinion, discussion, problème-solution, avantages-inconvénients et questions en deux parties",
+              "keyConcepts": [
+                "structure de l'essai d'opinion",
+                "structure de l'essai de discussion",
+                "essai problème-solution",
+                "essai avantages-inconvénients",
+                "rédaction de la thèse",
+                "développement du paragraphe du corps"
+              ]
+            },
+            "ja": {
+              "name": "Task 2：エッセイの種類と構成",
+              "description": "意見、議論、問題解決、利点と欠点、二部構成の問題など全てのIELTSエッセイタイプを習得する",
+              "keyConcepts": [
+                "意見型エッセイ構成",
+                "ディスカッション型エッセイ構成",
+                "問題解決型エッセイ",
+                "メリット・デメリット型エッセイ",
+                "主張文の執筆",
+                "本論段落の展開"
+              ]
+            },
+            "cs": {
+              "name": "Task 2: Typy a struktura esejí",
+              "description": "Osvojte si všechny typy esejí IELTS: názor, diskuse, problém a řešení, výhody a nevýhody",
+              "keyConcepts": [
+                "struktura názorové eseje",
+                "struktura diskuzní eseje",
+                "esej problém-řešení",
+                "esej výhody-nevýhody",
+                "psaní tezí",
+                "rozvoj odstavce v hlavní části"
+              ]
+            },
+            "hi": {
+              "name": "भाग 2: दीर्घ भाषण",
+              "description": "क्यू कार्ड पर 1-2 मिनट का विस्तृत भाषण देना",
+              "keyConcepts": [
+                "राय निबंध संरचना",
+                "चर्चा निबंध संरचना",
+                "समस्या-समाधान निबंध",
+                "लाभ-हानि निबंध",
+                "थीसिस कथन लेखन",
+                "मुख्य पैराग्राफ विकास"
+              ]
+            },
+            "ar": {
+              "name": "مهمة الكتابة الثانية: المقالات",
+              "description": "إتقان كتابة المقال الجدلي بموقف واضح وحجج مدعومة وبنية متماسكة",
+              "keyConcepts": [
+                "هيكل مقال الرأي",
+                "هيكل مقال المناقشة",
+                "مقال المشكلة والحل",
+                "مقال المزايا والعيوب",
+                "كتابة بيان الأطروحة",
+                "تطوير فقرة المتن"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "opinion essay structure",
+            "discussion essay structure",
+            "problem-solution essay",
+            "advantages-disadvantages essay",
+            "thesis statement writing",
+            "body paragraph development"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "ielts-writing-criteria",
+          "translations": {
+            "en": {
+              "name": "Scoring Criteria & Band Descriptors",
+              "description": "Understand the four IELTS writing criteria and what distinguishes a band 6 from a band 7 or 8 response",
+              "keyConcepts": [
+                "task achievement criteria",
+                "coherence and cohesion",
+                "lexical resource expectations",
+                "grammatical range and accuracy",
+                "band 6 vs 7 differences",
+                "band 7 vs 8 differences"
+              ]
+            },
+            "ru": {
+              "name": "Критерии оценки и описания баллов",
+              "description": "Поймите четыре критерия оценки и что отличает ответ на 6 баллов от 7 или 8",
+              "keyConcepts": [
+                "критерии выполнения задания",
+                "связность и когезия",
+                "ожидания к лексическому ресурсу",
+                "грамматический диапазон и точность",
+                "различия между 6 и 7 баллами",
+                "различия между 7 и 8 баллами"
+              ]
+            },
+            "zh": {
+              "name": "评分标准与分数描述",
+              "description": "理解雅思写作四项评分标准以及6分、7分、8分答案的区别",
+              "keyConcepts": [
+                "任务完成度标准",
+                "连贯与衔接",
+                "词汇资源要求",
+                "语法范围与准确性",
+                "6分与7分的区别",
+                "7分与8分的区别"
+              ]
+            },
+            "es": {
+              "name": "Criterios de evaluación y descriptores de banda",
+              "description": "Comprenda los cuatro criterios de evaluación de escritura del IELTS y qué distingue una respuesta de banda 6 de una de banda 7 u 8",
+              "keyConcepts": [
+                "criterios de logro de la tarea",
+                "coherencia y cohesión",
+                "expectativas de recurso léxico",
+                "rango y precisión gramatical",
+                "diferencias entre banda 6 y 7",
+                "diferencias entre banda 7 y 8"
+              ]
+            },
+            "de": {
+              "name": "Bewertungskriterien und Bandbeschreibungen",
+              "description": "Verstehen Sie die vier IELTS-Schreibkriterien und die Unterschiede zwischen einer Band-6-, Band-7- und Band-8-Antwort",
+              "keyConcepts": [
+                "Kriterien der Aufgabenerfüllung",
+                "Kohärenz und Kohäsion",
+                "Erwartungen an den Wortschatz",
+                "grammatische Bandbreite und Korrektheit",
+                "Unterschiede Band 6 vs 7",
+                "Unterschiede Band 7 vs 8"
+              ]
+            },
+            "fr": {
+              "name": "Critères de notation et descripteurs de bandes",
+              "description": "Comprenez les quatre critères de notation de l'IELTS et ce qui distingue une réponse de bande 6, 7 ou 8",
+              "keyConcepts": [
+                "critères de réalisation de la tâche",
+                "cohérence et cohésion",
+                "attentes en ressource lexicale",
+                "étendue et précision grammaticales",
+                "différences entre bande 6 et 7",
+                "différences entre bande 7 et 8"
+              ]
+            },
+            "ja": {
+              "name": "評価基準とバンド記述子",
+              "description": "IELTSライティングの四つの評価基準と、バンド6・7・8の回答の違いを理解する",
+              "keyConcepts": [
+                "タスク達成度の基準",
+                "一貫性と結束性",
+                "語彙力への期待",
+                "文法の幅と正確さ",
+                "バンド6と7の違い",
+                "バンド7と8の違い"
+              ]
+            },
+            "cs": {
+              "name": "Hodnoticí kritéria a deskriptory",
+              "description": "Pochopte čtyři kritéria hodnocení IELTS psaní a co odlišuje odpovědi na úrovni 6, 7 a 8",
+              "keyConcepts": [
+                "kritéria splnění úkolu",
+                "koherence a koheze",
+                "požadavky na lexikální zdroj",
+                "gramatický rozsah a přesnost",
+                "rozdíly mezi pásmem 6 a 7",
+                "rozdíly mezi pásmem 7 a 8"
+              ]
+            },
+            "hi": {
+              "name": "भाग 3: चर्चा",
+              "description": "अमूर्त विषयों पर गहन चर्चा और राय व्यक्त करना",
+              "keyConcepts": [
+                "कार्य उपलब्धि मानदंड",
+                "सुसंगतता और संसक्ति",
+                "शब्द भंडार अपेक्षाएँ",
+                "व्याकरणिक सीमा और सटीकता",
+                "बैंड 6 बनाम 7 के अंतर",
+                "बैंड 7 बनाम 8 के अंतर"
+              ]
+            },
+            "ar": {
+              "name": "معايير التقييم",
+              "description": "فهم معايير التقييم الأربعة وتجنُّب الأخطاء الشائعة التي تخفض الدرجات",
+              "keyConcepts": [
+                "معايير إنجاز المهمة",
+                "الترابط والتماسك",
+                "توقعات الموارد اللغوية",
+                "النطاق النحوي والدقة",
+                "الفرق بين النطاق 6 و7",
+                "الفرق بين النطاق 7 و8"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "task achievement criteria",
+            "coherence and cohesion",
+            "lexical resource expectations",
+            "grammatical range and accuracy",
+            "band 6 vs 7 differences",
+            "band 7 vs 8 differences"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

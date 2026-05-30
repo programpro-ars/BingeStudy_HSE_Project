@@ -1,0 +1,4826 @@
+{
+  "id": "digital-marketing",
+  "translations": {
+    "en": {
+      "name": "Digital Marketing",
+      "description": "Master the strategies and tools of online marketing, from SEO and content creation to paid advertising and analytics, following a standard university digital marketing curriculum"
+    },
+    "ru": {
+      "name": "Цифровой маркетинг",
+      "description": "Освойте стратегии и инструменты интернет-маркетинга — от SEO и создания контента до платной рекламы и аналитики, следуя стандартной университетской программе по цифровому маркетингу"
+    },
+    "zh": {
+      "name": "数字营销",
+      "description": "掌握网络营销的策略与工具，从搜索引擎优化和内容创作到付费广告和数据分析，遵循标准大学数字营销课程体系"
+    },
+    "es": {
+      "name": "Marketing Digital",
+      "description": "Domine las estrategias y herramientas del marketing en línea, desde el SEO y la creación de contenidos hasta la publicidad de pago y la analítica, siguiendo un programa universitario estándar de marketing digital"
+    },
+    "de": {
+      "name": "Digitales Marketing",
+      "description": "Beherrschen Sie Strategien und Werkzeuge des Online-Marketings – von SEO und Content-Erstellung bis hin zu bezahlter Werbung und Webanalyse, orientiert an einem universitären Marketingkurs"
+    },
+    "fr": {
+      "name": "Marketing numérique",
+      "description": "Maîtrisez les stratégies du marketing numérique : référencement naturel, réseaux sociaux, publicité en ligne, marketing de contenu, email et analyse des données, en suivant un programme universitaire d'introduction"
+    },
+    "ja": {
+      "name": "デジタルマーケティング",
+      "description": "SEOとコンテンツ制作から有料広告とアナリティクスまで、標準的な大学デジタルマーケティングカリキュラムに沿ってオンラインマーケティングの戦略とツールを習得する"
+    },
+    "cs": {
+      "name": "Digitální marketing",
+      "description": "Osvojte si strategie a nástroje online marketingu, od SEO a tvorby obsahu po placenou reklamu a analytiku, v souladu se standardním univerzitním kurzem digitálního marketingu"
+    },
+    "hi": {
+      "name": "डिजिटल मार्केटिंग",
+      "description": "डिजिटल मार्केटिंग रणनीतियों में महारत हासिल करें — SEO, सोशल मीडिया, कंटेंट मार्केटिंग और एनालिटिक्स सहित"
+    },
+    "ar": {
+      "name": "التسويق الرقمي",
+      "description": "أتقن استراتيجيات وأدوات التسويق عبر الإنترنت، من تحسين محركات البحث وإنشاء المحتوى إلى الإعلان المدفوع والتحليلات، وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Business",
+  "iconEmoji": "📱",
+  "iconImage": "assets/roadmaps/icons/digital-marketing.png",
+  "estimatedHours": 16,
+  "difficulty": "Beginner",
+  "tags": [
+    "digital marketing",
+    "SEO",
+    "social media",
+    "content marketing",
+    "PPC",
+    "analytics",
+    "email marketing",
+    "advertising"
+  ],
+  "sections": [
+    {
+      "id": "digital-marketing-foundations",
+      "translations": {
+        "en": {
+          "name": "Digital Marketing Foundations",
+          "description": "Understand the digital marketing landscape, how consumers behave online, and how to build a data-driven marketing strategy"
+        },
+        "ru": {
+          "name": "Основы цифрового маркетинга",
+          "description": "Поймите ландшафт цифрового маркетинга, поведение потребителей в интернете и принципы построения маркетинговой стратегии на основе данных"
+        },
+        "zh": {
+          "name": "数字营销基础",
+          "description": "了解数字营销格局、消费者在线行为以及如何构建数据驱动的营销策略"
+        },
+        "es": {
+          "name": "Fundamentos del marketing digital",
+          "description": "Comprenda el panorama del marketing digital, el comportamiento del consumidor en línea y cómo construir una estrategia de marketing basada en datos"
+        },
+        "de": {
+          "name": "Grundlagen des digitalen Marketings",
+          "description": "Verstehen Sie die Landschaft des digitalen Marketings, das Online-Verhalten von Konsumenten und wie man eine datengestützte Marketingstrategie entwickelt"
+        },
+        "fr": {
+          "name": "Fondements du marketing numérique",
+          "description": "Les concepts fondamentaux du marketing numérique : stratégie, parcours client, canaux et indicateurs de performance clés"
+        },
+        "ja": {
+          "name": "デジタルマーケティングの基礎",
+          "description": "デジタルマーケティングの全体像、主要チャネル、消費者行動の変化を理解する"
+        },
+        "cs": {
+          "name": "Základy digitálního marketingu",
+          "description": "Pochopte prostředí digitálního marketingu, jak se spotřebitelé chovají online, a jak vytvořit datově orientovanou marketingovou strategii"
+        },
+        "hi": {
+          "name": "डिजिटल मार्केटिंग की नींव",
+          "description": "डिजिटल मार्केटिंग के परिदृश्य, रणनीतियों और मूलभूत अवधारणाओं को समझें"
+        },
+        "ar": {
+          "name": "أسس التسويق الرقمي",
+          "description": "تعرّف على مشهد التسويق الرقمي وسلوك المستهلك عبر الإنترنت والتخطيط الاستراتيجي ومؤشرات الأداء الرئيسية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "digital-marketing-landscape",
+          "translations": {
+            "en": {
+              "name": "The Digital Marketing Landscape",
+              "description": "Explore the evolution of marketing in the digital age and the major channels available to modern marketers",
+              "keyConcepts": [
+                "Traditional vs digital marketing",
+                "Digital channels overview",
+                "Owned, earned, and paid media",
+                "Customer touchpoints",
+                "Omnichannel marketing"
+              ]
+            },
+            "ru": {
+              "name": "Ландшафт цифрового маркетинга",
+              "description": "Изучите эволюцию маркетинга в цифровую эпоху и основные каналы, доступные современным маркетологам",
+              "keyConcepts": [
+                "Традиционный и цифровой маркетинг",
+                "Обзор цифровых каналов",
+                "Собственные, заработанные и платные медиа",
+                "Точки контакта с клиентом",
+                "Омниканальный маркетинг"
+              ]
+            },
+            "zh": {
+              "name": "数字营销格局",
+              "description": "探索数字时代营销的演变以及现代营销人员可用的主要渠道",
+              "keyConcepts": [
+                "传统营销与数字营销",
+                "数字渠道概览",
+                "自有、赢得和付费媒体",
+                "客户接触点",
+                "全渠道营销"
+              ]
+            },
+            "es": {
+              "name": "El panorama del marketing digital",
+              "description": "Explore la evolución del marketing en la era digital y los principales canales disponibles para los profesionales del marketing actuales",
+              "keyConcepts": [
+                "Marketing tradicional vs digital",
+                "Panorama de canales digitales",
+                "Medios propios, ganados y pagados",
+                "Puntos de contacto con el cliente",
+                "Marketing omnicanal"
+              ]
+            },
+            "de": {
+              "name": "Die digitale Marketinglandschaft",
+              "description": "Verschaffen Sie sich einen Überblick über die Kanäle und Akteure des Online-Marketings",
+              "keyConcepts": [
+                "Traditionelles vs. digitales Marketing",
+                "Überblick über digitale Kanäle",
+                "Owned, Earned und Paid Media",
+                "Kundenkontaktpunkte",
+                "Omnichannel-Marketing"
+              ]
+            },
+            "fr": {
+              "name": "Le paysage du marketing numérique",
+              "description": "Vue d'ensemble de l'écosystème du marketing numérique : les principaux canaux, tendances et la manière dont le digital a transformé le marketing traditionnel",
+              "keyConcepts": [
+                "Marketing traditionnel vs numérique",
+                "Aperçu des canaux numériques",
+                "Médias détenus, gagnés et payants",
+                "Points de contact client",
+                "Marketing omnicanal"
+              ]
+            },
+            "ja": {
+              "name": "デジタルマーケティングの概要",
+              "description": "デジタルマーケティングの定義、伝統的マーケティングとの違い、主要チャネルを概観する",
+              "keyConcepts": [
+                "従来型マーケティングとデジタルマーケティング",
+                "デジタルチャネル概要",
+                "オウンド・アーンド・ペイドメディア",
+                "顧客接点",
+                "オムニチャネルマーケティング"
+              ]
+            },
+            "cs": {
+              "name": "Prostředí digitálního marketingu",
+              "description": "Prozkoumejte vývoj marketingu v digitální éře a hlavní kanály dostupné moderním marketérům",
+              "keyConcepts": [
+                "Tradiční vs. digitální marketing",
+                "Přehled digitálních kanálů",
+                "Vlastní, získaná a placená média",
+                "Kontaktní body se zákazníkem",
+                "Omnikanálový marketing"
+              ]
+            },
+            "hi": {
+              "name": "डिजिटल मार्केटिंग परिदृश्य",
+              "description": "डिजिटल मार्केटिंग के विकास, चैनलों और पारंपरिक मार्केटिंग से इसके अंतर को समझें",
+              "keyConcepts": [
+                "पारंपरिक बनाम डिजिटल मार्केटिंग",
+                "डिजिटल चैनल अवलोकन",
+                "स्वामित्व, अर्जित और भुगतान मीडिया",
+                "ग्राहक संपर्क बिंदु",
+                "ओमनीचैनल मार्केटिंग"
+              ]
+            },
+            "ar": {
+              "name": "مشهد التسويق الرقمي",
+              "description": "استكشف تطور التسويق الرقمي وقنواته الرئيسية وكيف غيّر الإنترنت العلاقة بين العلامات التجارية والمستهلكين.",
+              "keyConcepts": [
+                "التسويق التقليدي مقابل الرقمي",
+                "نظرة عامة على القنوات الرقمية",
+                "الوسائط المملوكة والمكتسبة والمدفوعة",
+                "نقاط اتصال العملاء",
+                "التسويق متعدد القنوات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Traditional vs digital marketing",
+            "Digital channels overview",
+            "Owned, earned, and paid media",
+            "Customer touchpoints",
+            "Omnichannel marketing"
+          ]
+        },
+        {
+          "id": "consumer-behavior-online",
+          "translations": {
+            "en": {
+              "name": "Consumer Behavior Online",
+              "description": "Understand how consumers discover, research, and purchase products and services in the digital environment",
+              "keyConcepts": [
+                "Online buyer journey",
+                "Zero moment of truth",
+                "Customer personas",
+                "Purchase decision process",
+                "Digital consumer psychology"
+              ]
+            },
+            "ru": {
+              "name": "Поведение потребителей в интернете",
+              "description": "Поймите, как потребители находят, исследуют и приобретают товары и услуги в цифровой среде",
+              "keyConcepts": [
+                "Путь онлайн-покупателя",
+                "Нулевой момент истины",
+                "Персоны клиентов",
+                "Процесс принятия решения о покупке",
+                "Психология цифрового потребителя"
+              ]
+            },
+            "zh": {
+              "name": "在线消费者行为",
+              "description": "理解消费者如何在数字环境中发现、研究和购买产品与服务",
+              "keyConcepts": [
+                "在线购买旅程",
+                "零关键时刻",
+                "客户画像",
+                "购买决策过程",
+                "数字消费者心理学"
+              ]
+            },
+            "es": {
+              "name": "Comportamiento del consumidor en línea",
+              "description": "Comprenda cómo los consumidores descubren, investigan y compran productos y servicios en el entorno digital",
+              "keyConcepts": [
+                "Recorrido del comprador online",
+                "Momento cero de la verdad",
+                "Personas del cliente",
+                "Proceso de decisión de compra",
+                "Psicología del consumidor digital"
+              ]
+            },
+            "de": {
+              "name": "Online-Konsumentenverhalten",
+              "description": "Verstehen Sie, wie Verbraucher im digitalen Umfeld suchen, vergleichen und kaufen",
+              "keyConcepts": [
+                "Online-Käuferreise",
+                "Zero Moment of Truth",
+                "Kundenpersonas",
+                "Kaufentscheidungsprozess",
+                "Digitale Konsumentenpsychologie"
+              ]
+            },
+            "fr": {
+              "name": "Stratégie et objectifs marketing",
+              "description": "L'élaboration d'une stratégie marketing numérique : définition des objectifs SMART, identification des personas et choix des canaux adaptés",
+              "keyConcepts": [
+                "Parcours d'achat en ligne",
+                "Moment zéro de vérité",
+                "Personas client",
+                "Processus de décision d'achat",
+                "Psychologie du consommateur numérique"
+              ]
+            },
+            "ja": {
+              "name": "カスタマージャーニー",
+              "description": "認知から購買後までのカスタマージャーニーとデジタルタッチポイントを理解する",
+              "keyConcepts": [
+                "オンライン購買行動",
+                "ゼロ・モーメント・オブ・トゥルース",
+                "顧客ペルソナ",
+                "購買意思決定プロセス",
+                "デジタル消費者心理"
+              ]
+            },
+            "cs": {
+              "name": "Chování spotřebitelů online",
+              "description": "Pochopte, jak spotřebitelé objevují, zkoumají a nakupují produkty a služby v digitálním prostředí",
+              "keyConcepts": [
+                "Cesta online kupujícího",
+                "Nultý moment pravdy",
+                "Persony zákazníků",
+                "Rozhodovací proces nákupu",
+                "Psychologie digitálního spotřebitele"
+              ]
+            },
+            "hi": {
+              "name": "ऑनलाइन उपभोक्ता व्यवहार",
+              "description": "डिजिटल युग में उपभोक्ता व्यवहार, निर्णय प्रक्रिया और खरीदारी पैटर्न को समझें",
+              "keyConcepts": [
+                "ऑनलाइन खरीदार यात्रा",
+                "सत्य का शून्य क्षण",
+                "ग्राहक व्यक्तित्व",
+                "खरीद निर्णय प्रक्रिया",
+                "डिजिटल उपभोक्ता मनोविज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "سلوك المستهلك عبر الإنترنت",
+              "description": "افهم كيف يبحث المستهلكون ويقيّمون ويشترون عبر الإنترنت ورحلة العميل الرقمية ونقاط التأثير.",
+              "keyConcepts": [
+                "رحلة المشتري عبر الإنترنت",
+                "لحظة الصفر للحقيقة",
+                "شخصيات العملاء",
+                "عملية قرار الشراء",
+                "سيكولوجية المستهلك الرقمي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Online buyer journey",
+            "Zero moment of truth",
+            "Customer personas",
+            "Purchase decision process",
+            "Digital consumer psychology"
+          ]
+        },
+        {
+          "id": "digital-strategy-planning",
+          "translations": {
+            "en": {
+              "name": "Digital Strategy & Planning",
+              "description": "Learn how to develop a comprehensive digital marketing strategy aligned with business objectives and target audiences",
+              "keyConcepts": [
+                "SMART goals",
+                "SWOT analysis",
+                "Target audience segmentation",
+                "Competitive analysis",
+                "Channel strategy"
+              ]
+            },
+            "ru": {
+              "name": "Цифровая стратегия и планирование",
+              "description": "Научитесь разрабатывать комплексную стратегию цифрового маркетинга, согласованную с бизнес-целями и целевой аудиторией",
+              "keyConcepts": [
+                "SMART-цели",
+                "SWOT-анализ",
+                "Сегментация целевой аудитории",
+                "Конкурентный анализ",
+                "Стратегия каналов"
+              ]
+            },
+            "zh": {
+              "name": "数字战略与规划",
+              "description": "学习如何制定与业务目标和目标受众相一致的全面数字营销策略",
+              "keyConcepts": [
+                "SMART目标",
+                "SWOT分析",
+                "目标受众细分",
+                "竞争分析",
+                "渠道策略"
+              ]
+            },
+            "es": {
+              "name": "Estrategia digital y planificación",
+              "description": "Aprenda a desarrollar una estrategia integral de marketing digital alineada con los objetivos de negocio y el público objetivo",
+              "keyConcepts": [
+                "Objetivos SMART",
+                "Análisis FODA",
+                "Segmentación del público objetivo",
+                "Análisis competitivo",
+                "Estrategia de canales"
+              ]
+            },
+            "de": {
+              "name": "Digitale Strategie und Planung",
+              "description": "Entwickeln Sie einen strukturierten Plan für Ihre digitale Marketingstrategie",
+              "keyConcepts": [
+                "SMART-Ziele",
+                "SWOT-Analyse",
+                "Zielgruppensegmentierung",
+                "Wettbewerbsanalyse",
+                "Kanalstrategie"
+              ]
+            },
+            "fr": {
+              "name": "Le parcours client et l'entonnoir de conversion",
+              "description": "Les étapes du parcours d'achat — sensibilisation, considération, conversion, fidélisation — et les points de contact numériques à chaque étape",
+              "keyConcepts": [
+                "Objectifs SMART",
+                "Analyse SWOT",
+                "Segmentation du public cible",
+                "Analyse concurrentielle",
+                "Stratégie de canaux"
+              ]
+            },
+            "ja": {
+              "name": "デジタルマーケティング戦略",
+              "description": "目標設定、ターゲティング、ポジショニングなどデジタル戦略の立案方法を学ぶ",
+              "keyConcepts": [
+                "SMART目標",
+                "SWOT分析",
+                "ターゲットオーディエンスのセグメンテーション",
+                "競合分析",
+                "チャネル戦略"
+              ]
+            },
+            "cs": {
+              "name": "Digitální strategie a plánování",
+              "description": "Naučte se vytvořit komplexní strategii digitálního marketingu sladěnou s obchodními cíli a cílovými skupinami",
+              "keyConcepts": [
+                "Cíle SMART",
+                "SWOT analýza",
+                "Segmentace cílového publika",
+                "Konkurenční analýza",
+                "Kanálová strategie"
+              ]
+            },
+            "hi": {
+              "name": "डिजिटल रणनीति नियोजन",
+              "description": "व्यापक डिजिटल मार्केटिंग रणनीति और अभियान योजना बनाना सीखें",
+              "keyConcepts": [
+                "SMART लक्ष्य",
+                "SWOT विश्लेषण",
+                "लक्षित दर्शक विभाजन",
+                "प्रतिस्पर्धी विश्लेषण",
+                "चैनल रणनीति"
+              ]
+            },
+            "ar": {
+              "name": "الاستراتيجية والتخطيط الرقمي",
+              "description": "تعلّم كيفية بناء استراتيجية تسويق رقمي شاملة تتوافق مع أهداف العمل وتحدد الجمهور المستهدف والقنوات المناسبة.",
+              "keyConcepts": [
+                "أهداف SMART",
+                "تحليل SWOT",
+                "تجزئة الجمهور المستهدف",
+                "التحليل التنافسي",
+                "استراتيجية القنوات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "SMART goals",
+            "SWOT analysis",
+            "Target audience segmentation",
+            "Competitive analysis",
+            "Channel strategy"
+          ]
+        },
+        {
+          "id": "marketing-funnel",
+          "translations": {
+            "en": {
+              "name": "The Marketing Funnel",
+              "description": "Master the stages of the marketing funnel and learn how to guide prospects from awareness to conversion and loyalty",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Awareness stage",
+                "Consideration stage",
+                "Conversion stage",
+                "Customer retention",
+                "AIDA model"
+              ]
+            },
+            "ru": {
+              "name": "Маркетинговая воронка",
+              "description": "Освойте этапы маркетинговой воронки и научитесь вести потенциальных клиентов от осведомлённости к конверсии и лояльности",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Этап осведомлённости",
+                "Этап рассмотрения",
+                "Этап конверсии",
+                "Удержание клиентов",
+                "Модель AIDA"
+              ]
+            },
+            "zh": {
+              "name": "营销漏斗",
+              "description": "掌握营销漏斗的各个阶段，学习如何引导潜在客户从认知到转化和忠诚",
+              "keyConcepts": [
+                "TOFU、MOFU、BOFU",
+                "认知阶段",
+                "考虑阶段",
+                "转化阶段",
+                "客户留存",
+                "AIDA模型"
+              ]
+            },
+            "es": {
+              "name": "El embudo de marketing",
+              "description": "Domine las etapas del embudo de marketing y aprenda a guiar a los prospectos desde el conocimiento hasta la conversión y la fidelización",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Etapa de conciencia",
+                "Etapa de consideración",
+                "Etapa de conversión",
+                "Retención de clientes",
+                "Modelo AIDA"
+              ]
+            },
+            "de": {
+              "name": "Der Marketing-Funnel",
+              "description": "Verstehen Sie die Customer Journey vom Erstkontakt bis zur Conversion",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Awareness-Phase",
+                "Consideration-Phase",
+                "Conversion-Phase",
+                "Kundenbindung",
+                "AIDA-Modell"
+              ]
+            },
+            "fr": {
+              "name": "Indicateurs clés de performance (KPI)",
+              "description": "Les métriques essentielles du marketing numérique : taux de conversion, coût d'acquisition client, retour sur investissement et valeur vie client",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Phase de notoriété",
+                "Phase de considération",
+                "Phase de conversion",
+                "Fidélisation client",
+                "Modèle AIDA"
+              ]
+            },
+            "ja": {
+              "name": "マーケティングファネル",
+              "description": "TOFU・MOFU・BOFUの各段階に適したマーケティング施策を理解する",
+              "keyConcepts": [
+                "TOFU・MOFU・BOFU",
+                "認知段階",
+                "検討段階",
+                "コンバージョン段階",
+                "顧客維持",
+                "AIDAモデル"
+              ]
+            },
+            "cs": {
+              "name": "Marketingový trychtýř",
+              "description": "Osvojte si fáze marketingového trychtýře a naučte se provázet potenciální zákazníky od povědomí přes konverzi k loajalitě",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "Fáze povědomí",
+                "Fáze zvažování",
+                "Fáze konverze",
+                "Udržení zákazníků",
+                "Model AIDA"
+              ]
+            },
+            "hi": {
+              "name": "मार्केटिंग फ़नल",
+              "description": "ग्राहक यात्रा, मार्केटिंग फ़नल और रूपांतरण पथ को समझें",
+              "keyConcepts": [
+                "TOFU, MOFU, BOFU",
+                "जागरूकता चरण",
+                "विचार चरण",
+                "रूपांतरण चरण",
+                "ग्राहक प्रतिधारण",
+                "AIDA मॉडल"
+              ]
+            },
+            "ar": {
+              "name": "قمع التسويق",
+              "description": "افهم مراحل قمع التسويق من الوعي إلى الاهتمام والقرار والولاء وكيفية تحسين كل مرحلة.",
+              "keyConcepts": [
+                "TOFU وMOFU وBOFU",
+                "مرحلة الوعي",
+                "مرحلة التفكير",
+                "مرحلة التحويل",
+                "الاحتفاظ بالعملاء",
+                "نموذج AIDA"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "TOFU, MOFU, BOFU",
+            "Awareness stage",
+            "Consideration stage",
+            "Conversion stage",
+            "Customer retention",
+            "AIDA model"
+          ]
+        },
+        {
+          "id": "kpis-and-metrics",
+          "translations": {
+            "en": {
+              "name": "KPIs & Marketing Metrics",
+              "description": "Identify and track the key performance indicators that measure success across all digital marketing activities",
+              "keyConcepts": [
+                "ROI and ROAS",
+                "Conversion rate",
+                "Cost per acquisition",
+                "Click-through rate",
+                "Customer lifetime value"
+              ]
+            },
+            "ru": {
+              "name": "KPI и маркетинговые метрики",
+              "description": "Определите и отслеживайте ключевые показатели эффективности, которые измеряют успех всех направлений цифрового маркетинга",
+              "keyConcepts": [
+                "ROI и ROAS",
+                "Коэффициент конверсии",
+                "Стоимость привлечения клиента",
+                "Показатель кликабельности",
+                "Пожизненная ценность клиента"
+              ]
+            },
+            "zh": {
+              "name": "关键绩效指标与营销指标",
+              "description": "识别和跟踪衡量所有数字营销活动成功与否的关键绩效指标",
+              "keyConcepts": [
+                "ROI和ROAS",
+                "转化率",
+                "获客成本",
+                "点击率",
+                "客户终身价值"
+              ]
+            },
+            "es": {
+              "name": "KPI y métricas de marketing",
+              "description": "Identifique y monitoree los indicadores clave de rendimiento que miden el éxito de todas las actividades de marketing digital",
+              "keyConcepts": [
+                "ROI y ROAS",
+                "Tasa de conversión",
+                "Costo por adquisición",
+                "Tasa de clics",
+                "Valor de vida del cliente"
+              ]
+            },
+            "de": {
+              "name": "KPIs und Marketing-Kennzahlen",
+              "description": "Definieren und messen Sie die wichtigsten Leistungskennzahlen im digitalen Marketing",
+              "keyConcepts": [
+                "ROI und ROAS",
+                "Konversionsrate",
+                "Akquisitionskosten",
+                "Klickrate",
+                "Customer Lifetime Value"
+              ]
+            },
+            "fr": {
+              "name": "Le site web comme hub marketing",
+              "description": "Le rôle central du site web dans la stratégie numérique : expérience utilisateur, pages d'atterrissage et optimisation de la conversion",
+              "keyConcepts": [
+                "ROI et ROAS",
+                "Taux de conversion",
+                "Coût par acquisition",
+                "Taux de clics",
+                "Valeur vie client"
+              ]
+            },
+            "ja": {
+              "name": "競合分析とベンチマーク",
+              "description": "デジタル領域における競合調査の方法とベンチマーク指標の設定を学ぶ",
+              "keyConcepts": [
+                "ROIとROAS",
+                "コンバージョン率",
+                "顧客獲得単価",
+                "クリック率",
+                "顧客生涯価値"
+              ]
+            },
+            "cs": {
+              "name": "KPI a marketingové metriky",
+              "description": "Identifikujte a sledujte klíčové ukazatele výkonnosti měřící úspěch ve všech aktivitách digitálního marketingu",
+              "keyConcepts": [
+                "ROI a ROAS",
+                "Míra konverze",
+                "Náklady na akvizici",
+                "Míra prokliku",
+                "Celoživotní hodnota zákazníka"
+              ]
+            },
+            "hi": {
+              "name": "KPI और मीट्रिक्स",
+              "description": "डिजिटल मार्केटिंग के प्रमुख प्रदर्शन संकेतक और सफलता मापदंड सीखें",
+              "keyConcepts": [
+                "ROI और ROAS",
+                "रूपांतरण दर",
+                "अधिग्रहण लागत",
+                "क्लिक-थ्रू दर",
+                "ग्राहक जीवनकाल मूल्य"
+              ]
+            },
+            "ar": {
+              "name": "مؤشرات الأداء الرئيسية ومقاييس التسويق",
+              "description": "تعرّف على المقاييس الأساسية لقياس نجاح التسويق الرقمي بما في ذلك معدل التحويل وتكلفة الاستحواذ والعائد على الاستثمار.",
+              "keyConcepts": [
+                "العائد على الاستثمار وعائد الإنفاق الإعلاني",
+                "معدل التحويل",
+                "تكلفة الاستحواذ",
+                "معدل النقر",
+                "القيمة الدائمة للعميل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "ROI and ROAS",
+            "Conversion rate",
+            "Cost per acquisition",
+            "Click-through rate",
+            "Customer lifetime value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search-engine-optimization",
+      "translations": {
+        "en": {
+          "name": "Search Engine Optimization",
+          "description": "Learn how search engines work and master the techniques to improve organic visibility and drive qualified traffic to your website"
+        },
+        "ru": {
+          "name": "Поисковая оптимизация",
+          "description": "Узнайте, как работают поисковые системы, и освойте методы повышения органической видимости и привлечения целевого трафика на сайт"
+        },
+        "zh": {
+          "name": "搜索引擎优化",
+          "description": "了解搜索引擎的工作原理，掌握提高有机可见度和为网站带来优质流量的技术"
+        },
+        "es": {
+          "name": "Optimización para motores de búsqueda",
+          "description": "Comprenda cómo funcionan los motores de búsqueda y domine las técnicas para mejorar la visibilidad orgánica y atraer tráfico cualificado a su sitio web"
+        },
+        "de": {
+          "name": "Suchmaschinenoptimierung",
+          "description": "Optimieren Sie Ihre Online-Präsenz für bessere Platzierungen in Suchmaschinen"
+        },
+        "fr": {
+          "name": "Référencement naturel (SEO)",
+          "description": "Les techniques d'optimisation pour les moteurs de recherche : mots-clés, contenu, facteurs techniques et création de liens"
+        },
+        "ja": {
+          "name": "SEOとコンテンツマーケティング",
+          "description": "検索エンジン最適化の技術とコンテンツマーケティング戦略を体系的に学ぶ"
+        },
+        "cs": {
+          "name": "Optimalizace pro vyhledávače",
+          "description": "Naučte se, jak fungují vyhledávače, a osvojte si techniky pro zlepšení organické viditelnosti a přivádění kvalifikovaného provozu na váš web"
+        },
+        "hi": {
+          "name": "खोज इंजन अनुकूलन",
+          "description": "ऑर्गेनिक खोज दृश्यता बढ़ाने के लिए SEO रणनीतियों और तकनीकों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "تحسين محركات البحث",
+          "description": "أتقن تقنيات تحسين محركات البحث لزيادة الظهور العضوي في نتائج البحث وجذب الزيارات المستهدفة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "how-search-engines-work",
+          "translations": {
+            "en": {
+              "name": "How Search Engines Work",
+              "description": "Understand the mechanics of crawling, indexing, and ranking that determine how content appears in search results",
+              "keyConcepts": [
+                "Web crawlers",
+                "Indexing",
+                "Ranking algorithms",
+                "Search engine results page",
+                "Google PageRank"
+              ]
+            },
+            "ru": {
+              "name": "Как работают поисковые системы",
+              "description": "Поймите механику сканирования, индексации и ранжирования, определяющую отображение контента в поисковой выдаче",
+              "keyConcepts": [
+                "Веб-сканеры",
+                "Индексация",
+                "Алгоритмы ранжирования",
+                "Страница результатов поиска",
+                "Google PageRank"
+              ]
+            },
+            "zh": {
+              "name": "搜索引擎工作原理",
+              "description": "理解爬取、索引和排名的机制，这些机制决定了内容如何出现在搜索结果中",
+              "keyConcepts": [
+                "网络爬虫",
+                "索引",
+                "排名算法",
+                "搜索结果页面",
+                "Google PageRank"
+              ]
+            },
+            "es": {
+              "name": "Cómo funcionan los motores de búsqueda",
+              "description": "Comprenda la mecánica de rastreo, indexación y clasificación que determina cómo aparece el contenido en los resultados de búsqueda",
+              "keyConcepts": [
+                "Rastreadores web",
+                "Indexación",
+                "Algoritmos de clasificación",
+                "Página de resultados del motor de búsqueda",
+                "Google PageRank"
+              ]
+            },
+            "de": {
+              "name": "Wie Suchmaschinen funktionieren",
+              "description": "Verstehen Sie Crawling, Indexierung und Ranking-Algorithmen von Suchmaschinen",
+              "keyConcepts": [
+                "Web-Crawler",
+                "Indexierung",
+                "Ranking-Algorithmen",
+                "Suchergebnisseite",
+                "Google PageRank"
+              ]
+            },
+            "fr": {
+              "name": "Fonctionnement des moteurs de recherche",
+              "description": "Le processus d'exploration, d'indexation et de classement des pages web par les moteurs de recherche, et les facteurs qui influencent le positionnement",
+              "keyConcepts": [
+                "Robots d'exploration",
+                "Indexation",
+                "Algorithmes de classement",
+                "Page de résultats du moteur de recherche",
+                "Google PageRank"
+              ]
+            },
+            "ja": {
+              "name": "SEOの基礎",
+              "description": "検索エンジンの仕組み、ランキング要因、オンページ・オフページSEOの基本を学ぶ",
+              "keyConcepts": [
+                "ウェブクローラー",
+                "インデックス登録",
+                "ランキングアルゴリズム",
+                "検索結果ページ",
+                "Google PageRank"
+              ]
+            },
+            "cs": {
+              "name": "Jak fungují vyhledávače",
+              "description": "Pochopte mechaniku procházení, indexování a hodnocení, která určuje, jak se obsah zobrazuje ve výsledcích vyhledávání",
+              "keyConcepts": [
+                "Webové prohledávače",
+                "Indexování",
+                "Algoritmy řazení",
+                "Stránka výsledků vyhledávání",
+                "Google PageRank"
+              ]
+            },
+            "hi": {
+              "name": "खोज इंजन कैसे काम करते हैं",
+              "description": "खोज इंजन क्रॉलिंग, इंडेक्सिंग और रैंकिंग प्रक्रिया को समझें",
+              "keyConcepts": [
+                "वेब क्रॉलर",
+                "इंडेक्सिंग",
+                "रैंकिंग एल्गोरिदम",
+                "खोज इंजन परिणाम पृष्ठ",
+                "Google PageRank"
+              ]
+            },
+            "ar": {
+              "name": "كيف تعمل محركات البحث",
+              "description": "افهم آلية عمل محركات البحث بما في ذلك الزحف والفهرسة والترتيب والعوامل التي تؤثر على ظهور الصفحات.",
+              "keyConcepts": [
+                "زواحف الويب",
+                "الفهرسة",
+                "خوارزميات الترتيب",
+                "صفحة نتائج محرك البحث",
+                "Google PageRank"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Web crawlers",
+            "Indexing",
+            "Ranking algorithms",
+            "Search engine results page",
+            "Google PageRank"
+          ]
+        },
+        {
+          "id": "keyword-research",
+          "translations": {
+            "en": {
+              "name": "Keyword Research",
+              "description": "Learn how to identify the search terms your target audience uses and build a keyword strategy that drives relevant traffic",
+              "keyConcepts": [
+                "Search volume",
+                "Keyword difficulty",
+                "Long-tail keywords",
+                "Search intent",
+                "Keyword tools",
+                "Competitive gap analysis"
+              ]
+            },
+            "ru": {
+              "name": "Исследование ключевых слов",
+              "description": "Научитесь определять поисковые запросы целевой аудитории и строить стратегию ключевых слов для привлечения релевантного трафика",
+              "keyConcepts": [
+                "Объём поиска",
+                "Сложность ключевого слова",
+                "Длиннохвостые запросы",
+                "Поисковое намерение",
+                "Инструменты подбора ключевых слов",
+                "Анализ конкурентных пробелов"
+              ]
+            },
+            "zh": {
+              "name": "关键词研究",
+              "description": "学习如何识别目标受众使用的搜索词，并构建带来相关流量的关键词策略",
+              "keyConcepts": [
+                "搜索量",
+                "关键词难度",
+                "长尾关键词",
+                "搜索意图",
+                "关键词工具",
+                "竞争差距分析"
+              ]
+            },
+            "es": {
+              "name": "Investigación de palabras clave",
+              "description": "Aprenda a identificar los términos de búsqueda de su público objetivo y a construir una estrategia de palabras clave que genere tráfico relevante",
+              "keyConcepts": [
+                "Volumen de búsqueda",
+                "Dificultad de palabras clave",
+                "Palabras clave de cola larga",
+                "Intención de búsqueda",
+                "Herramientas de palabras clave",
+                "Análisis de brechas competitivas"
+              ]
+            },
+            "de": {
+              "name": "Keyword-Recherche",
+              "description": "Finden und bewerten Sie relevante Suchbegriffe für Ihre Zielgruppe",
+              "keyConcepts": [
+                "Suchvolumen",
+                "Keyword-Schwierigkeit",
+                "Long-Tail-Keywords",
+                "Suchintention",
+                "Keyword-Tools",
+                "Wettbewerbs-Gap-Analyse"
+              ]
+            },
+            "fr": {
+              "name": "Recherche de mots-clés",
+              "description": "Les méthodes et outils pour identifier les mots-clés pertinents : volume de recherche, intention de l'utilisateur, difficulté et longue traîne",
+              "keyConcepts": [
+                "Volume de recherche",
+                "Difficulté du mot-clé",
+                "Mots-clés de longue traîne",
+                "Intention de recherche",
+                "Outils de mots-clés",
+                "Analyse des lacunes concurrentielles"
+              ]
+            },
+            "ja": {
+              "name": "キーワードリサーチ",
+              "description": "キーワード調査ツールの使い方と効果的なキーワード戦略の立て方を習得する",
+              "keyConcepts": [
+                "検索ボリューム",
+                "キーワード難易度",
+                "ロングテールキーワード",
+                "検索意図",
+                "キーワードツール",
+                "競合ギャップ分析"
+              ]
+            },
+            "cs": {
+              "name": "Výzkum klíčových slov",
+              "description": "Naučte se identifikovat vyhledávací dotazy vaší cílové skupiny a vytvořit strategii klíčových slov, která přivede relevantní provoz",
+              "keyConcepts": [
+                "Objem vyhledávání",
+                "Obtížnost klíčového slova",
+                "Dlouhá klíčová slova",
+                "Záměr vyhledávání",
+                "Nástroje pro klíčová slova",
+                "Analýza konkurenčních mezer"
+              ]
+            },
+            "hi": {
+              "name": "कीवर्ड अनुसंधान",
+              "description": "प्रभावी कीवर्ड अनुसंधान और खोज आशय विश्लेषण करना सीखें",
+              "keyConcepts": [
+                "खोज मात्रा",
+                "कीवर्ड कठिनाई",
+                "लॉन्ग-टेल कीवर्ड",
+                "खोज इरादा",
+                "कीवर्ड उपकरण",
+                "प्रतिस्पर्धी अंतर विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "بحث الكلمات المفتاحية",
+              "description": "تعلّم كيفية إجراء بحث فعّال عن الكلمات المفتاحية لاكتشاف ما يبحث عنه جمهورك وتحديد الفرص التنافسية.",
+              "keyConcepts": [
+                "حجم البحث",
+                "صعوبة الكلمة المفتاحية",
+                "الكلمات المفتاحية الطويلة",
+                "نية البحث",
+                "أدوات الكلمات المفتاحية",
+                "تحليل الفجوة التنافسية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Search volume",
+            "Keyword difficulty",
+            "Long-tail keywords",
+            "Search intent",
+            "Keyword tools",
+            "Competitive gap analysis"
+          ]
+        },
+        {
+          "id": "on-page-seo",
+          "translations": {
+            "en": {
+              "name": "On-Page SEO",
+              "description": "Master the techniques for optimizing individual web pages to rank higher, including content, HTML elements, and user experience",
+              "keyConcepts": [
+                "Title tags and meta descriptions",
+                "Header hierarchy",
+                "Content optimization",
+                "Internal linking",
+                "Image alt text",
+                "URL structure"
+              ]
+            },
+            "ru": {
+              "name": "Внутренняя SEO-оптимизация",
+              "description": "Освойте методы оптимизации отдельных страниц сайта для повышения позиций, включая контент, HTML-элементы и пользовательский опыт",
+              "keyConcepts": [
+                "Теги заголовков и мета-описания",
+                "Иерархия заголовков",
+                "Оптимизация контента",
+                "Внутренняя перелинковка",
+                "Альтернативный текст изображений",
+                "Структура URL"
+              ]
+            },
+            "zh": {
+              "name": "页面SEO优化",
+              "description": "掌握优化单个网页以获得更高排名的技术，包括内容、HTML元素和用户体验",
+              "keyConcepts": [
+                "标题标签和元描述",
+                "标题层级",
+                "内容优化",
+                "内部链接",
+                "图片替代文本",
+                "URL结构"
+              ]
+            },
+            "es": {
+              "name": "SEO en la página",
+              "description": "Domine las técnicas de optimización de páginas individuales para mejorar su posicionamiento, incluyendo contenido, elementos HTML y experiencia de usuario",
+              "keyConcepts": [
+                "Etiquetas de título y meta descripciones",
+                "Jerarquía de encabezados",
+                "Optimización de contenido",
+                "Enlaces internos",
+                "Texto alt de imágenes",
+                "Estructura de URL"
+              ]
+            },
+            "de": {
+              "name": "On-Page-SEO",
+              "description": "Optimieren Sie Seiteninhalt, Meta-Tags, Überschriften und interne Verlinkung",
+              "keyConcepts": [
+                "Title-Tags und Meta-Beschreibungen",
+                "Überschriftenhierarchie",
+                "Content-Optimierung",
+                "Interne Verlinkung",
+                "Bild-Alt-Text",
+                "URL-Struktur"
+              ]
+            },
+            "fr": {
+              "name": "SEO on-page",
+              "description": "L'optimisation des éléments de la page — balises titre, méta-descriptions, structure des titres, maillage interne — pour améliorer la pertinence et le classement",
+              "keyConcepts": [
+                "Balises title et méta-descriptions",
+                "Hiérarchie des en-têtes",
+                "Optimisation du contenu",
+                "Maillage interne",
+                "Texte alternatif des images",
+                "Structure des URL"
+              ]
+            },
+            "ja": {
+              "name": "テクニカルSEO",
+              "description": "サイト構造、ページ速度、モバイル対応、構造化データなど技術的SEO要素を学ぶ",
+              "keyConcepts": [
+                "タイトルタグとメタディスクリプション",
+                "見出し階層",
+                "コンテンツ最適化",
+                "内部リンク",
+                "画像alt属性",
+                "URL構造"
+              ]
+            },
+            "cs": {
+              "name": "On-page SEO",
+              "description": "Osvojte si techniky optimalizace jednotlivých webových stránek pro vyšší umístění, včetně obsahu, HTML prvků a uživatelského zážitku",
+              "keyConcepts": [
+                "Titulkové značky a meta popisy",
+                "Hierarchie nadpisů",
+                "Optimalizace obsahu",
+                "Interní prolinkování",
+                "Alternativní text obrázků",
+                "Struktura URL"
+              ]
+            },
+            "hi": {
+              "name": "ऑन-पेज SEO",
+              "description": "शीर्षक टैग, मेटा विवरण और सामग्री अनुकूलन तकनीकें सीखें",
+              "keyConcepts": [
+                "शीर्षक टैग और मेटा विवरण",
+                "शीर्षक पदानुक्रम",
+                "सामग्री अनुकूलन",
+                "आंतरिक लिंकिंग",
+                "छवि ऑल्ट टेक्स्ट",
+                "URL संरचना"
+              ]
+            },
+            "ar": {
+              "name": "تحسين محركات البحث داخل الصفحة",
+              "description": "طبّق تقنيات التحسين داخل الصفحة بما في ذلك العناوين والوصف والمحتوى والبنية والصور لتحسين الترتيب.",
+              "keyConcepts": [
+                "علامات العنوان والأوصاف التعريفية",
+                "تسلسل العناوين",
+                "تحسين المحتوى",
+                "الربط الداخلي",
+                "النص البديل للصور",
+                "بنية عنوان URL"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Title tags and meta descriptions",
+            "Header hierarchy",
+            "Content optimization",
+            "Internal linking",
+            "Image alt text",
+            "URL structure"
+          ]
+        },
+        {
+          "id": "off-page-seo",
+          "translations": {
+            "en": {
+              "name": "Off-Page SEO",
+              "description": "Explore link-building strategies and external signals that boost your website's authority and search engine rankings",
+              "keyConcepts": [
+                "Backlinks",
+                "Domain authority",
+                "Link-building strategies",
+                "Guest posting",
+                "Social signals",
+                "Brand mentions"
+              ]
+            },
+            "ru": {
+              "name": "Внешняя SEO-оптимизация",
+              "description": "Изучите стратегии наращивания ссылочной массы и внешние сигналы, повышающие авторитетность сайта и позиции в поисковых системах",
+              "keyConcepts": [
+                "Обратные ссылки",
+                "Авторитет домена",
+                "Стратегии линкбилдинга",
+                "Гостевые публикации",
+                "Социальные сигналы",
+                "Упоминания бренда"
+              ]
+            },
+            "zh": {
+              "name": "页面外SEO优化",
+              "description": "探索链接建设策略和提升网站权威性及搜索引擎排名的外部信号",
+              "keyConcepts": [
+                "反向链接",
+                "域名权重",
+                "链接建设策略",
+                "客座发文",
+                "社交信号",
+                "品牌提及"
+              ]
+            },
+            "es": {
+              "name": "SEO fuera de la página",
+              "description": "Explore estrategias de construcción de enlaces y señales externas que aumentan la autoridad de su sitio web y su clasificación en buscadores",
+              "keyConcepts": [
+                "Enlaces entrantes",
+                "Autoridad de dominio",
+                "Estrategias de construcción de enlaces",
+                "Publicaciones como invitado",
+                "Señales sociales",
+                "Menciones de marca"
+              ]
+            },
+            "de": {
+              "name": "Off-Page-SEO",
+              "description": "Steigern Sie Ihre Domain-Autorität durch Linkaufbau und externe Signale",
+              "keyConcepts": [
+                "Backlinks",
+                "Domain-Autorität",
+                "Linkaufbau-Strategien",
+                "Gastbeiträge",
+                "Social Signals",
+                "Markenerwähnungen"
+              ]
+            },
+            "fr": {
+              "name": "SEO technique",
+              "description": "Les aspects techniques du référencement : vitesse de chargement, compatibilité mobile, balisage structuré, sitemap XML et architecture du site",
+              "keyConcepts": [
+                "Liens retour",
+                "Autorité de domaine",
+                "Stratégies de netlinking",
+                "Articles invités",
+                "Signaux sociaux",
+                "Mentions de marque"
+              ]
+            },
+            "ja": {
+              "name": "コンテンツマーケティング戦略",
+              "description": "コンテンツの企画、制作、配信、効果測定の一連のプロセスを理解する",
+              "keyConcepts": [
+                "被リンク",
+                "ドメインオーソリティ",
+                "リンクビルディング戦略",
+                "ゲスト投稿",
+                "ソーシャルシグナル",
+                "ブランド言及"
+              ]
+            },
+            "cs": {
+              "name": "Off-page SEO",
+              "description": "Prozkoumejte strategie budování odkazů a externí signály, které zvyšují autoritu vašeho webu a umístění ve vyhledávačích",
+              "keyConcepts": [
+                "Zpětné odkazy",
+                "Autorita domény",
+                "Strategie budování odkazů",
+                "Hostující příspěvky",
+                "Sociální signály",
+                "Zmínky o značce"
+              ]
+            },
+            "hi": {
+              "name": "ऑफ़-पेज SEO",
+              "description": "लिंक निर्माण, डोमेन प्राधिकार और बाहरी SEO कारकों को समझें",
+              "keyConcepts": [
+                "बैकलिंक",
+                "डोमेन अथॉरिटी",
+                "लिंक-बिल्डिंग रणनीतियाँ",
+                "गेस्ट पोस्टिंग",
+                "सोशल सिग्नल",
+                "ब्रांड उल्लेख"
+              ]
+            },
+            "ar": {
+              "name": "تحسين محركات البحث خارج الصفحة",
+              "description": "تعلّم استراتيجيات بناء الروابط الخلفية وبناء السلطة وتحسين محركات البحث المحلي لتعزيز مصداقية الموقع.",
+              "keyConcepts": [
+                "الروابط الخلفية",
+                "سلطة النطاق",
+                "استراتيجيات بناء الروابط",
+                "النشر كضيف",
+                "الإشارات الاجتماعية",
+                "ذكر العلامة التجارية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Backlinks",
+            "Domain authority",
+            "Link-building strategies",
+            "Guest posting",
+            "Social signals",
+            "Brand mentions"
+          ]
+        },
+        {
+          "id": "technical-seo",
+          "translations": {
+            "en": {
+              "name": "Technical SEO",
+              "description": "Learn the behind-the-scenes technical factors that affect search engine crawling and indexing of your website",
+              "keyConcepts": [
+                "Site speed optimization",
+                "Mobile-friendliness",
+                "XML sitemaps",
+                "Robots.txt",
+                "Structured data markup",
+                "Core Web Vitals"
+              ]
+            },
+            "ru": {
+              "name": "Техническая SEO-оптимизация",
+              "description": "Изучите закулисные технические факторы, влияющие на сканирование и индексацию вашего сайта поисковыми системами",
+              "keyConcepts": [
+                "Оптимизация скорости сайта",
+                "Мобильная адаптивность",
+                "XML-карты сайта",
+                "Robots.txt",
+                "Разметка структурированных данных",
+                "Core Web Vitals"
+              ]
+            },
+            "zh": {
+              "name": "技术SEO",
+              "description": "学习影响搜索引擎爬取和索引网站的幕后技术因素",
+              "keyConcepts": [
+                "网站速度优化",
+                "移动端友好性",
+                "XML站点地图",
+                "Robots.txt",
+                "结构化数据标记",
+                "核心网页指标"
+              ]
+            },
+            "es": {
+              "name": "SEO técnico",
+              "description": "Conozca los factores técnicos que afectan el rastreo y la indexación de su sitio web por parte de los motores de búsqueda",
+              "keyConcepts": [
+                "Optimización de velocidad del sitio",
+                "Compatibilidad móvil",
+                "Mapas de sitio XML",
+                "Robots.txt",
+                "Marcado de datos estructurados",
+                "Core Web Vitals"
+              ]
+            },
+            "de": {
+              "name": "Technisches SEO",
+              "description": "Optimieren Sie Ladezeiten, Crawlbarkeit und technische Website-Struktur",
+              "keyConcepts": [
+                "Seitengeschwindigkeitsoptimierung",
+                "Mobilfreundlichkeit",
+                "XML-Sitemaps",
+                "Robots.txt",
+                "Strukturierte Daten",
+                "Core Web Vitals"
+              ]
+            },
+            "fr": {
+              "name": "SEO off-page et netlinking",
+              "description": "La construction de l'autorité du site par l'obtention de liens entrants de qualité, les mentions de marque et les signaux sociaux",
+              "keyConcepts": [
+                "Optimisation de la vitesse du site",
+                "Compatibilité mobile",
+                "Sitemaps XML",
+                "Robots.txt",
+                "Balisage de données structurées",
+                "Core Web Vitals"
+              ]
+            },
+            "ja": {
+              "name": "ブログとコピーライティング",
+              "description": "検索エンジンとユーザー双方に効果的な文章の書き方を学ぶ",
+              "keyConcepts": [
+                "サイト速度の最適化",
+                "モバイルフレンドリー",
+                "XMLサイトマップ",
+                "Robots.txt",
+                "構造化データマークアップ",
+                "Core Web Vitals"
+              ]
+            },
+            "cs": {
+              "name": "Technické SEO",
+              "description": "Naučte se technické faktory v zákulisí, které ovlivňují procházení a indexování vašeho webu vyhledávači",
+              "keyConcepts": [
+                "Optimalizace rychlosti webu",
+                "Přizpůsobení mobilním zařízením",
+                "XML mapy stránek",
+                "Robots.txt",
+                "Značkování strukturovaných dat",
+                "Core Web Vitals"
+              ]
+            },
+            "hi": {
+              "name": "तकनीकी SEO",
+              "description": "साइट गति, मोबाइल अनुकूलता और तकनीकी SEO ऑडिट को समझें",
+              "keyConcepts": [
+                "साइट गति अनुकूलन",
+                "मोबाइल अनुकूलता",
+                "XML साइटमैप",
+                "Robots.txt",
+                "संरचित डेटा मार्कअप",
+                "Core Web Vitals"
+              ]
+            },
+            "ar": {
+              "name": "تحسين محركات البحث التقني",
+              "description": "أتقن الجوانب التقنية مثل سرعة الموقع وتوافقية الهاتف المحمول وبنية الموقع والبيانات المهيكلة وملفات sitemap.",
+              "keyConcepts": [
+                "تحسين سرعة الموقع",
+                "التوافق مع الأجهزة المحمولة",
+                "خرائط XML للموقع",
+                "Robots.txt",
+                "ترميز البيانات المهيكلة",
+                "مؤشرات أداء الويب الأساسية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Site speed optimization",
+            "Mobile-friendliness",
+            "XML sitemaps",
+            "Robots.txt",
+            "Structured data markup",
+            "Core Web Vitals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content-marketing-and-social-media",
+      "translations": {
+        "en": {
+          "name": "Content Marketing & Social Media",
+          "description": "Develop a content strategy that attracts and engages audiences, and leverage social media platforms to build brand presence"
+        },
+        "ru": {
+          "name": "Контент-маркетинг и социальные сети",
+          "description": "Разработайте контент-стратегию для привлечения и вовлечения аудитории и используйте платформы социальных сетей для построения присутствия бренда"
+        },
+        "zh": {
+          "name": "内容营销与社交媒体",
+          "description": "制定吸引和留住受众的内容策略，并利用社交媒体平台建立品牌影响力"
+        },
+        "es": {
+          "name": "Marketing de contenidos y redes sociales",
+          "description": "Desarrolle una estrategia de contenido que atraiga y comprometa a la audiencia, y aproveche las plataformas de redes sociales para construir presencia de marca"
+        },
+        "de": {
+          "name": "Content-Marketing und Social Media",
+          "description": "Erstellen Sie wertvolle Inhalte und nutzen Sie soziale Netzwerke für Ihre Markenkommunikation"
+        },
+        "fr": {
+          "name": "Marketing sur les réseaux sociaux",
+          "description": "Les stratégies de présence et de communication sur les principales plateformes sociales pour développer l'audience et l'engagement"
+        },
+        "ja": {
+          "name": "ソーシャルメディアマーケティング",
+          "description": "主要SNSプラットフォームの特性を活かしたマーケティング戦略と運用を学ぶ"
+        },
+        "cs": {
+          "name": "Obsahový marketing a sociální média",
+          "description": "Vytvořte obsahovou strategii, která přitahuje a zapojuje publikum, a využijte platformy sociálních médií k budování přítomnosti značky"
+        },
+        "hi": {
+          "name": "सामग्री विपणन और सोशल मीडिया",
+          "description": "आकर्षक सामग्री बनाना और सोशल मीडिया प्लेटफ़ॉर्म पर प्रभावी विपणन सीखें"
+        },
+        "ar": {
+          "name": "تسويق المحتوى ووسائل التواصل الاجتماعي",
+          "description": "أنشئ محتوى جذاباً وأدر حضوراً فعّالاً على منصات التواصل الاجتماعي لبناء الجمهور والتفاعل"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "content-strategy",
+          "translations": {
+            "en": {
+              "name": "Content Strategy",
+              "description": "Learn how to plan, create, and distribute valuable content that aligns with business goals and audience needs",
+              "keyConcepts": [
+                "Content calendar",
+                "Content pillars",
+                "Buyer persona alignment",
+                "Content formats",
+                "Content distribution channels"
+              ]
+            },
+            "ru": {
+              "name": "Контент-стратегия",
+              "description": "Научитесь планировать, создавать и распространять ценный контент, соответствующий бизнес-целям и потребностям аудитории",
+              "keyConcepts": [
+                "Контент-календарь",
+                "Контентные столпы",
+                "Соответствие персоне покупателя",
+                "Форматы контента",
+                "Каналы распространения контента"
+              ]
+            },
+            "zh": {
+              "name": "内容策略",
+              "description": "学习如何规划、创建和分发与业务目标和受众需求一致的有价值内容",
+              "keyConcepts": [
+                "内容日历",
+                "内容支柱",
+                "买家画像对齐",
+                "内容格式",
+                "内容分发渠道"
+              ]
+            },
+            "es": {
+              "name": "Estrategia de contenidos",
+              "description": "Aprenda a planificar, crear y distribuir contenido valioso alineado con los objetivos de negocio y las necesidades de la audiencia",
+              "keyConcepts": [
+                "Calendario de contenido",
+                "Pilares de contenido",
+                "Alineación con la persona del comprador",
+                "Formatos de contenido",
+                "Canales de distribución de contenido"
+              ]
+            },
+            "de": {
+              "name": "Content-Strategie",
+              "description": "Planen Sie Inhalte strategisch entlang der Customer Journey und Ihrer Geschäftsziele",
+              "keyConcepts": [
+                "Content-Kalender",
+                "Content-Säulen",
+                "Buyer-Persona-Abgleich",
+                "Content-Formate",
+                "Content-Distributionskanäle"
+              ]
+            },
+            "fr": {
+              "name": "Choix des plateformes et stratégie de contenu",
+              "description": "La sélection des réseaux sociaux adaptés à l'audience cible et l'élaboration d'un calendrier éditorial cohérent avec la stratégie de marque",
+              "keyConcepts": [
+                "Calendrier éditorial",
+                "Piliers de contenu",
+                "Alignement avec le persona",
+                "Formats de contenu",
+                "Canaux de distribution de contenu"
+              ]
+            },
+            "ja": {
+              "name": "プラットフォーム戦略",
+              "description": "Facebook、Instagram、Twitter、LinkedIn、TikTokなど各SNSの特性と活用法を学ぶ",
+              "keyConcepts": [
+                "コンテンツカレンダー",
+                "コンテンツの柱",
+                "バイヤーペルソナとの整合",
+                "コンテンツフォーマット",
+                "コンテンツ配信チャネル"
+              ]
+            },
+            "cs": {
+              "name": "Obsahová strategie",
+              "description": "Naučte se plánovat, vytvářet a distribuovat hodnotný obsah sladěný s obchodními cíli a potřebami publika",
+              "keyConcepts": [
+                "Obsahový kalendář",
+                "Obsahové pilíře",
+                "Soulad s osobností kupujícího",
+                "Formáty obsahu",
+                "Kanály distribuce obsahu"
+              ]
+            },
+            "hi": {
+              "name": "सामग्री रणनीति",
+              "description": "सामग्री रणनीति, संपादकीय कैलेंडर और सामग्री योजना बनाना सीखें",
+              "keyConcepts": [
+                "सामग्री कैलेंडर",
+                "सामग्री स्तंभ",
+                "खरीदार व्यक्तित्व संरेखण",
+                "सामग्री प्रारूप",
+                "सामग्री वितरण चैनल"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجية المحتوى",
+              "description": "صمّم استراتيجية محتوى شاملة تحدد الأهداف والجمهور وأنواع المحتوى وجدول النشر وقنوات التوزيع.",
+              "keyConcepts": [
+                "تقويم المحتوى",
+                "ركائز المحتوى",
+                "مواءمة شخصية المشتري",
+                "أشكال المحتوى",
+                "قنوات توزيع المحتوى"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Content calendar",
+            "Content pillars",
+            "Buyer persona alignment",
+            "Content formats",
+            "Content distribution channels"
+          ]
+        },
+        {
+          "id": "blogging-and-copywriting",
+          "translations": {
+            "en": {
+              "name": "Blogging & Copywriting",
+              "description": "Master the art of writing compelling blog posts and marketing copy that engages readers and drives conversions",
+              "keyConcepts": [
+                "Headline formulas",
+                "SEO copywriting",
+                "Call to action",
+                "Storytelling in marketing",
+                "Content readability"
+              ]
+            },
+            "ru": {
+              "name": "Блогинг и копирайтинг",
+              "description": "Освойте искусство написания убедительных блог-постов и маркетинговых текстов, которые вовлекают читателей и увеличивают конверсии",
+              "keyConcepts": [
+                "Формулы заголовков",
+                "SEO-копирайтинг",
+                "Призыв к действию",
+                "Сторителлинг в маркетинге",
+                "Читаемость контента"
+              ]
+            },
+            "zh": {
+              "name": "博客写作与文案",
+              "description": "掌握撰写引人入胜的博客文章和营销文案的艺术，吸引读者并推动转化",
+              "keyConcepts": [
+                "标题公式",
+                "SEO文案写作",
+                "行动号召",
+                "营销故事叙述",
+                "内容可读性"
+              ]
+            },
+            "es": {
+              "name": "Blogs y redacción publicitaria",
+              "description": "Domine el arte de escribir entradas de blog convincentes y textos de marketing que enganchen a los lectores e impulsen las conversiones",
+              "keyConcepts": [
+                "Fórmulas de titulares",
+                "Redacción SEO",
+                "Llamada a la acción",
+                "Storytelling en marketing",
+                "Legibilidad del contenido"
+              ]
+            },
+            "de": {
+              "name": "Bloggen und Copywriting",
+              "description": "Verfassen Sie überzeugende Blogbeiträge und werbewirksame Texte",
+              "keyConcepts": [
+                "Überschriftenformeln",
+                "SEO-Texterstellung",
+                "Call-to-Action",
+                "Storytelling im Marketing",
+                "Content-Lesbarkeit"
+              ]
+            },
+            "fr": {
+              "name": "Marketing sur Instagram et TikTok",
+              "description": "Les stratégies de contenu visuel et vidéo court : Reels, Stories, tendances TikTok et optimisation algorithmique pour maximiser la portée organique",
+              "keyConcepts": [
+                "Formules de titres",
+                "Rédaction SEO",
+                "Appel à l'action",
+                "Storytelling marketing",
+                "Lisibilité du contenu"
+              ]
+            },
+            "ja": {
+              "name": "コンテンツ企画と投稿",
+              "description": "SNS向けコンテンツカレンダーの作成と効果的な投稿の作り方を習得する",
+              "keyConcepts": [
+                "見出しの公式",
+                "SEOコピーライティング",
+                "行動喚起",
+                "マーケティングにおけるストーリーテリング",
+                "コンテンツの可読性"
+              ]
+            },
+            "cs": {
+              "name": "Blogování a copywriting",
+              "description": "Osvojte si umění psaní poutavých blogových příspěvků a marketingových textů, které zaujmou čtenáře a zvýší konverze",
+              "keyConcepts": [
+                "Vzorce pro titulky",
+                "SEO copywriting",
+                "Výzva k akci",
+                "Storytelling v marketingu",
+                "Čitelnost obsahu"
+              ]
+            },
+            "hi": {
+              "name": "ब्लॉगिंग और कॉपीराइटिंग",
+              "description": "प्रभावी ब्लॉग पोस्ट और विपणन कॉपी लिखने की तकनीकें सीखें",
+              "keyConcepts": [
+                "शीर्षक सूत्र",
+                "SEO कॉपीराइटिंग",
+                "कार्रवाई का आह्वान",
+                "मार्केटिंग में कहानी कहना",
+                "सामग्री पठनीयता"
+              ]
+            },
+            "ar": {
+              "name": "التدوين وكتابة الإعلانات",
+              "description": "تعلّم أساسيات كتابة المدونات والمحتوى الإعلاني الفعّال الذي يجذب القراء ويحقق أهداف التسويق.",
+              "keyConcepts": [
+                "صيغ العناوين",
+                "كتابة نصوص SEO",
+                "الدعوة إلى اتخاذ إجراء",
+                "سرد القصص في التسويق",
+                "قابلية قراءة المحتوى"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Headline formulas",
+            "SEO copywriting",
+            "Call to action",
+            "Storytelling in marketing",
+            "Content readability"
+          ]
+        },
+        {
+          "id": "social-media-platforms",
+          "translations": {
+            "en": {
+              "name": "Social Media Platforms",
+              "description": "Understand the unique characteristics, audiences, and best practices for marketing on major social media platforms",
+              "keyConcepts": [
+                "Platform demographics",
+                "Algorithm optimization",
+                "Content types per platform",
+                "Engagement strategies",
+                "Hashtag strategy"
+              ]
+            },
+            "ru": {
+              "name": "Платформы социальных сетей",
+              "description": "Поймите уникальные особенности, аудитории и лучшие практики маркетинга на основных платформах социальных сетей",
+              "keyConcepts": [
+                "Демография платформ",
+                "Оптимизация алгоритмов",
+                "Типы контента по платформам",
+                "Стратегии вовлечения",
+                "Стратегия хештегов"
+              ]
+            },
+            "zh": {
+              "name": "社交媒体平台",
+              "description": "了解主要社交媒体平台的独特特征、受众群体和营销最佳实践",
+              "keyConcepts": [
+                "平台用户画像",
+                "算法优化",
+                "各平台内容类型",
+                "互动策略",
+                "标签策略"
+              ]
+            },
+            "es": {
+              "name": "Plataformas de redes sociales",
+              "description": "Comprenda las características únicas, las audiencias y las mejores prácticas de marketing en las principales plataformas de redes sociales",
+              "keyConcepts": [
+                "Demografía de plataformas",
+                "Optimización de algoritmos",
+                "Tipos de contenido por plataforma",
+                "Estrategias de engagement",
+                "Estrategia de hashtags"
+              ]
+            },
+            "de": {
+              "name": "Social-Media-Plattformen",
+              "description": "Nutzen Sie die Besonderheiten verschiedener Plattformen wie Instagram, LinkedIn und TikTok",
+              "keyConcepts": [
+                "Plattformdemografie",
+                "Algorithmus-Optimierung",
+                "Content-Typen pro Plattform",
+                "Engagement-Strategien",
+                "Hashtag-Strategie"
+              ]
+            },
+            "fr": {
+              "name": "Marketing sur LinkedIn et Twitter/X",
+              "description": "Les approches spécifiques au marketing B2B et professionnel : thought leadership, networking, contenu à forte valeur ajoutée et social selling",
+              "keyConcepts": [
+                "Démographie des plateformes",
+                "Optimisation des algorithmes",
+                "Types de contenu par plateforme",
+                "Stratégies d'engagement",
+                "Stratégie de hashtags"
+              ]
+            },
+            "ja": {
+              "name": "コミュニティマネジメント",
+              "description": "オンラインコミュニティの構築・運営・エンゲージメント向上の方法を学ぶ",
+              "keyConcepts": [
+                "プラットフォーム別ユーザー層",
+                "アルゴリズム最適化",
+                "プラットフォーム別コンテンツ",
+                "エンゲージメント戦略",
+                "ハッシュタグ戦略"
+              ]
+            },
+            "cs": {
+              "name": "Platformy sociálních médií",
+              "description": "Pochopte jedinečné vlastnosti, publika a osvědčené postupy marketingu na hlavních platformách sociálních médií",
+              "keyConcepts": [
+                "Demografie platforem",
+                "Optimalizace algoritmů",
+                "Typy obsahu dle platformy",
+                "Strategie zapojení",
+                "Strategie hashtagů"
+              ]
+            },
+            "hi": {
+              "name": "सोशल मीडिया प्लेटफ़ॉर्म",
+              "description": "विभिन्न सोशल मीडिया प्लेटफ़ॉर्म की विशेषताओं और रणनीतियों को समझें",
+              "keyConcepts": [
+                "प्लेटफ़ॉर्म जनसांख्यिकी",
+                "एल्गोरिदम अनुकूलन",
+                "प्लेटफ़ॉर्म अनुसार सामग्री",
+                "जुड़ाव रणनीतियाँ",
+                "हैशटैग रणनीति"
+              ]
+            },
+            "ar": {
+              "name": "منصات التواصل الاجتماعي",
+              "description": "ادرس خصائص كل منصة تواصل اجتماعي وجمهورها وأفضل ممارسات النشر والتفاعل عليها.",
+              "keyConcepts": [
+                "التركيبة السكانية للمنصات",
+                "تحسين الخوارزميات",
+                "أنواع المحتوى لكل منصة",
+                "استراتيجيات التفاعل",
+                "استراتيجية الوسوم"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Platform demographics",
+            "Algorithm optimization",
+            "Content types per platform",
+            "Engagement strategies",
+            "Hashtag strategy"
+          ]
+        },
+        {
+          "id": "community-management",
+          "translations": {
+            "en": {
+              "name": "Community Management",
+              "description": "Learn how to build, nurture, and moderate online communities that foster brand loyalty and advocacy",
+              "keyConcepts": [
+                "Community building",
+                "Engagement metrics",
+                "Crisis management",
+                "User-generated content",
+                "Brand voice consistency"
+              ]
+            },
+            "ru": {
+              "name": "Управление сообществом",
+              "description": "Научитесь создавать, развивать и модерировать онлайн-сообщества, которые укрепляют лояльность к бренду и поддержку",
+              "keyConcepts": [
+                "Создание сообщества",
+                "Метрики вовлечённости",
+                "Кризисное управление",
+                "Пользовательский контент",
+                "Единообразие голоса бренда"
+              ]
+            },
+            "zh": {
+              "name": "社群管理",
+              "description": "学习如何建立、培育和管理在线社群，以促进品牌忠诚度和品牌拥护",
+              "keyConcepts": [
+                "社区建设",
+                "互动指标",
+                "危机管理",
+                "用户生成内容",
+                "品牌声音一致性"
+              ]
+            },
+            "es": {
+              "name": "Gestión de comunidades",
+              "description": "Aprenda a construir, nutrir y moderar comunidades en línea que fomenten la lealtad y la defensa de la marca",
+              "keyConcepts": [
+                "Construcción de comunidad",
+                "Métricas de engagement",
+                "Gestión de crisis",
+                "Contenido generado por usuarios",
+                "Consistencia de la voz de marca"
+              ]
+            },
+            "de": {
+              "name": "Community-Management",
+              "description": "Bauen Sie eine engagierte Online-Community auf und pflegen Sie den Dialog",
+              "keyConcepts": [
+                "Community-Aufbau",
+                "Engagement-Metriken",
+                "Krisenmanagement",
+                "Nutzergenerierte Inhalte",
+                "Konsistenz der Markenstimme"
+              ]
+            },
+            "fr": {
+              "name": "Community management et engagement",
+              "description": "L'animation de communauté, la gestion des interactions, la modération et les techniques pour augmenter l'engagement et fidéliser l'audience",
+              "keyConcepts": [
+                "Développement de communauté",
+                "Métriques d'engagement",
+                "Gestion de crise",
+                "Contenu généré par les utilisateurs",
+                "Cohérence de la voix de marque"
+              ]
+            },
+            "ja": {
+              "name": "インフルエンサーマーケティング",
+              "description": "インフルエンサーの選定、契約、効果測定などコラボレーションの進め方を理解する",
+              "keyConcepts": [
+                "コミュニティ構築",
+                "エンゲージメント指標",
+                "クライシスマネジメント",
+                "ユーザー生成コンテンツ",
+                "ブランドボイスの一貫性"
+              ]
+            },
+            "cs": {
+              "name": "Správa komunity",
+              "description": "Naučte se budovat, pečovat o online komunity a moderovat je tak, aby podporovaly loajalitu ke značce a advokacii",
+              "keyConcepts": [
+                "Budování komunity",
+                "Metriky zapojení",
+                "Krizový management",
+                "Obsah vytvářený uživateli",
+                "Konzistence hlasu značky"
+              ]
+            },
+            "hi": {
+              "name": "समुदाय प्रबंधन",
+              "description": "ऑनलाइन समुदाय निर्माण, संलग्नता और प्रतिष्ठा प्रबंधन सीखें",
+              "keyConcepts": [
+                "समुदाय निर्माण",
+                "जुड़ाव मापदंड",
+                "संकट प्रबंधन",
+                "उपयोगकर्ता-जनित सामग्री",
+                "ब्रांड वॉइस एकरूपता"
+              ]
+            },
+            "ar": {
+              "name": "إدارة المجتمع",
+              "description": "تعلّم كيفية بناء وإدارة مجتمع رقمي نشط والتفاعل مع المتابعين والتعامل مع التعليقات والأزمات.",
+              "keyConcepts": [
+                "بناء المجتمع",
+                "مقاييس التفاعل",
+                "إدارة الأزمات",
+                "المحتوى المُنشأ من المستخدمين",
+                "اتساق صوت العلامة التجارية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Community building",
+            "Engagement metrics",
+            "Crisis management",
+            "User-generated content",
+            "Brand voice consistency"
+          ]
+        },
+        {
+          "id": "influencer-marketing",
+          "translations": {
+            "en": {
+              "name": "Influencer Marketing",
+              "description": "Discover how to identify, partner with, and measure the impact of influencers to amplify brand messages",
+              "keyConcepts": [
+                "Influencer tiers",
+                "Campaign collaboration",
+                "Authenticity and disclosure",
+                "ROI measurement",
+                "Micro-influencers"
+              ]
+            },
+            "ru": {
+              "name": "Маркетинг влияния",
+              "description": "Узнайте, как находить инфлюенсеров, сотрудничать с ними и измерять эффективность для усиления сообщений бренда",
+              "keyConcepts": [
+                "Уровни инфлюенсеров",
+                "Сотрудничество в кампаниях",
+                "Подлинность и раскрытие информации",
+                "Измерение ROI",
+                "Микроинфлюенсеры"
+              ]
+            },
+            "zh": {
+              "name": "网红营销",
+              "description": "了解如何识别和合作网红，并衡量其对品牌传播的影响效果",
+              "keyConcepts": [
+                "网红层级",
+                "合作推广",
+                "真实性与信息披露",
+                "投资回报率衡量",
+                "微网红"
+              ]
+            },
+            "es": {
+              "name": "Marketing de influencers",
+              "description": "Descubra cómo identificar influencers, colaborar con ellos y medir su impacto para amplificar los mensajes de la marca",
+              "keyConcepts": [
+                "Niveles de influencers",
+                "Colaboración en campañas",
+                "Autenticidad y divulgación",
+                "Medición del ROI",
+                "Micro-influencers"
+              ]
+            },
+            "de": {
+              "name": "Influencer-Marketing",
+              "description": "Arbeiten Sie mit Meinungsführern zusammen, um Ihre Markenreichweite zu steigern",
+              "keyConcepts": [
+                "Influencer-Stufen",
+                "Kampagnen-Kooperation",
+                "Authentizität und Offenlegung",
+                "ROI-Messung",
+                "Micro-Influencer"
+              ]
+            },
+            "fr": {
+              "name": "Marketing d'influence",
+              "description": "La collaboration avec les influenceurs : identification, négociation, gestion de campagnes et mesure du retour sur investissement du marketing d'influence",
+              "keyConcepts": [
+                "Niveaux d'influenceurs",
+                "Collaboration de campagne",
+                "Authenticité et transparence",
+                "Mesure du ROI",
+                "Micro-influenceurs"
+              ]
+            },
+            "ja": {
+              "name": "ソーシャルリスニング",
+              "description": "SNS上のブランド言及や消費者の声をモニタリング・分析する手法を学ぶ",
+              "keyConcepts": [
+                "インフルエンサーの階層",
+                "キャンペーン協業",
+                "信頼性と情報開示",
+                "ROI測定",
+                "マイクロインフルエンサー"
+              ]
+            },
+            "cs": {
+              "name": "Influencer marketing",
+              "description": "Objevte, jak identifikovat influencery, spolupracovat s nimi a měřit dopad jejich spolupráce na posílení sdělení značky",
+              "keyConcepts": [
+                "Úrovně influencerů",
+                "Spolupráce na kampaních",
+                "Autenticita a zveřejnění",
+                "Měření ROI",
+                "Mikro-influenceři"
+              ]
+            },
+            "hi": {
+              "name": "प्रभावशाली विपणन",
+              "description": "प्रभावशाली व्यक्तियों के साथ साझेदारी और प्रभावशाली विपणन रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "इन्फ्लुएंसर स्तर",
+                "अभियान सहयोग",
+                "प्रामाणिकता और प्रकटीकरण",
+                "ROI मापन",
+                "माइक्रो-इन्फ्लुएंसर"
+              ]
+            },
+            "ar": {
+              "name": "التسويق عبر المؤثرين",
+              "description": "استكشف استراتيجيات التعاون مع المؤثرين لتوسيع نطاق الوصول وبناء المصداقية وتحقيق أهداف التسويق.",
+              "keyConcepts": [
+                "مستويات المؤثرين",
+                "التعاون في الحملات",
+                "المصداقية والإفصاح",
+                "قياس العائد على الاستثمار",
+                "المؤثرون الصغار"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Influencer tiers",
+            "Campaign collaboration",
+            "Authenticity and disclosure",
+            "ROI measurement",
+            "Micro-influencers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paid-advertising",
+      "translations": {
+        "en": {
+          "name": "Paid Advertising",
+          "description": "Master pay-per-click advertising, social media ads, and display campaigns to reach target audiences with precision"
+        },
+        "ru": {
+          "name": "Платная реклама",
+          "description": "Освойте рекламу с оплатой за клик, рекламу в социальных сетях и медийные кампании для точного охвата целевой аудитории"
+        },
+        "zh": {
+          "name": "付费广告",
+          "description": "掌握按点击付费广告、社交媒体广告和展示广告活动，以精准触达目标受众"
+        },
+        "es": {
+          "name": "Publicidad de pago",
+          "description": "Domine la publicidad de pago por clic, los anuncios en redes sociales y las campañas de display para alcanzar audiencias objetivo con precisión"
+        },
+        "de": {
+          "name": "Bezahlte Werbung",
+          "description": "Schalten Sie effektive Online-Werbeanzeigen auf verschiedenen Plattformen"
+        },
+        "fr": {
+          "name": "Publicité en ligne (SEA et display)",
+          "description": "Les fondements de la publicité payante : Google Ads, publicité sur les réseaux sociaux, ciblage, enchères et optimisation des campagnes"
+        },
+        "ja": {
+          "name": "有料広告（PPC）",
+          "description": "Google広告、SNS広告などデジタル有料広告の仕組みと運用最適化を学ぶ"
+        },
+        "cs": {
+          "name": "Placená reklama",
+          "description": "Osvojte si reklamu s platbou za klik, reklamu na sociálních sítích a displej kampaně k přesnému oslovení cílového publika"
+        },
+        "hi": {
+          "name": "सशुल्क विज्ञापन",
+          "description": "Google Ads, सोशल मीडिया विज्ञापन और सशुल्क डिजिटल विज्ञापन रणनीतियाँ सीखें"
+        },
+        "ar": {
+          "name": "الإعلان المدفوع",
+          "description": "أتقن استراتيجيات الإعلان المدفوع عبر الإنترنت من إعلانات الدفع بالنقرة إلى الإعلان على وسائل التواصل الاجتماعي وإعادة الاستهداف"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "ppc-fundamentals",
+          "translations": {
+            "en": {
+              "name": "PPC Fundamentals",
+              "description": "Understand the core principles of pay-per-click advertising, including bidding, quality score, and ad auctions",
+              "keyConcepts": [
+                "Pay-per-click model",
+                "Cost per click",
+                "Quality score",
+                "Ad auction",
+                "Bid strategies",
+                "Ad rank"
+              ]
+            },
+            "ru": {
+              "name": "Основы контекстной рекламы",
+              "description": "Поймите основные принципы рекламы с оплатой за клик, включая назначение ставок, показатель качества и аукционы объявлений",
+              "keyConcepts": [
+                "Модель оплаты за клик",
+                "Стоимость за клик",
+                "Показатель качества",
+                "Рекламный аукцион",
+                "Стратегии ставок",
+                "Рейтинг объявления"
+              ]
+            },
+            "zh": {
+              "name": "PPC基础",
+              "description": "理解按点击付费广告的核心原理，包括竞价、质量得分和广告竞拍",
+              "keyConcepts": [
+                "按点击付费模式",
+                "每次点击费用",
+                "质量得分",
+                "广告竞价",
+                "出价策略",
+                "广告排名"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de PPC",
+              "description": "Comprenda los principios básicos de la publicidad de pago por clic, incluyendo las pujas, el nivel de calidad y las subastas de anuncios",
+              "keyConcepts": [
+                "Modelo de pago por clic",
+                "Costo por clic",
+                "Puntuación de calidad",
+                "Subasta de anuncios",
+                "Estrategias de oferta",
+                "Ranking del anuncio"
+              ]
+            },
+            "de": {
+              "name": "PPC-Grundlagen",
+              "description": "Verstehen Sie die Grundprinzipien der Pay-per-Click-Werbung und Gebotsstrategien",
+              "keyConcepts": [
+                "Pay-per-Click-Modell",
+                "Kosten pro Klick",
+                "Qualitätsfaktor",
+                "Anzeigenauktion",
+                "Gebotsstrategien",
+                "Anzeigenrang"
+              ]
+            },
+            "fr": {
+              "name": "Google Ads et publicité sur le réseau de recherche",
+              "description": "Le fonctionnement de Google Ads : système d'enchères, Quality Score, création d'annonces textuelles et optimisation des campagnes de recherche",
+              "keyConcepts": [
+                "Modèle paiement par clic",
+                "Coût par clic",
+                "Score de qualité",
+                "Enchères publicitaires",
+                "Stratégies d'enchères",
+                "Classement de l'annonce"
+              ]
+            },
+            "ja": {
+              "name": "検索連動型広告",
+              "description": "Google広告の仕組み、キャンペーン構成、入札戦略の基礎を学ぶ",
+              "keyConcepts": [
+                "クリック課金モデル",
+                "クリック単価",
+                "品質スコア",
+                "広告オークション",
+                "入札戦略",
+                "広告ランク"
+              ]
+            },
+            "cs": {
+              "name": "Základy PPC",
+              "description": "Pochopte klíčové principy reklamy s platbou za klik, včetně nabídkového řízení, skóre kvality a aukce reklam",
+              "keyConcepts": [
+                "Model platby za klik",
+                "Cena za klik",
+                "Skóre kvality",
+                "Aukce reklam",
+                "Strategie nabídek",
+                "Hodnocení reklamy"
+              ]
+            },
+            "hi": {
+              "name": "PPC के मूल सिद्धांत",
+              "description": "भुगतान-प्रति-क्लिक विज्ञापन, बोली रणनीतियाँ और गुणवत्ता स्कोर को समझें",
+              "keyConcepts": [
+                "प्रति क्लिक भुगतान मॉडल",
+                "प्रति क्लिक लागत",
+                "गुणवत्ता स्कोर",
+                "विज्ञापन नीलामी",
+                "बोली रणनीतियाँ",
+                "विज्ञापन रैंक"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات الدفع بالنقرة",
+              "description": "تعلّم أساسيات نموذج الدفع بالنقرة بما في ذلك آلية المزاد ونقاط الجودة واستراتيجيات المزايدة وتحسين الحملات.",
+              "keyConcepts": [
+                "نموذج الدفع لكل نقرة",
+                "تكلفة النقرة",
+                "نقاط الجودة",
+                "مزاد الإعلانات",
+                "استراتيجيات المزايدة",
+                "ترتيب الإعلان"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pay-per-click model",
+            "Cost per click",
+            "Quality score",
+            "Ad auction",
+            "Bid strategies",
+            "Ad rank"
+          ]
+        },
+        {
+          "id": "google-ads",
+          "translations": {
+            "en": {
+              "name": "Google Ads",
+              "description": "Learn to create, manage, and optimize search and shopping campaigns on the Google Ads platform",
+              "keyConcepts": [
+                "Search campaigns",
+                "Shopping campaigns",
+                "Ad extensions",
+                "Keyword match types",
+                "Campaign structure",
+                "Negative keywords"
+              ]
+            },
+            "ru": {
+              "name": "Google Реклама",
+              "description": "Научитесь создавать, управлять и оптимизировать поисковые и товарные кампании на платформе Google Рекламы",
+              "keyConcepts": [
+                "Поисковые кампании",
+                "Торговые кампании",
+                "Расширения объявлений",
+                "Типы соответствия ключевых слов",
+                "Структура кампании",
+                "Минус-слова"
+              ]
+            },
+            "zh": {
+              "name": "Google Ads广告",
+              "description": "学习在Google Ads平台上创建、管理和优化搜索广告和购物广告活动",
+              "keyConcepts": [
+                "搜索广告系列",
+                "购物广告系列",
+                "广告附加信息",
+                "关键词匹配类型",
+                "广告系列结构",
+                "否定关键词"
+              ]
+            },
+            "es": {
+              "name": "Google Ads",
+              "description": "Aprenda a crear, gestionar y optimizar campañas de búsqueda y shopping en la plataforma Google Ads",
+              "keyConcepts": [
+                "Campañas de búsqueda",
+                "Campañas de shopping",
+                "Extensiones de anuncios",
+                "Tipos de concordancia",
+                "Estructura de campaña",
+                "Palabras clave negativas"
+              ]
+            },
+            "de": {
+              "name": "Google Ads",
+              "description": "Erstellen und optimieren Sie Kampagnen im Google-Ads-Werbenetzwerk",
+              "keyConcepts": [
+                "Suchkampagnen",
+                "Shopping-Kampagnen",
+                "Anzeigenerweiterungen",
+                "Keyword-Match-Typen",
+                "Kampagnenstruktur",
+                "Negative Keywords"
+              ]
+            },
+            "fr": {
+              "name": "Publicité display et programmatique",
+              "description": "Les bannières publicitaires, le réseau Display de Google, le ciblage par audience et les plateformes programmatiques pour l'achat automatisé d'espaces",
+              "keyConcepts": [
+                "Campagnes de recherche",
+                "Campagnes Shopping",
+                "Extensions d'annonces",
+                "Types de correspondance des mots-clés",
+                "Structure de campagne",
+                "Mots-clés à exclure"
+              ]
+            },
+            "ja": {
+              "name": "ディスプレイ広告",
+              "description": "バナー広告、リターゲティング、プログラマティック広告の基本を理解する",
+              "keyConcepts": [
+                "検索キャンペーン",
+                "ショッピングキャンペーン",
+                "広告表示オプション",
+                "キーワードマッチタイプ",
+                "キャンペーン構造",
+                "除外キーワード"
+              ]
+            },
+            "cs": {
+              "name": "Google Ads",
+              "description": "Naučte se vytvářet, spravovat a optimalizovat vyhledávací a nákupní kampaně na platformě Google Ads",
+              "keyConcepts": [
+                "Vyhledávací kampaně",
+                "Nákupní kampaně",
+                "Rozšíření reklam",
+                "Typy shody klíčových slov",
+                "Struktura kampaně",
+                "Vylučující klíčová slova"
+              ]
+            },
+            "hi": {
+              "name": "Google Ads",
+              "description": "Google Ads अभियान सेटअप, कीवर्ड लक्ष्यीकरण और अनुकूलन सीखें",
+              "keyConcepts": [
+                "खोज अभियान",
+                "शॉपिंग अभियान",
+                "विज्ञापन एक्सटेंशन",
+                "कीवर्ड मिलान प्रकार",
+                "अभियान संरचना",
+                "नकारात्मक कीवर्ड"
+              ]
+            },
+            "ar": {
+              "name": "إعلانات جوجل",
+              "description": "أتقن إنشاء وإدارة حملات إعلانات جوجل بما في ذلك الإعلانات على شبكة البحث والتسوق والفيديو.",
+              "keyConcepts": [
+                "حملات البحث",
+                "حملات التسوق",
+                "إضافات الإعلانات",
+                "أنواع مطابقة الكلمات المفتاحية",
+                "هيكل الحملة",
+                "الكلمات المفتاحية السلبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Search campaigns",
+            "Shopping campaigns",
+            "Ad extensions",
+            "Keyword match types",
+            "Campaign structure",
+            "Negative keywords"
+          ]
+        },
+        {
+          "id": "social-media-advertising",
+          "translations": {
+            "en": {
+              "name": "Social Media Advertising",
+              "description": "Explore paid advertising on social platforms, including targeting options, ad formats, and campaign objectives",
+              "keyConcepts": [
+                "Facebook and Instagram Ads",
+                "Audience targeting",
+                "Lookalike audiences",
+                "Ad creative best practices",
+                "Campaign objectives"
+              ]
+            },
+            "ru": {
+              "name": "Реклама в социальных сетях",
+              "description": "Изучите платную рекламу на социальных платформах, включая параметры таргетинга, форматы объявлений и цели кампаний",
+              "keyConcepts": [
+                "Реклама в Facebook и Instagram",
+                "Таргетинг аудитории",
+                "Похожие аудитории",
+                "Лучшие практики рекламных креативов",
+                "Цели кампании"
+              ]
+            },
+            "zh": {
+              "name": "社交媒体广告",
+              "description": "探索社交平台上的付费广告，包括定向选项、广告格式和活动目标",
+              "keyConcepts": [
+                "Facebook和Instagram广告",
+                "受众定向",
+                "相似受众",
+                "广告创意最佳实践",
+                "广告系列目标"
+              ]
+            },
+            "es": {
+              "name": "Publicidad en redes sociales",
+              "description": "Explore la publicidad de pago en plataformas sociales, incluyendo opciones de segmentación, formatos de anuncios y objetivos de campaña",
+              "keyConcepts": [
+                "Anuncios de Facebook e Instagram",
+                "Segmentación de audiencia",
+                "Audiencias similares",
+                "Mejores prácticas de creativos",
+                "Objetivos de campaña"
+              ]
+            },
+            "de": {
+              "name": "Social-Media-Werbung",
+              "description": "Schalten Sie zielgruppengerechte Anzeigen auf Facebook, Instagram und LinkedIn",
+              "keyConcepts": [
+                "Facebook- und Instagram-Werbung",
+                "Zielgruppenansprache",
+                "Lookalike Audiences",
+                "Best Practices für Anzeigengestaltung",
+                "Kampagnenziele"
+              ]
+            },
+            "fr": {
+              "name": "Publicité sur les réseaux sociaux",
+              "description": "Les formats publicitaires sur Facebook/Meta, Instagram, LinkedIn et TikTok : ciblage, audiences similaires et optimisation des campagnes sociales",
+              "keyConcepts": [
+                "Publicités Facebook et Instagram",
+                "Ciblage d'audience",
+                "Audiences similaires",
+                "Bonnes pratiques créatives",
+                "Objectifs de campagne"
+              ]
+            },
+            "ja": {
+              "name": "SNS広告",
+              "description": "Facebook/Instagram広告、LinkedIn広告など各プラットフォームの広告運用を学ぶ",
+              "keyConcepts": [
+                "Facebook・Instagram広告",
+                "オーディエンスターゲティング",
+                "類似オーディエンス",
+                "広告クリエイティブのベストプラクティス",
+                "キャンペーン目標"
+              ]
+            },
+            "cs": {
+              "name": "Reklama na sociálních sítích",
+              "description": "Prozkoumejte placenou reklamu na sociálních platformách, včetně možností cílení, formátů reklam a cílů kampaní",
+              "keyConcepts": [
+                "Reklamy na Facebooku a Instagramu",
+                "Cílení na publikum",
+                "Podobná publika",
+                "Osvědčené postupy pro kreativy",
+                "Cíle kampaně"
+              ]
+            },
+            "hi": {
+              "name": "सोशल मीडिया विज्ञापन",
+              "description": "Facebook, Instagram और अन्य प्लेटफ़ॉर्म पर सशुल्क विज्ञापन अभियान बनाना सीखें",
+              "keyConcepts": [
+                "Facebook और Instagram विज्ञापन",
+                "दर्शक लक्ष्यीकरण",
+                "समान दर्शक",
+                "विज्ञापन क्रिएटिव सर्वोत्तम प्रथाएँ",
+                "अभियान उद्देश्य"
+              ]
+            },
+            "ar": {
+              "name": "الإعلان على وسائل التواصل الاجتماعي",
+              "description": "تعلّم كيفية إنشاء إعلانات فعّالة على فيسبوك وإنستغرام ولينكدإن وتيك توك واستهداف الجمهور المناسب.",
+              "keyConcepts": [
+                "إعلانات فيسبوك وإنستغرام",
+                "استهداف الجمهور",
+                "الجماهير المشابهة",
+                "أفضل ممارسات التصميم الإعلاني",
+                "أهداف الحملة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Facebook and Instagram Ads",
+            "Audience targeting",
+            "Lookalike audiences",
+            "Ad creative best practices",
+            "Campaign objectives"
+          ]
+        },
+        {
+          "id": "display-advertising",
+          "translations": {
+            "en": {
+              "name": "Display Advertising",
+              "description": "Understand how display ad networks work and how to create effective visual ads that capture attention across the web",
+              "keyConcepts": [
+                "Google Display Network",
+                "Banner ad formats",
+                "Programmatic advertising",
+                "CPM vs CPC",
+                "Ad placement strategies"
+              ]
+            },
+            "ru": {
+              "name": "Медийная реклама",
+              "description": "Поймите, как работают рекламные сети, и научитесь создавать эффективные визуальные объявления, привлекающие внимание в интернете",
+              "keyConcepts": [
+                "Контекстно-медийная сеть Google",
+                "Форматы баннерной рекламы",
+                "Программатик-реклама",
+                "CPM и CPC",
+                "Стратегии размещения рекламы"
+              ]
+            },
+            "zh": {
+              "name": "展示广告",
+              "description": "了解展示广告网络的运作方式以及如何创建在网络上吸引注意力的有效视觉广告",
+              "keyConcepts": [
+                "Google展示广告网络",
+                "横幅广告格式",
+                "程序化广告",
+                "CPM与CPC",
+                "广告投放策略"
+              ]
+            },
+            "es": {
+              "name": "Publicidad display",
+              "description": "Comprenda cómo funcionan las redes de anuncios display y cómo crear anuncios visuales efectivos que capten la atención en la web",
+              "keyConcepts": [
+                "Red de Display de Google",
+                "Formatos de banners",
+                "Publicidad programática",
+                "CPM vs CPC",
+                "Estrategias de ubicación de anuncios"
+              ]
+            },
+            "de": {
+              "name": "Display-Werbung",
+              "description": "Nutzen Sie Bannerwerbung und programmatische Anzeigen für Markenbekanntheit",
+              "keyConcepts": [
+                "Google Display-Netzwerk",
+                "Banner-Anzeigenformate",
+                "Programmatische Werbung",
+                "CPM vs. CPC",
+                "Strategien zur Anzeigenplatzierung"
+              ]
+            },
+            "fr": {
+              "name": "Reciblage publicitaire (retargeting)",
+              "description": "Les stratégies de reciblage pour toucher les visiteurs qui n'ont pas converti : pixels de suivi, audiences personnalisées et séquences de messages",
+              "keyConcepts": [
+                "Réseau Display de Google",
+                "Formats de bannières",
+                "Publicité programmatique",
+                "CPM vs CPC",
+                "Stratégies de placement publicitaire"
+              ]
+            },
+            "ja": {
+              "name": "広告コピーとクリエイティブ",
+              "description": "クリック率を高める広告文とビジュアルクリエイティブの制作方法を学ぶ",
+              "keyConcepts": [
+                "Googleディスプレイネットワーク",
+                "バナー広告フォーマット",
+                "プログラマティック広告",
+                "CPM対CPC",
+                "広告配置戦略"
+              ]
+            },
+            "cs": {
+              "name": "Displej reklama",
+              "description": "Pochopte, jak fungují reklamní sítě pro displej reklamu, a jak vytvářet efektivní vizuální reklamy, které zaujmou na celém webu",
+              "keyConcepts": [
+                "Obsahová síť Google",
+                "Formáty bannerových reklam",
+                "Programatická reklama",
+                "CPM vs CPC",
+                "Strategie umístění reklam"
+              ]
+            },
+            "hi": {
+              "name": "प्रदर्शन विज्ञापन",
+              "description": "बैनर विज्ञापन, प्रोग्रामेटिक विज्ञापन और प्रदर्शन नेटवर्क रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "Google प्रदर्शन नेटवर्क",
+                "बैनर विज्ञापन प्रारूप",
+                "प्रोग्रामेटिक विज्ञापन",
+                "CPM बनाम CPC",
+                "विज्ञापन प्लेसमेंट रणनीतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الإعلانات المصوّرة",
+              "description": "افهم الإعلانات المصوّرة البرمجية وشبكات الإعلانات واستراتيجيات العرض وقياس التأثير.",
+              "keyConcepts": [
+                "شبكة Google الإعلانية",
+                "أشكال إعلانات البانر",
+                "الإعلان البرمجي",
+                "CPM مقابل CPC",
+                "استراتيجيات وضع الإعلانات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Google Display Network",
+            "Banner ad formats",
+            "Programmatic advertising",
+            "CPM vs CPC",
+            "Ad placement strategies"
+          ]
+        },
+        {
+          "id": "retargeting-and-remarketing",
+          "translations": {
+            "en": {
+              "name": "Retargeting & Remarketing",
+              "description": "Learn how to re-engage visitors who have interacted with your brand but haven't yet converted",
+              "keyConcepts": [
+                "Pixel tracking",
+                "Audience segmentation",
+                "Dynamic retargeting",
+                "Frequency capping",
+                "Cross-platform remarketing"
+              ]
+            },
+            "ru": {
+              "name": "Ретаргетинг и ремаркетинг",
+              "description": "Научитесь повторно привлекать посетителей, которые взаимодействовали с вашим брендом, но ещё не совершили конверсию",
+              "keyConcepts": [
+                "Отслеживание пикселем",
+                "Сегментация аудитории",
+                "Динамический ретаргетинг",
+                "Ограничение частоты показов",
+                "Кросс-платформенный ремаркетинг"
+              ]
+            },
+            "zh": {
+              "name": "再营销与重定向",
+              "description": "学习如何重新吸引已与您的品牌互动但尚未转化的访客",
+              "keyConcepts": [
+                "像素追踪",
+                "受众细分",
+                "动态再营销",
+                "频次上限",
+                "跨平台再营销"
+              ]
+            },
+            "es": {
+              "name": "Retargeting y remarketing",
+              "description": "Aprenda a reconectar con visitantes que han interactuado con su marca pero aún no han convertido",
+              "keyConcepts": [
+                "Seguimiento por píxel",
+                "Segmentación de audiencia",
+                "Retargeting dinámico",
+                "Limitación de frecuencia",
+                "Remarketing multiplataforma"
+              ]
+            },
+            "de": {
+              "name": "Retargeting und Remarketing",
+              "description": "Sprechen Sie Besucher erneut an, die bereits Interesse an Ihrem Angebot gezeigt haben",
+              "keyConcepts": [
+                "Pixel-Tracking",
+                "Zielgruppensegmentierung",
+                "Dynamisches Retargeting",
+                "Frequency Capping",
+                "Plattformübergreifendes Remarketing"
+              ]
+            },
+            "fr": {
+              "name": "Budget, enchères et optimisation",
+              "description": "La gestion du budget publicitaire, les stratégies d'enchères (CPC, CPM, CPA), les tests A/B et l'optimisation continue des campagnes",
+              "keyConcepts": [
+                "Suivi par pixel",
+                "Segmentation d'audience",
+                "Retargeting dynamique",
+                "Limitation de fréquence",
+                "Remarketing multiplateforme"
+              ]
+            },
+            "ja": {
+              "name": "広告予算と最適化",
+              "description": "広告予算配分、A/Bテスト、コンバージョン最適化の手法を習得する",
+              "keyConcepts": [
+                "ピクセルトラッキング",
+                "オーディエンスセグメンテーション",
+                "ダイナミックリターゲティング",
+                "フリークエンシーキャップ",
+                "クロスプラットフォームリマーケティング"
+              ]
+            },
+            "cs": {
+              "name": "Retargeting a remarketing",
+              "description": "Naučte se znovu oslovit návštěvníky, kteří interagovali s vaší značkou, ale dosud neprovedli konverzi",
+              "keyConcepts": [
+                "Sledování pixelem",
+                "Segmentace publika",
+                "Dynamický retargeting",
+                "Omezení frekvence",
+                "Remarketing napříč platformami"
+              ]
+            },
+            "hi": {
+              "name": "रीटार्गेटिंग और रीमार्केटिंग",
+              "description": "वेबसाइट विज़िटर्स को पुनः लक्षित करने की रणनीतियाँ और तकनीकें सीखें",
+              "keyConcepts": [
+                "पिक्सेल ट्रैकिंग",
+                "दर्शक विभाजन",
+                "डायनामिक रीटार्गेटिंग",
+                "फ़्रीक्वेंसी कैपिंग",
+                "क्रॉस-प्लेटफ़ॉर्म रीमार्केटिंग"
+              ]
+            },
+            "ar": {
+              "name": "إعادة الاستهداف والتسويق المتجدد",
+              "description": "تعلّم كيفية استهداف الزوار السابقين بإعلانات مخصصة لإعادتهم وتحويلهم إلى عملاء.",
+              "keyConcepts": [
+                "تتبع البكسل",
+                "تجزئة الجمهور",
+                "إعادة الاستهداف الديناميكي",
+                "تحديد التكرار",
+                "إعادة التسويق عبر المنصات"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Pixel tracking",
+            "Audience segmentation",
+            "Dynamic retargeting",
+            "Frequency capping",
+            "Cross-platform remarketing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "email-marketing-and-automation",
+      "translations": {
+        "en": {
+          "name": "Email Marketing & Automation",
+          "description": "Build effective email campaigns and implement marketing automation workflows that nurture leads and drive revenue"
+        },
+        "ru": {
+          "name": "Email-маркетинг и автоматизация",
+          "description": "Создавайте эффективные email-кампании и внедряйте автоматизированные маркетинговые воронки для взращивания лидов и увеличения дохода"
+        },
+        "zh": {
+          "name": "电子邮件营销与自动化",
+          "description": "构建有效的电子邮件活动并实施营销自动化工作流，以培育潜在客户并推动收入增长"
+        },
+        "es": {
+          "name": "Email marketing y automatización",
+          "description": "Diseñe campañas de correo electrónico efectivas e implemente flujos de automatización de marketing que nutran prospectos e impulsen los ingresos"
+        },
+        "de": {
+          "name": "E-Mail-Marketing und Automatisierung",
+          "description": "Nutzen Sie E-Mail-Marketing und Marketing-Automatisierung, um Leads zu pflegen, Kundenbeziehungen zu vertiefen und Conversions zu steigern"
+        },
+        "fr": {
+          "name": "Marketing de contenu et email marketing",
+          "description": "La création de contenu à forte valeur ajoutée et les stratégies d'email marketing pour attirer, convertir et fidéliser les clients"
+        },
+        "ja": {
+          "name": "Eメールマーケティング",
+          "description": "Eメールマーケティングの戦略立案からリスト構築、自動化、効果測定までを体系的に学ぶ"
+        },
+        "cs": {
+          "name": "E-mailový marketing a automatizace",
+          "description": "Vytvářejte efektivní e-mailové kampaně a implementujte pracovní postupy marketingové automatizace, které pečují o leady a zvyšují příjmy"
+        },
+        "hi": {
+          "name": "ईमेल मार्केटिंग और स्वचालन",
+          "description": "प्रभावी ईमेल मार्केटिंग अभियान बनाने और मार्केटिंग स्वचालन तकनीकें सीखें"
+        },
+        "ar": {
+          "name": "التسويق عبر البريد الإلكتروني والأتمتة",
+          "description": "أتقن بناء قوائم البريد الإلكتروني وتصميم الحملات واختبار A/B وأتمتة التسويق"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "email-list-building",
+          "translations": {
+            "en": {
+              "name": "Email List Building",
+              "description": "Learn ethical and effective strategies for growing a high-quality email subscriber list",
+              "keyConcepts": [
+                "Lead magnets",
+                "Opt-in forms",
+                "Landing pages",
+                "List segmentation",
+                "Permission-based marketing"
+              ]
+            },
+            "ru": {
+              "name": "Сбор базы подписчиков",
+              "description": "Изучите этичные и эффективные стратегии наращивания качественной базы email-подписчиков",
+              "keyConcepts": [
+                "Лид-магниты",
+                "Формы подписки",
+                "Посадочные страницы",
+                "Сегментация списков",
+                "Маркетинг на основе разрешений"
+              ]
+            },
+            "zh": {
+              "name": "邮件列表构建",
+              "description": "学习增长高质量电子邮件订阅者列表的道德和有效策略",
+              "keyConcepts": [
+                "引流磁铁",
+                "订阅表单",
+                "着陆页",
+                "列表分段",
+                "许可式营销"
+              ]
+            },
+            "es": {
+              "name": "Construcción de lista de correo",
+              "description": "Conozca estrategias éticas y efectivas para hacer crecer una lista de suscriptores de correo electrónico de alta calidad",
+              "keyConcepts": [
+                "Imanes de leads",
+                "Formularios de suscripción",
+                "Páginas de destino",
+                "Segmentación de listas",
+                "Marketing basado en permisos"
+              ]
+            },
+            "de": {
+              "name": "Aufbau von E-Mail-Verteilern",
+              "description": "Gewinnen Sie qualifizierte Abonnenten für Ihren E-Mail-Verteiler",
+              "keyConcepts": [
+                "Lead-Magneten",
+                "Opt-in-Formulare",
+                "Landingpages",
+                "Listensegmentierung",
+                "Permission-Marketing"
+              ]
+            },
+            "fr": {
+              "name": "Stratégie de contenu",
+              "description": "L'élaboration d'une stratégie de contenu : audit de l'existant, définition de la ligne éditoriale, formats de contenu et planification de la production",
+              "keyConcepts": [
+                "Aimants à prospects",
+                "Formulaires d'inscription",
+                "Pages de destination",
+                "Segmentation de listes",
+                "Marketing de permission"
+              ]
+            },
+            "ja": {
+              "name": "Eメール戦略とリスト構築",
+              "description": "メールリストの構築方法、セグメンテーション、パーミッションマーケティングを学ぶ",
+              "keyConcepts": [
+                "リードマグネット",
+                "オプトインフォーム",
+                "ランディングページ",
+                "リストセグメンテーション",
+                "許可型マーケティング"
+              ]
+            },
+            "cs": {
+              "name": "Budování e-mailového seznamu",
+              "description": "Naučte se etické a efektivní strategie pro růst kvalitního seznamu e-mailových odběratelů",
+              "keyConcepts": [
+                "Magnety na potenciální zákazníky",
+                "Přihlašovací formuláře",
+                "Vstupní stránky",
+                "Segmentace seznamů",
+                "Marketing na základě souhlasu"
+              ]
+            },
+            "hi": {
+              "name": "ईमेल सूची निर्माण",
+              "description": "ईमेल सूची बनाने, विभाजन और सदस्यता प्रबंधन की रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "लीड मैग्नेट",
+                "ऑप्ट-इन फ़ॉर्म",
+                "लैंडिंग पेज",
+                "सूची विभाजन",
+                "अनुमति-आधारित मार्केटिंग"
+              ]
+            },
+            "ar": {
+              "name": "بناء قائمة البريد الإلكتروني",
+              "description": "تعلّم استراتيجيات بناء قائمة بريد إلكتروني عالية الجودة بما في ذلك نماذج الاشتراك وعروض المحتوى القيّم والامتثال للوائح.",
+              "keyConcepts": [
+                "مغناطيس العملاء المحتملين",
+                "نماذج الاشتراك",
+                "صفحات الهبوط",
+                "تجزئة القوائم",
+                "التسويق القائم على الإذن"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Lead magnets",
+            "Opt-in forms",
+            "Landing pages",
+            "List segmentation",
+            "Permission-based marketing"
+          ]
+        },
+        {
+          "id": "email-campaign-design",
+          "translations": {
+            "en": {
+              "name": "Email Campaign Design",
+              "description": "Master the design and structure of high-performing emails, from subject lines to calls to action",
+              "keyConcepts": [
+                "Subject line optimization",
+                "Email layout and design",
+                "Responsive email templates",
+                "Personalization",
+                "Call to action placement"
+              ]
+            },
+            "ru": {
+              "name": "Дизайн email-кампаний",
+              "description": "Освойте дизайн и структуру высокоэффективных писем — от темы письма до призывов к действию",
+              "keyConcepts": [
+                "Оптимизация темы письма",
+                "Макет и дизайн писем",
+                "Адаптивные шаблоны писем",
+                "Персонализация",
+                "Размещение призыва к действию"
+              ]
+            },
+            "zh": {
+              "name": "邮件活动设计",
+              "description": "掌握高效电子邮件的设计和结构，从主题行到行动号召",
+              "keyConcepts": [
+                "主题行优化",
+                "邮件布局与设计",
+                "响应式邮件模板",
+                "个性化",
+                "行动号召放置"
+              ]
+            },
+            "es": {
+              "name": "Diseño de campañas de email",
+              "description": "Domine el diseño y la estructura de correos electrónicos de alto rendimiento, desde el asunto hasta el llamado a la acción",
+              "keyConcepts": [
+                "Optimización de líneas de asunto",
+                "Diseño y maquetación de correos",
+                "Plantillas de correo responsive",
+                "Personalización",
+                "Ubicación del llamado a la acción"
+              ]
+            },
+            "de": {
+              "name": "E-Mail-Kampagnengestaltung",
+              "description": "Gestalten Sie ansprechende E-Mails mit hohen Öffnungs- und Klickraten",
+              "keyConcepts": [
+                "Betreffzeilen-Optimierung",
+                "E-Mail-Layout und -Design",
+                "Responsive E-Mail-Vorlagen",
+                "Personalisierung",
+                "Call-to-Action-Platzierung"
+              ]
+            },
+            "fr": {
+              "name": "Blogging et contenu rédactionnel",
+              "description": "Les bonnes pratiques de rédaction web : articles optimisés SEO, storytelling, structure scannable et appels à l'action efficaces",
+              "keyConcepts": [
+                "Optimisation de l'objet",
+                "Mise en page et design des emails",
+                "Modèles d'emails responsifs",
+                "Personnalisation",
+                "Placement de l'appel à l'action"
+              ]
+            },
+            "ja": {
+              "name": "メールの設計と作成",
+              "description": "効果的な件名、本文構成、CTA設計、レスポンシブデザインの原則を学ぶ",
+              "keyConcepts": [
+                "件名の最適化",
+                "メールレイアウトとデザイン",
+                "レスポンシブメールテンプレート",
+                "パーソナライゼーション",
+                "行動喚起の配置"
+              ]
+            },
+            "cs": {
+              "name": "Design e-mailové kampaně",
+              "description": "Osvojte si design a strukturu vysoce výkonných e-mailů, od předmětů po výzvy k akci",
+              "keyConcepts": [
+                "Optimalizace předmětu",
+                "Rozložení a design e-mailů",
+                "Responzivní e-mailové šablony",
+                "Personalizace",
+                "Umístění výzvy k akci"
+              ]
+            },
+            "hi": {
+              "name": "ईमेल अभियान डिज़ाइन",
+              "description": "प्रभावी ईमेल डिज़ाइन, कॉपीराइटिंग और कॉल-टू-एक्शन रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "विषय पंक्ति अनुकूलन",
+                "ईमेल लेआउट और डिज़ाइन",
+                "रेस्पॉन्सिव ईमेल टेम्पलेट",
+                "वैयक्तिकरण",
+                "कार्रवाई के आह्वान का स्थान"
+              ]
+            },
+            "ar": {
+              "name": "تصميم حملات البريد الإلكتروني",
+              "description": "صمّم رسائل بريد إلكتروني فعّالة مع عناوين جذابة ومحتوى مقنع وأزرار دعوة للعمل واضحة وتصميم متجاوب.",
+              "keyConcepts": [
+                "تحسين سطر الموضوع",
+                "تخطيط وتصميم البريد الإلكتروني",
+                "قوالب بريد إلكتروني متجاوبة",
+                "التخصيص",
+                "موضع الدعوة إلى اتخاذ إجراء"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Subject line optimization",
+            "Email layout and design",
+            "Responsive email templates",
+            "Personalization",
+            "Call to action placement"
+          ]
+        },
+        {
+          "id": "ab-testing-for-email",
+          "translations": {
+            "en": {
+              "name": "A/B Testing for Email",
+              "description": "Learn how to run controlled experiments on email elements to continuously improve open rates and engagement",
+              "keyConcepts": [
+                "Hypothesis testing",
+                "Test variables",
+                "Statistical significance",
+                "Open rate optimization",
+                "Click rate optimization"
+              ]
+            },
+            "ru": {
+              "name": "A/B-тестирование для email",
+              "description": "Научитесь проводить контролируемые эксперименты с элементами писем для постоянного улучшения открываемости и вовлечённости",
+              "keyConcepts": [
+                "Тестирование гипотез",
+                "Тестируемые переменные",
+                "Статистическая значимость",
+                "Оптимизация открываемости",
+                "Оптимизация кликабельности"
+              ]
+            },
+            "zh": {
+              "name": "电子邮件A/B测试",
+              "description": "学习如何对邮件元素进行对照实验，以持续提高打开率和互动率",
+              "keyConcepts": [
+                "假设检验",
+                "测试变量",
+                "统计显著性",
+                "打开率优化",
+                "点击率优化"
+              ]
+            },
+            "es": {
+              "name": "Pruebas A/B para email",
+              "description": "Aprenda a realizar experimentos controlados sobre elementos del correo electrónico para mejorar continuamente las tasas de apertura e interacción",
+              "keyConcepts": [
+                "Prueba de hipótesis",
+                "Variables de prueba",
+                "Significancia estadística",
+                "Optimización de tasa de apertura",
+                "Optimización de tasa de clics"
+              ]
+            },
+            "de": {
+              "name": "A/B-Tests für E-Mail",
+              "description": "Optimieren Sie Ihre E-Mail-Kampagnen durch systematische A/B-Tests",
+              "keyConcepts": [
+                "Hypothesentests",
+                "Testvariablen",
+                "Statistische Signifikanz",
+                "Öffnungsratenoptimierung",
+                "Klickratenoptimierung"
+              ]
+            },
+            "fr": {
+              "name": "Vidéo et contenu multimédia",
+              "description": "La production de contenu vidéo, de podcasts et d'infographies pour diversifier les formats et toucher de nouvelles audiences",
+              "keyConcepts": [
+                "Test d'hypothèses",
+                "Variables de test",
+                "Signification statistique",
+                "Optimisation du taux d'ouverture",
+                "Optimisation du taux de clics"
+              ]
+            },
+            "ja": {
+              "name": "マーケティングオートメーション",
+              "description": "ドリップキャンペーン、トリガーメール、ワークフロー自動化の仕組みを理解する",
+              "keyConcepts": [
+                "仮説検定",
+                "テスト変数",
+                "統計的有意性",
+                "開封率の最適化",
+                "クリック率の最適化"
+              ]
+            },
+            "cs": {
+              "name": "A/B testování e-mailů",
+              "description": "Naučte se provádět kontrolované experimenty s prvky e-mailu k průběžnému zlepšování míry otevření a zapojení",
+              "keyConcepts": [
+                "Testování hypotéz",
+                "Testovací proměnné",
+                "Statistická významnost",
+                "Optimalizace míry otevření",
+                "Optimalizace míry prokliků"
+              ]
+            },
+            "hi": {
+              "name": "ईमेल के लिए A/B परीक्षण",
+              "description": "ईमेल विषय पंक्ति, सामग्री और डिज़ाइन के A/B परीक्षण तकनीकें सीखें",
+              "keyConcepts": [
+                "परिकल्पना परीक्षण",
+                "परीक्षण चर",
+                "सांख्यिकीय महत्व",
+                "ओपन रेट अनुकूलन",
+                "क्लिक रेट अनुकूलन"
+              ]
+            },
+            "ar": {
+              "name": "اختبار A/B للبريد الإلكتروني",
+              "description": "طبّق منهجية اختبار A/B لتحسين أداء حملات البريد الإلكتروني من خلال تجربة العناوين والمحتوى والتوقيت.",
+              "keyConcepts": [
+                "اختبار الفرضيات",
+                "متغيرات الاختبار",
+                "الدلالة الإحصائية",
+                "تحسين معدل الفتح",
+                "تحسين معدل النقر"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hypothesis testing",
+            "Test variables",
+            "Statistical significance",
+            "Open rate optimization",
+            "Click rate optimization"
+          ]
+        },
+        {
+          "id": "marketing-automation",
+          "translations": {
+            "en": {
+              "name": "Marketing Automation",
+              "description": "Explore marketing automation platforms and learn to build workflows that deliver the right message at the right time",
+              "keyConcepts": [
+                "Automation workflows",
+                "Trigger-based emails",
+                "Lead scoring",
+                "CRM integration",
+                "Behavioral targeting"
+              ]
+            },
+            "ru": {
+              "name": "Автоматизация маркетинга",
+              "description": "Изучите платформы автоматизации маркетинга и научитесь создавать сценарии, доставляющие нужное сообщение в нужное время",
+              "keyConcepts": [
+                "Автоматизированные рабочие процессы",
+                "Триггерные письма",
+                "Скоринг лидов",
+                "Интеграция с CRM",
+                "Поведенческий таргетинг"
+              ]
+            },
+            "zh": {
+              "name": "营销自动化",
+              "description": "探索营销自动化平台，学习构建在正确时间传递正确信息的工作流",
+              "keyConcepts": [
+                "自动化工作流程",
+                "触发式邮件",
+                "潜客评分",
+                "CRM集成",
+                "行为定向"
+              ]
+            },
+            "es": {
+              "name": "Automatización del marketing",
+              "description": "Explore las plataformas de automatización de marketing y aprenda a crear flujos que entreguen el mensaje adecuado en el momento preciso",
+              "keyConcepts": [
+                "Flujos de automatización",
+                "Correos basados en activadores",
+                "Puntuación de leads",
+                "Integración con CRM",
+                "Segmentación por comportamiento"
+              ]
+            },
+            "de": {
+              "name": "Marketing-Automatisierung",
+              "description": "Richten Sie automatisierte E-Mail-Sequenzen, Trigger-basierte Workflows und Lead-Nurturing-Kampagnen ein, die personalisierte Nachrichten zur richtigen Zeit versenden",
+              "keyConcepts": [
+                "Automatisierungs-Workflows",
+                "Trigger-basierte E-Mails",
+                "Lead-Scoring",
+                "CRM-Integration",
+                "Verhaltensbasiertes Targeting"
+              ]
+            },
+            "fr": {
+              "name": "Email marketing et automatisation",
+              "description": "La construction d'une liste de diffusion, la segmentation, les séquences automatisées et les bonnes pratiques pour maximiser les taux d'ouverture et de clic",
+              "keyConcepts": [
+                "Flux d'automatisation",
+                "Emails déclenchés",
+                "Scoring des leads",
+                "Intégration CRM",
+                "Ciblage comportemental"
+              ]
+            },
+            "ja": {
+              "name": "配信性とコンプライアンス",
+              "description": "迷惑メール対策、SPF/DKIM設定、CAN-SPAM/GDPR準拠の要件を学ぶ",
+              "keyConcepts": [
+                "自動化ワークフロー",
+                "トリガーメール",
+                "リードスコアリング",
+                "CRM連携",
+                "行動ターゲティング"
+              ]
+            },
+            "cs": {
+              "name": "Marketingová automatizace",
+              "description": "Prozkoumejte platformy marketingové automatizace a naučte se budovat pracovní postupy, které doručí správnou zprávu ve správný čas",
+              "keyConcepts": [
+                "Automatizační pracovní postupy",
+                "E-maily na základě spouštěčů",
+                "Hodnocení potenciálních zákazníků",
+                "Integrace s CRM",
+                "Behaviorální cílení"
+              ]
+            },
+            "hi": {
+              "name": "मार्केटिंग स्वचालन",
+              "description": "मार्केटिंग स्वचालन प्लेटफ़ॉर्म और वर्कफ़्लो बनाना सीखें",
+              "keyConcepts": [
+                "ऑटोमेशन वर्कफ़्लो",
+                "ट्रिगर-आधारित ईमेल",
+                "लीड स्कोरिंग",
+                "CRM एकीकरण",
+                "व्यवहार लक्ष्यीकरण"
+              ]
+            },
+            "ar": {
+              "name": "أتمتة التسويق",
+              "description": "أنشئ تدفقات عمل تسويقية آلية تُفعّل بناءً على سلوك المستخدم لتقديم الرسالة المناسبة في الوقت المناسب.",
+              "keyConcepts": [
+                "سير عمل الأتمتة",
+                "رسائل البريد المُفعَّلة",
+                "تسجيل نقاط العملاء المحتملين",
+                "تكامل إدارة علاقات العملاء",
+                "الاستهداف السلوكي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Automation workflows",
+            "Trigger-based emails",
+            "Lead scoring",
+            "CRM integration",
+            "Behavioral targeting"
+          ]
+        },
+        {
+          "id": "drip-campaigns",
+          "translations": {
+            "en": {
+              "name": "Drip Campaigns",
+              "description": "Design multi-step email sequences that nurture prospects through the sales funnel with timely, relevant content",
+              "keyConcepts": [
+                "Welcome sequences",
+                "Onboarding emails",
+                "Re-engagement campaigns",
+                "Sequence timing",
+                "Conversion optimization"
+              ]
+            },
+            "ru": {
+              "name": "Капельные кампании",
+              "description": "Создавайте многоэтапные email-последовательности, которые проводят потенциальных клиентов через воронку продаж с помощью своевременного и релевантного контента",
+              "keyConcepts": [
+                "Приветственные серии",
+                "Письма для адаптации",
+                "Кампании по возврату вовлечённости",
+                "Тайминг серий",
+                "Оптимизация конверсии"
+              ]
+            },
+            "zh": {
+              "name": "滴灌式营销活动",
+              "description": "设计多步骤邮件序列，通过及时、相关的内容引导潜在客户通过销售漏斗",
+              "keyConcepts": [
+                "欢迎序列",
+                "引导邮件",
+                "重新激活活动",
+                "序列时间规划",
+                "转化优化"
+              ]
+            },
+            "es": {
+              "name": "Campañas de goteo",
+              "description": "Diseñe secuencias de correo electrónico de múltiples pasos que guíen a los prospectos a través del embudo de ventas con contenido oportuno y relevante",
+              "keyConcepts": [
+                "Secuencias de bienvenida",
+                "Correos de incorporación",
+                "Campañas de reactivación",
+                "Temporización de secuencias",
+                "Optimización de conversión"
+              ]
+            },
+            "de": {
+              "name": "Automatisierte E-Mail-Serien",
+              "description": "Erstellen Sie automatisierte Nachrichtensequenzen zur Kundenpflege",
+              "keyConcepts": [
+                "Willkommenssequenzen",
+                "Onboarding-E-Mails",
+                "Re-Engagement-Kampagnen",
+                "Sequenz-Timing",
+                "Konversionsoptimierung"
+              ]
+            },
+            "fr": {
+              "name": "Inbound marketing et lead nurturing",
+              "description": "La méthodologie inbound : attirer par le contenu, convertir par les formulaires, conclure par le lead scoring et fidéliser par la valeur continue",
+              "keyConcepts": [
+                "Séquences de bienvenue",
+                "Emails d'intégration",
+                "Campagnes de réengagement",
+                "Timing des séquences",
+                "Optimisation de la conversion"
+              ]
+            },
+            "ja": {
+              "name": "メール分析と改善",
+              "description": "開封率・クリック率・コンバージョン率の分析とA/Bテストによる改善を学ぶ",
+              "keyConcepts": [
+                "ウェルカムシーケンス",
+                "オンボーディングメール",
+                "再エンゲージメントキャンペーン",
+                "シーケンスのタイミング",
+                "コンバージョン最適化"
+              ]
+            },
+            "cs": {
+              "name": "Kapkové kampaně",
+              "description": "Navrhněte vícekrokové e-mailové sekvence, které pečují o potenciální zákazníky prostřednictvím prodejního trychtýře s včasným a relevantním obsahem",
+              "keyConcepts": [
+                "Uvítací sekvence",
+                "Onboardingové e-maily",
+                "Kampaně pro opětovné zapojení",
+                "Načasování sekvence",
+                "Optimalizace konverze"
+              ]
+            },
+            "hi": {
+              "name": "ड्रिप अभियान",
+              "description": "स्वचालित ड्रिप ईमेल अनुक्रम और नर्चर अभियान बनाना सीखें",
+              "keyConcepts": [
+                "स्वागत अनुक्रम",
+                "ऑनबोर्डिंग ईमेल",
+                "पुन: जुड़ाव अभियान",
+                "अनुक्रम समय",
+                "रूपांतरण अनुकूलन"
+              ]
+            },
+            "ar": {
+              "name": "حملات التنقيط",
+              "description": "صمّم سلاسل رسائل بريد إلكتروني تلقائية تُرسل تدريجياً لرعاية العملاء المحتملين وتوجيههم عبر مراحل القمع.",
+              "keyConcepts": [
+                "سلاسل الترحيب",
+                "رسائل التهيئة",
+                "حملات إعادة التفاعل",
+                "توقيت التسلسل",
+                "تحسين التحويل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Welcome sequences",
+            "Onboarding emails",
+            "Re-engagement campaigns",
+            "Sequence timing",
+            "Conversion optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytics-and-data-driven-marketing",
+      "translations": {
+        "en": {
+          "name": "Analytics & Data-Driven Marketing",
+          "description": "Harness web analytics and data insights to measure performance, optimize campaigns, and make informed marketing decisions"
+        },
+        "ru": {
+          "name": "Аналитика и маркетинг на основе данных",
+          "description": "Используйте веб-аналитику и данные для измерения эффективности, оптимизации кампаний и принятия обоснованных маркетинговых решений"
+        },
+        "zh": {
+          "name": "分析与数据驱动营销",
+          "description": "利用网络分析和数据洞察来衡量绩效、优化活动并做出明智的营销决策"
+        },
+        "es": {
+          "name": "Analítica y marketing basado en datos",
+          "description": "Aproveche la analítica web y las perspectivas de datos para medir el rendimiento, optimizar campañas y tomar decisiones de marketing informadas"
+        },
+        "de": {
+          "name": "Webanalyse und datengestütztes Marketing",
+          "description": "Nutzen Sie Analysetools und Daten, um die Effektivität Ihrer Marketingmaßnahmen zu messen, zu verstehen und kontinuierlich zu verbessern"
+        },
+        "fr": {
+          "name": "Analyse et optimisation",
+          "description": "La mesure de la performance marketing par l'analyse des données, les outils d'analytique web et l'optimisation continue des campagnes"
+        },
+        "ja": {
+          "name": "ウェブアナリティクス",
+          "description": "Google Analyticsを中心としたウェブ解析の基礎とデータドリブンな意思決定を学ぶ"
+        },
+        "cs": {
+          "name": "Analytika a datově řízený marketing",
+          "description": "Využijte webovou analytiku a datové poznatky k měření výkonnosti, optimalizaci kampaní a informovanému marketingovému rozhodování"
+        },
+        "hi": {
+          "name": "एनालिटिक्स और डेटा-संचालित मार्केटिंग",
+          "description": "डिजिटल मार्केटिंग प्रदर्शन मापन और डेटा-संचालित निर्णय लेना सीखें"
+        },
+        "ar": {
+          "name": "التحليلات والتسويق القائم على البيانات",
+          "description": "استخدم أدوات التحليلات لقياس أداء الحملات وتتبّع التحويلات واتخاذ قرارات تسويقية مبنية على البيانات"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "web-analytics-fundamentals",
+          "translations": {
+            "en": {
+              "name": "Web Analytics Fundamentals",
+              "description": "Understand the core concepts of web analytics, including how data is collected, processed, and reported",
+              "keyConcepts": [
+                "Pageviews and sessions",
+                "Bounce rate",
+                "Traffic sources",
+                "User behavior flow",
+                "Dimensions and metrics"
+              ]
+            },
+            "ru": {
+              "name": "Основы веб-аналитики",
+              "description": "Поймите основные концепции веб-аналитики, включая сбор, обработку и представление данных",
+              "keyConcepts": [
+                "Просмотры страниц и сессии",
+                "Показатель отказов",
+                "Источники трафика",
+                "Поведенческий поток пользователей",
+                "Измерения и метрики"
+              ]
+            },
+            "zh": {
+              "name": "网络分析基础",
+              "description": "理解网络分析的核心概念，包括数据如何被收集、处理和报告",
+              "keyConcepts": [
+                "页面浏览量和会话",
+                "跳出率",
+                "流量来源",
+                "用户行为流",
+                "维度和指标"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de analítica web",
+              "description": "Comprenda los conceptos fundamentales de la analítica web, incluyendo cómo se recopilan, procesan y presentan los datos",
+              "keyConcepts": [
+                "Páginas vistas y sesiones",
+                "Tasa de rebote",
+                "Fuentes de tráfico",
+                "Flujo de comportamiento del usuario",
+                "Dimensiones y métricas"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Webanalyse",
+              "description": "Richten Sie Google Analytics ein und lernen Sie, Website-Traffic, Nutzerverhalten und Conversion-Pfade zu analysieren, um fundierte Marketingentscheidungen zu treffen",
+              "keyConcepts": [
+                "Seitenaufrufe und Sitzungen",
+                "Absprungrate",
+                "Traffic-Quellen",
+                "Nutzerverhaltensfluss",
+                "Dimensionen und Messwerte"
+              ]
+            },
+            "fr": {
+              "name": "Google Analytics et mesure d'audience",
+              "description": "La configuration et l'utilisation de Google Analytics : tableaux de bord, métriques clés, suivi des conversions et analyse du comportement des visiteurs",
+              "keyConcepts": [
+                "Pages vues et sessions",
+                "Taux de rebond",
+                "Sources de trafic",
+                "Flux de comportement utilisateur",
+                "Dimensions et métriques"
+              ]
+            },
+            "ja": {
+              "name": "Google Analyticsの基礎",
+              "description": "GA4の導入、基本指標、レポート画面の見方を学ぶ",
+              "keyConcepts": [
+                "ページビューとセッション",
+                "直帰率",
+                "トラフィックソース",
+                "ユーザー行動フロー",
+                "ディメンションと指標"
+              ]
+            },
+            "cs": {
+              "name": "Základy webové analytiky",
+              "description": "Pochopte klíčové koncepty webové analytiky, včetně způsobu sběru, zpracování a vykazování dat",
+              "keyConcepts": [
+                "Zobrazení stránek a relace",
+                "Míra okamžitého opuštění",
+                "Zdroje návštěvnosti",
+                "Tok chování uživatelů",
+                "Dimenze a metriky"
+              ]
+            },
+            "hi": {
+              "name": "वेब एनालिटिक्स के मूल सिद्धांत",
+              "description": "वेब एनालिटिक्स की मूल अवधारणाएँ, ट्रैफ़िक स्रोत और उपयोगकर्ता मीट्रिक्स सीखें",
+              "keyConcepts": [
+                "पेजव्यू और सत्र",
+                "बाउंस दर",
+                "ट्रैफ़िक स्रोत",
+                "उपयोगकर्ता व्यवहार प्रवाह",
+                "आयाम और मापदंड"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات تحليلات الويب",
+              "description": "تعلّم المفاهيم الأساسية لتحليلات الويب بما في ذلك الزيارات ومعدل الارتداد ومدة الجلسة ومسارات التنقل.",
+              "keyConcepts": [
+                "مشاهدات الصفحات والجلسات",
+                "معدل الارتداد",
+                "مصادر الزيارات",
+                "تدفق سلوك المستخدم",
+                "الأبعاد والمقاييس"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pageviews and sessions",
+            "Bounce rate",
+            "Traffic sources",
+            "User behavior flow",
+            "Dimensions and metrics"
+          ]
+        },
+        {
+          "id": "google-analytics",
+          "translations": {
+            "en": {
+              "name": "Google Analytics",
+              "description": "Learn to navigate and extract actionable insights from Google Analytics to understand user behavior and site performance",
+              "keyConcepts": [
+                "GA4 interface",
+                "Audience reports",
+                "Acquisition reports",
+                "Behavior reports",
+                "Custom dashboards",
+                "Event tracking"
+              ]
+            },
+            "ru": {
+              "name": "Google Аналитика",
+              "description": "Научитесь работать с Google Аналитикой и извлекать практические выводы для понимания поведения пользователей и эффективности сайта",
+              "keyConcepts": [
+                "Интерфейс GA4",
+                "Отчёты по аудитории",
+                "Отчёты по привлечению",
+                "Отчёты по поведению",
+                "Пользовательские панели",
+                "Отслеживание событий"
+              ]
+            },
+            "zh": {
+              "name": "Google Analytics",
+              "description": "学习使用Google Analytics导航并提取可操作的洞察，以了解用户行为和网站性能",
+              "keyConcepts": [
+                "GA4界面",
+                "受众报告",
+                "获客报告",
+                "行为报告",
+                "自定义面板",
+                "事件跟踪"
+              ]
+            },
+            "es": {
+              "name": "Google Analytics",
+              "description": "Aprenda a navegar y extraer información accionable de Google Analytics para comprender el comportamiento del usuario y el rendimiento del sitio",
+              "keyConcepts": [
+                "Interfaz de GA4",
+                "Informes de audiencia",
+                "Informes de adquisición",
+                "Informes de comportamiento",
+                "Paneles personalizados",
+                "Seguimiento de eventos"
+              ]
+            },
+            "de": {
+              "name": "Google Analytics",
+              "description": "Nutzen Sie Google Analytics zur Messung und Analyse Ihres Website-Traffics",
+              "keyConcepts": [
+                "GA4-Oberfläche",
+                "Zielgruppenberichte",
+                "Akquisitionsberichte",
+                "Verhaltensberichte",
+                "Benutzerdefinierte Dashboards",
+                "Ereignis-Tracking"
+              ]
+            },
+            "fr": {
+              "name": "Attribution et parcours multi-canal",
+              "description": "Les modèles d'attribution pour comprendre la contribution de chaque canal au parcours de conversion : dernier clic, linéaire, data-driven",
+              "keyConcepts": [
+                "Interface GA4",
+                "Rapports d'audience",
+                "Rapports d'acquisition",
+                "Rapports de comportement",
+                "Tableaux de bord personnalisés",
+                "Suivi des événements"
+              ]
+            },
+            "ja": {
+              "name": "トラフィック分析",
+              "description": "流入元の分類、UTMパラメータ、チャネル別のパフォーマンス分析を理解する",
+              "keyConcepts": [
+                "GA4インターフェース",
+                "オーディエンスレポート",
+                "集客レポート",
+                "行動レポート",
+                "カスタムダッシュボード",
+                "イベントトラッキング"
+              ]
+            },
+            "cs": {
+              "name": "Google Analytics",
+              "description": "Naučte se orientovat v Google Analytics a získávat využitelné poznatky o chování uživatelů a výkonnosti webu",
+              "keyConcepts": [
+                "Rozhraní GA4",
+                "Zprávy o publiku",
+                "Zprávy o akvizici",
+                "Zprávy o chování",
+                "Vlastní panely",
+                "Sledování událostí"
+              ]
+            },
+            "hi": {
+              "name": "Google Analytics",
+              "description": "Google Analytics सेटअप, रिपोर्ट और डेटा विश्लेषण सीखें",
+              "keyConcepts": [
+                "GA4 इंटरफ़ेस",
+                "दर्शक रिपोर्ट",
+                "अधिग्रहण रिपोर्ट",
+                "व्यवहार रिपोर्ट",
+                "कस्टम डैशबोर्ड",
+                "इवेंट ट्रैकिंग"
+              ]
+            },
+            "ar": {
+              "name": "تحليلات جوجل",
+              "description": "أتقن استخدام تحليلات جوجل لتتبّع حركة الزوار وسلوكهم ومصادر الزيارات وأداء الصفحات.",
+              "keyConcepts": [
+                "واجهة GA4",
+                "تقارير الجمهور",
+                "تقارير الاستحواذ",
+                "تقارير السلوك",
+                "لوحات معلومات مخصصة",
+                "تتبع الأحداث"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "GA4 interface",
+            "Audience reports",
+            "Acquisition reports",
+            "Behavior reports",
+            "Custom dashboards",
+            "Event tracking"
+          ]
+        },
+        {
+          "id": "conversion-tracking",
+          "translations": {
+            "en": {
+              "name": "Conversion Tracking",
+              "description": "Set up and manage conversion tracking to measure how effectively your marketing drives desired user actions",
+              "keyConcepts": [
+                "Goal setup",
+                "Conversion pixels",
+                "Funnel visualization",
+                "Micro and macro conversions",
+                "Tag management"
+              ]
+            },
+            "ru": {
+              "name": "Отслеживание конверсий",
+              "description": "Настройте и управляйте отслеживанием конверсий для измерения эффективности маркетинга в достижении целевых действий пользователей",
+              "keyConcepts": [
+                "Настройка целей",
+                "Пиксели конверсий",
+                "Визуализация воронки",
+                "Микро- и макроконверсии",
+                "Управление тегами"
+              ]
+            },
+            "zh": {
+              "name": "转化跟踪",
+              "description": "设置和管理转化跟踪，以衡量您的营销活动推动目标用户行为的效果",
+              "keyConcepts": [
+                "目标设置",
+                "转化像素",
+                "漏斗可视化",
+                "微观和宏观转化",
+                "标签管理"
+              ]
+            },
+            "es": {
+              "name": "Seguimiento de conversiones",
+              "description": "Configure y gestione el seguimiento de conversiones para medir cuán efectivamente su marketing impulsa las acciones deseadas del usuario",
+              "keyConcepts": [
+                "Configuración de objetivos",
+                "Píxeles de conversión",
+                "Visualización del embudo",
+                "Micro y macro conversiones",
+                "Gestión de etiquetas"
+              ]
+            },
+            "de": {
+              "name": "Conversion-Tracking",
+              "description": "Messen Sie Zielerreichungen und ordnen Sie Conversions den richtigen Kanälen zu",
+              "keyConcepts": [
+                "Zieleinrichtung",
+                "Conversion-Pixel",
+                "Trichtervisualisierung",
+                "Mikro- und Makrokonversionen",
+                "Tag-Management"
+              ]
+            },
+            "fr": {
+              "name": "Tests A/B et expérimentation",
+              "description": "La méthodologie des tests A/B pour optimiser les pages, les emails et les publicités : formulation d'hypothèses, taille d'échantillon et significativité statistique",
+              "keyConcepts": [
+                "Configuration des objectifs",
+                "Pixels de conversion",
+                "Visualisation de l'entonnoir",
+                "Micro et macro conversions",
+                "Gestion des balises"
+              ]
+            },
+            "ja": {
+              "name": "コンバージョントラッキング",
+              "description": "目標設定、イベント計測、コンバージョンファネルの分析方法を学ぶ",
+              "keyConcepts": [
+                "目標設定",
+                "コンバージョンピクセル",
+                "ファネル可視化",
+                "マイクロ・マクロコンバージョン",
+                "タグ管理"
+              ]
+            },
+            "cs": {
+              "name": "Sledování konverzí",
+              "description": "Nastavte a spravujte sledování konverzí k měření, jak efektivně váš marketing vede k požadovaným akcím uživatelů",
+              "keyConcepts": [
+                "Nastavení cílů",
+                "Konverzní pixely",
+                "Vizualizace trychtýře",
+                "Mikro a makro konverze",
+                "Správa značek"
+              ]
+            },
+            "hi": {
+              "name": "रूपांतरण ट्रैकिंग",
+              "description": "रूपांतरण ट्रैकिंग, लक्ष्य सेटअप और ई-कॉमर्स ट्रैकिंग को समझें",
+              "keyConcepts": [
+                "लक्ष्य सेटअप",
+                "रूपांतरण पिक्सेल",
+                "फ़नल विज़ुअलाइज़ेशन",
+                "सूक्ष्म और स्थूल रूपांतरण",
+                "टैग प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "تتبّع التحويلات",
+              "description": "أنشئ أهداف التحويل وتتبّعها عبر القنوات المختلفة لقياس فعالية الحملات والعائد على الاستثمار.",
+              "keyConcepts": [
+                "إعداد الأهداف",
+                "بكسلات التحويل",
+                "تصوير القمع",
+                "التحويلات الجزئية والكلية",
+                "إدارة العلامات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Goal setup",
+            "Conversion pixels",
+            "Funnel visualization",
+            "Micro and macro conversions",
+            "Tag management"
+          ]
+        },
+        {
+          "id": "attribution-models",
+          "translations": {
+            "en": {
+              "name": "Attribution Models",
+              "description": "Explore different models for attributing conversions to marketing touchpoints across the customer journey",
+              "keyConcepts": [
+                "Last-click attribution",
+                "First-click attribution",
+                "Multi-touch attribution",
+                "Data-driven attribution",
+                "Cross-channel attribution"
+              ]
+            },
+            "ru": {
+              "name": "Модели атрибуции",
+              "description": "Изучите различные модели атрибуции конверсий маркетинговым точкам контакта на протяжении пути клиента",
+              "keyConcepts": [
+                "Атрибуция по последнему клику",
+                "Атрибуция по первому клику",
+                "Мультиканальная атрибуция",
+                "Атрибуция на основе данных",
+                "Кросс-канальная атрибуция"
+              ]
+            },
+            "zh": {
+              "name": "归因模型",
+              "description": "探索将转化归因于客户旅程中各营销触点的不同模型",
+              "keyConcepts": [
+                "末次点击归因",
+                "首次点击归因",
+                "多触点归因",
+                "数据驱动归因",
+                "跨渠道归因"
+              ]
+            },
+            "es": {
+              "name": "Modelos de atribución",
+              "description": "Explore diferentes modelos para atribuir conversiones a los puntos de contacto de marketing a lo largo del recorrido del cliente",
+              "keyConcepts": [
+                "Atribución de último clic",
+                "Atribución de primer clic",
+                "Atribución multitoque",
+                "Atribución basada en datos",
+                "Atribución multicanal"
+              ]
+            },
+            "de": {
+              "name": "Attributionsmodelle",
+              "description": "Verstehen Sie verschiedene Attributionsmodelle und lernen Sie, den Beitrag einzelner Marketing-Touchpoints zum Gesamterfolg einer Kampagne korrekt zuzuordnen",
+              "keyConcepts": [
+                "Last-Click-Attribution",
+                "First-Click-Attribution",
+                "Multi-Touch-Attribution",
+                "Datengetriebene Attribution",
+                "Cross-Channel-Attribution"
+              ]
+            },
+            "fr": {
+              "name": "Tableaux de bord et reporting",
+              "description": "La création de tableaux de bord marketing avec les outils de reporting pour suivre les KPI et communiquer les résultats aux parties prenantes",
+              "keyConcepts": [
+                "Attribution au dernier clic",
+                "Attribution au premier clic",
+                "Attribution multi-touch",
+                "Attribution basée sur les données",
+                "Attribution cross-canal"
+              ]
+            },
+            "ja": {
+              "name": "ダッシュボードとレポート",
+              "description": "Looker Studio等を用いたカスタムダッシュボードとレポートの作成を学ぶ",
+              "keyConcepts": [
+                "ラストクリックアトリビューション",
+                "ファーストクリックアトリビューション",
+                "マルチタッチアトリビューション",
+                "データドリブンアトリビューション",
+                "クロスチャネルアトリビューション"
+              ]
+            },
+            "cs": {
+              "name": "Atribuční modely",
+              "description": "Prozkoumejte různé modely přiřazování konverzí k marketingovým kontaktním bodům na cestě zákazníka",
+              "keyConcepts": [
+                "Atribuce posledního kliknutí",
+                "Atribuce prvního kliknutí",
+                "Vícedotyková atribuce",
+                "Atribuce na základě dat",
+                "Atribuce napříč kanály"
+              ]
+            },
+            "hi": {
+              "name": "एट्रिब्यूशन मॉडल",
+              "description": "विभिन्न एट्रिब्यूशन मॉडलों और मार्केटिंग चैनल योगदान मापन को समझें",
+              "keyConcepts": [
+                "अंतिम-क्लिक एट्रिब्यूशन",
+                "प्रथम-क्लिक एट्रिब्यूशन",
+                "मल्टी-टच एट्रिब्यूशन",
+                "डेटा-संचालित एट्रिब्यूशन",
+                "क्रॉस-चैनल एट्रिब्यूशन"
+              ]
+            },
+            "ar": {
+              "name": "نماذج الإسناد",
+              "description": "افهم نماذج إسناد التحويل المختلفة — النقرة الأخيرة والأولى والخطي والتناقصي — لتقييم مساهمة كل قناة.",
+              "keyConcepts": [
+                "إسناد النقرة الأخيرة",
+                "إسناد النقرة الأولى",
+                "الإسناد متعدد اللمسات",
+                "الإسناد القائم على البيانات",
+                "الإسناد عبر القنوات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Last-click attribution",
+            "First-click attribution",
+            "Multi-touch attribution",
+            "Data-driven attribution",
+            "Cross-channel attribution"
+          ]
+        },
+        {
+          "id": "data-visualization-and-reporting",
+          "translations": {
+            "en": {
+              "name": "Data Visualization & Reporting",
+              "description": "Learn to present marketing data through clear visualizations and reports that drive strategic decision-making",
+              "keyConcepts": [
+                "Dashboard design",
+                "KPI reporting",
+                "Data storytelling",
+                "Visualization tools",
+                "Automated reports"
+              ]
+            },
+            "ru": {
+              "name": "Визуализация данных и отчётность",
+              "description": "Научитесь представлять маркетинговые данные через наглядные визуализации и отчёты, способствующие принятию стратегических решений",
+              "keyConcepts": [
+                "Дизайн панелей мониторинга",
+                "Отчётность по KPI",
+                "Сторителлинг данных",
+                "Инструменты визуализации",
+                "Автоматизированные отчёты"
+              ]
+            },
+            "zh": {
+              "name": "数据可视化与报告",
+              "description": "学习通过清晰的可视化和报告展示营销数据，推动战略决策",
+              "keyConcepts": [
+                "仪表板设计",
+                "KPI报告",
+                "数据叙事",
+                "可视化工具",
+                "自动化报告"
+              ]
+            },
+            "es": {
+              "name": "Visualización de datos e informes",
+              "description": "Aprenda a presentar datos de marketing mediante visualizaciones claras e informes que impulsen la toma de decisiones estratégicas",
+              "keyConcepts": [
+                "Diseño de paneles",
+                "Informes de KPI",
+                "Narración de datos",
+                "Herramientas de visualización",
+                "Informes automatizados"
+              ]
+            },
+            "de": {
+              "name": "Datenvisualisierung und Reporting",
+              "description": "Erstellen Sie aussagekräftige Berichte und Dashboards für Marketing-Entscheidungen",
+              "keyConcepts": [
+                "Dashboard-Design",
+                "KPI-Berichterstattung",
+                "Data Storytelling",
+                "Visualisierungstools",
+                "Automatisierte Berichte"
+              ]
+            },
+            "fr": {
+              "name": "Optimisation du taux de conversion (CRO)",
+              "description": "Les techniques d'optimisation de la conversion : analyse des parcours utilisateurs, identification des points de friction et amélioration continue des performances",
+              "keyConcepts": [
+                "Conception de tableaux de bord",
+                "Rapports KPI",
+                "Narration de données",
+                "Outils de visualisation",
+                "Rapports automatisés"
+              ]
+            },
+            "ja": {
+              "name": "KPIとROI分析",
+              "description": "デジタルマーケティングの主要KPIとROI算出方法を理解する",
+              "keyConcepts": [
+                "ダッシュボードデザイン",
+                "KPIレポーティング",
+                "データストーリーテリング",
+                "可視化ツール",
+                "自動レポート"
+              ]
+            },
+            "cs": {
+              "name": "Vizualizace dat a reporting",
+              "description": "Naučte se prezentovat marketingová data prostřednictvím přehledných vizualizací a reportů, které podporují strategické rozhodování",
+              "keyConcepts": [
+                "Návrh dashboardů",
+                "Reportování KPI",
+                "Příběhy z dat",
+                "Vizualizační nástroje",
+                "Automatizované reporty"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विज़ुअलाइज़ेशन और रिपोर्टिंग",
+              "description": "मार्केटिंग डैशबोर्ड बनाना और हितधारकों को रिपोर्ट प्रस्तुत करना सीखें",
+              "keyConcepts": [
+                "डैशबोर्ड डिज़ाइन",
+                "KPI रिपोर्टिंग",
+                "डेटा स्टोरीटेलिंग",
+                "विज़ुअलाइज़ेशन उपकरण",
+                "स्वचालित रिपोर्ट"
+              ]
+            },
+            "ar": {
+              "name": "تمثيل البيانات وإعداد التقارير",
+              "description": "أنشئ لوحات معلومات وتقارير بصرية واضحة لعرض نتائج التسويق وتوجيه القرارات الاستراتيجية.",
+              "keyConcepts": [
+                "تصميم لوحات المعلومات",
+                "تقارير مؤشرات الأداء",
+                "سرد قصة البيانات",
+                "أدوات التصور",
+                "التقارير المؤتمتة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Dashboard design",
+            "KPI reporting",
+            "Data storytelling",
+            "Visualization tools",
+            "Automated reports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy-and-emerging-trends",
+      "translations": {
+        "en": {
+          "name": "Strategy & Emerging Trends",
+          "description": "Integrate all digital marketing channels into a cohesive strategy and explore the latest trends shaping the future of marketing"
+        },
+        "ru": {
+          "name": "Стратегия и новые тренды",
+          "description": "Объедините все каналы цифрового маркетинга в целостную стратегию и изучите новейшие тенденции, формирующие будущее маркетинга"
+        },
+        "zh": {
+          "name": "战略与新兴趋势",
+          "description": "将所有数字营销渠道整合为统一战略，并探索塑造营销未来的最新趋势"
+        },
+        "es": {
+          "name": "Estrategia y tendencias emergentes",
+          "description": "Integre todos los canales de marketing digital en una estrategia cohesiva y explore las últimas tendencias que moldean el futuro del marketing"
+        },
+        "de": {
+          "name": "Strategie und aufkommende Trends",
+          "description": "Entwickeln Sie ganzheitliche Strategien und bleiben Sie über Marketingtrends informiert"
+        },
+        "fr": {
+          "name": "Tendances et stratégie avancée",
+          "description": "Les tendances émergentes et les stratégies avancées du marketing numérique : IA, marketing mobile, commerce social et protection des données"
+        },
+        "ja": {
+          "name": "デジタルマーケティング戦略と将来動向",
+          "description": "統合的なデジタル戦略の立案とAI、プライバシーなど最新動向を学ぶ"
+        },
+        "cs": {
+          "name": "Strategie a nové trendy",
+          "description": "Integrujte všechny kanály digitálního marketingu do ucelené strategie a prozkoumejte nejnovější trendy formující budoucnost marketingu"
+        },
+        "hi": {
+          "name": "रणनीति और उभरती प्रवृत्तियाँ",
+          "description": "एकीकृत डिजिटल रणनीतियाँ और विपणन में उभरती प्रौद्योगिकी प्रवृत्तियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الاستراتيجية والاتجاهات الناشئة",
+          "description": "ادمج القنوات التسويقية في حملات متكاملة واستكشف الاتجاهات الناشئة في التسويق عبر الهاتف المحمول والذكاء الاصطناعي والخصوصية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "integrated-campaigns",
+          "translations": {
+            "en": {
+              "name": "Integrated Campaigns",
+              "description": "Learn to plan and execute multi-channel marketing campaigns that deliver a unified brand experience",
+              "keyConcepts": [
+                "Cross-channel coordination",
+                "Campaign planning framework",
+                "Budget allocation",
+                "Message consistency",
+                "Campaign measurement"
+              ]
+            },
+            "ru": {
+              "name": "Интегрированные кампании",
+              "description": "Научитесь планировать и проводить мультиканальные маркетинговые кампании, обеспечивающие единый опыт взаимодействия с брендом",
+              "keyConcepts": [
+                "Кросс-канальная координация",
+                "Структура планирования кампании",
+                "Распределение бюджета",
+                "Согласованность сообщений",
+                "Измерение эффективности кампании"
+              ]
+            },
+            "zh": {
+              "name": "整合营销活动",
+              "description": "学习规划和执行多渠道营销活动，提供统一的品牌体验",
+              "keyConcepts": [
+                "跨渠道协调",
+                "活动规划框架",
+                "预算分配",
+                "信息一致性",
+                "活动效果衡量"
+              ]
+            },
+            "es": {
+              "name": "Campañas integradas",
+              "description": "Aprenda a planificar y ejecutar campañas de marketing multicanal que ofrezcan una experiencia de marca unificada",
+              "keyConcepts": [
+                "Coordinación multicanal",
+                "Marco de planificación de campañas",
+                "Asignación de presupuesto",
+                "Consistencia del mensaje",
+                "Medición de campañas"
+              ]
+            },
+            "de": {
+              "name": "Integrierte Kampagnen",
+              "description": "Koordinieren Sie kanalübergreifende Kampagnen für maximale Wirkung",
+              "keyConcepts": [
+                "Kanalübergreifende Koordination",
+                "Kampagnenplanungsrahmen",
+                "Budgetverteilung",
+                "Botschaftskonsistenz",
+                "Kampagnenmessung"
+              ]
+            },
+            "fr": {
+              "name": "Intelligence artificielle et marketing",
+              "description": "L'impact de l'IA sur le marketing : personnalisation à grande échelle, chatbots, création de contenu assistée et analyse prédictive du comportement client",
+              "keyConcepts": [
+                "Coordination cross-canal",
+                "Cadre de planification de campagne",
+                "Allocation budgétaire",
+                "Cohérence des messages",
+                "Mesure de campagne"
+              ]
+            },
+            "ja": {
+              "name": "統合マーケティング計画",
+              "description": "複数チャネルを横断した統合的なデジタルマーケティング計画の策定方法を学ぶ",
+              "keyConcepts": [
+                "クロスチャネル連携",
+                "キャンペーン計画フレームワーク",
+                "予算配分",
+                "メッセージの一貫性",
+                "キャンペーン効果測定"
+              ]
+            },
+            "cs": {
+              "name": "Integrované kampaně",
+              "description": "Naučte se plánovat a realizovat vícekanálové marketingové kampaně, které poskytují jednotný zážitek se značkou",
+              "keyConcepts": [
+                "Koordinace napříč kanály",
+                "Rámec plánování kampaní",
+                "Alokace rozpočtu",
+                "Konzistence sdělení",
+                "Měření kampaní"
+              ]
+            },
+            "hi": {
+              "name": "एकीकृत अभियान",
+              "description": "मल्टी-चैनल एकीकृत मार्केटिंग अभियान बनाने की रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "क्रॉस-चैनल समन्वय",
+                "अभियान योजना ढांचा",
+                "बजट आवंटन",
+                "संदेश एकरूपता",
+                "अभियान माप"
+              ]
+            },
+            "ar": {
+              "name": "الحملات المتكاملة",
+              "description": "صمّم حملات تسويقية متكاملة تنسّق الرسائل عبر قنوات متعددة لتحقيق تأثير أكبر وتجربة متّسقة.",
+              "keyConcepts": [
+                "التنسيق عبر القنوات",
+                "إطار تخطيط الحملات",
+                "تخصيص الميزانية",
+                "اتساق الرسائل",
+                "قياس الحملات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cross-channel coordination",
+            "Campaign planning framework",
+            "Budget allocation",
+            "Message consistency",
+            "Campaign measurement"
+          ]
+        },
+        {
+          "id": "mobile-marketing",
+          "translations": {
+            "en": {
+              "name": "Mobile Marketing",
+              "description": "Explore mobile-specific marketing strategies, including app marketing, SMS campaigns, and mobile-first design",
+              "keyConcepts": [
+                "Mobile-first approach",
+                "App store optimization",
+                "SMS marketing",
+                "Push notifications",
+                "Location-based marketing"
+              ]
+            },
+            "ru": {
+              "name": "Мобильный маркетинг",
+              "description": "Изучите маркетинговые стратегии для мобильных устройств, включая продвижение приложений, SMS-кампании и подход mobile-first",
+              "keyConcepts": [
+                "Подход mobile-first",
+                "Оптимизация для магазинов приложений",
+                "SMS-маркетинг",
+                "Push-уведомления",
+                "Геолокационный маркетинг"
+              ]
+            },
+            "zh": {
+              "name": "移动营销",
+              "description": "探索移动端特定的营销策略，包括应用营销、短信活动和移动优先设计",
+              "keyConcepts": [
+                "移动优先策略",
+                "应用商店优化",
+                "短信营销",
+                "推送通知",
+                "基于位置的营销"
+              ]
+            },
+            "es": {
+              "name": "Marketing móvil",
+              "description": "Explore estrategias de marketing específicas para dispositivos móviles, incluyendo marketing de aplicaciones, campañas SMS y diseño mobile-first",
+              "keyConcepts": [
+                "Enfoque mobile-first",
+                "Optimización de tiendas de apps",
+                "Marketing por SMS",
+                "Notificaciones push",
+                "Marketing basado en ubicación"
+              ]
+            },
+            "de": {
+              "name": "Mobile Marketing",
+              "description": "Optimieren Sie Ihre Marketingmaßnahmen für mobile Endgeräte und Apps",
+              "keyConcepts": [
+                "Mobile-First-Ansatz",
+                "App-Store-Optimierung",
+                "SMS-Marketing",
+                "Push-Benachrichtigungen",
+                "Standortbasiertes Marketing"
+              ]
+            },
+            "fr": {
+              "name": "Marketing mobile et applications",
+              "description": "Les stratégies spécifiques au mobile : notifications push, marketing par SMS, optimisation de l'expérience mobile et marketing des applications",
+              "keyConcepts": [
+                "Approche mobile-first",
+                "Optimisation des app stores",
+                "Marketing par SMS",
+                "Notifications push",
+                "Marketing géolocalisé"
+              ]
+            },
+            "ja": {
+              "name": "モバイルマーケティング",
+              "description": "モバイルファーストの戦略、アプリマーケティング、位置情報活用を学ぶ",
+              "keyConcepts": [
+                "モバイルファーストアプローチ",
+                "アプリストア最適化",
+                "SMSマーケティング",
+                "プッシュ通知",
+                "位置情報マーケティング"
+              ]
+            },
+            "cs": {
+              "name": "Mobilní marketing",
+              "description": "Prozkoumejte specifické strategie mobilního marketingu, včetně marketingu aplikací, SMS kampaní a designu orientovaného na mobilní zařízení",
+              "keyConcepts": [
+                "Přístup mobile-first",
+                "Optimalizace pro obchody s aplikacemi",
+                "SMS marketing",
+                "Push notifikace",
+                "Marketing na základě polohy"
+              ]
+            },
+            "hi": {
+              "name": "मोबाइल मार्केटिंग",
+              "description": "मोबाइल विज्ञापन, ऐप मार्केटिंग और मोबाइल-प्रथम रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "मोबाइल-फ़र्स्ट दृष्टिकोण",
+                "ऐप स्टोर ऑप्टिमाइज़ेशन",
+                "SMS मार्केटिंग",
+                "पुश नोटिफ़िकेशन",
+                "स्थान-आधारित मार्केटिंग"
+              ]
+            },
+            "ar": {
+              "name": "التسويق عبر الهاتف المحمول",
+              "description": "استكشف استراتيجيات التسويق عبر الهاتف المحمول بما في ذلك التطبيقات والرسائل النصية وتحسين تجربة المستخدم على الأجهزة المحمولة.",
+              "keyConcepts": [
+                "نهج الجوال أولاً",
+                "تحسين متجر التطبيقات",
+                "التسويق عبر الرسائل النصية",
+                "الإشعارات الفورية",
+                "التسويق القائم على الموقع"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Mobile-first approach",
+            "App store optimization",
+            "SMS marketing",
+            "Push notifications",
+            "Location-based marketing"
+          ]
+        },
+        {
+          "id": "ai-in-marketing",
+          "translations": {
+            "en": {
+              "name": "AI in Marketing",
+              "description": "Understand how artificial intelligence and machine learning are transforming marketing through personalization, automation, and predictive analytics",
+              "keyConcepts": [
+                "AI-powered personalization",
+                "Chatbots and conversational AI",
+                "Predictive analytics",
+                "Content generation",
+                "Programmatic advertising"
+              ]
+            },
+            "ru": {
+              "name": "ИИ в маркетинге",
+              "description": "Поймите, как искусственный интеллект и машинное обучение трансформируют маркетинг через персонализацию, автоматизацию и предиктивную аналитику",
+              "keyConcepts": [
+                "Персонализация на основе ИИ",
+                "Чат-боты и разговорный ИИ",
+                "Предиктивная аналитика",
+                "Генерация контента",
+                "Программатик-реклама"
+              ]
+            },
+            "zh": {
+              "name": "AI与营销",
+              "description": "了解人工智能和机器学习如何通过个性化、自动化和预测分析变革营销",
+              "keyConcepts": [
+                "AI驱动个性化",
+                "聊天机器人和对话式AI",
+                "预测分析",
+                "内容生成",
+                "程序化广告"
+              ]
+            },
+            "es": {
+              "name": "IA en el marketing",
+              "description": "Comprenda cómo la inteligencia artificial y el aprendizaje automático están transformando el marketing a través de la personalización, la automatización y la analítica predictiva",
+              "keyConcepts": [
+                "Personalización con IA",
+                "Chatbots e IA conversacional",
+                "Analítica predictiva",
+                "Generación de contenido",
+                "Publicidad programática"
+              ]
+            },
+            "de": {
+              "name": "KI im Marketing",
+              "description": "Nutzen Sie künstliche Intelligenz für Personalisierung, Chatbots und Predictive Analytics",
+              "keyConcepts": [
+                "KI-gestützte Personalisierung",
+                "Chatbots und konversationelle KI",
+                "Prädiktive Analytik",
+                "Content-Generierung",
+                "Programmatische Werbung"
+              ]
+            },
+            "fr": {
+              "name": "Commerce social et e-commerce",
+              "description": "L'intégration du commerce dans les réseaux sociaux, le social shopping et les stratégies de vente directe sur les plateformes numériques",
+              "keyConcepts": [
+                "Personnalisation par l'IA",
+                "Chatbots et IA conversationnelle",
+                "Analytique prédictive",
+                "Génération de contenu",
+                "Publicité programmatique"
+              ]
+            },
+            "ja": {
+              "name": "動画マーケティング",
+              "description": "YouTubeマーケティング、短尺動画、ライブ配信の活用戦略を学ぶ",
+              "keyConcepts": [
+                "AI活用パーソナライゼーション",
+                "チャットボットと会話型AI",
+                "予測分析",
+                "コンテンツ生成",
+                "プログラマティック広告"
+              ]
+            },
+            "cs": {
+              "name": "AI v marketingu",
+              "description": "Pochopte, jak umělá inteligence a strojové učení transformují marketing prostřednictvím personalizace, automatizace a prediktivní analytiky",
+              "keyConcepts": [
+                "Personalizace poháněná AI",
+                "Chatboti a konverzační AI",
+                "Prediktivní analytika",
+                "Generování obsahu",
+                "Programatická reklama"
+              ]
+            },
+            "hi": {
+              "name": "मार्केटिंग में AI",
+              "description": "विपणन में कृत्रिम बुद्धिमत्ता, चैटबॉट और वैयक्तिकरण के अनुप्रयोग सीखें",
+              "keyConcepts": [
+                "AI-संचालित वैयक्तिकरण",
+                "चैटबॉट और संवादात्मक AI",
+                "भविष्यसूचक विश्लेषण",
+                "सामग्री निर्माण",
+                "प्रोग्रामैटिक विज्ञापन"
+              ]
+            },
+            "ar": {
+              "name": "الذكاء الاصطناعي في التسويق",
+              "description": "تعرّف على تطبيقات الذكاء الاصطناعي في التسويق مثل التخصيص والتنبؤ بالسلوك وروبوتات المحادثة وإنشاء المحتوى.",
+              "keyConcepts": [
+                "التخصيص بالذكاء الاصطناعي",
+                "روبوتات المحادثة والذكاء الاصطناعي التحادثي",
+                "التحليلات التنبؤية",
+                "توليد المحتوى",
+                "الإعلان البرمجي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "AI-powered personalization",
+            "Chatbots and conversational AI",
+            "Predictive analytics",
+            "Content generation",
+            "Programmatic advertising"
+          ]
+        },
+        {
+          "id": "privacy-regulations",
+          "translations": {
+            "en": {
+              "name": "Privacy & Regulations",
+              "description": "Navigate the evolving landscape of data privacy laws and their impact on digital marketing practices",
+              "keyConcepts": [
+                "GDPR",
+                "Cookie consent",
+                "Third-party cookie deprecation",
+                "First-party data strategy",
+                "Privacy-first marketing"
+              ]
+            },
+            "ru": {
+              "name": "Конфиденциальность и регулирование",
+              "description": "Ориентируйтесь в меняющемся ландшафте законов о конфиденциальности данных и их влиянии на практики цифрового маркетинга",
+              "keyConcepts": [
+                "GDPR",
+                "Согласие на cookie",
+                "Отмена сторонних cookie",
+                "Стратегия данных первой стороны",
+                "Маркетинг с приоритетом конфиденциальности"
+              ]
+            },
+            "zh": {
+              "name": "隐私与法规",
+              "description": "应对不断变化的数据隐私法律环境及其对数字营销实践的影响",
+              "keyConcepts": [
+                "GDPR",
+                "Cookie同意",
+                "第三方Cookie淘汰",
+                "第一方数据策略",
+                "隐私优先营销"
+              ]
+            },
+            "es": {
+              "name": "Privacidad y regulaciones",
+              "description": "Navegue el cambiante panorama de las leyes de privacidad de datos y su impacto en las prácticas de marketing digital",
+              "keyConcepts": [
+                "GDPR",
+                "Consentimiento de cookies",
+                "Eliminación de cookies de terceros",
+                "Estrategia de datos propios",
+                "Marketing con privacidad prioritaria"
+              ]
+            },
+            "de": {
+              "name": "Datenschutz und Regulierung",
+              "description": "Beachten Sie DSGVO, Cookie-Richtlinien und weitere Datenschutzvorschriften im Marketing",
+              "keyConcepts": [
+                "GDPR",
+                "Cookie-Einwilligung",
+                "Abschaffung von Drittanbieter-Cookies",
+                "First-Party-Datenstrategie",
+                "Privacy-First-Marketing"
+              ]
+            },
+            "fr": {
+              "name": "Protection des données et conformité",
+              "description": "Le RGPD, la disparition des cookies tiers, le marketing respectueux de la vie privée et les nouvelles approches de ciblage sans données personnelles",
+              "keyConcepts": [
+                "RGPD",
+                "Consentement aux cookies",
+                "Suppression des cookies tiers",
+                "Stratégie de données propriétaires",
+                "Marketing axé sur la confidentialité"
+              ]
+            },
+            "ja": {
+              "name": "AIとマーケティングの未来",
+              "description": "AI、チャットボット、パーソナライゼーションなど最新テクノロジーの活用を探る",
+              "keyConcepts": [
+                "GDPR",
+                "Cookie同意",
+                "サードパーティCookieの廃止",
+                "ファーストパーティデータ戦略",
+                "プライバシーファーストマーケティング"
+              ]
+            },
+            "cs": {
+              "name": "Ochrana soukromí a regulace",
+              "description": "Orientujte se v měnícím se prostředí zákonů o ochraně osobních údajů a jejich dopadu na praktiky digitálního marketingu",
+              "keyConcepts": [
+                "GDPR",
+                "Souhlas s cookies",
+                "Ukončení cookies třetích stran",
+                "Strategie dat první strany",
+                "Marketing s důrazem na soukromí"
+              ]
+            },
+            "hi": {
+              "name": "गोपनीयता विनियमन",
+              "description": "GDPR, डेटा गोपनीयता कानूनों और मार्केटिंग अनुपालन को समझें",
+              "keyConcepts": [
+                "GDPR",
+                "कुकी सहमति",
+                "तृतीय-पक्ष कुकी समाप्ति",
+                "प्रथम-पक्ष डेटा रणनीति",
+                "गोपनीयता-प्रथम मार्केटिंग"
+              ]
+            },
+            "ar": {
+              "name": "الخصوصية والتنظيمات",
+              "description": "افهم قوانين حماية البيانات مثل GDPR وCCPA وتأثيرها على ممارسات التسويق الرقمي وجمع البيانات.",
+              "keyConcepts": [
+                "GDPR",
+                "موافقة ملفات تعريف الارتباط",
+                "إيقاف ملفات تعريف الارتباط للجهات الخارجية",
+                "استراتيجية بيانات الطرف الأول",
+                "التسويق القائم على الخصوصية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "GDPR",
+            "Cookie consent",
+            "Third-party cookie deprecation",
+            "First-party data strategy",
+            "Privacy-first marketing"
+          ]
+        },
+        {
+          "id": "brand-building-online",
+          "translations": {
+            "en": {
+              "name": "Brand Building Online",
+              "description": "Learn how to create, grow, and protect a strong brand identity in the digital space for long-term competitive advantage",
+              "keyConcepts": [
+                "Brand positioning",
+                "Digital brand identity",
+                "Reputation management",
+                "Brand storytelling",
+                "Brand equity measurement"
+              ]
+            },
+            "ru": {
+              "name": "Построение бренда онлайн",
+              "description": "Научитесь создавать, развивать и защищать сильную идентичность бренда в цифровом пространстве для долгосрочного конкурентного преимущества",
+              "keyConcepts": [
+                "Позиционирование бренда",
+                "Цифровая идентичность бренда",
+                "Управление репутацией",
+                "Сторителлинг бренда",
+                "Измерение капитала бренда"
+              ]
+            },
+            "zh": {
+              "name": "线上品牌建设",
+              "description": "学习如何在数字空间中创建、发展和保护强大的品牌形象，以获得长期竞争优势",
+              "keyConcepts": [
+                "品牌定位",
+                "数字品牌识别",
+                "声誉管理",
+                "品牌故事叙述",
+                "品牌资产衡量"
+              ]
+            },
+            "es": {
+              "name": "Construcción de marca en línea",
+              "description": "Aprenda a crear, desarrollar y proteger una identidad de marca sólida en el espacio digital para lograr una ventaja competitiva a largo plazo",
+              "keyConcepts": [
+                "Posicionamiento de marca",
+                "Identidad digital de marca",
+                "Gestión de reputación",
+                "Narrativa de marca",
+                "Medición del valor de marca"
+              ]
+            },
+            "de": {
+              "name": "Markenaufbau im Internet",
+              "description": "Entwickeln Sie eine starke digitale Markenidentität und pflegen Sie Ihre Online-Reputation",
+              "keyConcepts": [
+                "Markenpositionierung",
+                "Digitale Markenidentität",
+                "Reputationsmanagement",
+                "Markenstorytelling",
+                "Markenwertmessung"
+              ]
+            },
+            "fr": {
+              "name": "Élaboration d'un plan marketing intégré",
+              "description": "La synthèse des compétences acquises dans un plan marketing numérique complet : audit, stratégie, exécution, mesure et optimisation",
+              "keyConcepts": [
+                "Positionnement de marque",
+                "Identité numérique de marque",
+                "Gestion de la réputation",
+                "Storytelling de marque",
+                "Mesure du capital de marque"
+              ]
+            },
+            "ja": {
+              "name": "デジタルマーケティングのキャリア",
+              "description": "デジタルマーケティング分野の主要資格と多様なキャリアパスを概観する",
+              "keyConcepts": [
+                "ブランドポジショニング",
+                "デジタルブランドアイデンティティ",
+                "レピュテーション管理",
+                "ブランドストーリーテリング",
+                "ブランドエクイティ測定"
+              ]
+            },
+            "cs": {
+              "name": "Budování značky online",
+              "description": "Naučte se vytvořit, rozvíjet a chránit silnou identitu značky v digitálním prostoru pro dlouhodobou konkurenční výhodu",
+              "keyConcepts": [
+                "Pozicování značky",
+                "Digitální identita značky",
+                "Řízení reputace",
+                "Příběh značky",
+                "Měření hodnoty značky"
+              ]
+            },
+            "hi": {
+              "name": "ऑनलाइन ब्रांड निर्माण",
+              "description": "डिजिटल ब्रांड निर्माण, प्रतिष्ठा प्रबंधन और ब्रांड रणनीति सीखें",
+              "keyConcepts": [
+                "ब्रांड पोज़िशनिंग",
+                "डिजिटल ब्रांड पहचान",
+                "प्रतिष्ठा प्रबंधन",
+                "ब्रांड स्टोरीटेलिंग",
+                "ब्रांड इक्विटी माप"
+              ]
+            },
+            "ar": {
+              "name": "بناء العلامة التجارية عبر الإنترنت",
+              "description": "تعلّم كيفية بناء وتعزيز هوية العلامة التجارية عبر الإنترنت من خلال السرد القصصي والقيم والتجربة المتّسقة.",
+              "keyConcepts": [
+                "تحديد موقع العلامة التجارية",
+                "الهوية الرقمية للعلامة التجارية",
+                "إدارة السمعة",
+                "سرد قصة العلامة التجارية",
+                "قياس قيمة العلامة التجارية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Brand positioning",
+            "Digital brand identity",
+            "Reputation management",
+            "Brand storytelling",
+            "Brand equity measurement"
+          ]
+        }
+      ]
+    }
+  ]
+}

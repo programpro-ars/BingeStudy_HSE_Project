@@ -1,0 +1,4386 @@
+{
+  "id": "introduction-to-astronomy",
+  "translations": {
+    "en": {
+      "name": "Introduction to Astronomy",
+      "description": "Explore the universe from our solar system to distant galaxies, covering celestial mechanics, stellar evolution, and cosmology in a standard university astronomy course"
+    },
+    "ru": {
+      "name": "Введение в астрономию",
+      "description": "Исследуйте Вселенную от Солнечной системы до далёких галактик, изучая небесную механику, звёздную эволюцию и космологию в рамках стандартного университетского курса астрономии"
+    },
+    "zh": {
+      "name": "天文学导论",
+      "description": "从太阳系到遥远星系，全面探索宇宙，涵盖天体力学、恒星演化和宇宙学，遵循标准大学天文学课程体系"
+    },
+    "es": {
+      "name": "Introducción a la astronomía",
+      "description": "Explore el universo desde nuestro sistema solar hasta las galaxias lejanas, abarcando mecánica celeste, evolución estelar y cosmología en un curso universitario estándar de astronomía"
+    },
+    "de": {
+      "name": "Einführung in die Astronomie",
+      "description": "Erkunden Sie das Universum vom Sonnensystem bis zu fernen Galaxien, mit den Schwerpunkten Himmelsmechanik, Sternentwicklung und Kosmologie nach einem standardmäßigen Universitätskurs der Astronomie"
+    },
+    "fr": {
+      "name": "Introduction à l'astronomie",
+      "description": "Explorez l'univers, du système solaire aux galaxies lointaines, en couvrant la mécanique céleste, l'évolution stellaire et la cosmologie"
+    },
+    "ja": {
+      "name": "天文学入門",
+      "description": "太陽系から遠方の銀河まで宇宙を探求し、天体力学、恒星進化、宇宙論を網羅する標準的な大学天文学コース"
+    },
+    "cs": {
+      "name": "Úvod do astronomie",
+      "description": "Prozkoumejte vesmír od sluneční soustavy přes hvězdy a galaxie až po kosmologii a hledání mimozemského života"
+    },
+    "hi": {
+      "name": "खगोल विज्ञान का परिचय",
+      "description": "सौरमंडल, तारों, आकाशगंगाओं और ब्रह्मांड की उत्पत्ति व संरचना का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مقدمة في علم الفلك",
+      "description": "استكشاف الكون من المجموعة الشمسية إلى المجرات البعيدة، مع تغطية الميكانيكا السماوية وتطور النجوم وعلم الكونيات"
+    }
+  },
+  "category": "Science",
+  "iconEmoji": "🔭",
+  "iconImage": "assets/roadmaps/icons/introduction-to-astronomy.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "astronomy",
+    "space",
+    "planets",
+    "stars",
+    "galaxies",
+    "cosmology",
+    "solar system",
+    "universe",
+    "science"
+  ],
+  "sections": [
+    {
+      "id": "night-sky-celestial-mechanics",
+      "translations": {
+        "en": {
+          "name": "The Night Sky & Celestial Mechanics",
+          "description": "Understand how we observe the sky, the motions of celestial objects, and the fundamental laws governing orbital mechanics"
+        },
+        "ru": {
+          "name": "Ночное небо и небесная механика",
+          "description": "Поймите, как мы наблюдаем небо, движения небесных тел и фундаментальные законы орбитальной механики"
+        },
+        "zh": {
+          "name": "夜空与天体力学",
+          "description": "了解我们如何观测天空、天体的运动以及支配轨道力学的基本定律"
+        },
+        "es": {
+          "name": "El cielo nocturno y la mecánica celeste",
+          "description": "Comprenda cómo observamos el cielo, los movimientos de los cuerpos celestes y las leyes fundamentales que rigen la mecánica orbital"
+        },
+        "de": {
+          "name": "Der Nachthimmel und die Himmelsmechanik",
+          "description": "Verstehen Sie die Himmelsbeobachtung, die Bewegungen der Himmelskörper und die grundlegenden Gesetze der Bahnmechanik"
+        },
+        "fr": {
+          "name": "Le ciel nocturne et la mécanique céleste",
+          "description": "Apprenez à vous repérer dans le ciel nocturne, comprenez les mouvements célestes et découvrez les outils de l'astronomie"
+        },
+        "ja": {
+          "name": "夜空と天体力学",
+          "description": "天球座標系、地球の運動、天文観測の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Noční obloha a nebeská mechanika",
+          "description": "Naučte se orientovat na noční obloze a pochopte pohyby nebeských těles"
+        },
+        "hi": {
+          "name": "खगोल विज्ञान की नींव",
+          "description": "खगोल विज्ञान के इतिहास, प्रेक्षण विधियों और खगोलीय मापन की बुनियाद को समझें"
+        },
+        "ar": {
+          "name": "السماء ليلاً والميكانيكا السماوية",
+          "description": "فهم كيفية رصد السماء وحركات الأجرام السماوية والقوانين الأساسية للميكانيكا المدارية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "celestial-sphere-coordinate-systems",
+          "translations": {
+            "en": {
+              "name": "The Celestial Sphere & Coordinate Systems",
+              "description": "Learn how astronomers map the sky using the celestial sphere model, right ascension, declination, and altitude-azimuth coordinates",
+              "keyConcepts": [
+                "celestial sphere",
+                "right ascension",
+                "declination",
+                "altitude-azimuth system",
+                "celestial poles"
+              ]
+            },
+            "ru": {
+              "name": "Небесная сфера и системы координат",
+              "description": "Узнайте, как астрономы описывают небо с помощью модели небесной сферы, прямого восхождения, склонения и горизонтальных координат",
+              "keyConcepts": [
+                "небесная сфера",
+                "прямое восхождение",
+                "склонение",
+                "горизонтальная система координат",
+                "полюса мира"
+              ]
+            },
+            "zh": {
+              "name": "天球与坐标系",
+              "description": "学习天文学家如何使用天球模型、赤经、赤纬以及地平坐标系来描绘天空",
+              "keyConcepts": [
+                "天球",
+                "赤经",
+                "赤纬",
+                "地平坐标系",
+                "天极"
+              ]
+            },
+            "es": {
+              "name": "La esfera celeste y los sistemas de coordenadas",
+              "description": "Aprenda cómo los astrónomos cartografían el cielo usando el modelo de esfera celeste, la ascensión recta, la declinación y las coordenadas altitud-acimut",
+              "keyConcepts": [
+                "esfera celeste",
+                "ascensión recta",
+                "declinación",
+                "sistema altitud-acimut",
+                "polos celestes"
+              ]
+            },
+            "de": {
+              "name": "Die Himmelssphäre und Koordinatensysteme",
+              "description": "Lernen Sie, wie Astronomen den Himmel mithilfe der Himmelssphäre, Rektaszension, Deklination und Horizont-Koordinaten kartieren",
+              "keyConcepts": [
+                "Himmelskugel",
+                "Rektaszension",
+                "Deklination",
+                "Horizontal-Koordinatensystem",
+                "Himmelspole"
+              ]
+            },
+            "fr": {
+              "name": "La sphère céleste et les systèmes de coordonnées",
+              "description": "Comprenez la sphère céleste, les coordonnées équatoriales et horizontales, et le mouvement apparent des étoiles",
+              "keyConcepts": [
+                "sphère céleste",
+                "ascension droite",
+                "déclinaison",
+                "système altitude-azimut",
+                "pôles célestes"
+              ]
+            },
+            "ja": {
+              "name": "天球と座標系",
+              "description": "天球の概念、天球座標系、天体の見かけの動きを理解する",
+              "keyConcepts": [
+                "天球",
+                "赤経",
+                "赤緯",
+                "地平座標系",
+                "天の極"
+              ]
+            },
+            "cs": {
+              "name": "Nebeská sféra a souřadnicové systémy",
+              "description": "Naučte se, jak astronomové mapují oblohu pomocí modelu nebeské sféry, rektascenze, deklinace a souřadnic",
+              "keyConcepts": [
+                "nebeská sféra",
+                "rektascenze",
+                "deklinace",
+                "systém výška-azimut",
+                "nebeské póly"
+              ]
+            },
+            "hi": {
+              "name": "खगोल विज्ञान क्या है?",
+              "description": "खगोल विज्ञान का दायरा, शाखाएँ और ब्रह्मांड को समझने का महत्व",
+              "keyConcepts": [
+                "खगोलीय गोला",
+                "दक्षिणांश",
+                "क्रांतिवृत्त",
+                "क्षितिज-दिगंश प्रणाली",
+                "खगोलीय ध्रुव"
+              ]
+            },
+            "ar": {
+              "name": "الكرة السماوية وأنظمة الإحداثيات",
+              "description": "تعلُّم الكرة السماوية والإحداثيات الفلكية والأبراج وكيفية تحديد الأجرام السماوية",
+              "keyConcepts": [
+                "الكرة السماوية",
+                "المطلع المستقيم",
+                "الميل",
+                "نظام الارتفاع والسمت",
+                "القطبان السماويان"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "celestial sphere",
+            "right ascension",
+            "declination",
+            "altitude-azimuth system",
+            "celestial poles"
+          ]
+        },
+        {
+          "id": "seasons-and-earth-motions",
+          "translations": {
+            "en": {
+              "name": "Seasons & Earth's Motions",
+              "description": "Understand why seasons occur through Earth's axial tilt, orbital motion, and the concepts of solstices and equinoxes",
+              "keyConcepts": [
+                "axial tilt",
+                "solstice",
+                "equinox",
+                "ecliptic",
+                "precession"
+              ]
+            },
+            "ru": {
+              "name": "Времена года и движения Земли",
+              "description": "Поймите, почему происходит смена времён года благодаря наклону земной оси, орбитальному движению и понятиям солнцестояний и равноденствий",
+              "keyConcepts": [
+                "наклон оси",
+                "солнцестояние",
+                "равноденствие",
+                "эклиптика",
+                "прецессия"
+              ]
+            },
+            "zh": {
+              "name": "季节与地球运动",
+              "description": "理解地球自转轴倾斜、公转运动以及至点和分点如何导致四季更替",
+              "keyConcepts": [
+                "地轴倾斜",
+                "至日",
+                "分日",
+                "黄道",
+                "岁差"
+              ]
+            },
+            "es": {
+              "name": "Estaciones y movimientos de la Tierra",
+              "description": "Comprenda por qué ocurren las estaciones a través de la inclinación del eje terrestre, el movimiento orbital y los conceptos de solsticios y equinoccios",
+              "keyConcepts": [
+                "inclinación axial",
+                "solsticio",
+                "equinoccio",
+                "eclíptica",
+                "precesión"
+              ]
+            },
+            "de": {
+              "name": "Jahreszeiten und Erdbewegungen",
+              "description": "Verstehen Sie, warum Jahreszeiten durch die Achsneigung der Erde, ihre Umlaufbewegung sowie Sonnenwenden und Tagundnachtgleichen entstehen",
+              "keyConcepts": [
+                "Achsneigung",
+                "Sonnenwende",
+                "Tagundnachtgleiche",
+                "Ekliptik",
+                "Präzession"
+              ]
+            },
+            "fr": {
+              "name": "Saisons et mouvements de la Terre",
+              "description": "Explorez les causes des saisons, l'inclinaison de l'axe terrestre, la précession et les solstices",
+              "keyConcepts": [
+                "inclinaison axiale",
+                "solstice",
+                "équinoxe",
+                "écliptique",
+                "précession"
+              ]
+            },
+            "ja": {
+              "name": "季節と地球の運動",
+              "description": "地球の自転、公転、地軸の傾きと季節変化の関係を学ぶ",
+              "keyConcepts": [
+                "地軸の傾き",
+                "至点",
+                "分点",
+                "黄道",
+                "歳差運動"
+              ]
+            },
+            "cs": {
+              "name": "Roční období a pohyby Země",
+              "description": "Pochopte vznik ročních období díky sklonu zemské osy, oběhu Země a pojmy slunovrat a rovnodennost",
+              "keyConcepts": [
+                "sklon osy",
+                "slunovrat",
+                "rovnodennost",
+                "ekliptika",
+                "precese"
+              ]
+            },
+            "hi": {
+              "name": "खगोल विज्ञान का इतिहास",
+              "description": "प्राचीन खगोल विज्ञान से आधुनिक अंतरिक्ष युग तक का विकास",
+              "keyConcepts": [
+                "अक्षीय झुकाव",
+                "अयनांत",
+                "विषुव",
+                "क्रांतिवृत्त",
+                "अयन गति"
+              ]
+            },
+            "ar": {
+              "name": "الفصول وحركات الأرض",
+              "description": "فهم دوران الأرض وميل محورها ودورانها حول الشمس وتأثيرها على الفصول",
+              "keyConcepts": [
+                "ميل المحور",
+                "الانقلاب الشمسي",
+                "الاعتدال",
+                "مسار الشمس",
+                "الترنح"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "axial tilt",
+            "solstice",
+            "equinox",
+            "ecliptic",
+            "precession"
+          ]
+        },
+        {
+          "id": "eclipses-and-lunar-phases",
+          "translations": {
+            "en": {
+              "name": "Eclipses & Lunar Phases",
+              "description": "Explore the geometry behind solar and lunar eclipses, the phases of the Moon, and the role of orbital inclination",
+              "keyConcepts": [
+                "solar eclipse",
+                "lunar eclipse",
+                "umbra and penumbra",
+                "lunar phases",
+                "synodic month"
+              ]
+            },
+            "ru": {
+              "name": "Затмения и фазы Луны",
+              "description": "Изучите геометрию солнечных и лунных затмений, фазы Луны и роль наклона лунной орбиты",
+              "keyConcepts": [
+                "солнечное затмение",
+                "лунное затмение",
+                "тень и полутень",
+                "фазы Луны",
+                "синодический месяц"
+              ]
+            },
+            "zh": {
+              "name": "日食、月食与月相",
+              "description": "探索日食和月食背后的几何原理、月相变化以及轨道倾角的作用",
+              "keyConcepts": [
+                "日食",
+                "月食",
+                "本影与半影",
+                "月相",
+                "朔望月"
+              ]
+            },
+            "es": {
+              "name": "Eclipses y fases lunares",
+              "description": "Explore la geometría detrás de los eclipses solares y lunares, las fases de la Luna y el papel de la inclinación orbital",
+              "keyConcepts": [
+                "eclipse solar",
+                "eclipse lunar",
+                "umbra y penumbra",
+                "fases lunares",
+                "mes sinódico"
+              ]
+            },
+            "de": {
+              "name": "Finsternisse und Mondphasen",
+              "description": "Erforschen Sie die Geometrie hinter Sonnen- und Mondfinsternissen, die Mondphasen und die Rolle der Bahnneigung",
+              "keyConcepts": [
+                "Sonnenfinsternis",
+                "Mondfinsternis",
+                "Kernschatten und Halbschatten",
+                "Mondphasen",
+                "synodischer Monat"
+              ]
+            },
+            "fr": {
+              "name": "Éclipses et phases lunaires",
+              "description": "Étudiez les phases de la Lune et les mécanismes des éclipses solaires et lunaires",
+              "keyConcepts": [
+                "éclipse solaire",
+                "éclipse lunaire",
+                "ombre et pénombre",
+                "phases lunaires",
+                "mois synodique"
+              ]
+            },
+            "ja": {
+              "name": "日食・月食と月の満ち欠け",
+              "description": "月の位相変化、日食と月食の仕組みを理解する",
+              "keyConcepts": [
+                "日食",
+                "月食",
+                "本影と半影",
+                "月の満ち欠け",
+                "朔望月"
+              ]
+            },
+            "cs": {
+              "name": "Zatmění a fáze Měsíce",
+              "description": "Prozkoumejte geometrii slunečních a měsíčních zatmění, fáze Měsíce a vliv sklonu dráhy",
+              "keyConcepts": [
+                "zatmění Slunce",
+                "zatmění Měsíce",
+                "stín a polostín",
+                "fáze Měsíce",
+                "synodický měsíc"
+              ]
+            },
+            "hi": {
+              "name": "दूरदर्शी और प्रेक्षण",
+              "description": "दूरदर्शी के प्रकार, विद्युत चुंबकीय स्पेक्ट्रम और प्रेक्षण तकनीकें",
+              "keyConcepts": [
+                "सूर्य ग्रहण",
+                "चंद्र ग्रहण",
+                "प्रच्छाया और उपछाया",
+                "चंद्र कलाएँ",
+                "सिनोडिक मास"
+              ]
+            },
+            "ar": {
+              "name": "الكسوف والخسوف وأطوار القمر",
+              "description": "دراسة أطوار القمر والمد والجزر وأنواع الكسوف والخسوف وأسبابها",
+              "keyConcepts": [
+                "كسوف الشمس",
+                "خسوف القمر",
+                "الظل وشبه الظل",
+                "أطوار القمر",
+                "الشهر الاقتراني"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "solar eclipse",
+            "lunar eclipse",
+            "umbra and penumbra",
+            "lunar phases",
+            "synodic month"
+          ]
+        },
+        {
+          "id": "keplers-laws-orbital-mechanics",
+          "translations": {
+            "en": {
+              "name": "Kepler's Laws & Orbital Mechanics",
+              "description": "Study Kepler's three laws of planetary motion and Newton's law of universal gravitation as the foundation of orbital mechanics",
+              "keyConcepts": [
+                "Kepler's first law",
+                "Kepler's second law",
+                "Kepler's third law",
+                "universal gravitation",
+                "elliptical orbits",
+                "orbital period"
+              ]
+            },
+            "ru": {
+              "name": "Законы Кеплера и орбитальная механика",
+              "description": "Изучите три закона движения планет Кеплера и закон всемирного тяготения Ньютона как основу орбитальной механики",
+              "keyConcepts": [
+                "первый закон Кеплера",
+                "второй закон Кеплера",
+                "третий закон Кеплера",
+                "всемирное тяготение",
+                "эллиптические орбиты",
+                "орбитальный период"
+              ]
+            },
+            "zh": {
+              "name": "开普勒定律与轨道力学",
+              "description": "学习开普勒行星运动三定律和牛顿万有引力定律作为轨道力学的基础",
+              "keyConcepts": [
+                "开普勒第一定律",
+                "开普勒第二定律",
+                "开普勒第三定律",
+                "万有引力",
+                "椭圆轨道",
+                "轨道周期"
+              ]
+            },
+            "es": {
+              "name": "Leyes de Kepler y mecánica orbital",
+              "description": "Estudie las tres leyes del movimiento planetario de Kepler y la ley de gravitación universal de Newton como fundamento de la mecánica orbital",
+              "keyConcepts": [
+                "primera ley de Kepler",
+                "segunda ley de Kepler",
+                "tercera ley de Kepler",
+                "gravitación universal",
+                "órbitas elípticas",
+                "período orbital"
+              ]
+            },
+            "de": {
+              "name": "Kepler'sche Gesetze und Bahnmechanik",
+              "description": "Untersuchen Sie Keplers drei Gesetze der Planetenbewegung und Newtons Gravitationsgesetz als Grundlagen der Bahnmechanik",
+              "keyConcepts": [
+                "Keplers erstes Gesetz",
+                "Keplers zweites Gesetz",
+                "Keplers drittes Gesetz",
+                "Universalgravitation",
+                "Ellipsenbahnen",
+                "Umlaufzeit"
+              ]
+            },
+            "fr": {
+              "name": "Lois de Kepler et mécanique orbitale",
+              "description": "Apprenez les trois lois de Kepler, la gravitation de Newton et la mécanique des orbites planétaires",
+              "keyConcepts": [
+                "première loi de Kepler",
+                "deuxième loi de Kepler",
+                "troisième loi de Kepler",
+                "gravitation universelle",
+                "orbites elliptiques",
+                "période orbitale"
+              ]
+            },
+            "ja": {
+              "name": "ケプラーの法則と軌道力学",
+              "description": "ケプラーの三法則と天体の軌道運動を学ぶ",
+              "keyConcepts": [
+                "ケプラーの第一法則",
+                "ケプラーの第二法則",
+                "ケプラーの第三法則",
+                "万有引力",
+                "楕円軌道",
+                "公転周期"
+              ]
+            },
+            "cs": {
+              "name": "Keplerovy zákony a orbitální mechanika",
+              "description": "Studujte Keplerovy tři zákony pohybu planet a Newtonův zákon všeobecné gravitace jako základ orbitální mechaniky",
+              "keyConcepts": [
+                "Keplerův první zákon",
+                "Keplerův druhý zákon",
+                "Keplerův třetí zákon",
+                "univerzální gravitace",
+                "eliptické dráhy",
+                "oběžná doba"
+              ]
+            },
+            "hi": {
+              "name": "खगोलीय मापन",
+              "description": "दूरी, चमक, तरंगदैर्ध्य और खगोलीय इकाइयाँ",
+              "keyConcepts": [
+                "केपलर का प्रथम नियम",
+                "केपलर का द्वितीय नियम",
+                "केपलर का तृतीय नियम",
+                "सार्वत्रिक गुरुत्वाकर्षण",
+                "दीर्घवृत्तीय कक्षाएँ",
+                "कक्षीय अवधि"
+              ]
+            },
+            "ar": {
+              "name": "قوانين كبلر والميكانيكا المدارية",
+              "description": "فهم قوانين كبلر الثلاثة وقانون نيوتن في الجذب العام وميكانيكا المدارات",
+              "keyConcepts": [
+                "قانون كبلر الأول",
+                "قانون كبلر الثاني",
+                "قانون كبلر الثالث",
+                "الجاذبية الكونية",
+                "المدارات الإهليلجية",
+                "الفترة المدارية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Kepler's first law",
+            "Kepler's second law",
+            "Kepler's third law",
+            "universal gravitation",
+            "elliptical orbits",
+            "orbital period"
+          ]
+        },
+        {
+          "id": "telescopes-and-observing",
+          "translations": {
+            "en": {
+              "name": "Telescopes & Observational Techniques",
+              "description": "Learn how refracting, reflecting, and radio telescopes work, and how astronomers collect data across the electromagnetic spectrum",
+              "keyConcepts": [
+                "refracting telescope",
+                "reflecting telescope",
+                "radio telescope",
+                "electromagnetic spectrum",
+                "angular resolution"
+              ]
+            },
+            "ru": {
+              "name": "Телескопы и методы наблюдений",
+              "description": "Узнайте, как работают рефракторные, рефлекторные и радиотелескопы и как астрономы собирают данные по всему электромагнитному спектру",
+              "keyConcepts": [
+                "рефрактор",
+                "рефлектор",
+                "радиотелескоп",
+                "электромагнитный спектр",
+                "угловое разрешение"
+              ]
+            },
+            "zh": {
+              "name": "望远镜与观测技术",
+              "description": "了解折射望远镜、反射望远镜和射电望远镜的工作原理，以及天文学家如何在整个电磁波谱范围内收集数据",
+              "keyConcepts": [
+                "折射望远镜",
+                "反射望远镜",
+                "射电望远镜",
+                "电磁波谱",
+                "角分辨率"
+              ]
+            },
+            "es": {
+              "name": "Telescopios y técnicas de observación",
+              "description": "Aprenda cómo funcionan los telescopios refractores, reflectores y radiotelescopios, y cómo los astrónomos recopilan datos en todo el espectro electromagnético",
+              "keyConcepts": [
+                "telescopio refractor",
+                "telescopio reflector",
+                "radiotelescopio",
+                "espectro electromagnético",
+                "resolución angular"
+              ]
+            },
+            "de": {
+              "name": "Teleskope und Beobachtungstechniken",
+              "description": "Lernen Sie die Funktionsweise von Refraktoren, Reflektoren und Radioteleskopen und wie Astronomen Daten über das elektromagnetische Spektrum sammeln",
+              "keyConcepts": [
+                "Refraktor",
+                "Reflektor",
+                "Radioteleskop",
+                "elektromagnetisches Spektrum",
+                "Winkelauflösung"
+              ]
+            },
+            "fr": {
+              "name": "Télescopes et observation",
+              "description": "Découvrez les télescopes optiques, radio et spatiaux et comment ils collectent la lumière pour révéler l'univers",
+              "keyConcepts": [
+                "lunette astronomique",
+                "télescope réflecteur",
+                "radiotélescope",
+                "spectre électromagnétique",
+                "résolution angulaire"
+              ]
+            },
+            "ja": {
+              "name": "望遠鏡と観測技術",
+              "description": "光学望遠鏡、電波望遠鏡、多波長天文学の基礎を理解する",
+              "keyConcepts": [
+                "屈折望遠鏡",
+                "反射望遠鏡",
+                "電波望遠鏡",
+                "電磁スペクトル",
+                "角分解能"
+              ]
+            },
+            "cs": {
+              "name": "Dalekohledy a pozorovací techniky",
+              "description": "Pochopte princip čočkových, zrcadlových a rádiových dalekohledů a sběr dat napříč elektromagnetickým spektrem",
+              "keyConcepts": [
+                "refraktor",
+                "reflektor",
+                "radioteleskop",
+                "elektromagnetické spektrum",
+                "úhlové rozlišení"
+              ]
+            },
+            "hi": {
+              "name": "खगोलीय गोला",
+              "description": "तारामंडल, क्रांतिवृत्त, खगोलीय निर्देशांक और आकाश प्रेक्षण",
+              "keyConcepts": [
+                "अपवर्तक दूरदर्शी",
+                "परावर्तक दूरदर्शी",
+                "रेडियो दूरदर्शी",
+                "विद्युत चुम्बकीय वर्णक्रम",
+                "कोणीय विभेदन"
+              ]
+            },
+            "ar": {
+              "name": "التلسكوبات والرصد",
+              "description": "تعلُّم أنواع التلسكوبات وخصائصها وتقنيات الرصد الفلكي",
+              "keyConcepts": [
+                "التلسكوب الكاسر",
+                "التلسكوب العاكس",
+                "التلسكوب الراديوي",
+                "الطيف الكهرومغناطيسي",
+                "الدقة الزاوية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "refracting telescope",
+            "reflecting telescope",
+            "radio telescope",
+            "electromagnetic spectrum",
+            "angular resolution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-solar-system",
+      "translations": {
+        "en": {
+          "name": "The Solar System",
+          "description": "Survey the Sun and its family of planets, moons, asteroids, and comets, understanding their formation and characteristics"
+        },
+        "ru": {
+          "name": "Солнечная система",
+          "description": "Обзор Солнца и его семейства планет, спутников, астероидов и комет с пониманием их формирования и характеристик"
+        },
+        "zh": {
+          "name": "太阳系",
+          "description": "概览太阳及其行星、卫星、小行星和彗星家族，了解它们的形成过程和特征"
+        },
+        "es": {
+          "name": "El sistema solar",
+          "description": "Recorra el Sol y su familia de planetas, lunas, asteroides y cometas, comprendiendo su formación y características"
+        },
+        "de": {
+          "name": "Das Sonnensystem",
+          "description": "Erkunden Sie unsere kosmische Nachbarschaft, von der Sonne und den Planeten bis zu Monden, Asteroiden und Kometen"
+        },
+        "fr": {
+          "name": "Le système solaire",
+          "description": "Explorez le Soleil, les planètes, les lunes, les astéroïdes et les comètes qui composent notre système solaire"
+        },
+        "ja": {
+          "name": "太陽系",
+          "description": "太陽系の構造、惑星の特徴、小天体を学ぶ"
+        },
+        "cs": {
+          "name": "Sluneční soustava",
+          "description": "Prozkoumejte Slunce, planety, měsíce a malá tělesa naší sluneční soustavy"
+        },
+        "hi": {
+          "name": "सौरमंडल",
+          "description": "सूर्य, ग्रहों, चंद्रमाओं और सौरमंडल के अन्य पिंडों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "المجموعة الشمسية",
+          "description": "استكشاف الشمس والكواكب والأقمار والأجرام الصغيرة في مجموعتنا الشمسية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "the-sun-solar-activity",
+          "translations": {
+            "en": {
+              "name": "The Sun & Solar Activity",
+              "description": "Study the Sun's structure, energy production through nuclear fusion, sunspots, solar flares, and the solar wind",
+              "keyConcepts": [
+                "solar structure",
+                "nuclear fusion",
+                "sunspots",
+                "solar flares",
+                "solar wind",
+                "solar cycle"
+              ]
+            },
+            "ru": {
+              "name": "Солнце и солнечная активность",
+              "description": "Изучите строение Солнца, выработку энергии через термоядерный синтез, солнечные пятна, вспышки и солнечный ветер",
+              "keyConcepts": [
+                "строение Солнца",
+                "ядерный синтез",
+                "солнечные пятна",
+                "солнечные вспышки",
+                "солнечный ветер",
+                "солнечный цикл"
+              ]
+            },
+            "zh": {
+              "name": "太阳与太阳活动",
+              "description": "研究太阳的结构、通过核聚变产生能量的过程、太阳黑子、太阳耀斑和太阳风",
+              "keyConcepts": [
+                "太阳结构",
+                "核聚变",
+                "太阳黑子",
+                "太阳耀斑",
+                "太阳风",
+                "太阳周期"
+              ]
+            },
+            "es": {
+              "name": "El Sol y la actividad solar",
+              "description": "Estudie la estructura del Sol, la producción de energía por fusión nuclear, las manchas solares, las erupciones solares y el viento solar",
+              "keyConcepts": [
+                "estructura solar",
+                "fusión nuclear",
+                "manchas solares",
+                "erupciones solares",
+                "viento solar",
+                "ciclo solar"
+              ]
+            },
+            "de": {
+              "name": "Die Sonne und Sonnenaktivität",
+              "description": "Untersuchen Sie den Aufbau der Sonne, die Energieerzeugung durch Kernfusion, Sonnenflecken, Sonneneruptionen und den Sonnenwind",
+              "keyConcepts": [
+                "Sonnenstruktur",
+                "Kernfusion",
+                "Sonnenflecken",
+                "Sonneneruptionen",
+                "Sonnenwind",
+                "Sonnenzyklus"
+              ]
+            },
+            "fr": {
+              "name": "Le Soleil et l'activité solaire",
+              "description": "Explorez les couches du Soleil, la fusion nucléaire, les taches solaires, les éruptions et le vent solaire",
+              "keyConcepts": [
+                "structure solaire",
+                "fusion nucléaire",
+                "taches solaires",
+                "éruptions solaires",
+                "vent solaire",
+                "cycle solaire"
+              ]
+            },
+            "ja": {
+              "name": "太陽と太陽活動",
+              "description": "太陽の内部構造、核融合、太陽風、太陽活動周期を理解する",
+              "keyConcepts": [
+                "太陽の構造",
+                "核融合",
+                "黒点",
+                "太陽フレア",
+                "太陽風",
+                "太陽活動周期"
+              ]
+            },
+            "cs": {
+              "name": "Slunce a sluneční aktivita",
+              "description": "Studujte strukturu Slunce, výrobu energie termonukleární fúzí, sluneční skvrny, erupce a sluneční vítr",
+              "keyConcepts": [
+                "struktura Slunce",
+                "jaderná fúze",
+                "sluneční skvrny",
+                "sluneční erupce",
+                "sluneční vítr",
+                "sluneční cyklus"
+              ]
+            },
+            "hi": {
+              "name": "सौरमंडल का निर्माण",
+              "description": "नीहारिका परिकल्पना और सौरमंडल की उत्पत्ति",
+              "keyConcepts": [
+                "सौर संरचना",
+                "नाभिकीय संलयन",
+                "सौर कलंक",
+                "सौर ज्वालाएँ",
+                "सौर पवन",
+                "सौर चक्र"
+              ]
+            },
+            "ar": {
+              "name": "الشمس والنشاط الشمسي",
+              "description": "دراسة بنية الشمس والاندماج النووي والدورة الشمسية والرياح الشمسية",
+              "keyConcepts": [
+                "بنية الشمس",
+                "الاندماج النووي",
+                "البقع الشمسية",
+                "التوهجات الشمسية",
+                "الرياح الشمسية",
+                "الدورة الشمسية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "solar structure",
+            "nuclear fusion",
+            "sunspots",
+            "solar flares",
+            "solar wind",
+            "solar cycle"
+          ]
+        },
+        {
+          "id": "terrestrial-planets",
+          "translations": {
+            "en": {
+              "name": "Terrestrial Planets",
+              "description": "Compare the geology, atmospheres, and surface conditions of Mercury, Venus, Earth, and Mars",
+              "keyConcepts": [
+                "Mercury",
+                "Venus",
+                "Earth",
+                "Mars",
+                "planetary differentiation",
+                "greenhouse effect"
+              ]
+            },
+            "ru": {
+              "name": "Планеты земной группы",
+              "description": "Сравните геологию, атмосферы и условия на поверхности Меркурия, Венеры, Земли и Марса",
+              "keyConcepts": [
+                "Меркурий",
+                "Венера",
+                "Земля",
+                "Марс",
+                "планетарная дифференциация",
+                "парниковый эффект"
+              ]
+            },
+            "zh": {
+              "name": "类地行星",
+              "description": "比较水星、金星、地球和火星的地质结构、大气层和地表条件",
+              "keyConcepts": [
+                "水星",
+                "金星",
+                "地球",
+                "火星",
+                "行星分化",
+                "温室效应"
+              ]
+            },
+            "es": {
+              "name": "Planetas terrestres",
+              "description": "Compare la geología, las atmósferas y las condiciones superficiales de Mercurio, Venus, la Tierra y Marte",
+              "keyConcepts": [
+                "Mercurio",
+                "Venus",
+                "Tierra",
+                "Marte",
+                "diferenciación planetaria",
+                "efecto invernadero"
+              ]
+            },
+            "de": {
+              "name": "Gesteinsplaneten",
+              "description": "Vergleichen Sie Geologie, Atmosphären und Oberflächenbedingungen von Merkur, Venus, Erde und Mars",
+              "keyConcepts": [
+                "Merkur",
+                "Venus",
+                "Erde",
+                "Mars",
+                "planetare Differenzierung",
+                "Treibhauseffekt"
+              ]
+            },
+            "fr": {
+              "name": "Planètes telluriques",
+              "description": "Comparez Mercure, Vénus, la Terre et Mars : géologie, atmosphères et exploration spatiale",
+              "keyConcepts": [
+                "Mercure",
+                "Vénus",
+                "Terre",
+                "Mars",
+                "différenciation planétaire",
+                "effet de serre"
+              ]
+            },
+            "ja": {
+              "name": "地球型惑星",
+              "description": "水星、金星、地球、火星の特徴と地質を比較する",
+              "keyConcepts": [
+                "水星",
+                "金星",
+                "地球",
+                "火星",
+                "惑星分化",
+                "温室効果"
+              ]
+            },
+            "cs": {
+              "name": "Terestrické planety",
+              "description": "Porovnejte Merkur, Venuši, Zemi a Mars — jejich stavbu, atmosféry a povrchy",
+              "keyConcepts": [
+                "Merkur",
+                "Venuše",
+                "Země",
+                "Mars",
+                "planetární diferenciace",
+                "skleníkový efekt"
+              ]
+            },
+            "hi": {
+              "name": "आंतरिक ग्रह",
+              "description": "बुध, शुक्र, पृथ्वी और मंगल: संरचना और विशेषताएँ",
+              "keyConcepts": [
+                "बुध",
+                "शुक्र",
+                "पृथ्वी",
+                "मंगल",
+                "ग्रहीय विभेदन",
+                "ग्रीनहाउस प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "الكواكب الصخرية",
+              "description": "استكشاف عطارد والزهرة والأرض والمريخ وخصائصها الجيولوجية والجوية",
+              "keyConcepts": [
+                "عطارد",
+                "الزهرة",
+                "الأرض",
+                "المريخ",
+                "التمايز الكوكبي",
+                "تأثير الاحتباس الحراري"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars",
+            "planetary differentiation",
+            "greenhouse effect"
+          ]
+        },
+        {
+          "id": "gas-ice-giants",
+          "translations": {
+            "en": {
+              "name": "Gas & Ice Giants",
+              "description": "Explore Jupiter, Saturn, Uranus, and Neptune, their ring systems, atmospheric dynamics, and internal structure",
+              "keyConcepts": [
+                "Jupiter",
+                "Saturn",
+                "Uranus",
+                "Neptune",
+                "ring systems",
+                "Great Red Spot"
+              ]
+            },
+            "ru": {
+              "name": "Газовые и ледяные гиганты",
+              "description": "Исследуйте Юпитер, Сатурн, Уран и Нептун, их кольцевые системы, атмосферную динамику и внутреннее строение",
+              "keyConcepts": [
+                "Юпитер",
+                "Сатурн",
+                "Уран",
+                "Нептун",
+                "кольцевые системы",
+                "Большое красное пятно"
+              ]
+            },
+            "zh": {
+              "name": "气态巨行星与冰巨星",
+              "description": "探索木星、土星、天王星和海王星的环系统、大气动力学和内部结构",
+              "keyConcepts": [
+                "木星",
+                "土星",
+                "天王星",
+                "海王星",
+                "环系统",
+                "大红斑"
+              ]
+            },
+            "es": {
+              "name": "Gigantes gaseosos y helados",
+              "description": "Explore Júpiter, Saturno, Urano y Neptuno, sus sistemas de anillos, su dinámica atmosférica y su estructura interna",
+              "keyConcepts": [
+                "Júpiter",
+                "Saturno",
+                "Urano",
+                "Neptuno",
+                "sistemas de anillos",
+                "Gran Mancha Roja"
+              ]
+            },
+            "de": {
+              "name": "Gas- und Eisriesen",
+              "description": "Erkunden Sie Jupiter, Saturn, Uranus und Neptun, ihre Ringsysteme, atmosphärischen Dynamiken und ihren inneren Aufbau",
+              "keyConcepts": [
+                "Jupiter",
+                "Saturn",
+                "Uranus",
+                "Neptun",
+                "Ringsysteme",
+                "Großer Roter Fleck"
+              ]
+            },
+            "fr": {
+              "name": "Géantes gazeuses et glacées",
+              "description": "Explorez Jupiter, Saturne, Uranus et Neptune, leurs systèmes d'anneaux et leurs propriétés atmosphériques",
+              "keyConcepts": [
+                "Jupiter",
+                "Saturne",
+                "Uranus",
+                "Neptune",
+                "systèmes d'anneaux",
+                "Grande Tache rouge"
+              ]
+            },
+            "ja": {
+              "name": "巨大ガス惑星と氷惑星",
+              "description": "木星、土星、天王星、海王星の構造と特徴を学ぶ",
+              "keyConcepts": [
+                "木星",
+                "土星",
+                "天王星",
+                "海王星",
+                "環系",
+                "大赤斑"
+              ]
+            },
+            "cs": {
+              "name": "Plynní a ledoví obři",
+              "description": "Prozkoumejte Jupiter, Saturn, Uran a Neptun, jejich prstencové systémy, atmosférickou dynamiku a vnitřní stavbu",
+              "keyConcepts": [
+                "Jupiter",
+                "Saturn",
+                "Uran",
+                "Neptun",
+                "prstencové systémy",
+                "Velká rudá skvrna"
+              ]
+            },
+            "hi": {
+              "name": "बाहरी ग्रह",
+              "description": "बृहस्पति, शनि, यूरेनस और नेपच्यून: गैस और बर्फ दानव",
+              "keyConcepts": [
+                "बृहस्पति",
+                "शनि",
+                "अरुण",
+                "वरुण",
+                "वलय प्रणालियाँ",
+                "महान लाल धब्बा"
+              ]
+            },
+            "ar": {
+              "name": "الكواكب الغازية والجليدية العملاقة",
+              "description": "دراسة المشتري وزحل وأورانوس ونبتون وأغلفتها الجوية وحلقاتها",
+              "keyConcepts": [
+                "المشتري",
+                "زحل",
+                "أورانوس",
+                "نبتون",
+                "أنظمة الحلقات",
+                "البقعة الحمراء العظيمة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune",
+            "ring systems",
+            "Great Red Spot"
+          ]
+        },
+        {
+          "id": "moons-and-tidal-forces",
+          "translations": {
+            "en": {
+              "name": "Moons & Tidal Forces",
+              "description": "Examine notable moons in the solar system, including Europa, Titan, and our own Moon, and the physics of tidal interactions",
+              "keyConcepts": [
+                "tidal forces",
+                "tidal locking",
+                "Europa",
+                "Titan",
+                "Io",
+                "tidal heating"
+              ]
+            },
+            "ru": {
+              "name": "Спутники и приливные силы",
+              "description": "Рассмотрите примечательные спутники Солнечной системы — Европу, Титан и нашу Луну — а также физику приливных взаимодействий",
+              "keyConcepts": [
+                "приливные силы",
+                "приливный захват",
+                "Европа",
+                "Титан",
+                "Ио",
+                "приливный нагрев"
+              ]
+            },
+            "zh": {
+              "name": "卫星与潮汐力",
+              "description": "考察太阳系中著名的卫星，包括欧罗巴、土卫六和月球，以及潮汐相互作用的物理学",
+              "keyConcepts": [
+                "潮汐力",
+                "潮汐锁定",
+                "欧罗巴",
+                "泰坦",
+                "木卫一",
+                "潮汐加热"
+              ]
+            },
+            "es": {
+              "name": "Satélites y fuerzas de marea",
+              "description": "Examine los satélites notables del sistema solar, incluyendo Europa, Titán y nuestra Luna, y la física de las interacciones de marea",
+              "keyConcepts": [
+                "fuerzas de marea",
+                "acoplamiento de marea",
+                "Europa",
+                "Titán",
+                "Ío",
+                "calentamiento de marea"
+              ]
+            },
+            "de": {
+              "name": "Monde und Gezeitenkräfte",
+              "description": "Untersuchen Sie bemerkenswerte Monde im Sonnensystem, darunter Europa, Titan und unseren Mond, sowie die Physik der Gezeitenwechselwirkungen",
+              "keyConcepts": [
+                "Gezeitenkräfte",
+                "gebundene Rotation",
+                "Europa",
+                "Titan",
+                "Io",
+                "Gezeitenerwärmung"
+              ]
+            },
+            "fr": {
+              "name": "Satellites et forces de marée",
+              "description": "Étudiez les principales lunes du système solaire et les forces de marée qui façonnent les interactions planétaires",
+              "keyConcepts": [
+                "forces de marée",
+                "verrouillage gravitationnel",
+                "Europe",
+                "Titan",
+                "Io",
+                "chauffage par effet de marée"
+              ]
+            },
+            "ja": {
+              "name": "衛星と潮汐力",
+              "description": "主要な衛星の特徴と潮汐力の仕組みを理解する",
+              "keyConcepts": [
+                "潮汐力",
+                "潮汐ロック",
+                "エウロパ",
+                "タイタン",
+                "イオ",
+                "潮汐加熱"
+              ]
+            },
+            "cs": {
+              "name": "Měsíce a slapové síly",
+              "description": "Prozkoumejte významné měsíce sluneční soustavy včetně Europy, Titanu a našeho Měsíce a fyziku slapových interakcí",
+              "keyConcepts": [
+                "slapové síly",
+                "slapový zámek",
+                "Europa",
+                "Titan",
+                "Io",
+                "slapové zahřívání"
+              ]
+            },
+            "hi": {
+              "name": "लघु पिंड",
+              "description": "क्षुद्रग्रह, धूमकेतु, उल्कापिंड और बौने ग्रह",
+              "keyConcepts": [
+                "ज्वारीय बल",
+                "ज्वारीय लॉकिंग",
+                "यूरोपा",
+                "टाइटन",
+                "आयो",
+                "ज्वारीय तापन"
+              ]
+            },
+            "ar": {
+              "name": "الأقمار وقوى المد",
+              "description": "استكشاف الأقمار الرئيسية في المجموعة الشمسية وتأثير قوى المد والجزر",
+              "keyConcepts": [
+                "قوى المد",
+                "القفل المدي",
+                "يوروبا",
+                "تيتان",
+                "آيو",
+                "التسخين المدي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "tidal forces",
+            "tidal locking",
+            "Europa",
+            "Titan",
+            "Io",
+            "tidal heating"
+          ]
+        },
+        {
+          "id": "small-bodies-solar-system-formation",
+          "translations": {
+            "en": {
+              "name": "Small Bodies & Solar System Formation",
+              "description": "Learn about asteroids, comets, dwarf planets, and the nebular hypothesis explaining how our solar system formed",
+              "keyConcepts": [
+                "asteroids",
+                "comets",
+                "Kuiper Belt",
+                "Oort Cloud",
+                "nebular hypothesis",
+                "dwarf planets"
+              ]
+            },
+            "ru": {
+              "name": "Малые тела и формирование Солнечной системы",
+              "description": "Узнайте об астероидах, кометах, карликовых планетах и небулярной гипотезе, объясняющей формирование Солнечной системы",
+              "keyConcepts": [
+                "астероиды",
+                "кометы",
+                "пояс Койпера",
+                "облако Оорта",
+                "небулярная гипотеза",
+                "карликовые планеты"
+              ]
+            },
+            "zh": {
+              "name": "小天体与太阳系形成",
+              "description": "了解小行星、彗星、矮行星以及解释太阳系如何形成的星云假说",
+              "keyConcepts": [
+                "小行星",
+                "彗星",
+                "柯伊伯带",
+                "奥尔特云",
+                "星云假说",
+                "矮行星"
+              ]
+            },
+            "es": {
+              "name": "Cuerpos menores y formación del sistema solar",
+              "description": "Conozca los asteroides, cometas, planetas enanos y la hipótesis nebular que explica cómo se formó nuestro sistema solar",
+              "keyConcepts": [
+                "asteroides",
+                "cometas",
+                "Cinturón de Kuiper",
+                "Nube de Oort",
+                "hipótesis nebular",
+                "planetas enanos"
+              ]
+            },
+            "de": {
+              "name": "Kleinkörper und Entstehung des Sonnensystems",
+              "description": "Lernen Sie Asteroiden, Kometen, Zwergplaneten und die Nebularhypothese zur Entstehung unseres Sonnensystems kennen",
+              "keyConcepts": [
+                "Asteroiden",
+                "Kometen",
+                "Kuipergürtel",
+                "Oortsche Wolke",
+                "Nebularhypothese",
+                "Zwergplaneten"
+              ]
+            },
+            "fr": {
+              "name": "Petits corps et formation du système solaire",
+              "description": "Découvrez les astéroïdes, les comètes, les planètes naines et l'hypothèse de la nébuleuse solaire",
+              "keyConcepts": [
+                "astéroïdes",
+                "comètes",
+                "ceinture de Kuiper",
+                "nuage d'Oort",
+                "hypothèse nébulaire",
+                "planètes naines"
+              ]
+            },
+            "ja": {
+              "name": "小天体と太陽系の形成",
+              "description": "小惑星、彗星と太陽系形成の太陽星雲仮説を学ぶ",
+              "keyConcepts": [
+                "小惑星",
+                "彗星",
+                "カイパーベルト",
+                "オールトの雲",
+                "星雲仮説",
+                "準惑星"
+              ]
+            },
+            "cs": {
+              "name": "Malá tělesa a vznik sluneční soustavy",
+              "description": "Seznamte se s asteroidy, kometami, trpasličími planetami a nebulární hypotézou vysvětlující vznik naší sluneční soustavy",
+              "keyConcepts": [
+                "asteroidy",
+                "komety",
+                "Kuiperův pás",
+                "Oortův oblak",
+                "nebulární hypotéza",
+                "trpasličí planety"
+              ]
+            },
+            "hi": {
+              "name": "चंद्रमा और वलय प्रणालियाँ",
+              "description": "प्रमुख चंद्रमा, ग्रहीय वलय और ज्वारीय प्रभाव",
+              "keyConcepts": [
+                "क्षुद्रग्रह",
+                "धूमकेतु",
+                "कुइपर बेल्ट",
+                "ऊर्ट बादल",
+                "निहारिका परिकल्पना",
+                "बौने ग्रह"
+              ]
+            },
+            "ar": {
+              "name": "الأجرام الصغيرة وتكوُّن المجموعة الشمسية",
+              "description": "فهم الكويكبات والمذنبات وحزام كايبر ونظرية تكوُّن المجموعة الشمسية",
+              "keyConcepts": [
+                "الكويكبات",
+                "المذنبات",
+                "حزام كايبر",
+                "سحابة أورت",
+                "فرضية السديم",
+                "الكواكب القزمة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "asteroids",
+            "comets",
+            "Kuiper Belt",
+            "Oort Cloud",
+            "nebular hypothesis",
+            "dwarf planets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stars-stellar-evolution",
+      "translations": {
+        "en": {
+          "name": "Stars & Stellar Evolution",
+          "description": "Discover how stars are born, live, and die, from protostars to white dwarfs, neutron stars, and black holes"
+        },
+        "ru": {
+          "name": "Звёзды и звёздная эволюция",
+          "description": "Узнайте, как звёзды рождаются, живут и умирают — от протозвёзд до белых карликов, нейтронных звёзд и чёрных дыр"
+        },
+        "zh": {
+          "name": "恒星与恒星演化",
+          "description": "探索恒星从原恒星到白矮星、中子星和黑洞的诞生、生命和死亡过程"
+        },
+        "es": {
+          "name": "Estrellas y evolución estelar",
+          "description": "Descubra cómo nacen, viven y mueren las estrellas, desde protoestrellas hasta enanas blancas, estrellas de neutrones y agujeros negros"
+        },
+        "de": {
+          "name": "Sterne und Sternentwicklung",
+          "description": "Entdecken Sie, wie Sterne geboren werden, leben und sterben — von Protosternen bis zu Weißen Zwergen, Neutronensternen und Schwarzen Löchern"
+        },
+        "fr": {
+          "name": "Étoiles et évolution stellaire",
+          "description": "Comprenez les propriétés des étoiles, la classification spectrale, la fusion nucléaire et le cycle de vie des étoiles"
+        },
+        "ja": {
+          "name": "恒星と恒星進化",
+          "description": "恒星の分類、エネルギー源、ライフサイクルを学ぶ"
+        },
+        "cs": {
+          "name": "Hvězdy a hvězdný vývoj",
+          "description": "Pochopte vlastnosti hvězd, jejich vznik, vývoj a konečné fáze života"
+        },
+        "hi": {
+          "name": "सूर्य और तारे",
+          "description": "सूर्य की संरचना, तारकीय विकास और तारों के जीवन चक्र का अध्ययन करें"
+        },
+        "ar": {
+          "name": "النجوم وتطورها",
+          "description": "دراسة خصائص النجوم وتصنيفها ودورة حياتها من التكوُّن إلى النهاية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "stellar-classification-spectra",
+          "translations": {
+            "en": {
+              "name": "Stellar Classification & Spectra",
+              "description": "Learn how stars are classified by spectral type (OBAFGKM), luminosity class, and how absorption spectra reveal stellar composition",
+              "keyConcepts": [
+                "spectral types OBAFGKM",
+                "absorption spectra",
+                "luminosity class",
+                "stellar temperature",
+                "Wien's law"
+              ]
+            },
+            "ru": {
+              "name": "Классификация звёзд и спектры",
+              "description": "Узнайте, как звёзды классифицируются по спектральному типу (OBAFGKM), классу светимости, и как спектры поглощения раскрывают состав звёзд",
+              "keyConcepts": [
+                "спектральные классы OBAFGKM",
+                "спектры поглощения",
+                "класс светимости",
+                "температура звёзд",
+                "закон Вина"
+              ]
+            },
+            "zh": {
+              "name": "恒星分类与光谱",
+              "description": "学习恒星如何按光谱类型（OBAFGKM）和光度等级分类，以及吸收光谱如何揭示恒星成分",
+              "keyConcepts": [
+                "光谱类型OBAFGKM",
+                "吸收光谱",
+                "光度等级",
+                "恒星温度",
+                "维恩定律"
+              ]
+            },
+            "es": {
+              "name": "Clasificación estelar y espectros",
+              "description": "Aprenda cómo se clasifican las estrellas por tipo espectral (OBAFGKM) y clase de luminosidad, y cómo los espectros de absorción revelan la composición estelar",
+              "keyConcepts": [
+                "tipos espectrales OBAFGKM",
+                "espectros de absorción",
+                "clase de luminosidad",
+                "temperatura estelar",
+                "ley de Wien"
+              ]
+            },
+            "de": {
+              "name": "Sternklassifikation und Spektren",
+              "description": "Lernen Sie, wie Sterne nach Spektraltyp (OBAFGKM) und Leuchtkraftklasse klassifiziert werden und was Absorptionsspektren über die Zusammensetzung verraten",
+              "keyConcepts": [
+                "Spektralklassen OBAFGKM",
+                "Absorptionsspektren",
+                "Leuchtkraftklasse",
+                "Sterntemperatur",
+                "Wiensches Gesetz"
+              ]
+            },
+            "fr": {
+              "name": "Classification spectrale des étoiles",
+              "description": "Apprenez la classification spectrale OBAFGKM, les types spectraux et les propriétés des étoiles",
+              "keyConcepts": [
+                "types spectraux OBAFGKM",
+                "spectres d'absorption",
+                "classe de luminosité",
+                "température stellaire",
+                "loi de Wien"
+              ]
+            },
+            "ja": {
+              "name": "恒星の分類とスペクトル",
+              "description": "恒星スペクトル、スペクトル型、光度クラスを理解する",
+              "keyConcepts": [
+                "スペクトル型OBAFGKM",
+                "吸収スペクトル",
+                "光度階級",
+                "恒星温度",
+                "ウィーンの法則"
+              ]
+            },
+            "cs": {
+              "name": "Klasifikace hvězd a spektra",
+              "description": "Naučte se, jak se hvězdy klasifikují podle spektrálního typu (OBAFGKM), třídy jasnosti a jak absorpční spektra odhalují složení",
+              "keyConcepts": [
+                "spektrální typy OBAFGKM",
+                "absorpční spektra",
+                "třída svítivosti",
+                "teplota hvězd",
+                "Wienův zákon"
+              ]
+            },
+            "hi": {
+              "name": "सूर्य: हमारा तारा",
+              "description": "सूर्य की संरचना, ऊर्जा उत्पादन और सौर गतिविधि",
+              "keyConcepts": [
+                "वर्णक्रमीय प्रकार OBAFGKM",
+                "अवशोषण स्पेक्ट्रम",
+                "दीप्ति वर्ग",
+                "तारकीय तापमान",
+                "वीन का नियम"
+              ]
+            },
+            "ar": {
+              "name": "تصنيف النجوم وأطيافها",
+              "description": "فهم الأنواع الطيفية للنجوم ودرجات حرارتها وألوانها وتصنيفها",
+              "keyConcepts": [
+                "الأنواع الطيفية OBAFGKM",
+                "أطياف الامتصاص",
+                "فئة اللمعان",
+                "درجة حرارة النجوم",
+                "قانون فين"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "spectral types OBAFGKM",
+            "absorption spectra",
+            "luminosity class",
+            "stellar temperature",
+            "Wien's law"
+          ]
+        },
+        {
+          "id": "hertzsprung-russell-diagram",
+          "translations": {
+            "en": {
+              "name": "The Hertzsprung-Russell Diagram",
+              "description": "Master the HR diagram as the fundamental tool for understanding stellar properties, plotting luminosity against temperature",
+              "keyConcepts": [
+                "HR diagram",
+                "main sequence",
+                "red giants",
+                "white dwarfs",
+                "luminosity",
+                "stellar radius"
+              ]
+            },
+            "ru": {
+              "name": "Диаграмма Герцшпрунга — Рассела",
+              "description": "Освойте диаграмму Герцшпрунга — Рассела как фундаментальный инструмент для понимания свойств звёзд, отображающий светимость в зависимости от температуры",
+              "keyConcepts": [
+                "диаграмма Герцшпрунга–Рассела",
+                "главная последовательность",
+                "красные гиганты",
+                "белые карлики",
+                "светимость",
+                "радиус звёзд"
+              ]
+            },
+            "zh": {
+              "name": "赫罗图",
+              "description": "掌握赫罗图作为理解恒星性质的基本工具，以光度对温度作图",
+              "keyConcepts": [
+                "赫罗图",
+                "主序",
+                "红巨星",
+                "白矮星",
+                "光度",
+                "恒星半径"
+              ]
+            },
+            "es": {
+              "name": "El diagrama de Hertzsprung-Russell",
+              "description": "Domine el diagrama HR como herramienta fundamental para comprender las propiedades estelares, graficando luminosidad versus temperatura",
+              "keyConcepts": [
+                "diagrama HR",
+                "secuencia principal",
+                "gigantes rojas",
+                "enanas blancas",
+                "luminosidad",
+                "radio estelar"
+              ]
+            },
+            "de": {
+              "name": "Das Hertzsprung-Russell-Diagramm",
+              "description": "Beherrschen Sie das HR-Diagramm als grundlegendes Werkzeug zum Verständnis der Sterneigenschaften, das Leuchtkraft gegen Temperatur aufträgt",
+              "keyConcepts": [
+                "HR-Diagramm",
+                "Hauptreihe",
+                "Rote Riesen",
+                "Weiße Zwerge",
+                "Leuchtkraft",
+                "Sternradius"
+              ]
+            },
+            "fr": {
+              "name": "Diagramme de Hertzsprung-Russell",
+              "description": "Étudiez le diagramme H-R, la séquence principale, les géantes, les supergéantes et les naines blanches",
+              "keyConcepts": [
+                "diagramme HR",
+                "séquence principale",
+                "géantes rouges",
+                "naines blanches",
+                "luminosité",
+                "rayon stellaire"
+              ]
+            },
+            "ja": {
+              "name": "ヘルツシュプルング・ラッセル図",
+              "description": "HR図の読み方と恒星の進化的位置づけを学ぶ",
+              "keyConcepts": [
+                "HR図",
+                "主系列",
+                "赤色巨星",
+                "白色矮星",
+                "光度",
+                "恒星半径"
+              ]
+            },
+            "cs": {
+              "name": "Hertzsprungův-Russellův diagram",
+              "description": "Osvojte si HR diagram jako základní nástroj pro pochopení vlastností hvězd zobrazující jasnost vůči teplotě",
+              "keyConcepts": [
+                "HR diagram",
+                "hlavní posloupnost",
+                "červení obři",
+                "bílí trpaslíci",
+                "svítivost",
+                "poloměr hvězdy"
+              ]
+            },
+            "hi": {
+              "name": "तारकीय गुण",
+              "description": "तारों की चमक, तापमान, स्पेक्ट्रल वर्गीकरण और HR आरेख",
+              "keyConcepts": [
+                "HR आरेख",
+                "मुख्य अनुक्रम",
+                "लाल दानव",
+                "श्वेत वामन",
+                "दीप्ति",
+                "तारकीय त्रिज्या"
+              ]
+            },
+            "ar": {
+              "name": "مخطط هرتزشبرونغ-رسل",
+              "description": "فهم مخطط H-R وعلاقة اللمعان بدرجة الحرارة ومراحل تطور النجوم",
+              "keyConcepts": [
+                "مخطط HR",
+                "التتابع الرئيسي",
+                "العمالقة الحمراء",
+                "الأقزام البيضاء",
+                "اللمعان",
+                "نصف قطر النجم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "HR diagram",
+            "main sequence",
+            "red giants",
+            "white dwarfs",
+            "luminosity",
+            "stellar radius"
+          ]
+        },
+        {
+          "id": "nuclear-fusion-stellar-energy",
+          "translations": {
+            "en": {
+              "name": "Nuclear Fusion & Stellar Energy",
+              "description": "Understand how stars generate energy through hydrogen fusion via the proton-proton chain and the CNO cycle",
+              "keyConcepts": [
+                "proton-proton chain",
+                "CNO cycle",
+                "mass-energy equivalence",
+                "hydrostatic equilibrium",
+                "stellar nucleosynthesis"
+              ]
+            },
+            "ru": {
+              "name": "Ядерный синтез и энергия звёзд",
+              "description": "Поймите, как звёзды генерируют энергию через синтез водорода посредством протон-протонного цикла и цикла CNO",
+              "keyConcepts": [
+                "протон-протонный цикл",
+                "цикл CNO",
+                "эквивалентность массы и энергии",
+                "гидростатическое равновесие",
+                "звёздный нуклеосинтез"
+              ]
+            },
+            "zh": {
+              "name": "核聚变与恒星能量",
+              "description": "理解恒星如何通过质子-质子链反应和碳氮氧循环进行氢聚变来产生能量",
+              "keyConcepts": [
+                "质子-质子链",
+                "CNO循环",
+                "质能等价",
+                "流体静力平衡",
+                "恒星核合成"
+              ]
+            },
+            "es": {
+              "name": "Fusión nuclear y energía estelar",
+              "description": "Comprenda cómo las estrellas generan energía mediante la fusión de hidrógeno a través de la cadena protón-protón y el ciclo CNO",
+              "keyConcepts": [
+                "cadena protón-protón",
+                "ciclo CNO",
+                "equivalencia masa-energía",
+                "equilibrio hidrostático",
+                "nucleosíntesis estelar"
+              ]
+            },
+            "de": {
+              "name": "Kernfusion und Sternenergie",
+              "description": "Verstehen Sie, wie Sterne durch Wasserstofffusion über die Proton-Proton-Kette und den CNO-Zyklus Energie erzeugen",
+              "keyConcepts": [
+                "Proton-Proton-Kette",
+                "CNO-Zyklus",
+                "Masse-Energie-Äquivalenz",
+                "hydrostatisches Gleichgewicht",
+                "stellare Nukleosynthese"
+              ]
+            },
+            "fr": {
+              "name": "Fusion nucléaire et énergie stellaire",
+              "description": "Comprenez la fusion de l'hydrogène et de l'hélium, les chaînes de réactions et la production d'énergie dans les étoiles",
+              "keyConcepts": [
+                "chaîne proton-proton",
+                "cycle CNO",
+                "équivalence masse-énergie",
+                "équilibre hydrostatique",
+                "nucléosynthèse stellaire"
+              ]
+            },
+            "ja": {
+              "name": "核融合と恒星のエネルギー",
+              "description": "恒星内部の核融合反応とエネルギー生成の仕組みを理解する",
+              "keyConcepts": [
+                "陽子-陽子連鎖反応",
+                "CNOサイクル",
+                "質量とエネルギーの等価性",
+                "静水圧平衡",
+                "恒星内元素合成"
+              ]
+            },
+            "cs": {
+              "name": "Jaderná fúze a hvězdná energie",
+              "description": "Pochopte, jak hvězdy vytvářejí energii fúzí vodíku proton-protonovým řetězcem a CNO cyklem",
+              "keyConcepts": [
+                "proton-protonový řetězec",
+                "cyklus CNO",
+                "ekvivalence hmoty a energie",
+                "hydrostatická rovnováha",
+                "hvězdná nukleosyntéza"
+              ]
+            },
+            "hi": {
+              "name": "तारकीय विकास",
+              "description": "तारों का जन्म, मुख्य अनुक्रम और विकास के चरण",
+              "keyConcepts": [
+                "प्रोटॉन-प्रोटॉन श्रृंखला",
+                "CNO चक्र",
+                "द्रव्यमान-ऊर्जा समतुल्यता",
+                "जलस्थैतिक संतुलन",
+                "तारकीय केन्द्रकीय संश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "الاندماج النووي وطاقة النجوم",
+              "description": "دراسة تفاعلات الاندماج النووي في أنوية النجوم وتوليد الطاقة",
+              "keyConcepts": [
+                "سلسلة بروتون-بروتون",
+                "دورة CNO",
+                "تكافؤ الكتلة والطاقة",
+                "التوازن الهيدروستاتيكي",
+                "التخليق النووي النجمي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "proton-proton chain",
+            "CNO cycle",
+            "mass-energy equivalence",
+            "hydrostatic equilibrium",
+            "stellar nucleosynthesis"
+          ]
+        },
+        {
+          "id": "stellar-lifecycles",
+          "translations": {
+            "en": {
+              "name": "Stellar Lifecycles",
+              "description": "Trace the evolution of low-mass and high-mass stars from birth in molecular clouds through main sequence, giant phases, and final remnants",
+              "keyConcepts": [
+                "protostar",
+                "main sequence",
+                "red giant",
+                "planetary nebula",
+                "supernova",
+                "white dwarf",
+                "neutron star",
+                "black hole"
+              ]
+            },
+            "ru": {
+              "name": "Жизненные циклы звёзд",
+              "description": "Проследите эволюцию маломассивных и массивных звёзд от рождения в молекулярных облаках через главную последовательность, стадию гигантов до конечных остатков",
+              "keyConcepts": [
+                "протозвезда",
+                "главная последовательность",
+                "красный гигант",
+                "планетарная туманность",
+                "сверхновая",
+                "белый карлик",
+                "нейтронная звезда",
+                "чёрная дыра"
+              ]
+            },
+            "zh": {
+              "name": "恒星生命周期",
+              "description": "追踪低质量和高质量恒星从分子云中诞生、经历主序阶段、巨星阶段到最终残骸的演化过程",
+              "keyConcepts": [
+                "原恒星",
+                "主序",
+                "红巨星",
+                "行星状星云",
+                "超新星",
+                "白矮星",
+                "中子星",
+                "黑洞"
+              ]
+            },
+            "es": {
+              "name": "Ciclos de vida estelares",
+              "description": "Siga la evolución de las estrellas de baja y alta masa desde su nacimiento en nubes moleculares, pasando por la secuencia principal y las fases de gigante, hasta los remanentes finales",
+              "keyConcepts": [
+                "protoestrella",
+                "secuencia principal",
+                "gigante roja",
+                "nebulosa planetaria",
+                "supernova",
+                "enana blanca",
+                "estrella de neutrones",
+                "agujero negro"
+              ]
+            },
+            "de": {
+              "name": "Sternlebenszyklen",
+              "description": "Verfolgen Sie die Entwicklung masse armer und massereicher Sterne von der Geburt in Molekülwolken über die Hauptreihe und Riesenphasen bis zu den Endstadien",
+              "keyConcepts": [
+                "Protostern",
+                "Hauptreihe",
+                "Roter Riese",
+                "planetarischer Nebel",
+                "Supernova",
+                "Weißer Zwerg",
+                "Neutronenstern",
+                "Schwarzes Loch"
+              ]
+            },
+            "fr": {
+              "name": "Cycles de vie stellaires",
+              "description": "Suivez l'évolution des étoiles de leur naissance à leur mort : naines blanches, étoiles à neutrons et trous noirs",
+              "keyConcepts": [
+                "protoétoile",
+                "séquence principale",
+                "géante rouge",
+                "nébuleuse planétaire",
+                "supernova",
+                "naine blanche",
+                "étoile à neutrons",
+                "trou noir"
+              ]
+            },
+            "ja": {
+              "name": "恒星のライフサイクル",
+              "description": "恒星の誕生から死までの進化過程を学ぶ",
+              "keyConcepts": [
+                "原始星",
+                "主系列",
+                "赤色巨星",
+                "惑星状星雲",
+                "超新星",
+                "白色矮星",
+                "中性子星",
+                "ブラックホール"
+              ]
+            },
+            "cs": {
+              "name": "Životní cykly hvězd",
+              "description": "Sledujte vývoj hvězd malé a velké hmotnosti od narození v molekulárních oblacích přes hlavní posloupnost až po konečné pozůstatky",
+              "keyConcepts": [
+                "protohvězda",
+                "hlavní posloupnost",
+                "červený obr",
+                "planetární mlhovina",
+                "supernova",
+                "bílý trpaslík",
+                "neutronová hvězda",
+                "černá díra"
+              ]
+            },
+            "hi": {
+              "name": "तारकीय मृत्यु",
+              "description": "श्वेत वामन, न्यूट्रॉन तारे, कृष्ण विवर और सुपरनोवा",
+              "keyConcepts": [
+                "आद्य तारा",
+                "मुख्य अनुक्रम",
+                "लाल दानव",
+                "ग्रहीय नीहारिका",
+                "अतिनवतारा",
+                "श्वेत वामन",
+                "न्यूट्रॉन तारा",
+                "कृष्ण विवर"
+              ]
+            },
+            "ar": {
+              "name": "دورات حياة النجوم",
+              "description": "فهم مراحل حياة النجوم من التكوُّن إلى الأقزام البيضاء والنجوم النيوترونية والثقوب السوداء",
+              "keyConcepts": [
+                "النجم الأولي",
+                "التتابع الرئيسي",
+                "العملاق الأحمر",
+                "السديم الكوكبي",
+                "المستعر الأعظم",
+                "القزم الأبيض",
+                "النجم النيوتروني",
+                "الثقب الأسود"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "protostar",
+            "main sequence",
+            "red giant",
+            "planetary nebula",
+            "supernova",
+            "white dwarf",
+            "neutron star",
+            "black hole"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxies-milky-way",
+      "translations": {
+        "en": {
+          "name": "Galaxies & the Milky Way",
+          "description": "Investigate the structure and types of galaxies, the nature of our Milky Way, and the evidence for dark matter"
+        },
+        "ru": {
+          "name": "Галактики и Млечный Путь",
+          "description": "Исследуйте структуру и типы галактик, природу нашего Млечного Пути и свидетельства существования тёмной материи"
+        },
+        "zh": {
+          "name": "星系与银河系",
+          "description": "研究星系的结构和类型、银河系的本质以及暗物质的证据"
+        },
+        "es": {
+          "name": "Galaxias y la Vía Láctea",
+          "description": "Investigue la estructura y los tipos de galaxias, la naturaleza de nuestra Vía Láctea y las evidencias de la materia oscura"
+        },
+        "de": {
+          "name": "Galaxien und die Milchstraße",
+          "description": "Untersuchen Sie die Struktur und Typen von Galaxien, die Natur unserer Milchstraße und die Hinweise auf Dunkle Materie"
+        },
+        "fr": {
+          "name": "Galaxies et Voie lactée",
+          "description": "Explorez notre galaxie, les types de galaxies, la matière noire et les interactions galactiques"
+        },
+        "ja": {
+          "name": "銀河と天の川",
+          "description": "銀河の種類、天の川銀河の構造、暗黒物質を学ぶ"
+        },
+        "cs": {
+          "name": "Galaxie a Mléčná dráha",
+          "description": "Prozkoumejte naši galaxii, typy galaxií a velkostrukturalní uspořádání vesmíru"
+        },
+        "hi": {
+          "name": "आकाशगंगाएँ और ब्रह्मांड संरचना",
+          "description": "आकाशगंगाओं के प्रकार, वितरण और ब्रह्मांड की बड़े पैमाने पर संरचना"
+        },
+        "ar": {
+          "name": "المجرات ودرب التبانة",
+          "description": "استكشاف بنية المجرات وأنواعها ومجرة درب التبانة والمادة المظلمة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "galaxy-types-classification",
+          "translations": {
+            "en": {
+              "name": "Galaxy Types & Classification",
+              "description": "Learn the Hubble classification system for galaxies: spirals, ellipticals, lenticulars, and irregulars",
+              "keyConcepts": [
+                "spiral galaxies",
+                "elliptical galaxies",
+                "irregular galaxies",
+                "Hubble tuning fork",
+                "barred spirals"
+              ]
+            },
+            "ru": {
+              "name": "Типы галактик и их классификация",
+              "description": "Изучите классификацию галактик по Хабблу: спиральные, эллиптические, линзовидные и неправильные",
+              "keyConcepts": [
+                "спиральные галактики",
+                "эллиптические галактики",
+                "неправильные галактики",
+                "камертон Хаббла",
+                "спирали с перемычкой"
+              ]
+            },
+            "zh": {
+              "name": "星系类型与分类",
+              "description": "学习哈勃星系分类体系：旋涡星系、椭圆星系、透镜状星系和不规则星系",
+              "keyConcepts": [
+                "旋涡星系",
+                "椭圆星系",
+                "不规则星系",
+                "哈勃音叉",
+                "棒旋星系"
+              ]
+            },
+            "es": {
+              "name": "Tipos de galaxias y clasificación",
+              "description": "Aprenda el sistema de clasificación de Hubble para galaxias: espirales, elípticas, lenticulares e irregulares",
+              "keyConcepts": [
+                "galaxias espirales",
+                "galaxias elípticas",
+                "galaxias irregulares",
+                "diapasón de Hubble",
+                "espirales barradas"
+              ]
+            },
+            "de": {
+              "name": "Galaxientypen und Klassifikation",
+              "description": "Lernen Sie das Hubble-Klassifikationssystem für Galaxien: Spiral-, elliptische, linsenförmige und irreguläre Galaxien",
+              "keyConcepts": [
+                "Spiralgalaxien",
+                "elliptische Galaxien",
+                "irreguläre Galaxien",
+                "Hubble-Stimmgabel",
+                "Balkenspirale"
+              ]
+            },
+            "fr": {
+              "name": "Types et classification des galaxies",
+              "description": "Apprenez la séquence de Hubble, les galaxies spirales, elliptiques et irrégulières",
+              "keyConcepts": [
+                "galaxies spirales",
+                "galaxies elliptiques",
+                "galaxies irrégulières",
+                "diapason de Hubble",
+                "spirales barrées"
+              ]
+            },
+            "ja": {
+              "name": "銀河の種類と分類",
+              "description": "楕円銀河、渦巻銀河、不規則銀河のハッブル分類を理解する",
+              "keyConcepts": [
+                "渦巻銀河",
+                "楕円銀河",
+                "不規則銀河",
+                "ハッブル音叉図",
+                "棒渦巻銀河"
+              ]
+            },
+            "cs": {
+              "name": "Typy galaxií a klasifikace",
+              "description": "Naučte se Hubbleův klasifikační systém galaxií: spirální, eliptické, čočkové a nepravidelné",
+              "keyConcepts": [
+                "spirální galaxie",
+                "eliptické galaxie",
+                "nepravidelné galaxie",
+                "Hubblova ladička",
+                "příčkové spirály"
+              ]
+            },
+            "hi": {
+              "name": "मंदाकिनी आकाशगंगा",
+              "description": "हमारी आकाशगंगा की संरचना, भुजाएँ और केंद्रीय कृष्ण विवर",
+              "keyConcepts": [
+                "सर्पिल आकाशगंगाएँ",
+                "दीर्घवृत्तीय आकाशगंगाएँ",
+                "अनियमित आकाशगंगाएँ",
+                "हबल ट्यूनिंग फ़ोर्क",
+                "दंड सर्पिल"
+              ]
+            },
+            "ar": {
+              "name": "أنواع المجرات وتصنيفها",
+              "description": "دراسة المجرات الحلزونية والإهليلجية وغير المنتظمة ونظام تصنيف هابل",
+              "keyConcepts": [
+                "المجرات الحلزونية",
+                "المجرات الإهليلجية",
+                "المجرات غير المنتظمة",
+                "شوكة هابل الرنانة",
+                "الحلزونيات المضلعة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "spiral galaxies",
+            "elliptical galaxies",
+            "irregular galaxies",
+            "Hubble tuning fork",
+            "barred spirals"
+          ]
+        },
+        {
+          "id": "milky-way-structure",
+          "translations": {
+            "en": {
+              "name": "Structure of the Milky Way",
+              "description": "Map the components of our galaxy including the disk, bulge, halo, spiral arms, and the supermassive black hole at its center",
+              "keyConcepts": [
+                "galactic disk",
+                "galactic bulge",
+                "galactic halo",
+                "spiral arms",
+                "Sagittarius A*",
+                "globular clusters"
+              ]
+            },
+            "ru": {
+              "name": "Структура Млечного Пути",
+              "description": "Рассмотрите компоненты нашей галактики: диск, балдж, гало, спиральные рукава и сверхмассивную чёрную дыру в её центре",
+              "keyConcepts": [
+                "галактический диск",
+                "балдж",
+                "гало галактики",
+                "спиральные рукава",
+                "Стрелец A*",
+                "шаровые скопления"
+              ]
+            },
+            "zh": {
+              "name": "银河系结构",
+              "description": "了解银河系的组成部分，包括银盘、核球、银晕、旋臂以及中心的超大质量黑洞",
+              "keyConcepts": [
+                "银盘",
+                "核球",
+                "银晕",
+                "旋臂",
+                "人马座A*",
+                "球状星团"
+              ]
+            },
+            "es": {
+              "name": "Estructura de la Vía Láctea",
+              "description": "Describa los componentes de nuestra galaxia, incluyendo el disco, el bulbo, el halo, los brazos espirales y el agujero negro supermasivo en su centro",
+              "keyConcepts": [
+                "disco galáctico",
+                "bulbo galáctico",
+                "halo galáctico",
+                "brazos espirales",
+                "Sagitario A*",
+                "cúmulos globulares"
+              ]
+            },
+            "de": {
+              "name": "Aufbau der Milchstraße",
+              "description": "Kartieren Sie die Bestandteile unserer Galaxie einschließlich Scheibe, Bulge, Halo, Spiralarme und das supermassereiche Schwarze Loch in ihrem Zentrum",
+              "keyConcepts": [
+                "galaktische Scheibe",
+                "galaktischer Bulge",
+                "galaktischer Halo",
+                "Spiralarme",
+                "Sagittarius A*",
+                "Kugelsternhaufen"
+              ]
+            },
+            "fr": {
+              "name": "Structure de la Voie lactée",
+              "description": "Étudiez la structure de notre galaxie, le trou noir central, les bras spiraux et la position du Soleil",
+              "keyConcepts": [
+                "disque galactique",
+                "bulbe galactique",
+                "halo galactique",
+                "bras spiraux",
+                "Sagittaire A*",
+                "amas globulaires"
+              ]
+            },
+            "ja": {
+              "name": "天の川銀河の構造",
+              "description": "天の川銀河の円盤、バルジ、ハローの構造を学ぶ",
+              "keyConcepts": [
+                "銀河円盤",
+                "銀河バルジ",
+                "銀河ハロー",
+                "渦状腕",
+                "いて座A*",
+                "球状星団"
+              ]
+            },
+            "cs": {
+              "name": "Struktura Mléčné dráhy",
+              "description": "Pochopte stavbu naší galaxie: disk, ramena, centrální výduť a halo",
+              "keyConcepts": [
+                "galaktický disk",
+                "galaktický výduť",
+                "galaktické halo",
+                "spirální ramena",
+                "Sagittarius A*",
+                "kulové hvězdokupy"
+              ]
+            },
+            "hi": {
+              "name": "आकाशगंगा प्रकार",
+              "description": "सर्पिलाकार, दीर्घवृत्ताकार और अनियमित आकाशगंगाओं का वर्गीकरण",
+              "keyConcepts": [
+                "आकाशगंगा चक्रिका",
+                "आकाशगंगा उभार",
+                "आकाशगंगा प्रभामंडल",
+                "सर्पिल भुजाएँ",
+                "धनु A*",
+                "गोलाकार तारागुच्छ"
+              ]
+            },
+            "ar": {
+              "name": "بنية مجرة درب التبانة",
+              "description": "فهم بنية مجرتنا وأذرعها الحلزونية ومركزها ومكان الشمس فيها",
+              "keyConcepts": [
+                "القرص المجري",
+                "الانتفاخ المجري",
+                "الهالة المجرية",
+                "الأذرع الحلزونية",
+                "القوس أ*",
+                "العناقيد الكروية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "galactic disk",
+            "galactic bulge",
+            "galactic halo",
+            "spiral arms",
+            "Sagittarius A*",
+            "globular clusters"
+          ]
+        },
+        {
+          "id": "dark-matter-evidence",
+          "translations": {
+            "en": {
+              "name": "Dark Matter & Its Evidence",
+              "description": "Examine the observational evidence for dark matter, including galaxy rotation curves, gravitational lensing, and galaxy cluster dynamics",
+              "keyConcepts": [
+                "galaxy rotation curves",
+                "gravitational lensing",
+                "dark matter halos",
+                "WIMPs",
+                "mass-to-light ratio"
+              ]
+            },
+            "ru": {
+              "name": "Тёмная материя и её свидетельства",
+              "description": "Рассмотрите наблюдательные свидетельства существования тёмной материи, включая кривые вращения галактик, гравитационное линзирование и динамику скоплений галактик",
+              "keyConcepts": [
+                "кривые вращения галактик",
+                "гравитационное линзирование",
+                "гало тёмной материи",
+                "вимпы (WIMPs)",
+                "отношение массы к светимости"
+              ]
+            },
+            "zh": {
+              "name": "暗物质及其证据",
+              "description": "考察暗物质的观测证据，包括星系旋转曲线、引力透镜效应和星系团动力学",
+              "keyConcepts": [
+                "星系旋转曲线",
+                "引力透镜",
+                "暗物质晕",
+                "弱相互作用大质量粒子",
+                "质光比"
+              ]
+            },
+            "es": {
+              "name": "Materia oscura y sus evidencias",
+              "description": "Examine las evidencias observacionales de la materia oscura, incluyendo las curvas de rotación galácticas, las lentes gravitacionales y la dinámica de los cúmulos de galaxias",
+              "keyConcepts": [
+                "curvas de rotación galáctica",
+                "lente gravitacional",
+                "halos de materia oscura",
+                "WIMPs",
+                "relación masa-luminosidad"
+              ]
+            },
+            "de": {
+              "name": "Dunkle Materie und Belege",
+              "description": "Untersuchen Sie die Beobachtungsbelege für Dunkle Materie, darunter Rotationskurven von Galaxien, Gravitationslinsen und die Dynamik von Galaxienhaufen",
+              "keyConcepts": [
+                "Galaxienrotationskurven",
+                "Gravitationslinseneffekt",
+                "Dunkle-Materie-Halos",
+                "WIMPs",
+                "Masse-Leuchtkraft-Verhältnis"
+              ]
+            },
+            "fr": {
+              "name": "Preuves de la matière noire",
+              "description": "Explorez les courbes de rotation des galaxies, les lentilles gravitationnelles et les preuves de la matière noire",
+              "keyConcepts": [
+                "courbes de rotation des galaxies",
+                "lentille gravitationnelle",
+                "halos de matière noire",
+                "WIMPs",
+                "rapport masse-luminosité"
+              ]
+            },
+            "ja": {
+              "name": "暗黒物質とその証拠",
+              "description": "暗黒物質の存在を示す観測的証拠を理解する",
+              "keyConcepts": [
+                "銀河回転曲線",
+                "重力レンズ効果",
+                "ダークマターハロー",
+                "WIMP",
+                "質量光度比"
+              ]
+            },
+            "cs": {
+              "name": "Temná hmota a důkazy",
+              "description": "Prozkoumejte pozorovací důkazy pro temnou hmotu včetně rotačních křivek galaxií, gravitačního čočkování a dynamiky kup",
+              "keyConcepts": [
+                "rotační křivky galaxií",
+                "gravitační čočkování",
+                "hala temné hmoty",
+                "WIMPs",
+                "poměr hmotnosti a svítivosti"
+              ]
+            },
+            "hi": {
+              "name": "आकाशगंगा समूह और महासमूह",
+              "description": "आकाशगंगा समूह, महासमूह और ब्रह्मांडीय जाल",
+              "keyConcepts": [
+                "आकाशगंगा घूर्णन वक्र",
+                "गुरुत्वीय लेंसिंग",
+                "श्याम पदार्थ प्रभामंडल",
+                "WIMPs",
+                "द्रव्यमान-प्रकाश अनुपात"
+              ]
+            },
+            "ar": {
+              "name": "أدلة المادة المظلمة",
+              "description": "استكشاف الأدلة الرصدية على وجود المادة المظلمة ومنحنيات دوران المجرات",
+              "keyConcepts": [
+                "منحنيات دوران المجرات",
+                "عدسة الجاذبية",
+                "هالات المادة المظلمة",
+                "الجسيمات الضخمة ضعيفة التفاعل",
+                "نسبة الكتلة إلى الضوء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "galaxy rotation curves",
+            "gravitational lensing",
+            "dark matter halos",
+            "WIMPs",
+            "mass-to-light ratio"
+          ]
+        },
+        {
+          "id": "galaxy-evolution-interactions",
+          "translations": {
+            "en": {
+              "name": "Galaxy Evolution & Interactions",
+              "description": "Study how galaxies form, grow through mergers and accretion, and how interactions shape their structure over cosmic time",
+              "keyConcepts": [
+                "galaxy mergers",
+                "tidal tails",
+                "active galactic nuclei",
+                "quasars",
+                "hierarchical formation"
+              ]
+            },
+            "ru": {
+              "name": "Эволюция и взаимодействие галактик",
+              "description": "Изучите, как галактики формируются, растут за счёт слияний и аккреции, и как взаимодействия формируют их структуру на космологических масштабах времени",
+              "keyConcepts": [
+                "слияние галактик",
+                "приливные хвосты",
+                "активные ядра галактик",
+                "квазары",
+                "иерархическое формирование"
+              ]
+            },
+            "zh": {
+              "name": "星系演化与相互作用",
+              "description": "研究星系如何形成、通过合并和吸积增长，以及相互作用如何在宇宙时间尺度上塑造它们的结构",
+              "keyConcepts": [
+                "星系并合",
+                "潮汐尾",
+                "活动星系核",
+                "类星体",
+                "层级形成"
+              ]
+            },
+            "es": {
+              "name": "Evolución e interacciones de galaxias",
+              "description": "Estudie cómo se forman las galaxias, crecen mediante fusiones y acreción, y cómo las interacciones moldean su estructura a lo largo del tiempo cósmico",
+              "keyConcepts": [
+                "fusiones galácticas",
+                "colas de marea",
+                "núcleos galácticos activos",
+                "cuásares",
+                "formación jerárquica"
+              ]
+            },
+            "de": {
+              "name": "Galaxienentwicklung und Wechselwirkungen",
+              "description": "Untersuchen Sie, wie Galaxien entstehen, durch Verschmelzungen wachsen und wie Wechselwirkungen ihre Struktur über kosmische Zeiträume formen",
+              "keyConcepts": [
+                "Galaxienverschmelzung",
+                "Gezeitenschweife",
+                "aktive Galaxienkerne",
+                "Quasare",
+                "hierarchische Entstehung"
+              ]
+            },
+            "fr": {
+              "name": "Évolution et interactions galactiques",
+              "description": "Étudiez les fusions de galaxies, les galaxies actives, les quasars et l'évolution galactique",
+              "keyConcepts": [
+                "fusions de galaxies",
+                "queues de marée",
+                "noyaux actifs de galaxies",
+                "quasars",
+                "formation hiérarchique"
+              ]
+            },
+            "ja": {
+              "name": "銀河の進化と相互作用",
+              "description": "銀河の合体、衝突、進化の過程を学ぶ",
+              "keyConcepts": [
+                "銀河の合体",
+                "潮汐テイル",
+                "活動銀河核",
+                "クエーサー",
+                "階層的形成"
+              ]
+            },
+            "cs": {
+              "name": "Vývoj a interakce galaxií",
+              "description": "Studujte, jak se galaxie formují, rostou srážkami a jak interakce tvarují jejich strukturu v kosmickém čase",
+              "keyConcepts": [
+                "srážky galaxií",
+                "slapové ohony",
+                "aktivní jádra galaxií",
+                "kvazary",
+                "hierarchická formace"
+              ]
+            },
+            "hi": {
+              "name": "सक्रिय आकाशगंगा नाभिक",
+              "description": "क्वासर, ब्लेज़ार और सक्रिय आकाशगंगा नाभिक",
+              "keyConcepts": [
+                "आकाशगंगा विलय",
+                "ज्वारीय पूँछ",
+                "सक्रिय आकाशगंगा केंद्रक",
+                "क्वेसार",
+                "पदानुक्रमिक निर्माण"
+              ]
+            },
+            "ar": {
+              "name": "تطور المجرات وتفاعلاتها",
+              "description": "فهم اندماج المجرات وتطورها عبر الزمن الكوني",
+              "keyConcepts": [
+                "اندماج المجرات",
+                "ذيول المد",
+                "نوى المجرات النشطة",
+                "الكوازارات",
+                "التكوين الهرمي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "galaxy mergers",
+            "tidal tails",
+            "active galactic nuclei",
+            "quasars",
+            "hierarchical formation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmology-the-universe",
+      "translations": {
+        "en": {
+          "name": "Cosmology & the Universe",
+          "description": "Explore the origin, large-scale structure, and ultimate fate of the universe through modern cosmological theory"
+        },
+        "ru": {
+          "name": "Космология и Вселенная",
+          "description": "Исследуйте происхождение, крупномасштабную структуру и конечную судьбу Вселенной с помощью современной космологической теории"
+        },
+        "zh": {
+          "name": "宇宙学与宇宙",
+          "description": "通过现代宇宙学理论探索宇宙的起源、大尺度结构和最终命运"
+        },
+        "es": {
+          "name": "Cosmología y el universo",
+          "description": "Explore el origen, la estructura a gran escala y el destino final del universo a través de la teoría cosmológica moderna"
+        },
+        "de": {
+          "name": "Kosmologie und das Universum",
+          "description": "Erforschen Sie den Ursprung, die großräumige Struktur und das endgültige Schicksal des Universums durch moderne kosmologische Theorien"
+        },
+        "fr": {
+          "name": "Cosmologie et l'univers",
+          "description": "Explorez l'origine, l'évolution et le destin de l'univers, du Big Bang à l'énergie noire"
+        },
+        "ja": {
+          "name": "宇宙論と宇宙",
+          "description": "ビッグバン理論、宇宙の膨張、暗黒エネルギーを学ぶ"
+        },
+        "cs": {
+          "name": "Kosmologie a vesmír",
+          "description": "Pochopte velký třesk, rozpínání vesmíru, temnou hmotu a temnou energii"
+        },
+        "hi": {
+          "name": "ब्रह्मांड विज्ञान",
+          "description": "ब्रह्मांड की उत्पत्ति, विकास और अंतिम भाग्य के सिद्धांतों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "علم الكونيات والكون",
+          "description": "فهم نظرية الانفجار العظيم وتوسُّع الكون والبنية واسعة النطاق ومصير الكون"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "big-bang-theory",
+          "translations": {
+            "en": {
+              "name": "The Big Bang Theory",
+              "description": "Understand the evidence and timeline of the Big Bang, from the initial singularity through nucleosynthesis to the formation of the first atoms",
+              "keyConcepts": [
+                "Big Bang",
+                "cosmic timeline",
+                "Big Bang nucleosynthesis",
+                "recombination",
+                "Planck epoch"
+              ]
+            },
+            "ru": {
+              "name": "Теория Большого взрыва",
+              "description": "Поймите свидетельства и хронологию Большого взрыва — от начальной сингулярности через нуклеосинтез до образования первых атомов",
+              "keyConcepts": [
+                "Большой взрыв",
+                "космическая хронология",
+                "первичный нуклеосинтез",
+                "рекомбинация",
+                "планковская эпоха"
+              ]
+            },
+            "zh": {
+              "name": "大爆炸理论",
+              "description": "理解大爆炸的证据和时间线，从初始奇点经过核合成到第一批原子的形成",
+              "keyConcepts": [
+                "大爆炸",
+                "宇宙时间线",
+                "大爆炸核合成",
+                "复合",
+                "普朗克时期"
+              ]
+            },
+            "es": {
+              "name": "La teoría del Big Bang",
+              "description": "Comprenda las evidencias y la cronología del Big Bang, desde la singularidad inicial, pasando por la nucleosíntesis, hasta la formación de los primeros átomos",
+              "keyConcepts": [
+                "Big Bang",
+                "línea temporal cósmica",
+                "nucleosíntesis del Big Bang",
+                "recombinación",
+                "época de Planck"
+              ]
+            },
+            "de": {
+              "name": "Die Urknalltheorie",
+              "description": "Verstehen Sie die Belege und den zeitlichen Ablauf des Urknalls, von der anfänglichen Singularität über die Nukleosynthese bis zur Bildung der ersten Atome",
+              "keyConcepts": [
+                "Urknall",
+                "kosmische Zeitlinie",
+                "primordiale Nukleosynthese",
+                "Rekombination",
+                "Planck-Ära"
+              ]
+            },
+            "fr": {
+              "name": "La théorie du Big Bang",
+              "description": "Étudiez la théorie du Big Bang, l'expansion de l'univers et la nucléosynthèse primordiale",
+              "keyConcepts": [
+                "Big Bang",
+                "chronologie cosmique",
+                "nucléosynthèse primordiale",
+                "recombinaison",
+                "ère de Planck"
+              ]
+            },
+            "ja": {
+              "name": "ビッグバン理論",
+              "description": "ビッグバン理論の主要な証拠と宇宙の起源を理解する",
+              "keyConcepts": [
+                "ビッグバン",
+                "宇宙の年表",
+                "ビッグバン元素合成",
+                "再結合",
+                "プランク時代"
+              ]
+            },
+            "cs": {
+              "name": "Teorie velkého třesku",
+              "description": "Pochopte důkazy a fáze velkého třesku a počátky vesmíru",
+              "keyConcepts": [
+                "Velký třesk",
+                "kosmická časová osa",
+                "nukleosyntéza Velkého třesku",
+                "rekombinace",
+                "Planckova epocha"
+              ]
+            },
+            "hi": {
+              "name": "महा विस्फोट सिद्धांत",
+              "description": "महा विस्फोट के प्रमाण, ब्रह्मांडीय सूक्ष्मतरंग पृष्ठभूमि और प्रारंभिक ब्रह्मांड",
+              "keyConcepts": [
+                "महाविस्फोट",
+                "ब्रह्मांडीय समयरेखा",
+                "महाविस्फोट नाभिकीय संश्लेषण",
+                "पुनर्संयोजन",
+                "प्लांक युग"
+              ]
+            },
+            "ar": {
+              "name": "نظرية الانفجار العظيم",
+              "description": "فهم نظرية الانفجار العظيم والأدلة الداعمة لها والتسلسل الزمني المبكر للكون",
+              "keyConcepts": [
+                "الانفجار العظيم",
+                "الخط الزمني الكوني",
+                "التخليق النووي للانفجار العظيم",
+                "إعادة التركيب",
+                "حقبة بلانك"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Big Bang",
+            "cosmic timeline",
+            "Big Bang nucleosynthesis",
+            "recombination",
+            "Planck epoch"
+          ]
+        },
+        {
+          "id": "cosmic-microwave-background",
+          "translations": {
+            "en": {
+              "name": "Cosmic Microwave Background",
+              "description": "Study the cosmic microwave background radiation as a snapshot of the early universe and what its fluctuations reveal about cosmic structure",
+              "keyConcepts": [
+                "CMB radiation",
+                "Penzias and Wilson",
+                "blackbody spectrum",
+                "anisotropies",
+                "WMAP and Planck missions"
+              ]
+            },
+            "ru": {
+              "name": "Реликтовое излучение",
+              "description": "Изучите реликтовое микроволновое излучение как снимок ранней Вселенной и узнайте, что его флуктуации говорят о космической структуре",
+              "keyConcepts": [
+                "реликтовое излучение",
+                "Пензиас и Вильсон",
+                "спектр абсолютно чёрного тела",
+                "анизотропии",
+                "миссии WMAP и Planck"
+              ]
+            },
+            "zh": {
+              "name": "宇宙微波背景辐射",
+              "description": "研究宇宙微波背景辐射作为早期宇宙的快照，以及其涨落揭示了哪些宇宙结构信息",
+              "keyConcepts": [
+                "宇宙微波背景辐射",
+                "彭齐亚斯和威尔逊",
+                "黑体谱",
+                "各向异性",
+                "WMAP和普朗克任务"
+              ]
+            },
+            "es": {
+              "name": "Radiación cósmica de fondo de microondas",
+              "description": "Estudie la radiación cósmica de fondo de microondas como instantánea del universo temprano y lo que sus fluctuaciones revelan sobre la estructura cósmica",
+              "keyConcepts": [
+                "radiación CMB",
+                "Penzias y Wilson",
+                "espectro de cuerpo negro",
+                "anisotropías",
+                "misiones WMAP y Planck"
+              ]
+            },
+            "de": {
+              "name": "Kosmische Hintergrundstrahlung",
+              "description": "Untersuchen Sie die kosmische Hintergrundstrahlung als Momentaufnahme des frühen Universums und was ihre Fluktuationen über die kosmische Struktur verraten",
+              "keyConcepts": [
+                "CMB-Strahlung",
+                "Penzias und Wilson",
+                "Schwarzkörperspektrum",
+                "Anisotropien",
+                "WMAP- und Planck-Missionen"
+              ]
+            },
+            "fr": {
+              "name": "Le fond diffus cosmologique",
+              "description": "Comprenez le rayonnement fossile, les anisotropies et ce qu'il révèle sur l'univers primitif",
+              "keyConcepts": [
+                "rayonnement CMB",
+                "Penzias et Wilson",
+                "spectre de corps noir",
+                "anisotropies",
+                "missions WMAP et Planck"
+              ]
+            },
+            "ja": {
+              "name": "宇宙マイクロ波背景放射",
+              "description": "CMBの発見とそれが宇宙の初期状態について教えてくれることを学ぶ",
+              "keyConcepts": [
+                "宇宙マイクロ波背景放射",
+                "ペンジアスとウィルソン",
+                "黒体スペクトル",
+                "異方性",
+                "WMAPとプランクのミッション"
+              ]
+            },
+            "cs": {
+              "name": "Kosmické mikrovlnné pozadí",
+              "description": "Prozkoumejte reliktní záření, jeho objev a význam pro pochopení raného vesmíru",
+              "keyConcepts": [
+                "záření CMB",
+                "Penzias a Wilson",
+                "spektrum černého tělesa",
+                "anizotropie",
+                "mise WMAP a Planck"
+              ]
+            },
+            "hi": {
+              "name": "ब्रह्मांड का विस्तार",
+              "description": "हबल नियम, रेडशिफ्ट और ब्रह्मांड के त्वरित विस्तार",
+              "keyConcepts": [
+                "CMB विकिरण",
+                "पेंज़ियास और विल्सन",
+                "कृष्णिका स्पेक्ट्रम",
+                "विषमदैशिकता",
+                "WMAP और प्लांक मिशन"
+              ]
+            },
+            "ar": {
+              "name": "إشعاع الخلفية الكونية الميكروي",
+              "description": "دراسة إشعاع الخلفية الكونية وأهميته كدليل على الانفجار العظيم",
+              "keyConcepts": [
+                "إشعاع الخلفية الكونية",
+                "بنزياس وويلسون",
+                "طيف الجسم الأسود",
+                "التباين",
+                "بعثتا WMAP وبلانك"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "CMB radiation",
+            "Penzias and Wilson",
+            "blackbody spectrum",
+            "anisotropies",
+            "WMAP and Planck missions"
+          ]
+        },
+        {
+          "id": "expanding-universe-hubbles-law",
+          "translations": {
+            "en": {
+              "name": "The Expanding Universe & Hubble's Law",
+              "description": "Learn how Hubble's discovery of galactic redshifts proved the expansion of the universe and how to calculate cosmic distances",
+              "keyConcepts": [
+                "Hubble's law",
+                "redshift",
+                "Hubble constant",
+                "cosmic distance ladder",
+                "standard candles"
+              ]
+            },
+            "ru": {
+              "name": "Расширяющаяся Вселенная и закон Хаббла",
+              "description": "Узнайте, как открытие Хабблом красного смещения галактик доказало расширение Вселенной и как вычисляются космические расстояния",
+              "keyConcepts": [
+                "закон Хаббла",
+                "красное смещение",
+                "постоянная Хаббла",
+                "шкала космических расстояний",
+                "стандартные свечи"
+              ]
+            },
+            "zh": {
+              "name": "膨胀的宇宙与哈勃定律",
+              "description": "了解哈勃对星系红移的发现如何证明了宇宙的膨胀，以及如何计算宇宙距离",
+              "keyConcepts": [
+                "哈勃定律",
+                "红移",
+                "哈勃常数",
+                "宇宙距离阶梯",
+                "标准烛光"
+              ]
+            },
+            "es": {
+              "name": "El universo en expansión y la ley de Hubble",
+              "description": "Aprenda cómo el descubrimiento de Hubble de los corrimientos al rojo galácticos demostró la expansión del universo y cómo se calculan las distancias cósmicas",
+              "keyConcepts": [
+                "ley de Hubble",
+                "corrimiento al rojo",
+                "constante de Hubble",
+                "escalera de distancias cósmicas",
+                "candelas estándar"
+              ]
+            },
+            "de": {
+              "name": "Das expandierende Universum und das Hubble-Gesetz",
+              "description": "Lernen Sie, wie Hubbles Entdeckung der Galaxien-Rotverschiebung die Expansion des Universums bewies und wie kosmische Entfernungen berechnet werden",
+              "keyConcepts": [
+                "Hubble-Gesetz",
+                "Rotverschiebung",
+                "Hubble-Konstante",
+                "kosmische Entfernungsleiter",
+                "Standardkerzen"
+              ]
+            },
+            "fr": {
+              "name": "Expansion de l'univers et loi de Hubble",
+              "description": "Apprenez la loi de Hubble-Lemaître, le décalage vers le rouge et l'accélération de l'expansion cosmique",
+              "keyConcepts": [
+                "loi de Hubble",
+                "décalage vers le rouge",
+                "constante de Hubble",
+                "échelle des distances cosmiques",
+                "chandelles standard"
+              ]
+            },
+            "ja": {
+              "name": "宇宙の膨張とハッブルの法則",
+              "description": "ハッブルの法則、宇宙の膨張率、赤方偏移を理解する",
+              "keyConcepts": [
+                "ハッブルの法則",
+                "赤方偏移",
+                "ハッブル定数",
+                "宇宙の距離はしご",
+                "標準光源"
+              ]
+            },
+            "cs": {
+              "name": "Rozpínající se vesmír a Hubbleův zákon",
+              "description": "Pochopte, jak Hubbleův objev rudého posuvu galaxií dokázal rozpínání vesmíru a jak se počítají kosmické vzdálenosti",
+              "keyConcepts": [
+                "Hubblův zákon",
+                "rudý posuv",
+                "Hubblova konstanta",
+                "kosmický žebříček vzdáleností",
+                "standardní svíčky"
+              ]
+            },
+            "hi": {
+              "name": "ब्रह्मांड की ज्यामिति",
+              "description": "ब्रह्मांड की वक्रता, सपाट ब्रह्मांड और क्रांतिक घनत्व",
+              "keyConcepts": [
+                "हबल का नियम",
+                "लाल विस्थापन",
+                "हबल स्थिरांक",
+                "ब्रह्मांडीय दूरी सीढ़ी",
+                "मानक मोमबत्तियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الكون المتوسع وقانون هابل",
+              "description": "فهم توسُّع الكون وقانون هابل-لوميتر والانزياح نحو الأحمر",
+              "keyConcepts": [
+                "قانون هابل",
+                "الانزياح الأحمر",
+                "ثابت هابل",
+                "سلم المسافات الكونية",
+                "الشموع المعيارية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hubble's law",
+            "redshift",
+            "Hubble constant",
+            "cosmic distance ladder",
+            "standard candles"
+          ]
+        },
+        {
+          "id": "dark-energy-fate-of-universe",
+          "translations": {
+            "en": {
+              "name": "Dark Energy & the Fate of the Universe",
+              "description": "Explore the discovery of accelerating expansion, the nature of dark energy, and possible scenarios for the universe's ultimate fate",
+              "keyConcepts": [
+                "dark energy",
+                "accelerating expansion",
+                "cosmological constant",
+                "Big Freeze",
+                "Big Rip",
+                "Type Ia supernovae"
+              ]
+            },
+            "ru": {
+              "name": "Тёмная энергия и судьба Вселенной",
+              "description": "Исследуйте открытие ускоряющегося расширения, природу тёмной энергии и возможные сценарии конечной судьбы Вселенной",
+              "keyConcepts": [
+                "тёмная энергия",
+                "ускоряющееся расширение",
+                "космологическая постоянная",
+                "Большое замерзание",
+                "Большой разрыв",
+                "сверхновые типа Ia"
+              ]
+            },
+            "zh": {
+              "name": "暗能量与宇宙的命运",
+              "description": "探索加速膨胀的发现、暗能量的本质以及宇宙最终命运的各种可能情景",
+              "keyConcepts": [
+                "暗能量",
+                "加速膨胀",
+                "宇宙学常数",
+                "大冻结",
+                "大撕裂",
+                "Ia型超新星"
+              ]
+            },
+            "es": {
+              "name": "Energía oscura y el destino del universo",
+              "description": "Explore el descubrimiento de la expansión acelerada, la naturaleza de la energía oscura y los posibles escenarios para el destino final del universo",
+              "keyConcepts": [
+                "energía oscura",
+                "expansión acelerada",
+                "constante cosmológica",
+                "Gran Congelamiento",
+                "Gran Desgarro",
+                "supernovas tipo Ia"
+              ]
+            },
+            "de": {
+              "name": "Dunkle Energie und das Schicksal des Universums",
+              "description": "Erforschen Sie die Entdeckung der beschleunigten Expansion, die Natur der Dunklen Energie und mögliche Szenarien für das endgültige Schicksal des Universums",
+              "keyConcepts": [
+                "Dunkle Energie",
+                "beschleunigte Expansion",
+                "kosmologische Konstante",
+                "Big Freeze",
+                "Big Rip",
+                "Typ-Ia-Supernovae"
+              ]
+            },
+            "fr": {
+              "name": "Énergie noire et destin de l'univers",
+              "description": "Explorez l'énergie noire, l'accélération de l'expansion et les différents scénarios pour l'avenir de l'univers",
+              "keyConcepts": [
+                "énergie noire",
+                "expansion accélérée",
+                "constante cosmologique",
+                "mort thermique",
+                "Big Rip",
+                "supernovae de type Ia"
+              ]
+            },
+            "ja": {
+              "name": "暗黒エネルギーと宇宙の運命",
+              "description": "暗黒エネルギーの証拠と宇宙の最終的な運命を学ぶ",
+              "keyConcepts": [
+                "ダークエネルギー",
+                "加速膨張",
+                "宇宙定数",
+                "ビッグフリーズ",
+                "ビッグリップ",
+                "Ia型超新星"
+              ]
+            },
+            "cs": {
+              "name": "Temná energie a osud vesmíru",
+              "description": "Prozkoumejte objev zrychlujícího se rozpínání, povahu temné energie a možné scénáře konce vesmíru",
+              "keyConcepts": [
+                "temná energie",
+                "zrychlující se rozpínání",
+                "kosmologická konstanta",
+                "Velký mráz",
+                "Velké roztržení",
+                "supernovy typu Ia"
+              ]
+            },
+            "hi": {
+              "name": "ब्रह्मांड का भाग्य",
+              "description": "ब्रह्मांड के संभावित अंत: महा शीतलन, महा संकुचन या महा विदारण",
+              "keyConcepts": [
+                "श्याम ऊर्जा",
+                "त्वरित प्रसार",
+                "ब्रह्मांडीय स्थिरांक",
+                "महा हिमीकरण",
+                "महा विदारण",
+                "Ia प्रकार अतिनवतारा"
+              ]
+            },
+            "ar": {
+              "name": "الطاقة المظلمة ومصير الكون",
+              "description": "استكشاف أدلة الطاقة المظلمة والتوسُّع المتسارع وسيناريوهات مصير الكون",
+              "keyConcepts": [
+                "الطاقة المظلمة",
+                "التوسع المتسارع",
+                "الثابت الكوني",
+                "التجمد الكبير",
+                "التمزق الكبير",
+                "المستعرات العظمى من النوع Ia"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "dark energy",
+            "accelerating expansion",
+            "cosmological constant",
+            "Big Freeze",
+            "Big Rip",
+            "Type Ia supernovae"
+          ]
+        },
+        {
+          "id": "large-scale-structure",
+          "translations": {
+            "en": {
+              "name": "Large-Scale Structure of the Universe",
+              "description": "Discover the cosmic web of galaxy filaments, voids, and superclusters that form the largest known structures in the universe",
+              "keyConcepts": [
+                "cosmic web",
+                "galaxy filaments",
+                "voids",
+                "superclusters",
+                "galaxy surveys"
+              ]
+            },
+            "ru": {
+              "name": "Крупномасштабная структура Вселенной",
+              "description": "Откройте для себя космическую паутину из галактических нитей, войдов и сверхскоплений — крупнейших известных структур во Вселенной",
+              "keyConcepts": [
+                "космическая паутина",
+                "галактические нити",
+                "войды",
+                "сверхскопления",
+                "обзоры галактик"
+              ]
+            },
+            "zh": {
+              "name": "宇宙大尺度结构",
+              "description": "发现由星系丝状体、空洞和超星系团组成的宇宙网，它们构成了已知宇宙中最大的结构",
+              "keyConcepts": [
+                "宇宙网",
+                "星系纤维",
+                "空洞",
+                "超星系团",
+                "星系巡天"
+              ]
+            },
+            "es": {
+              "name": "Estructura a gran escala del universo",
+              "description": "Descubra la red cósmica de filamentos galácticos, vacíos y supercúmulos que forman las estructuras más grandes conocidas del universo",
+              "keyConcepts": [
+                "red cósmica",
+                "filamentos galácticos",
+                "vacíos",
+                "supercúmulos",
+                "estudios de galaxias"
+              ]
+            },
+            "de": {
+              "name": "Großräumige Struktur des Universums",
+              "description": "Entdecken Sie das kosmische Netz aus Galaxienfilamenten, Leerräumen und Superhaufen, die die größten bekannten Strukturen im Universum bilden",
+              "keyConcepts": [
+                "kosmisches Netz",
+                "Galaxienfilamente",
+                "Voids",
+                "Superhaufen",
+                "Galaxiendurchmusterungen"
+              ]
+            },
+            "fr": {
+              "name": "Structure à grande échelle",
+              "description": "Découvrez les amas de galaxies, les superamas, les filaments, les vides et la toile cosmique de l'univers",
+              "keyConcepts": [
+                "toile cosmique",
+                "filaments galactiques",
+                "vides",
+                "superamas",
+                "relevés de galaxies"
+              ]
+            },
+            "ja": {
+              "name": "宇宙の大規模構造",
+              "description": "銀河団、超銀河団、宇宙のフィラメント構造を理解する",
+              "keyConcepts": [
+                "宇宙の大規模構造",
+                "銀河フィラメント",
+                "ボイド",
+                "超銀河団",
+                "銀河サーベイ"
+              ]
+            },
+            "cs": {
+              "name": "Velkoprostorová struktura vesmíru",
+              "description": "Objevte kosmickou pavučinu galaktických vláken, prázdnot a nadkup tvořících největší známé struktury ve vesmíru",
+              "keyConcepts": [
+                "kosmická síť",
+                "galaktická vlákna",
+                "prázdnoty",
+                "nadkupy galaxií",
+                "průzkumy galaxií"
+              ]
+            },
+            "hi": {
+              "name": "बहु-ब्रह्मांड और सीमांत ब्रह्मांडविज्ञान",
+              "description": "बहु-ब्रह्मांड परिकल्पना और आधुनिक ब्रह्मांड विज्ञान में खुले प्रश्न",
+              "keyConcepts": [
+                "ब्रह्मांडीय जाल",
+                "आकाशगंगा तंतु",
+                "रिक्तियाँ",
+                "महापुंज",
+                "आकाशगंगा सर्वेक्षण"
+              ]
+            },
+            "ar": {
+              "name": "البنية واسعة النطاق",
+              "description": "فهم توزيع المجرات والعناقيد والخيوط والفراغات الكونية",
+              "keyConcepts": [
+                "الشبكة الكونية",
+                "الخيوط المجرية",
+                "الفراغات",
+                "العناقيد الفائقة",
+                "مسوحات المجرات"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "cosmic web",
+            "galaxy filaments",
+            "voids",
+            "superclusters",
+            "galaxy surveys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-astrobiology",
+      "translations": {
+        "en": {
+          "name": "Exoplanets & Astrobiology",
+          "description": "Explore the search for worlds beyond our solar system and the scientific quest to determine whether life exists elsewhere"
+        },
+        "ru": {
+          "name": "Экзопланеты и астробиология",
+          "description": "Исследуйте поиск миров за пределами Солнечной системы и научные усилия по определению существования жизни во Вселенной"
+        },
+        "zh": {
+          "name": "系外行星与天体生物学",
+          "description": "探索太阳系外行星的搜寻以及确定其他地方是否存在生命的科学探索"
+        },
+        "es": {
+          "name": "Exoplanetas y astrobiología",
+          "description": "Explore la búsqueda de mundos más allá de nuestro sistema solar y la investigación científica sobre si existe vida en otros lugares"
+        },
+        "de": {
+          "name": "Exoplaneten und Astrobiologie",
+          "description": "Erkunden Sie die Suche nach Welten jenseits unseres Sonnensystems und die wissenschaftliche Frage, ob Leben anderswo existiert"
+        },
+        "fr": {
+          "name": "Exoplanètes et astrobiologie",
+          "description": "Découvrez les méthodes de détection des exoplanètes, les zones habitables et la recherche de vie extraterrestre"
+        },
+        "ja": {
+          "name": "系外惑星と宇宙生物学",
+          "description": "太陽系外惑星の探索と宇宙における生命の可能性を探る"
+        },
+        "cs": {
+          "name": "Exoplanety a astrobiologie",
+          "description": "Prozkoumejte objev planet u jiných hvězd a hledání mimozemského života"
+        },
+        "hi": {
+          "name": "बहिर्ग्रह और खगोलजीवविज्ञान",
+          "description": "बहिर्ग्रहों की खोज और ब्रह्मांड में जीवन की संभावनाओं का अन्वेषण"
+        },
+        "ar": {
+          "name": "الكواكب الخارجية وعلم الأحياء الفلكي",
+          "description": "دراسة اكتشاف الكواكب خارج المجموعة الشمسية والبحث عن الحياة في الكون"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "exoplanet-detection-methods",
+          "translations": {
+            "en": {
+              "name": "Exoplanet Detection Methods",
+              "description": "Learn the primary techniques for finding exoplanets, including the transit method, radial velocity, and direct imaging",
+              "keyConcepts": [
+                "transit method",
+                "radial velocity method",
+                "direct imaging",
+                "gravitational microlensing",
+                "Kepler mission"
+              ]
+            },
+            "ru": {
+              "name": "Методы обнаружения экзопланет",
+              "description": "Изучите основные методы обнаружения экзопланет: транзитный метод, метод лучевых скоростей и прямое наблюдение",
+              "keyConcepts": [
+                "транзитный метод",
+                "метод лучевых скоростей",
+                "прямое наблюдение",
+                "гравитационное микролинзирование",
+                "миссия «Кеплер»"
+              ]
+            },
+            "zh": {
+              "name": "系外行星探测方法",
+              "description": "学习发现系外行星的主要技术，包括凌日法、径向速度法和直接成像法",
+              "keyConcepts": [
+                "凌日法",
+                "径向速度法",
+                "直接成像",
+                "引力微透镜",
+                "开普勒任务"
+              ]
+            },
+            "es": {
+              "name": "Métodos de detección de exoplanetas",
+              "description": "Aprenda las principales técnicas para encontrar exoplanetas, incluyendo el método de tránsito, la velocidad radial y la imagen directa",
+              "keyConcepts": [
+                "método de tránsito",
+                "método de velocidad radial",
+                "imagen directa",
+                "microlente gravitacional",
+                "misión Kepler"
+              ]
+            },
+            "de": {
+              "name": "Methoden der Exoplanetenentdeckung",
+              "description": "Lernen Sie die wichtigsten Techniken zur Entdeckung von Exoplaneten kennen, darunter die Transitmethode, Radialgeschwindigkeit und direkte Bildgebung",
+              "keyConcepts": [
+                "Transitmethode",
+                "Radialgeschwindigkeitsmethode",
+                "direkte Abbildung",
+                "Gravitationsmikrolinseneffekt",
+                "Kepler-Mission"
+              ]
+            },
+            "fr": {
+              "name": "Méthodes de détection des exoplanètes",
+              "description": "Apprenez les méthodes de détection : transit, vitesse radiale, imagerie directe et microlentille gravitationnelle",
+              "keyConcepts": [
+                "méthode de transit",
+                "méthode des vitesses radiales",
+                "imagerie directe",
+                "microlentille gravitationnelle",
+                "mission Kepler"
+              ]
+            },
+            "ja": {
+              "name": "系外惑星の検出方法",
+              "description": "トランジット法、視線速度法など系外惑星の検出手法を学ぶ",
+              "keyConcepts": [
+                "トランジット法",
+                "視線速度法",
+                "直接撮像",
+                "重力マイクロレンズ",
+                "ケプラーミッション"
+              ]
+            },
+            "cs": {
+              "name": "Metody detekce exoplanet",
+              "description": "Naučte se hlavní techniky hledání exoplanet včetně tranzitní metody, radiální rychlosti a přímého zobrazení",
+              "keyConcepts": [
+                "tranzitní metoda",
+                "metoda radiálních rychlostí",
+                "přímé zobrazení",
+                "gravitační mikročočkování",
+                "mise Kepler"
+              ]
+            },
+            "hi": {
+              "name": "बहिर्ग्रह खोज विधियाँ",
+              "description": "संक्रमण, रेडियल वेग और प्रत्यक्ष प्रतिबिंबन विधियाँ",
+              "keyConcepts": [
+                "पारगमन विधि",
+                "अरीय वेग विधि",
+                "प्रत्यक्ष प्रतिबिंबन",
+                "गुरुत्वीय सूक्ष्म लेंसिंग",
+                "केपलर मिशन"
+              ]
+            },
+            "ar": {
+              "name": "طرق اكتشاف الكواكب الخارجية",
+              "description": "فهم طرق اكتشاف الكواكب الخارجية كطريقة العبور والسرعة الشعاعية",
+              "keyConcepts": [
+                "طريقة العبور",
+                "طريقة السرعة الشعاعية",
+                "التصوير المباشر",
+                "العدسة الدقيقة الثقالية",
+                "بعثة كبلر"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "transit method",
+            "radial velocity method",
+            "direct imaging",
+            "gravitational microlensing",
+            "Kepler mission"
+          ]
+        },
+        {
+          "id": "habitable-zones-planetary-conditions",
+          "translations": {
+            "en": {
+              "name": "Habitable Zones & Planetary Conditions",
+              "description": "Define the habitable zone around different star types and explore what conditions make a planet potentially suitable for life",
+              "keyConcepts": [
+                "habitable zone",
+                "Goldilocks zone",
+                "liquid water",
+                "atmospheric retention",
+                "tidal locking effects"
+              ]
+            },
+            "ru": {
+              "name": "Зоны обитаемости и планетарные условия",
+              "description": "Определите зону обитаемости вокруг различных типов звёзд и исследуйте, какие условия делают планету потенциально пригодной для жизни",
+              "keyConcepts": [
+                "обитаемая зона",
+                "зона Златовласки",
+                "жидкая вода",
+                "удержание атмосферы",
+                "эффекты приливного захвата"
+              ]
+            },
+            "zh": {
+              "name": "宜居带与行星条件",
+              "description": "定义不同恒星类型周围的宜居带，探索什么条件使行星可能适合生命存在",
+              "keyConcepts": [
+                "宜居带",
+                "金发姑娘地带",
+                "液态水",
+                "大气保留",
+                "潮汐锁定效应"
+              ]
+            },
+            "es": {
+              "name": "Zonas habitables y condiciones planetarias",
+              "description": "Defina la zona habitable alrededor de diferentes tipos de estrellas y explore qué condiciones hacen que un planeta sea potencialmente apto para la vida",
+              "keyConcepts": [
+                "zona habitable",
+                "zona Ricitos de Oro",
+                "agua líquida",
+                "retención atmosférica",
+                "efectos del acoplamiento de marea"
+              ]
+            },
+            "de": {
+              "name": "Habitable Zonen und planetare Bedingungen",
+              "description": "Definieren Sie die habitable Zone verschiedener Sterntypen und erforschen Sie, welche Bedingungen einen Planeten potenziell lebensfreundlich machen",
+              "keyConcepts": [
+                "habitable Zone",
+                "Goldlöckchen-Zone",
+                "flüssiges Wasser",
+                "Atmosphärenerhaltung",
+                "Auswirkungen gebundener Rotation"
+              ]
+            },
+            "fr": {
+              "name": "Zones habitables et conditions planétaires",
+              "description": "Étudiez les zones habitables, les conditions nécessaires à la vie et les types de planètes potentiellement habitables",
+              "keyConcepts": [
+                "zone habitable",
+                "zone Boucles d'or",
+                "eau liquide",
+                "rétention atmosphérique",
+                "effets du verrouillage gravitationnel"
+              ]
+            },
+            "ja": {
+              "name": "ハビタブルゾーンと惑星の条件",
+              "description": "居住可能領域の概念と生命に適した惑星の条件を理解する",
+              "keyConcepts": [
+                "ハビタブルゾーン",
+                "ゴルディロックスゾーン",
+                "液体の水",
+                "大気の保持",
+                "潮汐ロックの影響"
+              ]
+            },
+            "cs": {
+              "name": "Obyvatelné zóny a podmínky planet",
+              "description": "Definujte obyvatelnou zónu kolem různých typů hvězd a prozkoumejte podmínky vhodné pro vznik života",
+              "keyConcepts": [
+                "obyvatelná zóna",
+                "Goldilocks zóna",
+                "kapalná voda",
+                "udržení atmosféry",
+                "účinky slapového zámku"
+              ]
+            },
+            "hi": {
+              "name": "वासयोग्य क्षेत्र",
+              "description": "वासयोग्य क्षेत्र की अवधारणा और पृथ्वी-सदृश ग्रहों की खोज",
+              "keyConcepts": [
+                "वासयोग्य क्षेत्र",
+                "गोल्डीलॉक्स ज़ोन",
+                "तरल जल",
+                "वायुमंडल धारण",
+                "ज्वारीय लॉकिंग प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "المناطق الصالحة للسكن والظروف الكوكبية",
+              "description": "دراسة شروط قابلية السكن والمنطقة الصالحة للسكن حول النجوم",
+              "keyConcepts": [
+                "المنطقة الصالحة للسكن",
+                "منطقة المعتدلة",
+                "الماء السائل",
+                "الاحتفاظ بالغلاف الجوي",
+                "تأثيرات القفل المدي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "habitable zone",
+            "Goldilocks zone",
+            "liquid water",
+            "atmospheric retention",
+            "tidal locking effects"
+          ]
+        },
+        {
+          "id": "biosignatures-search-for-life",
+          "translations": {
+            "en": {
+              "name": "Biosignatures & the Search for Life",
+              "description": "Explore what chemical and atmospheric signatures could indicate the presence of life on other worlds",
+              "keyConcepts": [
+                "biosignatures",
+                "oxygen and ozone",
+                "spectral analysis of atmospheres",
+                "extremophiles",
+                "JWST observations"
+              ]
+            },
+            "ru": {
+              "name": "Биосигнатуры и поиск жизни",
+              "description": "Исследуйте, какие химические и атмосферные признаки могут свидетельствовать о наличии жизни на других мирах",
+              "keyConcepts": [
+                "биосигнатуры",
+                "кислород и озон",
+                "спектральный анализ атмосфер",
+                "экстремофилы",
+                "наблюдения JWST"
+              ]
+            },
+            "zh": {
+              "name": "生物标志与生命搜寻",
+              "description": "探索哪些化学和大气特征可能表明其他世界存在生命",
+              "keyConcepts": [
+                "生物标志",
+                "氧气和臭氧",
+                "大气光谱分析",
+                "极端微生物",
+                "JWST观测"
+              ]
+            },
+            "es": {
+              "name": "Biofirmas y la búsqueda de vida",
+              "description": "Explore qué firmas químicas y atmosféricas podrían indicar la presencia de vida en otros mundos",
+              "keyConcepts": [
+                "biofirmas",
+                "oxígeno y ozono",
+                "análisis espectral de atmósferas",
+                "extremófilos",
+                "observaciones del JWST"
+              ]
+            },
+            "de": {
+              "name": "Biosignaturen und die Suche nach Leben",
+              "description": "Erforschen Sie, welche chemischen und atmosphärischen Signaturen auf die Existenz von Leben auf anderen Welten hindeuten könnten",
+              "keyConcepts": [
+                "Biosignaturen",
+                "Sauerstoff und Ozon",
+                "Spektralanalyse von Atmosphären",
+                "Extremophile",
+                "JWST-Beobachtungen"
+              ]
+            },
+            "fr": {
+              "name": "Biosignatures et recherche de vie",
+              "description": "Explorez les biosignatures atmosphériques, les technosignatures et les missions de recherche de vie extraterrestre",
+              "keyConcepts": [
+                "biosignatures",
+                "oxygène et ozone",
+                "analyse spectrale des atmosphères",
+                "extrêmophiles",
+                "observations du JWST"
+              ]
+            },
+            "ja": {
+              "name": "バイオシグネチャーと生命の探索",
+              "description": "生命の兆候となるバイオシグネチャーと地球外生命の探索を学ぶ",
+              "keyConcepts": [
+                "バイオシグネチャー",
+                "酸素とオゾン",
+                "大気のスペクトル分析",
+                "極限環境微生物",
+                "JWSTの観測"
+              ]
+            },
+            "cs": {
+              "name": "Biosignatury a hledání života",
+              "description": "Prozkoumejte, jaké chemické a atmosférické signatury by mohly naznačovat přítomnost života na jiných světech",
+              "keyConcepts": [
+                "biosignatury",
+                "kyslík a ozón",
+                "spektrální analýza atmosfér",
+                "extremofilové",
+                "pozorování JWST"
+              ]
+            },
+            "hi": {
+              "name": "खगोलजीवविज्ञान",
+              "description": "जीवन की उत्पत्ति, चरम जीवन और अन्यत्र जीवन की खोज",
+              "keyConcepts": [
+                "जैव हस्ताक्षर",
+                "ऑक्सीजन और ओज़ोन",
+                "वायुमंडल का वर्णक्रमीय विश्लेषण",
+                "चरमोष्ण जीव",
+                "JWST अवलोकन"
+              ]
+            },
+            "ar": {
+              "name": "التوقيعات الحيوية والبحث عن الحياة",
+              "description": "فهم التوقيعات الحيوية المحتملة وطرق البحث عن حياة خارج الأرض",
+              "keyConcepts": [
+                "البصمات الحيوية",
+                "الأكسجين والأوزون",
+                "التحليل الطيفي للأغلفة الجوية",
+                "الكائنات المتطرفة",
+                "رصدات تلسكوب جيمس ويب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "biosignatures",
+            "oxygen and ozone",
+            "spectral analysis of atmospheres",
+            "extremophiles",
+            "JWST observations"
+          ]
+        },
+        {
+          "id": "drake-equation-fermi-paradox",
+          "translations": {
+            "en": {
+              "name": "The Drake Equation & Fermi Paradox",
+              "description": "Examine the Drake equation for estimating communicating civilizations and the Fermi paradox about the apparent absence of extraterrestrial contact",
+              "keyConcepts": [
+                "Drake equation",
+                "Fermi paradox",
+                "SETI",
+                "Great Filter",
+                "number of civilizations"
+              ]
+            },
+            "ru": {
+              "name": "Уравнение Дрейка и парадокс Ферми",
+              "description": "Рассмотрите уравнение Дрейка для оценки числа контактных цивилизаций и парадокс Ферми о видимом отсутствии внеземного контакта",
+              "keyConcepts": [
+                "уравнение Дрейка",
+                "парадокс Ферми",
+                "SETI",
+                "Великий фильтр",
+                "число цивилизаций"
+              ]
+            },
+            "zh": {
+              "name": "德雷克方程与费米悖论",
+              "description": "考察用于估算可通信文明数量的德雷克方程，以及关于外星文明似乎缺席的费米悖论",
+              "keyConcepts": [
+                "德雷克方程",
+                "费米悖论",
+                "SETI",
+                "大过滤器",
+                "文明数量"
+              ]
+            },
+            "es": {
+              "name": "La ecuación de Drake y la paradoja de Fermi",
+              "description": "Examine la ecuación de Drake para estimar civilizaciones comunicantes y la paradoja de Fermi sobre la aparente ausencia de contacto extraterrestre",
+              "keyConcepts": [
+                "ecuación de Drake",
+                "paradoja de Fermi",
+                "SETI",
+                "Gran Filtro",
+                "número de civilizaciones"
+              ]
+            },
+            "de": {
+              "name": "Die Drake-Gleichung und das Fermi-Paradoxon",
+              "description": "Untersuchen Sie die Drake-Gleichung zur Abschätzung kommunikationsfähiger Zivilisationen und das Fermi-Paradoxon zum scheinbaren Fehlen extraterrestrischen Kontakts",
+              "keyConcepts": [
+                "Drake-Gleichung",
+                "Fermi-Paradoxon",
+                "SETI",
+                "Großer Filter",
+                "Anzahl der Zivilisationen"
+              ]
+            },
+            "fr": {
+              "name": "Équation de Drake et paradoxe de Fermi",
+              "description": "Analysez l'équation de Drake, le paradoxe de Fermi et les perspectives de contact avec des civilisations extraterrestres",
+              "keyConcepts": [
+                "équation de Drake",
+                "paradoxe de Fermi",
+                "SETI",
+                "Grand Filtre",
+                "nombre de civilisations"
+              ]
+            },
+            "ja": {
+              "name": "ドレイクの方程式とフェルミのパラドックス",
+              "description": "宇宙における知的生命の数の推定と「なぜ見つからないのか」の議論を理解する",
+              "keyConcepts": [
+                "ドレイクの方程式",
+                "フェルミのパラドックス",
+                "SETI",
+                "グレートフィルター",
+                "文明の数"
+              ]
+            },
+            "cs": {
+              "name": "Drakeova rovnice a Fermiho paradox",
+              "description": "Prozkoumejte Drakeovu rovnici pro odhad komunikujících civilizací a Fermiho paradox o zdánlivé absenci kontaktu",
+              "keyConcepts": [
+                "Drakeova rovnice",
+                "Fermiho paradox",
+                "SETI",
+                "Velký filtr",
+                "počet civilizací"
+              ]
+            },
+            "hi": {
+              "name": "ड्रेक समीकरण और SETI",
+              "description": "ड्रेक समीकरण, फ़र्मी विरोधाभास और बाह्य बुद्धिमत्ता की खोज",
+              "keyConcepts": [
+                "ड्रेक समीकरण",
+                "फर्मी विरोधाभास",
+                "SETI",
+                "महान फ़िल्टर",
+                "सभ्यताओं की संख्या"
+              ]
+            },
+            "ar": {
+              "name": "معادلة دريك ومفارقة فيرمي",
+              "description": "استكشاف معادلة دريك ومفارقة فيرمي واحتمال وجود حضارات ذكية أخرى",
+              "keyConcepts": [
+                "معادلة دريك",
+                "مفارقة فيرمي",
+                "SETI",
+                "المرشح العظيم",
+                "عدد الحضارات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Drake equation",
+            "Fermi paradox",
+            "SETI",
+            "Great Filter",
+            "number of civilizations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern-astronomy-space-exploration",
+      "translations": {
+        "en": {
+          "name": "Modern Astronomy & Space Exploration",
+          "description": "Survey the cutting-edge tools, discoveries, and missions shaping our understanding of the cosmos in the 21st century"
+        },
+        "ru": {
+          "name": "Современная астрономия и освоение космоса",
+          "description": "Обзор передовых инструментов, открытий и миссий, формирующих наше понимание космоса в XXI веке"
+        },
+        "zh": {
+          "name": "现代天文学与太空探索",
+          "description": "概览21世纪塑造我们对宇宙理解的尖端工具、发现和太空任务"
+        },
+        "es": {
+          "name": "Astronomía moderna y exploración espacial",
+          "description": "Repase las herramientas, los descubrimientos y las misiones de vanguardia que configuran nuestra comprensión del cosmos en el siglo XXI"
+        },
+        "de": {
+          "name": "Moderne Astronomie und Raumfahrt",
+          "description": "Überblicken Sie die modernsten Instrumente, Entdeckungen und Missionen, die unser Verständnis des Kosmos im 21. Jahrhundert prägen"
+        },
+        "fr": {
+          "name": "Astronomie moderne et exploration spatiale",
+          "description": "Découvrez les télescopes spatiaux, les ondes gravitationnelles, l'exploration de Mars et les futures missions spatiales"
+        },
+        "ja": {
+          "name": "現代天文学と宇宙探査",
+          "description": "宇宙望遠鏡、重力波天文学、惑星探査の最前線を学ぶ"
+        },
+        "cs": {
+          "name": "Moderní astronomie a průzkum vesmíru",
+          "description": "Seznamte se s moderními dalekohledy, kosmickými misemi a budoucností průzkumu vesmíru"
+        },
+        "hi": {
+          "name": "अंतरिक्ष अन्वेषण",
+          "description": "मानव और रोबोटिक अंतरिक्ष अन्वेषण का इतिहास और भविष्य"
+        },
+        "ar": {
+          "name": "علم الفلك الحديث واستكشاف الفضاء",
+          "description": "استكشاف التقنيات الحديثة في علم الفلك والمهمات الفضائية ومستقبل استكشاف الفضاء"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "space-telescopes-observatories",
+          "translations": {
+            "en": {
+              "name": "Space Telescopes & Observatories",
+              "description": "Explore major space telescopes from Hubble to JWST and how they observe across the electromagnetic spectrum from beyond Earth's atmosphere",
+              "keyConcepts": [
+                "Hubble Space Telescope",
+                "James Webb Space Telescope",
+                "Chandra X-ray Observatory",
+                "infrared astronomy",
+                "adaptive optics"
+              ]
+            },
+            "ru": {
+              "name": "Космические телескопы и обсерватории",
+              "description": "Изучите крупнейшие космические телескопы от «Хаббла» до JWST и то, как они наблюдают весь электромагнитный спектр из-за пределов атмосферы Земли",
+              "keyConcepts": [
+                "космический телескоп Хаббл",
+                "космический телескоп Джеймса Уэбба",
+                "рентгеновская обсерватория Чандра",
+                "инфракрасная астрономия",
+                "адаптивная оптика"
+              ]
+            },
+            "zh": {
+              "name": "太空望远镜与天文台",
+              "description": "探索从哈勃到JWST的主要太空望远镜，以及它们如何在地球大气层之外跨电磁波谱进行观测",
+              "keyConcepts": [
+                "哈勃太空望远镜",
+                "詹姆斯·韦伯太空望远镜",
+                "钱德拉X射线天文台",
+                "红外天文学",
+                "自适应光学"
+              ]
+            },
+            "es": {
+              "name": "Telescopios espaciales y observatorios",
+              "description": "Explore los principales telescopios espaciales, del Hubble al JWST, y cómo observan el espectro electromagnético desde fuera de la atmósfera terrestre",
+              "keyConcepts": [
+                "Telescopio Espacial Hubble",
+                "Telescopio Espacial James Webb",
+                "Observatorio de Rayos X Chandra",
+                "astronomía infrarroja",
+                "óptica adaptativa"
+              ]
+            },
+            "de": {
+              "name": "Weltraumteleskope und Observatorien",
+              "description": "Erkunden Sie wichtige Weltraumteleskope von Hubble bis JWST und wie sie jenseits der Erdatmosphäre das elektromagnetische Spektrum beobachten",
+              "keyConcepts": [
+                "Hubble-Weltraumteleskop",
+                "James-Webb-Weltraumteleskop",
+                "Chandra-Röntgenobservatorium",
+                "Infrarotastronomie",
+                "adaptive Optik"
+              ]
+            },
+            "fr": {
+              "name": "Télescopes spatiaux et observatoires",
+              "description": "Étudiez les grands télescopes spatiaux (Hubble, JWST) et les observatoires au sol qui repoussent les frontières de l'astronomie",
+              "keyConcepts": [
+                "télescope spatial Hubble",
+                "télescope spatial James Webb",
+                "observatoire Chandra",
+                "astronomie infrarouge",
+                "optique adaptative"
+              ]
+            },
+            "ja": {
+              "name": "宇宙望遠鏡と天文台",
+              "description": "ハッブル、ジェイムズ・ウェッブなど主要な宇宙望遠鏡の成果を理解する",
+              "keyConcepts": [
+                "ハッブル宇宙望遠鏡",
+                "ジェイムズ・ウェッブ宇宙望遠鏡",
+                "チャンドラX線天文台",
+                "赤外線天文学",
+                "補償光学"
+              ]
+            },
+            "cs": {
+              "name": "Vesmírné dalekohledy a observatoře",
+              "description": "Prozkoumejte hlavní vesmírné dalekohledy od Hubbla po JWST a pozorování napříč elektromagnetickým spektrem",
+              "keyConcepts": [
+                "Hubblův kosmický dalekohled",
+                "Kosmický dalekohled Jamese Webba",
+                "Rentgenová observatoř Chandra",
+                "infračervená astronomie",
+                "adaptivní optika"
+              ]
+            },
+            "hi": {
+              "name": "अंतरिक्ष अन्वेषण का इतिहास",
+              "description": "स्पुतनिक से अंतर्राष्ट्रीय अंतरिक्ष स्टेशन तक का इतिहास",
+              "keyConcepts": [
+                "हबल अंतरिक्ष दूरदर्शी",
+                "जेम्स वेब अंतरिक्ष दूरदर्शी",
+                "चंद्रा एक्स-रे वेधशाला",
+                "अवरक्त खगोल विज्ञान",
+                "अनुकूली प्रकाशिकी"
+              ]
+            },
+            "ar": {
+              "name": "التلسكوبات الفضائية والمراصد",
+              "description": "دراسة تلسكوب هابل وجيمس ويب والمراصد الأرضية والفضائية الحديثة",
+              "keyConcepts": [
+                "تلسكوب هابل الفضائي",
+                "تلسكوب جيمس ويب الفضائي",
+                "مرصد تشاندرا للأشعة السينية",
+                "علم الفلك بالأشعة تحت الحمراء",
+                "البصريات التكيفية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hubble Space Telescope",
+            "James Webb Space Telescope",
+            "Chandra X-ray Observatory",
+            "infrared astronomy",
+            "adaptive optics"
+          ]
+        },
+        {
+          "id": "gravitational-waves-multimessenger",
+          "translations": {
+            "en": {
+              "name": "Gravitational Waves & Multi-Messenger Astronomy",
+              "description": "Understand how LIGO and Virgo detect gravitational waves and how combining them with electromagnetic observations opens a new window on the universe",
+              "keyConcepts": [
+                "gravitational waves",
+                "LIGO",
+                "Virgo",
+                "neutron star mergers",
+                "multi-messenger astronomy",
+                "black hole mergers"
+              ]
+            },
+            "ru": {
+              "name": "Гравитационные волны и многоканальная астрономия",
+              "description": "Поймите, как LIGO и Virgo регистрируют гравитационные волны и как их сочетание с электромагнитными наблюдениями открывает новое окно во Вселенную",
+              "keyConcepts": [
+                "гравитационные волны",
+                "LIGO",
+                "Virgo",
+                "слияние нейтронных звёзд",
+                "многоканальная астрономия",
+                "слияние чёрных дыр"
+              ]
+            },
+            "zh": {
+              "name": "引力波与多信使天文学",
+              "description": "了解LIGO和Virgo如何探测引力波，以及将引力波与电磁观测相结合如何为宇宙打开新的窗口",
+              "keyConcepts": [
+                "引力波",
+                "LIGO",
+                "Virgo",
+                "中子星合并",
+                "多信使天文学",
+                "黑洞合并"
+              ]
+            },
+            "es": {
+              "name": "Ondas gravitacionales y astronomía multimensajera",
+              "description": "Comprenda cómo LIGO y Virgo detectan ondas gravitacionales y cómo su combinación con observaciones electromagnéticas abre una nueva ventana al universo",
+              "keyConcepts": [
+                "ondas gravitacionales",
+                "LIGO",
+                "Virgo",
+                "fusiones de estrellas de neutrones",
+                "astronomía multimensajera",
+                "fusiones de agujeros negros"
+              ]
+            },
+            "de": {
+              "name": "Gravitationswellen und Multi-Messenger-Astronomie",
+              "description": "Verstehen Sie, wie LIGO und Virgo Gravitationswellen nachweisen und wie ihre Kombination mit elektromagnetischen Beobachtungen ein neues Fenster zum Universum öffnet",
+              "keyConcepts": [
+                "Gravitationswellen",
+                "LIGO",
+                "Virgo",
+                "Neutronensternverschmelzung",
+                "Multimessenger-Astronomie",
+                "Schwarze-Loch-Verschmelzung"
+              ]
+            },
+            "fr": {
+              "name": "Ondes gravitationnelles et astronomie multimessager",
+              "description": "Découvrez les ondes gravitationnelles, LIGO et l'astronomie multimessager qui combine différentes sources d'information",
+              "keyConcepts": [
+                "ondes gravitationnelles",
+                "LIGO",
+                "Virgo",
+                "fusions d'étoiles à neutrons",
+                "astronomie multi-messagers",
+                "fusions de trous noirs"
+              ]
+            },
+            "ja": {
+              "name": "重力波とマルチメッセンジャー天文学",
+              "description": "重力波の検出と多波長・マルチメッセンジャー天文学を学ぶ",
+              "keyConcepts": [
+                "重力波",
+                "LIGO",
+                "Virgo",
+                "中性子星の合体",
+                "マルチメッセンジャー天文学",
+                "ブラックホールの合体"
+              ]
+            },
+            "cs": {
+              "name": "Gravitační vlny a multi-messengerová astronomie",
+              "description": "Pochopte, jak LIGO a Virgo detekují gravitační vlny a jak jejich kombinace s elektromagnetickými pozorováními otevírá nové okno do vesmíru",
+              "keyConcepts": [
+                "gravitační vlny",
+                "LIGO",
+                "Virgo",
+                "srážky neutronových hvězd",
+                "multimessengerová astronomie",
+                "srážky černých děr"
+              ]
+            },
+            "hi": {
+              "name": "रॉकेट विज्ञान की बुनियाद",
+              "description": "रॉकेट प्रणोदन, कक्षीय यांत्रिकी और अंतरिक्ष यान डिज़ाइन",
+              "keyConcepts": [
+                "गुरुत्वीय तरंगें",
+                "LIGO",
+                "Virgo",
+                "न्यूट्रॉन तारा विलय",
+                "बहु-संदेशवाहक खगोल विज्ञान",
+                "कृष्ण विवर विलय"
+              ]
+            },
+            "ar": {
+              "name": "موجات الجاذبية والرصد متعدد الرسائل",
+              "description": "فهم موجات الجاذبية واكتشافها والفلك متعدد الرسائل",
+              "keyConcepts": [
+                "موجات الجاذبية",
+                "LIGO",
+                "Virgo",
+                "اندماج النجوم النيوترونية",
+                "علم الفلك متعدد الرسائل",
+                "اندماج الثقوب السوداء"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "gravitational waves",
+            "LIGO",
+            "Virgo",
+            "neutron star mergers",
+            "multi-messenger astronomy",
+            "black hole mergers"
+          ]
+        },
+        {
+          "id": "mars-exploration-rovers",
+          "translations": {
+            "en": {
+              "name": "Mars Exploration & Planetary Rovers",
+              "description": "Review the history and achievements of Mars missions from Viking to Perseverance, and the science behind planetary surface exploration",
+              "keyConcepts": [
+                "Viking missions",
+                "Curiosity rover",
+                "Perseverance rover",
+                "Martian geology",
+                "search for water on Mars"
+              ]
+            },
+            "ru": {
+              "name": "Исследование Марса и планетоходы",
+              "description": "Обзор истории и достижений марсианских миссий от «Викингов» до «Персеверанса» и науки, стоящей за исследованием поверхности планет",
+              "keyConcepts": [
+                "миссии «Викинг»",
+                "марсоход Curiosity",
+                "марсоход Perseverance",
+                "геология Марса",
+                "поиск воды на Марсе"
+              ]
+            },
+            "zh": {
+              "name": "火星探索与行星漫游车",
+              "description": "回顾从海盗号到毅力号火星任务的历史与成就，以及行星表面探索背后的科学",
+              "keyConcepts": [
+                "维京号任务",
+                "好奇号探测车",
+                "毅力号探测车",
+                "火星地质",
+                "火星水探索"
+              ]
+            },
+            "es": {
+              "name": "Exploración de Marte y rovers planetarios",
+              "description": "Repase la historia y los logros de las misiones a Marte, del Viking al Perseverance, y la ciencia detrás de la exploración de superficies planetarias",
+              "keyConcepts": [
+                "misiones Viking",
+                "rover Curiosity",
+                "rover Perseverance",
+                "geología marciana",
+                "búsqueda de agua en Marte"
+              ]
+            },
+            "de": {
+              "name": "Marserkundung und Planetenrover",
+              "description": "Blicken Sie auf die Geschichte und Errungenschaften der Marsmissionen von Viking bis Perseverance und die Wissenschaft der planetaren Oberflächenerkundung zurück",
+              "keyConcepts": [
+                "Viking-Missionen",
+                "Rover Curiosity",
+                "Rover Perseverance",
+                "Marsgeologie",
+                "Suche nach Wasser auf dem Mars"
+              ]
+            },
+            "fr": {
+              "name": "Exploration de Mars et rovers",
+              "description": "Explorez les missions martiennes passées et présentes, les rovers et les projets de colonisation de Mars",
+              "keyConcepts": [
+                "missions Viking",
+                "rover Curiosity",
+                "rover Perseverance",
+                "géologie martienne",
+                "recherche d'eau sur Mars"
+              ]
+            },
+            "ja": {
+              "name": "火星探査と惑星探査車",
+              "description": "火星探査ミッションと惑星探査車による科学的発見を理解する",
+              "keyConcepts": [
+                "バイキング計画",
+                "キュリオシティ・ローバー",
+                "パーサヴィアランス・ローバー",
+                "火星の地質",
+                "火星の水の探索"
+              ]
+            },
+            "cs": {
+              "name": "Průzkum Marsu a planetární rovery",
+              "description": "Projděte historii a úspěchy misí na Mars od Vikingu po Perseverance a vědu průzkumu planetárních povrchů",
+              "keyConcepts": [
+                "mise Viking",
+                "rover Curiosity",
+                "rover Perseverance",
+                "geologie Marsu",
+                "hledání vody na Marsu"
+              ]
+            },
+            "hi": {
+              "name": "मंगल और चंद्रमा मिशन",
+              "description": "चंद्र और मंगल अन्वेषण कार्यक्रम और भविष्य के मिशन",
+              "keyConcepts": [
+                "वाइकिंग मिशन",
+                "क्यूरियोसिटी रोवर",
+                "पर्सिवियरेंस रोवर",
+                "मंगल भूविज्ञान",
+                "मंगल पर जल की खोज"
+              ]
+            },
+            "ar": {
+              "name": "استكشاف المريخ والمركبات الجوّالة",
+              "description": "استعراض مهمات استكشاف المريخ من المركبات المدارية إلى العربات الجوّالة",
+              "keyConcepts": [
+                "بعثات فايكنغ",
+                "المركبة كيوريوسيتي",
+                "المركبة بيرسيفيرانس",
+                "جيولوجيا المريخ",
+                "البحث عن الماء على المريخ"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Viking missions",
+            "Curiosity rover",
+            "Perseverance rover",
+            "Martian geology",
+            "search for water on Mars"
+          ]
+        },
+        {
+          "id": "future-missions-space-science",
+          "translations": {
+            "en": {
+              "name": "Future Missions & the Frontier of Space Science",
+              "description": "Look ahead to upcoming missions including Europa Clipper, Artemis, and next-generation telescopes pushing the boundaries of astronomy",
+              "keyConcepts": [
+                "Europa Clipper",
+                "Artemis program",
+                "Extremely Large Telescope",
+                "Nancy Grace Roman Telescope",
+                "interstellar probes"
+              ]
+            },
+            "ru": {
+              "name": "Будущие миссии и рубежи космической науки",
+              "description": "Заглядывая вперёд, узнайте о предстоящих миссиях — Europa Clipper, «Артемида» — и телескопах нового поколения, раздвигающих границы астрономии",
+              "keyConcepts": [
+                "Europa Clipper",
+                "программа «Артемида»",
+                "Чрезвычайно большой телескоп",
+                "телескоп Нэнси Грейс Роман",
+                "межзвёздные зонды"
+              ]
+            },
+            "zh": {
+              "name": "未来任务与空间科学前沿",
+              "description": "展望即将到来的任务，包括欧罗巴快帆、阿尔忒弥斯计划和推动天文学边界的下一代望远镜",
+              "keyConcepts": [
+                "欧罗巴快帆",
+                "阿尔忒弥斯计划",
+                "极大望远镜",
+                "南希·格雷斯·罗曼望远镜",
+                "星际探测器"
+              ]
+            },
+            "es": {
+              "name": "Misiones futuras y fronteras de la ciencia espacial",
+              "description": "Mire hacia el futuro con misiones como Europa Clipper, Artemis y telescopios de próxima generación que amplían los límites de la astronomía",
+              "keyConcepts": [
+                "Europa Clipper",
+                "programa Artemis",
+                "Telescopio Extremadamente Grande",
+                "Telescopio Nancy Grace Roman",
+                "sondas interestelares"
+              ]
+            },
+            "de": {
+              "name": "Zukünftige Missionen und die Grenzen der Weltraumforschung",
+              "description": "Blicken Sie voraus auf kommende Missionen wie Europa Clipper, Artemis und Teleskope der nächsten Generation, die die Grenzen der Astronomie erweitern",
+              "keyConcepts": [
+                "Europa Clipper",
+                "Artemis-Programm",
+                "Extremely Large Telescope",
+                "Nancy-Grace-Roman-Teleskop",
+                "interstellare Sonden"
+              ]
+            },
+            "fr": {
+              "name": "Missions futures et science spatiale",
+              "description": "Découvrez les missions spatiales planifiées, les télescopes de nouvelle génération et les frontières de la science spatiale",
+              "keyConcepts": [
+                "Europa Clipper",
+                "programme Artémis",
+                "Télescope Géant Européen",
+                "télescope Nancy Grace Roman",
+                "sondes interstellaires"
+              ]
+            },
+            "ja": {
+              "name": "将来のミッションと宇宙科学の最前線",
+              "description": "計画中の宇宙ミッションと宇宙科学の今後の展望を探る",
+              "keyConcepts": [
+                "エウロパ・クリッパー",
+                "アルテミス計画",
+                "超大型望遠鏡",
+                "ナンシー・グレース・ローマン望遠鏡",
+                "恒星間探査機"
+              ]
+            },
+            "cs": {
+              "name": "Budoucí mise a hranice kosmické vědy",
+              "description": "Nahlédněte na připravované mise včetně Europa Clipper, Artemis a dalekohledů nové generace posouvajících hranice astronomie",
+              "keyConcepts": [
+                "Europa Clipper",
+                "program Artemis",
+                "Extrémně velký dalekohled",
+                "dalekohled Nancy Grace Romanové",
+                "mezihvězdné sondy"
+              ]
+            },
+            "hi": {
+              "name": "अंतरिक्ष प्रौद्योगिकी और भविष्य",
+              "description": "उपग्रह, अंतरिक्ष पर्यटन और अंतरतारकीय यात्रा की संभावनाएँ",
+              "keyConcepts": [
+                "यूरोपा क्लिपर",
+                "आर्टेमिस कार्यक्रम",
+                "अत्यंत बड़ा दूरदर्शी",
+                "नैन्सी ग्रेस रोमन दूरदर्शी",
+                "तारे के बीच अंतरिक्ष यान"
+              ]
+            },
+            "ar": {
+              "name": "المهمات المستقبلية وعلوم الفضاء",
+              "description": "استشراف مستقبل استكشاف الفضاء والمهمات المأهولة وعلوم الفضاء الناشئة",
+              "keyConcepts": [
+                "يوروبا كليبر",
+                "برنامج أرتميس",
+                "التلسكوب الكبير جداً",
+                "تلسكوب نانسي غريس رومان",
+                "المسابير بين النجمية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Europa Clipper",
+            "Artemis program",
+            "Extremely Large Telescope",
+            "Nancy Grace Roman Telescope",
+            "interstellar probes"
+          ]
+        }
+      ]
+    }
+  ]
+}

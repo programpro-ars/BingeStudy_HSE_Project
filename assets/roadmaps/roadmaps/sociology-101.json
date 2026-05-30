@@ -1,0 +1,3326 @@
+{
+  "id": "sociology-101",
+  "translations": {
+    "en": {
+      "name": "Sociology 101",
+      "description": "Explore how societies are organized and how social forces shape individual lives, from culture and inequality to institutions and social change, following a standard university sociology curriculum"
+    },
+    "ru": {
+      "name": "Социология 101",
+      "description": "Изучите, как устроены общества и как социальные силы формируют жизнь отдельных людей — от культуры и неравенства до институтов и социальных изменений, следуя стандартной университетской программе по социологии"
+    },
+    "zh": {
+      "name": "社会学入门",
+      "description": "探索社会如何组织运作以及社会力量如何塑造个人生活，涵盖文化、不平等、社会制度与社会变迁，遵循标准大学社会学课程体系"
+    },
+    "es": {
+      "name": "Introducción a la Sociología",
+      "description": "Explora cómo se organizan las sociedades y cómo las fuerzas sociales configuran la vida individual, desde la cultura y la desigualdad hasta las instituciones y el cambio social, siguiendo un programa universitario estándar de sociología"
+    },
+    "de": {
+      "name": "Soziologie 101",
+      "description": "Erkunden Sie, wie Gesellschaften aufgebaut sind und wie soziale Kräfte das individuelle Leben formen, von Kultur und Ungleichheit bis zu Institutionen und sozialem Wandel, nach einem universitären Standardcurriculum"
+    },
+    "fr": {
+      "name": "Introduction à la sociologie",
+      "description": "Explorez comment les sociétés s'organisent et comment les forces sociales façonnent la vie individuelle, de la culture et des inégalités aux institutions et au changement social, en suivant un programme universitaire standard de sociologie"
+    },
+    "ja": {
+      "name": "社会学入門",
+      "description": "文化と不平等から制度と社会変動まで、社会の仕組みと社会的力が個人の生活を形作る方法を標準的な大学の社会学カリキュラムに沿って探究する"
+    },
+    "cs": {
+      "name": "Úvod do sociologie",
+      "description": "Prozkoumejte společnost, sociální struktury, nerovnosti a kulturní procesy v rámci standardního úvodního kurzu sociologie"
+    },
+    "hi": {
+      "name": "समाजशास्त्र 101",
+      "description": "एक मानक विश्वविद्यालय समाजशास्त्र पाठ्यक्रम के अनुसार संस्कृति और असमानता से लेकर संस्थाओं और सामाजिक परिवर्तन तक, समाज कैसे संगठित होते हैं और सामाजिक शक्तियाँ व्यक्तिगत जीवन को कैसे आकार देती हैं, इसका अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مدخل إلى علم الاجتماع",
+      "description": "استكشف كيف تُنظَّم المجتمعات وكيف تشكّل القوى الاجتماعية حياة الأفراد، من الثقافة وعدم المساواة إلى المؤسسات والتغيّر الاجتماعي، وفقاً لمنهج جامعي معياري في علم الاجتماع"
+    }
+  },
+  "category": "Social Sciences",
+  "iconEmoji": "👥",
+  "iconImage": "assets/roadmaps/icons/sociology-101.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "sociology",
+    "society",
+    "culture",
+    "inequality",
+    "social structure",
+    "social science",
+    "institutions",
+    "globalization"
+  ],
+  "sections": [
+    {
+      "id": "the-sociological-perspective",
+      "translations": {
+        "en": {
+          "name": "The Sociological Perspective",
+          "description": "Discover how sociologists view the world, develop the sociological imagination, and apply scientific methods to study society"
+        },
+        "ru": {
+          "name": "Социологический взгляд",
+          "description": "Узнайте, как социологи смотрят на мир, развейте социологическое воображение и научитесь применять научные методы к изучению общества"
+        },
+        "zh": {
+          "name": "社会学视角",
+          "description": "了解社会学家如何看待世界，培养社会学想象力，并学会运用科学方法研究社会"
+        },
+        "es": {
+          "name": "La perspectiva sociológica",
+          "description": "Descubre cómo los sociólogos ven el mundo, desarrolla la imaginación sociológica y aplica métodos científicos al estudio de la sociedad"
+        },
+        "de": {
+          "name": "Die soziologische Perspektive",
+          "description": "Entdecken Sie, wie Soziologen die Welt betrachten, entwickeln Sie die soziologische Vorstellungskraft und wenden Sie wissenschaftliche Methoden auf die Erforschung der Gesellschaft an"
+        },
+        "fr": {
+          "name": "La perspective sociologique",
+          "description": "Découvrez les origines de la sociologie, l'imagination sociologique et les grandes perspectives théoriques de la discipline"
+        },
+        "ja": {
+          "name": "社会学的視点",
+          "description": "社会学的想像力の概念、社会学独自の視点と分析方法を学ぶ"
+        },
+        "cs": {
+          "name": "Sociologická perspektiva",
+          "description": "Objevte sociologii jako vědu a její jedinečný pohled na lidské chování a společnost"
+        },
+        "hi": {
+          "name": "समाजशास्त्रीय दृष्टिकोण",
+          "description": "जानें कि समाजशास्त्री दुनिया को कैसे देखते हैं, समाजशास्त्रीय कल्पनाशीलता विकसित करें और समाज के अध्ययन में वैज्ञानिक विधियाँ लागू करें"
+        },
+        "ar": {
+          "name": "المنظور السوسيولوجي",
+          "description": "اكتشف كيف ينظر علماء الاجتماع إلى العالم، وطوّر الخيال السوسيولوجي، وطبّق المناهج العلمية في دراسة المجتمع"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-sociology",
+          "translations": {
+            "en": {
+              "name": "What Is Sociology?",
+              "description": "Learn what sociology is as a discipline, how it differs from other social sciences, and why studying society systematically matters for understanding everyday life.",
+              "keyConcepts": [
+                "Sociology as a discipline",
+                "Social structure",
+                "Social interaction",
+                "Macro vs. micro sociology",
+                "Sociological perspective"
+              ]
+            },
+            "ru": {
+              "name": "Что такое социология?",
+              "description": "Узнайте, что представляет собой социология как дисциплина, чем она отличается от других общественных наук и почему систематическое изучение общества важно для понимания повседневной жизни.",
+              "keyConcepts": [
+                "Социология как дисциплина",
+                "Социальная структура",
+                "Социальное взаимодействие",
+                "Макро- и микросоциология",
+                "Социологическая перспектива"
+              ]
+            },
+            "zh": {
+              "name": "什么是社会学？",
+              "description": "了解社会学作为一门学科的内涵，它与其他社会科学的区别，以及为什么系统地研究社会对于理解日常生活至关重要。",
+              "keyConcepts": [
+                "社会学学科",
+                "社会结构",
+                "社会互动",
+                "宏观与微观社会学",
+                "社会学视角"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es la sociología?",
+              "description": "Aprende qué es la sociología como disciplina, en qué se diferencia de otras ciencias sociales y por qué el estudio sistemático de la sociedad es relevante para comprender la vida cotidiana",
+              "keyConcepts": [
+                "Sociología como disciplina",
+                "Estructura social",
+                "Interacción social",
+                "Sociología macro vs. micro",
+                "Perspectiva sociológica"
+              ]
+            },
+            "de": {
+              "name": "Was ist Soziologie?",
+              "description": "Erfahren Sie, was Soziologie als Disziplin ausmacht, wie sie sich von anderen Sozialwissenschaften unterscheidet und warum die systematische Erforschung der Gesellschaft wichtig ist",
+              "keyConcepts": [
+                "Soziologie als Disziplin",
+                "Soziale Struktur",
+                "Soziale Interaktion",
+                "Makro- vs. Mikrosoziologie",
+                "Soziologische Perspektive"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que la sociologie ?",
+              "description": "Explorez la sociologie comme discipline scientifique, ses questions fondamentales et en quoi elle diffère des autres sciences sociales",
+              "keyConcepts": [
+                "Sociologie comme discipline",
+                "Structure sociale",
+                "Interaction sociale",
+                "Macro- et microsociologie",
+                "Perspective sociologique"
+              ]
+            },
+            "ja": {
+              "name": "社会学とは何か",
+              "description": "社会学の定義、社会学的想像力（C・ライト・ミルズ）、個人的問題と社会的課題の関係を理解する",
+              "keyConcepts": [
+                "学問としての社会学",
+                "社会構造",
+                "社会的相互作用",
+                "マクロ社会学とミクロ社会学",
+                "社会学的視点"
+              ]
+            },
+            "cs": {
+              "name": "Co je sociologie?",
+              "description": "Pochopte sociologickou imaginaci a jak se sociologie liší od jiných společenských věd",
+              "keyConcepts": [
+                "Sociologie jako disciplína",
+                "Sociální struktura",
+                "Sociální interakce",
+                "Makro- a mikrosociologie",
+                "Sociologická perspektiva"
+              ]
+            },
+            "hi": {
+              "name": "समाजशास्त्र क्या है?",
+              "description": "जानें कि एक विषय के रूप में समाजशास्त्र क्या है, यह अन्य सामाजिक विज्ञानों से कैसे भिन्न है, और दैनिक जीवन को समझने के लिए समाज का व्यवस्थित अध्ययन क्यों महत्वपूर्ण है",
+              "keyConcepts": [
+                "एक विषय के रूप में समाजशास्त्र",
+                "सामाजिक संरचना",
+                "सामाजिक अंतःक्रिया",
+                "स्थूल बनाम सूक्ष्म समाजशास्त्र",
+                "समाजशास्त्रीय दृष्टिकोण"
+              ]
+            },
+            "ar": {
+              "name": "ما هو علم الاجتماع؟",
+              "description": "تعرّف على علم الاجتماع بوصفه تخصصاً أكاديمياً وكيف يختلف عن العلوم الاجتماعية الأخرى ولماذا تهمّ الدراسة المنهجية للمجتمع في فهم الحياة اليومية",
+              "keyConcepts": [
+                "علم الاجتماع كتخصص",
+                "البنية الاجتماعية",
+                "التفاعل الاجتماعي",
+                "علم الاجتماع الكلي مقابل الجزئي",
+                "المنظور السوسيولوجي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Sociology as a discipline",
+            "Social structure",
+            "Social interaction",
+            "Macro vs. micro sociology",
+            "Sociological perspective"
+          ]
+        },
+        {
+          "id": "sociological-imagination",
+          "translations": {
+            "en": {
+              "name": "The Sociological Imagination",
+              "description": "Explore C. Wright Mills's concept of the sociological imagination and learn to connect personal troubles to broader social issues and historical forces.",
+              "keyConcepts": [
+                "C. Wright Mills",
+                "Personal troubles vs. public issues",
+                "Historical context",
+                "Critical thinking",
+                "Social forces"
+              ]
+            },
+            "ru": {
+              "name": "Социологическое воображение",
+              "description": "Изучите концепцию социологического воображения Чарльза Райта Миллса и научитесь связывать личные проблемы с более широкими социальными вопросами и историческими силами.",
+              "keyConcepts": [
+                "Чарльз Райт Миллс",
+                "Личные проблемы и общественные вопросы",
+                "Исторический контекст",
+                "Критическое мышление",
+                "Социальные силы"
+              ]
+            },
+            "zh": {
+              "name": "社会学想象力",
+              "description": "探索C·赖特·米尔斯的社会学想象力概念，学会将个人困境与更广泛的社会问题和历史力量联系起来。",
+              "keyConcepts": [
+                "C·赖特·米尔斯",
+                "个人困境与公共议题",
+                "历史背景",
+                "批判性思维",
+                "社会力量"
+              ]
+            },
+            "es": {
+              "name": "La imaginación sociológica",
+              "description": "Explora el concepto de imaginación sociológica de C. Wright Mills y aprende a vincular los problemas personales con cuestiones sociales más amplias y fuerzas históricas",
+              "keyConcepts": [
+                "C. Wright Mills",
+                "Problemas personales vs. cuestiones públicas",
+                "Contexto histórico",
+                "Pensamiento crítico",
+                "Fuerzas sociales"
+              ]
+            },
+            "de": {
+              "name": "Die soziologische Vorstellungskraft",
+              "description": "Erkunden Sie C. Wright Mills' Konzept der soziologischen Vorstellungskraft und lernen Sie, persönliche Probleme mit gesellschaftlichen Strukturen und historischen Kräften zu verknüpfen",
+              "keyConcepts": [
+                "C. Wright Mills",
+                "Persönliche Probleme vs. öffentliche Themen",
+                "Historischer Kontext",
+                "Kritisches Denken",
+                "Soziale Kräfte"
+              ]
+            },
+            "fr": {
+              "name": "L'imagination sociologique",
+              "description": "Comprenez le concept d'imagination sociologique de C. Wright Mills et la distinction entre troubles personnels et enjeux publics",
+              "keyConcepts": [
+                "C. Wright Mills",
+                "Problèmes personnels et enjeux publics",
+                "Contexte historique",
+                "Pensée critique",
+                "Forces sociales"
+              ]
+            },
+            "ja": {
+              "name": "社会学的想像力",
+              "description": "社会学の基本的視点、主要な理論的枠組み、社会学的に考えるとはどういうことかを学ぶ",
+              "keyConcepts": [
+                "C・ライト・ミルズ",
+                "個人的困難と社会的問題",
+                "歴史的文脈",
+                "批判的思考",
+                "社会的力"
+              ]
+            },
+            "cs": {
+              "name": "Zakladatelé sociologie",
+              "description": "Studujte přínos Marxe, Webera, Durkheima a dalších zakladatelů sociologického myšlení",
+              "keyConcepts": [
+                "C. Wright Mills",
+                "Osobní problémy vs. veřejné otázky",
+                "Historický kontext",
+                "Kritické myšlení",
+                "Sociální síly"
+              ]
+            },
+            "hi": {
+              "name": "समाजशास्त्रीय कल्पनाशीलता",
+              "description": "सी. राइट मिल्स की समाजशास्त्रीय कल्पनाशीलता की अवधारणा का अन्वेषण करें और व्यक्तिगत कठिनाइयों को व्यापक सामाजिक मुद्दों और ऐतिहासिक शक्तियों से जोड़ना सीखें",
+              "keyConcepts": [
+                "सी. राइट मिल्स",
+                "व्यक्तिगत समस्याएँ बनाम सार्वजनिक मुद्दे",
+                "ऐतिहासिक संदर्भ",
+                "आलोचनात्मक चिंतन",
+                "सामाजिक शक्तियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الخيال السوسيولوجي",
+              "description": "استكشف مفهوم الخيال السوسيولوجي عند سي. رايت ميلز وتعلّم ربط المتاعب الشخصية بالقضايا الاجتماعية الأوسع والقوى التاريخية",
+              "keyConcepts": [
+                "سي. رايت ميلز",
+                "المتاعب الشخصية مقابل القضايا العامة",
+                "السياق التاريخي",
+                "التفكير النقدي",
+                "القوى الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "C. Wright Mills",
+            "Personal troubles vs. public issues",
+            "Historical context",
+            "Critical thinking",
+            "Social forces"
+          ]
+        },
+        {
+          "id": "sociological-research-methods",
+          "translations": {
+            "en": {
+              "name": "Sociological Research Methods",
+              "description": "Understand the scientific tools sociologists use to study society, including surveys, experiments, ethnography, and the ethical considerations that guide research.",
+              "keyConcepts": [
+                "Surveys and questionnaires",
+                "Participant observation",
+                "Ethnography",
+                "Quantitative vs. qualitative methods",
+                "Research ethics"
+              ]
+            },
+            "ru": {
+              "name": "Методы социологического исследования",
+              "description": "Изучите научные инструменты, которые социологи используют для исследования общества, включая опросы, эксперименты, этнографию и этические принципы, направляющие исследования.",
+              "keyConcepts": [
+                "Опросы и анкеты",
+                "Включённое наблюдение",
+                "Этнография",
+                "Количественные и качественные методы",
+                "Этика исследований"
+              ]
+            },
+            "zh": {
+              "name": "社会学研究方法",
+              "description": "理解社会学家用来研究社会的科学工具，包括调查问卷、实验、民族志以及指导研究的伦理考量。",
+              "keyConcepts": [
+                "调查与问卷",
+                "参与观察",
+                "民族志",
+                "定量与定性方法",
+                "研究伦理"
+              ]
+            },
+            "es": {
+              "name": "Métodos de investigación sociológica",
+              "description": "Comprende las herramientas científicas que los sociólogos utilizan para estudiar la sociedad, incluyendo encuestas, experimentos, etnografía y las consideraciones éticas que guían la investigación",
+              "keyConcepts": [
+                "Encuestas y cuestionarios",
+                "Observación participante",
+                "Etnografía",
+                "Métodos cuantitativos vs. cualitativos",
+                "Ética de investigación"
+              ]
+            },
+            "de": {
+              "name": "Soziologische Forschungsmethoden",
+              "description": "Verstehen Sie die wissenschaftlichen Werkzeuge der Soziologie, einschließlich Umfragen, Experimente, Ethnografie und die ethischen Grundsätze der Forschung",
+              "keyConcepts": [
+                "Umfragen und Fragebögen",
+                "Teilnehmende Beobachtung",
+                "Ethnographie",
+                "Quantitative vs. qualitative Methoden",
+                "Forschungsethik"
+              ]
+            },
+            "fr": {
+              "name": "Méthodes de recherche en sociologie",
+              "description": "Maîtrisez les méthodes qualitatives et quantitatives : enquêtes, entretiens, observation et éthique de la recherche sociologique",
+              "keyConcepts": [
+                "Enquêtes et questionnaires",
+                "Observation participante",
+                "Ethnographie",
+                "Méthodes quantitatives et qualitatives",
+                "Éthique de la recherche"
+              ]
+            },
+            "ja": {
+              "name": "社会学的調査法",
+              "description": "質的・量的調査法、サンプリング、研究倫理の基本を理解する",
+              "keyConcepts": [
+                "調査とアンケート",
+                "参与観察",
+                "エスノグラフィー",
+                "量的方法と質的方法",
+                "研究倫理"
+              ]
+            },
+            "cs": {
+              "name": "Sociologické výzkumné metody",
+              "description": "Osvojte si metody sociologického výzkumu: průzkumy, pozorování, experimenty a analýzu dat",
+              "keyConcepts": [
+                "Dotazníky a průzkumy",
+                "Zúčastněné pozorování",
+                "Etnografie",
+                "Kvantitativní a kvalitativní metody",
+                "Výzkumná etika"
+              ]
+            },
+            "hi": {
+              "name": "समाजशास्त्रीय अनुसंधान विधियाँ",
+              "description": "समाजशास्त्रियों द्वारा समाज के अध्ययन में प्रयुक्त वैज्ञानिक उपकरणों को समझें, जिसमें सर्वेक्षण, प्रयोग, नृवंशविज्ञान और अनुसंधान का मार्गदर्शन करने वाले नैतिक विचार शामिल हैं",
+              "keyConcepts": [
+                "सर्वेक्षण और प्रश्नावली",
+                "सहभागी अवलोकन",
+                "नृवंशविज्ञान",
+                "मात्रात्मक बनाम गुणात्मक विधियाँ",
+                "अनुसंधान नैतिकता"
+              ]
+            },
+            "ar": {
+              "name": "مناهج البحث السوسيولوجي",
+              "description": "افهم الأدوات العلمية التي يستخدمها علماء الاجتماع لدراسة المجتمع، بما في ذلك المسوح والتجارب والإثنوغرافيا والاعتبارات الأخلاقية التي توجّه البحث",
+              "keyConcepts": [
+                "الاستبيانات والمسوح",
+                "الملاحظة بالمشاركة",
+                "الإثنوغرافيا",
+                "المناهج الكمية مقابل النوعية",
+                "أخلاقيات البحث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Surveys and questionnaires",
+            "Participant observation",
+            "Ethnography",
+            "Quantitative vs. qualitative methods",
+            "Research ethics"
+          ]
+        },
+        {
+          "id": "founding-thinkers-of-sociology",
+          "translations": {
+            "en": {
+              "name": "Founding Thinkers of Sociology",
+              "description": "Meet the pioneering figures who established sociology as a discipline, including Marx, Durkheim, and Weber, and learn the key theories they contributed.",
+              "keyConcepts": [
+                "Karl Marx",
+                "Emile Durkheim",
+                "Max Weber",
+                "Auguste Comte",
+                "Functionalism vs. conflict theory"
+              ]
+            },
+            "ru": {
+              "name": "Основатели социологии",
+              "description": "Познакомьтесь с основоположниками социологии как дисциплины — Марксом, Дюркгеймом и Вебером — и узнайте ключевые теории, которые они создали.",
+              "keyConcepts": [
+                "Карл Маркс",
+                "Эмиль Дюркгейм",
+                "Макс Вебер",
+                "Огюст Конт",
+                "Функционализм и теория конфликта"
+              ]
+            },
+            "zh": {
+              "name": "社会学奠基人",
+              "description": "了解将社会学确立为一门学科的先驱人物，包括马克思、涂尔干和韦伯，以及他们贡献的核心理论。",
+              "keyConcepts": [
+                "卡尔·马克思",
+                "埃米尔·涂尔干",
+                "马克斯·韦伯",
+                "奥古斯特·孔德",
+                "功能主义与冲突理论"
+              ]
+            },
+            "es": {
+              "name": "Pensadores fundadores de la sociología",
+              "description": "Conoce a las figuras pioneras que establecieron la sociología como disciplina, incluyendo a Marx, Durkheim y Weber, y aprende las teorías clave que aportaron",
+              "keyConcepts": [
+                "Karl Marx",
+                "Émile Durkheim",
+                "Max Weber",
+                "Auguste Comte",
+                "Funcionalismo vs. teoría del conflicto"
+              ]
+            },
+            "de": {
+              "name": "Begründer der Soziologie",
+              "description": "Lernen Sie die Pioniere kennen, die die Soziologie als Disziplin begründeten — Marx, Durkheim und Weber — und ihre zentralen Theorien",
+              "keyConcepts": [
+                "Karl Marx",
+                "Émile Durkheim",
+                "Max Weber",
+                "Auguste Comte",
+                "Funktionalismus vs. Konflikttheorie"
+              ]
+            },
+            "fr": {
+              "name": "Les fondateurs de la sociologie",
+              "description": "Étudiez les contributions de Durkheim, Weber et Marx à la fondation de la sociologie et leurs perspectives théoriques",
+              "keyConcepts": [
+                "Karl Marx",
+                "Émile Durkheim",
+                "Max Weber",
+                "Auguste Comte",
+                "Fonctionnalisme et théorie du conflit"
+              ]
+            },
+            "ja": {
+              "name": "社会学の創始者たち",
+              "description": "デュルケム、マルクス、ウェーバーの主要概念と社会学への貢献を学ぶ",
+              "keyConcepts": [
+                "カール・マルクス",
+                "エミール・デュルケーム",
+                "マックス・ヴェーバー",
+                "オーギュスト・コント",
+                "機能主義と紛争理論"
+              ]
+            },
+            "cs": {
+              "name": "Zakladatelé sociologie",
+              "description": "Studujte dílo Marxe, Webera, Durkheima a dalších zakladatelů sociologického myšlení",
+              "keyConcepts": [
+                "Karl Marx",
+                "Émile Durkheim",
+                "Max Weber",
+                "Auguste Comte",
+                "Funkcionalismus vs. teorie konfliktu"
+              ]
+            },
+            "hi": {
+              "name": "समाजशास्त्र के संस्थापक विचारक",
+              "description": "समाजशास्त्र को एक विषय के रूप में स्थापित करने वाले अग्रणी विचारकों से मिलें, जिसमें मार्क्स, दुर्खीम और वेबर शामिल हैं, और उनके प्रमुख सिद्धांतों को जानें",
+              "keyConcepts": [
+                "कार्ल मार्क्स",
+                "एमिल दुर्खीम",
+                "मैक्स वेबर",
+                "ऑगस्ट कॉम्ट",
+                "प्रकार्यवाद बनाम संघर्ष सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "مؤسسو علم الاجتماع",
+              "description": "تعرّف على الشخصيات الرائدة التي أسّست علم الاجتماع بوصفه تخصصاً، بما فيهم ماركس ودوركهايم وفيبر، والنظريات الأساسية التي ساهموا بها",
+              "keyConcepts": [
+                "كارل ماركس",
+                "إميل دوركهايم",
+                "ماكس فيبر",
+                "أوغست كونت",
+                "الوظيفية مقابل نظرية الصراع"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Karl Marx",
+            "Emile Durkheim",
+            "Max Weber",
+            "Auguste Comte",
+            "Functionalism vs. conflict theory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-and-socialization",
+      "translations": {
+        "en": {
+          "name": "Culture & Socialization",
+          "description": "Examine how culture defines the norms, values, and beliefs of a society, and how individuals are socialized into their social world"
+        },
+        "ru": {
+          "name": "Культура и социализация",
+          "description": "Изучите, как культура определяет нормы, ценности и убеждения общества, и как индивиды проходят социализацию в своём социальном мире"
+        },
+        "zh": {
+          "name": "文化与社会化",
+          "description": "探讨文化如何界定社会的规范、价值观和信仰，以及个体如何被社会化融入其社会世界"
+        },
+        "es": {
+          "name": "Cultura y socialización",
+          "description": "Examina cómo la cultura define las normas, valores y creencias de una sociedad, y cómo los individuos son socializados en su mundo social"
+        },
+        "de": {
+          "name": "Kultur und Sozialisation",
+          "description": "Untersuchen Sie, wie Kultur die Normen, Werte und Überzeugungen einer Gesellschaft definiert und wie Individuen in ihre soziale Welt hineinsozialisiert werden"
+        },
+        "fr": {
+          "name": "Culture et socialisation",
+          "description": "Explorez les composantes de la culture, les normes sociales et les processus par lesquels les individus deviennent des êtres sociaux"
+        },
+        "ja": {
+          "name": "文化と社会化",
+          "description": "文化の構成要素、社会化の過程、規範と逸脱の理論を学ぶ"
+        },
+        "cs": {
+          "name": "Kultura a socializace",
+          "description": "Prozkoumejte, jak kultura formuje společnost a jak se jedinci socializují do svých rolí"
+        },
+        "hi": {
+          "name": "संस्कृति और समाजीकरण",
+          "description": "जाँच करें कि संस्कृति कैसे किसी समाज के मानदंडों, मूल्यों और विश्वासों को परिभाषित करती है, और व्यक्ति अपनी सामाजिक दुनिया में कैसे समाजीकृत होते हैं"
+        },
+        "ar": {
+          "name": "الثقافة والتنشئة الاجتماعية",
+          "description": "افحص كيف تُحدّد الثقافة معايير المجتمع وقيمه ومعتقداته، وكيف يُنشَّأ الأفراد اجتماعياً في عالمهم الاجتماعي"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "understanding-culture",
+          "translations": {
+            "en": {
+              "name": "Understanding Culture",
+              "description": "Learn what culture encompasses, from material artifacts to symbolic meanings, and how cultural elements vary across societies.",
+              "keyConcepts": [
+                "Material culture",
+                "Non-material culture",
+                "Symbols and language",
+                "Cultural universals",
+                "Ethnocentrism vs. cultural relativism"
+              ]
+            },
+            "ru": {
+              "name": "Понимание культуры",
+              "description": "Узнайте, что включает в себя культура — от материальных артефактов до символических значений — и как культурные элементы варьируются в разных обществах.",
+              "keyConcepts": [
+                "Материальная культура",
+                "Нематериальная культура",
+                "Символы и язык",
+                "Культурные универсалии",
+                "Этноцентризм и культурный релятивизм"
+              ]
+            },
+            "zh": {
+              "name": "理解文化",
+              "description": "学习文化所涵盖的内容，从物质产品到象征意义，以及文化要素如何在不同社会中变化。",
+              "keyConcepts": [
+                "物质文化",
+                "非物质文化",
+                "符号与语言",
+                "文化共性",
+                "民族中心主义与文化相对主义"
+              ]
+            },
+            "es": {
+              "name": "Comprender la cultura",
+              "description": "Aprende qué abarca la cultura, desde los artefactos materiales hasta los significados simbólicos, y cómo los elementos culturales varían entre sociedades",
+              "keyConcepts": [
+                "Cultura material",
+                "Cultura no material",
+                "Símbolos y lenguaje",
+                "Universales culturales",
+                "Etnocentrismo vs. relativismo cultural"
+              ]
+            },
+            "de": {
+              "name": "Kultur verstehen",
+              "description": "Lernen Sie, was Kultur umfasst — von materiellen Artefakten bis zu symbolischen Bedeutungen — und wie kulturelle Elemente zwischen Gesellschaften variieren",
+              "keyConcepts": [
+                "Materielle Kultur",
+                "Immaterielle Kultur",
+                "Symbole und Sprache",
+                "Kulturelle Universalien",
+                "Ethnozentrismus vs. Kulturrelativismus"
+              ]
+            },
+            "fr": {
+              "name": "Comprendre la culture",
+              "description": "Analysez les composantes de la culture — valeurs, normes, symboles, langage — et les concepts d'ethnocentrisme et de relativisme culturel",
+              "keyConcepts": [
+                "Culture matérielle",
+                "Culture immatérielle",
+                "Symboles et langage",
+                "Universaux culturels",
+                "Ethnocentrisme et relativisme culturel"
+              ]
+            },
+            "ja": {
+              "name": "文化の理解",
+              "description": "物質文化と非物質文化、シンボル、言語、価値観、文化的多様性を理解する",
+              "keyConcepts": [
+                "物質文化",
+                "非物質文化",
+                "シンボルと言語",
+                "文化的普遍性",
+                "自民族中心主義と文化相対主義"
+              ]
+            },
+            "cs": {
+              "name": "Kultura a společnost",
+              "description": "Analyzujte složky kultury: hodnoty, normy, symboly, jazyk a jejich vliv na společenský život",
+              "keyConcepts": [
+                "Materiální kultura",
+                "Nemateriální kultura",
+                "Symboly a jazyk",
+                "Kulturní univerzálie",
+                "Etnocentrismus vs. kulturní relativismus"
+              ]
+            },
+            "hi": {
+              "name": "संस्कृति को समझना",
+              "description": "जानें कि संस्कृति क्या समाहित करती है, भौतिक कलाकृतियों से लेकर प्रतीकात्मक अर्थों तक, और सांस्कृतिक तत्व विभिन्न समाजों में कैसे भिन्न होते हैं",
+              "keyConcepts": [
+                "भौतिक संस्कृति",
+                "अभौतिक संस्कृति",
+                "प्रतीक और भाषा",
+                "सांस्कृतिक सार्वभौमिकताएँ",
+                "जातिकेन्द्रवाद बनाम सांस्कृतिक सापेक्षवाद"
+              ]
+            },
+            "ar": {
+              "name": "فهم الثقافة",
+              "description": "تعلّم ما تشمله الثقافة، من المصنوعات المادية إلى المعاني الرمزية، وكيف تتباين العناصر الثقافية بين المجتمعات",
+              "keyConcepts": [
+                "الثقافة المادية",
+                "الثقافة غير المادية",
+                "الرموز واللغة",
+                "العموميات الثقافية",
+                "النزعة العرقية مقابل النسبية الثقافية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Material culture",
+            "Non-material culture",
+            "Symbols and language",
+            "Cultural universals",
+            "Ethnocentrism vs. cultural relativism"
+          ]
+        },
+        {
+          "id": "norms-and-values",
+          "translations": {
+            "en": {
+              "name": "Norms & Values",
+              "description": "Explore the formal and informal rules that govern social behavior, and the shared values that underpin social order and cohesion.",
+              "keyConcepts": [
+                "Folkways",
+                "Mores",
+                "Taboos",
+                "Laws",
+                "Sanctions"
+              ]
+            },
+            "ru": {
+              "name": "Нормы и ценности",
+              "description": "Изучите формальные и неформальные правила, регулирующие социальное поведение, и общие ценности, на которых основаны социальный порядок и сплочённость.",
+              "keyConcepts": [
+                "Обычаи",
+                "Нравы",
+                "Табу",
+                "Законы",
+                "Санкции"
+              ]
+            },
+            "zh": {
+              "name": "规范与价值观",
+              "description": "探索规范社会行为的正式和非正式规则，以及支撑社会秩序和凝聚力的共同价值观。",
+              "keyConcepts": [
+                "民俗",
+                "道德规范",
+                "禁忌",
+                "法律",
+                "制裁"
+              ]
+            },
+            "es": {
+              "name": "Normas y valores",
+              "description": "Explora las reglas formales e informales que regulan el comportamiento social, y los valores compartidos que sustentan el orden y la cohesión social",
+              "keyConcepts": [
+                "Costumbres",
+                "Normas morales",
+                "Tabúes",
+                "Leyes",
+                "Sanciones"
+              ]
+            },
+            "de": {
+              "name": "Normen und Werte",
+              "description": "Erkunden Sie die formellen und informellen Regeln, die soziales Verhalten steuern, und die gemeinsamen Werte, die soziale Ordnung und Zusammenhalt tragen",
+              "keyConcepts": [
+                "Sitten",
+                "Mores",
+                "Tabus",
+                "Gesetze",
+                "Sanktionen"
+              ]
+            },
+            "fr": {
+              "name": "Normes et valeurs",
+              "description": "Étudiez les différents types de normes sociales, les sanctions, les valeurs culturelles et la déviance par rapport aux normes établies",
+              "keyConcepts": [
+                "Coutumes",
+                "Mœurs",
+                "Tabous",
+                "Lois",
+                "Sanctions"
+              ]
+            },
+            "ja": {
+              "name": "規範と価値観",
+              "description": "社会規範の種類（法、慣習、タブー）、価値観と信念の役割を学ぶ",
+              "keyConcepts": [
+                "民俗慣行",
+                "道徳規範",
+                "タブー",
+                "法律",
+                "サンクション"
+              ]
+            },
+            "cs": {
+              "name": "Socializace",
+              "description": "Studujte proces, kterým se jedinci učí normám a hodnotám své společnosti v průběhu života",
+              "keyConcepts": [
+                "Zvyklosti",
+                "Mravy",
+                "Tabu",
+                "Zákony",
+                "Sankce"
+              ]
+            },
+            "hi": {
+              "name": "मानदंड और मूल्य",
+              "description": "सामाजिक व्यवहार को नियंत्रित करने वाले औपचारिक और अनौपचारिक नियमों और सामाजिक व्यवस्था तथा एकजुटता को रेखांकित करने वाले साझा मूल्यों का अन्वेषण करें",
+              "keyConcepts": [
+                "लोकाचार",
+                "रूढ़ियाँ",
+                "वर्जनाएँ",
+                "कानून",
+                "प्रतिबंध"
+              ]
+            },
+            "ar": {
+              "name": "المعايير والقيم",
+              "description": "استكشف القواعد الرسمية وغير الرسمية التي تحكم السلوك الاجتماعي والقيم المشتركة التي ترتكز عليها النظام والتماسك الاجتماعي",
+              "keyConcepts": [
+                "العادات الشعبية",
+                "الأعراف",
+                "المحرّمات",
+                "القوانين",
+                "العقوبات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Folkways",
+            "Mores",
+            "Taboos",
+            "Laws",
+            "Sanctions"
+          ]
+        },
+        {
+          "id": "the-socialization-process",
+          "translations": {
+            "en": {
+              "name": "The Socialization Process",
+              "description": "Understand how individuals develop a sense of self and learn social roles through interaction, drawing on theories by Mead, Cooley, and Goffman.",
+              "keyConcepts": [
+                "George Herbert Mead",
+                "Looking-glass self",
+                "Role-taking",
+                "Generalized other",
+                "Dramaturgy"
+              ]
+            },
+            "ru": {
+              "name": "Процесс социализации",
+              "description": "Поймите, как индивиды формируют самосознание и усваивают социальные роли через взаимодействие, опираясь на теории Мида, Кули и Гоффмана.",
+              "keyConcepts": [
+                "Джордж Герберт Мид",
+                "Зеркальное «я»",
+                "Принятие роли",
+                "Обобщённый другой",
+                "Драматургический подход"
+              ]
+            },
+            "zh": {
+              "name": "社会化过程",
+              "description": "理解个体如何通过互动发展自我意识和学习社会角色，借鉴米德、库利和戈夫曼的理论。",
+              "keyConcepts": [
+                "乔治·赫伯特·米德",
+                "镜中自我",
+                "角色承担",
+                "概化他人",
+                "拟剧论"
+              ]
+            },
+            "es": {
+              "name": "El proceso de socialización",
+              "description": "Comprende cómo los individuos desarrollan su sentido del yo y aprenden roles sociales a través de la interacción, según las teorías de Mead, Cooley y Goffman",
+              "keyConcepts": [
+                "George Herbert Mead",
+                "El yo espejo",
+                "Asunción de roles",
+                "El otro generalizado",
+                "Dramaturgia"
+              ]
+            },
+            "de": {
+              "name": "Der Sozialisationsprozess",
+              "description": "Verstehen Sie, wie Individuen durch Interaktion ein Selbstbild entwickeln und soziale Rollen erlernen, gestützt auf die Theorien von Mead, Cooley und Goffman",
+              "keyConcepts": [
+                "George Herbert Mead",
+                "Spiegelbild-Selbst",
+                "Rollenübernahme",
+                "Verallgemeinerter Anderer",
+                "Dramaturgie"
+              ]
+            },
+            "fr": {
+              "name": "Le processus de socialisation",
+              "description": "Explorez comment les individus acquièrent leur identité sociale à travers la socialisation primaire et secondaire tout au long de la vie",
+              "keyConcepts": [
+                "George Herbert Mead",
+                "Le soi miroir",
+                "Prise de rôle",
+                "L'autrui généralisé",
+                "Dramaturgie"
+              ]
+            },
+            "ja": {
+              "name": "社会化の過程",
+              "description": "一次的・二次的社会化、再社会化、生涯にわたる社会化の発達段階を理解する",
+              "keyConcepts": [
+                "ジョージ・ハーバート・ミード",
+                "鏡像自我",
+                "役割取得",
+                "一般化された他者",
+                "ドラマトゥルギー"
+              ]
+            },
+            "cs": {
+              "name": "Sociální interakce a každodenní život",
+              "description": "Prozkoumejte mikrosociologii: sociální role, status a dramaturgický přístup Goffmana",
+              "keyConcepts": [
+                "George Herbert Mead",
+                "Zrcadlové já",
+                "Přebírání rolí",
+                "Zobecnělý druhý",
+                "Dramaturgický přístup"
+              ]
+            },
+            "hi": {
+              "name": "समाजीकरण की प्रक्रिया",
+              "description": "समझें कि व्यक्ति अंतःक्रिया के माध्यम से आत्म-बोध कैसे विकसित करते हैं और सामाजिक भूमिकाएँ कैसे सीखते हैं, मीड, कूली और गॉफ़मैन के सिद्धांतों पर आधारित",
+              "keyConcepts": [
+                "जॉर्ज हर्बर्ट मीड",
+                "दर्पण-स्व",
+                "भूमिका ग्रहण",
+                "सामान्यीकृत अन्य",
+                "नाटकीय उपागम"
+              ]
+            },
+            "ar": {
+              "name": "عملية التنشئة الاجتماعية",
+              "description": "افهم كيف يطوّر الأفراد وعيهم بالذات ويتعلّمون الأدوار الاجتماعية من خلال التفاعل، استناداً إلى نظريات ميد وكولي وغوفمان",
+              "keyConcepts": [
+                "جورج هربرت ميد",
+                "الذات المرآتية",
+                "تقمّص الأدوار",
+                "الآخر المعمّم",
+                "المقاربة الدراماتورجية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "George Herbert Mead",
+            "Looking-glass self",
+            "Role-taking",
+            "Generalized other",
+            "Dramaturgy"
+          ]
+        },
+        {
+          "id": "agents-of-socialization",
+          "translations": {
+            "en": {
+              "name": "Agents of Socialization",
+              "description": "Identify the key social institutions and groups — family, peers, schools, and media — that shape our beliefs, behaviors, and identity throughout life.",
+              "keyConcepts": [
+                "Family",
+                "Peer groups",
+                "Education",
+                "Mass media",
+                "Resocialization"
+              ]
+            },
+            "ru": {
+              "name": "Агенты социализации",
+              "description": "Определите ключевые социальные институты и группы — семью, сверстников, школу и средства массовой информации — которые формируют наши убеждения, поведение и идентичность на протяжении жизни.",
+              "keyConcepts": [
+                "Семья",
+                "Группы сверстников",
+                "Образование",
+                "Средства массовой информации",
+                "Ресоциализация"
+              ]
+            },
+            "zh": {
+              "name": "社会化媒介",
+              "description": "识别塑造我们信仰、行为和身份的关键社会机构和群体——家庭、同伴、学校和媒体——贯穿人的一生。",
+              "keyConcepts": [
+                "家庭",
+                "同辈群体",
+                "教育",
+                "大众媒体",
+                "再社会化"
+              ]
+            },
+            "es": {
+              "name": "Agentes de socialización",
+              "description": "Identifica las instituciones y grupos sociales clave — familia, pares, escuela y medios — que configuran nuestras creencias, comportamientos e identidad a lo largo de la vida",
+              "keyConcepts": [
+                "Familia",
+                "Grupos de pares",
+                "Educación",
+                "Medios de comunicación",
+                "Resocialización"
+              ]
+            },
+            "de": {
+              "name": "Sozialisationsinstanzen",
+              "description": "Identifizieren Sie die zentralen sozialen Institutionen und Gruppen — Familie, Gleichaltrige, Schule und Medien — die unsere Überzeugungen, Verhaltensweisen und Identität lebenslang prägen",
+              "keyConcepts": [
+                "Familie",
+                "Peergruppen",
+                "Bildung",
+                "Massenmedien",
+                "Resozialisation"
+              ]
+            },
+            "fr": {
+              "name": "Les agents de socialisation",
+              "description": "Analysez le rôle de la famille, de l'école, des pairs, des médias et de la religion dans le processus de socialisation",
+              "keyConcepts": [
+                "Famille",
+                "Groupes de pairs",
+                "Éducation",
+                "Médias de masse",
+                "Resocialisation"
+              ]
+            },
+            "ja": {
+              "name": "社会化の担い手",
+              "description": "家族、学校、仲間集団、マスメディアなど社会化の主要な担い手の役割を学ぶ",
+              "keyConcepts": [
+                "家族",
+                "仲間集団",
+                "教育",
+                "マスメディア",
+                "再社会化"
+              ]
+            },
+            "cs": {
+              "name": "Deviace a sociální kontrola",
+              "description": "Analyzujte teorie deviantního chování, sociální kontroly a konstrukci kriminality",
+              "keyConcepts": [
+                "Rodina",
+                "Vrstevnické skupiny",
+                "Vzdělávání",
+                "Masová média",
+                "Resocializace"
+              ]
+            },
+            "hi": {
+              "name": "समाजीकरण के कारक",
+              "description": "उन प्रमुख सामाजिक संस्थाओं और समूहों की पहचान करें — परिवार, साथी, विद्यालय और मीडिया — जो जीवन भर हमारे विश्वासों, व्यवहारों और पहचान को आकार देते हैं",
+              "keyConcepts": [
+                "परिवार",
+                "सहकर्मी समूह",
+                "शिक्षा",
+                "जनसंचार माध्यम",
+                "पुनर्समाजीकरण"
+              ]
+            },
+            "ar": {
+              "name": "وسائط التنشئة الاجتماعية",
+              "description": "حدّد المؤسسات والجماعات الاجتماعية الأساسية — الأسرة والأقران والمدرسة ووسائل الإعلام — التي تشكّل معتقداتنا وسلوكياتنا وهويتنا طوال الحياة",
+              "keyConcepts": [
+                "الأسرة",
+                "مجموعات الأقران",
+                "التعليم",
+                "وسائل الإعلام",
+                "إعادة التنشئة الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Family",
+            "Peer groups",
+            "Education",
+            "Mass media",
+            "Resocialization"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-structure-and-inequality",
+      "translations": {
+        "en": {
+          "name": "Social Structure & Inequality",
+          "description": "Analyze how societies are stratified by wealth, power, and prestige, and examine the causes and consequences of social inequality"
+        },
+        "ru": {
+          "name": "Социальная структура и неравенство",
+          "description": "Проанализируйте, как общества стратифицируются по богатству, власти и престижу, и изучите причины и последствия социального неравенства"
+        },
+        "zh": {
+          "name": "社会结构与不平等",
+          "description": "分析社会如何按财富、权力和声望进行分层，并考察社会不平等的原因和后果"
+        },
+        "es": {
+          "name": "Estructura social y desigualdad",
+          "description": "Analiza cómo las sociedades se estratifican por riqueza, poder y prestigio, y examina las causas y consecuencias de la desigualdad social"
+        },
+        "de": {
+          "name": "Sozialstruktur und Ungleichheit",
+          "description": "Analysieren Sie, wie Gesellschaften nach Wohlstand, Macht und Prestige geschichtet sind, und untersuchen Sie Ursachen und Folgen sozialer Ungleichheit"
+        },
+        "fr": {
+          "name": "Structure sociale et inégalités",
+          "description": "Analysez les systèmes de stratification sociale, les classes, la pauvreté et la mobilité sociale dans les sociétés modernes"
+        },
+        "ja": {
+          "name": "社会構造と不平等",
+          "description": "社会的成層、階級制度、社会的不平等の構造と理論を学ぶ"
+        },
+        "cs": {
+          "name": "Sociální struktura a nerovnost",
+          "description": "Zkoumejte sociální stratifikaci, třídy a systémy nerovnosti ve společnosti"
+        },
+        "hi": {
+          "name": "सामाजिक संरचना और असमानता",
+          "description": "विश्लेषण करें कि समाज धन, सत्ता और प्रतिष्ठा के आधार पर कैसे स्तरीकृत होते हैं, और सामाजिक असमानता के कारणों तथा परिणामों की जाँच करें"
+        },
+        "ar": {
+          "name": "البنية الاجتماعية وعدم المساواة",
+          "description": "حلّل كيف تتراتب المجتمعات وفقاً للثروة والسلطة والمكانة، وافحص أسباب عدم المساواة الاجتماعية ونتائجها"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "social-stratification",
+          "translations": {
+            "en": {
+              "name": "Social Stratification",
+              "description": "Understand how societies rank people into hierarchies based on wealth, power, and prestige, and compare major theoretical perspectives on stratification.",
+              "keyConcepts": [
+                "Caste and class systems",
+                "Wealth, power, and prestige",
+                "Davis-Moore thesis",
+                "Conflict theory of stratification",
+                "Meritocracy"
+              ]
+            },
+            "ru": {
+              "name": "Социальная стратификация",
+              "description": "Поймите, как общества ранжируют людей в иерархии на основе богатства, власти и престижа, и сравните основные теоретические подходы к стратификации.",
+              "keyConcepts": [
+                "Кастовая и классовая системы",
+                "Богатство, власть и престиж",
+                "Тезис Дэвиса — Мура",
+                "Конфликтная теория стратификации",
+                "Меритократия"
+              ]
+            },
+            "zh": {
+              "name": "社会分层",
+              "description": "理解社会如何根据财富、权力和声望将人们划分为不同等级，并比较关于分层的主要理论视角。",
+              "keyConcepts": [
+                "种姓与阶级制度",
+                "财富、权力与声望",
+                "戴维斯-摩尔命题",
+                "冲突论视角下的分层",
+                "精英制"
+              ]
+            },
+            "es": {
+              "name": "Estratificación social",
+              "description": "Comprende cómo las sociedades clasifican a las personas en jerarquías basadas en la riqueza, el poder y el prestigio, y compara las principales perspectivas teóricas sobre la estratificación",
+              "keyConcepts": [
+                "Sistemas de casta y clase",
+                "Riqueza, poder y prestigio",
+                "Tesis de Davis-Moore",
+                "Teoría del conflicto de la estratificación",
+                "Meritocracia"
+              ]
+            },
+            "de": {
+              "name": "Soziale Schichtung",
+              "description": "Verstehen Sie, wie Gesellschaften Menschen nach Wohlstand, Macht und Prestige in Hierarchien einordnen, und vergleichen Sie die wichtigsten theoretischen Perspektiven",
+              "keyConcepts": [
+                "Kasten- und Klassensysteme",
+                "Reichtum, Macht und Prestige",
+                "Davis-Moore-These",
+                "Konflikttheorie der Schichtung",
+                "Meritokratie"
+              ]
+            },
+            "fr": {
+              "name": "La stratification sociale",
+              "description": "Étudiez les systèmes d'inégalité sociale : castes, classes et statuts, et les théories fonctionnaliste et conflictualiste de la stratification",
+              "keyConcepts": [
+                "Systèmes de castes et de classes",
+                "Richesse, pouvoir et prestige",
+                "Thèse de Davis-Moore",
+                "Théorie du conflit de la stratification",
+                "Méritocratie"
+              ]
+            },
+            "ja": {
+              "name": "社会的成層と不平等",
+              "description": "社会階層、社会階級、人種・民族・ジェンダーに基づく不平等の構造と理論を学ぶ",
+              "keyConcepts": [
+                "カーストと階級制度",
+                "富・権力・威信",
+                "デイヴィス＝ムーア命題",
+                "葛藤理論による階層化",
+                "能力主義"
+              ]
+            },
+            "cs": {
+              "name": "Sociální stratifikace",
+              "description": "Pochopte systémy sociální nerovnosti, třídy a teorie stratifikace",
+              "keyConcepts": [
+                "Kastovní a třídní systémy",
+                "Bohatství, moc a prestiž",
+                "Davisova-Mooreova teze",
+                "Konfliktní teorie stratifikace",
+                "Meritokracie"
+              ]
+            },
+            "hi": {
+              "name": "सामाजिक स्तरीकरण",
+              "description": "समझें कि समाज लोगों को धन, सत्ता और प्रतिष्ठा के आधार पर पदानुक्रमों में कैसे वर्गीकृत करते हैं, और स्तरीकरण पर प्रमुख सैद्धांतिक दृष्टिकोणों की तुलना करें",
+              "keyConcepts": [
+                "जाति और वर्ग व्यवस्थाएँ",
+                "धन, शक्ति और प्रतिष्ठा",
+                "डेविस-मूर सिद्धांत",
+                "स्तरीकरण का संघर्ष सिद्धांत",
+                "योग्यतातंत्र"
+              ]
+            },
+            "ar": {
+              "name": "التراتب الاجتماعي",
+              "description": "افهم كيف ترتّب المجتمعات الناس في تسلسلات هرمية قائمة على الثروة والسلطة والمكانة، وقارن بين المنظورات النظرية الرئيسية حول التراتب",
+              "keyConcepts": [
+                "أنظمة الطبقات والطوائف",
+                "الثروة والسلطة والمكانة",
+                "أطروحة ديفيس-مور",
+                "نظرية الصراع في التراتب",
+                "نظام الجدارة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Caste and class systems",
+            "Wealth, power, and prestige",
+            "Davis-Moore thesis",
+            "Conflict theory of stratification",
+            "Meritocracy"
+          ]
+        },
+        {
+          "id": "class-systems-and-social-class",
+          "translations": {
+            "en": {
+              "name": "Class Systems & Social Class",
+              "description": "Explore how social class is defined and measured, the characteristics of different class levels, and how class shapes life chances and lifestyles.",
+              "keyConcepts": [
+                "Upper, middle, and lower class",
+                "Socioeconomic status",
+                "Income vs. wealth",
+                "Class consciousness",
+                "Cultural capital"
+              ]
+            },
+            "ru": {
+              "name": "Классовые системы и социальный класс",
+              "description": "Изучите, как определяется и измеряется социальный класс, характеристики различных классовых уровней и как класс влияет на жизненные шансы и образ жизни.",
+              "keyConcepts": [
+                "Высший, средний и низший класс",
+                "Социально-экономический статус",
+                "Доход и богатство",
+                "Классовое сознание",
+                "Культурный капитал"
+              ]
+            },
+            "zh": {
+              "name": "阶级体系与社会阶层",
+              "description": "探索社会阶层如何被定义和衡量，不同阶层的特征，以及阶层如何影响生活机会和生活方式。",
+              "keyConcepts": [
+                "上层、中层和下层阶级",
+                "社会经济地位",
+                "收入与财富",
+                "阶级意识",
+                "文化资本"
+              ]
+            },
+            "es": {
+              "name": "Sistemas de clases y clase social",
+              "description": "Explora cómo se define y mide la clase social, las características de los diferentes niveles de clase y cómo la clase determina las oportunidades de vida y los estilos de vida",
+              "keyConcepts": [
+                "Clase alta, media y baja",
+                "Estatus socioeconómico",
+                "Ingreso vs. riqueza",
+                "Conciencia de clase",
+                "Capital cultural"
+              ]
+            },
+            "de": {
+              "name": "Klassensysteme und soziale Klasse",
+              "description": "Erkunden Sie, wie soziale Klasse definiert und gemessen wird, die Merkmale verschiedener Klassenebenen und wie Klasse Lebenschancen und Lebensstile prägt",
+              "keyConcepts": [
+                "Ober-, Mittel- und Unterschicht",
+                "Sozioökonomischer Status",
+                "Einkommen vs. Vermögen",
+                "Klassenbewusstsein",
+                "Kulturelles Kapital"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes de classes et classe sociale",
+              "description": "Analysez les indicateurs de classe sociale, les dimensions de l'inégalité selon Marx et Weber et la structure des classes contemporaines",
+              "keyConcepts": [
+                "Classes supérieure, moyenne et inférieure",
+                "Statut socio-économique",
+                "Revenu et patrimoine",
+                "Conscience de classe",
+                "Capital culturel"
+              ]
+            },
+            "ja": {
+              "name": "階級制度と社会階級",
+              "description": "社会階級の定義と測定、階級構造のモデル、階級文化の違いを理解する",
+              "keyConcepts": [
+                "上流・中流・下流階級",
+                "社会経済的地位",
+                "所得と資産",
+                "階級意識",
+                "文化資本"
+              ]
+            },
+            "cs": {
+              "name": "Třída a chudoba",
+              "description": "Analyzujte sociální třídy, chudobu, sociální mobilitu a jejich důsledky",
+              "keyConcepts": [
+                "Horní, střední a nižší třída",
+                "Socioekonomický status",
+                "Příjem vs. majetek",
+                "Třídní vědomí",
+                "Kulturní kapitál"
+              ]
+            },
+            "hi": {
+              "name": "वर्ग व्यवस्था और सामाजिक वर्ग",
+              "description": "जानें कि सामाजिक वर्ग को कैसे परिभाषित और मापा जाता है, विभिन्न वर्ग स्तरों की विशेषताएँ, और वर्ग जीवन के अवसरों और जीवनशैली को कैसे आकार देता है",
+              "keyConcepts": [
+                "उच्च, मध्यम और निम्न वर्ग",
+                "सामाजिक-आर्थिक स्थिति",
+                "आय बनाम संपत्ति",
+                "वर्ग चेतना",
+                "सांस्कृतिक पूँजी"
+              ]
+            },
+            "ar": {
+              "name": "الأنظمة الطبقية والطبقة الاجتماعية",
+              "description": "استكشف كيف تُعرَّف الطبقة الاجتماعية وتُقاس، وخصائص المستويات الطبقية المختلفة، وكيف تشكّل الطبقة فرص الحياة وأنماطها",
+              "keyConcepts": [
+                "الطبقة العليا والوسطى والدنيا",
+                "الوضع الاجتماعي-الاقتصادي",
+                "الدخل مقابل الثروة",
+                "الوعي الطبقي",
+                "رأس المال الثقافي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Upper, middle, and lower class",
+            "Socioeconomic status",
+            "Income vs. wealth",
+            "Class consciousness",
+            "Cultural capital"
+          ]
+        },
+        {
+          "id": "poverty-and-economic-inequality",
+          "translations": {
+            "en": {
+              "name": "Poverty & Economic Inequality",
+              "description": "Examine the causes, measurement, and consequences of poverty, and evaluate different sociological explanations for persistent economic inequality.",
+              "keyConcepts": [
+                "Absolute vs. relative poverty",
+                "Poverty line",
+                "Culture of poverty thesis",
+                "Structural explanations",
+                "Welfare and social safety nets"
+              ]
+            },
+            "ru": {
+              "name": "Бедность и экономическое неравенство",
+              "description": "Изучите причины, способы измерения и последствия бедности, а также оцените различные социологические объяснения устойчивого экономического неравенства.",
+              "keyConcepts": [
+                "Абсолютная и относительная бедность",
+                "Черта бедности",
+                "Культура бедности",
+                "Структурные объяснения",
+                "Социальное обеспечение и социальная защита"
+              ]
+            },
+            "zh": {
+              "name": "贫困与经济不平等",
+              "description": "考察贫困的成因、衡量标准和后果，并评估社会学对持续经济不平等的不同解释。",
+              "keyConcepts": [
+                "绝对贫困与相对贫困",
+                "贫困线",
+                "贫困文化论",
+                "结构性解释",
+                "福利与社会安全网"
+              ]
+            },
+            "es": {
+              "name": "Pobreza y desigualdad económica",
+              "description": "Examina las causas, la medición y las consecuencias de la pobreza, y evalúa las diferentes explicaciones sociológicas de la desigualdad económica persistente",
+              "keyConcepts": [
+                "Pobreza absoluta vs. relativa",
+                "Línea de pobreza",
+                "Tesis de la cultura de la pobreza",
+                "Explicaciones estructurales",
+                "Bienestar y redes de protección social"
+              ]
+            },
+            "de": {
+              "name": "Armut und wirtschaftliche Ungleichheit",
+              "description": "Untersuchen Sie Ursachen, Messung und Folgen von Armut und bewerten Sie verschiedene soziologische Erklärungen für anhaltende wirtschaftliche Ungleichheit",
+              "keyConcepts": [
+                "Absolute vs. relative Armut",
+                "Armutsgrenze",
+                "Kultur der Armut",
+                "Strukturelle Erklärungen",
+                "Sozialstaat und soziale Sicherungsnetze"
+              ]
+            },
+            "fr": {
+              "name": "Pauvreté et inégalités économiques",
+              "description": "Explorez les mesures de la pauvreté, les causes structurelles de l'inégalité économique et les politiques de lutte contre la pauvreté",
+              "keyConcepts": [
+                "Pauvreté absolue et relative",
+                "Seuil de pauvreté",
+                "Culture de la pauvreté",
+                "Explications structurelles",
+                "Protection sociale et filets de sécurité"
+              ]
+            },
+            "ja": {
+              "name": "貧困と経済格差",
+              "description": "貧困の定義と測定、経済格差の原因と影響、貧困対策の社会学的分析を学ぶ",
+              "keyConcepts": [
+                "絶対的貧困と相対的貧困",
+                "貧困線",
+                "貧困の文化論",
+                "構造的説明",
+                "福祉とセーフティネット"
+              ]
+            },
+            "cs": {
+              "name": "Rasa a etnicita",
+              "description": "Studujte rasové a etnické nerovnosti, předsudky, diskriminaci a jejich sociologické vysvětlení",
+              "keyConcepts": [
+                "Absolutní a relativní chudoba",
+                "Hranice chudoby",
+                "Kultura chudoby",
+                "Strukturální vysvětlení",
+                "Sociální zabezpečení a záchranná síť"
+              ]
+            },
+            "hi": {
+              "name": "गरीबी और आर्थिक असमानता",
+              "description": "गरीबी के कारणों, मापन और परिणामों की जाँच करें, और निरंतर आर्थिक असमानता के विभिन्न समाजशास्त्रीय स्पष्टीकरणों का मूल्यांकन करें",
+              "keyConcepts": [
+                "पूर्ण बनाम सापेक्ष गरीबी",
+                "गरीबी रेखा",
+                "गरीबी की संस्कृति सिद्धांत",
+                "संरचनात्मक व्याख्याएँ",
+                "कल्याण और सामाजिक सुरक्षा जाल"
+              ]
+            },
+            "ar": {
+              "name": "الفقر وعدم المساواة الاقتصادية",
+              "description": "افحص أسباب الفقر وطرق قياسه وعواقبه، وقيّم التفسيرات السوسيولوجية المختلفة لعدم المساواة الاقتصادية المستمرة",
+              "keyConcepts": [
+                "الفقر المطلق مقابل النسبي",
+                "خط الفقر",
+                "أطروحة ثقافة الفقر",
+                "التفسيرات البنيوية",
+                "الرعاية الاجتماعية وشبكات الأمان"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Absolute vs. relative poverty",
+            "Poverty line",
+            "Culture of poverty thesis",
+            "Structural explanations",
+            "Welfare and social safety nets"
+          ]
+        },
+        {
+          "id": "social-mobility",
+          "translations": {
+            "en": {
+              "name": "Social Mobility",
+              "description": "Analyze the extent to which individuals can move between social classes, the types of mobility, and the structural factors that enable or constrain it.",
+              "keyConcepts": [
+                "Intergenerational mobility",
+                "Intragenerational mobility",
+                "Upward and downward mobility",
+                "Structural mobility",
+                "Glass ceiling"
+              ]
+            },
+            "ru": {
+              "name": "Социальная мобильность",
+              "description": "Проанализируйте, в какой степени индивиды могут перемещаться между социальными классами, виды мобильности и структурные факторы, которые её обеспечивают или ограничивают.",
+              "keyConcepts": [
+                "Межпоколенческая мобильность",
+                "Внутрипоколенческая мобильность",
+                "Восходящая и нисходящая мобильность",
+                "Структурная мобильность",
+                "Стеклянный потолок"
+              ]
+            },
+            "zh": {
+              "name": "社会流动",
+              "description": "分析个体在不同社会阶层之间流动的程度、流动的类型，以及促进或阻碍流动的结构性因素。",
+              "keyConcepts": [
+                "代际流动",
+                "代内流动",
+                "向上与向下流动",
+                "结构性流动",
+                "玻璃天花板"
+              ]
+            },
+            "es": {
+              "name": "Movilidad social",
+              "description": "Analiza en qué medida los individuos pueden moverse entre clases sociales, los tipos de movilidad y los factores estructurales que la facilitan o restringen",
+              "keyConcepts": [
+                "Movilidad intergeneracional",
+                "Movilidad intrageneracional",
+                "Movilidad ascendente y descendente",
+                "Movilidad estructural",
+                "Techo de cristal"
+              ]
+            },
+            "de": {
+              "name": "Soziale Mobilität",
+              "description": "Analysieren Sie, inwieweit Individuen zwischen sozialen Klassen wechseln können, die Arten der Mobilität und die strukturellen Faktoren, die dies ermöglichen oder einschränken",
+              "keyConcepts": [
+                "Intergenerationelle Mobilität",
+                "Intragenerationelle Mobilität",
+                "Aufstiegs- und Abstiegsmobilität",
+                "Strukturelle Mobilität",
+                "Gläserne Decke"
+              ]
+            },
+            "fr": {
+              "name": "La mobilité sociale",
+              "description": "Étudiez les types de mobilité sociale, les facteurs qui la favorisent ou l'entravent et les mythes de la méritocratie",
+              "keyConcepts": [
+                "Mobilité intergénérationnelle",
+                "Mobilité intragénérationnelle",
+                "Mobilité ascendante et descendante",
+                "Mobilité structurelle",
+                "Plafond de verre"
+              ]
+            },
+            "ja": {
+              "name": "社会的流動性",
+              "description": "世代間流動と世代内流動、構造的流動性、メリトクラシーの理想と現実を理解する",
+              "keyConcepts": [
+                "世代間移動",
+                "世代内移動",
+                "上昇移動と下降移動",
+                "構造的移動",
+                "ガラスの天井"
+              ]
+            },
+            "cs": {
+              "name": "Gender a sexualita",
+              "description": "Prozkoumejte genderovou nerovnost, sociální konstrukci genderu a sociologii sexuality",
+              "keyConcepts": [
+                "Mezigenerační mobilita",
+                "Vnitrogenerační mobilita",
+                "Vzestupná a sestupná mobilita",
+                "Strukturální mobilita",
+                "Skleněný strop"
+              ]
+            },
+            "hi": {
+              "name": "सामाजिक गतिशीलता",
+              "description": "विश्लेषण करें कि व्यक्ति किस हद तक सामाजिक वर्गों के बीच स्थानांतरित हो सकते हैं, गतिशीलता के प्रकार, और इसे सक्षम या बाधित करने वाले संरचनात्मक कारक",
+              "keyConcepts": [
+                "अंतरपीढ़ी गतिशीलता",
+                "अंतरापीढ़ी गतिशीलता",
+                "ऊर्ध्व और अधोगामी गतिशीलता",
+                "संरचनात्मक गतिशीलता",
+                "काँच की छत"
+              ]
+            },
+            "ar": {
+              "name": "الحراك الاجتماعي",
+              "description": "حلّل مدى قدرة الأفراد على التنقّل بين الطبقات الاجتماعية وأنواع الحراك والعوامل البنيوية التي تُمكّنه أو تُقيّده",
+              "keyConcepts": [
+                "الحراك بين الأجيال",
+                "الحراك داخل الجيل الواحد",
+                "الحراك الصاعد والهابط",
+                "الحراك البنيوي",
+                "السقف الزجاجي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Intergenerational mobility",
+            "Intragenerational mobility",
+            "Upward and downward mobility",
+            "Structural mobility",
+            "Glass ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "race-gender-and-identity",
+      "translations": {
+        "en": {
+          "name": "Race, Gender & Identity",
+          "description": "Investigate how race, ethnicity, gender, and other identity categories shape social experiences, opportunities, and systems of privilege and oppression"
+        },
+        "ru": {
+          "name": "Раса, гендер и идентичность",
+          "description": "Исследуйте, как раса, этничность, гендер и другие категории идентичности формируют социальный опыт, возможности и системы привилегий и угнетения"
+        },
+        "zh": {
+          "name": "种族、性别与身份认同",
+          "description": "探究种族、民族、性别和其他身份类别如何塑造社会经历、机会以及特权与压迫体系"
+        },
+        "es": {
+          "name": "Raza, género e identidad",
+          "description": "Investiga cómo la raza, la etnicidad, el género y otras categorías identitarias configuran las experiencias sociales, las oportunidades y los sistemas de privilegio y opresión"
+        },
+        "de": {
+          "name": "Ethnie, Geschlecht und Identität",
+          "description": "Untersuchen Sie, wie Ethnie, Geschlecht und andere Identitätskategorien soziale Erfahrungen, Chancen und Systeme von Privilegierung und Benachteiligung formen"
+        },
+        "fr": {
+          "name": "Race, genre et identité",
+          "description": "Étudiez la construction sociale de la race et du genre, l'intersectionnalité et les formes contemporaines de discrimination"
+        },
+        "ja": {
+          "name": "人種・ジェンダー・アイデンティティ",
+          "description": "人種、ジェンダー、セクシュアリティに基づくアイデンティティと不平等を学ぶ"
+        },
+        "cs": {
+          "name": "Sociální instituce",
+          "description": "Prozkoumejte klíčové sociální instituce a jejich roli v organizaci společnosti"
+        },
+        "hi": {
+          "name": "नस्ल, लिंग और पहचान",
+          "description": "जाँच करें कि नस्ल, जातीयता, लिंग और अन्य पहचान श्रेणियाँ सामाजिक अनुभवों, अवसरों और विशेषाधिकार तथा उत्पीड़न की व्यवस्थाओं को कैसे आकार देती हैं"
+        },
+        "ar": {
+          "name": "العرق والجنس والهوية",
+          "description": "ابحث في كيفية تشكيل العرق والإثنية والجنس وفئات الهوية الأخرى للتجارب الاجتماعية والفرص وأنظمة الامتياز والقمع"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "race-and-ethnicity",
+          "translations": {
+            "en": {
+              "name": "Race & Ethnicity",
+              "description": "Explore how race and ethnicity are socially constructed categories and examine the historical and ongoing impact of racial classification on society.",
+              "keyConcepts": [
+                "Social construction of race",
+                "Ethnicity",
+                "Minority groups",
+                "Racial prejudice",
+                "Institutional racism"
+              ]
+            },
+            "ru": {
+              "name": "Раса и этничность",
+              "description": "Изучите, как раса и этничность являются социально сконструированными категориями, и рассмотрите историческое и продолжающееся влияние расовой классификации на общество.",
+              "keyConcepts": [
+                "Социальное конструирование расы",
+                "Этничность",
+                "Группы меньшинств",
+                "Расовые предрассудки",
+                "Институциональный расизм"
+              ]
+            },
+            "zh": {
+              "name": "种族与民族",
+              "description": "探索种族和民族作为社会建构的范畴，并考察种族分类对社会的历史和持续影响。",
+              "keyConcepts": [
+                "种族的社会建构",
+                "族群",
+                "少数群体",
+                "种族偏见",
+                "制度性种族主义"
+              ]
+            },
+            "es": {
+              "name": "Raza y etnicidad",
+              "description": "Explora cómo la raza y la etnicidad son categorías socialmente construidas y examina el impacto histórico y actual de la clasificación racial en la sociedad",
+              "keyConcepts": [
+                "Construcción social de la raza",
+                "Etnicidad",
+                "Grupos minoritarios",
+                "Prejuicio racial",
+                "Racismo institucional"
+              ]
+            },
+            "de": {
+              "name": "Ethnie und ethnische Zugehörigkeit",
+              "description": "Erkunden Sie, wie Rasse und Ethnizität sozial konstruierte Kategorien sind, und untersuchen Sie die historischen und anhaltenden Auswirkungen rassischer Klassifikation",
+              "keyConcepts": [
+                "Soziale Konstruktion von Rasse",
+                "Ethnizität",
+                "Minderheitsgruppen",
+                "Rassistische Vorurteile",
+                "Institutioneller Rassismus"
+              ]
+            },
+            "fr": {
+              "name": "Race et ethnicité",
+              "description": "Analysez la construction sociale de la race, les préjugés, la discrimination, le racisme institutionnel et les mouvements pour l'égalité",
+              "keyConcepts": [
+                "Construction sociale de la race",
+                "Ethnicité",
+                "Groupes minoritaires",
+                "Préjugés raciaux",
+                "Racisme institutionnel"
+              ]
+            },
+            "ja": {
+              "name": "人種とエスニシティ",
+              "description": "人種の社会的構成、エスニックアイデンティティ、人種差別と制度的差別を理解する",
+              "keyConcepts": [
+                "人種の社会的構築",
+                "エスニシティ",
+                "マイノリティ集団",
+                "人種的偏見",
+                "制度的人種差別"
+              ]
+            },
+            "cs": {
+              "name": "Rodina a intimní vztahy",
+              "description": "Studujte proměny rodiny, manželství a intimních vztahů v moderní společnosti",
+              "keyConcepts": [
+                "Sociální konstrukce rasy",
+                "Etnicita",
+                "Menšinové skupiny",
+                "Rasové předsudky",
+                "Institucionální rasismus"
+              ]
+            },
+            "hi": {
+              "name": "नस्ल और जातीयता",
+              "description": "जानें कि नस्ल और जातीयता कैसे सामाजिक रूप से निर्मित श्रेणियाँ हैं और समाज पर नस्लीय वर्गीकरण के ऐतिहासिक और निरंतर प्रभाव की जाँच करें",
+              "keyConcepts": [
+                "नस्ल का सामाजिक निर्माण",
+                "जातीयता",
+                "अल्पसंख्यक समूह",
+                "नस्लीय पूर्वाग्रह",
+                "संस्थागत नस्लवाद"
+              ]
+            },
+            "ar": {
+              "name": "العرق والإثنية",
+              "description": "استكشف كيف أن العرق والإثنية فئات مبنية اجتماعياً وافحص الأثر التاريخي والمستمر للتصنيف العرقي على المجتمع",
+              "keyConcepts": [
+                "البناء الاجتماعي للعرق",
+                "الإثنية",
+                "مجموعات الأقليات",
+                "التحيّز العنصري",
+                "العنصرية المؤسسية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Social construction of race",
+            "Ethnicity",
+            "Minority groups",
+            "Racial prejudice",
+            "Institutional racism"
+          ]
+        },
+        {
+          "id": "gender-and-gender-roles",
+          "translations": {
+            "en": {
+              "name": "Gender & Gender Roles",
+              "description": "Analyze the distinction between sex and gender, how gender roles are socially constructed, and the impact of gender socialization on individual lives.",
+              "keyConcepts": [
+                "Sex vs. gender",
+                "Gender socialization",
+                "Patriarchy",
+                "Feminism",
+                "Gender pay gap"
+              ]
+            },
+            "ru": {
+              "name": "Гендер и гендерные роли",
+              "description": "Проанализируйте различие между полом и гендером, как гендерные роли социально конструируются и как гендерная социализация влияет на жизнь индивидов.",
+              "keyConcepts": [
+                "Пол и гендер",
+                "Гендерная социализация",
+                "Патриархат",
+                "Феминизм",
+                "Гендерный разрыв в оплате труда"
+              ]
+            },
+            "zh": {
+              "name": "性别与性别角色",
+              "description": "分析性与性别的区别，性别角色如何被社会建构，以及性别社会化对个人生活的影响。",
+              "keyConcepts": [
+                "性别与社会性别",
+                "性别社会化",
+                "父权制",
+                "女权主义",
+                "性别薪酬差距"
+              ]
+            },
+            "es": {
+              "name": "Género y roles de género",
+              "description": "Analiza la distinción entre sexo y género, cómo los roles de género se construyen socialmente y el impacto de la socialización de género en la vida individual",
+              "keyConcepts": [
+                "Sexo vs. género",
+                "Socialización de género",
+                "Patriarcado",
+                "Feminismo",
+                "Brecha salarial de género"
+              ]
+            },
+            "de": {
+              "name": "Geschlecht und Geschlechterrollen",
+              "description": "Analysieren Sie den Unterschied zwischen biologischem und sozialem Geschlecht, wie Geschlechterrollen sozial konstruiert werden und wie Geschlechtersozialisation das individuelle Leben beeinflusst",
+              "keyConcepts": [
+                "Geschlecht vs. Gender",
+                "Geschlechtersozialisation",
+                "Patriarchat",
+                "Feminismus",
+                "Geschlechtsspezifisches Lohngefälle"
+              ]
+            },
+            "fr": {
+              "name": "Genre et rôles de genre",
+              "description": "Explorez la construction sociale du genre, la socialisation genrée, les inégalités de genre et les théories féministes",
+              "keyConcepts": [
+                "Sexe et genre",
+                "Socialisation genrée",
+                "Patriarcat",
+                "Féminisme",
+                "Écart salarial entre les sexes"
+              ]
+            },
+            "ja": {
+              "name": "ジェンダーと性別役割",
+              "description": "ジェンダーの社会的構成、性別役割の社会化、ジェンダー不平等の構造を学ぶ",
+              "keyConcepts": [
+                "セックスとジェンダー",
+                "ジェンダー社会化",
+                "家父長制",
+                "フェミニズム",
+                "男女賃金格差"
+              ]
+            },
+            "cs": {
+              "name": "Vzdělávání",
+              "description": "Analyzujte roli vzdělávacího systému v reprodukci nerovností a sociální mobilitě",
+              "keyConcepts": [
+                "Pohlaví a gender",
+                "Genderová socializace",
+                "Patriarchát",
+                "Feminismus",
+                "Genderový mzdový rozdíl"
+              ]
+            },
+            "hi": {
+              "name": "लिंग और लिंग भूमिकाएँ",
+              "description": "जैविक लिंग और सामाजिक लिंग के बीच भेद का विश्लेषण करें, लिंग भूमिकाएँ कैसे सामाजिक रूप से निर्मित होती हैं, और व्यक्तिगत जीवन पर लिंग समाजीकरण का प्रभाव",
+              "keyConcepts": [
+                "लिंग बनाम जेंडर",
+                "जेंडर समाजीकरण",
+                "पितृसत्ता",
+                "नारीवाद",
+                "लैंगिक वेतन अंतर"
+              ]
+            },
+            "ar": {
+              "name": "الجنس والأدوار الجندرية",
+              "description": "حلّل التمييز بين الجنس البيولوجي والجندر الاجتماعي وكيف تُبنى الأدوار الجندرية اجتماعياً وأثر التنشئة الجندرية على حياة الأفراد",
+              "keyConcepts": [
+                "الجنس مقابل النوع الاجتماعي",
+                "التنشئة الجندرية",
+                "النظام الأبوي",
+                "النسوية",
+                "فجوة الأجور بين الجنسين"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Sex vs. gender",
+            "Gender socialization",
+            "Patriarchy",
+            "Feminism",
+            "Gender pay gap"
+          ]
+        },
+        {
+          "id": "intersectionality",
+          "translations": {
+            "en": {
+              "name": "Intersectionality",
+              "description": "Learn how overlapping social identities — such as race, class, and gender — combine to create unique experiences of advantage and disadvantage.",
+              "keyConcepts": [
+                "Kimberle Crenshaw",
+                "Overlapping identities",
+                "Multiple marginalization",
+                "Privilege",
+                "Matrix of domination"
+              ]
+            },
+            "ru": {
+              "name": "Интерсекциональность",
+              "description": "Узнайте, как пересекающиеся социальные идентичности — раса, класс и гендер — объединяются, создавая уникальный опыт привилегий и ущемлений.",
+              "keyConcepts": [
+                "Кимберли Креншо",
+                "Пересечение идентичностей",
+                "Множественная маргинализация",
+                "Привилегия",
+                "Матрица доминирования"
+              ]
+            },
+            "zh": {
+              "name": "交叉性",
+              "description": "了解重叠的社会身份——如种族、阶层和性别——如何共同作用，产生独特的优势和劣势体验。",
+              "keyConcepts": [
+                "金伯利·克伦肖",
+                "交叉身份",
+                "多重边缘化",
+                "特权",
+                "支配矩阵"
+              ]
+            },
+            "es": {
+              "name": "Interseccionalidad",
+              "description": "Aprende cómo las identidades sociales superpuestas — como raza, clase y género — se combinan para crear experiencias únicas de ventaja y desventaja",
+              "keyConcepts": [
+                "Kimberlé Crenshaw",
+                "Identidades superpuestas",
+                "Marginalización múltiple",
+                "Privilegio",
+                "Matriz de dominación"
+              ]
+            },
+            "de": {
+              "name": "Intersektionalität",
+              "description": "Lernen Sie, wie sich überschneidende soziale Identitäten — etwa Ethnie, Klasse und Geschlecht — zu einzigartigen Erfahrungen von Vorteil und Benachteiligung verbinden",
+              "keyConcepts": [
+                "Kimberlé Crenshaw",
+                "Überlappende Identitäten",
+                "Mehrfache Marginalisierung",
+                "Privileg",
+                "Matrix der Unterdrückung"
+              ]
+            },
+            "fr": {
+              "name": "L'intersectionnalité",
+              "description": "Comprenez comment les catégories de race, genre, classe et sexualité s'entrecroisent pour produire des formes complexes d'inégalité",
+              "keyConcepts": [
+                "Kimberlé Crenshaw",
+                "Identités croisées",
+                "Marginalisation multiple",
+                "Privilège",
+                "Matrice de domination"
+              ]
+            },
+            "ja": {
+              "name": "インターセクショナリティ",
+              "description": "人種、ジェンダー、階級などの交差的アイデンティティがどう不平等を形作るかを理解する",
+              "keyConcepts": [
+                "キンバリー・クレンショー",
+                "交差するアイデンティティ",
+                "多重の周縁化",
+                "特権",
+                "支配のマトリックス"
+              ]
+            },
+            "cs": {
+              "name": "Náboženství",
+              "description": "Prozkoumejte sociologické perspektivy na náboženství, sekularizaci a spiritualitu",
+              "keyConcepts": [
+                "Kimberlé Crenshaw",
+                "Překrývající se identity",
+                "Vícenásobná marginalizace",
+                "Privilegium",
+                "Matice dominance"
+              ]
+            },
+            "hi": {
+              "name": "अंतरविभागीयता",
+              "description": "जानें कि अतिव्यापी सामाजिक पहचानें — जैसे नस्ल, वर्ग और लिंग — कैसे मिलकर लाभ और हानि के अनूठे अनुभव बनाती हैं",
+              "keyConcepts": [
+                "किम्बर्ले क्रेनशॉ",
+                "अतिव्यापी पहचानें",
+                "बहु-हाशियाकरण",
+                "विशेषाधिकार",
+                "प्रभुत्व का मैट्रिक्स"
+              ]
+            },
+            "ar": {
+              "name": "التقاطعية",
+              "description": "تعلّم كيف تتضافر الهويات الاجتماعية المتداخلة — كالعرق والطبقة والجنس — لخلق تجارب فريدة من الامتياز والحرمان",
+              "keyConcepts": [
+                "كيمبرلي كرينشو",
+                "الهويات المتداخلة",
+                "التهميش المتعدد",
+                "الامتياز",
+                "مصفوفة الهيمنة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Kimberle Crenshaw",
+            "Overlapping identities",
+            "Multiple marginalization",
+            "Privilege",
+            "Matrix of domination"
+          ]
+        },
+        {
+          "id": "discrimination-and-prejudice",
+          "translations": {
+            "en": {
+              "name": "Discrimination & Prejudice",
+              "description": "Examine the mechanisms of prejudice and discrimination at individual and institutional levels, and explore sociological strategies for reducing them.",
+              "keyConcepts": [
+                "Individual discrimination",
+                "Institutional discrimination",
+                "Stereotypes",
+                "Scapegoating",
+                "Affirmative action"
+              ]
+            },
+            "ru": {
+              "name": "Дискриминация и предубеждения",
+              "description": "Изучите механизмы предубеждений и дискриминации на индивидуальном и институциональном уровнях и рассмотрите социологические стратегии их преодоления.",
+              "keyConcepts": [
+                "Индивидуальная дискриминация",
+                "Институциональная дискриминация",
+                "Стереотипы",
+                "Поиск козла отпущения",
+                "Позитивная дискриминация"
+              ]
+            },
+            "zh": {
+              "name": "歧视与偏见",
+              "description": "考察个人和制度层面的偏见与歧视机制，并探索减少它们的社会学策略。",
+              "keyConcepts": [
+                "个体歧视",
+                "制度性歧视",
+                "刻板印象",
+                "替罪羊效应",
+                "平权行动"
+              ]
+            },
+            "es": {
+              "name": "Discriminación y prejuicio",
+              "description": "Examina los mecanismos del prejuicio y la discriminación a nivel individual e institucional, y explora estrategias sociológicas para reducirlos",
+              "keyConcepts": [
+                "Discriminación individual",
+                "Discriminación institucional",
+                "Estereotipos",
+                "Búsqueda de chivo expiatorio",
+                "Acción afirmativa"
+              ]
+            },
+            "de": {
+              "name": "Diskriminierung und Vorurteile",
+              "description": "Untersuchen Sie die Mechanismen von Vorurteilen und Diskriminierung auf individueller und institutioneller Ebene und erkunden Sie soziologische Strategien zu deren Verringerung",
+              "keyConcepts": [
+                "Individuelle Diskriminierung",
+                "Institutionelle Diskriminierung",
+                "Stereotype",
+                "Sündenbock-Mechanismus",
+                "Positive Maßnahmen"
+              ]
+            },
+            "fr": {
+              "name": "Discrimination et préjugés",
+              "description": "Étudiez les mécanismes des préjugés et de la discrimination, les stéréotypes et les stratégies de réduction des inégalités",
+              "keyConcepts": [
+                "Discrimination individuelle",
+                "Discrimination institutionnelle",
+                "Stéréotypes",
+                "Bouc émissaire",
+                "Discrimination positive"
+              ]
+            },
+            "ja": {
+              "name": "差別と偏見",
+              "description": "個人的・制度的差別、偏見の社会心理学的要因、反差別の取り組みを学ぶ",
+              "keyConcepts": [
+                "個人的差別",
+                "制度的差別",
+                "ステレオタイプ",
+                "スケープゴーティング",
+                "アファーマティブ・アクション"
+              ]
+            },
+            "cs": {
+              "name": "Diskriminace a předsudky",
+              "description": "Analyzujte sociologické teorie předsudků, diskriminace a jejich dopady na společnost",
+              "keyConcepts": [
+                "Individuální diskriminace",
+                "Institucionální diskriminace",
+                "Stereotypy",
+                "Hledání obětního beránka",
+                "Pozitivní opatření"
+              ]
+            },
+            "hi": {
+              "name": "भेदभाव और पूर्वाग्रह",
+              "description": "व्यक्तिगत और संस्थागत स्तरों पर पूर्वाग्रह और भेदभाव के तंत्रों की जाँच करें, और उन्हें कम करने की समाजशास्त्रीय रणनीतियों का अन्वेषण करें",
+              "keyConcepts": [
+                "व्यक्तिगत भेदभाव",
+                "संस्थागत भेदभाव",
+                "रूढ़ धारणाएँ",
+                "बलि का बकरा बनाना",
+                "सकारात्मक कार्रवाई"
+              ]
+            },
+            "ar": {
+              "name": "التمييز والتحيّز",
+              "description": "افحص آليات التحيّز والتمييز على المستويين الفردي والمؤسسي، واستكشف الاستراتيجيات السوسيولوجية للحدّ منهما",
+              "keyConcepts": [
+                "التمييز الفردي",
+                "التمييز المؤسسي",
+                "القوالب النمطية",
+                "كبش الفداء",
+                "التمييز الإيجابي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Individual discrimination",
+            "Institutional discrimination",
+            "Stereotypes",
+            "Scapegoating",
+            "Affirmative action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-institutions",
+      "translations": {
+        "en": {
+          "name": "Social Institutions",
+          "description": "Study the major social institutions — family, education, religion, and healthcare — and analyze how they organize social life and reproduce inequality"
+        },
+        "ru": {
+          "name": "Социальные институты",
+          "description": "Изучите основные социальные институты — семью, образование, религию и здравоохранение — и проанализируйте, как они организуют социальную жизнь и воспроизводят неравенство"
+        },
+        "zh": {
+          "name": "社会制度",
+          "description": "研究主要社会制度——家庭、教育、宗教和医疗——并分析它们如何组织社会生活和再生产不平等"
+        },
+        "es": {
+          "name": "Instituciones sociales",
+          "description": "Estudia las principales instituciones sociales — familia, educación, religión y salud — y analiza cómo organizan la vida social y reproducen la desigualdad"
+        },
+        "de": {
+          "name": "Soziale Institutionen",
+          "description": "Untersuchen Sie die wichtigsten sozialen Institutionen — Familie, Bildung, Religion und Gesundheitswesen — und analysieren Sie, wie sie das soziale Leben organisieren und Ungleichheit reproduzieren"
+        },
+        "fr": {
+          "name": "Institutions sociales",
+          "description": "Explorez les institutions fondamentales qui structurent la société : la famille, l'éducation, la religion, l'économie et le système politique"
+        },
+        "ja": {
+          "name": "社会制度",
+          "description": "家族、教育、宗教、経済などの主要な社会制度の構造と機能を学ぶ"
+        },
+        "cs": {
+          "name": "Moc, ekonomika a média",
+          "description": "Analyzujte vztahy mezi mocí, ekonomickými systémy a médii ve společnosti"
+        },
+        "hi": {
+          "name": "सामाजिक संस्थाएँ",
+          "description": "प्रमुख सामाजिक संस्थाओं — परिवार, शिक्षा, धर्म और स्वास्थ्य सेवा — का अध्ययन करें और विश्लेषण करें कि वे सामाजिक जीवन को कैसे संगठित करती हैं और असमानता का पुनरुत्पादन कैसे करती हैं"
+        },
+        "ar": {
+          "name": "المؤسسات الاجتماعية",
+          "description": "ادرس المؤسسات الاجتماعية الكبرى — الأسرة والتعليم والدين والرعاية الصحية — وحلّل كيف تنظّم الحياة الاجتماعية وتعيد إنتاج عدم المساواة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "family-as-a-social-institution",
+          "translations": {
+            "en": {
+              "name": "Family as a Social Institution",
+              "description": "Examine the diverse forms and functions of the family, how family structures are changing, and the sociological debates surrounding modern family life.",
+              "keyConcepts": [
+                "Nuclear and extended family",
+                "Marriage patterns",
+                "Divorce",
+                "Family functions",
+                "Changing family structures"
+              ]
+            },
+            "ru": {
+              "name": "Семья как социальный институт",
+              "description": "Изучите разнообразные формы и функции семьи, как меняются семейные структуры и социологические дискуссии вокруг современной семейной жизни.",
+              "keyConcepts": [
+                "Нуклеарная и расширенная семья",
+                "Модели брака",
+                "Развод",
+                "Функции семьи",
+                "Изменение структуры семьи"
+              ]
+            },
+            "zh": {
+              "name": "家庭作为社会制度",
+              "description": "考察家庭的多样化形式和功能，家庭结构的变化，以及围绕现代家庭生活的社会学争论。",
+              "keyConcepts": [
+                "核心家庭与大家庭",
+                "婚姻模式",
+                "离婚",
+                "家庭功能",
+                "家庭结构变迁"
+              ]
+            },
+            "es": {
+              "name": "La familia como institución social",
+              "description": "Examina las diversas formas y funciones de la familia, cómo están cambiando las estructuras familiares y los debates sociológicos en torno a la vida familiar moderna",
+              "keyConcepts": [
+                "Familia nuclear y extendida",
+                "Patrones matrimoniales",
+                "Divorcio",
+                "Funciones de la familia",
+                "Cambios en la estructura familiar"
+              ]
+            },
+            "de": {
+              "name": "Die Familie als soziale Institution",
+              "description": "Untersuchen Sie die vielfältigen Formen und Funktionen der Familie, wie sich Familienstrukturen wandeln und die soziologischen Debatten um das moderne Familienleben",
+              "keyConcepts": [
+                "Kern- und Großfamilie",
+                "Heiratsmuster",
+                "Scheidung",
+                "Familienfunktionen",
+                "Wandel der Familienstrukturen"
+              ]
+            },
+            "fr": {
+              "name": "La famille comme institution sociale",
+              "description": "Analysez les structures familiales, les transformations de la famille, le mariage, le divorce et les nouvelles formes de parentalité",
+              "keyConcepts": [
+                "Famille nucléaire et élargie",
+                "Modèles de mariage",
+                "Divorce",
+                "Fonctions de la famille",
+                "Évolution des structures familiales"
+              ]
+            },
+            "ja": {
+              "name": "社会制度としての家族",
+              "description": "家族の定義と形態の多様性、結婚と離婚のトレンド、家族の社会学的機能を理解する",
+              "keyConcepts": [
+                "核家族と拡大家族",
+                "婚姻パターン",
+                "離婚",
+                "家族の機能",
+                "家族構造の変化"
+              ]
+            },
+            "cs": {
+              "name": "Politická sociologie",
+              "description": "Studujte moc, stát, politickou participaci a demokratické procesy z perspektivy sociologie",
+              "keyConcepts": [
+                "Nukleární a rozšířená rodina",
+                "Modely manželství",
+                "Rozvod",
+                "Funkce rodiny",
+                "Proměny rodinných struktur"
+              ]
+            },
+            "hi": {
+              "name": "एक सामाजिक संस्था के रूप में परिवार",
+              "description": "परिवार के विविध रूपों और कार्यों की जाँच करें, पारिवारिक संरचनाएँ कैसे बदल रही हैं, और आधुनिक पारिवारिक जीवन के आसपास की समाजशास्त्रीय बहसें",
+              "keyConcepts": [
+                "एकल और संयुक्त परिवार",
+                "विवाह के प्रतिरूप",
+                "तलाक",
+                "परिवार के कार्य",
+                "बदलती पारिवारिक संरचनाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأسرة بوصفها مؤسسة اجتماعية",
+              "description": "افحص الأشكال المتنوعة للأسرة ووظائفها وكيف تتغيّر البنى الأسرية والنقاشات السوسيولوجية حول الحياة الأسرية المعاصرة",
+              "keyConcepts": [
+                "الأسرة النووية والممتدة",
+                "أنماط الزواج",
+                "الطلاق",
+                "وظائف الأسرة",
+                "تغيّر البنى الأسرية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Nuclear and extended family",
+            "Marriage patterns",
+            "Divorce",
+            "Family functions",
+            "Changing family structures"
+          ]
+        },
+        {
+          "id": "education-and-society",
+          "translations": {
+            "en": {
+              "name": "Education & Society",
+              "description": "Analyze the role of education in transmitting knowledge, socializing citizens, and either reducing or reproducing social inequality.",
+              "keyConcepts": [
+                "Hidden curriculum",
+                "Tracking and sorting",
+                "Credentialism",
+                "Educational inequality",
+                "Manifest and latent functions of education"
+              ]
+            },
+            "ru": {
+              "name": "Образование и общество",
+              "description": "Проанализируйте роль образования в передаче знаний, социализации граждан и в том, как оно либо сокращает, либо воспроизводит социальное неравенство.",
+              "keyConcepts": [
+                "Скрытый учебный план",
+                "Распределение по группам",
+                "Кредентализм",
+                "Неравенство в образовании",
+                "Явные и латентные функции образования"
+              ]
+            },
+            "zh": {
+              "name": "教育与社会",
+              "description": "分析教育在传播知识、公民社会化以及减少或再生产社会不平等中的作用。",
+              "keyConcepts": [
+                "隐性课程",
+                "分轨与分流",
+                "文凭主义",
+                "教育不平等",
+                "教育的显功能与潜功能"
+              ]
+            },
+            "es": {
+              "name": "Educación y sociedad",
+              "description": "Analiza el papel de la educación en la transmisión de conocimientos, la socialización de los ciudadanos y en la reducción o reproducción de la desigualdad social",
+              "keyConcepts": [
+                "Currículo oculto",
+                "Seguimiento y clasificación",
+                "Credencialismo",
+                "Desigualdad educativa",
+                "Funciones manifiestas y latentes de la educación"
+              ]
+            },
+            "de": {
+              "name": "Bildung und Gesellschaft",
+              "description": "Analysieren Sie die Rolle von Bildung bei der Wissensvermittlung, der Sozialisation und der Verringerung oder Reproduktion sozialer Ungleichheit",
+              "keyConcepts": [
+                "Verborgener Lehrplan",
+                "Leistungsdifferenzierung",
+                "Credentialismus",
+                "Bildungsungleichheit",
+                "Manifeste und latente Funktionen der Bildung"
+              ]
+            },
+            "fr": {
+              "name": "Éducation et société",
+              "description": "Étudiez les fonctions sociales de l'éducation, les inégalités scolaires, le curriculum caché et le rôle de l'école dans la reproduction sociale",
+              "keyConcepts": [
+                "Programme caché",
+                "Filières et tri",
+                "Crédentialisme",
+                "Inégalités éducatives",
+                "Fonctions manifestes et latentes de l'éducation"
+              ]
+            },
+            "ja": {
+              "name": "教育と社会",
+              "description": "教育の社会的機能、教育格差、隠れたカリキュラム、教育改革の課題を学ぶ",
+              "keyConcepts": [
+                "隠れたカリキュラム",
+                "トラッキングと選別",
+                "学歴主義",
+                "教育格差",
+                "教育の顕在的・潜在的機能"
+              ]
+            },
+            "cs": {
+              "name": "Ekonomika a práce",
+              "description": "Prozkoumejte ekonomické systémy, trh práce a dopady globalizace na zaměstnanost",
+              "keyConcepts": [
+                "Skryté kurikulum",
+                "Třídění a řazení žáků",
+                "Kredencialismus",
+                "Vzdělávací nerovnost",
+                "Manifestní a latentní funkce vzdělávání"
+              ]
+            },
+            "hi": {
+              "name": "शिक्षा और समाज",
+              "description": "ज्ञान संचारित करने, नागरिकों का समाजीकरण करने, और सामाजिक असमानता को कम करने या पुनरुत्पादित करने में शिक्षा की भूमिका का विश्लेषण करें",
+              "keyConcepts": [
+                "छिपी पाठ्यचर्या",
+                "ट्रैकिंग और छँटाई",
+                "प्रमाणपत्रवाद",
+                "शैक्षिक असमानता",
+                "शिक्षा के प्रकट और अप्रकट कार्य"
+              ]
+            },
+            "ar": {
+              "name": "التعليم والمجتمع",
+              "description": "حلّل دور التعليم في نقل المعرفة وتنشئة المواطنين اجتماعياً وفي تقليص أو إعادة إنتاج عدم المساواة الاجتماعية",
+              "keyConcepts": [
+                "المنهج الخفي",
+                "التصنيف والفرز",
+                "الشهاداتية",
+                "عدم المساواة التعليمية",
+                "الوظائف الظاهرة والكامنة للتعليم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hidden curriculum",
+            "Tracking and sorting",
+            "Credentialism",
+            "Educational inequality",
+            "Manifest and latent functions of education"
+          ]
+        },
+        {
+          "id": "religion-in-society",
+          "translations": {
+            "en": {
+              "name": "Religion in Society",
+              "description": "Study religion as a social institution, examining its functions, its relationship to social cohesion and conflict, and trends in secularization.",
+              "keyConcepts": [
+                "Sacred and profane",
+                "Durkheim on religion",
+                "Weber and the Protestant ethic",
+                "Secularization",
+                "Religious pluralism"
+              ]
+            },
+            "ru": {
+              "name": "Религия в обществе",
+              "description": "Изучите религию как социальный институт, рассмотрев её функции, связь с социальной сплочённостью и конфликтами, а также тенденции секуляризации.",
+              "keyConcepts": [
+                "Сакральное и профанное",
+                "Дюркгейм о религии",
+                "Вебер и протестантская этика",
+                "Секуляризация",
+                "Религиозный плюрализм"
+              ]
+            },
+            "zh": {
+              "name": "社会中的宗教",
+              "description": "将宗教作为社会制度来研究，考察其功能、与社会凝聚力和冲突的关系以及世俗化趋势。",
+              "keyConcepts": [
+                "神圣与世俗",
+                "涂尔干论宗教",
+                "韦伯与新教伦理",
+                "世俗化",
+                "宗教多元主义"
+              ]
+            },
+            "es": {
+              "name": "La religión en la sociedad",
+              "description": "Estudia la religión como institución social, examinando sus funciones, su relación con la cohesión y el conflicto social, y las tendencias de secularización",
+              "keyConcepts": [
+                "Lo sagrado y lo profano",
+                "Durkheim sobre la religión",
+                "Weber y la ética protestante",
+                "Secularización",
+                "Pluralismo religioso"
+              ]
+            },
+            "de": {
+              "name": "Religion in der Gesellschaft",
+              "description": "Untersuchen Sie Religion als soziale Institution, ihre Funktionen, ihren Zusammenhang mit sozialem Zusammenhalt und Konflikt sowie Säkularisierungstrends",
+              "keyConcepts": [
+                "Heiliges und Profanes",
+                "Durkheim über Religion",
+                "Weber und die protestantische Ethik",
+                "Säkularisierung",
+                "Religiöser Pluralismus"
+              ]
+            },
+            "fr": {
+              "name": "La religion dans la société",
+              "description": "Explorez les approches sociologiques de la religion selon Durkheim, Weber et Marx, la sécularisation et le pluralisme religieux",
+              "keyConcepts": [
+                "Sacré et profane",
+                "Durkheim et la religion",
+                "Weber et l'éthique protestante",
+                "Sécularisation",
+                "Pluralisme religieux"
+              ]
+            },
+            "ja": {
+              "name": "社会における宗教",
+              "description": "宗教の社会学的分析、世俗化理論、宗教的多元主義、新宗教運動を理解する",
+              "keyConcepts": [
+                "聖と俗",
+                "デュルケームの宗教論",
+                "ヴェーバーとプロテスタンティズムの倫理",
+                "世俗化",
+                "宗教多元主義"
+              ]
+            },
+            "cs": {
+              "name": "Média a technologie",
+              "description": "Analyzujte vliv masových médií, sociálních sítí a technologií na společnost a kulturu",
+              "keyConcepts": [
+                "Posvátné a profánní",
+                "Durkheim o náboženství",
+                "Weber a protestantská etika",
+                "Sekularizace",
+                "Náboženský pluralismus"
+              ]
+            },
+            "hi": {
+              "name": "समाज में धर्म",
+              "description": "एक सामाजिक संस्था के रूप में धर्म का अध्ययन करें, इसके कार्यों, सामाजिक एकजुटता और संघर्ष से इसके संबंध, और धर्मनिरपेक्षीकरण की प्रवृत्तियों की जाँच करें",
+              "keyConcepts": [
+                "पवित्र और सांसारिक",
+                "दुर्खीम का धर्म सिद्धांत",
+                "वेबर और प्रोटेस्टेंट नैतिकता",
+                "धर्मनिरपेक्षीकरण",
+                "धार्मिक बहुलवाद"
+              ]
+            },
+            "ar": {
+              "name": "الدين في المجتمع",
+              "description": "ادرس الدين بوصفه مؤسسة اجتماعية، وافحص وظائفه وعلاقته بالتماسك والنزاع الاجتماعيين واتجاهات العلمنة",
+              "keyConcepts": [
+                "المقدّس والدنيوي",
+                "دوركهايم والدين",
+                "فيبر والأخلاق البروتستانتية",
+                "العلمنة",
+                "التعددية الدينية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Sacred and profane",
+            "Durkheim on religion",
+            "Weber and the Protestant ethic",
+            "Secularization",
+            "Religious pluralism"
+          ]
+        },
+        {
+          "id": "healthcare-as-a-social-institution",
+          "translations": {
+            "en": {
+              "name": "Healthcare as a Social Institution",
+              "description": "Explore how healthcare systems are socially organized, the social determinants of health, and how inequality shapes access to care and health outcomes.",
+              "keyConcepts": [
+                "Social determinants of health",
+                "Medicalization",
+                "Health disparities",
+                "Sick role",
+                "Healthcare access and inequality"
+              ]
+            },
+            "ru": {
+              "name": "Здравоохранение как социальный институт",
+              "description": "Изучите, как организованы системы здравоохранения, социальные детерминанты здоровья и как неравенство влияет на доступ к медицинской помощи и состояние здоровья.",
+              "keyConcepts": [
+                "Социальные детерминанты здоровья",
+                "Медикализация",
+                "Неравенство в здоровье",
+                "Роль больного",
+                "Доступ к медицине и неравенство"
+              ]
+            },
+            "zh": {
+              "name": "医疗卫生作为社会制度",
+              "description": "探索医疗体系如何在社会中组织运作，健康的社会决定因素，以及不平等如何影响医疗服务的获取和健康结果。",
+              "keyConcepts": [
+                "健康的社会决定因素",
+                "医学化",
+                "健康差异",
+                "病人角色",
+                "医疗可及性与不平等"
+              ]
+            },
+            "es": {
+              "name": "La salud como institución social",
+              "description": "Explora cómo se organizan socialmente los sistemas de salud, los determinantes sociales de la salud y cómo la desigualdad configura el acceso a la atención y los resultados sanitarios",
+              "keyConcepts": [
+                "Determinantes sociales de la salud",
+                "Medicalización",
+                "Disparidades de salud",
+                "Rol de enfermo",
+                "Acceso sanitario y desigualdad"
+              ]
+            },
+            "de": {
+              "name": "Gesundheitswesen als soziale Institution",
+              "description": "Erkunden Sie, wie Gesundheitssysteme gesellschaftlich organisiert sind, die sozialen Determinanten von Gesundheit und wie Ungleichheit den Zugang zur Versorgung und Gesundheitsergebnisse beeinflusst",
+              "keyConcepts": [
+                "Soziale Determinanten der Gesundheit",
+                "Medikalisierung",
+                "Gesundheitliche Ungleichheiten",
+                "Krankenrolle",
+                "Zugang zur Gesundheitsversorgung und Ungleichheit"
+              ]
+            },
+            "fr": {
+              "name": "La santé comme institution sociale",
+              "description": "Analysez les déterminants sociaux de la santé, les inégalités de santé et la sociologie des systèmes de soins",
+              "keyConcepts": [
+                "Déterminants sociaux de la santé",
+                "Médicalisation",
+                "Disparités de santé",
+                "Rôle de malade",
+                "Accès aux soins et inégalités"
+              ]
+            },
+            "ja": {
+              "name": "社会制度としての医療",
+              "description": "医療の社会学、健康格差、病気の社会的構成、医療制度の比較を学ぶ",
+              "keyConcepts": [
+                "健康の社会的決定要因",
+                "医療化",
+                "健康格差",
+                "病人役割",
+                "医療アクセスと不平等"
+              ]
+            },
+            "cs": {
+              "name": "Zdravotnictví jako sociální instituce",
+              "description": "Prozkoumejte sociální determinanty zdraví a nerovnosti v přístupu ke zdravotní péči",
+              "keyConcepts": [
+                "Sociální determinanty zdraví",
+                "Medikalizace",
+                "Zdravotní nerovnosti",
+                "Role nemocného",
+                "Přístup ke zdravotní péči a nerovnost"
+              ]
+            },
+            "hi": {
+              "name": "एक सामाजिक संस्था के रूप में स्वास्थ्य सेवा",
+              "description": "जानें कि स्वास्थ्य सेवा प्रणालियाँ सामाजिक रूप से कैसे संगठित हैं, स्वास्थ्य के सामाजिक निर्धारक, और असमानता देखभाल तक पहुँच और स्वास्थ्य परिणामों को कैसे आकार देती है",
+              "keyConcepts": [
+                "स्वास्थ्य के सामाजिक निर्धारक",
+                "चिकित्साकरण",
+                "स्वास्थ्य असमानताएँ",
+                "रोगी की भूमिका",
+                "स्वास्थ्य सेवा पहुँच और असमानता"
+              ]
+            },
+            "ar": {
+              "name": "الرعاية الصحية بوصفها مؤسسة اجتماعية",
+              "description": "استكشف كيف تُنظَّم أنظمة الرعاية الصحية اجتماعياً والمحدّدات الاجتماعية للصحة وكيف يشكّل عدم المساواة الوصول إلى الرعاية ونتائجها الصحية",
+              "keyConcepts": [
+                "المحددات الاجتماعية للصحة",
+                "التطبيب",
+                "الفوارق الصحية",
+                "دور المريض",
+                "الوصول إلى الرعاية الصحية واللامساواة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Social determinants of health",
+            "Medicalization",
+            "Health disparities",
+            "Sick role",
+            "Healthcare access and inequality"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-change-and-globalization",
+      "translations": {
+        "en": {
+          "name": "Social Change & Globalization",
+          "description": "Explore how collective behavior, social movements, globalization, and technology drive transformative change in societies around the world"
+        },
+        "ru": {
+          "name": "Социальные изменения и глобализация",
+          "description": "Изучите, как коллективное поведение, социальные движения, глобализация и технологии порождают трансформационные изменения в обществах по всему миру"
+        },
+        "zh": {
+          "name": "社会变迁与全球化",
+          "description": "探索集体行为、社会运动、全球化和技术如何推动世界各地社会的变革性变化"
+        },
+        "es": {
+          "name": "Cambio social y globalización",
+          "description": "Explora cómo el comportamiento colectivo, los movimientos sociales, la globalización y la tecnología impulsan cambios transformadores en las sociedades de todo el mundo"
+        },
+        "de": {
+          "name": "Sozialer Wandel und Globalisierung",
+          "description": "Erkunden Sie, wie kollektives Handeln, soziale Bewegungen, Globalisierung und Technologie transformativen Wandel in Gesellschaften weltweit vorantreiben"
+        },
+        "fr": {
+          "name": "Changement social et mondialisation",
+          "description": "Explorez les forces qui transforment les sociétés : mouvements sociaux, comportement collectif, mondialisation et technologie"
+        },
+        "ja": {
+          "name": "社会変動とグローバリゼーション",
+          "description": "社会運動、テクノロジー、グローバリゼーションによる社会変動を学ぶ"
+        },
+        "cs": {
+          "name": "Sociální změna a globální problémy",
+          "description": "Prozkoumejte procesy sociální změny, sociální hnutí a klíčové globální výzvy"
+        },
+        "hi": {
+          "name": "सामाजिक परिवर्तन और वैश्वीकरण",
+          "description": "जानें कि सामूहिक व्यवहार, सामाजिक आंदोलन, वैश्वीकरण और प्रौद्योगिकी दुनिया भर के समाजों में परिवर्तनकारी बदलाव कैसे लाते हैं"
+        },
+        "ar": {
+          "name": "التغيّر الاجتماعي والعولمة",
+          "description": "استكشف كيف يدفع السلوك الجماعي والحركات الاجتماعية والعولمة والتكنولوجيا نحو تغيّرات جذرية في المجتمعات حول العالم"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "collective-behavior",
+          "translations": {
+            "en": {
+              "name": "Collective Behavior",
+              "description": "Study spontaneous and unstructured group actions such as crowds, riots, fads, and panics, and the theories that explain them.",
+              "keyConcepts": [
+                "Crowds and mobs",
+                "Contagion theory",
+                "Emergent norm theory",
+                "Rumors and panics",
+                "Fads and fashions"
+              ]
+            },
+            "ru": {
+              "name": "Коллективное поведение",
+              "description": "Изучите спонтанные и неструктурированные групповые действия — толпы, бунты, моду и панику — и теории, которые их объясняют.",
+              "keyConcepts": [
+                "Толпы и сборища",
+                "Теория заражения",
+                "Теория возникающих норм",
+                "Слухи и паника",
+                "Увлечения и мода"
+              ]
+            },
+            "zh": {
+              "name": "集体行为",
+              "description": "研究自发和非结构化的群体行为，如人群、骚乱、时尚潮流和恐慌，以及解释它们的理论。",
+              "keyConcepts": [
+                "人群与暴众",
+                "感染理论",
+                "新兴规范理论",
+                "谣言与恐慌",
+                "时尚与潮流"
+              ]
+            },
+            "es": {
+              "name": "Comportamiento colectivo",
+              "description": "Estudia acciones grupales espontáneas y no estructuradas como multitudes, disturbios, modas y pánicos, y las teorías que los explican",
+              "keyConcepts": [
+                "Multitudes y turbas",
+                "Teoría del contagio",
+                "Teoría de la norma emergente",
+                "Rumores y pánicos",
+                "Modas y tendencias"
+              ]
+            },
+            "de": {
+              "name": "Kollektives Verhalten",
+              "description": "Untersuchen Sie spontane und unstrukturierte Gruppenaktionen wie Menschenmengen, Aufstände, Modeerscheinungen und Paniken sowie die Theorien, die sie erklären",
+              "keyConcepts": [
+                "Massen und Mobs",
+                "Ansteckungstheorie",
+                "Theorie der emergenten Normen",
+                "Gerüchte und Paniken",
+                "Modeerscheinungen und Trends"
+              ]
+            },
+            "fr": {
+              "name": "Le comportement collectif",
+              "description": "Étudiez les foules, les rumeurs, les modes et les formes de comportement collectif qui émergent dans les situations sociales",
+              "keyConcepts": [
+                "Foules et émeutes",
+                "Théorie de la contagion",
+                "Théorie de la norme émergente",
+                "Rumeurs et paniques",
+                "Modes et engouements"
+              ]
+            },
+            "ja": {
+              "name": "集合行動",
+              "description": "群衆行動、社会運動の理論と発展段階、集合的アイデンティティの形成を理解する",
+              "keyConcepts": [
+                "群衆と暴徒",
+                "感染理論",
+                "創発的規範理論",
+                "うわさとパニック",
+                "流行とファッション"
+              ]
+            },
+            "cs": {
+              "name": "Sociální hnutí a kolektivní akce",
+              "description": "Studujte vznik a dynamiku sociálních hnutí a jejich roli v prosazování změn",
+              "keyConcepts": [
+                "Davy a mob",
+                "Teorie nákazy",
+                "Teorie vznikající normy",
+                "Fámy a paniky",
+                "Módní vlny a trendy"
+              ]
+            },
+            "hi": {
+              "name": "सामूहिक व्यवहार",
+              "description": "भीड़, दंगे, सनक और आतंक जैसी सहज और असंरचित समूह क्रियाओं और उन्हें समझाने वाले सिद्धांतों का अध्ययन करें",
+              "keyConcepts": [
+                "भीड़ और उपद्रवी समूह",
+                "संक्रमण सिद्धांत",
+                "उभरती मानक सिद्धांत",
+                "अफवाहें और दहशत",
+                "सनक और फैशन"
+              ]
+            },
+            "ar": {
+              "name": "السلوك الجماعي",
+              "description": "ادرس الأفعال الجماعية العفوية وغير المنظمة كالحشود والشغب والموضات والذعر، والنظريات التي تفسّرها",
+              "keyConcepts": [
+                "الحشود والغوغاء",
+                "نظرية العدوى",
+                "نظرية المعيار الناشئ",
+                "الشائعات والذعر",
+                "الصيحات والموضات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Crowds and mobs",
+            "Contagion theory",
+            "Emergent norm theory",
+            "Rumors and panics",
+            "Fads and fashions"
+          ]
+        },
+        {
+          "id": "social-movements",
+          "translations": {
+            "en": {
+              "name": "Social Movements",
+              "description": "Analyze the origins, development, and impact of social movements, from civil rights campaigns to contemporary activism.",
+              "keyConcepts": [
+                "Types of social movements",
+                "Resource mobilization theory",
+                "Political process theory",
+                "Framing",
+                "Stages of social movements"
+              ]
+            },
+            "ru": {
+              "name": "Социальные движения",
+              "description": "Проанализируйте истоки, развитие и влияние социальных движений — от кампаний за гражданские права до современного активизма.",
+              "keyConcepts": [
+                "Типы социальных движений",
+                "Теория мобилизации ресурсов",
+                "Теория политического процесса",
+                "Фрейминг",
+                "Стадии социальных движений"
+              ]
+            },
+            "zh": {
+              "name": "社会运动",
+              "description": "分析社会运动的起源、发展和影响，从民权运动到当代社会行动主义。",
+              "keyConcepts": [
+                "社会运动的类型",
+                "资源动员理论",
+                "政治过程理论",
+                "框架化",
+                "社会运动的阶段"
+              ]
+            },
+            "es": {
+              "name": "Movimientos sociales",
+              "description": "Analiza los orígenes, el desarrollo y el impacto de los movimientos sociales, desde las campañas por los derechos civiles hasta el activismo contemporáneo",
+              "keyConcepts": [
+                "Tipos de movimientos sociales",
+                "Teoría de movilización de recursos",
+                "Teoría del proceso político",
+                "Enmarcamiento",
+                "Etapas de los movimientos sociales"
+              ]
+            },
+            "de": {
+              "name": "Soziale Bewegungen",
+              "description": "Analysieren Sie Ursprünge, Entwicklung und Auswirkungen sozialer Bewegungen, von Bürgerrechtskampagnen bis zum zeitgenössischen Aktivismus",
+              "keyConcepts": [
+                "Typen sozialer Bewegungen",
+                "Ressourcenmobilisierungstheorie",
+                "Theorie des politischen Prozesses",
+                "Framing",
+                "Phasen sozialer Bewegungen"
+              ]
+            },
+            "fr": {
+              "name": "Les mouvements sociaux",
+              "description": "Analysez les théories des mouvements sociaux : mobilisation des ressources, processus politique et exemples historiques et contemporains",
+              "keyConcepts": [
+                "Types de mouvements sociaux",
+                "Théorie de la mobilisation des ressources",
+                "Théorie du processus politique",
+                "Cadrage",
+                "Étapes des mouvements sociaux"
+              ]
+            },
+            "ja": {
+              "name": "社会運動",
+              "description": "社会運動の類型と発展段階、資源動員論、政治的機会構造、フレーミング理論を理解する",
+              "keyConcepts": [
+                "社会運動の類型",
+                "資源動員論",
+                "政治過程論",
+                "フレーミング",
+                "社会運動の段階"
+              ]
+            },
+            "cs": {
+              "name": "Urbanizace a demografie",
+              "description": "Analyzujte urbanizaci, populační trendy a jejich sociální důsledky",
+              "keyConcepts": [
+                "Typy sociálních hnutí",
+                "Teorie mobilizace zdrojů",
+                "Teorie politického procesu",
+                "Rámování",
+                "Fáze sociálních hnutí"
+              ]
+            },
+            "hi": {
+              "name": "सामाजिक आंदोलन",
+              "description": "नागरिक अधिकार अभियानों से लेकर समकालीन सक्रियतावाद तक सामाजिक आंदोलनों की उत्पत्ति, विकास और प्रभाव का विश्लेषण करें",
+              "keyConcepts": [
+                "सामाजिक आंदोलनों के प्रकार",
+                "संसाधन गतिशीलता सिद्धांत",
+                "राजनीतिक प्रक्रिया सिद्धांत",
+                "फ्रेमिंग",
+                "सामाजिक आंदोलनों के चरण"
+              ]
+            },
+            "ar": {
+              "name": "الحركات الاجتماعية",
+              "description": "حلّل أصول الحركات الاجتماعية وتطورها وأثرها، من حملات الحقوق المدنية إلى النشاط المعاصر",
+              "keyConcepts": [
+                "أنواع الحركات الاجتماعية",
+                "نظرية تعبئة الموارد",
+                "نظرية العملية السياسية",
+                "التأطير",
+                "مراحل الحركات الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Types of social movements",
+            "Resource mobilization theory",
+            "Political process theory",
+            "Framing",
+            "Stages of social movements"
+          ]
+        },
+        {
+          "id": "globalization",
+          "translations": {
+            "en": {
+              "name": "Globalization",
+              "description": "Explore the economic, cultural, and political dimensions of globalization, and evaluate its effects on inequality, culture, and national sovereignty.",
+              "keyConcepts": [
+                "Economic globalization",
+                "Cultural imperialism",
+                "Global inequality",
+                "Transnational corporations",
+                "Glocalization"
+              ]
+            },
+            "ru": {
+              "name": "Глобализация",
+              "description": "Изучите экономические, культурные и политические аспекты глобализации и оцените её влияние на неравенство, культуру и национальный суверенитет.",
+              "keyConcepts": [
+                "Экономическая глобализация",
+                "Культурный империализм",
+                "Глобальное неравенство",
+                "Транснациональные корпорации",
+                "Глокализация"
+              ]
+            },
+            "zh": {
+              "name": "全球化",
+              "description": "探索全球化的经济、文化和政治维度，并评估其对不平等、文化和国家主权的影响。",
+              "keyConcepts": [
+                "经济全球化",
+                "文化帝国主义",
+                "全球不平等",
+                "跨国公司",
+                "全球本土化"
+              ]
+            },
+            "es": {
+              "name": "Globalización",
+              "description": "Explora las dimensiones económica, cultural y política de la globalización y evalúa sus efectos sobre la desigualdad, la cultura y la soberanía nacional",
+              "keyConcepts": [
+                "Globalización económica",
+                "Imperialismo cultural",
+                "Desigualdad global",
+                "Corporaciones transnacionales",
+                "Glocalización"
+              ]
+            },
+            "de": {
+              "name": "Globalisierung",
+              "description": "Erkunden Sie die wirtschaftlichen, kulturellen und politischen Dimensionen der Globalisierung und bewerten Sie ihre Auswirkungen auf Ungleichheit, Kultur und nationale Souveränität",
+              "keyConcepts": [
+                "Wirtschaftliche Globalisierung",
+                "Kulturimperialismus",
+                "Globale Ungleichheit",
+                "Transnationale Konzerne",
+                "Glokalisierung"
+              ]
+            },
+            "fr": {
+              "name": "La mondialisation",
+              "description": "Explorez les dimensions économiques, culturelles et politiques de la mondialisation et ses effets sur les sociétés locales",
+              "keyConcepts": [
+                "Mondialisation économique",
+                "Impérialisme culturel",
+                "Inégalités mondiales",
+                "Sociétés transnationales",
+                "Glocalisation"
+              ]
+            },
+            "ja": {
+              "name": "グローバリゼーション",
+              "description": "グローバリゼーションの文化的・経済的・政治的側面、地球規模の課題と社会変動を学ぶ",
+              "keyConcepts": [
+                "経済のグローバル化",
+                "文化帝国主義",
+                "グローバルな不平等",
+                "多国籍企業",
+                "グローカリゼーション"
+              ]
+            },
+            "cs": {
+              "name": "Globalizace a globální nerovnost",
+              "description": "Prozkoumejte globalizační procesy, globální nerovnosti a jejich dopady na společnosti",
+              "keyConcepts": [
+                "Ekonomická globalizace",
+                "Kulturní imperialismus",
+                "Globální nerovnost",
+                "Nadnárodní korporace",
+                "Glokalizace"
+              ]
+            },
+            "hi": {
+              "name": "वैश्वीकरण",
+              "description": "वैश्वीकरण के आर्थिक, सांस्कृतिक और राजनीतिक आयामों का अन्वेषण करें, और असमानता, संस्कृति और राष्ट्रीय संप्रभुता पर इसके प्रभावों का मूल्यांकन करें",
+              "keyConcepts": [
+                "आर्थिक वैश्वीकरण",
+                "सांस्कृतिक साम्राज्यवाद",
+                "वैश्विक असमानता",
+                "बहुराष्ट्रीय निगम",
+                "ग्लोकलाइज़ेशन"
+              ]
+            },
+            "ar": {
+              "name": "العولمة",
+              "description": "استكشف الأبعاد الاقتصادية والثقافية والسياسية للعولمة وقيّم آثارها على عدم المساواة والثقافة والسيادة الوطنية",
+              "keyConcepts": [
+                "العولمة الاقتصادية",
+                "الإمبريالية الثقافية",
+                "التفاوت العالمي",
+                "الشركات عبر الوطنية",
+                "العولمة المحلية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Economic globalization",
+            "Cultural imperialism",
+            "Global inequality",
+            "Transnational corporations",
+            "Glocalization"
+          ]
+        },
+        {
+          "id": "technology-and-society",
+          "translations": {
+            "en": {
+              "name": "Technology & Society",
+              "description": "Examine how technological innovation transforms social relationships, work, communication, and raises new sociological questions about privacy, inequality, and community.",
+              "keyConcepts": [
+                "Digital divide",
+                "Social media and society",
+                "Surveillance and privacy",
+                "Automation and labor",
+                "Technological determinism"
+              ]
+            },
+            "ru": {
+              "name": "Технологии и общество",
+              "description": "Изучите, как технологические инновации трансформируют социальные отношения, труд, коммуникацию и порождают новые социологические вопросы о приватности, неравенстве и сообществе.",
+              "keyConcepts": [
+                "Цифровой разрыв",
+                "Социальные сети и общество",
+                "Наблюдение и приватность",
+                "Автоматизация и труд",
+                "Технологический детерминизм"
+              ]
+            },
+            "zh": {
+              "name": "技术与社会",
+              "description": "考察技术创新如何改变社会关系、工作和沟通方式，并引发关于隐私、不平等和社区的新社会学问题。",
+              "keyConcepts": [
+                "数字鸿沟",
+                "社交媒体与社会",
+                "监控与隐私",
+                "自动化与劳动",
+                "技术决定论"
+              ]
+            },
+            "es": {
+              "name": "Tecnología y sociedad",
+              "description": "Examina cómo la innovación tecnológica transforma las relaciones sociales, el trabajo y la comunicación, y plantea nuevas preguntas sociológicas sobre privacidad, desigualdad y comunidad",
+              "keyConcepts": [
+                "Brecha digital",
+                "Redes sociales y sociedad",
+                "Vigilancia y privacidad",
+                "Automatización y trabajo",
+                "Determinismo tecnológico"
+              ]
+            },
+            "de": {
+              "name": "Technologie und Gesellschaft",
+              "description": "Untersuchen Sie, wie technologische Innovationen soziale Beziehungen, Arbeit und Kommunikation verändern und neue soziologische Fragen zu Privatsphäre, Ungleichheit und Gemeinschaft aufwerfen",
+              "keyConcepts": [
+                "Digitale Kluft",
+                "Soziale Medien und Gesellschaft",
+                "Überwachung und Privatsphäre",
+                "Automatisierung und Arbeit",
+                "Technologischer Determinismus"
+              ]
+            },
+            "fr": {
+              "name": "Technologie et société",
+              "description": "Étudiez l'impact d'Internet, des réseaux sociaux et de l'intelligence artificielle sur les interactions et les structures sociales",
+              "keyConcepts": [
+                "Fracture numérique",
+                "Réseaux sociaux et société",
+                "Surveillance et vie privée",
+                "Automatisation et travail",
+                "Déterminisme technologique"
+              ]
+            },
+            "ja": {
+              "name": "テクノロジーと社会",
+              "description": "テクノロジーが社会関係、労働、文化に与える影響、デジタルデバイドを学ぶ",
+              "keyConcepts": [
+                "デジタル・デバイド",
+                "ソーシャルメディアと社会",
+                "監視とプライバシー",
+                "自動化と労働",
+                "技術決定論"
+              ]
+            },
+            "cs": {
+              "name": "Životní prostředí a společnost",
+              "description": "Zkoumejte environmentální problémy z perspektivy sociologie a koncept udržitelnosti",
+              "keyConcepts": [
+                "Digitální propast",
+                "Sociální média a společnost",
+                "Dohled a soukromí",
+                "Automatizace a práce",
+                "Technologický determinismus"
+              ]
+            },
+            "hi": {
+              "name": "प्रौद्योगिकी और समाज",
+              "description": "जाँच करें कि तकनीकी नवाचार सामाजिक संबंधों, कार्य, संचार को कैसे बदलता है और गोपनीयता, असमानता तथा समुदाय के बारे में नए समाजशास्त्रीय प्रश्न कैसे उठाता है",
+              "keyConcepts": [
+                "डिजिटल विभाजन",
+                "सोशल मीडिया और समाज",
+                "निगरानी और गोपनीयता",
+                "स्वचालन और श्रम",
+                "प्रौद्योगिकीय नियतिवाद"
+              ]
+            },
+            "ar": {
+              "name": "التكنولوجيا والمجتمع",
+              "description": "افحص كيف يحوّل الابتكار التكنولوجي العلاقات الاجتماعية والعمل والتواصل ويطرح تساؤلات سوسيولوجية جديدة حول الخصوصية وعدم المساواة والمجتمع",
+              "keyConcepts": [
+                "الفجوة الرقمية",
+                "وسائل التواصل الاجتماعي والمجتمع",
+                "المراقبة والخصوصية",
+                "الأتمتة والعمل",
+                "الحتمية التكنولوجية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Digital divide",
+            "Social media and society",
+            "Surveillance and privacy",
+            "Automation and labor",
+            "Technological determinism"
+          ]
+        }
+      ]
+    }
+  ]
+}

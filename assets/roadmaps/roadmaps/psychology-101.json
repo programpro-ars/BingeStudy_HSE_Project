@@ -1,0 +1,4511 @@
+{
+  "id": "psychology-101",
+  "translations": {
+    "en": {
+      "name": "Psychology 101",
+      "description": "Master the science of mind and behavior, from biological bases to social influences, following a standard university psychology curriculum"
+    },
+    "ru": {
+      "name": "Психология 101",
+      "description": "Освойте науку о разуме и поведении — от биологических основ до социальных влияний, следуя стандартной университетской программе по психологии"
+    },
+    "zh": {
+      "name": "心理学入门",
+      "description": "掌握心理与行为科学，从生物学基础到社会影响，遵循标准大学心理学课程体系"
+    },
+    "es": {
+      "name": "Introducción a la Psicología",
+      "description": "Domina la ciencia de la mente y el comportamiento, desde las bases biológicas hasta las influencias sociales, siguiendo un programa universitario estándar de psicología"
+    },
+    "de": {
+      "name": "Psychologie 101",
+      "description": "Meistern Sie die Wissenschaft von Geist und Verhalten, von biologischen Grundlagen bis zu sozialen Einflüssen, nach einem universitären Standardcurriculum der Psychologie"
+    },
+    "fr": {
+      "name": "Introduction à la psychologie",
+      "description": "Maîtrisez la science du psychisme et du comportement, des bases biologiques aux influences sociales, en suivant un programme universitaire standard de psychologie"
+    },
+    "ja": {
+      "name": "心理学入門",
+      "description": "生物学的基盤から社会的影響まで、心と行動の科学を標準的な大学の心理学カリキュラムに沿って学ぶ"
+    },
+    "cs": {
+      "name": "Úvod do psychologie",
+      "description": "Prozkoumejte lidskou mysl a chování v rámci standardního úvodního kurzu psychologie, od biologických základů po sociální vlivy"
+    },
+    "hi": {
+      "name": "मनोविज्ञान 101",
+      "description": "एक मानक विश्वविद्यालय मनोविज्ञान पाठ्यक्रम के अनुसार जैविक आधारों से लेकर सामाजिक प्रभावों तक मन और व्यवहार के विज्ञान में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "مدخل إلى علم النفس",
+      "description": "أتقن علم العقل والسلوك، من الأسس البيولوجية إلى التأثيرات الاجتماعية، وفقاً لمنهج جامعي معياري في علم النفس"
+    }
+  },
+  "category": "Social Sciences",
+  "iconEmoji": "🧠",
+  "iconImage": "assets/roadmaps/icons/psychology-101.png",
+  "estimatedHours": 45,
+  "difficulty": "Beginner",
+  "tags": [
+    "psychology",
+    "mental health",
+    "behavior",
+    "cognition",
+    "social science",
+    "brain",
+    "therapy",
+    "disorders"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-psychology",
+      "translations": {
+        "en": {
+          "name": "Foundations of Psychology",
+          "description": "Explore the origins, methods, and major perspectives that define psychology as a scientific discipline"
+        },
+        "ru": {
+          "name": "Основы психологии",
+          "description": "Изучите истоки, методы и основные подходы, определяющие психологию как научную дисциплину"
+        },
+        "zh": {
+          "name": "心理学基础",
+          "description": "探索心理学作为科学学科的起源、方法和主要理论视角"
+        },
+        "es": {
+          "name": "Fundamentos de la psicología",
+          "description": "Explora los orígenes, métodos y principales perspectivas que definen la psicología como disciplina científica"
+        },
+        "de": {
+          "name": "Grundlagen der Psychologie",
+          "description": "Erkunden Sie die Ursprünge, Methoden und Hauptansätze, die die Psychologie als wissenschaftliche Disziplin definieren"
+        },
+        "fr": {
+          "name": "Fondements de la psychologie",
+          "description": "Explorez l'histoire, les méthodes de recherche et les grandes perspectives théoriques qui structurent l'étude scientifique du comportement et des processus mentaux"
+        },
+        "ja": {
+          "name": "心理学の基礎",
+          "description": "心理学の歴史、主要な理論的視点、研究方法を学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do psychologie",
+          "description": "Objevte psychologii jako vědeckou disciplínu, její historii, metody a hlavní přístupy"
+        },
+        "hi": {
+          "name": "मनोविज्ञान की नींव",
+          "description": "मनोविज्ञान को एक वैज्ञानिक विषय के रूप में परिभाषित करने वाली उत्पत्ति, विधियों और प्रमुख दृष्टिकोणों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "أسس علم النفس",
+          "description": "استكشف أصول علم النفس ومناهجه والمنظورات الرئيسية التي تُحدّده بوصفه تخصصاً علمياً"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "history-of-psychology",
+          "translations": {
+            "en": {
+              "name": "History of Psychology",
+              "description": "Learn how psychology evolved from philosophy into a modern science, tracing key figures and schools of thought",
+              "keyConcepts": [
+                "Wilhelm Wundt",
+                "Structuralism",
+                "Functionalism",
+                "Behaviorism",
+                "Psychoanalysis",
+                "Humanistic psychology"
+              ]
+            },
+            "ru": {
+              "name": "История психологии",
+              "description": "Узнайте, как психология эволюционировала из философии в современную науку, проследив ключевые фигуры и школы мысли",
+              "keyConcepts": [
+                "Вильгельм Вундт",
+                "Структурализм",
+                "Функционализм",
+                "Бихевиоризм",
+                "Психоанализ",
+                "Гуманистическая психология"
+              ]
+            },
+            "zh": {
+              "name": "心理学史",
+              "description": "了解心理学如何从哲学演变为现代科学，追溯关键人物和思想流派",
+              "keyConcepts": [
+                "威廉·冯特",
+                "构造主义",
+                "机能主义",
+                "行为主义",
+                "精神分析",
+                "人本主义心理学"
+              ]
+            },
+            "es": {
+              "name": "Historia de la psicología",
+              "description": "Aprende cómo la psicología evolucionó de la filosofía a una ciencia moderna, recorriendo figuras clave y escuelas de pensamiento",
+              "keyConcepts": [
+                "Wilhelm Wundt",
+                "Estructuralismo",
+                "Funcionalismo",
+                "Conductismo",
+                "Psicoanálisis",
+                "Psicología humanista"
+              ]
+            },
+            "de": {
+              "name": "Geschichte der Psychologie",
+              "description": "Erfahren Sie, wie sich die Psychologie von der Philosophie zur modernen Wissenschaft entwickelte, und verfolgen Sie wichtige Persönlichkeiten und Denkschulen",
+              "keyConcepts": [
+                "Wilhelm Wundt",
+                "Strukturalismus",
+                "Funktionalismus",
+                "Behaviorismus",
+                "Psychoanalyse",
+                "Humanistische Psychologie"
+              ]
+            },
+            "fr": {
+              "name": "Histoire de la psychologie",
+              "description": "Retracez l'évolution de la psychologie depuis Wundt et James, en passant par le béhaviorisme, la psychanalyse et le cognitivisme",
+              "keyConcepts": [
+                "Wilhelm Wundt",
+                "Structuralisme",
+                "Fonctionnalisme",
+                "Béhaviorisme",
+                "Psychanalyse",
+                "Psychologie humaniste"
+              ]
+            },
+            "ja": {
+              "name": "心理学の歴史",
+              "description": "ヴントの実験心理学から現代の多様なアプローチまで、心理学の歴史的発展をたどる",
+              "keyConcepts": [
+                "ヴィルヘルム・ヴント",
+                "構成主義",
+                "機能主義",
+                "行動主義",
+                "精神分析",
+                "人間性心理学"
+              ]
+            },
+            "cs": {
+              "name": "Co je psychologie?",
+              "description": "Definujte psychologii, její cíle a hlavní oblasti výzkumu a praxe",
+              "keyConcepts": [
+                "Wilhelm Wundt",
+                "Strukturalismus",
+                "Funkcionalismus",
+                "Behaviorismus",
+                "Psychoanalýza",
+                "Humanistická psychologie"
+              ]
+            },
+            "hi": {
+              "name": "मनोविज्ञान का इतिहास",
+              "description": "जानें कि मनोविज्ञान दर्शन से एक आधुनिक विज्ञान में कैसे विकसित हुआ, प्रमुख विचारकों और विचार संप्रदायों का अनुसरण करते हुए",
+              "keyConcepts": [
+                "विल्हेल्म वुंट",
+                "संरचनावाद",
+                "प्रकार्यवाद",
+                "व्यवहारवाद",
+                "मनोविश्लेषण",
+                "मानवतावादी मनोविज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "تاريخ علم النفس",
+              "description": "تتبّع تطور علم النفس من الفلسفة القديمة عبر البنيوية والوظيفية إلى العلوم المعرفية الحديثة",
+              "keyConcepts": [
+                "فيلهلم فونت",
+                "البنيوية",
+                "الوظيفية",
+                "السلوكية",
+                "التحليل النفسي",
+                "علم النفس الإنساني"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Wilhelm Wundt",
+            "Structuralism",
+            "Functionalism",
+            "Behaviorism",
+            "Psychoanalysis",
+            "Humanistic psychology"
+          ]
+        },
+        {
+          "id": "research-methods",
+          "translations": {
+            "en": {
+              "name": "Research Methods",
+              "description": "Understand the scientific tools psychologists use to study behavior, including experiments, correlations, and ethical standards",
+              "keyConcepts": [
+                "Scientific method",
+                "Experimental design",
+                "Correlational studies",
+                "Case studies",
+                "Surveys",
+                "Random assignment",
+                "Ethics in research"
+              ]
+            },
+            "ru": {
+              "name": "Методы исследования",
+              "description": "Поймите научные инструменты, которые психологи используют для изучения поведения, включая эксперименты, корреляции и этические стандарты",
+              "keyConcepts": [
+                "Научный метод",
+                "Экспериментальный план",
+                "Корреляционные исследования",
+                "Изучение случаев",
+                "Опросы",
+                "Случайное распределение",
+                "Этика исследований"
+              ]
+            },
+            "zh": {
+              "name": "研究方法",
+              "description": "理解心理学家用来研究行为的科学工具，包括实验、相关研究和伦理标准",
+              "keyConcepts": [
+                "科学方法",
+                "实验设计",
+                "相关研究",
+                "个案研究",
+                "调查",
+                "随机分配",
+                "研究伦理"
+              ]
+            },
+            "es": {
+              "name": "Métodos de investigación",
+              "description": "Comprende las herramientas científicas que los psicólogos utilizan para estudiar el comportamiento, incluyendo experimentos, correlaciones y estándares éticos",
+              "keyConcepts": [
+                "Método científico",
+                "Diseño experimental",
+                "Estudios correlacionales",
+                "Estudios de caso",
+                "Encuestas",
+                "Asignación aleatoria",
+                "Ética en la investigación"
+              ]
+            },
+            "de": {
+              "name": "Forschungsmethoden",
+              "description": "Verstehen Sie experimentelle Designs, Korrelationsstudien, ethische Richtlinien und statistische Konzepte der psychologischen Forschung",
+              "keyConcepts": [
+                "Wissenschaftliche Methode",
+                "Experimentelles Design",
+                "Korrelationsstudien",
+                "Fallstudien",
+                "Umfragen",
+                "Randomisierte Zuweisung",
+                "Forschungsethik"
+              ]
+            },
+            "fr": {
+              "name": "Méthodes de recherche",
+              "description": "Maîtrisez la méthode scientifique en psychologie : expérimentation, corrélation, observation et les concepts de validité, de fiabilité et d'éthique de la recherche",
+              "keyConcepts": [
+                "Méthode scientifique",
+                "Plan expérimental",
+                "Études corrélationnelles",
+                "Études de cas",
+                "Enquêtes",
+                "Assignation aléatoire",
+                "Éthique de la recherche"
+              ]
+            },
+            "ja": {
+              "name": "研究方法",
+              "description": "科学的方法、実験計画法、相関研究、倫理的研究の原則を理解する",
+              "keyConcepts": [
+                "科学的方法",
+                "実験計画",
+                "相関研究",
+                "事例研究",
+                "調査",
+                "ランダム割り当て",
+                "研究倫理"
+              ]
+            },
+            "cs": {
+              "name": "Dějiny psychologie",
+              "description": "Sledujte vývoj psychologie od filozofických kořenů přes strukturalismus a behaviorismus po moderní přístupy",
+              "keyConcepts": [
+                "Vědecká metoda",
+                "Experimentální plán",
+                "Korelační studie",
+                "Případové studie",
+                "Dotazníky",
+                "Náhodné přiřazení",
+                "Etika výzkumu"
+              ]
+            },
+            "hi": {
+              "name": "अनुसंधान विधियाँ",
+              "description": "मनोवैज्ञानिकों द्वारा व्यवहार के अध्ययन में प्रयुक्त वैज्ञानिक उपकरणों को समझें, जिसमें प्रयोग, सहसंबंध और नैतिक मानक शामिल हैं",
+              "keyConcepts": [
+                "वैज्ञानिक विधि",
+                "प्रायोगिक अभिकल्प",
+                "सहसंबंध अध्ययन",
+                "व्यक्ति अध्ययन",
+                "सर्वेक्षण",
+                "यादृच्छिक नियुक्ति",
+                "शोध नैतिकता"
+              ]
+            },
+            "ar": {
+              "name": "مناهج البحث",
+              "description": "افهم الأدوات العلمية التي يستخدمها علماء النفس لدراسة السلوك، بما في ذلك التجارب والارتباطات والمعايير الأخلاقية",
+              "keyConcepts": [
+                "المنهج العلمي",
+                "التصميم التجريبي",
+                "الدراسات الارتباطية",
+                "دراسات الحالة",
+                "المسوح",
+                "التعيين العشوائي",
+                "أخلاقيات البحث"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Scientific method",
+            "Experimental design",
+            "Correlational studies",
+            "Case studies",
+            "Surveys",
+            "Random assignment",
+            "Ethics in research"
+          ]
+        },
+        {
+          "id": "major-perspectives",
+          "translations": {
+            "en": {
+              "name": "Major Perspectives",
+              "description": "Discover the main theoretical frameworks psychologists use to explain human thought and behavior",
+              "keyConcepts": [
+                "Biological perspective",
+                "Cognitive perspective",
+                "Behavioral perspective",
+                "Humanistic perspective",
+                "Sociocultural perspective",
+                "Psychodynamic perspective"
+              ]
+            },
+            "ru": {
+              "name": "Основные подходы",
+              "description": "Откройте основные теоретические рамки, которые психологи используют для объяснения мышления и поведения человека",
+              "keyConcepts": [
+                "Биологический подход",
+                "Когнитивный подход",
+                "Поведенческий подход",
+                "Гуманистический подход",
+                "Социокультурный подход",
+                "Психодинамический подход"
+              ]
+            },
+            "zh": {
+              "name": "主要理论视角",
+              "description": "探索心理学家用来解释人类思维和行为的主要理论框架",
+              "keyConcepts": [
+                "生物学视角",
+                "认知视角",
+                "行为视角",
+                "人本主义视角",
+                "社会文化视角",
+                "心理动力学视角"
+              ]
+            },
+            "es": {
+              "name": "Principales perspectivas",
+              "description": "Descubre los principales marcos teóricos que los psicólogos utilizan para explicar el pensamiento y el comportamiento humano",
+              "keyConcepts": [
+                "Perspectiva biológica",
+                "Perspectiva cognitiva",
+                "Perspectiva conductual",
+                "Perspectiva humanista",
+                "Perspectiva sociocultural",
+                "Perspectiva psicodinámica"
+              ]
+            },
+            "de": {
+              "name": "Wichtige Perspektiven",
+              "description": "Entdecken Sie die theoretischen Hauptansätze, mit denen Psychologen menschliches Denken und Verhalten erklären",
+              "keyConcepts": [
+                "Biologische Perspektive",
+                "Kognitive Perspektive",
+                "Behaviorale Perspektive",
+                "Humanistische Perspektive",
+                "Soziokulturelle Perspektive",
+                "Psychodynamische Perspektive"
+              ]
+            },
+            "fr": {
+              "name": "Les grandes perspectives",
+              "description": "Comparez les perspectives biologique, comportementale, cognitive, humaniste, psychodynamique et socioculturelle de la psychologie",
+              "keyConcepts": [
+                "Perspective biologique",
+                "Perspective cognitive",
+                "Perspective comportementale",
+                "Perspective humaniste",
+                "Perspective socioculturelle",
+                "Perspective psychodynamique"
+              ]
+            },
+            "ja": {
+              "name": "心理学の主要な視点",
+              "description": "行動主義、認知心理学、精神分析、人間性心理学、生物心理学、社会文化的アプローチを理解する",
+              "keyConcepts": [
+                "生物学的視点",
+                "認知的視点",
+                "行動的視点",
+                "人間性の視点",
+                "社会文化的視点",
+                "精神力動的視点"
+              ]
+            },
+            "cs": {
+              "name": "Výzkumné metody",
+              "description": "Pochopte vědeckou metodu v psychologii: experimenty, korelační studie a etiku výzkumu",
+              "keyConcepts": [
+                "Biologická perspektiva",
+                "Kognitivní perspektiva",
+                "Behaviorální perspektiva",
+                "Humanistická perspektiva",
+                "Sociokulturní perspektiva",
+                "Psychodynamická perspektiva"
+              ]
+            },
+            "hi": {
+              "name": "प्रमुख दृष्टिकोण",
+              "description": "उन मुख्य सैद्धांतिक ढाँचों की खोज करें जिनका उपयोग मनोवैज्ञानिक मानव विचार और व्यवहार की व्याख्या के लिए करते हैं",
+              "keyConcepts": [
+                "जैविक परिप्रेक्ष्य",
+                "संज्ञानात्मक परिप्रेक्ष्य",
+                "व्यवहारवादी परिप्रेक्ष्य",
+                "मानवतावादी परिप्रेक्ष्य",
+                "सामाजिक-सांस्कृतिक परिप्रेक्ष्य",
+                "मनोगतिक परिप्रेक्ष्य"
+              ]
+            },
+            "ar": {
+              "name": "المنظورات الرئيسية",
+              "description": "اكتشف الأُطُر النظرية الأساسية التي يستخدمها علماء النفس لتفسير الفكر والسلوك البشري",
+              "keyConcepts": [
+                "المنظور البيولوجي",
+                "المنظور المعرفي",
+                "المنظور السلوكي",
+                "المنظور الإنساني",
+                "المنظور الاجتماعي الثقافي",
+                "المنظور الديناميكي النفسي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Biological perspective",
+            "Cognitive perspective",
+            "Behavioral perspective",
+            "Humanistic perspective",
+            "Sociocultural perspective",
+            "Psychodynamic perspective"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biological-psychology",
+      "translations": {
+        "en": {
+          "name": "Biological Psychology",
+          "description": "Examine how the brain, nervous system, genetics, and hormones shape thoughts, emotions, and behavior"
+        },
+        "ru": {
+          "name": "Биологическая психология",
+          "description": "Изучите, как мозг, нервная система, генетика и гормоны формируют мысли, эмоции и поведение"
+        },
+        "zh": {
+          "name": "生物心理学",
+          "description": "探究大脑、神经系统、遗传和激素如何塑造思想、情绪和行为"
+        },
+        "es": {
+          "name": "Psicología biológica",
+          "description": "Examina cómo el cerebro, el sistema nervioso, la genética y las hormonas configuran los pensamientos, las emociones y el comportamiento"
+        },
+        "de": {
+          "name": "Biologische Psychologie",
+          "description": "Untersuchen Sie, wie Gehirn, Nervensystem, Genetik und Hormone Gedanken, Emotionen und Verhalten formen"
+        },
+        "fr": {
+          "name": "Psychologie biologique",
+          "description": "Explorez les bases biologiques du comportement : neurones, cerveau, système nerveux, hormones et génétique"
+        },
+        "ja": {
+          "name": "生物心理学",
+          "description": "神経系、脳の構造、ホルモン、遺伝が行動にどう影響するかを学ぶ"
+        },
+        "cs": {
+          "name": "Biologické základy chování",
+          "description": "Studujte neurologické a biologické mechanismy, které jsou základem lidského chování a duševních procesů"
+        },
+        "hi": {
+          "name": "जैविक मनोविज्ञान",
+          "description": "जाँच करें कि मस्तिष्क, तंत्रिका तंत्र, आनुवंशिकी और हार्मोन विचारों, भावनाओं और व्यवहार को कैसे आकार देते हैं"
+        },
+        "ar": {
+          "name": "علم النفس البيولوجي",
+          "description": "افحص كيف يشكّل الدماغ والجهاز العصبي والوراثة والهرمونات الأفكار والعواطف والسلوك"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "neurons-and-nervous-system",
+          "translations": {
+            "en": {
+              "name": "Neurons & Nervous System",
+              "description": "Learn how neurons communicate and how the central and peripheral nervous systems coordinate bodily functions",
+              "keyConcepts": [
+                "Neurons",
+                "Synapses",
+                "Neurotransmitters",
+                "Central nervous system",
+                "Peripheral nervous system",
+                "Action potential",
+                "Myelin sheath"
+              ]
+            },
+            "ru": {
+              "name": "Нейроны и нервная система",
+              "description": "Узнайте, как нейроны обмениваются сигналами и как центральная и периферическая нервные системы координируют функции организма",
+              "keyConcepts": [
+                "Нейроны",
+                "Синапсы",
+                "Нейромедиаторы",
+                "Центральная нервная система",
+                "Периферическая нервная система",
+                "Потенциал действия",
+                "Миелиновая оболочка"
+              ]
+            },
+            "zh": {
+              "name": "神经元与神经系统",
+              "description": "了解神经元如何通信，以及中枢和周围神经系统如何协调身体功能",
+              "keyConcepts": [
+                "神经元",
+                "突触",
+                "神经递质",
+                "中枢神经系统",
+                "周围神经系统",
+                "动作电位",
+                "髓鞘"
+              ]
+            },
+            "es": {
+              "name": "Neuronas y sistema nervioso",
+              "description": "Aprende cómo las neuronas se comunican y cómo los sistemas nervioso central y periférico coordinan las funciones corporales",
+              "keyConcepts": [
+                "Neuronas",
+                "Sinapsis",
+                "Neurotransmisores",
+                "Sistema nervioso central",
+                "Sistema nervioso periférico",
+                "Potencial de acción",
+                "Vaina de mielina"
+              ]
+            },
+            "de": {
+              "name": "Neuronen und Nervensystem",
+              "description": "Lernen Sie, wie Neuronen kommunizieren und wie das zentrale und periphere Nervensystem Körperfunktionen koordinieren",
+              "keyConcepts": [
+                "Neuronen",
+                "Synapsen",
+                "Neurotransmitter",
+                "Zentralnervensystem",
+                "Peripheres Nervensystem",
+                "Aktionspotential",
+                "Myelinscheide"
+              ]
+            },
+            "fr": {
+              "name": "Neurones et système nerveux",
+              "description": "Explorez la communication neuronale, les neurotransmetteurs, les potentiels d'action et l'organisation du système nerveux central et périphérique",
+              "keyConcepts": [
+                "Neurones",
+                "Synapses",
+                "Neurotransmetteurs",
+                "Système nerveux central",
+                "Système nerveux périphérique",
+                "Potentiel d'action",
+                "Gaine de myéline"
+              ]
+            },
+            "ja": {
+              "name": "ニューロンと神経系",
+              "description": "ニューロンの構造と機能、シナプス伝達、中枢神経系と末梢神経系の役割を理解する",
+              "keyConcepts": [
+                "ニューロン",
+                "シナプス",
+                "神経伝達物質",
+                "中枢神経系",
+                "末梢神経系",
+                "活動電位",
+                "ミエリン鞘"
+              ]
+            },
+            "cs": {
+              "name": "Neurony a nervový systém",
+              "description": "Pochopte strukturu neuronů, synaptický přenos a organizaci nervového systému",
+              "keyConcepts": [
+                "Neurony",
+                "Synapse",
+                "Neurotransmitery",
+                "Centrální nervový systém",
+                "Periferní nervový systém",
+                "Akční potenciál",
+                "Myelinová pochva"
+              ]
+            },
+            "hi": {
+              "name": "न्यूरॉन और तंत्रिका तंत्र",
+              "description": "जानें कि न्यूरॉन कैसे संवाद करते हैं और केंद्रीय एवं परिधीय तंत्रिका तंत्र शारीरिक कार्यों का समन्वय कैसे करते हैं",
+              "keyConcepts": [
+                "तंत्रिका कोशिकाएँ",
+                "अन्तर्ग्रथन",
+                "तंत्रिका संचारक",
+                "केंद्रीय तंत्रिका तंत्र",
+                "परिधीय तंत्रिका तंत्र",
+                "क्रिया विभव",
+                "माइलिन आवरण"
+              ]
+            },
+            "ar": {
+              "name": "الخلايا العصبية والجهاز العصبي",
+              "description": "تعلّم كيف تتواصل الخلايا العصبية وكيف ينسّق الجهاز العصبي المركزي والمحيطي وظائف الجسم",
+              "keyConcepts": [
+                "الخلايا العصبية",
+                "المشابك",
+                "الناقلات العصبية",
+                "الجهاز العصبي المركزي",
+                "الجهاز العصبي المحيطي",
+                "جهد الفعل",
+                "غمد المايلين"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Neurons",
+            "Synapses",
+            "Neurotransmitters",
+            "Central nervous system",
+            "Peripheral nervous system",
+            "Action potential",
+            "Myelin sheath"
+          ]
+        },
+        {
+          "id": "brain-structure-and-function",
+          "translations": {
+            "en": {
+              "name": "Brain Structure & Function",
+              "description": "Explore the anatomy of the brain, including the cortex, limbic system, and brainstem, and what each region controls",
+              "keyConcepts": [
+                "Cerebral cortex",
+                "Limbic system",
+                "Brainstem",
+                "Frontal lobe",
+                "Temporal lobe",
+                "Parietal lobe",
+                "Occipital lobe",
+                "Hemispheric lateralization"
+              ]
+            },
+            "ru": {
+              "name": "Структура и функции мозга",
+              "description": "Изучите анатомию мозга, включая кору, лимбическую систему и ствол мозга, и функции каждой области",
+              "keyConcepts": [
+                "Кора головного мозга",
+                "Лимбическая система",
+                "Ствол мозга",
+                "Лобная доля",
+                "Височная доля",
+                "Теменная доля",
+                "Затылочная доля",
+                "Латерализация полушарий"
+              ]
+            },
+            "zh": {
+              "name": "大脑结构与功能",
+              "description": "探索大脑的解剖结构，包括大脑皮层、边缘系统和脑干，以及各区域的功能",
+              "keyConcepts": [
+                "大脑皮层",
+                "边缘系统",
+                "脑干",
+                "额叶",
+                "颞叶",
+                "顶叶",
+                "枕叶",
+                "大脑半球偏侧化"
+              ]
+            },
+            "es": {
+              "name": "Estructura y funciones del cerebro",
+              "description": "Explora la anatomía del cerebro, incluyendo la corteza, el sistema límbico y el tronco encefálico, y qué controla cada región",
+              "keyConcepts": [
+                "Corteza cerebral",
+                "Sistema límbico",
+                "Tronco encefálico",
+                "Lóbulo frontal",
+                "Lóbulo temporal",
+                "Lóbulo parietal",
+                "Lóbulo occipital",
+                "Lateralización hemisférica"
+              ]
+            },
+            "de": {
+              "name": "Gehirnstruktur und -funktion",
+              "description": "Erkunden Sie die wichtigsten Hirnregionen und ihre spezialisierten Funktionen, vom Hirnstamm und Kleinhirn bis zur Großhirnrinde",
+              "keyConcepts": [
+                "Großhirnrinde",
+                "Limbisches System",
+                "Hirnstamm",
+                "Frontallappen",
+                "Temporallappen",
+                "Parietallappen",
+                "Okzipitallappen",
+                "Hemisphärenlateralisation"
+              ]
+            },
+            "fr": {
+              "name": "Structure et fonctions du cerveau",
+              "description": "Étudiez l'anatomie du cerveau, les lobes cérébraux, la latéralisation et les techniques modernes d'imagerie cérébrale",
+              "keyConcepts": [
+                "Cortex cérébral",
+                "Système limbique",
+                "Tronc cérébral",
+                "Lobe frontal",
+                "Lobe temporal",
+                "Lobe pariétal",
+                "Lobe occipital",
+                "Latéralisation hémisphérique"
+              ]
+            },
+            "ja": {
+              "name": "脳の構造と機能",
+              "description": "大脳皮質の領域、辺縁系、脳幹の機能、脳の可塑性を学ぶ",
+              "keyConcepts": [
+                "大脳皮質",
+                "辺縁系",
+                "脳幹",
+                "前頭葉",
+                "側頭葉",
+                "頭頂葉",
+                "後頭葉",
+                "大脳半球の側性化"
+              ]
+            },
+            "cs": {
+              "name": "Mozek a jeho funkce",
+              "description": "Prozkoumejte hlavní oblasti mozku a jejich role v chování, emocích a poznávání",
+              "keyConcepts": [
+                "Mozková kůra",
+                "Limbický systém",
+                "Mozkový kmen",
+                "Čelní lalok",
+                "Spánkový lalok",
+                "Temenní lalok",
+                "Týlní lalok",
+                "Hemisferická lateralizace"
+              ]
+            },
+            "hi": {
+              "name": "मस्तिष्क की संरचना और कार्य",
+              "description": "प्रमस्तिष्क वल्कुट, अंगिक तंत्र और मस्तिष्क स्तंभ सहित मस्तिष्क की शारीरिक रचना का अन्वेषण करें, और प्रत्येक क्षेत्र क्या नियंत्रित करता है",
+              "keyConcepts": [
+                "प्रमस्तिष्क प्रांतस्था",
+                "अंगसंस्थान तंत्र",
+                "मस्तिष्क तना",
+                "ललाट पालि",
+                "शंख पालि",
+                "भित्तिक पालि",
+                "पश्चकपाल पालि",
+                "गोलार्ध पार्श्वीकरण"
+              ]
+            },
+            "ar": {
+              "name": "بنية الدماغ ووظائفه",
+              "description": "حدّد المناطق الرئيسية في الدماغ ووظائفها في الإدراك والعاطفة والذاكرة والسلوك",
+              "keyConcepts": [
+                "القشرة المخية",
+                "الجهاز الحوفي",
+                "جذع الدماغ",
+                "الفص الجبهي",
+                "الفص الصدغي",
+                "الفص الجداري",
+                "الفص القذالي",
+                "التجانب النصفي الكروي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Cerebral cortex",
+            "Limbic system",
+            "Brainstem",
+            "Frontal lobe",
+            "Temporal lobe",
+            "Parietal lobe",
+            "Occipital lobe",
+            "Hemispheric lateralization"
+          ]
+        },
+        {
+          "id": "hormones-and-behavior",
+          "translations": {
+            "en": {
+              "name": "Hormones & Behavior",
+              "description": "Understand how the endocrine system and hormones influence mood, stress responses, and behavior",
+              "keyConcepts": [
+                "Endocrine system",
+                "Hormones",
+                "Stress response",
+                "Fight-or-flight response",
+                "Cortisol",
+                "Adrenal glands"
+              ]
+            },
+            "ru": {
+              "name": "Гормоны и поведение",
+              "description": "Поймите, как эндокринная система и гормоны влияют на настроение, реакцию на стресс и поведение",
+              "keyConcepts": [
+                "Эндокринная система",
+                "Гормоны",
+                "Стрессовая реакция",
+                "Реакция «бей или беги»",
+                "Кортизол",
+                "Надпочечники"
+              ]
+            },
+            "zh": {
+              "name": "激素与行为",
+              "description": "理解内分泌系统和激素如何影响情绪、应激反应和行为",
+              "keyConcepts": [
+                "内分泌系统",
+                "激素",
+                "应激反应",
+                "战斗或逃跑反应",
+                "皮质醇",
+                "肾上腺"
+              ]
+            },
+            "es": {
+              "name": "Hormonas y comportamiento",
+              "description": "Comprende cómo el sistema endocrino y las hormonas influyen en el estado de ánimo, la respuesta al estrés y el comportamiento",
+              "keyConcepts": [
+                "Sistema endocrino",
+                "Hormonas",
+                "Respuesta al estrés",
+                "Respuesta de lucha o huida",
+                "Cortisol",
+                "Glándulas suprarrenales"
+              ]
+            },
+            "de": {
+              "name": "Hormone und Verhalten",
+              "description": "Verstehen Sie, wie das endokrine System und Hormone Stimmung, Stressreaktionen und Verhalten beeinflussen",
+              "keyConcepts": [
+                "Endokrines System",
+                "Hormone",
+                "Stressreaktion",
+                "Kampf-oder-Flucht-Reaktion",
+                "Cortisol",
+                "Nebennieren"
+              ]
+            },
+            "fr": {
+              "name": "Hormones et comportement",
+              "description": "Explorez le système endocrinien, l'influence des hormones sur le comportement, le stress, la reproduction et les rythmes biologiques",
+              "keyConcepts": [
+                "Système endocrinien",
+                "Hormones",
+                "Réponse au stress",
+                "Réponse de lutte ou de fuite",
+                "Cortisol",
+                "Glandes surrénales"
+              ]
+            },
+            "ja": {
+              "name": "ホルモンと行動",
+              "description": "内分泌系の仕組み、主要なホルモンの行動への影響、ストレス反応のメカニズムを理解する",
+              "keyConcepts": [
+                "内分泌系",
+                "ホルモン",
+                "ストレス反応",
+                "闘争・逃走反応",
+                "コルチゾール",
+                "副腎"
+              ]
+            },
+            "cs": {
+              "name": "Endokrinní systém a hormony",
+              "description": "Studujte vliv hormonů na chování, emoce a tělesné funkce",
+              "keyConcepts": [
+                "Endokrinní systém",
+                "Hormony",
+                "Stresová reakce",
+                "Reakce boj nebo útěk",
+                "Kortizol",
+                "Nadledviny"
+              ]
+            },
+            "hi": {
+              "name": "हार्मोन और व्यवहार",
+              "description": "समझें कि अंतःस्रावी तंत्र और हार्मोन मनोदशा, तनाव प्रतिक्रियाओं और व्यवहार को कैसे प्रभावित करते हैं",
+              "keyConcepts": [
+                "अंतःस्रावी तंत्र",
+                "हार्मोन",
+                "तनाव प्रतिक्रिया",
+                "लड़ो-या-भागो प्रतिक्रिया",
+                "कोर्टिसोल",
+                "अधिवृक्क ग्रंथियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الهرمونات والسلوك",
+              "description": "افهم كيف يؤثر جهاز الغدد الصماء والهرمونات في المزاج واستجابات التوتر والسلوك",
+              "keyConcepts": [
+                "جهاز الغدد الصماء",
+                "الهرمونات",
+                "استجابة الإجهاد",
+                "استجابة القتال أو الهروب",
+                "الكورتيزول",
+                "الغدد الكظرية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Endocrine system",
+            "Hormones",
+            "Stress response",
+            "Fight-or-flight response",
+            "Cortisol",
+            "Adrenal glands"
+          ]
+        },
+        {
+          "id": "genetics-and-behavior",
+          "translations": {
+            "en": {
+              "name": "Genetics & Behavior",
+              "description": "Explore the role of genes and heredity in shaping behavior, and the nature versus nurture debate",
+              "keyConcepts": [
+                "Genes",
+                "Heritability",
+                "Twin studies",
+                "Nature versus nurture",
+                "Behavioral genetics",
+                "Epigenetics"
+              ]
+            },
+            "ru": {
+              "name": "Генетика и поведение",
+              "description": "Исследуйте роль генов и наследственности в формировании поведения и дебаты «природа против воспитания»",
+              "keyConcepts": [
+                "Гены",
+                "Наследуемость",
+                "Близнецовые исследования",
+                "Природа и воспитание",
+                "Поведенческая генетика",
+                "Эпигенетика"
+              ]
+            },
+            "zh": {
+              "name": "遗传与行为",
+              "description": "探索基因和遗传在塑造行为中的作用，以及先天与后天的辩论",
+              "keyConcepts": [
+                "基因",
+                "遗传力",
+                "双生子研究",
+                "先天与后天",
+                "行为遗传学",
+                "表观遗传学"
+              ]
+            },
+            "es": {
+              "name": "Genética y comportamiento",
+              "description": "Explora el papel de los genes y la herencia en la configuración del comportamiento, y el debate entre naturaleza y crianza",
+              "keyConcepts": [
+                "Genes",
+                "Heredabilidad",
+                "Estudios con gemelos",
+                "Naturaleza y crianza",
+                "Genética conductual",
+                "Epigenética"
+              ]
+            },
+            "de": {
+              "name": "Genetik und Verhalten",
+              "description": "Erkunden Sie die Rolle von Genen und Vererbung bei der Formung von Verhalten und die Anlage-Umwelt-Debatte",
+              "keyConcepts": [
+                "Gene",
+                "Erblichkeit",
+                "Zwillingsstudien",
+                "Anlage und Umwelt",
+                "Verhaltensgenetik",
+                "Epigenetik"
+              ]
+            },
+            "fr": {
+              "name": "Génétique et comportement",
+              "description": "Étudiez la psychologie comportementale de la génétique, les études de jumeaux, l'héritabilité et l'interaction gènes-environnement",
+              "keyConcepts": [
+                "Gènes",
+                "Héritabilité",
+                "Études de jumeaux",
+                "Inné et acquis",
+                "Génétique du comportement",
+                "Épigénétique"
+              ]
+            },
+            "ja": {
+              "name": "遺伝と行動",
+              "description": "行動遺伝学の基礎、双生児研究、遺伝と環境の相互作用を学ぶ",
+              "keyConcepts": [
+                "遺伝子",
+                "遺伝率",
+                "双生児研究",
+                "遺伝と環境",
+                "行動遺伝学",
+                "エピジェネティクス"
+              ]
+            },
+            "cs": {
+              "name": "Genetika a chování",
+              "description": "Analyzujte roli dědičnosti a prostředí ve formování chování a duševních procesů",
+              "keyConcepts": [
+                "Geny",
+                "Dědivost",
+                "Studie dvojčat",
+                "Příroda versus výchova",
+                "Behaviorální genetika",
+                "Epigenetika"
+              ]
+            },
+            "hi": {
+              "name": "आनुवंशिकी और व्यवहार",
+              "description": "व्यवहार को आकार देने में जीन और आनुवंशिकता की भूमिका और प्रकृति बनाम पालन-पोषण की बहस का अन्वेषण करें",
+              "keyConcepts": [
+                "जीन",
+                "वंशागति",
+                "जुड़वाँ अध्ययन",
+                "प्रकृति बनाम पोषण",
+                "व्यवहार आनुवंशिकी",
+                "अधिजननविज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "الوراثة والسلوك",
+              "description": "ادرس كيف تؤثر الجينات في السلوك والشخصية والصحة النفسية من خلال علم الوراثة السلوكية والتوائم",
+              "keyConcepts": [
+                "الجينات",
+                "التوريث",
+                "دراسات التوائم",
+                "الطبيعة مقابل التنشئة",
+                "علم الوراثة السلوكي",
+                "علم التخلق"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Genes",
+            "Heritability",
+            "Twin studies",
+            "Nature versus nurture",
+            "Behavioral genetics",
+            "Epigenetics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensation-and-perception",
+      "translations": {
+        "en": {
+          "name": "Sensation & Perception",
+          "description": "Discover how sensory systems detect stimuli and how the brain constructs meaningful perceptions from raw sensory data"
+        },
+        "ru": {
+          "name": "Ощущение и восприятие",
+          "description": "Узнайте, как сенсорные системы обнаруживают стимулы и как мозг конструирует осмысленное восприятие из необработанных сенсорных данных"
+        },
+        "zh": {
+          "name": "感觉与知觉",
+          "description": "探索感觉系统如何检测刺激，以及大脑如何从原始感觉数据构建有意义的知觉"
+        },
+        "es": {
+          "name": "Sensación y percepción",
+          "description": "Descubre cómo los sistemas sensoriales detectan estímulos y cómo el cerebro construye percepciones significativas a partir de datos sensoriales brutos"
+        },
+        "de": {
+          "name": "Empfindung und Wahrnehmung",
+          "description": "Untersuchen Sie, wie Sinnesorgane Reize aufnehmen und wie das Gehirn diese Signale in bedeutungsvolle Wahrnehmungserlebnisse umwandelt"
+        },
+        "fr": {
+          "name": "Sensation et perception",
+          "description": "Découvrez comment le cerveau traite l'information sensorielle et construit notre perception du monde"
+        },
+        "ja": {
+          "name": "感覚と知覚",
+          "description": "感覚器官の仕組み、知覚の原理、視覚・聴覚・その他の感覚モダリティを学ぶ"
+        },
+        "cs": {
+          "name": "Vnímání a vědomí",
+          "description": "Prozkoumejte, jak vnímáme svět kolem sebe a jak fungují různé stavy vědomí"
+        },
+        "hi": {
+          "name": "संवेदना और प्रत्यक्षण",
+          "description": "जानें कि संवेदी तंत्र उद्दीपनों का संसूचन कैसे करते हैं और मस्तिष्क कच्चे संवेदी आँकड़ों से सार्थक प्रत्यक्षण कैसे निर्मित करता है"
+        },
+        "ar": {
+          "name": "الإحساس والإدراك",
+          "description": "اكتشف كيف يكتشف الجهاز الحسي المنبّهات وكيف يُنظّمها الدماغ ويفسّرها لبناء تجربتنا الواعية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "sensory-processes",
+          "translations": {
+            "en": {
+              "name": "Sensory Processes",
+              "description": "Learn the fundamental mechanisms by which our senses convert physical energy into neural signals",
+              "keyConcepts": [
+                "Transduction",
+                "Absolute threshold",
+                "Difference threshold",
+                "Sensory adaptation",
+                "Signal detection theory",
+                "Weber's law"
+              ]
+            },
+            "ru": {
+              "name": "Сенсорные процессы",
+              "description": "Изучите фундаментальные механизмы, с помощью которых наши чувства преобразуют физическую энергию в нервные сигналы",
+              "keyConcepts": [
+                "Трансдукция",
+                "Абсолютный порог",
+                "Дифференциальный порог",
+                "Сенсорная адаптация",
+                "Теория обнаружения сигнала",
+                "Закон Вебера"
+              ]
+            },
+            "zh": {
+              "name": "感觉过程",
+              "description": "学习感官将物理能量转化为神经信号的基本机制",
+              "keyConcepts": [
+                "换能",
+                "绝对阈限",
+                "差异阈限",
+                "感觉适应",
+                "信号检测理论",
+                "韦伯定律"
+              ]
+            },
+            "es": {
+              "name": "Procesos sensoriales",
+              "description": "Aprende los mecanismos fundamentales por los cuales nuestros sentidos convierten la energía física en señales neurales",
+              "keyConcepts": [
+                "Transducción",
+                "Umbral absoluto",
+                "Umbral diferencial",
+                "Adaptación sensorial",
+                "Teoría de detección de señales",
+                "Ley de Weber"
+              ]
+            },
+            "de": {
+              "name": "Sinneswahrnehmung",
+              "description": "Lernen Sie die Grundlagen des Sehens, Hörens und anderer Sinne kennen — wie sie physikalische Reize in neuronale Signale umwandeln",
+              "keyConcepts": [
+                "Transduktion",
+                "Absolute Schwelle",
+                "Unterschiedsschwelle",
+                "Sensorische Adaptation",
+                "Signalentdeckungstheorie",
+                "Webersches Gesetz"
+              ]
+            },
+            "fr": {
+              "name": "Les processus sensoriels",
+              "description": "Découvrez les principes fondamentaux de la sensation : les seuils, la transduction sensorielle et la psychophysique",
+              "keyConcepts": [
+                "Transduction",
+                "Seuil absolu",
+                "Seuil différentiel",
+                "Adaptation sensorielle",
+                "Théorie de la détection du signal",
+                "Loi de Weber"
+              ]
+            },
+            "ja": {
+              "name": "感覚プロセス",
+              "description": "感覚受容器の種類、感覚変換、絶対閾と弁別閾、感覚順応を理解する",
+              "keyConcepts": [
+                "変換",
+                "絶対閾",
+                "弁別閾",
+                "感覚順応",
+                "信号検出理論",
+                "ウェーバーの法則"
+              ]
+            },
+            "cs": {
+              "name": "Počitek a vnímání",
+              "description": "Pochopte, jak smyslové orgány přijímají informace a jak mozek vytváří vnímanou zkušenost",
+              "keyConcepts": [
+                "Transdukce",
+                "Absolutní práh",
+                "Rozdílový práh",
+                "Senzorická adaptace",
+                "Teorie detekce signálu",
+                "Weberův zákon"
+              ]
+            },
+            "hi": {
+              "name": "संवेदी प्रक्रियाएँ",
+              "description": "उन मूलभूत तंत्रों को जानें जिनके द्वारा हमारी इंद्रियाँ भौतिक ऊर्जा को तंत्रिका संकेतों में परिवर्तित करती हैं",
+              "keyConcepts": [
+                "पारक्रमण",
+                "निरपेक्ष देहली",
+                "भेद देहली",
+                "संवेदी अनुकूलन",
+                "संकेत संसूचन सिद्धांत",
+                "वेबर का नियम"
+              ]
+            },
+            "ar": {
+              "name": "العمليات الحسية",
+              "description": "تعلّم الآليات الأساسية التي تحوّل بها حواسنا الطاقة الفيزيائية إلى إشارات عصبية",
+              "keyConcepts": [
+                "التحويل الحسي",
+                "العتبة المطلقة",
+                "عتبة الفرق",
+                "التكيف الحسي",
+                "نظرية كشف الإشارة",
+                "قانون فيبر"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Transduction",
+            "Absolute threshold",
+            "Difference threshold",
+            "Sensory adaptation",
+            "Signal detection theory",
+            "Weber's law"
+          ]
+        },
+        {
+          "id": "vision",
+          "translations": {
+            "en": {
+              "name": "Vision",
+              "description": "Understand how the eye and brain work together to process visual information and perceive color",
+              "keyConcepts": [
+                "Retina",
+                "Rods and cones",
+                "Visual processing",
+                "Color vision",
+                "Trichromatic theory",
+                "Opponent-process theory"
+              ]
+            },
+            "ru": {
+              "name": "Зрение",
+              "description": "Поймите, как глаз и мозг работают вместе для обработки зрительной информации и восприятия цвета",
+              "keyConcepts": [
+                "Сетчатка",
+                "Палочки и колбочки",
+                "Зрительная обработка",
+                "Цветовое зрение",
+                "Трёхцветная теория",
+                "Теория оппонентных процессов"
+              ]
+            },
+            "zh": {
+              "name": "视觉",
+              "description": "理解眼睛和大脑如何协同工作来处理视觉信息和感知颜色",
+              "keyConcepts": [
+                "视网膜",
+                "视杆细胞和视锥细胞",
+                "视觉加工",
+                "色觉",
+                "三色理论",
+                "对立过程理论"
+              ]
+            },
+            "es": {
+              "name": "Visión",
+              "description": "Comprende cómo el ojo y el cerebro trabajan juntos para procesar la información visual y percibir el color",
+              "keyConcepts": [
+                "Retina",
+                "Bastones y conos",
+                "Procesamiento visual",
+                "Visión del color",
+                "Teoría tricromática",
+                "Teoría del proceso oponente"
+              ]
+            },
+            "de": {
+              "name": "Sehen",
+              "description": "Verstehen Sie, wie Auge und Gehirn zusammenarbeiten, um visuelle Informationen zu verarbeiten und Farbe wahrzunehmen",
+              "keyConcepts": [
+                "Netzhaut",
+                "Stäbchen und Zapfen",
+                "Visuelle Verarbeitung",
+                "Farbensehen",
+                "Trichromatische Theorie",
+                "Gegenfarbentheorie"
+              ]
+            },
+            "fr": {
+              "name": "La vision",
+              "description": "Étudiez l'anatomie de l'œil, le traitement visuel, la perception des couleurs, de la profondeur et les principes de la Gestalt",
+              "keyConcepts": [
+                "Rétine",
+                "Bâtonnets et cônes",
+                "Traitement visuel",
+                "Vision des couleurs",
+                "Théorie trichromatique",
+                "Théorie des processus antagonistes"
+              ]
+            },
+            "ja": {
+              "name": "視覚",
+              "description": "眼の構造、光の知覚、色覚、奥行き知覚、視覚の錯覚を学ぶ",
+              "keyConcepts": [
+                "網膜",
+                "桿体と錐体",
+                "視覚処理",
+                "色覚",
+                "三色説",
+                "反対色説"
+              ]
+            },
+            "cs": {
+              "name": "Stavy vědomí",
+              "description": "Studujte bdění, spánek, sny a změněné stavy vědomí",
+              "keyConcepts": [
+                "Sítnice",
+                "Tyčinky a čípky",
+                "Zrakové zpracování",
+                "Barevné vidění",
+                "Trichromatická teorie",
+                "Teorie oponentních procesů"
+              ]
+            },
+            "hi": {
+              "name": "दृष्टि",
+              "description": "समझें कि आँख और मस्तिष्क दृश्य जानकारी को संसाधित करने और रंग का प्रत्यक्षण करने के लिए कैसे मिलकर काम करते हैं",
+              "keyConcepts": [
+                "दृष्टिपटल",
+                "शलाकाएँ और शंकु",
+                "दृश्य प्रसंस्करण",
+                "वर्ण दृष्टि",
+                "त्रिवर्णक सिद्धांत",
+                "प्रतिपक्षी प्रक्रिया सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "البصر",
+              "description": "افهم كيف تعمل العين والدماغ معاً لمعالجة المعلومات البصرية وإدراك الألوان",
+              "keyConcepts": [
+                "الشبكية",
+                "العصي والمخاريط",
+                "المعالجة البصرية",
+                "رؤية الألوان",
+                "النظرية ثلاثية الألوان",
+                "نظرية العملية المعارضة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Retina",
+            "Rods and cones",
+            "Visual processing",
+            "Color vision",
+            "Trichromatic theory",
+            "Opponent-process theory"
+          ]
+        },
+        {
+          "id": "hearing-and-other-senses",
+          "translations": {
+            "en": {
+              "name": "Hearing & Other Senses",
+              "description": "Explore the auditory system and the lesser-studied senses of taste, smell, touch, and body position",
+              "keyConcepts": [
+                "Auditory processing",
+                "Taste",
+                "Olfaction",
+                "Touch",
+                "Proprioception",
+                "Place theory",
+                "Gate-control theory"
+              ]
+            },
+            "ru": {
+              "name": "Слух и другие чувства",
+              "description": "Изучите слуховую систему и менее исследованные чувства — вкус, обоняние, осязание и проприоцепцию",
+              "keyConcepts": [
+                "Слуховая обработка",
+                "Вкус",
+                "Обоняние",
+                "Осязание",
+                "Проприоцепция",
+                "Теория места",
+                "Теория воротного контроля"
+              ]
+            },
+            "zh": {
+              "name": "听觉与其他感觉",
+              "description": "探索听觉系统以及味觉、嗅觉、触觉和本体感觉等其他感觉",
+              "keyConcepts": [
+                "听觉加工",
+                "味觉",
+                "嗅觉",
+                "触觉",
+                "本体感觉",
+                "位置理论",
+                "闸门控制理论"
+              ]
+            },
+            "es": {
+              "name": "Audición y otros sentidos",
+              "description": "Explora el sistema auditivo y los sentidos menos estudiados del gusto, el olfato, el tacto y la propiocepción",
+              "keyConcepts": [
+                "Procesamiento auditivo",
+                "Gusto",
+                "Olfato",
+                "Tacto",
+                "Propiocepción",
+                "Teoría del lugar",
+                "Teoría del control de la puerta"
+              ]
+            },
+            "de": {
+              "name": "Hören und andere Sinne",
+              "description": "Erkunden Sie das Hörsystem und die weniger erforschten Sinne Geschmack, Geruch, Tastsinn und Körperposition",
+              "keyConcepts": [
+                "Auditive Verarbeitung",
+                "Geschmack",
+                "Geruch",
+                "Tastsinn",
+                "Propriozeption",
+                "Ortstheorie",
+                "Gate-Control-Theorie"
+              ]
+            },
+            "fr": {
+              "name": "L'audition et les autres sens",
+              "description": "Explorez les systèmes auditif, gustatif, olfactif, tactile et proprioceptif et leur rôle dans l'expérience sensorielle",
+              "keyConcepts": [
+                "Traitement auditif",
+                "Goût",
+                "Olfaction",
+                "Toucher",
+                "Proprioception",
+                "Théorie de la localisation",
+                "Théorie du portillon"
+              ]
+            },
+            "ja": {
+              "name": "聴覚とその他の感覚",
+              "description": "聴覚のメカニズム、味覚、嗅覚、触覚、痛覚、前庭感覚を理解する",
+              "keyConcepts": [
+                "聴覚処理",
+                "味覚",
+                "嗅覚",
+                "触覚",
+                "固有受容感覚",
+                "場所説",
+                "ゲートコントロール理論"
+              ]
+            },
+            "cs": {
+              "name": "Pozornost a selektivní vnímání",
+              "description": "Prozkoumejte mechanismy pozornosti a jak filtrujeme informace z prostředí",
+              "keyConcepts": [
+                "Sluchové zpracování",
+                "Chuť",
+                "Čich",
+                "Hmat",
+                "Propriocepce",
+                "Místní teorie",
+                "Teorie vrátkové kontroly"
+              ]
+            },
+            "hi": {
+              "name": "श्रवण और अन्य इंद्रियाँ",
+              "description": "श्रवण तंत्र और स्वाद, गंध, स्पर्श और शरीर स्थिति की कम अध्ययन की गई इंद्रियों का अन्वेषण करें",
+              "keyConcepts": [
+                "श्रवण प्रसंस्करण",
+                "स्वाद",
+                "घ्राण",
+                "स्पर्श",
+                "गतिबोध",
+                "स्थान सिद्धांत",
+                "द्वार-नियंत्रण सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "السمع والحواس الأخرى",
+              "description": "استكشف الجهاز السمعي والحواس الأقل دراسة: التذوق والشم واللمس وإحساس الجسم بوضعه",
+              "keyConcepts": [
+                "المعالجة السمعية",
+                "التذوق",
+                "الشم",
+                "اللمس",
+                "الحس العميق",
+                "نظرية المكان",
+                "نظرية التحكم بالبوابة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Auditory processing",
+            "Taste",
+            "Olfaction",
+            "Touch",
+            "Proprioception",
+            "Place theory",
+            "Gate-control theory"
+          ]
+        },
+        {
+          "id": "perception-and-attention",
+          "translations": {
+            "en": {
+              "name": "Perception & Attention",
+              "description": "Discover how the brain organizes and interprets sensory information, and how attention shapes what we perceive",
+              "keyConcepts": [
+                "Gestalt principles",
+                "Depth perception",
+                "Perceptual constancy",
+                "Selective attention",
+                "Inattentional blindness",
+                "Change blindness"
+              ]
+            },
+            "ru": {
+              "name": "Восприятие и внимание",
+              "description": "Узнайте, как мозг организует и интерпретирует сенсорную информацию и как внимание формирует то, что мы воспринимаем",
+              "keyConcepts": [
+                "Гештальт-принципы",
+                "Восприятие глубины",
+                "Константность восприятия",
+                "Избирательное внимание",
+                "Слепота невнимания",
+                "Слепота к изменениям"
+              ]
+            },
+            "zh": {
+              "name": "知觉与注意",
+              "description": "探索大脑如何组织和解释感觉信息，以及注意如何塑造我们的知觉",
+              "keyConcepts": [
+                "格式塔原则",
+                "深度知觉",
+                "知觉恒常性",
+                "选择性注意",
+                "无意视盲",
+                "变化盲"
+              ]
+            },
+            "es": {
+              "name": "Percepción y atención",
+              "description": "Descubre cómo el cerebro organiza e interpreta la información sensorial y cómo la atención configura lo que percibimos",
+              "keyConcepts": [
+                "Principios de la Gestalt",
+                "Percepción de profundidad",
+                "Constancia perceptiva",
+                "Atención selectiva",
+                "Ceguera por inatención",
+                "Ceguera al cambio"
+              ]
+            },
+            "de": {
+              "name": "Wahrnehmung und Aufmerksamkeit",
+              "description": "Entdecken Sie, wie das Gehirn sensorische Informationen organisiert und interpretiert und wie Aufmerksamkeit unsere Wahrnehmung formt",
+              "keyConcepts": [
+                "Gestaltprinzipien",
+                "Tiefenwahrnehmung",
+                "Wahrnehmungskonstanz",
+                "Selektive Aufmerksamkeit",
+                "Unaufmerksamkeitsblindheit",
+                "Veränderungsblindheit"
+              ]
+            },
+            "fr": {
+              "name": "Perception et attention",
+              "description": "Analysez l'attention sélective, les illusions perceptives, la cécité au changement et les théories de la conscience",
+              "keyConcepts": [
+                "Principes de la Gestalt",
+                "Perception de la profondeur",
+                "Constance perceptive",
+                "Attention sélective",
+                "Cécité inattentionnelle",
+                "Cécité au changement"
+              ]
+            },
+            "ja": {
+              "name": "知覚と注意",
+              "description": "ゲシュタルト原理、トップダウン処理とボトムアップ処理、選択的注意、変化の見落としを学ぶ",
+              "keyConcepts": [
+                "ゲシュタルト原理",
+                "奥行き知覚",
+                "知覚の恒常性",
+                "選択的注意",
+                "非注意性盲目",
+                "変化盲"
+              ]
+            },
+            "cs": {
+              "name": "Vnímání a pozornost",
+              "description": "Prozkoumejte, jak mozek organizuje smyslové informace a jak fungují mechanismy pozornosti",
+              "keyConcepts": [
+                "Gestalt principy",
+                "Vnímání hloubky",
+                "Percepční konstantnost",
+                "Selektivní pozornost",
+                "Nepozornostní slepota",
+                "Slepota ke změnám"
+              ]
+            },
+            "hi": {
+              "name": "प्रत्यक्षण और ध्यान",
+              "description": "जानें कि मस्तिष्क संवेदी जानकारी को कैसे संगठित और व्याख्यायित करता है, और ध्यान हमारे प्रत्यक्षण को कैसे आकार देता है",
+              "keyConcepts": [
+                "गेश्टाल्ट सिद्धांत",
+                "गहराई प्रत्यक्षण",
+                "प्रत्यक्षीय स्थिरता",
+                "चयनात्मक अवधान",
+                "अनवधान अंधता",
+                "परिवर्तन अंधता"
+              ]
+            },
+            "ar": {
+              "name": "الإدراك والانتباه",
+              "description": "تعلّم كيف يُنظّم الدماغ المدخلات الحسية إلى تصوّرات ذات معنى ويختار ما ينتبه إليه",
+              "keyConcepts": [
+                "مبادئ الجشطالت",
+                "إدراك العمق",
+                "ثبات الإدراك",
+                "الانتباه الانتقائي",
+                "عمى عدم الانتباه",
+                "عمى التغيير"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gestalt principles",
+            "Depth perception",
+            "Perceptual constancy",
+            "Selective attention",
+            "Inattentional blindness",
+            "Change blindness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning-and-memory",
+      "translations": {
+        "en": {
+          "name": "Learning & Memory",
+          "description": "Study the psychological principles of how we acquire new behaviors and store, retain, and retrieve information"
+        },
+        "ru": {
+          "name": "Научение и память",
+          "description": "Изучите психологические принципы приобретения нового поведения, а также хранения, удержания и извлечения информации"
+        },
+        "zh": {
+          "name": "学习与记忆",
+          "description": "研究我们如何获得新行为以及如何存储、保持和提取信息的心理学原理"
+        },
+        "es": {
+          "name": "Aprendizaje y memoria",
+          "description": "Estudia los principios psicológicos de cómo adquirimos nuevas conductas y cómo almacenamos, retenemos y recuperamos información"
+        },
+        "de": {
+          "name": "Lernen und Gedächtnis",
+          "description": "Studieren Sie die psychologischen Grundlagen des Verhaltens- und Wissenserwerbs sowie der Speicherung und des Abrufs von Informationen"
+        },
+        "fr": {
+          "name": "Apprentissage et mémoire",
+          "description": "Explorez les mécanismes de l'apprentissage et de la mémoire, du conditionnement classique aux modèles cognitifs modernes"
+        },
+        "ja": {
+          "name": "学習と記憶",
+          "description": "古典的条件づけ、オペラント条件づけ、認知的学習、記憶のシステムと過程を学ぶ"
+        },
+        "cs": {
+          "name": "Učení a paměť",
+          "description": "Studujte základní mechanismy učení a procesy ukládání a vybavování informací"
+        },
+        "hi": {
+          "name": "अधिगम और स्मृति",
+          "description": "अध्ययन करें कि हम नए व्यवहार कैसे अर्जित करते हैं और जानकारी को कैसे संग्रहित, बनाए रखते और पुनः प्राप्त करते हैं — इसके मनोवैज्ञानिक सिद्धांत"
+        },
+        "ar": {
+          "name": "التعلّم والذاكرة",
+          "description": "ادرس المبادئ النفسية لكيفية اكتسابنا سلوكيات جديدة وتخزين المعلومات واحتفاظنا بها واسترجاعها"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "classical-conditioning",
+          "translations": {
+            "en": {
+              "name": "Classical Conditioning",
+              "description": "Learn how associations between stimuli lead to learned responses, following Pavlov's foundational experiments",
+              "keyConcepts": [
+                "Pavlov",
+                "Unconditioned stimulus",
+                "Conditioned stimulus",
+                "Unconditioned response",
+                "Conditioned response",
+                "Extinction",
+                "Generalization",
+                "Discrimination"
+              ]
+            },
+            "ru": {
+              "name": "Классическое обусловливание",
+              "description": "Узнайте, как ассоциации между стимулами приводят к выученным реакциям, следуя основополагающим экспериментам Павлова",
+              "keyConcepts": [
+                "Павлов",
+                "Безусловный стимул",
+                "Условный стимул",
+                "Безусловная реакция",
+                "Условная реакция",
+                "Угасание",
+                "Генерализация",
+                "Дифференцировка"
+              ]
+            },
+            "zh": {
+              "name": "经典条件反射",
+              "description": "了解刺激之间的联结如何导致习得反应，追溯巴甫洛夫的奠基性实验",
+              "keyConcepts": [
+                "巴甫洛夫",
+                "无条件刺激",
+                "条件刺激",
+                "无条件反应",
+                "条件反应",
+                "消退",
+                "泛化",
+                "辨别"
+              ]
+            },
+            "es": {
+              "name": "Condicionamiento clásico",
+              "description": "Aprende cómo las asociaciones entre estímulos producen respuestas aprendidas, siguiendo los experimentos fundacionales de Pavlov",
+              "keyConcepts": [
+                "Pávlov",
+                "Estímulo incondicionado",
+                "Estímulo condicionado",
+                "Respuesta incondicionada",
+                "Respuesta condicionada",
+                "Extinción",
+                "Generalización",
+                "Discriminación"
+              ]
+            },
+            "de": {
+              "name": "Klassische Konditionierung",
+              "description": "Studieren Sie Pawlows Entdeckung und die Prinzipien der klassischen Konditionierung, einschließlich Reizgeneralisierung, Löschung und spontaner Erholung",
+              "keyConcepts": [
+                "Pawlow",
+                "Unkonditionierter Reiz",
+                "Konditionierter Reiz",
+                "Unkonditionierte Reaktion",
+                "Konditionierte Reaktion",
+                "Löschung",
+                "Generalisierung",
+                "Diskrimination"
+              ]
+            },
+            "fr": {
+              "name": "Le conditionnement classique",
+              "description": "Étudiez les expériences de Pavlov, l'acquisition, l'extinction, la généralisation et les applications du conditionnement classique",
+              "keyConcepts": [
+                "Pavlov",
+                "Stimulus inconditionnel",
+                "Stimulus conditionnel",
+                "Réponse inconditionnelle",
+                "Réponse conditionnelle",
+                "Extinction",
+                "Généralisation",
+                "Discrimination"
+              ]
+            },
+            "ja": {
+              "name": "古典的条件づけ",
+              "description": "パヴロフの条件づけ実験、獲得、消去、般化、弁別の原理を理解する",
+              "keyConcepts": [
+                "パブロフ",
+                "無条件刺激",
+                "条件刺激",
+                "無条件反応",
+                "条件反応",
+                "消去",
+                "般化",
+                "弁別"
+              ]
+            },
+            "cs": {
+              "name": "Klasické a operantní podmiňování",
+              "description": "Prozkoumejte základní formy asociativního učení od Pavlova po Skinnera",
+              "keyConcepts": [
+                "Pavlov",
+                "Nepodmíněný podnět",
+                "Podmíněný podnět",
+                "Nepodmíněná reakce",
+                "Podmíněná reakce",
+                "Vyhasínání",
+                "Generalizace",
+                "Diskriminace"
+              ]
+            },
+            "hi": {
+              "name": "शास्त्रीय अनुबंधन",
+              "description": "जानें कि कैसे उद्दीपनों के बीच साहचर्य सीखी हुई प्रतिक्रियाओं को जन्म देते हैं, पावलोव के आधारभूत प्रयोगों का अनुसरण करते हुए",
+              "keyConcepts": [
+                "पावलोव",
+                "अनानुबंधित उद्दीपक",
+                "अनुबंधित उद्दीपक",
+                "अनानुबंधित अनुक्रिया",
+                "अनुबंधित अनुक्रिया",
+                "विलोपन",
+                "सामान्यीकरण",
+                "विभेदन"
+              ]
+            },
+            "ar": {
+              "name": "التشريط الكلاسيكي",
+              "description": "ادرس تجارب بافلوف ومبادئ التشريط الكلاسيكي: الاكتساب والانطفاء والتعميم والتمييز",
+              "keyConcepts": [
+                "بافلوف",
+                "المثير غير المشروط",
+                "المثير المشروط",
+                "الاستجابة غير المشروطة",
+                "الاستجابة المشروطة",
+                "الانطفاء",
+                "التعميم",
+                "التمييز"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pavlov",
+            "Unconditioned stimulus",
+            "Conditioned stimulus",
+            "Unconditioned response",
+            "Conditioned response",
+            "Extinction",
+            "Generalization",
+            "Discrimination"
+          ]
+        },
+        {
+          "id": "operant-conditioning",
+          "translations": {
+            "en": {
+              "name": "Operant Conditioning",
+              "description": "Understand how consequences shape voluntary behavior through reinforcement and punishment",
+              "keyConcepts": [
+                "B.F. Skinner",
+                "Positive reinforcement",
+                "Negative reinforcement",
+                "Positive punishment",
+                "Negative punishment",
+                "Shaping",
+                "Schedules of reinforcement"
+              ]
+            },
+            "ru": {
+              "name": "Оперантное обусловливание",
+              "description": "Поймите, как последствия формируют произвольное поведение через подкрепление и наказание",
+              "keyConcepts": [
+                "Б.Ф. Скиннер",
+                "Положительное подкрепление",
+                "Отрицательное подкрепление",
+                "Положительное наказание",
+                "Отрицательное наказание",
+                "Формирование поведения",
+                "Режимы подкрепления"
+              ]
+            },
+            "zh": {
+              "name": "操作性条件反射",
+              "description": "理解结果如何通过强化和惩罚塑造自主行为",
+              "keyConcepts": [
+                "B.F.斯金纳",
+                "正强化",
+                "负强化",
+                "正惩罚",
+                "负惩罚",
+                "塑造",
+                "强化程序"
+              ]
+            },
+            "es": {
+              "name": "Condicionamiento operante",
+              "description": "Comprende cómo las consecuencias moldean el comportamiento voluntario mediante el refuerzo y el castigo",
+              "keyConcepts": [
+                "B.F. Skinner",
+                "Refuerzo positivo",
+                "Refuerzo negativo",
+                "Castigo positivo",
+                "Castigo negativo",
+                "Moldeamiento",
+                "Programas de refuerzo"
+              ]
+            },
+            "de": {
+              "name": "Operante Konditionierung",
+              "description": "Lernen Sie Skinners Verstärkungsprinzipien kennen: positive und negative Verstärkung, Bestrafung und Verstärkungspläne",
+              "keyConcepts": [
+                "B.F. Skinner",
+                "Positive Verstärkung",
+                "Negative Verstärkung",
+                "Positive Bestrafung",
+                "Negative Bestrafung",
+                "Shaping",
+                "Verstärkungspläne"
+              ]
+            },
+            "fr": {
+              "name": "Le conditionnement opérant",
+              "description": "Explorez les principes de Skinner : renforcement positif et négatif, punition, programmes de renforcement et façonnement",
+              "keyConcepts": [
+                "B.F. Skinner",
+                "Renforcement positif",
+                "Renforcement négatif",
+                "Punition positive",
+                "Punition négative",
+                "Façonnement",
+                "Programmes de renforcement"
+              ]
+            },
+            "ja": {
+              "name": "オペラント条件づけ",
+              "description": "強化と罰のスケジュール、行動形成、スキナーの実験と応用を学ぶ",
+              "keyConcepts": [
+                "B.F.スキナー",
+                "正の強化",
+                "負の強化",
+                "正の罰",
+                "負の罰",
+                "シェイピング",
+                "強化スケジュール"
+              ]
+            },
+            "cs": {
+              "name": "Kognitivní učení a observační učení",
+              "description": "Studujte učení vhledem, observační učení a roli kognitivních procesů v učení",
+              "keyConcepts": [
+                "B.F. Skinner",
+                "Pozitivní posílení",
+                "Negativní posílení",
+                "Pozitivní trest",
+                "Negativní trest",
+                "Tvarování",
+                "Režimy posilování"
+              ]
+            },
+            "hi": {
+              "name": "क्रियाप्रसूत अनुबंधन",
+              "description": "समझें कि प्रबलन और दंड के माध्यम से परिणाम स्वैच्छिक व्यवहार को कैसे आकार देते हैं",
+              "keyConcepts": [
+                "B.F. स्किनर",
+                "सकारात्मक प्रबलन",
+                "नकारात्मक प्रबलन",
+                "सकारात्मक दंड",
+                "नकारात्मक दंड",
+                "आकारण",
+                "प्रबलन अनुसूचियाँ"
+              ]
+            },
+            "ar": {
+              "name": "التشريط الإجرائي",
+              "description": "تعلّم كيف يشكّل التعزيز والعقاب السلوك، وقانون الأثر عند ثورندايك، وصندوق سكينر",
+              "keyConcepts": [
+                "ب.ف. سكينر",
+                "التعزيز الإيجابي",
+                "التعزيز السلبي",
+                "العقاب الإيجابي",
+                "العقاب السلبي",
+                "التشكيل",
+                "جداول التعزيز"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "B.F. Skinner",
+            "Positive reinforcement",
+            "Negative reinforcement",
+            "Positive punishment",
+            "Negative punishment",
+            "Shaping",
+            "Schedules of reinforcement"
+          ]
+        },
+        {
+          "id": "cognitive-learning",
+          "translations": {
+            "en": {
+              "name": "Cognitive Learning",
+              "description": "Explore learning that occurs through observation, thinking, and insight rather than direct reinforcement",
+              "keyConcepts": [
+                "Albert Bandura",
+                "Observational learning",
+                "Modeling",
+                "Insight learning",
+                "Latent learning",
+                "Cognitive maps"
+              ]
+            },
+            "ru": {
+              "name": "Когнитивное научение",
+              "description": "Изучите научение, которое происходит через наблюдение, мышление и инсайт, а не через прямое подкрепление",
+              "keyConcepts": [
+                "Альберт Бандура",
+                "Наблюдательное научение",
+                "Моделирование",
+                "Инсайт-научение",
+                "Латентное научение",
+                "Когнитивные карты"
+              ]
+            },
+            "zh": {
+              "name": "认知学习",
+              "description": "探索通过观察、思维和顿悟而非直接强化发生的学习",
+              "keyConcepts": [
+                "阿尔伯特·班杜拉",
+                "观察学习",
+                "榜样示范",
+                "顿悟学习",
+                "潜伏学习",
+                "认知地图"
+              ]
+            },
+            "es": {
+              "name": "Aprendizaje cognitivo",
+              "description": "Explora el aprendizaje que ocurre a través de la observación, el pensamiento y la comprensión súbita, en lugar del refuerzo directo",
+              "keyConcepts": [
+                "Albert Bandura",
+                "Aprendizaje observacional",
+                "Modelado",
+                "Aprendizaje por insight",
+                "Aprendizaje latente",
+                "Mapas cognitivos"
+              ]
+            },
+            "de": {
+              "name": "Kognitives Lernen",
+              "description": "Erkunden Sie Lernen durch Beobachtung, Denken und Einsicht statt durch direkte Verstärkung",
+              "keyConcepts": [
+                "Albert Bandura",
+                "Beobachtungslernen",
+                "Modelllernen",
+                "Einsichtslernen",
+                "Latentes Lernen",
+                "Kognitive Karten"
+              ]
+            },
+            "fr": {
+              "name": "L'apprentissage cognitif",
+              "description": "Étudiez l'apprentissage par observation de Bandura, l'apprentissage latent, les cartes cognitives et l'insight",
+              "keyConcepts": [
+                "Albert Bandura",
+                "Apprentissage par observation",
+                "Modelage",
+                "Apprentissage par insight",
+                "Apprentissage latent",
+                "Cartes cognitives"
+              ]
+            },
+            "ja": {
+              "name": "認知的学習",
+              "description": "洞察学習、潜在学習、観察学習、社会的学習理論の基本概念を理解する",
+              "keyConcepts": [
+                "アルバート・バンデューラ",
+                "観察学習",
+                "モデリング",
+                "洞察学習",
+                "潜在学習",
+                "認知地図"
+              ]
+            },
+            "cs": {
+              "name": "Paměť: kódování a ukládání",
+              "description": "Pochopte modely paměti, typy paměťových systémů a procesy kódování informací",
+              "keyConcepts": [
+                "Albert Bandura",
+                "Observační učení",
+                "Modelování",
+                "Učení vhledem",
+                "Latentní učení",
+                "Kognitivní mapy"
+              ]
+            },
+            "hi": {
+              "name": "संज्ञानात्मक अधिगम",
+              "description": "प्रत्यक्ष प्रबलन के बजाय अवलोकन, चिंतन और अंतर्दृष्टि के माध्यम से होने वाले अधिगम का अन्वेषण करें",
+              "keyConcepts": [
+                "अल्बर्ट बंडूरा",
+                "प्रेक्षणात्मक अधिगम",
+                "प्रतिरूपण",
+                "अंतर्दृष्टि अधिगम",
+                "प्रच्छन्न अधिगम",
+                "संज्ञानात्मक मानचित्र"
+              ]
+            },
+            "ar": {
+              "name": "التعلّم المعرفي",
+              "description": "استكشف التعلّم الذي يحدث من خلال الملاحظة والتفكير والاستبصار بدلاً من التعزيز المباشر",
+              "keyConcepts": [
+                "ألبرت باندورا",
+                "التعلم بالملاحظة",
+                "النمذجة",
+                "التعلم بالاستبصار",
+                "التعلم الكامن",
+                "الخرائط المعرفية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Albert Bandura",
+            "Observational learning",
+            "Modeling",
+            "Insight learning",
+            "Latent learning",
+            "Cognitive maps"
+          ]
+        },
+        {
+          "id": "memory-systems",
+          "translations": {
+            "en": {
+              "name": "Memory Systems",
+              "description": "Examine the different types of memory and the models that explain how information is encoded, stored, and retrieved",
+              "keyConcepts": [
+                "Sensory memory",
+                "Short-term memory",
+                "Long-term memory",
+                "Working memory",
+                "Explicit memory",
+                "Implicit memory",
+                "Encoding"
+              ]
+            },
+            "ru": {
+              "name": "Системы памяти",
+              "description": "Рассмотрите различные типы памяти и модели, объясняющие кодирование, хранение и извлечение информации",
+              "keyConcepts": [
+                "Сенсорная память",
+                "Кратковременная память",
+                "Долговременная память",
+                "Рабочая память",
+                "Эксплицитная память",
+                "Имплицитная память",
+                "Кодирование"
+              ]
+            },
+            "zh": {
+              "name": "记忆系统",
+              "description": "考察不同类型的记忆以及解释信息如何编码、存储和提取的模型",
+              "keyConcepts": [
+                "感觉记忆",
+                "短期记忆",
+                "长期记忆",
+                "工作记忆",
+                "外显记忆",
+                "内隐记忆",
+                "编码"
+              ]
+            },
+            "es": {
+              "name": "Sistemas de memoria",
+              "description": "Examina los diferentes tipos de memoria y los modelos que explican cómo se codifica, almacena y recupera la información",
+              "keyConcepts": [
+                "Memoria sensorial",
+                "Memoria a corto plazo",
+                "Memoria a largo plazo",
+                "Memoria de trabajo",
+                "Memoria explícita",
+                "Memoria implícita",
+                "Codificación"
+              ]
+            },
+            "de": {
+              "name": "Gedächtnissysteme",
+              "description": "Untersuchen Sie die verschiedenen Gedächtnisarten und Modelle, die erklären, wie Informationen kodiert, gespeichert und abgerufen werden",
+              "keyConcepts": [
+                "Sensorisches Gedächtnis",
+                "Kurzzeitgedächtnis",
+                "Langzeitgedächtnis",
+                "Arbeitsgedächtnis",
+                "Explizites Gedächtnis",
+                "Implizites Gedächtnis",
+                "Enkodierung"
+              ]
+            },
+            "fr": {
+              "name": "Les systèmes de mémoire",
+              "description": "Explorez la mémoire sensorielle, à court terme et à long terme, l'encodage, le stockage et la récupération de l'information",
+              "keyConcepts": [
+                "Mémoire sensorielle",
+                "Mémoire à court terme",
+                "Mémoire à long terme",
+                "Mémoire de travail",
+                "Mémoire explicite",
+                "Mémoire implicite",
+                "Encodage"
+              ]
+            },
+            "ja": {
+              "name": "記憶システム",
+              "description": "感覚記憶、短期記憶、長期記憶の区別、ワーキングメモリモデル、記憶の符号化過程を学ぶ",
+              "keyConcepts": [
+                "感覚記憶",
+                "短期記憶",
+                "長期記憶",
+                "作業記憶",
+                "顕在記憶",
+                "潜在記憶",
+                "符号化"
+              ]
+            },
+            "cs": {
+              "name": "Zapomínání a zkreslení paměti",
+              "description": "Analyzujte příčiny zapomínání, falešné vzpomínky a faktory ovlivňující přesnost paměti",
+              "keyConcepts": [
+                "Senzorická paměť",
+                "Krátkodobá paměť",
+                "Dlouhodobá paměť",
+                "Pracovní paměť",
+                "Explicitní paměť",
+                "Implicitní paměť",
+                "Kódování"
+              ]
+            },
+            "hi": {
+              "name": "स्मृति प्रणालियाँ",
+              "description": "विभिन्न प्रकार की स्मृति और उन मॉडलों की जाँच करें जो बताते हैं कि जानकारी कैसे कूटबद्ध, संग्रहित और पुनः प्राप्त की जाती है",
+              "keyConcepts": [
+                "संवेदी स्मृति",
+                "अल्पकालिक स्मृति",
+                "दीर्घकालिक स्मृति",
+                "कार्यशील स्मृति",
+                "स्पष्ट स्मृति",
+                "अस्पष्ट स्मृति",
+                "संकेतन"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة الذاكرة",
+              "description": "ادرس نماذج الذاكرة: الحسية وقصيرة المدى (الذاكرة العاملة) وطويلة المدى، ومراحل الترميز والتخزين والاسترجاع",
+              "keyConcepts": [
+                "الذاكرة الحسية",
+                "الذاكرة قصيرة المدى",
+                "الذاكرة طويلة المدى",
+                "الذاكرة العاملة",
+                "الذاكرة الصريحة",
+                "الذاكرة الضمنية",
+                "الترميز"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Sensory memory",
+            "Short-term memory",
+            "Long-term memory",
+            "Working memory",
+            "Explicit memory",
+            "Implicit memory",
+            "Encoding"
+          ]
+        },
+        {
+          "id": "forgetting-and-memory-improvement",
+          "translations": {
+            "en": {
+              "name": "Forgetting & Memory Improvement",
+              "description": "Learn why we forget and discover evidence-based strategies to enhance memory and learning",
+              "keyConcepts": [
+                "Decay theory",
+                "Interference",
+                "Retrieval failure",
+                "Mnemonics",
+                "Spaced practice",
+                "Testing effect",
+                "Ebbinghaus forgetting curve"
+              ]
+            },
+            "ru": {
+              "name": "Забывание и улучшение памяти",
+              "description": "Узнайте, почему мы забываем, и откройте научно обоснованные стратегии улучшения памяти и обучения",
+              "keyConcepts": [
+                "Теория затухания",
+                "Интерференция",
+                "Неудача извлечения",
+                "Мнемотехника",
+                "Распределённая практика",
+                "Эффект тестирования",
+                "Кривая забывания Эббингауза"
+              ]
+            },
+            "zh": {
+              "name": "遗忘与记忆改善",
+              "description": "了解我们为什么会遗忘，并发现基于证据的记忆和学习增强策略",
+              "keyConcepts": [
+                "衰退理论",
+                "干扰",
+                "提取失败",
+                "助记术",
+                "间隔练习",
+                "测试效应",
+                "艾宾浩斯遗忘曲线"
+              ]
+            },
+            "es": {
+              "name": "Olvido y mejora de la memoria",
+              "description": "Aprende por qué olvidamos y descubre estrategias basadas en evidencia para mejorar la memoria y el aprendizaje",
+              "keyConcepts": [
+                "Teoría del decaimiento",
+                "Interferencia",
+                "Fallo de recuperación",
+                "Mnemotecnia",
+                "Práctica espaciada",
+                "Efecto de prueba",
+                "Curva del olvido de Ebbinghaus"
+              ]
+            },
+            "de": {
+              "name": "Vergessen und Gedächtnisverbesserung",
+              "description": "Erfahren Sie, warum wir vergessen, und entdecken Sie evidenzbasierte Strategien zur Verbesserung von Gedächtnis und Lernen",
+              "keyConcepts": [
+                "Spurenzerfall-Theorie",
+                "Interferenz",
+                "Abrufversagen",
+                "Mnemotechniken",
+                "Verteiltes Üben",
+                "Testeffekt",
+                "Ebbinghaus'sche Vergessenskurve"
+              ]
+            },
+            "fr": {
+              "name": "L'oubli et l'amélioration de la mémoire",
+              "description": "Analysez les causes de l'oubli, les faux souvenirs, les distorsions mnésiques et les stratégies d'amélioration de la mémoire",
+              "keyConcepts": [
+                "Théorie du déclin",
+                "Interférence",
+                "Échec de récupération",
+                "Mnémoniques",
+                "Pratique espacée",
+                "Effet de test",
+                "Courbe de l'oubli d'Ebbinghaus"
+              ]
+            },
+            "ja": {
+              "name": "忘却と記憶の改善",
+              "description": "忘却の理論、虚偽記憶、目撃者の記憶、記憶力向上のための方略を理解する",
+              "keyConcepts": [
+                "減衰理論",
+                "干渉",
+                "検索失敗",
+                "記憶術",
+                "分散学習",
+                "テスト効果",
+                "エビングハウスの忘却曲線"
+              ]
+            },
+            "cs": {
+              "name": "Zapomínání a zlepšování paměti",
+              "description": "Analyzujte příčiny zapomínání a osvojte si vědecky podložené techniky pro zlepšení paměti",
+              "keyConcepts": [
+                "Teorie rozpadu",
+                "Interference",
+                "Selhání vybavení",
+                "Mnemotechniky",
+                "Rozložená praxe",
+                "Testovací efekt",
+                "Ebbinghausova křivka zapomínání"
+              ]
+            },
+            "hi": {
+              "name": "विस्मरण और स्मृति सुधार",
+              "description": "जानें कि हम क्यों भूलते हैं और स्मृति तथा अधिगम को बढ़ाने की साक्ष्य-आधारित रणनीतियाँ खोजें",
+              "keyConcepts": [
+                "क्षय सिद्धांत",
+                "व्यतिकरण",
+                "पुनरुद्धार विफलता",
+                "स्मृतिसहायक तकनीकें",
+                "अंतराल अभ्यास",
+                "परीक्षण प्रभाव",
+                "एबिंगहाउस विस्मरण वक्र"
+              ]
+            },
+            "ar": {
+              "name": "النسيان وتحسين الذاكرة",
+              "description": "تعلّم لماذا ننسى واكتشف استراتيجيات قائمة على الأدلة لتعزيز الذاكرة والتعلّم",
+              "keyConcepts": [
+                "نظرية الاضمحلال",
+                "التداخل",
+                "فشل الاسترجاع",
+                "الحيل التذكرية",
+                "الممارسة المتباعدة",
+                "تأثير الاختبار",
+                "منحنى النسيان لإبنغهاوس"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Decay theory",
+            "Interference",
+            "Retrieval failure",
+            "Mnemonics",
+            "Spaced practice",
+            "Testing effect",
+            "Ebbinghaus forgetting curve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developmental-psychology",
+      "translations": {
+        "en": {
+          "name": "Developmental Psychology",
+          "description": "Trace human growth and change across the lifespan, from prenatal development through aging"
+        },
+        "ru": {
+          "name": "Психология развития",
+          "description": "Проследите рост и изменения человека на протяжении всей жизни — от пренатального развития до старения"
+        },
+        "zh": {
+          "name": "发展心理学",
+          "description": "追踪人类从产前发育到衰老的整个生命周期的成长与变化"
+        },
+        "es": {
+          "name": "Psicología del desarrollo",
+          "description": "Recorre el crecimiento y los cambios humanos a lo largo del ciclo vital, desde el desarrollo prenatal hasta el envejecimiento"
+        },
+        "de": {
+          "name": "Entwicklungspsychologie",
+          "description": "Verfolgen Sie die menschliche Entwicklung über die gesamte Lebensspanne — kognitive, soziale und emotionale Meilensteine von der Kindheit bis ins hohe Alter"
+        },
+        "fr": {
+          "name": "Psychologie du développement",
+          "description": "Suivez le développement humain de la conception au vieillissement : développement cognitif, émotionnel et social"
+        },
+        "ja": {
+          "name": "発達心理学",
+          "description": "出生前から老年期まで、人間の身体的・認知的・社会的発達を学ぶ"
+        },
+        "cs": {
+          "name": "Motivace, emoce a vývoj",
+          "description": "Prozkoumejte hybné síly lidského chování, emoční procesy a vývojové změny v průběhu života"
+        },
+        "hi": {
+          "name": "विकासात्मक मनोविज्ञान",
+          "description": "जन्मपूर्व विकास से लेकर वृद्धावस्था तक संपूर्ण जीवन-काल में मानव विकास और परिवर्तन का अनुसरण करें"
+        },
+        "ar": {
+          "name": "علم النفس النمائي",
+          "description": "تتبّع النمو الجسدي والمعرفي والاجتماعي والعاطفي عبر مراحل العمر من الطفولة إلى الشيخوخة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "prenatal-and-infancy",
+          "translations": {
+            "en": {
+              "name": "Prenatal & Infancy",
+              "description": "Explore development before and just after birth, including prenatal risks, newborn reflexes, and early attachment",
+              "keyConcepts": [
+                "Prenatal development",
+                "Teratogens",
+                "Reflexes",
+                "Attachment",
+                "Temperament",
+                "Harry Harlow",
+                "Mary Ainsworth"
+              ]
+            },
+            "ru": {
+              "name": "Пренатальный период и младенчество",
+              "description": "Изучите развитие до и сразу после рождения, включая пренатальные риски, рефлексы новорождённых и раннюю привязанность",
+              "keyConcepts": [
+                "Пренатальное развитие",
+                "Тератогены",
+                "Рефлексы",
+                "Привязанность",
+                "Темперамент",
+                "Гарри Харлоу",
+                "Мэри Эйнсуорт"
+              ]
+            },
+            "zh": {
+              "name": "产前期与婴儿期",
+              "description": "探索出生前后的发育，包括产前风险、新生儿反射和早期依恋",
+              "keyConcepts": [
+                "产前发育",
+                "致畸因子",
+                "反射",
+                "依恋",
+                "气质",
+                "哈里·哈洛",
+                "玛丽·安斯沃斯"
+              ]
+            },
+            "es": {
+              "name": "Periodo prenatal e infancia",
+              "description": "Explora el desarrollo antes y después del nacimiento, incluyendo riesgos prenatales, reflejos del recién nacido y apego temprano",
+              "keyConcepts": [
+                "Desarrollo prenatal",
+                "Teratógenos",
+                "Reflejos",
+                "Apego",
+                "Temperamento",
+                "Harry Harlow",
+                "Mary Ainsworth"
+              ]
+            },
+            "de": {
+              "name": "Pränatale Phase und Säuglingsalter",
+              "description": "Erkunden Sie die Entwicklung vor und kurz nach der Geburt, einschließlich pränataler Risiken, Neugeborenenreflexe und früher Bindung",
+              "keyConcepts": [
+                "Pränatale Entwicklung",
+                "Teratogene",
+                "Reflexe",
+                "Bindung",
+                "Temperament",
+                "Harry Harlow",
+                "Mary Ainsworth"
+              ]
+            },
+            "fr": {
+              "name": "Développement prénatal et petite enfance",
+              "description": "Étudiez le développement prénatal, les capacités du nouveau-né, l'attachement et les stades sensori-moteurs de Piaget",
+              "keyConcepts": [
+                "Développement prénatal",
+                "Tératogènes",
+                "Réflexes",
+                "Attachement",
+                "Tempérament",
+                "Harry Harlow",
+                "Mary Ainsworth"
+              ]
+            },
+            "ja": {
+              "name": "出生前の発達と乳児期",
+              "description": "胎児の発達、新生児の能力、愛着理論、乳児の認知発達を理解する",
+              "keyConcepts": [
+                "胎生期の発達",
+                "催奇形因子",
+                "反射",
+                "愛着",
+                "気質",
+                "ハリー・ハーロウ",
+                "メアリー・エインスワース"
+              ]
+            },
+            "cs": {
+              "name": "Motivace a potřeby",
+              "description": "Studujte teorie motivace od Maslowovy hierarchie potřeb po moderní přístupy vnitřní a vnější motivace",
+              "keyConcepts": [
+                "Prenatální vývoj",
+                "Teratogeny",
+                "Reflexy",
+                "Připoutání",
+                "Temperament",
+                "Harry Harlow",
+                "Mary Ainsworthová"
+              ]
+            },
+            "hi": {
+              "name": "जन्मपूर्व और शैशवावस्था",
+              "description": "जन्म से पहले और ठीक बाद के विकास का अन्वेषण करें, जिसमें जन्मपूर्व जोखिम, नवजात प्रतिवर्त और प्रारंभिक अनुलग्नक शामिल हैं",
+              "keyConcepts": [
+                "जन्मपूर्व विकास",
+                "विकृतिजनक",
+                "प्रतिवर्त",
+                "लगाव",
+                "स्वभाव",
+                "हैरी हार्लो",
+                "मैरी ऐन्सवर्थ"
+              ]
+            },
+            "ar": {
+              "name": "مرحلة ما قبل الولادة والرضاعة",
+              "description": "استكشف النمو قبل الولادة وبعدها مباشرة، بما في ذلك مخاطر ما قبل الولادة وردود فعل المواليد والتعلّق المبكر",
+              "keyConcepts": [
+                "التطور قبل الولادة",
+                "المسخّنات",
+                "المنعكسات",
+                "التعلق",
+                "المزاج",
+                "هاري هارلو",
+                "ماري أينسوورث"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Prenatal development",
+            "Teratogens",
+            "Reflexes",
+            "Attachment",
+            "Temperament",
+            "Harry Harlow",
+            "Mary Ainsworth"
+          ]
+        },
+        {
+          "id": "childhood-development",
+          "translations": {
+            "en": {
+              "name": "Childhood Development",
+              "description": "Study cognitive, language, and moral development in children through the theories of Piaget, Vygotsky, and Kohlberg",
+              "keyConcepts": [
+                "Piaget's stages",
+                "Vygotsky's zone of proximal development",
+                "Language development",
+                "Moral development",
+                "Kohlberg's stages",
+                "Schema",
+                "Assimilation and accommodation"
+              ]
+            },
+            "ru": {
+              "name": "Развитие в детском возрасте",
+              "description": "Изучите когнитивное, речевое и нравственное развитие детей через теории Пиаже, Выготского и Кольберга",
+              "keyConcepts": [
+                "Стадии Пиаже",
+                "Зона ближайшего развития Выготского",
+                "Развитие речи",
+                "Нравственное развитие",
+                "Стадии Кольберга",
+                "Схема",
+                "Ассимиляция и аккомодация"
+              ]
+            },
+            "zh": {
+              "name": "儿童发展",
+              "description": "通过皮亚杰、维果茨基和科尔伯格的理论研究儿童的认知、语言和道德发展",
+              "keyConcepts": [
+                "皮亚杰的阶段",
+                "维果茨基的最近发展区",
+                "语言发展",
+                "道德发展",
+                "科尔伯格的阶段",
+                "图式",
+                "同化与顺应"
+              ]
+            },
+            "es": {
+              "name": "Desarrollo infantil",
+              "description": "Estudia el desarrollo cognitivo, lingüístico y moral en la infancia a través de las teorías de Piaget, Vygotsky y Kohlberg",
+              "keyConcepts": [
+                "Etapas de Piaget",
+                "Zona de desarrollo próximo de Vygotsky",
+                "Desarrollo del lenguaje",
+                "Desarrollo moral",
+                "Etapas de Kohlberg",
+                "Esquema",
+                "Asimilación y acomodación"
+              ]
+            },
+            "de": {
+              "name": "Entwicklung in der Kindheit",
+              "description": "Studieren Sie die kognitive, sprachliche und moralische Entwicklung bei Kindern anhand der Theorien von Piaget, Wygotski und Kohlberg",
+              "keyConcepts": [
+                "Piagets Stufen",
+                "Wygotskis Zone der proximalen Entwicklung",
+                "Sprachentwicklung",
+                "Moralentwicklung",
+                "Kohlbergs Stufen",
+                "Schema",
+                "Assimilation und Akkommodation"
+              ]
+            },
+            "fr": {
+              "name": "Le développement de l'enfant",
+              "description": "Explorez le développement cognitif, langagier, émotionnel et social de l'enfance, les stades de Piaget et de Vygotsky",
+              "keyConcepts": [
+                "Stades de Piaget",
+                "Zone proximale de développement de Vygotsky",
+                "Développement du langage",
+                "Développement moral",
+                "Stades de Kohlberg",
+                "Schéma",
+                "Assimilation et accommodation"
+              ]
+            },
+            "ja": {
+              "name": "児童期の発達",
+              "description": "ピアジェの認知発達段階、言語発達、道徳性の発達、遊びの役割を学ぶ",
+              "keyConcepts": [
+                "ピアジェの段階",
+                "ヴィゴツキーの発達の最近接領域",
+                "言語発達",
+                "道徳性発達",
+                "コールバーグの段階",
+                "シェマ",
+                "同化と調節"
+              ]
+            },
+            "cs": {
+              "name": "Emoce",
+              "description": "Prozkoumejte teorie emocí, jejich biologické základy a roli v rozhodování a sociálních interakcích",
+              "keyConcepts": [
+                "Piagetovy stadia",
+                "Vygotského zóna proximálního vývoje",
+                "Vývoj řeči",
+                "Morální vývoj",
+                "Kohlbergova stadia",
+                "Schéma",
+                "Asimilace a akomodace"
+              ]
+            },
+            "hi": {
+              "name": "बाल विकास",
+              "description": "पियाजे, वायगोत्स्की और कोलबर्ग के सिद्धांतों के माध्यम से बच्चों में संज्ञानात्मक, भाषा और नैतिक विकास का अध्ययन करें",
+              "keyConcepts": [
+                "पियाजे की अवस्थाएँ",
+                "वायगोत्स्की का निकटस्थ विकास क्षेत्र",
+                "भाषा विकास",
+                "नैतिक विकास",
+                "कोह्लबर्ग की अवस्थाएँ",
+                "स्कीमा",
+                "आत्मसातीकरण और समायोजन"
+              ]
+            },
+            "ar": {
+              "name": "نمو الطفولة",
+              "description": "ادرس النمو المعرفي واللغوي والأخلاقي عند الأطفال من خلال نظريات بياجيه وفيغوتسكي وكولبرغ",
+              "keyConcepts": [
+                "مراحل بياجيه",
+                "منطقة النمو القريبة لفيغوتسكي",
+                "تطور اللغة",
+                "التطور الأخلاقي",
+                "مراحل كولبرغ",
+                "المخطط",
+                "الاستيعاب والتكيف"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Piaget's stages",
+            "Vygotsky's zone of proximal development",
+            "Language development",
+            "Moral development",
+            "Kohlberg's stages",
+            "Schema",
+            "Assimilation and accommodation"
+          ]
+        },
+        {
+          "id": "adolescence",
+          "translations": {
+            "en": {
+              "name": "Adolescence",
+              "description": "Examine the physical, cognitive, and social changes of adolescence, including identity formation and peer influence",
+              "keyConcepts": [
+                "Puberty",
+                "Identity formation",
+                "Erik Erikson",
+                "Peer influence",
+                "Adolescent egocentrism",
+                "Emerging adulthood"
+              ]
+            },
+            "ru": {
+              "name": "Подростковый возраст",
+              "description": "Рассмотрите физические, когнитивные и социальные изменения подросткового возраста, включая формирование идентичности и влияние сверстников",
+              "keyConcepts": [
+                "Половое созревание",
+                "Формирование идентичности",
+                "Эрик Эриксон",
+                "Влияние сверстников",
+                "Подростковый эгоцентризм",
+                "Период становления взрослости"
+              ]
+            },
+            "zh": {
+              "name": "青春期",
+              "description": "考察青春期的身体、认知和社会变化，包括身份形成和同伴影响",
+              "keyConcepts": [
+                "青春期",
+                "身份形成",
+                "埃里克·埃里克森",
+                "同伴影响",
+                "青少年自我中心主义",
+                "成年初显期"
+              ]
+            },
+            "es": {
+              "name": "Adolescencia",
+              "description": "Examina los cambios físicos, cognitivos y sociales de la adolescencia, incluyendo la formación de la identidad y la influencia de los pares",
+              "keyConcepts": [
+                "Pubertad",
+                "Formación de identidad",
+                "Erik Erikson",
+                "Influencia de los pares",
+                "Egocentrismo adolescente",
+                "Adultez emergente"
+              ]
+            },
+            "de": {
+              "name": "Jugendalter",
+              "description": "Untersuchen Sie die körperlichen, kognitiven und sozialen Veränderungen in der Adoleszenz, einschließlich Identitätsentwicklung und Einfluss Gleichaltriger",
+              "keyConcepts": [
+                "Pubertät",
+                "Identitätsbildung",
+                "Erik Erikson",
+                "Peergruppen-Einfluss",
+                "Adoleszenter Egozentrismus",
+                "Emerging Adulthood"
+              ]
+            },
+            "fr": {
+              "name": "L'adolescence",
+              "description": "Étudiez le développement pubertaire, la formation de l'identité, le développement moral de Kohlberg et les enjeux psychosociaux de l'adolescence",
+              "keyConcepts": [
+                "Puberté",
+                "Formation de l'identité",
+                "Erik Erikson",
+                "Influence des pairs",
+                "Égocentrisme adolescent",
+                "Adulte émergent"
+              ]
+            },
+            "ja": {
+              "name": "青年期",
+              "description": "思春期の身体的変化、アイデンティティ形成、仲間関係、青年期の認知発達を理解する",
+              "keyConcepts": [
+                "思春期",
+                "アイデンティティ形成",
+                "エリク・エリクソン",
+                "仲間の影響",
+                "青年期の自己中心性",
+                "成人移行期"
+              ]
+            },
+            "cs": {
+              "name": "Vývojová psychologie",
+              "description": "Sledujte kognitivní, emoční a sociální vývoj od dětství přes dospívání po stáří",
+              "keyConcepts": [
+                "Puberta",
+                "Formování identity",
+                "Erik Erikson",
+                "Vliv vrstevníků",
+                "Adolescentní egocentrismus",
+                "Vynořující se dospělost"
+              ]
+            },
+            "hi": {
+              "name": "किशोरावस्था",
+              "description": "किशोरावस्था के शारीरिक, संज्ञानात्मक और सामाजिक परिवर्तनों की जाँच करें, जिसमें पहचान निर्माण और साथी प्रभाव शामिल हैं",
+              "keyConcepts": [
+                "यौवनारंभ",
+                "पहचान निर्माण",
+                "एरिक एरिक्सन",
+                "साथियों का प्रभाव",
+                "किशोर आत्मकेंद्रितता",
+                "उभरती वयस्कता"
+              ]
+            },
+            "ar": {
+              "name": "المراهقة",
+              "description": "افحص التغيرات الجسدية والمعرفية والاجتماعية في المراهقة، بما في ذلك تكوين الهوية وتأثير الأقران",
+              "keyConcepts": [
+                "البلوغ",
+                "تشكُّل الهوية",
+                "إريك إريكسون",
+                "تأثير الأقران",
+                "التمركز حول الذات في المراهقة",
+                "الرشد الناشئ"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Puberty",
+            "Identity formation",
+            "Erik Erikson",
+            "Peer influence",
+            "Adolescent egocentrism",
+            "Emerging adulthood"
+          ]
+        },
+        {
+          "id": "adulthood-and-aging",
+          "translations": {
+            "en": {
+              "name": "Adulthood & Aging",
+              "description": "Explore the psychological challenges and changes of adulthood, midlife transitions, and the aging process",
+              "keyConcepts": [
+                "Emerging adulthood",
+                "Midlife transition",
+                "Cognitive aging",
+                "Successful aging",
+                "Crystallized intelligence",
+                "Fluid intelligence"
+              ]
+            },
+            "ru": {
+              "name": "Взрослость и старение",
+              "description": "Изучите психологические вызовы и изменения взрослости, переходы среднего возраста и процесс старения",
+              "keyConcepts": [
+                "Период становления взрослости",
+                "Кризис среднего возраста",
+                "Когнитивное старение",
+                "Успешное старение",
+                "Кристаллизованный интеллект",
+                "Текучий интеллект"
+              ]
+            },
+            "zh": {
+              "name": "成年期与衰老",
+              "description": "探索成年期的心理挑战和变化、中年转型以及衰老过程",
+              "keyConcepts": [
+                "成年初显期",
+                "中年转折",
+                "认知老化",
+                "成功老龄化",
+                "晶体智力",
+                "流体智力"
+              ]
+            },
+            "es": {
+              "name": "Adultez y envejecimiento",
+              "description": "Explora los desafíos psicológicos y los cambios de la adultez, las transiciones de la mediana edad y el proceso de envejecimiento",
+              "keyConcepts": [
+                "Adultez emergente",
+                "Transición de la mediana edad",
+                "Envejecimiento cognitivo",
+                "Envejecimiento exitoso",
+                "Inteligencia cristalizada",
+                "Inteligencia fluida"
+              ]
+            },
+            "de": {
+              "name": "Erwachsenenalter und Altern",
+              "description": "Erkunden Sie die psychologischen Herausforderungen und Veränderungen des Erwachsenenalters, des Übergangs in der Lebensmitte und des Alterns",
+              "keyConcepts": [
+                "Emerging Adulthood",
+                "Midlife-Transition",
+                "Kognitives Altern",
+                "Erfolgreiches Altern",
+                "Kristalline Intelligenz",
+                "Fluide Intelligenz"
+              ]
+            },
+            "fr": {
+              "name": "L'âge adulte et le vieillissement",
+              "description": "Explorez le développement à l'âge adulte : transitions de vie, changements cognitifs, vieillissement et développement psychosocial d'Erikson",
+              "keyConcepts": [
+                "Adulte émergent",
+                "Transition du milieu de vie",
+                "Vieillissement cognitif",
+                "Vieillissement réussi",
+                "Intelligence cristallisée",
+                "Intelligence fluide"
+              ]
+            },
+            "ja": {
+              "name": "成人期と老化",
+              "description": "成人期の発達課題、中年期の変化、認知的老化、成功的老化の要因を学ぶ",
+              "keyConcepts": [
+                "成人移行期",
+                "中年期の転換",
+                "認知的老化",
+                "サクセスフル・エイジング",
+                "結晶性知能",
+                "流動性知能"
+              ]
+            },
+            "cs": {
+              "name": "Jazyk a myšlení",
+              "description": "Analyzujte vztah mezi jazykem a myšlením, vývoj jazyka a kognitivní procesy řešení problémů",
+              "keyConcepts": [
+                "Vynořující se dospělost",
+                "Přechod středního věku",
+                "Kognitivní stárnutí",
+                "Úspěšné stárnutí",
+                "Krystalizovaná inteligence",
+                "Fluidní inteligence"
+              ]
+            },
+            "hi": {
+              "name": "वयस्कता और वृद्धावस्था",
+              "description": "वयस्कता की मनोवैज्ञानिक चुनौतियों और परिवर्तनों, मध्यजीवन संक्रमणों और वृद्धावस्था प्रक्रिया का अन्वेषण करें",
+              "keyConcepts": [
+                "उभरती वयस्कता",
+                "मध्य-जीवन संक्रमण",
+                "संज्ञानात्मक वृद्धावस्था",
+                "सफल वृद्धावस्था",
+                "क्रिस्टलीय बुद्धि",
+                "तरल बुद्धि"
+              ]
+            },
+            "ar": {
+              "name": "الرشد والشيخوخة",
+              "description": "استكشف التحديات والتغيرات النفسية في مرحلة الرشد وتحولات منتصف العمر وعملية التقدّم في السن",
+              "keyConcepts": [
+                "الرشد الناشئ",
+                "أزمة منتصف العمر",
+                "الشيخوخة المعرفية",
+                "الشيخوخة الناجحة",
+                "الذكاء المتبلور",
+                "الذكاء السائل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Emerging adulthood",
+            "Midlife transition",
+            "Cognitive aging",
+            "Successful aging",
+            "Crystallized intelligence",
+            "Fluid intelligence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-psychology",
+      "translations": {
+        "en": {
+          "name": "Social Psychology",
+          "description": "Investigate how the presence and behavior of others influence our thoughts, feelings, and actions"
+        },
+        "ru": {
+          "name": "Социальная психология",
+          "description": "Исследуйте, как присутствие и поведение других людей влияют на наши мысли, чувства и действия"
+        },
+        "zh": {
+          "name": "社会心理学",
+          "description": "研究他人的存在和行为如何影响我们的思想、情感和行为"
+        },
+        "es": {
+          "name": "Psicología social",
+          "description": "Investiga cómo la presencia y el comportamiento de los demás influyen en nuestros pensamientos, sentimientos y acciones"
+        },
+        "de": {
+          "name": "Sozialpsychologie",
+          "description": "Analysieren Sie, wie die Anwesenheit anderer Menschen Gedanken, Gefühle und Verhalten beeinflusst, von Konformität und Gehorsam bis zu Vorurteilen und prosozialem Verhalten"
+        },
+        "fr": {
+          "name": "Psychologie sociale",
+          "description": "Explorez l'influence sociale sur le comportement : conformité, obéissance, attitudes, préjugés et dynamique de groupe"
+        },
+        "ja": {
+          "name": "社会心理学",
+          "description": "社会的認知、態度、集団行動、同調と服従、偏見と差別の心理学を学ぶ"
+        },
+        "cs": {
+          "name": "Osobnost a duševní zdraví",
+          "description": "Studujte teorie osobnosti, psychické poruchy a přístupy k jejich léčbě"
+        },
+        "hi": {
+          "name": "सामाजिक मनोविज्ञान",
+          "description": "जाँच करें कि दूसरों की उपस्थिति और व्यवहार हमारे विचारों, भावनाओं और कार्यों को कैसे प्रभावित करते हैं"
+        },
+        "ar": {
+          "name": "علم النفس الاجتماعي",
+          "description": "ادرس كيف تؤثر المواقف الاجتماعية في الأفكار والمشاعر والسلوكيات: المطابقة والإقناع والتحيز وديناميكيات الجماعة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "social-influence",
+          "translations": {
+            "en": {
+              "name": "Social Influence",
+              "description": "Learn how conformity, obedience, and compliance shape behavior in social contexts",
+              "keyConcepts": [
+                "Conformity",
+                "Asch experiments",
+                "Milgram experiment",
+                "Obedience",
+                "Compliance techniques",
+                "Normative social influence",
+                "Informational social influence"
+              ]
+            },
+            "ru": {
+              "name": "Социальное влияние",
+              "description": "Узнайте, как конформизм, подчинение и уступчивость формируют поведение в социальных контекстах",
+              "keyConcepts": [
+                "Конформизм",
+                "Эксперименты Аша",
+                "Эксперимент Милгрэма",
+                "Послушание",
+                "Техники уступчивости",
+                "Нормативное социальное влияние",
+                "Информационное социальное влияние"
+              ]
+            },
+            "zh": {
+              "name": "社会影响",
+              "description": "了解从众、服从和依从如何在社会情境中塑造行为",
+              "keyConcepts": [
+                "从众",
+                "阿希实验",
+                "米尔格拉姆实验",
+                "服从",
+                "顺从技术",
+                "规范性社会影响",
+                "信息性社会影响"
+              ]
+            },
+            "es": {
+              "name": "Influencia social",
+              "description": "Aprende cómo la conformidad, la obediencia y la complacencia moldean el comportamiento en contextos sociales",
+              "keyConcepts": [
+                "Conformidad",
+                "Experimentos de Asch",
+                "Experimento de Milgram",
+                "Obediencia",
+                "Técnicas de cumplimiento",
+                "Influencia social normativa",
+                "Influencia social informativa"
+              ]
+            },
+            "de": {
+              "name": "Sozialer Einfluss",
+              "description": "Lernen Sie, wie Konformität, Gehorsam und Compliance das Verhalten in sozialen Kontexten formen",
+              "keyConcepts": [
+                "Konformität",
+                "Asch-Experimente",
+                "Milgram-Experiment",
+                "Gehorsam",
+                "Compliance-Techniken",
+                "Normativer sozialer Einfluss",
+                "Informationeller sozialer Einfluss"
+              ]
+            },
+            "fr": {
+              "name": "L'influence sociale",
+              "description": "Étudiez la conformité, l'obéissance, la soumission à l'autorité de Milgram, la facilitation sociale et la paresse sociale",
+              "keyConcepts": [
+                "Conformité",
+                "Expériences d'Asch",
+                "Expérience de Milgram",
+                "Obéissance",
+                "Techniques d'influence",
+                "Influence sociale normative",
+                "Influence sociale informationnelle"
+              ]
+            },
+            "ja": {
+              "name": "社会的影響",
+              "description": "同調、服従、社会的促進、集団行動のダイナミクスを学ぶ",
+              "keyConcepts": [
+                "同調",
+                "アッシュの実験",
+                "ミルグラム実験",
+                "服従",
+                "承諾誘導技法",
+                "規範的社会的影響",
+                "情報的社会的影響"
+              ]
+            },
+            "cs": {
+              "name": "Teorie osobnosti",
+              "description": "Porovnejte psychodynamické, rysové, humanistické a sociálně-kognitivní přístupy k osobnosti",
+              "keyConcepts": [
+                "Konformita",
+                "Aschovy experimenty",
+                "Milgramův experiment",
+                "Poslušnost",
+                "Techniky vyhovění",
+                "Normativní sociální vliv",
+                "Informační sociální vliv"
+              ]
+            },
+            "hi": {
+              "name": "सामाजिक प्रभाव",
+              "description": "जानें कि अनुरूपता, आज्ञापालन और अनुपालन सामाजिक संदर्भों में व्यवहार को कैसे आकार देते हैं",
+              "keyConcepts": [
+                "अनुरूपता",
+                "ऐश प्रयोग",
+                "मिलग्रैम प्रयोग",
+                "आज्ञापालन",
+                "अनुपालन तकनीकें",
+                "आदर्शात्मक सामाजिक प्रभाव",
+                "सूचनात्मक सामाजिक प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "التأثير الاجتماعي",
+              "description": "تعلّم كيف تشكّل المسايرة والطاعة والامتثال السلوك في السياقات الاجتماعية",
+              "keyConcepts": [
+                "الامتثال",
+                "تجارب آش",
+                "تجربة ميلغرام",
+                "الطاعة",
+                "أساليب الإذعان",
+                "التأثير الاجتماعي المعياري",
+                "التأثير الاجتماعي المعلوماتي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Conformity",
+            "Asch experiments",
+            "Milgram experiment",
+            "Obedience",
+            "Compliance techniques",
+            "Normative social influence",
+            "Informational social influence"
+          ]
+        },
+        {
+          "id": "attitudes-and-persuasion",
+          "translations": {
+            "en": {
+              "name": "Attitudes & Persuasion",
+              "description": "Understand how attitudes form and change, and the psychological principles behind effective persuasion",
+              "keyConcepts": [
+                "Attitude formation",
+                "Cognitive dissonance",
+                "Persuasion",
+                "Elaboration likelihood model",
+                "Central route",
+                "Peripheral route",
+                "Foot-in-the-door technique"
+              ]
+            },
+            "ru": {
+              "name": "Установки и убеждение",
+              "description": "Поймите, как формируются и изменяются установки, и психологические принципы эффективного убеждения",
+              "keyConcepts": [
+                "Формирование установок",
+                "Когнитивный диссонанс",
+                "Убеждение",
+                "Модель вероятности обдумывания",
+                "Центральный путь",
+                "Периферийный путь",
+                "Техника «нога в двери»"
+              ]
+            },
+            "zh": {
+              "name": "态度与说服",
+              "description": "理解态度如何形成和改变，以及有效说服背后的心理学原理",
+              "keyConcepts": [
+                "态度形成",
+                "认知失调",
+                "说服",
+                "精细加工可能性模型",
+                "中心路径",
+                "外围路径",
+                "登门槛技术"
+              ]
+            },
+            "es": {
+              "name": "Actitudes y persuasión",
+              "description": "Comprende cómo se forman y cambian las actitudes, y los principios psicológicos detrás de la persuasión efectiva",
+              "keyConcepts": [
+                "Formación de actitudes",
+                "Disonancia cognitiva",
+                "Persuasión",
+                "Modelo de probabilidad de elaboración",
+                "Ruta central",
+                "Ruta periférica",
+                "Técnica del pie en la puerta"
+              ]
+            },
+            "de": {
+              "name": "Einstellungen und Überzeugung",
+              "description": "Verstehen Sie, wie Einstellungen entstehen, sich ändern und das Verhalten beeinflussen, sowie zentrale und periphere Wege der Überzeugung",
+              "keyConcepts": [
+                "Einstellungsbildung",
+                "Kognitive Dissonanz",
+                "Überzeugung",
+                "Elaboration-Likelihood-Modell",
+                "Zentraler Weg",
+                "Peripherer Weg",
+                "Fuß-in-der-Tür-Technik"
+              ]
+            },
+            "fr": {
+              "name": "Attitudes et persuasion",
+              "description": "Analysez la formation et le changement des attitudes, la dissonance cognitive de Festinger, les techniques de persuasion et la théorie de l'attribution",
+              "keyConcepts": [
+                "Formation des attitudes",
+                "Dissonance cognitive",
+                "Persuasion",
+                "Modèle de la probabilité d'élaboration",
+                "Voie centrale",
+                "Voie périphérique",
+                "Technique du pied dans la porte"
+              ]
+            },
+            "ja": {
+              "name": "態度と説得",
+              "description": "態度の形成と変容、認知的不協和理論、説得の心理学を理解する",
+              "keyConcepts": [
+                "態度形成",
+                "認知的不協和",
+                "説得",
+                "精緻化見込みモデル",
+                "中心ルート",
+                "周辺ルート",
+                "フット・イン・ザ・ドア技法"
+              ]
+            },
+            "cs": {
+              "name": "Psychické poruchy",
+              "description": "Prozkoumejte klasifikaci, příčiny a projevy hlavních psychických poruch",
+              "keyConcepts": [
+                "Formování postojů",
+                "Kognitivní disonance",
+                "Přesvědčování",
+                "Model pravděpodobnosti zpracování",
+                "Centrální cesta",
+                "Periferní cesta",
+                "Technika nohy ve dveřích"
+              ]
+            },
+            "hi": {
+              "name": "अभिवृत्तियाँ और अनुनय",
+              "description": "समझें कि अभिवृत्तियाँ कैसे बनती और बदलती हैं, और प्रभावी अनुनय के पीछे के मनोवैज्ञानिक सिद्धांत",
+              "keyConcepts": [
+                "अभिवृत्ति निर्माण",
+                "संज्ञानात्मक विसंवाद",
+                "प्रत्यायन",
+                "विस्तारण संभावना मॉडल",
+                "केंद्रीय मार्ग",
+                "परिधीय मार्ग",
+                "दरवाज़े में पैर तकनीक"
+              ]
+            },
+            "ar": {
+              "name": "الاتجاهات والإقناع",
+              "description": "ادرس كيف تتشكّل الاتجاهات وتتغيّر ونظرية التنافر المعرفي ونماذج الإقناع",
+              "keyConcepts": [
+                "تكوين الاتجاهات",
+                "التنافر المعرفي",
+                "الإقناع",
+                "نموذج احتمالية التفصيل",
+                "المسار المركزي",
+                "المسار المحيطي",
+                "تقنية القدم في الباب"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Attitude formation",
+            "Cognitive dissonance",
+            "Persuasion",
+            "Elaboration likelihood model",
+            "Central route",
+            "Peripheral route",
+            "Foot-in-the-door technique"
+          ]
+        },
+        {
+          "id": "group-behavior",
+          "translations": {
+            "en": {
+              "name": "Group Behavior",
+              "description": "Examine how being in a group affects individual performance, decision-making, and behavior",
+              "keyConcepts": [
+                "Social facilitation",
+                "Social loafing",
+                "Groupthink",
+                "Deindividuation",
+                "Group polarization",
+                "Bystander effect"
+              ]
+            },
+            "ru": {
+              "name": "Групповое поведение",
+              "description": "Рассмотрите, как принадлежность к группе влияет на индивидуальную продуктивность, принятие решений и поведение",
+              "keyConcepts": [
+                "Социальная фасилитация",
+                "Социальная леность",
+                "Групповое мышление",
+                "Деиндивидуация",
+                "Групповая поляризация",
+                "Эффект свидетеля"
+              ]
+            },
+            "zh": {
+              "name": "群体行为",
+              "description": "考察身处群体中如何影响个人表现、决策和行为",
+              "keyConcepts": [
+                "社会促进",
+                "社会懈怠",
+                "群体思维",
+                "去个体化",
+                "群体极化",
+                "旁观者效应"
+              ]
+            },
+            "es": {
+              "name": "Comportamiento grupal",
+              "description": "Examina cómo pertenecer a un grupo afecta el rendimiento individual, la toma de decisiones y el comportamiento",
+              "keyConcepts": [
+                "Facilitación social",
+                "Holgazanería social",
+                "Pensamiento grupal",
+                "Desindividuación",
+                "Polarización grupal",
+                "Efecto espectador"
+              ]
+            },
+            "de": {
+              "name": "Gruppenverhalten",
+              "description": "Untersuchen Sie, wie Gruppenzugehörigkeit die individuelle Leistung, Entscheidungsfindung und das Verhalten beeinflusst",
+              "keyConcepts": [
+                "Soziale Erleichterung",
+                "Soziales Faulenzen",
+                "Gruppendenken",
+                "Deindividuation",
+                "Gruppenpolarisierung",
+                "Bystander-Effekt"
+              ]
+            },
+            "fr": {
+              "name": "Le comportement de groupe",
+              "description": "Explorez la dynamique de groupe, la pensée de groupe, la polarisation, le leadership et la prise de décision collective",
+              "keyConcepts": [
+                "Facilitation sociale",
+                "Paresse sociale",
+                "Pensée de groupe",
+                "Désindividuation",
+                "Polarisation de groupe",
+                "Effet spectateur"
+              ]
+            },
+            "ja": {
+              "name": "集団行動",
+              "description": "集団意思決定、社会的手抜き、集団極性化、集団思考の現象を学ぶ",
+              "keyConcepts": [
+                "社会的促進",
+                "社会的手抜き",
+                "集団思考",
+                "没個性化",
+                "集団極性化",
+                "傍観者効果"
+              ]
+            },
+            "cs": {
+              "name": "Psychoterapie a léčba",
+              "description": "Porovnejte hlavní terapeutické přístupy: kognitivně-behaviorální, psychodynamický a humanistický",
+              "keyConcepts": [
+                "Sociální facilitace",
+                "Sociální zahálení",
+                "Skupinové myšlení",
+                "Deindividuace",
+                "Skupinová polarizace",
+                "Efekt přihlížejícího"
+              ]
+            },
+            "hi": {
+              "name": "समूह व्यवहार",
+              "description": "जाँच करें कि समूह में होना व्यक्तिगत प्रदर्शन, निर्णय-निर्माण और व्यवहार को कैसे प्रभावित करता है",
+              "keyConcepts": [
+                "सामाजिक सुसाध्यकरण",
+                "सामाजिक आलस्य",
+                "समूह-विचार",
+                "विव्यक्तिकरण",
+                "समूह ध्रुवीकरण",
+                "दर्शक प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "سلوك الجماعة",
+              "description": "افحص كيف يؤثر الانتماء إلى جماعة في الأداء الفردي وصنع القرار والسلوك",
+              "keyConcepts": [
+                "التيسير الاجتماعي",
+                "التكاسل الاجتماعي",
+                "التفكير الجماعي",
+                "انحلال الفردية",
+                "الاستقطاب الجماعي",
+                "تأثير المارة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Social facilitation",
+            "Social loafing",
+            "Groupthink",
+            "Deindividuation",
+            "Group polarization",
+            "Bystander effect"
+          ]
+        },
+        {
+          "id": "prejudice-and-discrimination",
+          "translations": {
+            "en": {
+              "name": "Prejudice & Discrimination",
+              "description": "Analyze the roots of prejudice, the nature of stereotypes, and strategies for reducing discrimination",
+              "keyConcepts": [
+                "Stereotypes",
+                "Prejudice",
+                "Discrimination",
+                "Implicit bias",
+                "Reducing prejudice",
+                "In-group and out-group",
+                "Scapegoat theory"
+              ]
+            },
+            "ru": {
+              "name": "Предубеждения и дискриминация",
+              "description": "Проанализируйте корни предубеждений, природу стереотипов и стратегии снижения дискриминации",
+              "keyConcepts": [
+                "Стереотипы",
+                "Предубеждение",
+                "Дискриминация",
+                "Имплицитное предубеждение",
+                "Снижение предубеждений",
+                "Ингруппа и аутгруппа",
+                "Теория козла отпущения"
+              ]
+            },
+            "zh": {
+              "name": "偏见与歧视",
+              "description": "分析偏见的根源、刻板印象的本质以及减少歧视的策略",
+              "keyConcepts": [
+                "刻板印象",
+                "偏见",
+                "歧视",
+                "内隐偏见",
+                "减少偏见",
+                "内群体和外群体",
+                "替罪羊理论"
+              ]
+            },
+            "es": {
+              "name": "Prejuicio y discriminación",
+              "description": "Analiza las raíces del prejuicio, la naturaleza de los estereotipos y las estrategias para reducir la discriminación",
+              "keyConcepts": [
+                "Estereotipos",
+                "Prejuicio",
+                "Discriminación",
+                "Sesgo implícito",
+                "Reducción de prejuicios",
+                "Endogrupo y exogrupo",
+                "Teoría del chivo expiatorio"
+              ]
+            },
+            "de": {
+              "name": "Vorurteile und Diskriminierung",
+              "description": "Analysieren Sie die Wurzeln von Vorurteilen, die Natur von Stereotypen und Strategien zur Verringerung von Diskriminierung",
+              "keyConcepts": [
+                "Stereotype",
+                "Vorurteil",
+                "Diskriminierung",
+                "Impliziter Bias",
+                "Vorurteilsreduktion",
+                "Eigengruppe und Fremdgruppe",
+                "Sündenbocktheorie"
+              ]
+            },
+            "fr": {
+              "name": "Préjugés et discrimination",
+              "description": "Étudiez les origines des préjugés, les stéréotypes, la discrimination et les stratégies de réduction des préjugés intergroupes",
+              "keyConcepts": [
+                "Stéréotypes",
+                "Préjugé",
+                "Discrimination",
+                "Biais implicite",
+                "Réduction des préjugés",
+                "Endogroupe et exogroupe",
+                "Théorie du bouc émissaire"
+              ]
+            },
+            "ja": {
+              "name": "偏見と差別",
+              "description": "偏見の認知的・社会的起源、ステレオタイプ、差別、偏見低減の方法を理解する",
+              "keyConcepts": [
+                "ステレオタイプ",
+                "偏見",
+                "差別",
+                "潜在的偏見",
+                "偏見の低減",
+                "内集団と外集団",
+                "スケープゴート理論"
+              ]
+            },
+            "cs": {
+              "name": "Stres a zvládání",
+              "description": "Pochopte psychologii stresu, jeho dopady na zdraví a strategie zvládání",
+              "keyConcepts": [
+                "Stereotypy",
+                "Předsudek",
+                "Diskriminace",
+                "Implicitní předpojatost",
+                "Snižování předsudků",
+                "Vnitřní a vnější skupina",
+                "Teorie obětního beránka"
+              ]
+            },
+            "hi": {
+              "name": "पूर्वाग्रह और भेदभाव",
+              "description": "पूर्वाग्रह की जड़ों, रूढ़धारणाओं की प्रकृति और भेदभाव को कम करने की रणनीतियों का विश्लेषण करें",
+              "keyConcepts": [
+                "रूढ़धारणाएँ",
+                "पूर्वाग्रह",
+                "भेदभाव",
+                "अंतर्निहित पूर्वाग्रह",
+                "पूर्वाग्रह न्यूनीकरण",
+                "अंतर्समूह और बहिर्समूह",
+                "बलि का बकरा सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "التحيّز والتمييز",
+              "description": "افحص الجذور النفسية للقوالب النمطية والتحيّز والتمييز واستراتيجيات تقليلها",
+              "keyConcepts": [
+                "القوالب النمطية",
+                "التحيز",
+                "التمييز",
+                "التحيز الضمني",
+                "الحد من التحيز",
+                "المجموعة الداخلية والخارجية",
+                "نظرية كبش الفداء"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Stereotypes",
+            "Prejudice",
+            "Discrimination",
+            "Implicit bias",
+            "Reducing prejudice",
+            "In-group and out-group",
+            "Scapegoat theory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psychological-disorders-and-therapy",
+      "translations": {
+        "en": {
+          "name": "Psychological Disorders & Therapy",
+          "description": "Understand the classification, causes, and treatment of major psychological disorders"
+        },
+        "ru": {
+          "name": "Психологические расстройства и терапия",
+          "description": "Поймите классификацию, причины и лечение основных психологических расстройств"
+        },
+        "zh": {
+          "name": "心理障碍与治疗",
+          "description": "理解主要心理障碍的分类、成因和治疗方法"
+        },
+        "es": {
+          "name": "Trastornos psicológicos y terapia",
+          "description": "Comprende la clasificación, las causas y el tratamiento de los principales trastornos psicológicos"
+        },
+        "de": {
+          "name": "Psychische Störungen und Therapie",
+          "description": "Verstehen Sie die Klassifikation, Ursachen und Behandlung der wichtigsten psychischen Störungen"
+        },
+        "fr": {
+          "name": "Troubles psychologiques et thérapies",
+          "description": "Étudiez les principaux troubles mentaux, leurs critères diagnostiques et les approches thérapeutiques contemporaines"
+        },
+        "ja": {
+          "name": "心理的障害と治療",
+          "description": "主要な心理的障害の理解と、さまざまな治療アプローチを学ぶ"
+        },
+        "cs": {
+          "name": "Sociální psychologie",
+          "description": "Zkoumejte, jak sociální prostředí ovlivňuje myšlení, cítění a chování jednotlivce"
+        },
+        "hi": {
+          "name": "मनोवैज्ञानिक विकार और चिकित्सा",
+          "description": "प्रमुख मनोवैज्ञानिक विकारों के वर्गीकरण, कारणों और उपचार को समझें"
+        },
+        "ar": {
+          "name": "الاضطرابات النفسية والعلاج",
+          "description": "افهم تصنيف الاضطرابات النفسية الرئيسية وأسبابها وعلاجها"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "defining-psychological-disorders",
+          "translations": {
+            "en": {
+              "name": "Defining Psychological Disorders",
+              "description": "Learn how psychological disorders are defined, classified, and understood through different models",
+              "keyConcepts": [
+                "Abnormality criteria",
+                "DSM-5",
+                "Medical model",
+                "Biopsychosocial model",
+                "Stigma",
+                "Cultural considerations"
+              ]
+            },
+            "ru": {
+              "name": "Определение психологических расстройств",
+              "description": "Узнайте, как психологические расстройства определяются, классифицируются и понимаются через различные модели",
+              "keyConcepts": [
+                "Критерии аномальности",
+                "DSM-5",
+                "Медицинская модель",
+                "Биопсихосоциальная модель",
+                "Стигма",
+                "Культурные аспекты"
+              ]
+            },
+            "zh": {
+              "name": "界定心理障碍",
+              "description": "学习如何通过不同模型定义、分类和理解心理障碍",
+              "keyConcepts": [
+                "异常标准",
+                "DSM-5",
+                "医学模型",
+                "生物-心理-社会模型",
+                "污名化",
+                "文化考量"
+              ]
+            },
+            "es": {
+              "name": "Definición de trastornos psicológicos",
+              "description": "Aprende cómo se definen, clasifican y comprenden los trastornos psicológicos a través de diferentes modelos",
+              "keyConcepts": [
+                "Criterios de anormalidad",
+                "DSM-5",
+                "Modelo médico",
+                "Modelo biopsicosocial",
+                "Estigma",
+                "Consideraciones culturales"
+              ]
+            },
+            "de": {
+              "name": "Definition psychischer Störungen",
+              "description": "Lernen Sie, wie psychische Störungen definiert, klassifiziert und durch verschiedene Modelle verstanden werden",
+              "keyConcepts": [
+                "Kriterien der Abnormität",
+                "DSM-5",
+                "Medizinisches Modell",
+                "Biopsychosoziales Modell",
+                "Stigma",
+                "Kulturelle Aspekte"
+              ]
+            },
+            "fr": {
+              "name": "Définir les troubles psychologiques",
+              "description": "Explorez les critères de définition des troubles mentaux, le DSM-5, les modèles explicatifs et la stigmatisation des maladies mentales",
+              "keyConcepts": [
+                "Critères d'anormalité",
+                "DSM-5",
+                "Modèle médical",
+                "Modèle biopsychosocial",
+                "Stigmatisation",
+                "Considérations culturelles"
+              ]
+            },
+            "ja": {
+              "name": "心理的障害の定義",
+              "description": "心理的障害の定義基準、DSMの概要、精神障害の分類体系を理解する",
+              "keyConcepts": [
+                "異常の基準",
+                "DSM-5",
+                "医学モデル",
+                "生物心理社会モデル",
+                "スティグマ",
+                "文化的配慮"
+              ]
+            },
+            "cs": {
+              "name": "Sociální kognice a postoje",
+              "description": "Studujte, jak si vytváříme dojmy o druhých, atribuční procesy a formování postojů",
+              "keyConcepts": [
+                "Kritéria abnormality",
+                "DSM-5",
+                "Medicínský model",
+                "Biopsychosociální model",
+                "Stigma",
+                "Kulturní aspekty"
+              ]
+            },
+            "hi": {
+              "name": "मनोवैज्ञानिक विकारों की परिभाषा",
+              "description": "जानें कि मनोवैज्ञानिक विकारों को कैसे परिभाषित, वर्गीकृत और विभिन्न मॉडलों के माध्यम से समझा जाता है",
+              "keyConcepts": [
+                "असामान्यता मानदंड",
+                "DSM-5",
+                "चिकित्सा मॉडल",
+                "जैव-मनो-सामाजिक मॉडल",
+                "कलंक",
+                "सांस्कृतिक विचार"
+              ]
+            },
+            "ar": {
+              "name": "تعريف الاضطرابات النفسية",
+              "description": "تعلّم كيف تُعرَّف الاضطرابات النفسية وتُصنَّف وتُفهم من خلال نماذج مختلفة",
+              "keyConcepts": [
+                "معايير الشذوذ",
+                "DSM-5",
+                "النموذج الطبي",
+                "النموذج البيونفسي الاجتماعي",
+                "الوصمة",
+                "الاعتبارات الثقافية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Abnormality criteria",
+            "DSM-5",
+            "Medical model",
+            "Biopsychosocial model",
+            "Stigma",
+            "Cultural considerations"
+          ]
+        },
+        {
+          "id": "anxiety-disorders",
+          "translations": {
+            "en": {
+              "name": "Anxiety Disorders",
+              "description": "Study the various anxiety disorders, their symptoms, causes, and the psychological mechanisms behind excessive fear and worry",
+              "keyConcepts": [
+                "Generalized anxiety disorder",
+                "Phobias",
+                "Panic disorder",
+                "Obsessive-compulsive disorder",
+                "Post-traumatic stress disorder",
+                "Agoraphobia"
+              ]
+            },
+            "ru": {
+              "name": "Тревожные расстройства",
+              "description": "Изучите различные тревожные расстройства, их симптомы, причины и психологические механизмы чрезмерного страха и беспокойства",
+              "keyConcepts": [
+                "Генерализованное тревожное расстройство",
+                "Фобии",
+                "Паническое расстройство",
+                "Обсессивно-компульсивное расстройство",
+                "Посттравматическое стрессовое расстройство",
+                "Агорафобия"
+              ]
+            },
+            "zh": {
+              "name": "焦虑障碍",
+              "description": "研究各种焦虑障碍、其症状、成因以及过度恐惧和担忧背后的心理机制",
+              "keyConcepts": [
+                "广泛性焦虑障碍",
+                "恐惧症",
+                "惊恐障碍",
+                "强迫症",
+                "创伤后应激障碍",
+                "广场恐惧症"
+              ]
+            },
+            "es": {
+              "name": "Trastornos de ansiedad",
+              "description": "Estudia los diversos trastornos de ansiedad, sus síntomas, causas y los mecanismos psicológicos detrás del miedo y la preocupación excesivos",
+              "keyConcepts": [
+                "Trastorno de ansiedad generalizada",
+                "Fobias",
+                "Trastorno de pánico",
+                "Trastorno obsesivo-compulsivo",
+                "Trastorno de estrés postraumático",
+                "Agorafobia"
+              ]
+            },
+            "de": {
+              "name": "Angststörungen",
+              "description": "Studieren Sie die verschiedenen Angststörungen, ihre Symptome, Ursachen und die psychologischen Mechanismen hinter übermäßiger Furcht und Sorge",
+              "keyConcepts": [
+                "Generalisierte Angststörung",
+                "Phobien",
+                "Panikstörung",
+                "Zwangsstörung",
+                "Posttraumatische Belastungsstörung",
+                "Agoraphobie"
+              ]
+            },
+            "fr": {
+              "name": "Les troubles anxieux",
+              "description": "Étudiez les troubles d'anxiété généralisée, de panique, les phobies, le TOC et le SSPT : symptômes, causes et traitements",
+              "keyConcepts": [
+                "Trouble anxieux généralisé",
+                "Phobies",
+                "Trouble panique",
+                "Trouble obsessionnel-compulsif",
+                "Trouble de stress post-traumatique",
+                "Agoraphobie"
+              ]
+            },
+            "ja": {
+              "name": "不安障害",
+              "description": "全般性不安障害、パニック障害、恐怖症、強迫性障害の症状と原因を学ぶ",
+              "keyConcepts": [
+                "全般性不安障害",
+                "恐怖症",
+                "パニック障害",
+                "強迫性障害",
+                "心的外傷後ストレス障害",
+                "広場恐怖症"
+              ]
+            },
+            "cs": {
+              "name": "Konformita a poslušnost",
+              "description": "Prozkoumejte experimenty Asche a Milgrama a sílu sociálního vlivu na chování",
+              "keyConcepts": [
+                "Generalizovaná úzkostná porucha",
+                "Fobie",
+                "Panická porucha",
+                "Obsedantně-kompulzivní porucha",
+                "Posttraumatická stresová porucha",
+                "Agorafobie"
+              ]
+            },
+            "hi": {
+              "name": "चिंता विकार",
+              "description": "विभिन्न चिंता विकारों, उनके लक्षणों, कारणों और अत्यधिक भय तथा चिंता के पीछे के मनोवैज्ञानिक तंत्रों का अध्ययन करें",
+              "keyConcepts": [
+                "सामान्यीकृत चिंता विकार",
+                "भय-विकृतियाँ",
+                "आतंक विकार",
+                "जुनूनी-बाध्यकारी विकार",
+                "अभिघातज-पश्चात तनाव विकार",
+                "भीड़-भय"
+              ]
+            },
+            "ar": {
+              "name": "اضطرابات القلق",
+              "description": "ادرس اضطرابات القلق المختلفة وأعراضها وأسبابها والآليات النفسية وراء الخوف والقلق المفرطين",
+              "keyConcepts": [
+                "اضطراب القلق المعمم",
+                "الرُّهاب",
+                "اضطراب الهلع",
+                "الوسواس القهري",
+                "اضطراب ما بعد الصدمة",
+                "رُهاب الأماكن المفتوحة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Generalized anxiety disorder",
+            "Phobias",
+            "Panic disorder",
+            "Obsessive-compulsive disorder",
+            "Post-traumatic stress disorder",
+            "Agoraphobia"
+          ]
+        },
+        {
+          "id": "mood-disorders",
+          "translations": {
+            "en": {
+              "name": "Mood Disorders",
+              "description": "Examine depressive and bipolar disorders, their biological and psychological causes, and risk factors",
+              "keyConcepts": [
+                "Major depressive disorder",
+                "Bipolar disorder",
+                "Causes of depression",
+                "Suicide risk factors",
+                "Serotonin hypothesis",
+                "Learned helplessness"
+              ]
+            },
+            "ru": {
+              "name": "Расстройства настроения",
+              "description": "Рассмотрите депрессивные и биполярные расстройства, их биологические и психологические причины и факторы риска",
+              "keyConcepts": [
+                "Большое депрессивное расстройство",
+                "Биполярное расстройство",
+                "Причины депрессии",
+                "Факторы риска суицида",
+                "Серотониновая гипотеза",
+                "Выученная беспомощность"
+              ]
+            },
+            "zh": {
+              "name": "情绪障碍",
+              "description": "考察抑郁症和双相障碍、其生物学和心理学成因以及风险因素",
+              "keyConcepts": [
+                "重性抑郁障碍",
+                "双相障碍",
+                "抑郁原因",
+                "自杀危险因素",
+                "血清素假说",
+                "习得性无助"
+              ]
+            },
+            "es": {
+              "name": "Trastornos del estado de ánimo",
+              "description": "Examina los trastornos depresivos y bipolares, sus causas biológicas y psicológicas y los factores de riesgo",
+              "keyConcepts": [
+                "Trastorno depresivo mayor",
+                "Trastorno bipolar",
+                "Causas de la depresión",
+                "Factores de riesgo de suicidio",
+                "Hipótesis de la serotonina",
+                "Indefensión aprendida"
+              ]
+            },
+            "de": {
+              "name": "Affektive Störungen",
+              "description": "Untersuchen Sie depressive und bipolare Störungen, ihre biologischen und psychologischen Ursachen und Risikofaktoren",
+              "keyConcepts": [
+                "Schwere depressive Störung",
+                "Bipolare Störung",
+                "Ursachen der Depression",
+                "Suizidrisikofaktoren",
+                "Serotonin-Hypothese",
+                "Erlernte Hilflosigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Les troubles de l'humeur",
+              "description": "Analysez la dépression majeure et les troubles bipolaires : symptômes, facteurs biologiques et psychologiques et approches thérapeutiques",
+              "keyConcepts": [
+                "Trouble dépressif majeur",
+                "Trouble bipolaire",
+                "Causes de la dépression",
+                "Facteurs de risque de suicide",
+                "Hypothèse sérotoninergique",
+                "Impuissance apprise"
+              ]
+            },
+            "ja": {
+              "name": "気分障害",
+              "description": "大うつ病性障害と双極性障害の症状、原因、治療法を理解する",
+              "keyConcepts": [
+                "大うつ病性障害",
+                "双極性障害",
+                "うつ病の原因",
+                "自殺の危険因子",
+                "セロトニン仮説",
+                "学習性無力感"
+              ]
+            },
+            "cs": {
+              "name": "Skupinové procesy",
+              "description": "Analyzujte skupinovou dynamiku, skupinové myšlení a rozhodování ve skupinách",
+              "keyConcepts": [
+                "Velká depresivní porucha",
+                "Bipolární porucha",
+                "Příčiny deprese",
+                "Rizikové faktory sebevraždy",
+                "Serotoninová hypotéza",
+                "Naučená bezmocnost"
+              ]
+            },
+            "hi": {
+              "name": "मनोदशा विकार",
+              "description": "अवसादी और द्विध्रुवी विकारों, उनके जैविक और मनोवैज्ञानिक कारणों और जोखिम कारकों की जाँच करें",
+              "keyConcepts": [
+                "प्रमुख अवसादग्रस्तता विकार",
+                "द्विध्रुवी विकार",
+                "अवसाद के कारण",
+                "आत्महत्या जोखिम कारक",
+                "सेरोटोनिन परिकल्पना",
+                "अर्जित निस्सहायता"
+              ]
+            },
+            "ar": {
+              "name": "اضطرابات المزاج",
+              "description": "افحص اضطرابات الاكتئاب والاضطراب ثنائي القطب وأسبابهما البيولوجية والنفسية وعوامل الخطر",
+              "keyConcepts": [
+                "الاضطراب الاكتئابي الرئيسي",
+                "الاضطراب ثنائي القطب",
+                "أسباب الاكتئاب",
+                "عوامل خطر الانتحار",
+                "فرضية السيروتونين",
+                "العجز المتعلَّم"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Major depressive disorder",
+            "Bipolar disorder",
+            "Causes of depression",
+            "Suicide risk factors",
+            "Serotonin hypothesis",
+            "Learned helplessness"
+          ]
+        },
+        {
+          "id": "schizophrenia",
+          "translations": {
+            "en": {
+              "name": "Schizophrenia",
+              "description": "Explore the symptoms, subtypes, and neurobiological basis of schizophrenia spectrum disorders",
+              "keyConcepts": [
+                "Positive symptoms",
+                "Negative symptoms",
+                "Dopamine hypothesis",
+                "Brain abnormalities",
+                "Hallucinations",
+                "Delusions",
+                "Genetic predisposition"
+              ]
+            },
+            "ru": {
+              "name": "Шизофрения",
+              "description": "Изучите симптомы, подтипы и нейробиологические основы расстройств шизофренического спектра",
+              "keyConcepts": [
+                "Позитивные симптомы",
+                "Негативные симптомы",
+                "Дофаминовая гипотеза",
+                "Аномалии мозга",
+                "Галлюцинации",
+                "Бред",
+                "Генетическая предрасположенность"
+              ]
+            },
+            "zh": {
+              "name": "精神分裂症",
+              "description": "探索精神分裂症谱系障碍的症状、亚型和神经生物学基础",
+              "keyConcepts": [
+                "阳性症状",
+                "阴性症状",
+                "多巴胺假说",
+                "脑部异常",
+                "幻觉",
+                "妄想",
+                "遗传易感性"
+              ]
+            },
+            "es": {
+              "name": "Esquizofrenia",
+              "description": "Explora los síntomas, subtipos y bases neurobiológicas de los trastornos del espectro esquizofrénico",
+              "keyConcepts": [
+                "Síntomas positivos",
+                "Síntomas negativos",
+                "Hipótesis dopaminérgica",
+                "Anomalías cerebrales",
+                "Alucinaciones",
+                "Delirios",
+                "Predisposición genética"
+              ]
+            },
+            "de": {
+              "name": "Schizophrenie",
+              "description": "Erkunden Sie die Symptome, Subtypen und neurobiologischen Grundlagen der Schizophrenie-Spektrum-Störungen",
+              "keyConcepts": [
+                "Positivsymptome",
+                "Negativsymptome",
+                "Dopaminhypothese",
+                "Hirnanomalien",
+                "Halluzinationen",
+                "Wahnvorstellungen",
+                "Genetische Prädisposition"
+              ]
+            },
+            "fr": {
+              "name": "La schizophrénie",
+              "description": "Étudiez les symptômes positifs et négatifs de la schizophrénie, les facteurs génétiques et neurobiologiques et les traitements",
+              "keyConcepts": [
+                "Symptômes positifs",
+                "Symptômes négatifs",
+                "Hypothèse dopaminergique",
+                "Anomalies cérébrales",
+                "Hallucinations",
+                "Délires",
+                "Prédisposition génétique"
+              ]
+            },
+            "ja": {
+              "name": "統合失調症",
+              "description": "統合失調症の陽性症状と陰性症状、生物学的・心理社会的要因を学ぶ",
+              "keyConcepts": [
+                "陽性症状",
+                "陰性症状",
+                "ドーパミン仮説",
+                "脳の異常",
+                "幻覚",
+                "妄想",
+                "遺伝的素因"
+              ]
+            },
+            "cs": {
+              "name": "Předsudky a agrese",
+              "description": "Zkoumejte kořeny předsudků, diskriminace a agresivního chování a cesty k jejich překonání",
+              "keyConcepts": [
+                "Pozitivní příznaky",
+                "Negativní příznaky",
+                "Dopaminová hypotéza",
+                "Mozkové abnormality",
+                "Halucinace",
+                "Bludy",
+                "Genetická predispozice"
+              ]
+            },
+            "hi": {
+              "name": "सिज़ोफ्रेनिया",
+              "description": "सिज़ोफ्रेनिया स्पेक्ट्रम विकारों के लक्षणों, उपप्रकारों और तंत्रिकाजैविक आधार का अन्वेषण करें",
+              "keyConcepts": [
+                "सकारात्मक लक्षण",
+                "नकारात्मक लक्षण",
+                "डोपामिन परिकल्पना",
+                "मस्तिष्क असामान्यताएँ",
+                "मतिभ्रम",
+                "भ्रांतियाँ",
+                "आनुवंशिक प्रवृत्ति"
+              ]
+            },
+            "ar": {
+              "name": "الفصام",
+              "description": "استكشف أعراض الفصام وأنواعه الفرعية والأسس العصبية البيولوجية لاضطرابات الطيف الفصامي",
+              "keyConcepts": [
+                "الأعراض الإيجابية",
+                "الأعراض السلبية",
+                "فرضية الدوبامين",
+                "شذوذ الدماغ",
+                "الهلوسات",
+                "الأوهام",
+                "الاستعداد الوراثي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Positive symptoms",
+            "Negative symptoms",
+            "Dopamine hypothesis",
+            "Brain abnormalities",
+            "Hallucinations",
+            "Delusions",
+            "Genetic predisposition"
+          ]
+        },
+        {
+          "id": "therapy-and-treatment",
+          "translations": {
+            "en": {
+              "name": "Therapy & Treatment",
+              "description": "Survey the major approaches to treating psychological disorders, from psychotherapy to biomedical interventions",
+              "keyConcepts": [
+                "Psychotherapy",
+                "Cognitive-behavioral therapy",
+                "Psychoanalysis",
+                "Medications",
+                "Biomedical therapies",
+                "Humanistic therapy",
+                "Group therapy",
+                "Evidence-based practice"
+              ]
+            },
+            "ru": {
+              "name": "Терапия и лечение",
+              "description": "Обзор основных подходов к лечению психологических расстройств — от психотерапии до биомедицинских вмешательств",
+              "keyConcepts": [
+                "Психотерапия",
+                "Когнитивно-поведенческая терапия",
+                "Психоанализ",
+                "Лекарственные препараты",
+                "Биомедицинские методы лечения",
+                "Гуманистическая терапия",
+                "Групповая терапия",
+                "Доказательная практика"
+              ]
+            },
+            "zh": {
+              "name": "治疗方法",
+              "description": "概览治疗心理障碍的主要方法，从心理治疗到生物医学干预",
+              "keyConcepts": [
+                "心理治疗",
+                "认知行为疗法",
+                "精神分析",
+                "药物治疗",
+                "生物医学疗法",
+                "人本主义疗法",
+                "团体治疗",
+                "循证实践"
+              ]
+            },
+            "es": {
+              "name": "Terapia y tratamiento",
+              "description": "Panorama de los principales enfoques para el tratamiento de trastornos psicológicos, desde la psicoterapia hasta las intervenciones biomédicas",
+              "keyConcepts": [
+                "Psicoterapia",
+                "Terapia cognitivo-conductual",
+                "Psicoanálisis",
+                "Medicamentos",
+                "Terapias biomédicas",
+                "Terapia humanista",
+                "Terapia de grupo",
+                "Práctica basada en evidencia"
+              ]
+            },
+            "de": {
+              "name": "Therapie und Behandlung",
+              "description": "Vergleichen Sie die wichtigsten psychotherapeutischen Ansätze und biologischen Behandlungsmethoden für psychische Störungen",
+              "keyConcepts": [
+                "Psychotherapie",
+                "Kognitive Verhaltenstherapie",
+                "Psychoanalyse",
+                "Medikamente",
+                "Biomedizinische Therapien",
+                "Humanistische Therapie",
+                "Gruppentherapie",
+                "Evidenzbasierte Praxis"
+              ]
+            },
+            "fr": {
+              "name": "Thérapies et traitements",
+              "description": "Comparez les psychothérapies : approches psychodynamique, cognitivo-comportementale, humaniste, les traitements biomédicaux et les pratiques fondées sur les preuves",
+              "keyConcepts": [
+                "Psychothérapie",
+                "Thérapie cognitivo-comportementale",
+                "Psychanalyse",
+                "Médicaments",
+                "Thérapies biomédicales",
+                "Thérapie humaniste",
+                "Thérapie de groupe",
+                "Pratique fondée sur les preuves"
+              ]
+            },
+            "ja": {
+              "name": "心理療法と治療",
+              "description": "精神力動療法、認知行動療法、人間性心理療法、薬物療法の原理と方法を理解する",
+              "keyConcepts": [
+                "心理療法",
+                "認知行動療法",
+                "精神分析",
+                "薬物療法",
+                "生物医学的治療",
+                "人間性心理療法",
+                "集団療法",
+                "エビデンスに基づく実践"
+              ]
+            },
+            "cs": {
+              "name": "Terapie a léčba",
+              "description": "Porovnejte hlavní terapeutické přístupy a jejich účinnost při léčbě psychických poruch",
+              "keyConcepts": [
+                "Psychoterapie",
+                "Kognitivně-behaviorální terapie",
+                "Psychoanalýza",
+                "Léky",
+                "Biomedicínské terapie",
+                "Humanistická terapie",
+                "Skupinová terapie",
+                "Praxe založená na důkazech"
+              ]
+            },
+            "hi": {
+              "name": "चिकित्सा और उपचार",
+              "description": "मनोवैज्ञानिक विकारों के उपचार के प्रमुख दृष्टिकोणों का सर्वेक्षण करें, मनोचिकित्सा से लेकर जैव-चिकित्सा हस्तक्षेपों तक",
+              "keyConcepts": [
+                "मनोचिकित्सा",
+                "संज्ञानात्मक-व्यवहारात्मक चिकित्सा",
+                "मनोविश्लेषण",
+                "औषधियाँ",
+                "जैव-चिकित्सीय उपचार",
+                "मानवतावादी चिकित्सा",
+                "समूह चिकित्सा",
+                "साक्ष्य-आधारित अभ्यास"
+              ]
+            },
+            "ar": {
+              "name": "العلاج والمعالجة",
+              "description": "استعرض المقاربات الرئيسية لعلاج الاضطرابات النفسية، من العلاج النفسي إلى التدخلات الطبية الحيوية",
+              "keyConcepts": [
+                "العلاج النفسي",
+                "العلاج المعرفي السلوكي",
+                "التحليل النفسي",
+                "الأدوية",
+                "العلاجات الطبية الحيوية",
+                "العلاج الإنساني",
+                "العلاج الجماعي",
+                "الممارسة القائمة على الأدلة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 40,
+          "keyConcepts": [
+            "Psychotherapy",
+            "Cognitive-behavioral therapy",
+            "Psychoanalysis",
+            "Medications",
+            "Biomedical therapies",
+            "Humanistic therapy",
+            "Group therapy",
+            "Evidence-based practice"
+          ]
+        }
+      ]
+    }
+  ]
+}

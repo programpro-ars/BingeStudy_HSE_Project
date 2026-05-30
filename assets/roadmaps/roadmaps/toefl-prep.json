@@ -1,0 +1,2637 @@
+{
+  "id": "toefl-prep",
+  "translations": {
+    "en": {
+      "name": "TOEFL Prep",
+      "description": "Master the grammar, vocabulary, reading comprehension, and academic writing skills tested on the TOEFL iBT"
+    },
+    "ru": {
+      "name": "Подготовка к TOEFL",
+      "description": "Освойте грамматику, лексику, понимание текстов и академическое письмо для TOEFL iBT"
+    },
+    "zh": {
+      "name": "托福备考",
+      "description": "掌握托福iBT考试中测试的语法、词汇、阅读理解和学术写作技能"
+    },
+    "es": {
+      "name": "Preparación para el TOEFL",
+      "description": "Domina la gramática, el vocabulario, la comprensión lectora y las habilidades de escritura académica evaluadas en el TOEFL iBT"
+    },
+    "de": {
+      "name": "TOEFL-Vorbereitung",
+      "description": "Meistern Sie Grammatik, Wortschatz, Leseverständnis und akademische Schreibfähigkeiten für den TOEFL iBT"
+    },
+    "fr": {
+      "name": "Préparation au TOEFL",
+      "description": "Maîtrisez la grammaire, le vocabulaire, la compréhension écrite et les compétences en rédaction académique évalués au TOEFL iBT"
+    },
+    "ja": {
+      "name": "TOEFL対策",
+      "description": "TOEFL iBTで出題される文法、語彙、読解力、アカデミックライティングのスキルを習得する"
+    },
+    "cs": {
+      "name": "Příprava na TOEFL",
+      "description": "Komplexní příprava na test TOEFL iBT zahrnující čtení, poslech, mluvení a psaní s testovými strategiemi"
+    },
+    "hi": {
+      "name": "TOEFL तैयारी",
+      "description": "TOEFL iBT में परीक्षित व्याकरण, शब्दावली, पठन बोध और शैक्षणिक लेखन कौशल में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "التحضير لاختبار TOEFL",
+      "description": "أتقن القواعد النحوية والمفردات والفهم القرائي ومهارات الكتابة الأكاديمية المُختبَرة في اختبار TOEFL iBT"
+    }
+  },
+  "category": "Exams",
+  "iconEmoji": "🎓",
+  "iconImage": "assets/roadmaps/icons/toefl-prep.png",
+  "estimatedHours": 50,
+  "difficulty": "Intermediate",
+  "tags": [
+    "TOEFL",
+    "English",
+    "language proficiency",
+    "iBT",
+    "academic English",
+    "test prep",
+    "ETS"
+  ],
+  "sections": [
+    {
+      "id": "toefl-overview",
+      "translations": {
+        "en": {
+          "name": "Test Overview & Format",
+          "description": "Understand the TOEFL iBT structure, scoring system, question types, and key strategies"
+        },
+        "ru": {
+          "name": "Обзор и формат теста",
+          "description": "Разберитесь в структуре TOEFL iBT, системе оценок, типах вопросов и ключевых стратегиях"
+        },
+        "zh": {
+          "name": "考试概览与格式",
+          "description": "了解托福iBT结构、评分系统、题型和关键策略"
+        },
+        "es": {
+          "name": "Panorama y formato del examen",
+          "description": "Comprende la estructura del TOEFL iBT, el sistema de puntuación, los tipos de preguntas y las estrategias clave"
+        },
+        "de": {
+          "name": "Testübersicht und Format",
+          "description": "Verstehen Sie die Struktur des TOEFL iBT, das Bewertungssystem, die Fragetypen und die wichtigsten Strategien"
+        },
+        "fr": {
+          "name": "Présentation et format de l'examen",
+          "description": "Comprenez la structure du TOEFL iBT, le système de notation, les types de questions et les stratégies essentielles"
+        },
+        "ja": {
+          "name": "試験の概要と形式",
+          "description": "TOEFL iBTの構成、採点システム、出題形式、重要な戦略を理解する"
+        },
+        "cs": {
+          "name": "Přehled TOEFL a strategie",
+          "description": "Pochopte strukturu testu TOEFL iBT, bodování a obecné strategie pro úspěšné složení"
+        },
+        "hi": {
+          "name": "परीक्षा अवलोकन और प्रारूप",
+          "description": "TOEFL iBT की संरचना, स्कोरिंग प्रणाली, प्रश्न प्रकारों और प्रमुख रणनीतियों को समझें"
+        },
+        "ar": {
+          "name": "نظرة عامة على الاختبار وشكله",
+          "description": "افهم بنية اختبار TOEFL iBT ونظام التسجيل وأنواع الأسئلة والاستراتيجيات الأساسية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "toefl-format-scoring",
+          "translations": {
+            "en": {
+              "name": "Format, Scoring & Question Types",
+              "description": "Learn the four TOEFL iBT sections, the 0-120 scoring scale, time limits, and all question formats you will encounter",
+              "keyConcepts": [
+                "TOEFL iBT four sections",
+                "scoring scale 0-120",
+                "section time limits",
+                "reading question formats",
+                "writing task types",
+                "score validity period"
+              ]
+            },
+            "ru": {
+              "name": "Формат, оценка и типы вопросов",
+              "description": "Изучите четыре секции TOEFL iBT, шкалу 0-120, лимиты времени и все форматы вопросов",
+              "keyConcepts": [
+                "Четыре раздела TOEFL iBT",
+                "шкала оценки 0–120",
+                "временные лимиты разделов",
+                "форматы вопросов по чтению",
+                "типы письменных заданий",
+                "срок действия результатов"
+              ]
+            },
+            "zh": {
+              "name": "格式、评分与题型",
+              "description": "了解托福四个部分、0-120评分、时间限制和所有题型",
+              "keyConcepts": [
+                "TOEFL iBT四个部分",
+                "评分量表0-120",
+                "各部分时间限制",
+                "阅读题型",
+                "写作任务类型",
+                "成绩有效期"
+              ]
+            },
+            "es": {
+              "name": "Formato, puntuación y tipos de preguntas",
+              "description": "Conoce las cuatro secciones del TOEFL iBT, la escala de 0-120, los límites de tiempo y todos los formatos de preguntas que encontrarás",
+              "keyConcepts": [
+                "Cuatro secciones del TOEFL iBT",
+                "escala de puntuación 0-120",
+                "límites de tiempo por sección",
+                "formatos de preguntas de lectura",
+                "tipos de tareas de escritura",
+                "período de validez de la puntuación"
+              ]
+            },
+            "de": {
+              "name": "Format, Bewertung und Fragetypen",
+              "description": "Lernen Sie die vier TOEFL-iBT-Sektionen, die Bewertungsskala 0-120, Zeitlimits und alle vorkommenden Aufgabenformate kennen",
+              "keyConcepts": [
+                "Vier Abschnitte des TOEFL iBT",
+                "Bewertungsskala 0–120",
+                "Zeitlimits der Abschnitte",
+                "Formate der Lesefragen",
+                "Schreibaufgabentypen",
+                "Gültigkeitsdauer der Ergebnisse"
+              ]
+            },
+            "fr": {
+              "name": "Format, notation et types de questions",
+              "description": "Découvrez les quatre sections du TOEFL iBT, l'échelle de notation 0-120, les limites de temps et tous les formats de questions que vous rencontrerez",
+              "keyConcepts": [
+                "Quatre sections du TOEFL iBT",
+                "échelle de notation 0-120",
+                "limites de temps par section",
+                "formats de questions de lecture",
+                "types de tâches d'écriture",
+                "durée de validité du score"
+              ]
+            },
+            "ja": {
+              "name": "形式・採点・出題タイプ",
+              "description": "TOEFL iBTの4セクション、0〜120の採点スケール、時間制限、すべての出題形式を学ぶ",
+              "keyConcepts": [
+                "TOEFL iBTの4セクション",
+                "スコア範囲0〜120",
+                "セクションごとの制限時間",
+                "リーディングの出題形式",
+                "ライティングの課題タイプ",
+                "スコアの有効期間"
+              ]
+            },
+            "cs": {
+              "name": "Struktura testu TOEFL",
+              "description": "Seznamte se s formátem, sekcemi a bodovacím systémem testu TOEFL iBT",
+              "keyConcepts": [
+                "Čtyři sekce TOEFL iBT",
+                "hodnoticí škála 0–120",
+                "časové limity sekcí",
+                "formáty otázek ke čtení",
+                "typy písemných úloh",
+                "doba platnosti skóre"
+              ]
+            },
+            "hi": {
+              "name": "प्रारूप, स्कोरिंग और प्रश्न प्रकार",
+              "description": "TOEFL iBT के चार अनुभाग, 0-120 स्कोरिंग पैमाना, समय सीमा और आपके सामने आने वाले सभी प्रश्न प्रारूप जानें",
+              "keyConcepts": [
+                "TOEFL iBT के चार खंड",
+                "स्कोरिंग स्केल 0-120",
+                "खंड समय सीमा",
+                "पठन प्रश्न प्रारूप",
+                "लेखन कार्य प्रकार",
+                "अंक वैधता अवधि"
+              ]
+            },
+            "ar": {
+              "name": "الشكل والتسجيل وأنواع الأسئلة",
+              "description": "تعرّف على أقسام TOEFL iBT الأربعة ومقياس التسجيل 0-120 والحدود الزمنية وجميع أشكال الأسئلة التي ستواجهها",
+              "keyConcepts": [
+                "أقسام TOEFL iBT الأربعة",
+                "مقياس التقييم 0-120",
+                "الحدود الزمنية للأقسام",
+                "أنماط أسئلة القراءة",
+                "أنواع مهام الكتابة",
+                "فترة صلاحية الدرجة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "TOEFL iBT four sections",
+            "scoring scale 0-120",
+            "section time limits",
+            "reading question formats",
+            "writing task types",
+            "score validity period"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "toefl-academic-vocabulary",
+      "translations": {
+        "en": {
+          "name": "Academic Vocabulary",
+          "description": "Build the essential academic vocabulary that appears frequently on the TOEFL across all sections"
+        },
+        "ru": {
+          "name": "Академическая лексика",
+          "description": "Наращивайте академическую лексику, часто встречающуюся во всех секциях TOEFL"
+        },
+        "zh": {
+          "name": "学术词汇",
+          "description": "积累托福各部分中高频出现的核心学术词汇"
+        },
+        "es": {
+          "name": "Vocabulario académico",
+          "description": "Amplía el vocabulario académico esencial que aparece frecuentemente en el TOEFL en todas las secciones"
+        },
+        "de": {
+          "name": "Akademischer Wortschatz",
+          "description": "Bauen Sie den grundlegenden akademischen Wortschatz auf, der in allen Sektionen des TOEFL häufig vorkommt"
+        },
+        "fr": {
+          "name": "Vocabulaire académique",
+          "description": "Constituez le vocabulaire académique essentiel qui apparaît fréquemment dans toutes les sections du TOEFL"
+        },
+        "ja": {
+          "name": "アカデミック語彙",
+          "description": "TOEFLの全セクションで頻出する必須のアカデミック語彙を身につける"
+        },
+        "cs": {
+          "name": "TOEFL čtení",
+          "description": "Zdokonalte dovednosti čtení akademických textů a strategie pro sekci Reading"
+        },
+        "hi": {
+          "name": "शैक्षणिक शब्दावली",
+          "description": "TOEFL के सभी अनुभागों में बार-बार आने वाली आवश्यक शैक्षणिक शब्दावली बनाएँ"
+        },
+        "ar": {
+          "name": "المفردات الأكاديمية",
+          "description": "ابنِ المفردات الأكاديمية الأساسية التي تظهر بشكل متكرر في جميع أقسام TOEFL"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "toefl-awl-core",
+          "translations": {
+            "en": {
+              "name": "Academic Word List — Core",
+              "description": "Master the most frequent academic words from the AWL that appear across TOEFL reading and writing passages",
+              "keyConcepts": [
+                "analyze",
+                "approach",
+                "concept",
+                "constitute",
+                "context",
+                "derive",
+                "establish",
+                "evident",
+                "factor",
+                "indicate",
+                "occur",
+                "principle",
+                "significant",
+                "theory",
+                "variable"
+              ]
+            },
+            "ru": {
+              "name": "Академический список слов — базовый",
+              "description": "Освойте самые частотные академические слова из AWL, встречающиеся в текстах TOEFL",
+              "keyConcepts": [
+                "анализировать",
+                "подход",
+                "концепция",
+                "составлять",
+                "контекст",
+                "извлекать",
+                "устанавливать",
+                "очевидный",
+                "фактор",
+                "указывать",
+                "происходить",
+                "принцип",
+                "значительный",
+                "теория",
+                "переменная"
+              ]
+            },
+            "zh": {
+              "name": "学术词汇表 — 核心",
+              "description": "掌握学术词汇表中最高频的核心词汇",
+              "keyConcepts": [
+                "分析",
+                "方法",
+                "概念",
+                "构成",
+                "语境",
+                "推导",
+                "建立",
+                "明显的",
+                "因素",
+                "表明",
+                "发生",
+                "原则",
+                "重要的",
+                "理论",
+                "变量"
+              ]
+            },
+            "es": {
+              "name": "Lista de palabras académicas — Nivel básico",
+              "description": "Domina las palabras académicas más frecuentes del AWL que aparecen en los textos de lectura y escritura del TOEFL",
+              "keyConcepts": [
+                "analizar",
+                "enfoque",
+                "concepto",
+                "constituir",
+                "contexto",
+                "derivar",
+                "establecer",
+                "evidente",
+                "factor",
+                "indicar",
+                "ocurrir",
+                "principio",
+                "significativo",
+                "teoría",
+                "variable"
+              ]
+            },
+            "de": {
+              "name": "Akademische Wortliste — Grundstufe",
+              "description": "Meistern Sie die häufigsten akademischen Wörter der AWL, die in TOEFL-Lese- und Schreibtexten vorkommen",
+              "keyConcepts": [
+                "analysieren",
+                "Ansatz",
+                "Konzept",
+                "bilden",
+                "Kontext",
+                "ableiten",
+                "etablieren",
+                "offensichtlich",
+                "Faktor",
+                "anzeigen",
+                "auftreten",
+                "Prinzip",
+                "bedeutend",
+                "Theorie",
+                "Variable"
+              ]
+            },
+            "fr": {
+              "name": "Liste de vocabulaire académique — Niveau fondamental",
+              "description": "Maîtrisez les mots académiques les plus fréquents de l'AWL qui apparaissent dans les passages de lecture et d'écriture du TOEFL",
+              "keyConcepts": [
+                "analyser",
+                "approche",
+                "concept",
+                "constituer",
+                "contexte",
+                "dériver",
+                "établir",
+                "évident",
+                "facteur",
+                "indiquer",
+                "survenir",
+                "principe",
+                "significatif",
+                "théorie",
+                "variable"
+              ]
+            },
+            "ja": {
+              "name": "アカデミック語彙リスト — 基礎",
+              "description": "TOEFLのリーディングとライティングで出現するAWLの最頻出アカデミック語彙を習得する",
+              "keyConcepts": [
+                "分析する",
+                "アプローチ",
+                "概念",
+                "構成する",
+                "文脈",
+                "導出する",
+                "確立する",
+                "明白な",
+                "要因",
+                "示す",
+                "起こる",
+                "原理",
+                "重要な",
+                "理論",
+                "変数"
+              ]
+            },
+            "cs": {
+              "name": "Typy otázek ve čtení",
+              "description": "Osvojte si různé typy otázek v sekci čtení a strategie pro jejich řešení",
+              "keyConcepts": [
+                "analyzovat",
+                "přístup",
+                "koncept",
+                "tvořit",
+                "kontext",
+                "odvodit",
+                "ustanovit",
+                "zjevný",
+                "faktor",
+                "naznačovat",
+                "nastat",
+                "princip",
+                "významný",
+                "teorie",
+                "proměnná"
+              ]
+            },
+            "hi": {
+              "name": "शैक्षणिक शब्द सूची — मूल",
+              "description": "TOEFL पठन और लेखन गद्यांशों में दिखने वाले AWL के सबसे अधिक बारंबार शैक्षणिक शब्दों में महारत हासिल करें",
+              "keyConcepts": [
+                "विश्लेषण करना",
+                "दृष्टिकोण",
+                "अवधारणा",
+                "गठित करना",
+                "संदर्भ",
+                "व्युत्पन्न करना",
+                "स्थापित करना",
+                "स्पष्ट",
+                "कारक",
+                "इंगित करना",
+                "घटित होना",
+                "सिद्धांत",
+                "महत्वपूर्ण",
+                "सिद्धांत",
+                "चर"
+              ]
+            },
+            "ar": {
+              "name": "قائمة الكلمات الأكاديمية — المستوى الأساسي",
+              "description": "أتقن أكثر الكلمات الأكاديمية تكراراً من قائمة AWL التي تظهر في نصوص القراءة والكتابة في TOEFL",
+              "keyConcepts": [
+                "يحلل",
+                "نهج",
+                "مفهوم",
+                "يشكّل",
+                "سياق",
+                "يستمد",
+                "يؤسس",
+                "واضح",
+                "عامل",
+                "يشير",
+                "يحدث",
+                "مبدأ",
+                "مهم",
+                "نظرية",
+                "متغيّر"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "analyze",
+            "approach",
+            "concept",
+            "constitute",
+            "context",
+            "derive",
+            "establish",
+            "evident",
+            "factor",
+            "indicate",
+            "occur",
+            "principle",
+            "significant",
+            "theory",
+            "variable"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-awl-advanced",
+          "translations": {
+            "en": {
+              "name": "Academic Word List — Advanced",
+              "description": "Expand your vocabulary with higher-level academic words and less common but important AWL terms",
+              "keyConcepts": [
+                "adjacent",
+                "albeit",
+                "commodity",
+                "concurrent",
+                "contemporary",
+                "diminish",
+                "empirical",
+                "implicit",
+                "integrity",
+                "paradigm",
+                "phenomenon",
+                "predominant",
+                "subsidiary",
+                "coherent",
+                "analogous"
+              ]
+            },
+            "ru": {
+              "name": "Академический список слов — продвинутый",
+              "description": "Расширьте словарный запас продвинутыми академическими словами и редкими терминами AWL",
+              "keyConcepts": [
+                "смежный",
+                "хотя",
+                "товар",
+                "одновременный",
+                "современный",
+                "уменьшать",
+                "эмпирический",
+                "неявный",
+                "целостность",
+                "парадигма",
+                "явление",
+                "преобладающий",
+                "дочерний",
+                "связный",
+                "аналогичный"
+              ]
+            },
+            "zh": {
+              "name": "学术词汇表 — 高级",
+              "description": "扩展高级学术词汇和不太常见但重要的学术词汇",
+              "keyConcepts": [
+                "相邻的",
+                "尽管",
+                "商品",
+                "同时的",
+                "当代的",
+                "减少",
+                "实证的",
+                "隐含的",
+                "完整性",
+                "范式",
+                "现象",
+                "主导的",
+                "附属的",
+                "连贯的",
+                "类似的"
+              ]
+            },
+            "es": {
+              "name": "Lista de palabras académicas — Nivel avanzado",
+              "description": "Amplía tu vocabulario con palabras académicas de nivel superior y términos menos comunes pero importantes del AWL",
+              "keyConcepts": [
+                "adyacente",
+                "aunque",
+                "producto",
+                "concurrente",
+                "contemporáneo",
+                "disminuir",
+                "empírico",
+                "implícito",
+                "integridad",
+                "paradigma",
+                "fenómeno",
+                "predominante",
+                "subsidiario",
+                "coherente",
+                "análogo"
+              ]
+            },
+            "de": {
+              "name": "Akademische Wortliste — Fortgeschritten",
+              "description": "Erweitern Sie Ihren Wortschatz um akademische Begriffe höherer Stufe und weniger geläufige, aber wichtige AWL-Termini",
+              "keyConcepts": [
+                "angrenzend",
+                "obgleich",
+                "Rohstoff",
+                "gleichzeitig",
+                "zeitgenössisch",
+                "verringern",
+                "empirisch",
+                "implizit",
+                "Integrität",
+                "Paradigma",
+                "Phänomen",
+                "vorherrschend",
+                "untergeordnet",
+                "kohärent",
+                "analog"
+              ]
+            },
+            "fr": {
+              "name": "Liste de vocabulaire académique — Niveau avancé",
+              "description": "Enrichissez votre vocabulaire avec des termes académiques de niveau supérieur et des mots moins courants mais importants de l'AWL",
+              "keyConcepts": [
+                "adjacent",
+                "quoique",
+                "produit de base",
+                "concurrent",
+                "contemporain",
+                "diminuer",
+                "empirique",
+                "implicite",
+                "intégrité",
+                "paradigme",
+                "phénomène",
+                "prédominant",
+                "subsidiaire",
+                "cohérent",
+                "analogue"
+              ]
+            },
+            "ja": {
+              "name": "アカデミック語彙リスト — 上級",
+              "description": "上級レベルのアカデミック語彙とAWLの重要だがやや低頻度の用語で語彙を拡充する",
+              "keyConcepts": [
+                "隣接する",
+                "〜ではあるが",
+                "商品",
+                "同時の",
+                "現代の",
+                "減少する",
+                "実証的な",
+                "暗黙の",
+                "完全性",
+                "パラダイム",
+                "現象",
+                "支配的な",
+                "補助的な",
+                "首尾一貫した",
+                "類似の"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění akademickým textům",
+              "description": "Zdokonalte dovednosti aktivního čtení, identifikace hlavní myšlenky a struktury textu",
+              "keyConcepts": [
+                "sousední",
+                "ačkoli",
+                "komodita",
+                "souběžný",
+                "současný",
+                "zmenšit",
+                "empirický",
+                "implicitní",
+                "integrita",
+                "paradigma",
+                "fenomén",
+                "převládající",
+                "dceřiný",
+                "koherentní",
+                "analogický"
+              ]
+            },
+            "hi": {
+              "name": "शैक्षणिक शब्द सूची — उन्नत",
+              "description": "उच्च-स्तरीय शैक्षणिक शब्दों और कम सामान्य लेकिन महत्वपूर्ण AWL शब्दों के साथ अपनी शब्दावली का विस्तार करें",
+              "keyConcepts": [
+                "सटा हुआ",
+                "यद्यपि",
+                "वस्तु",
+                "समवर्ती",
+                "समकालीन",
+                "कम करना",
+                "अनुभवसिद्ध",
+                "अंतर्निहित",
+                "अखंडता",
+                "प्रतिमान",
+                "घटना",
+                "प्रमुख",
+                "सहायक",
+                "सुसंगत",
+                "सदृश"
+              ]
+            },
+            "ar": {
+              "name": "قائمة الكلمات الأكاديمية — المستوى المتقدم",
+              "description": "وسّع مفرداتك بكلمات أكاديمية متقدمة ومصطلحات AWL أقل شيوعاً لكنها مهمة",
+              "keyConcepts": [
+                "مجاور",
+                "وإن",
+                "سلعة",
+                "متزامن",
+                "معاصر",
+                "ينقص",
+                "تجريبي",
+                "ضمني",
+                "نزاهة",
+                "نموذج فكري",
+                "ظاهرة",
+                "سائد",
+                "فرعي",
+                "متماسك",
+                "مماثل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "adjacent",
+            "albeit",
+            "commodity",
+            "concurrent",
+            "contemporary",
+            "diminish",
+            "empirical",
+            "implicit",
+            "integrity",
+            "paradigm",
+            "phenomenon",
+            "predominant",
+            "subsidiary",
+            "coherent",
+            "analogous"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-context-clues",
+          "translations": {
+            "en": {
+              "name": "Vocabulary in Context",
+              "description": "Learn to determine word meaning from context clues, word roots, prefixes, and suffixes — a key TOEFL skill",
+              "keyConcepts": [
+                "context clue types",
+                "Latin and Greek roots",
+                "common prefixes",
+                "common suffixes",
+                "word families",
+                "connotation vs denotation"
+              ]
+            },
+            "ru": {
+              "name": "Лексика в контексте",
+              "description": "Научитесь определять значение слов по контексту, корням, приставкам и суффиксам",
+              "keyConcepts": [
+                "типы контекстных подсказок",
+                "латинские и греческие корни",
+                "распространённые приставки",
+                "распространённые суффиксы",
+                "словообразовательные гнёзда",
+                "коннотация и денотация"
+              ]
+            },
+            "zh": {
+              "name": "语境中的词汇",
+              "description": "学习通过上下文线索、词根、前缀和后缀推断词义——托福核心技能",
+              "keyConcepts": [
+                "语境线索类型",
+                "拉丁和希腊词根",
+                "常见前缀",
+                "常见后缀",
+                "词族",
+                "内涵义与外延义"
+              ]
+            },
+            "es": {
+              "name": "Vocabulario en contexto",
+              "description": "Aprende a determinar el significado de las palabras a partir de pistas contextuales, raíces, prefijos y sufijos, una habilidad clave del TOEFL",
+              "keyConcepts": [
+                "tipos de pistas contextuales",
+                "raíces latinas y griegas",
+                "prefijos comunes",
+                "sufijos comunes",
+                "familias de palabras",
+                "connotación vs. denotación"
+              ]
+            },
+            "de": {
+              "name": "Wortschatz im Kontext",
+              "description": "Lernen Sie, die Wortbedeutung aus Kontexthinweisen, Wortstämmen, Präfixen und Suffixen zu erschließen — eine zentrale TOEFL-Kompetenz",
+              "keyConcepts": [
+                "Arten von Kontexthinweisen",
+                "lateinische und griechische Wurzeln",
+                "häufige Präfixe",
+                "häufige Suffixe",
+                "Wortfamilien",
+                "Konnotation vs. Denotation"
+              ]
+            },
+            "fr": {
+              "name": "Le vocabulaire en contexte",
+              "description": "Apprenez à déterminer le sens des mots grâce aux indices contextuels, aux racines, aux préfixes et aux suffixes — une compétence clé du TOEFL",
+              "keyConcepts": [
+                "types d'indices contextuels",
+                "racines latines et grecques",
+                "préfixes courants",
+                "suffixes courants",
+                "familles de mots",
+                "connotation et dénotation"
+              ]
+            },
+            "ja": {
+              "name": "文脈の中の語彙",
+              "description": "文脈の手がかり、語根、接頭辞、接尾辞から語義を推定する方法を学ぶ（TOEFL必須スキル）",
+              "keyConcepts": [
+                "文脈手がかりの種類",
+                "ラテン語・ギリシャ語の語根",
+                "よく使う接頭辞",
+                "よく使う接尾辞",
+                "語族",
+                "含意と明示的意味"
+              ]
+            },
+            "cs": {
+              "name": "Odvozování a detaily",
+              "description": "Naučte se odpovídat na otázky vyžadující dedukci, hledání detailů a syntézu informací",
+              "keyConcepts": [
+                "typy kontextových nápověd",
+                "latinské a řecké kořeny",
+                "běžné předpony",
+                "běžné přípony",
+                "slovní čeledi",
+                "konotace vs. denotace"
+              ]
+            },
+            "hi": {
+              "name": "संदर्भ में शब्दावली",
+              "description": "संदर्भ संकेतों, शब्द मूलों, उपसर्गों और प्रत्ययों से शब्द अर्थ निर्धारित करना सीखें — एक प्रमुख TOEFL कौशल",
+              "keyConcepts": [
+                "संदर्भ संकेत प्रकार",
+                "लैटिन और ग्रीक मूल",
+                "सामान्य उपसर्ग",
+                "सामान्य प्रत्यय",
+                "शब्द परिवार",
+                "अर्थ-संकेत बनाम अर्थ-निर्देश"
+              ]
+            },
+            "ar": {
+              "name": "المفردات في سياقها",
+              "description": "تعلّم تحديد معنى الكلمة من القرائن السياقية والجذور اللغوية والسوابق واللواحق — مهارة أساسية في TOEFL",
+              "keyConcepts": [
+                "أنواع القرائن السياقية",
+                "الجذور اللاتينية واليونانية",
+                "السوابق الشائعة",
+                "اللواحق الشائعة",
+                "عائلات الكلمات",
+                "الدلالة الإيحائية مقابل الحرفية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "context clue types",
+            "Latin and Greek roots",
+            "common prefixes",
+            "common suffixes",
+            "word families",
+            "connotation vs denotation"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-collocations-idioms",
+          "translations": {
+            "en": {
+              "name": "Collocations & Academic Phrases",
+              "description": "Learn common English collocations and fixed academic phrases used in TOEFL passages and essay writing",
+              "keyConcepts": [
+                "verb-noun collocations",
+                "adjective-noun collocations",
+                "transition phrases",
+                "hedging language",
+                "cause-effect expressions",
+                "comparison expressions"
+              ]
+            },
+            "ru": {
+              "name": "Коллокации и академические фразы",
+              "description": "Изучите распространённые коллокации и устойчивые академические выражения для TOEFL",
+              "keyConcepts": [
+                "глагольно-именные коллокации",
+                "адъективно-именные коллокации",
+                "связующие фразы",
+                "язык смягчения утверждений",
+                "причинно-следственные выражения",
+                "выражения сравнения"
+              ]
+            },
+            "zh": {
+              "name": "搭配与学术短语",
+              "description": "学习托福文章和论文写作中常用的英语搭配和固定学术短语",
+              "keyConcepts": [
+                "动名搭配",
+                "形名搭配",
+                "过渡短语",
+                "模糊限制语",
+                "因果表达",
+                "比较表达"
+              ]
+            },
+            "es": {
+              "name": "Colocaciones y frases académicas",
+              "description": "Aprende las colocaciones comunes del inglés y las frases académicas fijas usadas en los pasajes y ensayos del TOEFL",
+              "keyConcepts": [
+                "colocaciones verbo-sustantivo",
+                "colocaciones adjetivo-sustantivo",
+                "frases de transición",
+                "lenguaje atenuador",
+                "expresiones de causa y efecto",
+                "expresiones de comparación"
+              ]
+            },
+            "de": {
+              "name": "Kollokationen und akademische Wendungen",
+              "description": "Lernen Sie häufige englische Kollokationen und feste akademische Wendungen, die in TOEFL-Texten und Aufsätzen verwendet werden",
+              "keyConcepts": [
+                "Verb-Nomen-Kollokationen",
+                "Adjektiv-Nomen-Kollokationen",
+                "Übergangsphrasen",
+                "Abschwächungssprache",
+                "Ursache-Wirkungs-Ausdrücke",
+                "Vergleichsausdrücke"
+              ]
+            },
+            "fr": {
+              "name": "Collocations et expressions académiques",
+              "description": "Apprenez les collocations anglaises courantes et les expressions académiques figées utilisées dans les passages et les essais du TOEFL",
+              "keyConcepts": [
+                "collocations verbe-nom",
+                "collocations adjectif-nom",
+                "expressions de transition",
+                "langage de nuance",
+                "expressions de cause à effet",
+                "expressions de comparaison"
+              ]
+            },
+            "ja": {
+              "name": "コロケーションとアカデミック表現",
+              "description": "TOEFLの文章やエッセイで使われる英語のコロケーションと定型的なアカデミック表現を学ぶ",
+              "keyConcepts": [
+                "動詞＋名詞のコロケーション",
+                "形容詞＋名詞のコロケーション",
+                "つなぎ表現",
+                "ヘッジング表現",
+                "因果表現",
+                "比較表現"
+              ]
+            },
+            "cs": {
+              "name": "Kolokace a akademické fráze",
+              "description": "Rozšiřte si znalost akademických kolokací a ustálených spojení pro test TOEFL",
+              "keyConcepts": [
+                "slovesně-jmenné kolokace",
+                "adjektivně-jmenné kolokace",
+                "přechodové fráze",
+                "zmírňující jazyk",
+                "příčinně-následkové výrazy",
+                "srovnávací výrazy"
+              ]
+            },
+            "hi": {
+              "name": "सहप्रयोग और शैक्षणिक वाक्यांश",
+              "description": "TOEFL गद्यांशों और निबंध लेखन में प्रयुक्त सामान्य अंग्रेज़ी सहप्रयोग और निश्चित शैक्षणिक वाक्यांश सीखें",
+              "keyConcepts": [
+                "क्रिया-संज्ञा सहप्रयोग",
+                "विशेषण-संज्ञा सहप्रयोग",
+                "संक्रमण वाक्यांश",
+                "सतर्कता भाषा",
+                "कारण-प्रभाव अभिव्यक्तियाँ",
+                "तुलना अभिव्यक्तियाँ"
+              ]
+            },
+            "ar": {
+              "name": "المتلازمات اللفظية والعبارات الأكاديمية",
+              "description": "تعلّم المتلازمات اللفظية الإنجليزية الشائعة والعبارات الأكاديمية الثابتة المستخدمة في نصوص ومقالات TOEFL",
+              "keyConcepts": [
+                "متلازمات فعل-اسم",
+                "متلازمات صفة-اسم",
+                "عبارات الانتقال",
+                "لغة التحفظ",
+                "تعبيرات السبب والنتيجة",
+                "تعبيرات المقارنة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "verb-noun collocations",
+            "adjective-noun collocations",
+            "transition phrases",
+            "hedging language",
+            "cause-effect expressions",
+            "comparison expressions"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "toefl-grammar",
+      "translations": {
+        "en": {
+          "name": "Grammar for TOEFL",
+          "description": "Master the essential English grammar structures tested across TOEFL reading and writing sections"
+        },
+        "ru": {
+          "name": "Грамматика для TOEFL",
+          "description": "Освойте ключевые грамматические конструкции, проверяемые в секциях чтения и письма TOEFL"
+        },
+        "zh": {
+          "name": "托福语法",
+          "description": "掌握托福阅读和写作部分测试的核心英语语法结构"
+        },
+        "es": {
+          "name": "Gramática para el TOEFL",
+          "description": "Domina las estructuras gramaticales esenciales del inglés evaluadas en las secciones de lectura y escritura del TOEFL"
+        },
+        "de": {
+          "name": "Grammatik für den TOEFL",
+          "description": "Meistern Sie die wesentlichen englischen Grammatikstrukturen, die in den Lese- und Schreibsektionen des TOEFL geprüft werden"
+        },
+        "fr": {
+          "name": "Grammaire pour le TOEFL",
+          "description": "Maîtrisez les structures grammaticales essentielles de l'anglais évaluées dans les sections de lecture et d'écriture du TOEFL"
+        },
+        "ja": {
+          "name": "TOEFL文法",
+          "description": "TOEFLのリーディングとライティングで問われる英語の重要文法構造を習得する"
+        },
+        "cs": {
+          "name": "TOEFL poslech",
+          "description": "Trénujte porozumění akademickým přednáškám a konverzacím v sekci Listening"
+        },
+        "hi": {
+          "name": "TOEFL के लिए व्याकरण",
+          "description": "TOEFL पठन और लेखन अनुभागों में परीक्षित आवश्यक अंग्रेज़ी व्याकरण संरचनाओं में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "قواعد اللغة لاختبار TOEFL",
+          "description": "أتقن التراكيب النحوية الإنجليزية الأساسية المُختبَرة في أقسام القراءة والكتابة في TOEFL"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "toefl-verb-tenses",
+          "translations": {
+            "en": {
+              "name": "Verb Tenses & Aspect",
+              "description": "Review all English verb tenses, perfect and progressive aspects, and common tense errors in academic writing",
+              "keyConcepts": [
+                "simple present vs present perfect",
+                "past simple vs past perfect",
+                "future tenses",
+                "progressive aspect",
+                "tense consistency in essays",
+                "stative verbs"
+              ]
+            },
+            "ru": {
+              "name": "Времена и аспекты глагола",
+              "description": "Повторите все времена английского глагола, перфектные и длительные аспекты и типичные ошибки",
+              "keyConcepts": [
+                "простое настоящее и настоящее совершённое",
+                "простое прошедшее и прошедшее совершённое",
+                "будущие времена",
+                "продолженный аспект",
+                "согласование времён в эссе",
+                "глаголы состояния"
+              ]
+            },
+            "zh": {
+              "name": "动词时态与体",
+              "description": "复习所有英语动词时态、完成体和进行体，以及学术写作中的常见时态错误",
+              "keyConcepts": [
+                "一般现在时与现在完成时",
+                "一般过去时与过去完成时",
+                "将来时态",
+                "进行体",
+                "文章中时态的一致性",
+                "状态动词"
+              ]
+            },
+            "es": {
+              "name": "Tiempos verbales y aspecto",
+              "description": "Repasa todos los tiempos verbales del inglés, los aspectos perfecto y progresivo, y los errores temporales comunes en la escritura académica",
+              "keyConcepts": [
+                "presente simple vs. presente perfecto",
+                "pasado simple vs. pasado perfecto",
+                "tiempos futuros",
+                "aspecto progresivo",
+                "consistencia de tiempos en ensayos",
+                "verbos de estado"
+              ]
+            },
+            "de": {
+              "name": "Verbzeiten und Aspekte",
+              "description": "Wiederholen Sie alle englischen Verbzeiten, Perfekt- und Verlaufsformen sowie häufige Zeitfehler im akademischen Schreiben",
+              "keyConcepts": [
+                "Simple Present vs. Present Perfect",
+                "Simple Past vs. Past Perfect",
+                "Futurformen",
+                "Verlaufsform",
+                "Zeitenkonsistenz in Aufsätzen",
+                "Zustandsverben"
+              ]
+            },
+            "fr": {
+              "name": "Temps et aspects verbaux",
+              "description": "Révisez tous les temps verbaux de l'anglais, les aspects accompli et progressif et les erreurs de temps courantes en rédaction académique",
+              "keyConcepts": [
+                "présent simple vs. present perfect",
+                "prétérit vs. plus-que-parfait",
+                "temps du futur",
+                "aspect progressif",
+                "cohérence des temps dans les essais",
+                "verbes d'état"
+              ]
+            },
+            "ja": {
+              "name": "動詞の時制とアスペクト",
+              "description": "英語の全時制、完了形と進行形、アカデミックライティングでの時制エラーを復習する",
+              "keyConcepts": [
+                "現在形と現在完了形",
+                "過去形と過去完了形",
+                "未来時制",
+                "進行形アスペクト",
+                "エッセイでの時制の一貫性",
+                "状態動詞"
+              ]
+            },
+            "cs": {
+              "name": "Akademické přednášky",
+              "description": "Rozvíjejte schopnost porozumět akademickým přednáškám a dělat si efektivní poznámky",
+              "keyConcepts": [
+                "přítomný prostý vs. předpřítomný",
+                "minulý prostý vs. předminulý",
+                "budoucí časy",
+                "průběhový vid",
+                "konzistence časů v eseji",
+                "stavová slovesa"
+              ]
+            },
+            "hi": {
+              "name": "क्रिया काल और पक्ष",
+              "description": "सभी अंग्रेज़ी क्रिया कालों, पूर्ण और प्रगतिशील पक्षों, और शैक्षणिक लेखन में सामान्य काल त्रुटियों की समीक्षा करें",
+              "keyConcepts": [
+                "सामान्य वर्तमान बनाम पूर्ण वर्तमान",
+                "सामान्य भूत बनाम पूर्ण भूत",
+                "भविष्य काल",
+                "प्रगतिशील पक्ष",
+                "निबंध में काल की संगति",
+                "स्थितिवाचक क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "أزمنة الفعل وصيغه",
+              "description": "راجع جميع أزمنة الفعل الإنجليزي والصيغ التامة والمستمرة والأخطاء الشائعة في الكتابة الأكاديمية",
+              "keyConcepts": [
+                "المضارع البسيط مقابل المضارع التام",
+                "الماضي البسيط مقابل الماضي التام",
+                "أزمنة المستقبل",
+                "الجانب الاستمراري",
+                "اتساق الأزمنة في المقالات",
+                "أفعال الحالة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "simple present vs present perfect",
+            "past simple vs past perfect",
+            "future tenses",
+            "progressive aspect",
+            "tense consistency in essays",
+            "stative verbs"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-sentence-structure",
+          "translations": {
+            "en": {
+              "name": "Sentence Structure & Clauses",
+              "description": "Understand complex sentence structures: independent and dependent clauses, relative clauses, and parallelism",
+              "keyConcepts": [
+                "independent vs dependent clauses",
+                "relative clauses who/which/that",
+                "noun clauses",
+                "adverbial clauses",
+                "parallel structure",
+                "sentence fragments and run-ons"
+              ]
+            },
+            "ru": {
+              "name": "Структура предложений и придаточные",
+              "description": "Разберитесь в сложных предложениях: главные и придаточные, относительные и параллелизм",
+              "keyConcepts": [
+                "независимые и зависимые предложения",
+                "относительные придаточные who/which/that",
+                "именные придаточные",
+                "обстоятельственные придаточные",
+                "параллельные конструкции",
+                "фрагменты и слитные предложения"
+              ]
+            },
+            "zh": {
+              "name": "句子结构与从句",
+              "description": "理解复杂句子结构：独立和从属从句、关系从句和平行结构",
+              "keyConcepts": [
+                "独立从句与从属从句",
+                "关系从句who/which/that",
+                "名词性从句",
+                "状语从句",
+                "平行结构",
+                "句子片段与连写句"
+              ]
+            },
+            "es": {
+              "name": "Estructura oracional y cláusulas",
+              "description": "Comprende las estructuras oracionales complejas: cláusulas independientes y subordinadas, cláusulas relativas y paralelismo",
+              "keyConcepts": [
+                "cláusulas independientes y dependientes",
+                "cláusulas relativas who/which/that",
+                "cláusulas sustantivas",
+                "cláusulas adverbiales",
+                "estructura paralela",
+                "fragmentos y oraciones continuas"
+              ]
+            },
+            "de": {
+              "name": "Satzbau und Nebensätze",
+              "description": "Verstehen Sie komplexe Satzstrukturen: Haupt- und Nebensätze, Relativsätze und Parallelkonstruktionen",
+              "keyConcepts": [
+                "Haupt- und Nebensätze",
+                "Relativsätze mit who/which/that",
+                "Substantivsätze",
+                "Adverbialsätze",
+                "Parallelstrukturen",
+                "Satzfragmente und Satzaneinanderreihungen"
+              ]
+            },
+            "fr": {
+              "name": "Structure de la phrase et propositions",
+              "description": "Comprenez les structures de phrases complexes : propositions indépendantes et subordonnées, relatives et parallélisme",
+              "keyConcepts": [
+                "propositions indépendantes et subordonnées",
+                "propositions relatives who/which/that",
+                "propositions nominales",
+                "propositions adverbiales",
+                "structure parallèle",
+                "fragments et phrases continues"
+              ]
+            },
+            "ja": {
+              "name": "文構造と節",
+              "description": "独立節と従属節、関係詞節、並列構造など複文の構造を理解する",
+              "keyConcepts": [
+                "独立節と従属節",
+                "関係節 who/which/that",
+                "名詞節",
+                "副詞節",
+                "並列構造",
+                "文の断片とラン・オン文"
+              ]
+            },
+            "cs": {
+              "name": "Konverzace a diskuse",
+              "description": "Procvičte porozumění kampusovým konverzacím a akademickým diskusím",
+              "keyConcepts": [
+                "hlavní a vedlejší věty",
+                "vztažné věty who/which/that",
+                "jmenné věty",
+                "příslovečné věty",
+                "paralelní struktura",
+                "větné fragmenty a souvětí bez interpunkce"
+              ]
+            },
+            "hi": {
+              "name": "वाक्य संरचना और उपवाक्य",
+              "description": "जटिल वाक्य संरचनाएँ समझें: स्वतंत्र और आश्रित उपवाक्य, संबंधवाचक उपवाक्य और समानांतरता",
+              "keyConcepts": [
+                "स्वतंत्र बनाम आश्रित उपवाक्य",
+                "संबंधवाचक उपवाक्य who/which/that",
+                "संज्ञा उपवाक्य",
+                "क्रियाविशेषण उपवाक्य",
+                "समानांतर संरचना",
+                "वाक्य खंड और अधूरे वाक्य"
+              ]
+            },
+            "ar": {
+              "name": "بنية الجملة والجمل الفرعية",
+              "description": "افهم بنى الجمل المركبة: الجمل المستقلة والتابعة والجمل الوصلية والتوازي",
+              "keyConcepts": [
+                "الجمل المستقلة والتابعة",
+                "جمل الوصل who/which/that",
+                "الجمل الاسمية",
+                "الجمل الظرفية",
+                "التوازي في البنية",
+                "شظايا الجمل والجمل المتصلة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "independent vs dependent clauses",
+            "relative clauses who/which/that",
+            "noun clauses",
+            "adverbial clauses",
+            "parallel structure",
+            "sentence fragments and run-ons"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-modals-conditionals",
+          "translations": {
+            "en": {
+              "name": "Modals, Conditionals & Subjunctive",
+              "description": "Master modal verbs, conditional sentences, and subjunctive mood commonly tested in academic English contexts",
+              "keyConcepts": [
+                "can/could/may/might usage",
+                "must vs have to",
+                "zero and first conditionals",
+                "second and third conditionals",
+                "mixed conditionals",
+                "subjunctive in academic writing"
+              ]
+            },
+            "ru": {
+              "name": "Модальные глаголы, условные и сослагательное",
+              "description": "Освойте модальные глаголы, условные предложения и сослагательное наклонение",
+              "keyConcepts": [
+                "употребление can/could/may/might",
+                "must и have to",
+                "нулевой и первый условные",
+                "второй и третий условные",
+                "смешанные условные",
+                "сослагательное в академическом письме"
+              ]
+            },
+            "zh": {
+              "name": "情态动词、条件句与虚拟语气",
+              "description": "掌握学术英语中常考的情态动词、条件句和虚拟语气",
+              "keyConcepts": [
+                "can/could/may/might的用法",
+                "must与have to",
+                "零条件句与第一条件句",
+                "第二与第三条件句",
+                "混合条件句",
+                "学术写作中的虚拟语气"
+              ]
+            },
+            "es": {
+              "name": "Modales, condicionales y subjuntivo",
+              "description": "Domina los verbos modales, las oraciones condicionales y el modo subjuntivo comúnmente evaluados en contextos de inglés académico",
+              "keyConcepts": [
+                "uso de can/could/may/might",
+                "must vs. have to",
+                "condicionales cero y primero",
+                "condicionales segundo y tercero",
+                "condicionales mixtos",
+                "subjuntivo en escritura académica"
+              ]
+            },
+            "de": {
+              "name": "Modalverben, Konditional und Konjunktiv",
+              "description": "Meistern Sie Modalverben, Konditionalsätze und den Konjunktiv, wie sie häufig im akademischen Englisch geprüft werden",
+              "keyConcepts": [
+                "Gebrauch von can/could/may/might",
+                "must vs. have to",
+                "Null- und erster Konditional",
+                "zweiter und dritter Konditional",
+                "gemischte Konditionalsätze",
+                "Konjunktiv im akademischen Schreiben"
+              ]
+            },
+            "fr": {
+              "name": "Modaux, conditionnels et subjonctif",
+              "description": "Maîtrisez les verbes modaux, les phrases conditionnelles et le mode subjonctif fréquemment évalués dans les contextes d'anglais académique",
+              "keyConcepts": [
+                "emploi de can/could/may/might",
+                "must vs. have to",
+                "conditionnel zéro et premier",
+                "deuxième et troisième conditionnel",
+                "conditionnels mixtes",
+                "subjonctif en écriture académique"
+              ]
+            },
+            "ja": {
+              "name": "法助動詞・条件文・仮定法",
+              "description": "アカデミック英語で頻出する法助動詞、条件文、仮定法を習得する",
+              "keyConcepts": [
+                "can/could/may/mightの用法",
+                "mustとhave to",
+                "ゼロ条件文と第一条件文",
+                "第二・第三条件文",
+                "混合条件文",
+                "学術文での仮定法"
+              ]
+            },
+            "cs": {
+              "name": "Strategie poslechu",
+              "description": "Osvojte si techniky aktivního poslechu, předvídání a práce s poznámkami",
+              "keyConcepts": [
+                "použití can/could/may/might",
+                "must vs. have to",
+                "nultý a první kondicionál",
+                "druhý a třetí kondicionál",
+                "smíšené kondicionály",
+                "konjunktiv v akademickém psaní"
+              ]
+            },
+            "hi": {
+              "name": "रूपवाचक, सशर्त और सबजंक्टिव",
+              "description": "शैक्षणिक अंग्रेज़ी संदर्भों में सामान्यतः परीक्षित रूपवाचक क्रियाओं, सशर्त वाक्यों और सबजंक्टिव मूड में महारत हासिल करें",
+              "keyConcepts": [
+                "can/could/may/might का प्रयोग",
+                "must बनाम have to",
+                "शून्य और प्रथम शर्ती",
+                "द्वितीय और तृतीय शर्ती",
+                "मिश्रित शर्ती",
+                "शैक्षणिक लेखन में संभावनार्थक"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال المساعدة والشرطية والتمنّي",
+              "description": "أتقن الأفعال المساعدة والجمل الشرطية وصيغة التمنّي الشائعة في سياقات الإنجليزية الأكاديمية",
+              "keyConcepts": [
+                "استخدام can/could/may/might",
+                "must مقابل have to",
+                "الشرطي الصفري والأول",
+                "الشرطي الثاني والثالث",
+                "الشرطي المختلط",
+                "صيغة الشرط في الكتابة الأكاديمية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "can/could/may/might usage",
+            "must vs have to",
+            "zero and first conditionals",
+            "second and third conditionals",
+            "mixed conditionals",
+            "subjunctive in academic writing"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-articles-determiners",
+          "translations": {
+            "en": {
+              "name": "Articles, Determiners & Quantifiers",
+              "description": "Master the tricky English article system and other determiners that non-native speakers often get wrong",
+              "keyConcepts": [
+                "a vs an vs the",
+                "zero article usage",
+                "countable vs uncountable nouns",
+                "some/any/no/every",
+                "much/many/few/little",
+                "articles with academic nouns"
+              ]
+            },
+            "ru": {
+              "name": "Артикли, детерминативы и кванторы",
+              "description": "Освойте сложную систему английских артиклей и детерминативов",
+              "keyConcepts": [
+                "a, an и the",
+                "нулевой артикль",
+                "исчисляемые и неисчисляемые существительные",
+                "some/any/no/every",
+                "much/many/few/little",
+                "артикли с академической лексикой"
+              ]
+            },
+            "zh": {
+              "name": "冠词、限定词与量词",
+              "description": "掌握非母语者常犯错的英语冠词系统和其他限定词",
+              "keyConcepts": [
+                "a、an与the",
+                "零冠词用法",
+                "可数与不可数名词",
+                "some/any/no/every",
+                "much/many/few/little",
+                "学术名词的冠词"
+              ]
+            },
+            "es": {
+              "name": "Artículos, determinantes y cuantificadores",
+              "description": "Domina el complejo sistema de artículos del inglés y otros determinantes que los hablantes no nativos suelen confundir",
+              "keyConcepts": [
+                "a vs. an vs. the",
+                "uso del artículo cero",
+                "sustantivos contables e incontables",
+                "some/any/no/every",
+                "much/many/few/little",
+                "artículos con sustantivos académicos"
+              ]
+            },
+            "de": {
+              "name": "Artikel, Determinatoren und Quantifikatoren",
+              "description": "Meistern Sie das komplexe englische Artikelsystem und andere Determinatoren, bei denen Nicht-Muttersprachler häufig Fehler machen",
+              "keyConcepts": [
+                "a vs. an vs. the",
+                "Nullartikel-Gebrauch",
+                "zählbare und unzählbare Substantive",
+                "some/any/no/every",
+                "much/many/few/little",
+                "Artikel bei akademischen Substantiven"
+              ]
+            },
+            "fr": {
+              "name": "Articles, déterminants et quantificateurs",
+              "description": "Maîtrisez le système complexe des articles anglais et les autres déterminants que les locuteurs non natifs confondent souvent",
+              "keyConcepts": [
+                "a vs. an vs. the",
+                "emploi de l'article zéro",
+                "noms dénombrables et indénombrables",
+                "some/any/no/every",
+                "much/many/few/little",
+                "articles avec noms académiques"
+              ]
+            },
+            "ja": {
+              "name": "冠詞・限定詞・数量詞",
+              "description": "非母語話者が間違えやすい英語の冠詞体系とその他の限定詞を習得する",
+              "keyConcepts": [
+                "a / an / theの使い分け",
+                "ゼロ冠詞の用法",
+                "可算名詞と不可算名詞",
+                "some/any/no/every",
+                "much/many/few/little",
+                "学術名詞の冠詞"
+              ]
+            },
+            "cs": {
+              "name": "Členy, determinátory a kvantifikátory",
+              "description": "Osvojte si správné používání členů, determinátorů a kvantifikátorů v akademické angličtině",
+              "keyConcepts": [
+                "a vs. an vs. the",
+                "nulový člen",
+                "počitatelná a nepočitatelná podstatná jména",
+                "some/any/no/every",
+                "much/many/few/little",
+                "členy s akademickými podstatnými jmény"
+              ]
+            },
+            "hi": {
+              "name": "लेख, निर्धारक और परिमाणवाचक",
+              "description": "अंग्रेज़ी की जटिल लेख प्रणाली और अन्य निर्धारकों में महारत हासिल करें जिनमें गैर-देशी वक्ता अक्सर गलती करते हैं",
+              "keyConcepts": [
+                "a बनाम an बनाम the",
+                "शून्य उपपद प्रयोग",
+                "गणनीय बनाम अगणनीय संज्ञाएँ",
+                "some/any/no/every",
+                "much/many/few/little",
+                "शैक्षणिक संज्ञाओं के साथ उपपद"
+              ]
+            },
+            "ar": {
+              "name": "أدوات التعريف والمحدّدات والكمّيات",
+              "description": "أتقن نظام أدوات التعريف الإنجليزي المعقد والمحدّدات الأخرى التي يخطئ فيها غير الناطقين بالإنجليزية غالباً",
+              "keyConcepts": [
+                "a مقابل an مقابل the",
+                "استخدام أداة التعريف الصفرية",
+                "الأسماء المعدودة وغير المعدودة",
+                "some/any/no/every",
+                "much/many/few/little",
+                "أدوات التعريف مع الأسماء الأكاديمية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "a vs an vs the",
+            "zero article usage",
+            "countable vs uncountable nouns",
+            "some/any/no/every",
+            "much/many/few/little",
+            "articles with academic nouns"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "toefl-reading-skills",
+      "translations": {
+        "en": {
+          "name": "Reading Comprehension",
+          "description": "Develop the critical reading skills needed to analyze TOEFL academic passages on science, history, and social topics"
+        },
+        "ru": {
+          "name": "Понимание прочитанного",
+          "description": "Развивайте навыки критического чтения для анализа академических текстов TOEFL"
+        },
+        "zh": {
+          "name": "阅读理解",
+          "description": "培养分析托福科学、历史和社会话题学术文章所需的批判性阅读技能"
+        },
+        "es": {
+          "name": "Comprensión lectora",
+          "description": "Desarrolla las habilidades de lectura crítica necesarias para analizar pasajes académicos del TOEFL sobre ciencias, historia y temas sociales"
+        },
+        "de": {
+          "name": "Leseverständnis",
+          "description": "Entwickeln Sie die kritischen Lesefähigkeiten zur Analyse akademischer TOEFL-Texte zu Naturwissenschaft, Geschichte und Gesellschaft"
+        },
+        "fr": {
+          "name": "Compréhension de lecture",
+          "description": "Développez les compétences de lecture critique nécessaires pour analyser les passages académiques du TOEFL en sciences, histoire et sciences sociales"
+        },
+        "ja": {
+          "name": "読解力",
+          "description": "TOEFLの科学、歴史、社会に関するアカデミック文章を分析するための批判的読解スキルを養う"
+        },
+        "cs": {
+          "name": "TOEFL mluvení",
+          "description": "Připravte se na sekci Speaking s integrovanými i nezávislými úlohami"
+        },
+        "hi": {
+          "name": "पठन बोध",
+          "description": "विज्ञान, इतिहास और सामाजिक विषयों पर TOEFL शैक्षणिक गद्यांशों का विश्लेषण करने के लिए आवश्यक आलोचनात्मक पठन कौशल विकसित करें"
+        },
+        "ar": {
+          "name": "الفهم القرائي",
+          "description": "طوّر مهارات القراءة النقدية اللازمة لتحليل النصوص الأكاديمية في TOEFL حول العلوم والتاريخ والموضوعات الاجتماعية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "toefl-reading-main-idea",
+          "translations": {
+            "en": {
+              "name": "Main Idea & Purpose",
+              "description": "Learn to identify the main idea, author's purpose, and thesis of academic passages quickly and accurately",
+              "keyConcepts": [
+                "thesis identification",
+                "topic sentences",
+                "author's purpose",
+                "rhetorical purpose questions",
+                "distinguishing main idea from details"
+              ]
+            },
+            "ru": {
+              "name": "Главная идея и цель",
+              "description": "Научитесь быстро определять главную идею, цель автора и тезис академических текстов",
+              "keyConcepts": [
+                "определение тезиса",
+                "тематические предложения",
+                "цель автора",
+                "вопросы о риторической цели",
+                "отличие главной мысли от деталей"
+              ]
+            },
+            "zh": {
+              "name": "主旨与目的",
+              "description": "学会快速准确地识别学术文章的主旨、作者目的和论点",
+              "keyConcepts": [
+                "论点识别",
+                "主题句",
+                "作者意图",
+                "修辞目的题",
+                "区分主旨与细节"
+              ]
+            },
+            "es": {
+              "name": "Idea principal y propósito",
+              "description": "Aprende a identificar de forma rápida y precisa la idea principal, el propósito del autor y la tesis de los pasajes académicos",
+              "keyConcepts": [
+                "identificación de la tesis",
+                "oraciones temáticas",
+                "propósito del autor",
+                "preguntas de propósito retórico",
+                "distinguir la idea principal de los detalles"
+              ]
+            },
+            "de": {
+              "name": "Hauptgedanke und Textabsicht",
+              "description": "Lernen Sie, Hauptgedanken, Autorenabsicht und These akademischer Texte schnell und präzise zu erkennen",
+              "keyConcepts": [
+                "Thesenidentifikation",
+                "Themensätze",
+                "Absicht des Autors",
+                "Fragen zum rhetorischen Zweck",
+                "Hauptgedanke von Details unterscheiden"
+              ]
+            },
+            "fr": {
+              "name": "Idée principale et objectif",
+              "description": "Apprenez à identifier rapidement et avec précision l'idée principale, l'objectif de l'auteur et la thèse des passages académiques",
+              "keyConcepts": [
+                "identification de la thèse",
+                "phrases thématiques",
+                "intention de l'auteur",
+                "questions de visée rhétorique",
+                "distinguer l'idée principale des détails"
+              ]
+            },
+            "ja": {
+              "name": "主旨と目的",
+              "description": "アカデミック文章の主旨、著者の目的、論点を素早く正確に特定する方法を学ぶ",
+              "keyConcepts": [
+                "論旨の特定",
+                "トピックセンテンス",
+                "著者の意図",
+                "修辞的目的の問題",
+                "主旨と詳細の区別"
+              ]
+            },
+            "cs": {
+              "name": "Nezávislé mluvení",
+              "description": "Naučte se strukturovat a přednášet odpovědi na nezávislé mluvené úlohy",
+              "keyConcepts": [
+                "identifikace teze",
+                "tematické věty",
+                "záměr autora",
+                "otázky na rétorický účel",
+                "odlišení hlavní myšlenky od detailů"
+              ]
+            },
+            "hi": {
+              "name": "मुख्य विचार और उद्देश्य",
+              "description": "शैक्षणिक गद्यांशों के मुख्य विचार, लेखक के उद्देश्य और थीसिस को शीघ्रता और सटीकता से पहचानना सीखें",
+              "keyConcepts": [
+                "थीसिस पहचान",
+                "विषय वाक्य",
+                "लेखक का उद्देश्य",
+                "वक्तृत्व उद्देश्य प्रश्न",
+                "मुख्य विचार को विवरण से अलग करना"
+              ]
+            },
+            "ar": {
+              "name": "الفكرة الرئيسية والغرض",
+              "description": "تعلّم تحديد الفكرة الرئيسية وغرض الكاتب وأطروحة النصوص الأكاديمية بسرعة ودقة",
+              "keyConcepts": [
+                "تحديد الأطروحة",
+                "الجمل الموضوعية",
+                "غرض الكاتب",
+                "أسئلة الهدف البلاغي",
+                "تمييز الفكرة الرئيسية من التفاصيل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "thesis identification",
+            "topic sentences",
+            "author's purpose",
+            "rhetorical purpose questions",
+            "distinguishing main idea from details"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-reading-inference",
+          "translations": {
+            "en": {
+              "name": "Inference & Implication",
+              "description": "Practice making logical inferences from passage content and recognizing what the author implies but does not state directly",
+              "keyConcepts": [
+                "logical inference from text",
+                "implied meaning",
+                "what can be concluded",
+                "negative factual information",
+                "distinguishing stated from implied"
+              ]
+            },
+            "ru": {
+              "name": "Выводы и подразумеваемое",
+              "description": "Тренируйтесь делать логические выводы и распознавать подразумеваемое автором",
+              "keyConcepts": [
+                "логическое умозаключение из текста",
+                "подразумеваемый смысл",
+                "что можно заключить",
+                "негативная фактическая информация",
+                "различение прямого и подразумеваемого"
+              ]
+            },
+            "zh": {
+              "name": "推断与暗示",
+              "description": "练习从文章内容中进行逻辑推断，识别作者暗示但未直接陈述的内容",
+              "keyConcepts": [
+                "从文本中进行逻辑推理",
+                "隐含意义",
+                "可以得出的结论",
+                "否定事实信息",
+                "区分明示与暗示"
+              ]
+            },
+            "es": {
+              "name": "Inferencia e implicación",
+              "description": "Practica hacer inferencias lógicas del contenido del pasaje y reconocer lo que el autor implica pero no dice directamente",
+              "keyConcepts": [
+                "inferencia lógica del texto",
+                "significado implícito",
+                "qué se puede concluir",
+                "información factual negativa",
+                "distinguir lo dicho de lo implícito"
+              ]
+            },
+            "de": {
+              "name": "Schlussfolgerung und Implikation",
+              "description": "Üben Sie logische Schlussfolgerungen aus dem Textinhalt und erkennen Sie, was der Autor andeutet, aber nicht direkt aussagt",
+              "keyConcepts": [
+                "logische Schlussfolgerung aus dem Text",
+                "implizite Bedeutung",
+                "was geschlussfolgert werden kann",
+                "negative Sachinformation",
+                "Gesagtes von Impliziertem unterscheiden"
+              ]
+            },
+            "fr": {
+              "name": "Inférence et implication",
+              "description": "Entraînez-vous à tirer des inférences logiques du contenu des passages et à reconnaître ce que l'auteur sous-entend sans l'énoncer directement",
+              "keyConcepts": [
+                "inférence logique du texte",
+                "sens implicite",
+                "ce qui peut être conclu",
+                "information factuelle négative",
+                "distinguer l'explicite de l'implicite"
+              ]
+            },
+            "ja": {
+              "name": "推論と含意",
+              "description": "文章内容から論理的推論を行い、著者が直接述べていないが暗示していることを読み取る練習をする",
+              "keyConcepts": [
+                "テキストからの論理的推論",
+                "暗示された意味",
+                "何が結論づけられるか",
+                "否定的事実情報",
+                "明示と暗示の区別"
+              ]
+            },
+            "cs": {
+              "name": "Integrované mluvení",
+              "description": "Osvojte si kombinování informací ze čtení a poslechu do koherentních mluvených odpovědí",
+              "keyConcepts": [
+                "logická inference z textu",
+                "implicitní význam",
+                "co lze usoudit",
+                "negativní faktická informace",
+                "rozlišení explicitního a implicitního"
+              ]
+            },
+            "hi": {
+              "name": "अनुमान और निहितार्थ",
+              "description": "गद्यांश सामग्री से तार्किक अनुमान लगाने और लेखक जो सीधे नहीं कहता उसे पहचानने का अभ्यास करें",
+              "keyConcepts": [
+                "पाठ से तार्किक अनुमान",
+                "निहित अर्थ",
+                "क्या निष्कर्ष निकाला जा सकता है",
+                "नकारात्मक तथ्यात्मक जानकारी",
+                "कथित को निहित से अलग करना"
+              ]
+            },
+            "ar": {
+              "name": "الاستنتاج والتضمين",
+              "description": "تدرّب على استخلاص استنتاجات منطقية من محتوى النص وتمييز ما يلمّح إليه الكاتب دون ذكره صراحة",
+              "keyConcepts": [
+                "الاستدلال المنطقي من النص",
+                "المعنى الضمني",
+                "ما يمكن استنتاجه",
+                "المعلومات الواقعية السلبية",
+                "التمييز بين المصرّح والمضمر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "logical inference from text",
+            "implied meaning",
+            "what can be concluded",
+            "negative factual information",
+            "distinguishing stated from implied"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-reading-organization",
+          "translations": {
+            "en": {
+              "name": "Text Organization & Coherence",
+              "description": "Understand how academic texts are organized: cause-effect, compare-contrast, chronological, and problem-solution patterns",
+              "keyConcepts": [
+                "cause and effect pattern",
+                "compare and contrast",
+                "chronological order",
+                "problem-solution structure",
+                "insert text questions",
+                "prose summary skills"
+              ]
+            },
+            "ru": {
+              "name": "Организация текста и связность",
+              "description": "Поймите структуру академических текстов: причина-следствие, сравнение, хронология, проблема-решение",
+              "keyConcepts": [
+                "причинно-следственная структура",
+                "сравнение и противопоставление",
+                "хронологический порядок",
+                "структура «проблема — решение»",
+                "вопросы на вставку текста",
+                "навыки резюмирования прозы"
+              ]
+            },
+            "zh": {
+              "name": "文章组织与连贯性",
+              "description": "理解学术文章的组织方式：因果、对比、时间顺序和问题-解决方案模式",
+              "keyConcepts": [
+                "因果模式",
+                "对比与比较",
+                "时间顺序",
+                "问题-解决结构",
+                "插入文本题",
+                "散文摘要技巧"
+              ]
+            },
+            "es": {
+              "name": "Organización textual y coherencia",
+              "description": "Comprende cómo se organizan los textos académicos: patrones de causa-efecto, comparación-contraste, cronológico y problema-solución",
+              "keyConcepts": [
+                "patrón de causa y efecto",
+                "comparar y contrastar",
+                "orden cronológico",
+                "estructura problema-solución",
+                "preguntas de inserción de texto",
+                "habilidades de resumen de prosa"
+              ]
+            },
+            "de": {
+              "name": "Textaufbau und Kohärenz",
+              "description": "Verstehen Sie, wie akademische Texte aufgebaut sind: Ursache-Wirkung, Vergleich-Kontrast, chronologische und Problemlösungsstrukturen",
+              "keyConcepts": [
+                "Ursache-Wirkungs-Muster",
+                "Vergleich und Kontrast",
+                "chronologische Reihenfolge",
+                "Problem-Lösungs-Struktur",
+                "Texteinfüge-Fragen",
+                "Prosazusammenfassungsfähigkeiten"
+              ]
+            },
+            "fr": {
+              "name": "Organisation textuelle et cohérence",
+              "description": "Comprenez comment les textes académiques sont organisés : cause-effet, comparaison-contraste, ordre chronologique et problème-solution",
+              "keyConcepts": [
+                "schéma cause-effet",
+                "comparaison et contraste",
+                "ordre chronologique",
+                "structure problème-solution",
+                "questions d'insertion de texte",
+                "compétences de résumé de prose"
+              ]
+            },
+            "ja": {
+              "name": "文章構成と一貫性",
+              "description": "因果、比較対照、時系列、問題解決型などアカデミック文章の構成パターンを理解する",
+              "keyConcepts": [
+                "因果関係パターン",
+                "比較対照",
+                "時系列順",
+                "問題解決構造",
+                "テキスト挿入問題",
+                "散文要約スキル"
+              ]
+            },
+            "cs": {
+              "name": "Výslovnost a plynulost",
+              "description": "Zdokonalte výslovnost, intonaci a plynulost mluveného projevu v angličtině",
+              "keyConcepts": [
+                "vzorec příčiny a následku",
+                "srovnání a kontrast",
+                "chronologické řazení",
+                "struktura problém-řešení",
+                "otázky na vložení textu",
+                "dovednosti shrnutí prózy"
+              ]
+            },
+            "hi": {
+              "name": "पाठ संगठन और सुसंगतता",
+              "description": "समझें कि शैक्षणिक पाठ कैसे संगठित होते हैं: कार्य-कारण, तुलना-विपरीतता, कालक्रमिक और समस्या-समाधान पैटर्न",
+              "keyConcepts": [
+                "कारण-प्रभाव पद्धति",
+                "तुलना और अंतर",
+                "कालानुक्रमिक क्रम",
+                "समस्या-समाधान संरचना",
+                "पाठ प्रविष्टि प्रश्न",
+                "गद्य सारांश कौशल"
+              ]
+            },
+            "ar": {
+              "name": "تنظيم النص والتماسك",
+              "description": "افهم كيف تُنظَّم النصوص الأكاديمية: أنماط السبب والنتيجة والمقارنة والتسلسل الزمني والمشكلة والحل",
+              "keyConcepts": [
+                "نمط السبب والنتيجة",
+                "المقارنة والمقابلة",
+                "الترتيب الزمني",
+                "بنية المشكلة-الحل",
+                "أسئلة إدراج النص",
+                "مهارات تلخيص النثر"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "cause and effect pattern",
+            "compare and contrast",
+            "chronological order",
+            "problem-solution structure",
+            "insert text questions",
+            "prose summary skills"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-reading-reference",
+          "translations": {
+            "en": {
+              "name": "Reference & Cohesion",
+              "description": "Track pronoun references, transition words, and cohesive devices that link ideas across paragraphs in TOEFL passages",
+              "keyConcepts": [
+                "pronoun reference tracking",
+                "transition words categories",
+                "contrast signals",
+                "addition signals",
+                "cause-effect connectors",
+                "paragraph cohesion"
+              ]
+            },
+            "ru": {
+              "name": "Ссылки и связность",
+              "description": "Отслеживайте местоименные ссылки, переходные слова и связующие элементы между абзацами",
+              "keyConcepts": [
+                "отслеживание местоименных ссылок",
+                "категории связующих слов",
+                "сигналы противопоставления",
+                "сигналы добавления",
+                "причинно-следственные коннекторы",
+                "связность абзаца"
+              ]
+            },
+            "zh": {
+              "name": "指代与衔接",
+              "description": "追踪托福文章中连接段落间观点的代词指代、过渡词和衔接手段",
+              "keyConcepts": [
+                "代词指代追踪",
+                "过渡词分类",
+                "对比信号词",
+                "补充信号词",
+                "因果连接词",
+                "段落衔接"
+              ]
+            },
+            "es": {
+              "name": "Referencia y cohesión",
+              "description": "Rastrea las referencias pronominales, las palabras de transición y los mecanismos cohesivos que vinculan ideas entre párrafos en los pasajes del TOEFL",
+              "keyConcepts": [
+                "seguimiento de referencias pronominales",
+                "categorías de palabras de transición",
+                "señales de contraste",
+                "señales de adición",
+                "conectores de causa-efecto",
+                "cohesión del párrafo"
+              ]
+            },
+            "de": {
+              "name": "Bezüge und Textkohäsion",
+              "description": "Verfolgen Sie Pronominalbezüge, Übergangswörter und kohäsive Mittel, die Ideen über Absätze hinweg in TOEFL-Texten verbinden",
+              "keyConcepts": [
+                "Pronomen-Referenzverfolgung",
+                "Kategorien von Übergangswörtern",
+                "Kontrastsignale",
+                "Additionssignale",
+                "Ursache-Wirkungs-Konnektoren",
+                "Absatzkohäsion"
+              ]
+            },
+            "fr": {
+              "name": "Références et cohésion",
+              "description": "Suivez les références pronominales, les mots de transition et les procédés de cohésion qui relient les idées entre les paragraphes dans les passages du TOEFL",
+              "keyConcepts": [
+                "suivi des références pronominales",
+                "catégories de mots de transition",
+                "signaux de contraste",
+                "signaux d'addition",
+                "connecteurs de cause à effet",
+                "cohésion du paragraphe"
+              ]
+            },
+            "ja": {
+              "name": "指示と結束性",
+              "description": "TOEFL文章における段落間の概念をつなぐ代名詞の指示、接続語、結束手段を追跡する",
+              "keyConcepts": [
+                "代名詞の照応追跡",
+                "つなぎ言葉の分類",
+                "対比シグナル",
+                "追加シグナル",
+                "因果コネクター",
+                "段落の結束性"
+              ]
+            },
+            "cs": {
+              "name": "Reference a koheze",
+              "description": "Zdokonalte odkazování a textovou soudržnost pro lepší skóre v sekcích psaní a mluvení",
+              "keyConcepts": [
+                "sledování odkazů zájmen",
+                "kategorie přechodových slov",
+                "signály kontrastu",
+                "signály přidávání",
+                "spojky příčiny a následku",
+                "koheze odstavce"
+              ]
+            },
+            "hi": {
+              "name": "संदर्भ और सामंजस्य",
+              "description": "TOEFL गद्यांशों में पैराग्राफों के बीच विचारों को जोड़ने वाले सर्वनाम संदर्भों, संक्रमण शब्दों और सामंजस्यपूर्ण उपकरणों को ट्रैक करें",
+              "keyConcepts": [
+                "सर्वनाम संदर्भ ट्रैकिंग",
+                "संक्रमण शब्दों की श्रेणियाँ",
+                "विरोध संकेत",
+                "जोड़ संकेत",
+                "कारण-प्रभाव संयोजक",
+                "अनुच्छेद सुसंगतता"
+              ]
+            },
+            "ar": {
+              "name": "الإحالة والتماسك",
+              "description": "تتبّع إحالات الضمائر وكلمات الانتقال وأدوات التماسك التي تربط الأفكار بين الفقرات في نصوص TOEFL",
+              "keyConcepts": [
+                "تتبّع مراجع الضمائر",
+                "فئات كلمات الربط",
+                "إشارات التناقض",
+                "إشارات الإضافة",
+                "روابط السبب والنتيجة",
+                "ترابط الفقرة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "pronoun reference tracking",
+            "transition words categories",
+            "contrast signals",
+            "addition signals",
+            "cause-effect connectors",
+            "paragraph cohesion"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "toefl-writing-skills",
+      "translations": {
+        "en": {
+          "name": "Academic Writing",
+          "description": "Learn to write well-structured academic essays and responses as required by the TOEFL writing section"
+        },
+        "ru": {
+          "name": "Академическое письмо",
+          "description": "Научитесь писать структурированные академические эссе и ответы для секции письма TOEFL"
+        },
+        "zh": {
+          "name": "学术写作",
+          "description": "学习撰写托福写作部分要求的结构良好的学术论文和回答"
+        },
+        "es": {
+          "name": "Escritura académica",
+          "description": "Aprende a redactar ensayos y respuestas académicas bien estructurados según los requisitos de la sección de escritura del TOEFL"
+        },
+        "de": {
+          "name": "Akademisches Schreiben",
+          "description": "Lernen Sie, gut strukturierte akademische Aufsätze und Antworten zu verfassen, wie es die TOEFL-Schreibsektion verlangt"
+        },
+        "fr": {
+          "name": "Rédaction académique",
+          "description": "Apprenez à rédiger des essais et des réponses académiques bien structurés conformément aux exigences de la section écriture du TOEFL"
+        },
+        "ja": {
+          "name": "アカデミックライティング",
+          "description": "TOEFLライティングセクションで求められる構成の整ったアカデミックエッセイと回答の書き方を学ぶ"
+        },
+        "cs": {
+          "name": "TOEFL psaní",
+          "description": "Zvládněte sekci Writing s integrovanými a nezávislými eseji"
+        },
+        "hi": {
+          "name": "शैक्षणिक लेखन",
+          "description": "TOEFL लेखन अनुभाग द्वारा आवश्यक सुव्यवस्थित शैक्षणिक निबंध और प्रतिक्रियाएँ लिखना सीखें"
+        },
+        "ar": {
+          "name": "الكتابة الأكاديمية",
+          "description": "تعلّم كتابة مقالات وإجابات أكاديمية محكمة البنية وفقاً لمتطلبات قسم الكتابة في TOEFL"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "toefl-essay-structure",
+          "translations": {
+            "en": {
+              "name": "Essay Structure & Organization",
+              "description": "Master the five-paragraph essay format: thesis, topic sentences, supporting details, transitions, and conclusions",
+              "keyConcepts": [
+                "five-paragraph structure",
+                "thesis statement writing",
+                "topic sentences",
+                "supporting details and examples",
+                "transition phrases between paragraphs",
+                "conclusion techniques"
+              ]
+            },
+            "ru": {
+              "name": "Структура и организация эссе",
+              "description": "Освойте формат эссе из пяти абзацев: тезис, тематические предложения, аргументы и заключение",
+              "keyConcepts": [
+                "структура из пяти абзацев",
+                "написание тезисного утверждения",
+                "тематические предложения",
+                "подкрепляющие детали и примеры",
+                "связующие фразы между абзацами",
+                "техники заключения"
+              ]
+            },
+            "zh": {
+              "name": "论文结构与组织",
+              "description": "掌握五段式论文格式：论点、主题句、支持细节、过渡和结论",
+              "keyConcepts": [
+                "五段式结构",
+                "论点陈述写作",
+                "主题句",
+                "支撑细节和例子",
+                "段落间过渡短语",
+                "结尾技巧"
+              ]
+            },
+            "es": {
+              "name": "Estructura y organización del ensayo",
+              "description": "Domina el formato de ensayo de cinco párrafos: tesis, oraciones temáticas, detalles de apoyo, transiciones y conclusiones",
+              "keyConcepts": [
+                "estructura de cinco párrafos",
+                "redacción de la tesis",
+                "oraciones temáticas",
+                "detalles y ejemplos de apoyo",
+                "frases de transición entre párrafos",
+                "técnicas de conclusión"
+              ]
+            },
+            "de": {
+              "name": "Aufsatzstruktur und -aufbau",
+              "description": "Meistern Sie das Fünf-Absatz-Format: These, thematische Sätze, stützende Details, Übergänge und Schlussfolgerung",
+              "keyConcepts": [
+                "Fünf-Absatz-Struktur",
+                "Thesenformulierung",
+                "Themensätze",
+                "stützende Details und Beispiele",
+                "Übergangsphrasen zwischen Absätzen",
+                "Schlusstechniken"
+              ]
+            },
+            "fr": {
+              "name": "Structure et organisation de l'essai",
+              "description": "Maîtrisez le format de l'essai en cinq paragraphes : thèse, phrases-clés, détails de soutien, transitions et conclusions",
+              "keyConcepts": [
+                "structure en cinq paragraphes",
+                "rédaction de la thèse",
+                "phrases thématiques",
+                "détails et exemples à l'appui",
+                "transitions entre paragraphes",
+                "techniques de conclusion"
+              ]
+            },
+            "ja": {
+              "name": "エッセイの構成と組み立て",
+              "description": "五段落エッセイの形式（論点、トピックセンテンス、裏付けの詳細、接続語、結論）を習得する",
+              "keyConcepts": [
+                "5パラグラフ構成",
+                "論旨文の書き方",
+                "トピックセンテンス",
+                "裏付けの詳細と例",
+                "段落間のつなぎ表現",
+                "結論のテクニック"
+              ]
+            },
+            "cs": {
+              "name": "Integrovaná esej",
+              "description": "Naučte se psát eseje kombinující informace z akademického čtení a přednášky",
+              "keyConcepts": [
+                "pětiparagrafová struktura",
+                "psaní tezového tvrzení",
+                "tematické věty",
+                "podpůrné detaily a příklady",
+                "přechodové fráze mezi odstavci",
+                "techniky závěru"
+              ]
+            },
+            "hi": {
+              "name": "निबंध संरचना और संगठन",
+              "description": "पाँच-पैराग्राफ निबंध प्रारूप में महारत हासिल करें: थीसिस, विषय वाक्य, समर्थक विवरण, संक्रमण और निष्कर्ष",
+              "keyConcepts": [
+                "पाँच-अनुच्छेद संरचना",
+                "थीसिस कथन लेखन",
+                "विषय वाक्य",
+                "सहायक विवरण और उदाहरण",
+                "अनुच्छेदों के बीच संक्रमण वाक्यांश",
+                "निष्कर्ष तकनीकें"
+              ]
+            },
+            "ar": {
+              "name": "بنية المقال وتنظيمه",
+              "description": "أتقن شكل المقال من خمس فقرات: الأطروحة وجمل الموضوع والتفاصيل الداعمة والانتقالات والخاتمة",
+              "keyConcepts": [
+                "بنية الفقرات الخمس",
+                "كتابة بيان الأطروحة",
+                "الجمل الموضوعية",
+                "التفاصيل والأمثلة الداعمة",
+                "عبارات الانتقال بين الفقرات",
+                "تقنيات الخاتمة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "five-paragraph structure",
+            "thesis statement writing",
+            "topic sentences",
+            "supporting details and examples",
+            "transition phrases between paragraphs",
+            "conclusion techniques"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-integrated-writing",
+          "translations": {
+            "en": {
+              "name": "Integrated Writing Skills",
+              "description": "Learn to synthesize reading and lecture content into a comparative essay, paraphrasing sources effectively",
+              "keyConcepts": [
+                "reading-lecture synthesis",
+                "point-by-point comparison",
+                "paraphrasing techniques",
+                "reporting verbs",
+                "avoiding plagiarism",
+                "integrated essay template"
+              ]
+            },
+            "ru": {
+              "name": "Навыки интегрированного письма",
+              "description": "Научитесь синтезировать текст и лекцию в сравнительное эссе с эффективным перефразированием",
+              "keyConcepts": [
+                "синтез чтения и лекции",
+                "сравнение по пунктам",
+                "техники перефразирования",
+                "глаголы цитирования",
+                "избежание плагиата",
+                "шаблон интегрированного эссе"
+              ]
+            },
+            "zh": {
+              "name": "综合写作技巧",
+              "description": "学习将阅读和讲座内容综合成对比文章，有效改述来源",
+              "keyConcepts": [
+                "阅读-讲座综合",
+                "逐点比较",
+                "释义技巧",
+                "引述动词",
+                "避免抄袭",
+                "综合写作模板"
+              ]
+            },
+            "es": {
+              "name": "Habilidades de escritura integrada",
+              "description": "Aprende a sintetizar contenido de lectura y conferencia en un ensayo comparativo, parafraseando fuentes de manera efectiva",
+              "keyConcepts": [
+                "síntesis de lectura y conferencia",
+                "comparación punto por punto",
+                "técnicas de paráfrasis",
+                "verbos de reporte",
+                "evitar el plagio",
+                "plantilla de ensayo integrado"
+              ]
+            },
+            "de": {
+              "name": "Integrierte Schreibfähigkeiten",
+              "description": "Lernen Sie, Lese- und Vorlesungsinhalte in einem vergleichenden Aufsatz zu synthetisieren und Quellen effektiv zu paraphrasieren",
+              "keyConcepts": [
+                "Synthese von Lesen und Vorlesung",
+                "Punkt-für-Punkt-Vergleich",
+                "Paraphrasierungstechniken",
+                "Berichtsverben",
+                "Plagiatvermeidung",
+                "Vorlage für den integrierten Aufsatz"
+              ]
+            },
+            "fr": {
+              "name": "Compétences en écriture intégrée",
+              "description": "Apprenez à synthétiser le contenu d'une lecture et d'un cours dans un essai comparatif en reformulant efficacement les sources",
+              "keyConcepts": [
+                "synthèse lecture-cours magistral",
+                "comparaison point par point",
+                "techniques de paraphrase",
+                "verbes de compte rendu",
+                "éviter le plagiat",
+                "modèle de rédaction intégrée"
+              ]
+            },
+            "ja": {
+              "name": "統合型ライティングスキル",
+              "description": "リーディングとレクチャーの内容を比較エッセイに統合し、出典を効果的に言い換える方法を学ぶ",
+              "keyConcepts": [
+                "読解・講義の統合",
+                "論点ごとの比較",
+                "パラフレーズ技法",
+                "報告動詞",
+                "剽窃の回避",
+                "統合型エッセイのテンプレート"
+              ]
+            },
+            "cs": {
+              "name": "Nezávislá esej",
+              "description": "Osvojte si strukturu argumentační eseje a efektivní vyjadřování názorů",
+              "keyConcepts": [
+                "syntéza čtení a přednášky",
+                "srovnání bod po bodu",
+                "techniky parafráze",
+                "uvozovací slovesa",
+                "vyhýbání se plagiátorství",
+                "šablona integrovaného eseje"
+              ]
+            },
+            "hi": {
+              "name": "एकीकृत लेखन कौशल",
+              "description": "पठन और व्याख्यान सामग्री को तुलनात्मक निबंध में संश्लेषित करना और स्रोतों का प्रभावी ढंग से पुनर्कथन करना सीखें",
+              "keyConcepts": [
+                "पठन-व्याख्यान संश्लेषण",
+                "बिंदु-दर-बिंदु तुलना",
+                "पुनर्कथन तकनीकें",
+                "उद्धरण क्रियाएँ",
+                "साहित्यिक चोरी से बचाव",
+                "एकीकृत निबंध टेम्पलेट"
+              ]
+            },
+            "ar": {
+              "name": "مهارات الكتابة المتكاملة",
+              "description": "تعلّم دمج محتوى القراءة والمحاضرة في مقال مقارن مع إعادة صياغة فعّالة للمصادر",
+              "keyConcepts": [
+                "تركيب القراءة والمحاضرة",
+                "المقارنة نقطة بنقطة",
+                "تقنيات إعادة الصياغة",
+                "أفعال الإبلاغ",
+                "تجنّب الانتحال",
+                "قالب المقال المتكامل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "reading-lecture synthesis",
+            "point-by-point comparison",
+            "paraphrasing techniques",
+            "reporting verbs",
+            "avoiding plagiarism",
+            "integrated essay template"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "toefl-writing-style",
+          "translations": {
+            "en": {
+              "name": "Academic Tone & Style",
+              "description": "Write with appropriate academic register: formal vocabulary, objective tone, hedging language, and complex syntax",
+              "keyConcepts": [
+                "formal vs informal register",
+                "objective vs subjective tone",
+                "hedging expressions",
+                "avoiding contractions and slang",
+                "sentence variety",
+                "academic writing conventions"
+              ]
+            },
+            "ru": {
+              "name": "Академический стиль и тон",
+              "description": "Пишите в академическом регистре: формальная лексика, объективный тон, хеджирование и сложный синтаксис",
+              "keyConcepts": [
+                "формальный и неформальный регистр",
+                "объективный и субъективный тон",
+                "выражения смягчения",
+                "избежание сокращений и сленга",
+                "разнообразие предложений",
+                "конвенции академического письма"
+              ]
+            },
+            "zh": {
+              "name": "学术语调与风格",
+              "description": "使用恰当的学术语域写作：正式词汇、客观语气、委婉语言和复杂句法",
+              "keyConcepts": [
+                "正式与非正式语域",
+                "客观与主观语气",
+                "模糊限制语",
+                "避免缩写和俚语",
+                "句式多样性",
+                "学术写作惯例"
+              ]
+            },
+            "es": {
+              "name": "Tono y estilo académicos",
+              "description": "Escribe con el registro académico adecuado: vocabulario formal, tono objetivo, lenguaje de atenuación y sintaxis compleja",
+              "keyConcepts": [
+                "registro formal vs. informal",
+                "tono objetivo vs. subjetivo",
+                "expresiones atenuantes",
+                "evitar contracciones y jerga",
+                "variedad de oraciones",
+                "convenciones de escritura académica"
+              ]
+            },
+            "de": {
+              "name": "Akademischer Ton und Stil",
+              "description": "Schreiben Sie im angemessenen akademischen Register: formeller Wortschatz, objektiver Ton, abschwächende Formulierungen und komplexe Syntax",
+              "keyConcepts": [
+                "formelles vs. informelles Register",
+                "objektiver vs. subjektiver Ton",
+                "Abschwächungsausdrücke",
+                "Vermeidung von Kontraktionen und Slang",
+                "Satzvielfalt",
+                "Konventionen des akademischen Schreibens"
+              ]
+            },
+            "fr": {
+              "name": "Ton et style académiques",
+              "description": "Rédigez dans un registre académique approprié : vocabulaire formel, ton objectif, langage d'atténuation et syntaxe élaborée",
+              "keyConcepts": [
+                "registre formel et informel",
+                "ton objectif et subjectif",
+                "expressions de nuance",
+                "éviter les contractions et l'argot",
+                "variété de phrases",
+                "conventions de l'écriture académique"
+              ]
+            },
+            "ja": {
+              "name": "アカデミックなトーンとスタイル",
+              "description": "フォーマルな語彙、客観的な語調、ヘッジング表現、複雑な構文を用いた適切なアカデミックレジスターで書く",
+              "keyConcepts": [
+                "フォーマルとインフォーマルの文体",
+                "客観的語調と主観的語調",
+                "ヘッジング表現",
+                "短縮形とスラングの回避",
+                "文の多様性",
+                "学術的文章の慣例"
+              ]
+            },
+            "cs": {
+              "name": "Akademické psaní",
+              "description": "Zdokonalte gramatiku, slovní zásobu a stylistiku pro akademické psaní",
+              "keyConcepts": [
+                "formální vs. neformální rejstřík",
+                "objektivní vs. subjektivní tón",
+                "zmírňující výrazy",
+                "vyhýbání se stahům a slangu",
+                "rozmanitost vět",
+                "konvence akademického psaní"
+              ]
+            },
+            "hi": {
+              "name": "शैक्षणिक लहज़ा और शैली",
+              "description": "उपयुक्त शैक्षणिक भाषा रजिस्टर के साथ लिखें: औपचारिक शब्दावली, वस्तुनिष्ठ लहज़ा, संकोच भाषा और जटिल वाक्य विन्यास",
+              "keyConcepts": [
+                "औपचारिक बनाम अनौपचारिक भाषा शैली",
+                "वस्तुनिष्ठ बनाम व्यक्तिपरक स्वर",
+                "सतर्कता अभिव्यक्तियाँ",
+                "संक्षिप्ताक्षर और बोलचाल से बचाव",
+                "वाक्य विविधता",
+                "शैक्षणिक लेखन परंपराएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأسلوب الأكاديمي ونبرته",
+              "description": "اكتب بالسجل الأكاديمي المناسب: مفردات رسمية ونبرة موضوعية ولغة التحوّط وبنية نحوية متقدمة",
+              "keyConcepts": [
+                "السجل الرسمي مقابل غير الرسمي",
+                "النبرة الموضوعية مقابل الذاتية",
+                "تعبيرات التحفظ",
+                "تجنّب الاختصارات والعامية",
+                "تنويع الجمل",
+                "أعراف الكتابة الأكاديمية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "formal vs informal register",
+            "objective vs subjective tone",
+            "hedging expressions",
+            "avoiding contractions and slang",
+            "sentence variety",
+            "academic writing conventions"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4367 @@
+{
+  "id": "probability-theory",
+  "translations": {
+    "en": {
+      "name": "Probability Theory",
+      "description": "Master the mathematical foundations of probability, from counting principles and conditional probability to random variables, distributions, and limit theorems, following a standard university curriculum"
+    },
+    "ru": {
+      "name": "Теория вероятностей",
+      "description": "Освойте математические основы теории вероятностей — от комбинаторики и условной вероятности до случайных величин, распределений и предельных теорем — по стандартной университетской программе"
+    },
+    "zh": {
+      "name": "概率论",
+      "description": "掌握概率论的数学基础，从计数原理和条件概率到随机变量、概率分布和极限定理，遵循标准大学课程体系"
+    },
+    "es": {
+      "name": "Teoría de la probabilidad",
+      "description": "Domina los fundamentos matemáticos de la probabilidad, desde los principios de conteo y la probabilidad condicional hasta las variables aleatorias, las distribuciones y los teoremas límite, siguiendo un programa universitario estándar"
+    },
+    "de": {
+      "name": "Wahrscheinlichkeitstheorie",
+      "description": "Meistern Sie die mathematischen Grundlagen der Wahrscheinlichkeitsrechnung, von Zählprinzipien und bedingter Wahrscheinlichkeit bis zu Zufallsvariablen, Verteilungen und Grenzwertsätzen, nach einem universitären Standardcurriculum"
+    },
+    "fr": {
+      "name": "Théorie des probabilités",
+      "description": "Maîtrisez les fondements mathématiques des probabilités, des principes de dénombrement et de la probabilité conditionnelle aux variables aléatoires, distributions et théorèmes limites, en suivant un programme universitaire standard"
+    },
+    "ja": {
+      "name": "確率論",
+      "description": "計数原理、条件付き確率から確率変数、分布、極限定理まで、確率の数学的基礎を標準的な大学カリキュラムに沿って習得する"
+    },
+    "cs": {
+      "name": "Teorie pravděpodobnosti",
+      "description": "Osvojte si základy pravděpodobnosti, náhodných proměnných a statistického usuzování v rámci standardního univerzitního kurzu"
+    },
+    "hi": {
+      "name": "प्रायिकता सिद्धांत",
+      "description": "एक मानक विश्वविद्यालय पाठ्यक्रम के अनुसार गणना सिद्धांतों और सशर्त प्रायिकता से लेकर यादृच्छिक चर, बंटन और सीमा प्रमेयों तक प्रायिकता की गणितीय नींव में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "نظرية الاحتمالات",
+      "description": "أتقن الأسس الرياضية للاحتمالات، من مبادئ العدّ والاحتمال الشرطي إلى المتغيرات العشوائية والتوزيعات ونظريات النهاية، وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Mathematics",
+  "iconEmoji": "🎯",
+  "iconImage": "assets/roadmaps/icons/probability-theory.png",
+  "estimatedHours": 15,
+  "difficulty": "Intermediate",
+  "tags": [
+    "probability",
+    "mathematics",
+    "statistics",
+    "random variables",
+    "distributions",
+    "Bayes theorem",
+    "combinatorics",
+    "stochastic",
+    "STEM"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-probability",
+      "translations": {
+        "en": {
+          "name": "Foundations of Probability",
+          "description": "The building blocks of probability theory: sample spaces, events, the axioms of probability, fundamental counting principles, and an introduction to conditional probability"
+        },
+        "ru": {
+          "name": "Основы теории вероятностей",
+          "description": "Фундамент теории вероятностей: пространства элементарных исходов, события, аксиомы вероятности, основные комбинаторные принципы и введение в условную вероятность"
+        },
+        "zh": {
+          "name": "概率基础",
+          "description": "概率论的基本构建模块：样本空间、事件、概率公理、基本计数原理以及条件概率入门"
+        },
+        "es": {
+          "name": "Fundamentos de la probabilidad",
+          "description": "Los pilares de la teoría de la probabilidad: espacios muestrales, eventos, axiomas de probabilidad, principios de conteo fundamentales e introducción a la probabilidad condicional"
+        },
+        "de": {
+          "name": "Grundlagen der Wahrscheinlichkeit",
+          "description": "Erlernen Sie die fundamentalen Konzepte, Axiome und Zählmethoden, die allen Anwendungen der Wahrscheinlichkeitstheorie zugrunde liegen"
+        },
+        "fr": {
+          "name": "Fondements de la probabilité",
+          "description": "Établissez les bases axiomatiques des probabilités, des espaces échantillonnaux aux règles de calcul et au dénombrement"
+        },
+        "ja": {
+          "name": "確率の基礎",
+          "description": "標本空間、事象、確率の公理など確率論の基本的な枠組みを学ぶ"
+        },
+        "cs": {
+          "name": "Základy pravděpodobnosti",
+          "description": "Pochopte fundamentální koncepty pravděpodobnosti, výběrové prostory a základní pravidla počítání"
+        },
+        "hi": {
+          "name": "प्रायिकता की नींव",
+          "description": "प्रायिकता सिद्धांत की आधारशिलाएँ: प्रतिदर्श समष्टि, घटनाएँ, प्रायिकता के अभिगृहीत, मूलभूत गणना सिद्धांत और सशर्त प्रायिकता का परिचय"
+        },
+        "ar": {
+          "name": "أسس الاحتمالات",
+          "description": "اللبنات الأساسية لنظرية الاحتمالات: فضاءات العيّنات والأحداث ومسلّمات الاحتمال ومبادئ العدّ الأساسية ومقدمة في الاحتمال الشرطي"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "sample-spaces-and-events",
+          "translations": {
+            "en": {
+              "name": "Sample Spaces & Events",
+              "description": "How to define and describe all possible outcomes of a random experiment using sample spaces, and how to construct events as subsets of those outcomes",
+              "keyConcepts": [
+                "sample space",
+                "events",
+                "outcomes",
+                "set operations on events",
+                "complement and union"
+              ]
+            },
+            "ru": {
+              "name": "Пространства исходов и события",
+              "description": "Как определять и описывать все возможные исходы случайного эксперимента с помощью пространства элементарных исходов и как формировать события как подмножества этих исходов",
+              "keyConcepts": [
+                "пространство элементарных исходов",
+                "события",
+                "исходы",
+                "операции над событиями",
+                "дополнение и объединение"
+              ]
+            },
+            "zh": {
+              "name": "样本空间与事件",
+              "description": "如何使用样本空间定义和描述随机实验的所有可能结果，以及如何将事件构造为这些结果的子集",
+              "keyConcepts": [
+                "样本空间",
+                "事件",
+                "结果",
+                "事件的集合运算",
+                "补集与并集"
+              ]
+            },
+            "es": {
+              "name": "Espacios muestrales y eventos",
+              "description": "Cómo definir y describir todos los resultados posibles de un experimento aleatorio mediante espacios muestrales, y cómo construir eventos como subconjuntos de esos resultados",
+              "keyConcepts": [
+                "espacio muestral",
+                "eventos",
+                "resultados",
+                "operaciones de conjuntos sobre eventos",
+                "complemento y unión"
+              ]
+            },
+            "de": {
+              "name": "Ergebnismengen und Ereignisse",
+              "description": "Definieren Sie den Rahmen für die Beschreibung von Zufallsexperimenten mithilfe von Ergebnismengen, Ereignissen und Mengenoperationen",
+              "keyConcepts": [
+                "Ergebnisraum",
+                "Ereignisse",
+                "Ergebnisse",
+                "Mengenoperationen auf Ereignissen",
+                "Komplement und Vereinigung"
+              ]
+            },
+            "fr": {
+              "name": "Espaces échantillonnaux et événements",
+              "description": "Définissez les espaces échantillonnaux, les événements, les opérations ensemblistes et les fondements du calcul des probabilités",
+              "keyConcepts": [
+                "espace échantillonnal",
+                "événements",
+                "résultats",
+                "opérations ensemblistes sur les événements",
+                "complémentaire et union"
+              ]
+            },
+            "ja": {
+              "name": "標本空間と事象",
+              "description": "標本空間の定義、事象の種類と演算、事象の代数構造を理解する",
+              "keyConcepts": [
+                "標本空間",
+                "事象",
+                "結果",
+                "事象の集合演算",
+                "補集合と和集合"
+              ]
+            },
+            "cs": {
+              "name": "Co je pravděpodobnost?",
+              "description": "Seznamte se s konceptem pravděpodobnosti, jeho historií a různými interpretacemi",
+              "keyConcepts": [
+                "výběrový prostor",
+                "jevy",
+                "výsledky",
+                "množinové operace na jevech",
+                "doplněk a sjednocení"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिदर्श समष्टि और घटनाएँ",
+              "description": "प्रतिदर्श समष्टि का उपयोग करके यादृच्छिक प्रयोग के सभी संभावित परिणामों को कैसे परिभाषित और वर्णित करें, और उन परिणामों के उपसमुच्चय के रूप में घटनाओं का निर्माण कैसे करें",
+              "keyConcepts": [
+                "प्रतिदर्श समष्टि",
+                "घटनाएँ",
+                "परिणाम",
+                "घटनाओं पर समुच्चय संक्रियाएँ",
+                "पूरक और सम्मिलन"
+              ]
+            },
+            "ar": {
+              "name": "فضاءات العيّنات والأحداث",
+              "description": "تعلّم كيفية تحديد التجارب الاحتمالية وبناء فضاءات العيّنات وتعريف الأحداث باستخدام نظرية المجموعات",
+              "keyConcepts": [
+                "فضاء العينة",
+                "الأحداث",
+                "النتائج",
+                "العمليات المجموعية على الأحداث",
+                "المتممة والاتحاد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "sample space",
+            "events",
+            "outcomes",
+            "set operations on events",
+            "complement and union"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "axioms-of-probability",
+          "translations": {
+            "en": {
+              "name": "Axioms of Probability",
+              "description": "Kolmogorov's three axioms that form the mathematical foundation of probability, and the key properties that follow directly from them",
+              "keyConcepts": [
+                "Kolmogorov axioms",
+                "non-negativity",
+                "normalization",
+                "countable additivity",
+                "inclusion-exclusion principle"
+              ]
+            },
+            "ru": {
+              "name": "Аксиомы вероятности",
+              "description": "Три аксиомы Колмогорова, составляющие математический фундамент теории вероятностей, и ключевые свойства, непосредственно из них вытекающие",
+              "keyConcepts": [
+                "аксиомы Колмогорова",
+                "неотрицательность",
+                "нормировка",
+                "счётная аддитивность",
+                "формула включений-исключений"
+              ]
+            },
+            "zh": {
+              "name": "概率公理",
+              "description": "构成概率论数学基础的柯尔莫哥洛夫三大公理，以及由此直接推导出的关键性质",
+              "keyConcepts": [
+                "柯尔莫哥洛夫公理",
+                "非负性",
+                "归一化",
+                "可列可加性",
+                "容斥原理"
+              ]
+            },
+            "es": {
+              "name": "Axiomas de la probabilidad",
+              "description": "Los tres axiomas de Kolmogórov que constituyen el fundamento matemático de la probabilidad, y las propiedades clave que se derivan directamente de ellos",
+              "keyConcepts": [
+                "axiomas de Kolmogórov",
+                "no negatividad",
+                "normalización",
+                "aditividad contable",
+                "principio de inclusión-exclusión"
+              ]
+            },
+            "de": {
+              "name": "Axiome der Wahrscheinlichkeit",
+              "description": "Verstehen Sie die Kolmogorow-Axiome und die grundlegenden Gesetze, die die Berechnung von Wahrscheinlichkeiten bestimmen",
+              "keyConcepts": [
+                "Kolmogorow-Axiome",
+                "Nichtnegativität",
+                "Normierung",
+                "Abzählbare Additivität",
+                "Inklusions-Exklusions-Prinzip"
+              ]
+            },
+            "fr": {
+              "name": "Axiomes de la probabilité",
+              "description": "Étudiez les axiomes de Kolmogorov, les propriétés fondamentales des probabilités et les conséquences immédiates des axiomes",
+              "keyConcepts": [
+                "axiomes de Kolmogorov",
+                "non-négativité",
+                "normalisation",
+                "additivité dénombrable",
+                "principe d'inclusion-exclusion"
+              ]
+            },
+            "ja": {
+              "name": "確率の公理",
+              "description": "コルモゴロフの確率公理、確率の基本性質、加法定理を学ぶ",
+              "keyConcepts": [
+                "コルモゴロフの公理",
+                "非負性",
+                "正規化",
+                "可算加法性",
+                "包除原理"
+              ]
+            },
+            "cs": {
+              "name": "Výběrové prostory a jevy",
+              "description": "Definujte výběrové prostory, jevy a základní množinové operace v kontextu pravděpodobnosti",
+              "keyConcepts": [
+                "Kolmogorovy axiomy",
+                "nezápornost",
+                "normalizace",
+                "spočetná aditivita",
+                "princip inkluze a exkluze"
+              ]
+            },
+            "hi": {
+              "name": "प्रायिकता के अभिगृहीत",
+              "description": "कोलमोगोरोव के तीन अभिगृहीत जो प्रायिकता की गणितीय नींव बनाते हैं, और उनसे सीधे निकलने वाले प्रमुख गुणधर्म",
+              "keyConcepts": [
+                "कोलमोगोरोव स्वयंसिद्ध",
+                "अऋणात्मकता",
+                "सामान्यीकरण",
+                "गणनीय योज्यता",
+                "समावेशन-बहिष्करण सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "مسلّمات الاحتمال",
+              "description": "مسلّمات كولموغوروف الثلاث التي تشكّل الأساس الرياضي للاحتمال، والخصائص الرئيسية المترتبة عليها مباشرة",
+              "keyConcepts": [
+                "مسلّمات كولموغوروف",
+                "عدم السلبية",
+                "التطبيع",
+                "الإضافية القابلة للعد",
+                "مبدأ الشمول والاستبعاد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "Kolmogorov axioms",
+            "non-negativity",
+            "normalization",
+            "countable additivity",
+            "inclusion-exclusion principle"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "counting-principles",
+          "translations": {
+            "en": {
+              "name": "Counting Principles",
+              "description": "The multiplication rule, permutations, and combinations — the essential combinatorial tools for calculating probabilities in equally likely sample spaces",
+              "keyConcepts": [
+                "multiplication rule",
+                "permutations",
+                "combinations",
+                "binomial coefficient",
+                "multinomial coefficient"
+              ]
+            },
+            "ru": {
+              "name": "Комбинаторные принципы",
+              "description": "Правило умножения, перестановки и сочетания — основные комбинаторные инструменты для вычисления вероятностей в равновероятных пространствах",
+              "keyConcepts": [
+                "правило умножения",
+                "перестановки",
+                "сочетания",
+                "биномиальный коэффициент",
+                "мультиномиальный коэффициент"
+              ]
+            },
+            "zh": {
+              "name": "计数原理",
+              "description": "乘法原理、排列和组合——在等可能样本空间中计算概率的基本组合工具",
+              "keyConcepts": [
+                "乘法法则",
+                "排列",
+                "组合",
+                "二项式系数",
+                "多项式系数"
+              ]
+            },
+            "es": {
+              "name": "Principios de conteo",
+              "description": "La regla del producto, permutaciones y combinaciones: las herramientas combinatorias esenciales para calcular probabilidades en espacios muestrales equiprobables",
+              "keyConcepts": [
+                "regla de multiplicación",
+                "permutaciones",
+                "combinaciones",
+                "coeficiente binomial",
+                "coeficiente multinomial"
+              ]
+            },
+            "de": {
+              "name": "Zählprinzipien",
+              "description": "Meistern Sie Permutationen, Kombinationen und das Zählprinzip, die für die Berechnung von Wahrscheinlichkeiten unerlässlich sind",
+              "keyConcepts": [
+                "Multiplikationsregel",
+                "Permutationen",
+                "Kombinationen",
+                "Binomialkoeffizient",
+                "Multinomialkoeffizient"
+              ]
+            },
+            "fr": {
+              "name": "Principes de dénombrement",
+              "description": "Maîtrisez les permutations, les combinaisons, le principe d'inclusion-exclusion et les techniques combinatoires pour le calcul des probabilités",
+              "keyConcepts": [
+                "règle de multiplication",
+                "permutations",
+                "combinaisons",
+                "coefficient binomial",
+                "coefficient multinomial"
+              ]
+            },
+            "ja": {
+              "name": "基本的な計数原理",
+              "description": "加法原理と乗法原理、順列、組合せ、二項係数の基礎を理解する",
+              "keyConcepts": [
+                "乗法定理",
+                "順列",
+                "組合せ",
+                "二項係数",
+                "多項係数"
+              ]
+            },
+            "cs": {
+              "name": "Pravidla počítání",
+              "description": "Osvojte si permutace, kombinace a další techniky systematického počítání možností",
+              "keyConcepts": [
+                "pravidlo součinu",
+                "permutace",
+                "kombinace",
+                "binomický koeficient",
+                "multinomický koeficient"
+              ]
+            },
+            "hi": {
+              "name": "गणना सिद्धांत",
+              "description": "गुणन नियम, क्रमचय और संचय — समान रूप से संभावित प्रतिदर्श समष्टियों में प्रायिकता की गणना के लिए आवश्यक संयोजनात्मक उपकरण",
+              "keyConcepts": [
+                "गुणन नियम",
+                "क्रमचय",
+                "संचय",
+                "द्विपद गुणांक",
+                "बहुपद गुणांक"
+              ]
+            },
+            "ar": {
+              "name": "مبادئ العدّ",
+              "description": "أتقن قاعدة الجداء وقاعدة الجمع والتباديل والتوافيق والمعامل الثنائي لحساب احتمالات النواتج",
+              "keyConcepts": [
+                "قاعدة الضرب",
+                "التباديل",
+                "التوافيق",
+                "المعامل الثنائي",
+                "المعامل المتعدد الحدود"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "multiplication rule",
+            "permutations",
+            "combinations",
+            "binomial coefficient",
+            "multinomial coefficient"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "conditional-probability-intro",
+          "translations": {
+            "en": {
+              "name": "Conditional Probability",
+              "description": "How learning that one event has occurred changes the probability of another — the definition, computation, and intuition behind conditional probability",
+              "keyConcepts": [
+                "conditional probability formula",
+                "P(A|B)",
+                "reduced sample space",
+                "multiplication rule for P(A∩B)",
+                "chain rule of probability"
+              ]
+            },
+            "ru": {
+              "name": "Условная вероятность",
+              "description": "Как знание о наступлении одного события изменяет вероятность другого — определение, вычисление и интуитивное понимание условной вероятности",
+              "keyConcepts": [
+                "формула условной вероятности",
+                "P(A|B)",
+                "сокращённое пространство исходов",
+                "правило умножения для P(A∩B)",
+                "цепное правило вероятностей"
+              ]
+            },
+            "zh": {
+              "name": "条件概率",
+              "description": "当已知某一事件发生时，另一事件的概率如何变化——条件概率的定义、计算方法和直观理解",
+              "keyConcepts": [
+                "条件概率公式",
+                "P(A|B)",
+                "缩减样本空间",
+                "P(A∩B)的乘法法则",
+                "概率链式法则"
+              ]
+            },
+            "es": {
+              "name": "Probabilidad condicional",
+              "description": "Cómo el conocimiento de que un evento ha ocurrido modifica la probabilidad de otro: definición, cálculo e intuición detrás de la probabilidad condicional",
+              "keyConcepts": [
+                "fórmula de probabilidad condicional",
+                "P(A|B)",
+                "espacio muestral reducido",
+                "regla de multiplicación para P(A∩B)",
+                "regla de la cadena de probabilidad"
+              ]
+            },
+            "de": {
+              "name": "Bedingte Wahrscheinlichkeit",
+              "description": "Wie das Eintreten eines Ereignisses die Wahrscheinlichkeit eines anderen verändert — Definition, Berechnung und Intuition der bedingten Wahrscheinlichkeit",
+              "keyConcepts": [
+                "Formel der bedingten Wahrscheinlichkeit",
+                "P(A|B)",
+                "reduzierter Ergebnisraum",
+                "Multiplikationsregel für P(A∩B)",
+                "Kettenregel der Wahrscheinlichkeit"
+              ]
+            },
+            "fr": {
+              "name": "Probabilité conditionnelle",
+              "description": "Calculez et interprétez les probabilités conditionnelles et comprenez la mise à jour des probabilités à la lumière de nouvelles informations",
+              "keyConcepts": [
+                "formule de probabilité conditionnelle",
+                "P(A|B)",
+                "espace échantillonnal réduit",
+                "règle de multiplication pour P(A∩B)",
+                "règle de chaîne de probabilité"
+              ]
+            },
+            "ja": {
+              "name": "条件付き確率入門",
+              "description": "条件付き確率の定義と直感的理解、乗法定理、確率の更新を学ぶ",
+              "keyConcepts": [
+                "条件付き確率の公式",
+                "P(A|B)",
+                "縮小標本空間",
+                "P(A∩B)の乗法定理",
+                "確率の連鎖律"
+              ]
+            },
+            "cs": {
+              "name": "Axiomy pravděpodobnosti",
+              "description": "Pochopte Kolmogorovy axiomy a základní vlastnosti pravděpodobnostní míry",
+              "keyConcepts": [
+                "vzorec podmíněné pravděpodobnosti",
+                "P(A|B)",
+                "redukovaný výběrový prostor",
+                "pravidlo součinu pro P(A∩B)",
+                "řetězové pravidlo pravděpodobnosti"
+              ]
+            },
+            "hi": {
+              "name": "सशर्त प्रायिकता",
+              "description": "किसी एक घटना के घटित होने की जानकारी दूसरी की प्रायिकता को कैसे बदलती है — सशर्त प्रायिकता की परिभाषा, गणना और अंतर्ज्ञान",
+              "keyConcepts": [
+                "सशर्त प्रायिकता सूत्र",
+                "P(A|B)",
+                "संकुचित प्रतिदर्श समष्टि",
+                "P(A∩B) के लिए गुणन नियम",
+                "प्रायिकता का श्रृंखला नियम"
+              ]
+            },
+            "ar": {
+              "name": "الاحتمال الشرطي",
+              "description": "احسب الاحتمالات المشروطة بمعلومات جزئية، وتعلّم قاعدة الضرب وخاصية الاستقلال وكيفية تحديثها",
+              "keyConcepts": [
+                "صيغة الاحتمال الشرطي",
+                "P(A|B)",
+                "فضاء العينة المختزل",
+                "قاعدة الضرب لـ P(A∩B)",
+                "قاعدة السلسلة للاحتمال"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "conditional probability formula",
+            "P(A|B)",
+            "reduced sample space",
+            "multiplication rule for P(A∩B)",
+            "chain rule of probability"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "independence-of-events",
+          "translations": {
+            "en": {
+              "name": "Independence of Events",
+              "description": "When events do not influence each other: the formal definition of independence, its relationship to conditional probability, and how to test for it",
+              "keyConcepts": [
+                "independent events",
+                "P(A∩B) = P(A)P(B)",
+                "mutual independence",
+                "pairwise vs mutual independence",
+                "independent trials"
+              ]
+            },
+            "ru": {
+              "name": "Независимость событий",
+              "description": "Когда события не влияют друг на друга: формальное определение независимости, её связь с условной вероятностью и способы проверки",
+              "keyConcepts": [
+                "независимые события",
+                "P(A∩B) = P(A)P(B)",
+                "взаимная независимость",
+                "попарная и взаимная независимость",
+                "независимые испытания"
+              ]
+            },
+            "zh": {
+              "name": "事件的独立性",
+              "description": "当事件互不影响时：独立性的形式定义、它与条件概率的关系，以及如何检验独立性",
+              "keyConcepts": [
+                "独立事件",
+                "P(A∩B) = P(A)P(B)",
+                "相互独立",
+                "两两独立与相互独立",
+                "独立试验"
+              ]
+            },
+            "es": {
+              "name": "Independencia de eventos",
+              "description": "Cuándo los eventos no se influyen mutuamente: la definición formal de independencia, su relación con la probabilidad condicional y cómo verificarla",
+              "keyConcepts": [
+                "eventos independientes",
+                "P(A∩B) = P(A)P(B)",
+                "independencia mutua",
+                "independencia por pares y mutua",
+                "ensayos independientes"
+              ]
+            },
+            "de": {
+              "name": "Unabhängigkeit von Ereignissen",
+              "description": "Definieren und überprüfen Sie die statistische Unabhängigkeit von Ereignissen und verstehen Sie die Konsequenzen für die Berechnung gemeinsamer Wahrscheinlichkeiten",
+              "keyConcepts": [
+                "unabhängige Ereignisse",
+                "P(A∩B) = P(A)P(B)",
+                "gegenseitige Unabhängigkeit",
+                "paarweise und gegenseitige Unabhängigkeit",
+                "unabhängige Versuche"
+              ]
+            },
+            "fr": {
+              "name": "Indépendance des événements",
+              "description": "Comprenez l'indépendance des événements, l'indépendance mutuelle et les tests d'indépendance dans les modèles probabilistes",
+              "keyConcepts": [
+                "événements indépendants",
+                "P(A∩B) = P(A)P(B)",
+                "indépendance mutuelle",
+                "indépendance deux à deux et mutuelle",
+                "épreuves indépendantes"
+              ]
+            },
+            "ja": {
+              "name": "事象の独立性",
+              "description": "統計的独立性の定義、独立事象の性質、独立性の検証を理解する",
+              "keyConcepts": [
+                "独立事象",
+                "P(A∩B) = P(A)P(B)",
+                "相互独立",
+                "対独立と相互独立",
+                "独立試行"
+              ]
+            },
+            "cs": {
+              "name": "Nezávislost jevů",
+              "description": "Pochopte koncept nezávislosti jevů a jeho důsledky pro výpočty pravděpodobnosti",
+              "keyConcepts": [
+                "nezávislé jevy",
+                "P(A∩B) = P(A)P(B)",
+                "vzájemná nezávislost",
+                "párová a vzájemná nezávislost",
+                "nezávislé pokusy"
+              ]
+            },
+            "hi": {
+              "name": "घटनाओं की स्वतंत्रता",
+              "description": "जब घटनाएँ एक-दूसरे को प्रभावित नहीं करतीं: स्वतंत्रता की औपचारिक परिभाषा, सशर्त प्रायिकता से इसका संबंध और इसकी जाँच कैसे करें",
+              "keyConcepts": [
+                "स्वतंत्र घटनाएँ",
+                "P(A∩B) = P(A)P(B)",
+                "परस्पर स्वतंत्रता",
+                "युग्म बनाम परस्पर स्वतंत्रता",
+                "स्वतंत्र परीक्षण"
+              ]
+            },
+            "ar": {
+              "name": "استقلال الأحداث",
+              "description": "متى لا تؤثر الأحداث في بعضها البعض: التعريف الصوري للاستقلال وعلاقته بالاحتمال الشرطي وكيفية اختباره",
+              "keyConcepts": [
+                "أحداث مستقلة",
+                "P(A∩B) = P(A)P(B)",
+                "الاستقلال المتبادل",
+                "الاستقلال الثنائي والمتبادل",
+                "تجارب مستقلة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "independent events",
+            "P(A∩B) = P(A)P(B)",
+            "mutual independence",
+            "pairwise vs mutual independence",
+            "independent trials"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "conditional-probability-and-bayes",
+      "translations": {
+        "en": {
+          "name": "Conditional Probability & Bayes' Theorem",
+          "description": "Deepening the understanding of conditional reasoning: the law of total probability, Bayes' theorem, and the power of updating beliefs with new evidence"
+        },
+        "ru": {
+          "name": "Условная вероятность и теорема Байеса",
+          "description": "Углубление понимания условных рассуждений: формула полной вероятности, теорема Байеса и обновление убеждений при получении новых данных"
+        },
+        "zh": {
+          "name": "条件概率与贝叶斯定理",
+          "description": "深入理解条件推理：全概率公式、贝叶斯定理，以及利用新证据更新信念的方法"
+        },
+        "es": {
+          "name": "Probabilidad condicional y teorema de Bayes",
+          "description": "Profundización del razonamiento condicional: la ley de probabilidad total, el teorema de Bayes y el poder de actualizar creencias con nueva evidencia"
+        },
+        "de": {
+          "name": "Bedingte Wahrscheinlichkeit und Satz von Bayes",
+          "description": "Vertiefung des bedingten Denkens: der Satz von der totalen Wahrscheinlichkeit, der Satz von Bayes und die Kraft der Überzeugungsaktualisierung durch neue Evidenz"
+        },
+        "fr": {
+          "name": "Probabilité conditionnelle et théorème de Bayes",
+          "description": "Explorez la probabilité conditionnelle, la loi des probabilités totales, le théorème de Bayes et l'indépendance conditionnelle"
+        },
+        "ja": {
+          "name": "条件付き確率とベイズの定理",
+          "description": "ベイズの定理の導出と応用、事前確率と事後確率を学ぶ"
+        },
+        "cs": {
+          "name": "Podmíněná pravděpodobnost",
+          "description": "Studujte podmíněnou pravděpodobnost, nezávislost a Bayesovu větu"
+        },
+        "hi": {
+          "name": "सशर्त प्रायिकता और बेज प्रमेय",
+          "description": "सशर्त तर्क की गहरी समझ: कुल प्रायिकता का नियम, बेज प्रमेय और नए साक्ष्य से विश्वासों को अद्यतन करने की शक्ति"
+        },
+        "ar": {
+          "name": "الاحتمال الشرطي ونظرية بايز",
+          "description": "تعميق فهم الاستدلال الشرطي: قانون الاحتمال الكلي ونظرية بايز وقوة تحديث المعتقدات بالأدلة الجديدة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "law-of-total-probability",
+          "translations": {
+            "en": {
+              "name": "Law of Total Probability",
+              "description": "How to compute the probability of an event by breaking it down across a partition of the sample space, using the law of total probability",
+              "keyConcepts": [
+                "partition of sample space",
+                "law of total probability",
+                "marginal probability",
+                "exhaustive events",
+                "weighted average of conditional probabilities"
+              ]
+            },
+            "ru": {
+              "name": "Формула полной вероятности",
+              "description": "Как вычислить вероятность события, разбивая его по разбиению пространства исходов, с помощью формулы полной вероятности",
+              "keyConcepts": [
+                "разбиение пространства исходов",
+                "формула полной вероятности",
+                "маргинальная вероятность",
+                "исчерпывающие события",
+                "средневзвешенное условных вероятностей"
+              ]
+            },
+            "zh": {
+              "name": "全概率公式",
+              "description": "如何通过将事件按样本空间的划分进行分解，利用全概率公式计算事件的概率",
+              "keyConcepts": [
+                "样本空间的划分",
+                "全概率公式",
+                "边缘概率",
+                "穷尽事件",
+                "条件概率的加权平均"
+              ]
+            },
+            "es": {
+              "name": "Ley de la probabilidad total",
+              "description": "Cómo calcular la probabilidad de un evento descomponiéndolo según una partición del espacio muestral, utilizando la ley de probabilidad total",
+              "keyConcepts": [
+                "partición del espacio muestral",
+                "ley de la probabilidad total",
+                "probabilidad marginal",
+                "eventos exhaustivos",
+                "promedio ponderado de probabilidades condicionales"
+              ]
+            },
+            "de": {
+              "name": "Satz von der totalen Wahrscheinlichkeit",
+              "description": "Zerlegen Sie komplexe Wahrscheinlichkeitsberechnungen mithilfe des Satzes von der totalen Wahrscheinlichkeit und vollständiger Partitionen des Ergebnisraums",
+              "keyConcepts": [
+                "Partition des Ergebnisraums",
+                "Satz von der totalen Wahrscheinlichkeit",
+                "Randwahrscheinlichkeit",
+                "erschöpfende Ereignisse",
+                "gewichteter Durchschnitt bedingter Wahrscheinlichkeiten"
+              ]
+            },
+            "fr": {
+              "name": "Loi des probabilités totales",
+              "description": "Appliquez la loi des probabilités totales pour calculer les probabilités à travers des partitions de l'espace échantillonnal",
+              "keyConcepts": [
+                "partition de l'espace échantillonnal",
+                "loi de la probabilité totale",
+                "probabilité marginale",
+                "événements exhaustifs",
+                "moyenne pondérée de probabilités conditionnelles"
+              ]
+            },
+            "ja": {
+              "name": "全確率の法則",
+              "description": "全確率の法則の定式化と応用、事象の分割に基づく確率計算を理解する",
+              "keyConcepts": [
+                "標本空間の分割",
+                "全確率の法則",
+                "周辺確率",
+                "排反で網羅的な事象",
+                "条件付き確率の加重平均"
+              ]
+            },
+            "cs": {
+              "name": "Podmíněná pravděpodobnost",
+              "description": "Naučte se počítat pravděpodobnost jevu za podmínky, že nastal jiný jev",
+              "keyConcepts": [
+                "rozklad výběrového prostoru",
+                "zákon celkové pravděpodobnosti",
+                "marginální pravděpodobnost",
+                "vyčerpávající jevy",
+                "vážený průměr podmíněných pravděpodobností"
+              ]
+            },
+            "hi": {
+              "name": "कुल प्रायिकता का नियम",
+              "description": "कुल प्रायिकता के नियम का उपयोग करके प्रतिदर्श समष्टि के विभाजन में किसी घटना की प्रायिकता को विभाजित करके कैसे गणना करें",
+              "keyConcepts": [
+                "प्रतिदर्श समष्टि का विभाजन",
+                "कुल प्रायिकता का नियम",
+                "सीमांत प्रायिकता",
+                "संपूर्ण घटनाएँ",
+                "सशर्त प्रायिकताओं का भारित औसत"
+              ]
+            },
+            "ar": {
+              "name": "قانون الاحتمال الكلي",
+              "description": "استخدم التقسيمات وقانون الاحتمال الكلي لحساب الاحتمالات عبر سيناريوهات متعددة الحالات",
+              "keyConcepts": [
+                "تقسيم فضاء العينة",
+                "قانون الاحتمال الكلي",
+                "الاحتمال الهامشي",
+                "أحداث شاملة",
+                "المتوسط المرجح للاحتمالات الشرطية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "partition of sample space",
+            "law of total probability",
+            "marginal probability",
+            "exhaustive events",
+            "weighted average of conditional probabilities"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "bayes-theorem",
+          "translations": {
+            "en": {
+              "name": "Bayes' Theorem",
+              "description": "The formula that reverses conditional probabilities — how to compute the probability of a cause given an observed effect, and why it is one of the most powerful tools in all of probability",
+              "keyConcepts": [
+                "Bayes' theorem formula",
+                "prior probability",
+                "posterior probability",
+                "likelihood",
+                "inverse probability"
+              ]
+            },
+            "ru": {
+              "name": "Теорема Байеса",
+              "description": "Формула, обращающая условные вероятности — как вычислить вероятность причины по наблюдаемому следствию и почему это один из самых мощных инструментов теории вероятностей",
+              "keyConcepts": [
+                "формула Байеса",
+                "априорная вероятность",
+                "апостериорная вероятность",
+                "правдоподобие",
+                "обратная вероятность"
+              ]
+            },
+            "zh": {
+              "name": "贝叶斯定理",
+              "description": "反转条件概率的公式——如何根据观察到的结果计算原因的概率，以及它为何是概率论中最强大的工具之一",
+              "keyConcepts": [
+                "贝叶斯定理公式",
+                "先验概率",
+                "后验概率",
+                "似然",
+                "逆概率"
+              ]
+            },
+            "es": {
+              "name": "Teorema de Bayes",
+              "description": "La fórmula que invierte probabilidades condicionales: cómo calcular la probabilidad de una causa dado un efecto observado, y por qué es una de las herramientas más poderosas de la probabilidad",
+              "keyConcepts": [
+                "fórmula del teorema de Bayes",
+                "probabilidad a priori",
+                "probabilidad a posteriori",
+                "verosimilitud",
+                "probabilidad inversa"
+              ]
+            },
+            "de": {
+              "name": "Satz von Bayes",
+              "description": "Wenden Sie den Satz von Bayes an, um Wahrscheinlichkeiten anhand neuer Evidenz zu aktualisieren, und lösen Sie klassische Aufgaben",
+              "keyConcepts": [
+                "Formel des Satzes von Bayes",
+                "A-priori-Wahrscheinlichkeit",
+                "A-posteriori-Wahrscheinlichkeit",
+                "Likelihood",
+                "Inverse Wahrscheinlichkeit"
+              ]
+            },
+            "fr": {
+              "name": "Théorème de Bayes",
+              "description": "Maîtrisez le théorème de Bayes pour mettre à jour les probabilités et résoudre des problèmes classiques de raisonnement probabiliste",
+              "keyConcepts": [
+                "formule du théorème de Bayes",
+                "probabilité a priori",
+                "probabilité a posteriori",
+                "vraisemblance",
+                "probabilité inverse"
+              ]
+            },
+            "ja": {
+              "name": "ベイズの定理",
+              "description": "ベイズの定理の導出と応用、事前確率と事後確率、ベイズ推論の基礎を理解する",
+              "keyConcepts": [
+                "ベイズの定理の公式",
+                "事前確率",
+                "事後確率",
+                "尤度",
+                "逆確率"
+              ]
+            },
+            "cs": {
+              "name": "Nezávislost jevů",
+              "description": "Pochopte statistickou nezávislost a její důsledky pro výpočty pravděpodobnosti",
+              "keyConcepts": [
+                "vzorec Bayesova teorému",
+                "apriorní pravděpodobnost",
+                "aposteriorní pravděpodobnost",
+                "věrohodnost",
+                "inverzní pravděpodobnost"
+              ]
+            },
+            "hi": {
+              "name": "बेज प्रमेय",
+              "description": "वह सूत्र जो सशर्त प्रायिकताओं को उलटता है — प्रेक्षित प्रभाव के दिए जाने पर कारण की प्रायिकता की गणना कैसे करें, और यह प्रायिकता के सबसे शक्तिशाली उपकरणों में से एक क्यों है",
+              "keyConcepts": [
+                "बेज़ प्रमेय सूत्र",
+                "पूर्व प्रायिकता",
+                "पश्च प्रायिकता",
+                "प्रशक्यता",
+                "प्रतिलोम प्रायिकता"
+              ]
+            },
+            "ar": {
+              "name": "نظرية بايز",
+              "description": "اشتق نظرية بايز وطبّقها لتحديث المعتقدات عند ورود أدلة جديدة، وحلّ المسائل التشخيصية والتنبؤية الكلاسيكية",
+              "keyConcepts": [
+                "صيغة نظرية بايز",
+                "الاحتمال القبلي",
+                "الاحتمال البعدي",
+                "الترجيح",
+                "الاحتمال العكسي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "Bayes' theorem formula",
+            "prior probability",
+            "posterior probability",
+            "likelihood",
+            "inverse probability"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "bayesian-reasoning",
+          "translations": {
+            "en": {
+              "name": "Bayesian Reasoning & Applications",
+              "description": "Applying Bayes' theorem to real-world problems — medical testing, spam filtering, legal evidence — and understanding common pitfalls such as the base rate fallacy",
+              "keyConcepts": [
+                "base rate fallacy",
+                "sensitivity and specificity",
+                "false positive paradox",
+                "updating beliefs",
+                "diagnostic testing"
+              ]
+            },
+            "ru": {
+              "name": "Байесовские рассуждения и приложения",
+              "description": "Применение теоремы Байеса к задачам реального мира — медицинская диагностика, фильтрация спама, судебные доказательства — и типичные ошибки, такие как пренебрежение базовой частотой",
+              "keyConcepts": [
+                "ошибка базовой частоты",
+                "чувствительность и специфичность",
+                "парадокс ложноположительных результатов",
+                "обновление убеждений",
+                "диагностическое тестирование"
+              ]
+            },
+            "zh": {
+              "name": "贝叶斯推理与应用",
+              "description": "将贝叶斯定理应用于现实问题——医学检测、垃圾邮件过滤、法律证据——以及理解基础率谬误等常见陷阱",
+              "keyConcepts": [
+                "基率谬误",
+                "灵敏度与特异度",
+                "假阳性悖论",
+                "信念更新",
+                "诊断检验"
+              ]
+            },
+            "es": {
+              "name": "Razonamiento bayesiano y aplicaciones",
+              "description": "Aplicación del teorema de Bayes a problemas reales: pruebas médicas, filtrado de spam, evidencia legal, y errores comunes como la falacia de la tasa base",
+              "keyConcepts": [
+                "falacia de la tasa base",
+                "sensibilidad y especificidad",
+                "paradoja del falso positivo",
+                "actualización de creencias",
+                "pruebas diagnósticas"
+              ]
+            },
+            "de": {
+              "name": "Bayesianisches Denken und Anwendungen",
+              "description": "Anwendung des Satzes von Bayes auf reale Probleme — medizinische Tests, Spamfilter, juristische Evidenz — und typische Fallstricke wie der Basisratenfehler",
+              "keyConcepts": [
+                "Basisratenfehler",
+                "Sensitivität und Spezifität",
+                "Falsch-Positiv-Paradoxon",
+                "Aktualisierung von Überzeugungen",
+                "Diagnostische Tests"
+              ]
+            },
+            "fr": {
+              "name": "Raisonnement bayésien et applications",
+              "description": "Appliquez le raisonnement bayésien aux problèmes de diagnostic médical, de détection et de prise de décision sous incertitude",
+              "keyConcepts": [
+                "erreur du taux de base",
+                "sensibilité et spécificité",
+                "paradoxe du faux positif",
+                "mise à jour des croyances",
+                "tests diagnostiques"
+              ]
+            },
+            "ja": {
+              "name": "ベイズ推論",
+              "description": "ベイズの定理を用いた推論、検査の精度と的中率、ベイズ的更新を学ぶ",
+              "keyConcepts": [
+                "基準率の無視",
+                "感度と特異度",
+                "偽陽性のパラドクス",
+                "信念の更新",
+                "診断検査"
+              ]
+            },
+            "cs": {
+              "name": "Bayesova věta",
+              "description": "Osvojte si Bayesovu větu a její aplikace při aktualizaci přesvědčení na základě nových důkazů",
+              "keyConcepts": [
+                "chyba základní míry",
+                "senzitivita a specificita",
+                "paradox falešné pozitivity",
+                "aktualizace přesvědčení",
+                "diagnostické testování"
+              ]
+            },
+            "hi": {
+              "name": "बेजियन तर्क और अनुप्रयोग",
+              "description": "बेज प्रमेय को वास्तविक समस्याओं पर लागू करना — चिकित्सा परीक्षण, स्पैम फ़िल्टरिंग, कानूनी साक्ष्य — और आधार दर भ्रम जैसे सामान्य दोषों को समझना",
+              "keyConcepts": [
+                "आधार दर भ्रांति",
+                "संवेदनशीलता और विशिष्टता",
+                "मिथ्या सकारात्मक विरोधाभास",
+                "विश्वास अद्यतन",
+                "नैदानिक परीक्षण"
+              ]
+            },
+            "ar": {
+              "name": "الاستدلال البايزي وتطبيقاته",
+              "description": "تطبيق نظرية بايز على مسائل العالم الواقعي — الفحوصات الطبية وتصنيف الرسائل المزعجة والأدلة القانونية — وفهم مغالطة معدل الأساس",
+              "keyConcepts": [
+                "مغالطة المعدل الأساسي",
+                "الحساسية والنوعية",
+                "مفارقة الإيجابي الكاذب",
+                "تحديث المعتقدات",
+                "الاختبارات التشخيصية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "base rate fallacy",
+            "sensitivity and specificity",
+            "false positive paradox",
+            "updating beliefs",
+            "diagnostic testing"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "extended-independence",
+          "translations": {
+            "en": {
+              "name": "Conditional Independence",
+              "description": "When two events are independent given a third — the concept of conditional independence and its critical role in probabilistic modeling and graphical models",
+              "keyConcepts": [
+                "conditional independence",
+                "Simpson's paradox",
+                "confounding variables",
+                "Naive Bayes assumption",
+                "graphical models"
+              ]
+            },
+            "ru": {
+              "name": "Условная независимость",
+              "description": "Когда два события независимы при условии третьего — понятие условной независимости и её ключевая роль в вероятностном моделировании и графических моделях",
+              "keyConcepts": [
+                "условная независимость",
+                "парадокс Симпсона",
+                "смешивающие переменные",
+                "наивное байесовское допущение",
+                "графические модели"
+              ]
+            },
+            "zh": {
+              "name": "条件独立性",
+              "description": "当两个事件在给定第三个事件的条件下独立时——条件独立性的概念及其在概率建模和图模型中的关键作用",
+              "keyConcepts": [
+                "条件独立",
+                "辛普森悖论",
+                "混杂变量",
+                "朴素贝叶斯假设",
+                "图模型"
+              ]
+            },
+            "es": {
+              "name": "Independencia condicional",
+              "description": "Cuándo dos eventos son independientes dado un tercero: el concepto de independencia condicional y su papel clave en el modelado probabilístico y los modelos gráficos",
+              "keyConcepts": [
+                "independencia condicional",
+                "paradoja de Simpson",
+                "variables de confusión",
+                "supuesto de Naive Bayes",
+                "modelos gráficos"
+              ]
+            },
+            "de": {
+              "name": "Bedingte Unabhängigkeit",
+              "description": "Wann zwei Ereignisse bei gegebenem dritten unabhängig sind — das Konzept der bedingten Unabhängigkeit und seine wichtige Rolle in probabilistischer Modellierung",
+              "keyConcepts": [
+                "bedingte Unabhängigkeit",
+                "Simpsons Paradoxon",
+                "Störvariablen",
+                "Naive-Bayes-Annahme",
+                "Graphische Modelle"
+              ]
+            },
+            "fr": {
+              "name": "Indépendance conditionnelle",
+              "description": "Étudiez l'indépendance conditionnelle, ses propriétés et son rôle central dans les modèles probabilistes et les réseaux bayésiens",
+              "keyConcepts": [
+                "indépendance conditionnelle",
+                "paradoxe de Simpson",
+                "variables de confusion",
+                "hypothèse de Naive Bayes",
+                "modèles graphiques"
+              ]
+            },
+            "ja": {
+              "name": "拡張された独立性",
+              "description": "対ごとの独立性と相互独立性の違い、条件付き独立性の概念を理解する",
+              "keyConcepts": [
+                "条件付き独立",
+                "シンプソンのパラドクス",
+                "交絡変数",
+                "ナイーブベイズの仮定",
+                "グラフィカルモデル"
+              ]
+            },
+            "cs": {
+              "name": "Vzorec úplné pravděpodobnosti",
+              "description": "Naučte se rozkládat složité pravděpodobnosti pomocí rozkladu na vzájemně výlučné jevy",
+              "keyConcepts": [
+                "podmíněná nezávislost",
+                "Simpsonův paradox",
+                "matoucí proměnné",
+                "naivní bayesovský předpoklad",
+                "grafické modely"
+              ]
+            },
+            "hi": {
+              "name": "सशर्त स्वतंत्रता",
+              "description": "जब दो घटनाएँ किसी तीसरी के दिए जाने पर स्वतंत्र होती हैं — सशर्त स्वतंत्रता की अवधारणा और प्रायिकता मॉडलिंग तथा ग्राफ़ीय मॉडलों में इसकी महत्वपूर्ण भूमिका",
+              "keyConcepts": [
+                "सशर्त स्वतंत्रता",
+                "सिम्पसन विरोधाभास",
+                "विभ्रामक चर",
+                "सरल बेज़ अनुमान",
+                "आलेखीय मॉडल"
+              ]
+            },
+            "ar": {
+              "name": "الاستقلال الشرطي",
+              "description": "متى يكون حدثان مستقلين بمعرفة حدث ثالث — مفهوم الاستقلال الشرطي ودوره الحاسم في النمذجة الاحتمالية والنماذج البيانية",
+              "keyConcepts": [
+                "الاستقلال الشرطي",
+                "مفارقة سيمبسون",
+                "المتغيرات المُربِكة",
+                "افتراض بايز الساذج",
+                "النماذج البيانية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "conditional independence",
+            "Simpson's paradox",
+            "confounding variables",
+            "Naive Bayes assumption",
+            "graphical models"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "discrete-random-variables",
+      "translations": {
+        "en": {
+          "name": "Discrete Random Variables",
+          "description": "Numerical outcomes of random experiments: probability mass functions, expectation, variance, and the most important discrete distributions including Bernoulli, binomial, and Poisson"
+        },
+        "ru": {
+          "name": "Дискретные случайные величины",
+          "description": "Числовые результаты случайных экспериментов: функции вероятности, математическое ожидание, дисперсия и важнейшие дискретные распределения — Бернулли, биномиальное и Пуассона"
+        },
+        "zh": {
+          "name": "离散随机变量",
+          "description": "随机实验的数值结果：概率质量函数、期望、方差，以及最重要的离散分布——伯努利分布、二项分布和泊松分布"
+        },
+        "es": {
+          "name": "Variables aleatorias discretas",
+          "description": "Resultados numéricos de experimentos aleatorios: funciones de probabilidad, esperanza, varianza y las distribuciones discretas más importantes, incluyendo Bernoulli, binomial y Poisson"
+        },
+        "de": {
+          "name": "Diskrete Zufallsvariablen",
+          "description": "Definieren, analysieren und berechnen Sie diskrete Zufallsvariablen und ihre Wahrscheinlichkeitsfunktionen, Erwartungswerte und Varianzen"
+        },
+        "fr": {
+          "name": "Variables aléatoires discrètes",
+          "description": "Étudiez les variables aléatoires discrètes, leurs fonctions de probabilité, leurs espérances, variances et les distributions classiques"
+        },
+        "ja": {
+          "name": "離散確率変数",
+          "description": "離散確率変数の定義、確率質量関数、期待値、分散、主要な離散分布を学ぶ"
+        },
+        "cs": {
+          "name": "Diskrétní náhodné veličiny",
+          "description": "Prozkoumejte diskrétní náhodné veličiny, jejich rozdělení a charakteristiky"
+        },
+        "hi": {
+          "name": "विवक्त यादृच्छिक चर",
+          "description": "यादृच्छिक प्रयोगों के संख्यात्मक परिणाम: प्रायिकता द्रव्यमान फलन, प्रत्याशा, प्रसरण और बर्नूली, द्विपद और पॉइसन सहित सबसे महत्वपूर्ण विवक्त बंटन"
+        },
+        "ar": {
+          "name": "المتغيرات العشوائية المتقطعة",
+          "description": "عرّف المتغيرات العشوائية المتقطعة وادرس دوال الكتلة الاحتمالية والتوقع الرياضي والتباين والتوزيعات المتقطعة الأساسية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "pmf-and-cdf-discrete",
+          "translations": {
+            "en": {
+              "name": "PMF & CDF for Discrete Variables",
+              "description": "How to specify the distribution of a discrete random variable using its probability mass function and cumulative distribution function, and the properties these functions must satisfy",
+              "keyConcepts": [
+                "probability mass function",
+                "cumulative distribution function",
+                "PMF properties",
+                "CDF properties",
+                "probability tables"
+              ]
+            },
+            "ru": {
+              "name": "Функция вероятности и функция распределения",
+              "description": "Как задать распределение дискретной случайной величины с помощью функции вероятности и функции распределения, и какие свойства они должны удовлетворять",
+              "keyConcepts": [
+                "функция вероятности",
+                "функция распределения",
+                "свойства функции вероятности",
+                "свойства функции распределения",
+                "таблицы вероятностей"
+              ]
+            },
+            "zh": {
+              "name": "离散变量的PMF与CDF",
+              "description": "如何使用概率质量函数和累积分布函数来刻画离散随机变量的分布，以及这些函数必须满足的性质",
+              "keyConcepts": [
+                "概率质量函数",
+                "累积分布函数",
+                "PMF性质",
+                "CDF性质",
+                "概率表"
+              ]
+            },
+            "es": {
+              "name": "PMF y CDF para variables discretas",
+              "description": "Cómo especificar la distribución de una variable aleatoria discreta mediante su función de probabilidad y su función de distribución acumulada, y las propiedades que deben satisfacer",
+              "keyConcepts": [
+                "función de masa de probabilidad",
+                "función de distribución acumulada",
+                "propiedades de la PMF",
+                "propiedades de la CDF",
+                "tablas de probabilidad"
+              ]
+            },
+            "de": {
+              "name": "Zähldichte und Verteilungsfunktion diskreter Variablen",
+              "description": "Wie die Verteilung einer diskreten Zufallsvariable mithilfe ihrer Wahrscheinlichkeitsfunktion und kumulativen Verteilungsfunktion spezifiziert wird",
+              "keyConcepts": [
+                "Wahrscheinlichkeitsfunktion",
+                "Verteilungsfunktion",
+                "Eigenschaften der PMF",
+                "Eigenschaften der CDF",
+                "Wahrscheinlichkeitstabellen"
+              ]
+            },
+            "fr": {
+              "name": "Fonction de masse et de répartition discrètes",
+              "description": "Définissez les variables aléatoires discrètes, construisez et interprétez les fonctions de masse de probabilité et les fonctions de répartition",
+              "keyConcepts": [
+                "fonction de masse de probabilité",
+                "fonction de répartition",
+                "propriétés de la PMF",
+                "propriétés de la CDF",
+                "tables de probabilité"
+              ]
+            },
+            "ja": {
+              "name": "確率質量関数と累積分布関数（離散）",
+              "description": "離散確率変数の確率質量関数と累積分布関数の定義と性質を学ぶ",
+              "keyConcepts": [
+                "確率質量関数",
+                "累積分布関数",
+                "PMFの性質",
+                "CDFの性質",
+                "確率表"
+              ]
+            },
+            "cs": {
+              "name": "Náhodné veličiny a rozdělení",
+              "description": "Definujte náhodné veličiny, pravděpodobnostní funkce a distribuční funkce",
+              "keyConcepts": [
+                "pravděpodobnostní funkce",
+                "distribuční funkce",
+                "vlastnosti PMF",
+                "vlastnosti CDF",
+                "tabulky pravděpodobností"
+              ]
+            },
+            "hi": {
+              "name": "विवक्त चरों के लिए PMF और CDF",
+              "description": "प्रायिकता द्रव्यमान फलन और संचयी बंटन फलन का उपयोग करके विवक्त यादृच्छिक चर के बंटन को कैसे निर्दिष्ट करें, और इन फलनों को कौन से गुणधर्म संतुष्ट करने चाहिए",
+              "keyConcepts": [
+                "प्रायिकता द्रव्यमान फलन",
+                "संचयी वितरण फलन",
+                "PMF गुणधर्म",
+                "CDF गुणधर्म",
+                "प्रायिकता सारणियाँ"
+              ]
+            },
+            "ar": {
+              "name": "دوال الكتلة والتوزيع التراكمي للمتغيرات المتقطعة",
+              "description": "كيفية تحديد توزيع متغير عشوائي متقطع باستخدام دالة الكتلة الاحتمالية ودالة التوزيع التراكمي والخصائص التي يجب أن تستوفيها",
+              "keyConcepts": [
+                "دالة الكتلة الاحتمالية",
+                "دالة التوزيع التراكمي",
+                "خصائص PMF",
+                "خصائص CDF",
+                "جداول الاحتمال"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "probability mass function",
+            "cumulative distribution function",
+            "PMF properties",
+            "CDF properties",
+            "probability tables"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "expectation-and-variance",
+          "translations": {
+            "en": {
+              "name": "Expectation & Variance",
+              "description": "The expected value as the long-run average of a random variable, variance as a measure of spread, and the essential properties and linearity of expectation",
+              "keyConcepts": [
+                "expected value",
+                "variance",
+                "standard deviation",
+                "linearity of expectation",
+                "E[g(X)] formula"
+              ]
+            },
+            "ru": {
+              "name": "Математическое ожидание и дисперсия",
+              "description": "Математическое ожидание как среднее значение случайной величины в длительном ряде экспериментов, дисперсия как мера разброса, а также ключевые свойства и линейность ожидания",
+              "keyConcepts": [
+                "математическое ожидание",
+                "дисперсия",
+                "стандартное отклонение",
+                "линейность математического ожидания",
+                "формула E[g(X)]"
+              ]
+            },
+            "zh": {
+              "name": "期望与方差",
+              "description": "期望值作为随机变量的长期平均值、方差作为离散程度的度量，以及期望的基本性质和线性性",
+              "keyConcepts": [
+                "期望值",
+                "方差",
+                "标准差",
+                "期望的线性性",
+                "E[g(X)]公式"
+              ]
+            },
+            "es": {
+              "name": "Esperanza y varianza",
+              "description": "La esperanza como promedio a largo plazo de una variable aleatoria, la varianza como medida de dispersión, y las propiedades esenciales y linealidad de la esperanza",
+              "keyConcepts": [
+                "valor esperado",
+                "varianza",
+                "desviación estándar",
+                "linealidad de la esperanza",
+                "fórmula E[g(X)]"
+              ]
+            },
+            "de": {
+              "name": "Erwartungswert und Varianz",
+              "description": "Berechnen und interpretieren Sie den Erwartungswert und die Varianz einer Zufallsvariablen als Maße für Lage und Streuung",
+              "keyConcepts": [
+                "Erwartungswert",
+                "Varianz",
+                "Standardabweichung",
+                "Linearität des Erwartungswerts",
+                "Formel E[g(X)]"
+              ]
+            },
+            "fr": {
+              "name": "Espérance et variance",
+              "description": "Calculez l'espérance, la variance et l'écart-type, appliquez la linéarité de l'espérance et les propriétés de la variance",
+              "keyConcepts": [
+                "espérance",
+                "variance",
+                "écart-type",
+                "linéarité de l'espérance",
+                "formule E[g(X)]"
+              ]
+            },
+            "ja": {
+              "name": "期待値と分散",
+              "description": "離散確率変数の期待値と分散の定義、性質、計算方法を理解する",
+              "keyConcepts": [
+                "期待値",
+                "分散",
+                "標準偏差",
+                "期待値の線形性",
+                "E[g(X)]の公式"
+              ]
+            },
+            "cs": {
+              "name": "Střední hodnota a rozptyl",
+              "description": "Vypočítejte a interpretujte střední hodnotu, rozptyl a další momenty náhodných veličin",
+              "keyConcepts": [
+                "střední hodnota",
+                "rozptyl",
+                "směrodatná odchylka",
+                "linearita střední hodnoty",
+                "vzorec E[g(X)]"
+              ]
+            },
+            "hi": {
+              "name": "प्रत्याशा और प्रसरण",
+              "description": "दीर्घकालिक औसत के रूप में प्रत्याशित मान, फैलाव के माप के रूप में प्रसरण, और प्रत्याशा के आवश्यक गुणधर्म तथा रैखिकता",
+              "keyConcepts": [
+                "प्रत्याशित मान",
+                "प्रसरण",
+                "मानक विचलन",
+                "प्रत्याशा की रैखिकता",
+                "E[g(X)] सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "التوقع الرياضي والتباين",
+              "description": "احسب التوقع الرياضي والتباين والانحراف المعياري وطبّق خصائص الخطية والبراهين الأساسية",
+              "keyConcepts": [
+                "القيمة المتوقعة",
+                "التباين",
+                "الانحراف المعياري",
+                "خطية التوقع",
+                "صيغة E[g(X)]"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "expected value",
+            "variance",
+            "standard deviation",
+            "linearity of expectation",
+            "E[g(X)] formula"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "bernoulli-and-binomial",
+          "translations": {
+            "en": {
+              "name": "Bernoulli & Binomial Distributions",
+              "description": "The Bernoulli distribution for single success/failure trials and its extension to the binomial distribution for counting successes in a fixed number of independent trials",
+              "keyConcepts": [
+                "Bernoulli trial",
+                "binomial distribution",
+                "binomial coefficient",
+                "mean np",
+                "variance np(1-p)"
+              ]
+            },
+            "ru": {
+              "name": "Распределения Бернулли и биномиальное",
+              "description": "Распределение Бернулли для одиночных испытаний с двумя исходами и его обобщение — биномиальное распределение для подсчёта успехов в фиксированном числе независимых испытаний",
+              "keyConcepts": [
+                "испытание Бернулли",
+                "биномиальное распределение",
+                "биномиальный коэффициент",
+                "среднее np",
+                "дисперсия np(1-p)"
+              ]
+            },
+            "zh": {
+              "name": "伯努利分布与二项分布",
+              "description": "用于描述单次成功/失败试验的伯努利分布，及其扩展——用于计算固定次数独立试验中成功次数的二项分布",
+              "keyConcepts": [
+                "伯努利试验",
+                "二项分布",
+                "二项式系数",
+                "均值np",
+                "方差np(1-p)"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones de Bernoulli y binomial",
+              "description": "La distribución de Bernoulli para ensayos de éxito/fracaso y su extensión a la distribución binomial para contar éxitos en un número fijo de ensayos independientes",
+              "keyConcepts": [
+                "ensayo de Bernoulli",
+                "distribución binomial",
+                "coeficiente binomial",
+                "media np",
+                "varianza np(1-p)"
+              ]
+            },
+            "de": {
+              "name": "Bernoulli- und Binomialverteilung",
+              "description": "Die Bernoulli-Verteilung für einzelne Erfolg/Misserfolg-Versuche und ihre Erweiterung zur Binomialverteilung für die Zählung von Erfolgen",
+              "keyConcepts": [
+                "Bernoulli-Versuch",
+                "Binomialverteilung",
+                "Binomialkoeffizient",
+                "Mittelwert np",
+                "Varianz np(1-p)"
+              ]
+            },
+            "fr": {
+              "name": "Distributions de Bernoulli et binomiale",
+              "description": "Modélisez les épreuves de Bernoulli, calculez les probabilités binomiales et identifiez les situations d'application",
+              "keyConcepts": [
+                "épreuve de Bernoulli",
+                "distribution binomiale",
+                "coefficient binomial",
+                "moyenne np",
+                "variance np(1-p)"
+              ]
+            },
+            "ja": {
+              "name": "ベルヌーイ分布と二項分布",
+              "description": "ベルヌーイ試行、二項分布の定義、パラメータ、期待値と分散を学ぶ",
+              "keyConcepts": [
+                "ベルヌーイ試行",
+                "二項分布",
+                "二項係数",
+                "平均 np",
+                "分散 np(1-p)"
+              ]
+            },
+            "cs": {
+              "name": "Binomické a Poissonovo rozdělení",
+              "description": "Studujte klíčová diskrétní rozdělení a jejich aplikace v modelování",
+              "keyConcepts": [
+                "Bernoulliho pokus",
+                "binomické rozdělení",
+                "binomický koeficient",
+                "střední hodnota np",
+                "rozptyl np(1-p)"
+              ]
+            },
+            "hi": {
+              "name": "बर्नूली और द्विपद बंटन",
+              "description": "एकल सफलता/असफलता परीक्षणों के लिए बर्नूली बंटन और स्वतंत्र परीक्षणों की निश्चित संख्या में सफलताओं की गणना के लिए इसका द्विपद बंटन में विस्तार",
+              "keyConcepts": [
+                "बर्नूली परीक्षण",
+                "द्विपद वितरण",
+                "द्विपद गुणांक",
+                "माध्य np",
+                "प्रसरण np(1-p)"
+              ]
+            },
+            "ar": {
+              "name": "توزيعا برنولي وذو الحدين",
+              "description": "صغ تجارب النجاح-الفشل باستخدام توزيعي برنولي وذي الحدين، واحسب الاحتمالات والتوقع والتباين",
+              "keyConcepts": [
+                "تجربة برنولي",
+                "التوزيع ذو الحدين",
+                "المعامل الثنائي",
+                "المتوسط np",
+                "التباين np(1-p)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Bernoulli trial",
+            "binomial distribution",
+            "binomial coefficient",
+            "mean np",
+            "variance np(1-p)"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "geometric-and-negative-binomial",
+          "translations": {
+            "en": {
+              "name": "Geometric & Negative Binomial",
+              "description": "The geometric distribution for the number of trials until the first success, and the negative binomial distribution for the number of trials until a fixed number of successes",
+              "keyConcepts": [
+                "geometric distribution",
+                "memoryless property",
+                "negative binomial distribution",
+                "waiting time",
+                "expected number of trials"
+              ]
+            },
+            "ru": {
+              "name": "Геометрическое и отрицательное биномиальное распределения",
+              "description": "Геометрическое распределение для числа испытаний до первого успеха и отрицательное биномиальное распределение для числа испытаний до заданного количества успехов",
+              "keyConcepts": [
+                "геометрическое распределение",
+                "свойство отсутствия памяти",
+                "отрицательное биномиальное распределение",
+                "время ожидания",
+                "ожидаемое число испытаний"
+              ]
+            },
+            "zh": {
+              "name": "几何分布与负二项分布",
+              "description": "描述首次成功前试验次数的几何分布，以及达到固定成功次数前试验次数的负二项分布",
+              "keyConcepts": [
+                "几何分布",
+                "无记忆性",
+                "负二项分布",
+                "等待时间",
+                "期望试验次数"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones geométrica y binomial negativa",
+              "description": "La distribución geométrica para el número de ensayos hasta el primer éxito, y la binomial negativa para el número de ensayos hasta un número fijo de éxitos",
+              "keyConcepts": [
+                "distribución geométrica",
+                "propiedad sin memoria",
+                "distribución binomial negativa",
+                "tiempo de espera",
+                "número esperado de ensayos"
+              ]
+            },
+            "de": {
+              "name": "Geometrische und negative Binomialverteilung",
+              "description": "Die geometrische Verteilung für die Anzahl der Versuche bis zum ersten Erfolg und die negative Binomialverteilung bis zu einer festen Anzahl von Erfolgen",
+              "keyConcepts": [
+                "geometrische Verteilung",
+                "Gedächtnislosigkeit",
+                "negative Binomialverteilung",
+                "Wartezeit",
+                "erwartete Versuchsanzahl"
+              ]
+            },
+            "fr": {
+              "name": "Distributions géométrique et binomiale négative",
+              "description": "Étudiez les distributions géométrique et binomiale négative, la propriété d'absence de mémoire et les applications au comptage d'essais",
+              "keyConcepts": [
+                "distribution géométrique",
+                "propriété sans mémoire",
+                "distribution binomiale négative",
+                "temps d'attente",
+                "nombre attendu d'épreuves"
+              ]
+            },
+            "ja": {
+              "name": "幾何分布と負の二項分布",
+              "description": "幾何分布と負の二項分布の定義、無記憶性、応用例を理解する",
+              "keyConcepts": [
+                "幾何分布",
+                "無記憶性",
+                "負の二項分布",
+                "待ち時間",
+                "期待試行回数"
+              ]
+            },
+            "cs": {
+              "name": "Geometrické a hypergeometrické rozdělení",
+              "description": "Prozkoumejte další důležitá diskrétní rozdělení a situace, ve kterých se uplatňují",
+              "keyConcepts": [
+                "geometrické rozdělení",
+                "bezpaměťová vlastnost",
+                "negativní binomické rozdělení",
+                "čekací doba",
+                "očekávaný počet pokusů"
+              ]
+            },
+            "hi": {
+              "name": "ज्यामितीय और ऋणात्मक द्विपद बंटन",
+              "description": "पहली सफलता तक परीक्षणों की संख्या के लिए ज्यामितीय बंटन, और सफलताओं की निश्चित संख्या तक परीक्षणों की संख्या के लिए ऋणात्मक द्विपद बंटन",
+              "keyConcepts": [
+                "ज्यामितीय वितरण",
+                "स्मृतिहीन गुणधर्म",
+                "ऋणात्मक द्विपद वितरण",
+                "प्रतीक्षा समय",
+                "अपेक्षित परीक्षण संख्या"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعان الهندسي والثنائي السالب",
+              "description": "التوزيع الهندسي لعدد التجارب حتى النجاح الأول، والتوزيع الثنائي السالب لعدد التجارب حتى عدد محدد من النجاحات",
+              "keyConcepts": [
+                "التوزيع الهندسي",
+                "خاصية انعدام الذاكرة",
+                "التوزيع ذو الحدين السالب",
+                "وقت الانتظار",
+                "العدد المتوقع من التجارب"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "geometric distribution",
+            "memoryless property",
+            "negative binomial distribution",
+            "waiting time",
+            "expected number of trials"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "poisson-distribution",
+          "translations": {
+            "en": {
+              "name": "Poisson Distribution",
+              "description": "Modeling the number of rare events in a fixed interval — the Poisson distribution, its derivation as a limit of the binomial, and its wide-ranging real-world applications",
+              "keyConcepts": [
+                "Poisson distribution",
+                "rate parameter lambda",
+                "Poisson approximation to binomial",
+                "Poisson process",
+                "mean equals variance"
+              ]
+            },
+            "ru": {
+              "name": "Распределение Пуассона",
+              "description": "Моделирование числа редких событий на фиксированном интервале — распределение Пуассона, его вывод как предел биномиального распределения и широкий спектр прикладных задач",
+              "keyConcepts": [
+                "распределение Пуассона",
+                "параметр интенсивности лямбда",
+                "пуассоновское приближение к биномиальному",
+                "пуассоновский процесс",
+                "равенство среднего и дисперсии"
+              ]
+            },
+            "zh": {
+              "name": "泊松分布",
+              "description": "对固定区间内稀有事件数量的建模——泊松分布、它作为二项分布极限的推导，以及广泛的实际应用",
+              "keyConcepts": [
+                "泊松分布",
+                "速率参数λ",
+                "泊松对二项的近似",
+                "泊松过程",
+                "均值等于方差"
+              ]
+            },
+            "es": {
+              "name": "Distribución de Poisson",
+              "description": "Modelado del número de eventos raros en un intervalo fijo: la distribución de Poisson, su derivación como límite de la binomial y sus amplias aplicaciones prácticas",
+              "keyConcepts": [
+                "distribución de Poisson",
+                "parámetro de tasa lambda",
+                "aproximación de Poisson a la binomial",
+                "proceso de Poisson",
+                "media igual a varianza"
+              ]
+            },
+            "de": {
+              "name": "Poisson-Verteilung",
+              "description": "Modellieren Sie seltene Ereignisse in festen Intervallen mit der Poisson-Verteilung, verstehen Sie ihre Beziehung zur Binomialverteilung",
+              "keyConcepts": [
+                "Poisson-Verteilung",
+                "Ratenparameter Lambda",
+                "Poisson-Approximation der Binomialverteilung",
+                "Poisson-Prozess",
+                "Mittelwert gleich Varianz"
+              ]
+            },
+            "fr": {
+              "name": "Distribution de Poisson",
+              "description": "Appliquez la distribution de Poisson aux événements rares, comprenez l'approximation de la loi binomiale et modélisez les processus de comptage",
+              "keyConcepts": [
+                "distribution de Poisson",
+                "paramètre de taux lambda",
+                "approximation poissonnienne de la binomiale",
+                "processus de Poisson",
+                "moyenne égale à la variance"
+              ]
+            },
+            "ja": {
+              "name": "ポアソン分布",
+              "description": "ポアソン分布の定義、パラメータ、二項分布からの近似、応用を学ぶ",
+              "keyConcepts": [
+                "ポアソン分布",
+                "率パラメータλ",
+                "二項分布のポアソン近似",
+                "ポアソン過程",
+                "平均と分散が等しい"
+              ]
+            },
+            "cs": {
+              "name": "Poissonovo rozdělení",
+              "description": "Studujte Poissonovo rozdělení a jeho aplikace při modelování vzácných jevů",
+              "keyConcepts": [
+                "Poissonovo rozdělení",
+                "parametr intenzity lambda",
+                "Poissonova aproximace binomického",
+                "Poissonův proces",
+                "střední hodnota rovna rozptylu"
+              ]
+            },
+            "hi": {
+              "name": "पॉइसन बंटन",
+              "description": "एक निश्चित अंतराल में दुर्लभ घटनाओं की संख्या का मॉडलिंग — पॉइसन बंटन, द्विपद की सीमा के रूप में इसकी व्युत्पत्ति और इसके व्यापक वास्तविक-विश्व अनुप्रयोग",
+              "keyConcepts": [
+                "प्वासों वितरण",
+                "दर प्राचल λ",
+                "द्विपद का प्वासों सन्निकटन",
+                "प्वासों प्रक्रिया",
+                "माध्य प्रसरण के बराबर"
+              ]
+            },
+            "ar": {
+              "name": "توزيع بواسون",
+              "description": "نمذجة عدد الأحداث النادرة في فترة زمنية محددة — توزيع بواسون واشتقاقه كنهاية للتوزيع ذي الحدين وتطبيقاته الواسعة",
+              "keyConcepts": [
+                "توزيع بواسون",
+                "معلمة المعدل لامدا",
+                "تقريب بواسون للتوزيع ذي الحدين",
+                "عملية بواسون",
+                "المتوسط يساوي التباين"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "Poisson distribution",
+            "rate parameter lambda",
+            "Poisson approximation to binomial",
+            "Poisson process",
+            "mean equals variance"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "continuous-random-variables",
+      "translations": {
+        "en": {
+          "name": "Continuous Random Variables",
+          "description": "Moving from discrete to continuous: probability density functions, cumulative distribution functions, and the most important continuous distributions — uniform, exponential, and normal"
+        },
+        "ru": {
+          "name": "Непрерывные случайные величины",
+          "description": "Переход от дискретных к непрерывным величинам: плотность вероятности, функция распределения и важнейшие непрерывные распределения — равномерное, экспоненциальное и нормальное"
+        },
+        "zh": {
+          "name": "连续随机变量",
+          "description": "从离散到连续的过渡：概率密度函数、累积分布函数，以及最重要的连续分布——均匀分布、指数分布和正态分布"
+        },
+        "es": {
+          "name": "Variables aleatorias continuas",
+          "description": "De lo discreto a lo continuo: funciones de densidad, funciones de distribución acumulada y las distribuciones continuas más importantes: uniforme, exponencial y normal"
+        },
+        "de": {
+          "name": "Stetige Zufallsvariablen",
+          "description": "Erweitern Sie den Wahrscheinlichkeitsrahmen auf stetige Ergebnisse mithilfe von Dichtefunktionen und Integralen"
+        },
+        "fr": {
+          "name": "Variables aléatoires continues",
+          "description": "Passez aux distributions continues, avec les densités de probabilité, les fonctions de répartition et les lois classiques : uniforme, exponentielle et normale"
+        },
+        "ja": {
+          "name": "連続確率変数",
+          "description": "連続確率変数の定義、確率密度関数、主要な連続分布を学ぶ"
+        },
+        "cs": {
+          "name": "Spojité náhodné veličiny",
+          "description": "Přejděte k spojitým rozdělením, hustotě pravděpodobnosti a klíčovým spojitým modelům"
+        },
+        "hi": {
+          "name": "सतत यादृच्छिक चर",
+          "description": "विवक्त से सतत की ओर: प्रायिकता घनत्व फलन, संचयी बंटन फलन और सबसे महत्वपूर्ण सतत बंटन — समरूप, घातांकी और सामान्य"
+        },
+        "ar": {
+          "name": "المتغيرات العشوائية المتصلة",
+          "description": "انتقل إلى المتغيرات العشوائية المتصلة ودوال الكثافة الاحتمالية والتوزيعات المتصلة الأساسية بما فيها التوزيع الطبيعي"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "pdf-and-cdf-continuous",
+          "translations": {
+            "en": {
+              "name": "PDF & CDF for Continuous Variables",
+              "description": "How probability density functions assign probabilities to intervals rather than individual points, and the relationship between the PDF and the cumulative distribution function via integration",
+              "keyConcepts": [
+                "probability density function",
+                "cumulative distribution function",
+                "P(a < X < b) as integral",
+                "PDF properties",
+                "CDF-PDF relationship"
+              ]
+            },
+            "ru": {
+              "name": "Плотность вероятности и функция распределения",
+              "description": "Как плотность вероятности назначает вероятности интервалам, а не отдельным точкам, и связь между плотностью и функцией распределения через интегрирование",
+              "keyConcepts": [
+                "плотность распределения вероятности",
+                "функция распределения",
+                "P(a < X < b) как интеграл",
+                "свойства плотности",
+                "связь функции распределения и плотности"
+              ]
+            },
+            "zh": {
+              "name": "连续变量的PDF与CDF",
+              "description": "概率密度函数如何将概率分配给区间而非单个点，以及PDF与累积分布函数之间通过积分建立的关系",
+              "keyConcepts": [
+                "概率密度函数",
+                "累积分布函数",
+                "P(a < X < b)作为积分",
+                "PDF性质",
+                "CDF与PDF的关系"
+              ]
+            },
+            "es": {
+              "name": "PDF y CDF para variables continuas",
+              "description": "Cómo las funciones de densidad asignan probabilidades a intervalos en lugar de puntos individuales, y la relación entre la PDF y la CDF a través de la integración",
+              "keyConcepts": [
+                "función de densidad de probabilidad",
+                "función de distribución acumulada",
+                "P(a < X < b) como integral",
+                "propiedades de la PDF",
+                "relación CDF-PDF"
+              ]
+            },
+            "de": {
+              "name": "Dichtefunktion und Verteilungsfunktion stetiger Variablen",
+              "description": "Wie Wahrscheinlichkeitsdichtefunktionen Wahrscheinlichkeiten Intervallen statt einzelnen Punkten zuweisen, und der Zusammenhang zwischen PDF und CDF über Integration",
+              "keyConcepts": [
+                "Wahrscheinlichkeitsdichtefunktion",
+                "Verteilungsfunktion",
+                "P(a < X < b) als Integral",
+                "Eigenschaften der PDF",
+                "CDF-PDF-Beziehung"
+              ]
+            },
+            "fr": {
+              "name": "Densité et fonction de répartition continues",
+              "description": "Définissez les fonctions de densité et de répartition pour les variables continues, calculez des probabilités par intégration",
+              "keyConcepts": [
+                "fonction de densité de probabilité",
+                "fonction de répartition",
+                "P(a < X < b) comme intégrale",
+                "propriétés de la densité",
+                "relation CDF-PDF"
+              ]
+            },
+            "ja": {
+              "name": "確率密度関数と累積分布関数（連続）",
+              "description": "連続確率変数の確率密度関数と累積分布関数の定義と性質を学ぶ",
+              "keyConcepts": [
+                "確率密度関数",
+                "累積分布関数",
+                "P(a < X < b)の積分表現",
+                "PDFの性質",
+                "CDFとPDFの関係"
+              ]
+            },
+            "cs": {
+              "name": "Hustota pravděpodobnosti",
+              "description": "Pochopte pojem hustoty pravděpodobnosti a její vztah k distribuční funkci",
+              "keyConcepts": [
+                "hustota pravděpodobnosti",
+                "distribuční funkce",
+                "P(a < X < b) jako integrál",
+                "vlastnosti PDF",
+                "vztah CDF a PDF"
+              ]
+            },
+            "hi": {
+              "name": "सतत चरों के लिए PDF और CDF",
+              "description": "प्रायिकता घनत्व फलन कैसे व्यक्तिगत बिंदुओं के बजाय अंतरालों को प्रायिकता प्रदान करते हैं, और समाकलन के माध्यम से PDF और संचयी बंटन फलन के बीच संबंध",
+              "keyConcepts": [
+                "प्रायिकता घनत्व फलन",
+                "संचयी वितरण फलन",
+                "P(a < X < b) समाकल के रूप में",
+                "PDF गुणधर्म",
+                "CDF-PDF संबंध"
+              ]
+            },
+            "ar": {
+              "name": "دوال الكثافة والتوزيع التراكمي للمتغيرات المتصلة",
+              "description": "كيف تحدد دوال الكثافة الاحتمالية الاحتمالات للفترات وليس للنقاط الفردية، والعلاقة بين PDF وCDF عبر التكامل",
+              "keyConcepts": [
+                "دالة الكثافة الاحتمالية",
+                "دالة التوزيع التراكمي",
+                "P(a < X < b) كتكامل",
+                "خصائص PDF",
+                "العلاقة بين CDF وPDF"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "probability density function",
+            "cumulative distribution function",
+            "P(a < X < b) as integral",
+            "PDF properties",
+            "CDF-PDF relationship"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "expectation-variance-continuous",
+          "translations": {
+            "en": {
+              "name": "Expectation & Variance of Continuous Variables",
+              "description": "Computing the expected value and variance of continuous random variables through integration, and the key properties that carry over from the discrete case",
+              "keyConcepts": [
+                "E[X] as integral",
+                "Var(X) formula",
+                "standard deviation",
+                "LOTUS",
+                "moment computation"
+              ]
+            },
+            "ru": {
+              "name": "Ожидание и дисперсия непрерывных величин",
+              "description": "Вычисление математического ожидания и дисперсии непрерывных случайных величин через интегрирование и ключевые свойства, переносимые из дискретного случая",
+              "keyConcepts": [
+                "E[X] как интеграл",
+                "формула Var(X)",
+                "стандартное отклонение",
+                "LOTUS",
+                "вычисление моментов"
+              ]
+            },
+            "zh": {
+              "name": "连续变量的期望与方差",
+              "description": "通过积分计算连续随机变量的期望值和方差，以及从离散情形延续的关键性质",
+              "keyConcepts": [
+                "E[X]积分形式",
+                "Var(X)公式",
+                "标准差",
+                "LOTUS公式",
+                "矩的计算"
+              ]
+            },
+            "es": {
+              "name": "Esperanza y varianza de variables continuas",
+              "description": "Cálculo de la esperanza y varianza de variables aleatorias continuas mediante integración, y las propiedades clave que se conservan del caso discreto",
+              "keyConcepts": [
+                "E[X] como integral",
+                "fórmula Var(X)",
+                "desviación estándar",
+                "LOTUS",
+                "cálculo de momentos"
+              ]
+            },
+            "de": {
+              "name": "Erwartungswert und Varianz stetiger Variablen",
+              "description": "Berechnung von Erwartungswert und Varianz stetiger Zufallsvariablen durch Integration und die übertragbaren Eigenschaften aus dem diskreten Fall",
+              "keyConcepts": [
+                "E[X] als Integral",
+                "Formel Var(X)",
+                "Standardabweichung",
+                "LOTUS",
+                "Momentberechnung"
+              ]
+            },
+            "fr": {
+              "name": "Espérance et variance des variables continues",
+              "description": "Calculez l'espérance et la variance des variables aléatoires continues et appliquez les propriétés de la variance",
+              "keyConcepts": [
+                "E[X] comme intégrale",
+                "formule Var(X)",
+                "écart-type",
+                "LOTUS",
+                "calcul des moments"
+              ]
+            },
+            "ja": {
+              "name": "期待値と分散（連続）",
+              "description": "連続確率変数の期待値と分散の計算方法と主要な性質を理解する",
+              "keyConcepts": [
+                "積分としてのE[X]",
+                "Var(X)の公式",
+                "標準偏差",
+                "LOTUS",
+                "モーメントの計算"
+              ]
+            },
+            "cs": {
+              "name": "Normální rozdělení",
+              "description": "Studujte Gaussovo normální rozdělení, jeho vlastnosti a jeho ústřední roli ve statistice",
+              "keyConcepts": [
+                "E[X] jako integrál",
+                "vzorec Var(X)",
+                "směrodatná odchylka",
+                "LOTUS",
+                "výpočet momentů"
+              ]
+            },
+            "hi": {
+              "name": "सतत चरों की प्रत्याशा और प्रसरण",
+              "description": "समाकलन के माध्यम से सतत यादृच्छिक चरों की प्रत्याशित मान और प्रसरण की गणना, और विवक्त स्थिति से हस्तांतरित होने वाले प्रमुख गुणधर्म",
+              "keyConcepts": [
+                "समाकल के रूप में E[X]",
+                "Var(X) सूत्र",
+                "मानक विचलन",
+                "LOTUS",
+                "आघूर्ण गणना"
+              ]
+            },
+            "ar": {
+              "name": "التوقع والتباين للمتغيرات المتصلة",
+              "description": "حساب التوقع الرياضي والتباين للمتغيرات العشوائية المتصلة بالتكامل، والخصائص الأساسية المنقولة من الحالة المتقطعة",
+              "keyConcepts": [
+                "E[X] كتكامل",
+                "صيغة Var(X)",
+                "الانحراف المعياري",
+                "LOTUS",
+                "حساب العزوم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "E[X] as integral",
+            "Var(X) formula",
+            "standard deviation",
+            "LOTUS",
+            "moment computation"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "uniform-and-exponential",
+          "translations": {
+            "en": {
+              "name": "Uniform & Exponential Distributions",
+              "description": "The continuous uniform distribution for equally likely outcomes over an interval, and the exponential distribution for modeling waiting times between events with its unique memoryless property",
+              "keyConcepts": [
+                "uniform distribution",
+                "exponential distribution",
+                "memoryless property",
+                "rate parameter",
+                "connection to Poisson process"
+              ]
+            },
+            "ru": {
+              "name": "Равномерное и экспоненциальное распределения",
+              "description": "Непрерывное равномерное распределение для равновероятных исходов на интервале и экспоненциальное распределение для моделирования времени ожидания между событиями с уникальным свойством отсутствия памяти",
+              "keyConcepts": [
+                "равномерное распределение",
+                "экспоненциальное распределение",
+                "свойство отсутствия памяти",
+                "параметр интенсивности",
+                "связь с пуассоновским процессом"
+              ]
+            },
+            "zh": {
+              "name": "均匀分布与指数分布",
+              "description": "描述区间上等可能结果的连续均匀分布，以及用于建模事件间等待时间的指数分布及其独特的无记忆性",
+              "keyConcepts": [
+                "均匀分布",
+                "指数分布",
+                "无记忆性",
+                "速率参数",
+                "与泊松过程的联系"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones uniforme y exponencial",
+              "description": "La distribución uniforme continua para resultados equiprobables en un intervalo, y la distribución exponencial para modelar tiempos de espera entre eventos con su propiedad de falta de memoria",
+              "keyConcepts": [
+                "distribución uniforme",
+                "distribución exponencial",
+                "propiedad sin memoria",
+                "parámetro de tasa",
+                "conexión con el proceso de Poisson"
+              ]
+            },
+            "de": {
+              "name": "Gleich- und Exponentialverteilung",
+              "description": "Die stetige Gleichverteilung für gleich wahrscheinliche Ergebnisse auf einem Intervall und die Exponentialverteilung für Wartezeiten mit ihrer einzigartigen Gedächtnislosigkeit",
+              "keyConcepts": [
+                "Gleichverteilung",
+                "Exponentialverteilung",
+                "Gedächtnislosigkeit",
+                "Ratenparameter",
+                "Verbindung zum Poisson-Prozess"
+              ]
+            },
+            "fr": {
+              "name": "Distributions uniforme et exponentielle",
+              "description": "Étudiez la loi uniforme et la loi exponentielle, la propriété d'absence de mémoire et les applications aux temps d'attente",
+              "keyConcepts": [
+                "distribution uniforme",
+                "distribution exponentielle",
+                "propriété sans mémoire",
+                "paramètre de taux",
+                "lien avec le processus de Poisson"
+              ]
+            },
+            "ja": {
+              "name": "一様分布と指数分布",
+              "description": "連続一様分布と指数分布の定義、性質、無記憶性を学ぶ",
+              "keyConcepts": [
+                "一様分布",
+                "指数分布",
+                "無記憶性",
+                "率パラメータ",
+                "ポアソン過程との関連"
+              ]
+            },
+            "cs": {
+              "name": "Exponenciální a rovnoměrné rozdělení",
+              "description": "Prozkoumejte exponenciální a rovnoměrné rozdělení a jejich praktické aplikace",
+              "keyConcepts": [
+                "rovnoměrné rozdělení",
+                "exponenciální rozdělení",
+                "bezpaměťová vlastnost",
+                "parametr intenzity",
+                "spojení s Poissonovým procesem"
+              ]
+            },
+            "hi": {
+              "name": "समरूप और घातांकी बंटन",
+              "description": "एक अंतराल पर समान रूप से संभावित परिणामों के लिए सतत समरूप बंटन, और घटनाओं के बीच प्रतीक्षा समय के मॉडलिंग के लिए अपने अद्वितीय स्मृतिहीन गुणधर्म वाला घातांकी बंटन",
+              "keyConcepts": [
+                "समान वितरण",
+                "चरघातांकी वितरण",
+                "स्मृतिहीन गुणधर्म",
+                "दर प्राचल",
+                "प्वासों प्रक्रिया से संबंध"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعان المنتظم والأسّي",
+              "description": "ادرس التوزيع المنتظم والأسّي، وتعلّم خاصية انعدام الذاكرة والعلاقة مع عملية بواسون",
+              "keyConcepts": [
+                "التوزيع المنتظم",
+                "التوزيع الأسي",
+                "خاصية انعدام الذاكرة",
+                "معلمة المعدل",
+                "الارتباط بعملية بواسون"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "uniform distribution",
+            "exponential distribution",
+            "memoryless property",
+            "rate parameter",
+            "connection to Poisson process"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "normal-distribution",
+          "translations": {
+            "en": {
+              "name": "Normal (Gaussian) Distribution",
+              "description": "The bell curve — the most important distribution in all of probability and statistics: its properties, the standard normal, z-scores, and the empirical 68-95-99.7 rule",
+              "keyConcepts": [
+                "normal distribution",
+                "bell curve",
+                "standard normal distribution",
+                "z-score",
+                "68-95-99.7 rule"
+              ]
+            },
+            "ru": {
+              "name": "Нормальное (гауссово) распределение",
+              "description": "Колоколообразная кривая — самое важное распределение во всей теории вероятностей и статистике: его свойства, стандартное нормальное распределение, z-оценки и эмпирическое правило 68-95-99,7",
+              "keyConcepts": [
+                "нормальное распределение",
+                "колоколообразная кривая",
+                "стандартное нормальное распределение",
+                "z-оценка",
+                "правило 68-95-99,7"
+              ]
+            },
+            "zh": {
+              "name": "正态（高斯）分布",
+              "description": "钟形曲线——概率论和统计学中最重要的分布：它的性质、标准正态分布、z分数以及68-95-99.7经验法则",
+              "keyConcepts": [
+                "正态分布",
+                "钟形曲线",
+                "标准正态分布",
+                "z分数",
+                "68-95-99.7法则"
+              ]
+            },
+            "es": {
+              "name": "Distribución normal (gaussiana)",
+              "description": "La campana de Gauss, la distribución más importante de toda la probabilidad y la estadística: sus propiedades, la normal estándar, los z-scores y la regla empírica 68-95-99,7",
+              "keyConcepts": [
+                "distribución normal",
+                "curva de campana",
+                "distribución normal estándar",
+                "puntuación z",
+                "regla 68-95-99,7"
+              ]
+            },
+            "de": {
+              "name": "Normalverteilung",
+              "description": "Meistern Sie die Normalverteilung, die Standardisierung, die Berechnung von Wahrscheinlichkeiten mithilfe der Z-Tabelle und die empirische Regel",
+              "keyConcepts": [
+                "Normalverteilung",
+                "Glockenkurve",
+                "Standardnormalverteilung",
+                "z-Wert",
+                "68-95-99,7-Regel"
+              ]
+            },
+            "fr": {
+              "name": "Distribution normale",
+              "description": "Maîtrisez la distribution normale : la courbe en cloche, la standardisation, les tables de la loi normale centrée réduite et la règle empirique 68-95-99,7",
+              "keyConcepts": [
+                "distribution normale",
+                "courbe en cloche",
+                "distribution normale centrée réduite",
+                "score z",
+                "règle 68-95-99,7"
+              ]
+            },
+            "ja": {
+              "name": "正規分布",
+              "description": "正規分布の定義と性質、標準正規分布、正規分布表の使い方、経験則を理解する",
+              "keyConcepts": [
+                "正規分布",
+                "ベルカーブ",
+                "標準正規分布",
+                "z値",
+                "68-95-99.7の法則"
+              ]
+            },
+            "cs": {
+              "name": "Funkce náhodných veličin",
+              "description": "Naučte se odvozovat rozdělení transformací náhodných veličin",
+              "keyConcepts": [
+                "normální rozdělení",
+                "zvonová křivka",
+                "standardní normální rozdělení",
+                "z-skóre",
+                "pravidlo 68-95-99,7"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य (गाउसीय) बंटन",
+              "description": "घंटी वक्र — प्रायिकता और सांख्यिकी का सबसे महत्वपूर्ण बंटन: इसके गुणधर्म, मानक सामान्य, z-अंक और अनुभवजन्य 68-95-99.7 नियम",
+              "keyConcepts": [
+                "सामान्य वितरण",
+                "घंटा वक्र",
+                "मानक सामान्य वितरण",
+                "z-अंक",
+                "68-95-99.7 नियम"
+              ]
+            },
+            "ar": {
+              "name": "التوزيع الطبيعي (الغاوسي)",
+              "description": "منحنى الجرس — أهم توزيع في الاحتمالات والإحصاء: خصائصه والتوزيع الطبيعي المعياري والقيمة المعيارية وقاعدة 68-95-99.7",
+              "keyConcepts": [
+                "التوزيع الطبيعي",
+                "منحنى الجرس",
+                "التوزيع الطبيعي المعياري",
+                "درجة z",
+                "قاعدة 68-95-99.7"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "normal distribution",
+            "bell curve",
+            "standard normal distribution",
+            "z-score",
+            "68-95-99.7 rule"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "normal-approximation",
+          "translations": {
+            "en": {
+              "name": "Normal Approximation & Transformations",
+              "description": "Using the normal distribution to approximate other distributions, and how linear transformations of normal random variables produce new normal distributions",
+              "keyConcepts": [
+                "continuity correction",
+                "normal approximation to binomial",
+                "linear transformation of normals",
+                "standardization",
+                "quantile function"
+              ]
+            },
+            "ru": {
+              "name": "Нормальная аппроксимация и преобразования",
+              "description": "Использование нормального распределения для приближения других распределений и как линейные преобразования нормальных случайных величин порождают новые нормальные распределения",
+              "keyConcepts": [
+                "поправка на непрерывность",
+                "нормальное приближение к биномиальному",
+                "линейное преобразование нормальных величин",
+                "стандартизация",
+                "квантильная функция"
+              ]
+            },
+            "zh": {
+              "name": "正态近似与变换",
+              "description": "使用正态分布近似其他分布，以及正态随机变量的线性变换如何生成新的正态分布",
+              "keyConcepts": [
+                "连续性修正",
+                "二项分布的正态近似",
+                "正态变量的线性变换",
+                "标准化",
+                "分位数函数"
+              ]
+            },
+            "es": {
+              "name": "Aproximación normal y transformaciones",
+              "description": "Uso de la distribución normal para aproximar otras distribuciones, y cómo las transformaciones lineales de variables normales producen nuevas distribuciones normales",
+              "keyConcepts": [
+                "corrección de continuidad",
+                "aproximación normal a la binomial",
+                "transformación lineal de normales",
+                "estandarización",
+                "función cuantil"
+              ]
+            },
+            "de": {
+              "name": "Normalapproximation",
+              "description": "Nutzen Sie den zentralen Grenzwertsatz zur Approximation von Binomial- und anderen Verteilungen durch die Normalverteilung mit Stetigkeitskorrektur",
+              "keyConcepts": [
+                "Stetigkeitskorrektur",
+                "Normalapproximation der Binomialverteilung",
+                "lineare Transformation von Normalverteilungen",
+                "Standardisierung",
+                "Quantilfunktion"
+              ]
+            },
+            "fr": {
+              "name": "Approximation normale et transformations",
+              "description": "Maîtrisez la distribution normale, la standardisation, les tables et les transformations de variables aléatoires",
+              "keyConcepts": [
+                "correction de continuité",
+                "approximation normale de la binomiale",
+                "transformation linéaire de variables normales",
+                "standardisation",
+                "fonction quantile"
+              ]
+            },
+            "ja": {
+              "name": "正規分布と正規近似",
+              "description": "正規分布の定義と性質、標準正規分布、二項分布の正規近似を理解する",
+              "keyConcepts": [
+                "連続修正",
+                "二項分布の正規近似",
+                "正規変数の線形変換",
+                "標準化",
+                "分位関数"
+              ]
+            },
+            "cs": {
+              "name": "Normální aproximace a transformace",
+              "description": "Naučte se aproximovat rozdělení pomocí normálního a odvozovat rozdělení transformací",
+              "keyConcepts": [
+                "korekce spojitosti",
+                "normální aproximace binomického rozdělení",
+                "lineární transformace normálních veličin",
+                "standardizace",
+                "kvantilová funkce"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य सन्निकटन और रूपांतरण",
+              "description": "अन्य बंटनों के सन्निकटन के लिए सामान्य बंटन का उपयोग, और सामान्य यादृच्छिक चरों के रैखिक रूपांतरण कैसे नए सामान्य बंटन उत्पन्न करते हैं",
+              "keyConcepts": [
+                "सातत्य सुधार",
+                "द्विपद का सामान्य सन्निकटन",
+                "सामान्य चरों का रैखिक रूपांतरण",
+                "मानकीकरण",
+                "चतुर्थक फलन"
+              ]
+            },
+            "ar": {
+              "name": "التقريب الطبيعي والتحويلات",
+              "description": "استخدام التوزيع الطبيعي لتقريب توزيعات أخرى، وكيف تنتج التحويلات الخطية للمتغيرات الطبيعية متغيرات طبيعية جديدة",
+              "keyConcepts": [
+                "تصحيح الاستمرارية",
+                "التقريب الطبيعي للتوزيع ذي الحدين",
+                "التحويل الخطي للمتغيرات الطبيعية",
+                "التقييس",
+                "دالة الكمّيّة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "continuity correction",
+            "normal approximation to binomial",
+            "linear transformation of normals",
+            "standardization",
+            "quantile function"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "joint-distributions-and-independence",
+      "translations": {
+        "en": {
+          "name": "Joint Distributions & Independence",
+          "description": "Analyzing multiple random variables together: joint distributions, marginal distributions, covariance, correlation, and the concept of independence for random variables"
+        },
+        "ru": {
+          "name": "Совместные распределения и независимость",
+          "description": "Анализ нескольких случайных величин совместно: совместные распределения, маргинальные распределения, ковариация, корреляция и понятие независимости случайных величин"
+        },
+        "zh": {
+          "name": "联合分布与独立性",
+          "description": "同时分析多个随机变量：联合分布、边缘分布、协方差、相关系数，以及随机变量独立性的概念"
+        },
+        "es": {
+          "name": "Distribuciones conjuntas e independencia",
+          "description": "Análisis de varias variables aleatorias simultáneamente: distribuciones conjuntas, marginales, covarianza, correlación y el concepto de independencia de variables aleatorias"
+        },
+        "de": {
+          "name": "Gemeinsame Verteilungen und Unabhängigkeit",
+          "description": "Analyse mehrerer Zufallsvariablen zusammen: gemeinsame Verteilungen, Randverteilungen, Kovarianz, Korrelation und das Konzept der Unabhängigkeit"
+        },
+        "fr": {
+          "name": "Distributions conjointes et indépendance",
+          "description": "Analysez les relations entre variables aléatoires : distributions conjointes, marginales, covariance et indépendance"
+        },
+        "ja": {
+          "name": "同時分布と独立性",
+          "description": "多変量確率変数の同時分布、周辺分布、確率変数の独立性を学ぶ"
+        },
+        "cs": {
+          "name": "Sdružená rozdělení",
+          "description": "Analyzujte vícerozměrná rozdělení, korelaci a nezávislost náhodných veličin"
+        },
+        "hi": {
+          "name": "संयुक्त बंटन और स्वतंत्रता",
+          "description": "अनेक यादृच्छिक चरों का एक साथ विश्लेषण: संयुक्त बंटन, सीमांत बंटन, सहप्रसरण, सहसंबंध और यादृच्छिक चरों की स्वतंत्रता की अवधारणा"
+        },
+        "ar": {
+          "name": "التوزيعات المشتركة والاستقلال",
+          "description": "تحليل عدة متغيرات عشوائية معاً: التوزيعات المشتركة والهامشية والتغاير والارتباط ومفهوم الاستقلال"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "joint-pmf-and-pdf",
+          "translations": {
+            "en": {
+              "name": "Joint PMF & Joint PDF",
+              "description": "Extending probability distributions to pairs of random variables — joint probability mass functions for discrete variables and joint probability density functions for continuous variables",
+              "keyConcepts": [
+                "joint PMF",
+                "joint PDF",
+                "joint CDF",
+                "double summation",
+                "double integration"
+              ]
+            },
+            "ru": {
+              "name": "Совместная функция вероятности и плотность",
+              "description": "Обобщение распределений вероятности на пары случайных величин — совместная функция вероятности для дискретных и совместная плотность для непрерывных случайных величин",
+              "keyConcepts": [
+                "совместная функция вероятности",
+                "совместная плотность",
+                "совместная функция распределения",
+                "двойное суммирование",
+                "двойное интегрирование"
+              ]
+            },
+            "zh": {
+              "name": "联合PMF与联合PDF",
+              "description": "将概率分布扩展到随机变量对——离散变量的联合概率质量函数和连续变量的联合概率密度函数",
+              "keyConcepts": [
+                "联合PMF",
+                "联合PDF",
+                "联合CDF",
+                "双重求和",
+                "双重积分"
+              ]
+            },
+            "es": {
+              "name": "PMF y PDF conjuntas",
+              "description": "Extensión de las distribuciones de probabilidad a pares de variables aleatorias: funciones de probabilidad conjuntas para variables discretas y densidades conjuntas para variables continuas",
+              "keyConcepts": [
+                "PMF conjunta",
+                "PDF conjunta",
+                "CDF conjunta",
+                "doble suma",
+                "doble integración"
+              ]
+            },
+            "de": {
+              "name": "Gemeinsame Zähldichte und Dichtefunktion",
+              "description": "Erweiterung von Wahrscheinlichkeitsverteilungen auf Paare von Zufallsvariablen — gemeinsame Wahrscheinlichkeitsfunktionen für diskrete und stetige Variablen",
+              "keyConcepts": [
+                "gemeinsame PMF",
+                "gemeinsame PDF",
+                "gemeinsame CDF",
+                "Doppelsumme",
+                "Doppelintegral"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions de masse et de densité conjointes",
+              "description": "Construisez les distributions conjointes discrètes et continues, calculez les probabilités et vérifiez les propriétés de normalisation",
+              "keyConcepts": [
+                "PMF conjointe",
+                "PDF conjointe",
+                "CDF conjointe",
+                "double sommation",
+                "double intégration"
+              ]
+            },
+            "ja": {
+              "name": "同時確率質量関数と確率密度関数",
+              "description": "離散と連続の同時分布の定義と性質、同時確率の計算を理解する",
+              "keyConcepts": [
+                "同時PMF",
+                "同時PDF",
+                "同時CDF",
+                "二重和",
+                "二重積分"
+              ]
+            },
+            "cs": {
+              "name": "Sdružené rozdělení dvou veličin",
+              "description": "Definujte sdružená, marginální a podmíněná rozdělení pro dvojice náhodných veličin",
+              "keyConcepts": [
+                "společná PMF",
+                "společná PDF",
+                "společná CDF",
+                "dvojitý součet",
+                "dvojitý integrál"
+              ]
+            },
+            "hi": {
+              "name": "संयुक्त PMF और संयुक्त PDF",
+              "description": "प्रायिकता बंटनों को यादृच्छिक चरों के युग्मों तक विस्तारित करना — विवक्त चरों के लिए संयुक्त प्रायिकता द्रव्यमान फलन और सतत चरों के लिए संयुक्त प्रायिकता घनत्व फलन",
+              "keyConcepts": [
+                "संयुक्त PMF",
+                "संयुक्त PDF",
+                "संयुक्त CDF",
+                "द्वि-योग",
+                "द्वि-समाकलन"
+              ]
+            },
+            "ar": {
+              "name": "دوال الكتلة والكثافة المشتركة",
+              "description": "توسيع التوزيعات الاحتمالية لأزواج المتغيرات العشوائية — دوال الكتلة المشتركة للمتقطعة ودوال الكثافة المشتركة للمتصلة",
+              "keyConcepts": [
+                "PMF المشتركة",
+                "PDF المشتركة",
+                "CDF المشتركة",
+                "التجميع المزدوج",
+                "التكامل المزدوج"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "joint PMF",
+            "joint PDF",
+            "joint CDF",
+            "double summation",
+            "double integration"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "marginal-distributions",
+          "translations": {
+            "en": {
+              "name": "Marginal & Conditional Distributions",
+              "description": "How to recover the distribution of a single variable from a joint distribution, and how to define conditional distributions that describe one variable given a specific value of another",
+              "keyConcepts": [
+                "marginal distribution",
+                "conditional distribution",
+                "marginalization",
+                "conditional PMF",
+                "conditional PDF"
+              ]
+            },
+            "ru": {
+              "name": "Маргинальные и условные распределения",
+              "description": "Как извлечь распределение отдельной величины из совместного распределения и как определить условные распределения, описывающие одну величину при заданном значении другой",
+              "keyConcepts": [
+                "маргинальное распределение",
+                "условное распределение",
+                "маргинализация",
+                "условная функция вероятности",
+                "условная плотность"
+              ]
+            },
+            "zh": {
+              "name": "边缘分布与条件分布",
+              "description": "如何从联合分布中恢复单个变量的分布，以及如何定义描述给定另一变量特定值时某一变量的条件分布",
+              "keyConcepts": [
+                "边缘分布",
+                "条件分布",
+                "边缘化",
+                "条件PMF",
+                "条件PDF"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones marginales y condicionales",
+              "description": "Cómo recuperar la distribución de una variable a partir de una distribución conjunta, y cómo definir distribuciones condicionales que describen una variable dado un valor específico de otra",
+              "keyConcepts": [
+                "distribución marginal",
+                "distribución condicional",
+                "marginalización",
+                "PMF condicional",
+                "PDF condicional"
+              ]
+            },
+            "de": {
+              "name": "Rand- und bedingte Verteilungen",
+              "description": "Wie man die Verteilung einer einzelnen Variablen aus einer gemeinsamen Verteilung gewinnt und bedingte Verteilungen definiert",
+              "keyConcepts": [
+                "Randverteilung",
+                "bedingte Verteilung",
+                "Marginalisierung",
+                "bedingte PMF",
+                "bedingte PDF"
+              ]
+            },
+            "fr": {
+              "name": "Distributions marginales et conditionnelles",
+              "description": "Calculez les distributions marginales et conditionnelles à partir des distributions conjointes et appliquez la loi de l'espérance totale",
+              "keyConcepts": [
+                "distribution marginale",
+                "distribution conditionnelle",
+                "marginalisation",
+                "PMF conditionnelle",
+                "PDF conditionnelle"
+              ]
+            },
+            "ja": {
+              "name": "周辺分布",
+              "description": "周辺確率質量関数と確率密度関数の求め方、条件付き分布との関係を学ぶ",
+              "keyConcepts": [
+                "周辺分布",
+                "条件付き分布",
+                "周辺化",
+                "条件付きPMF",
+                "条件付きPDF"
+              ]
+            },
+            "cs": {
+              "name": "Kovariance a korelace",
+              "description": "Měřte lineární závislost mezi náhodnými veličinami pomocí kovariance a korelačního koeficientu",
+              "keyConcepts": [
+                "marginální rozdělení",
+                "podmíněné rozdělení",
+                "marginalizace",
+                "podmíněná PMF",
+                "podmíněná PDF"
+              ]
+            },
+            "hi": {
+              "name": "सीमांत और सशर्त बंटन",
+              "description": "संयुक्त बंटन से एकल चर के बंटन को कैसे प्राप्त करें, और सशर्त बंटनों को कैसे परिभाषित करें जो दूसरे के किसी विशिष्ट मान के दिए जाने पर एक चर का वर्णन करते हैं",
+              "keyConcepts": [
+                "सीमांत वितरण",
+                "सशर्त वितरण",
+                "सीमांतीकरण",
+                "सशर्त PMF",
+                "सशर्त PDF"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعات الهامشية والمشروطة",
+              "description": "كيفية استخلاص توزيع متغير واحد من توزيع مشترك، وتعريف التوزيعات المشروطة التي تصف متغيراً بمعرفة قيمة متغير آخر",
+              "keyConcepts": [
+                "التوزيع الهامشي",
+                "التوزيع الشرطي",
+                "التهميش",
+                "PMF الشرطية",
+                "PDF الشرطية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "marginal distribution",
+            "conditional distribution",
+            "marginalization",
+            "conditional PMF",
+            "conditional PDF"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "covariance-and-correlation",
+          "translations": {
+            "en": {
+              "name": "Covariance & Correlation",
+              "description": "Measuring the linear relationship between two random variables — covariance as a raw measure, the correlation coefficient as a standardized measure, and their key properties",
+              "keyConcepts": [
+                "covariance",
+                "correlation coefficient",
+                "Cov(X,Y) formula",
+                "properties of covariance",
+                "uncorrelated vs independent"
+              ]
+            },
+            "ru": {
+              "name": "Ковариация и корреляция",
+              "description": "Измерение линейной связи между двумя случайными величинами — ковариация как сырая мера, коэффициент корреляции как стандартизированная мера, и их ключевые свойства",
+              "keyConcepts": [
+                "ковариация",
+                "коэффициент корреляции",
+                "формула Cov(X,Y)",
+                "свойства ковариации",
+                "некоррелированность и независимость"
+              ]
+            },
+            "zh": {
+              "name": "协方差与相关系数",
+              "description": "度量两个随机变量之间的线性关系——协方差作为原始度量、相关系数作为标准化度量，及其关键性质",
+              "keyConcepts": [
+                "协方差",
+                "相关系数",
+                "Cov(X,Y)公式",
+                "协方差的性质",
+                "不相关与独立"
+              ]
+            },
+            "es": {
+              "name": "Covarianza y correlación",
+              "description": "Medición de la relación lineal entre dos variables aleatorias: la covarianza como medida bruta, el coeficiente de correlación como medida estandarizada y sus propiedades clave",
+              "keyConcepts": [
+                "covarianza",
+                "coeficiente de correlación",
+                "fórmula Cov(X,Y)",
+                "propiedades de la covarianza",
+                "no correlacionadas e independientes"
+              ]
+            },
+            "de": {
+              "name": "Kovarianz und Korrelation",
+              "description": "Quantifizieren Sie den linearen Zusammenhang zwischen Zufallsvariablen mithilfe von Kovarianz und Korrelation",
+              "keyConcepts": [
+                "Kovarianz",
+                "Korrelationskoeffizient",
+                "Formel Cov(X,Y)",
+                "Eigenschaften der Kovarianz",
+                "unkorreliert und unabhängig"
+              ]
+            },
+            "fr": {
+              "name": "Covariance et corrélation",
+              "description": "Calculez et interprétez la covariance et le coefficient de corrélation et comprenez leurs limites dans la mesure des dépendances",
+              "keyConcepts": [
+                "covariance",
+                "coefficient de corrélation",
+                "formule Cov(X,Y)",
+                "propriétés de la covariance",
+                "non corrélées et indépendantes"
+              ]
+            },
+            "ja": {
+              "name": "共分散と相関",
+              "description": "共分散と相関係数の定義、計算方法、独立性との関係を理解する",
+              "keyConcepts": [
+                "共分散",
+                "相関係数",
+                "Cov(X,Y)の公式",
+                "共分散の性質",
+                "無相関と独立"
+              ]
+            },
+            "cs": {
+              "name": "Nezávislé náhodné veličiny",
+              "description": "Pochopte nezávislost náhodných veličin a její důsledky pro výpočty",
+              "keyConcepts": [
+                "kovariance",
+                "korelační koeficient",
+                "vzorec Cov(X,Y)",
+                "vlastnosti kovariance",
+                "nekorelovanost a nezávislost"
+              ]
+            },
+            "hi": {
+              "name": "सहप्रसरण और सहसंबंध",
+              "description": "दो यादृच्छिक चरों के बीच रैखिक संबंध को मापना — कच्चे माप के रूप में सहप्रसरण, मानकीकृत माप के रूप में सहसंबंध गुणांक, और उनके प्रमुख गुणधर्म",
+              "keyConcepts": [
+                "सहप्रसरण",
+                "सहसंबंध गुणांक",
+                "Cov(X,Y) सूत्र",
+                "सहप्रसरण के गुणधर्म",
+                "असंबद्ध बनाम स्वतंत्र"
+              ]
+            },
+            "ar": {
+              "name": "التغاير والارتباط",
+              "description": "قِس الارتباط الخطي بين المتغيرات العشوائية باستخدام التغاير ومعامل ارتباط بيرسون",
+              "keyConcepts": [
+                "التغاير",
+                "معامل الارتباط",
+                "صيغة Cov(X,Y)",
+                "خصائص التغاير",
+                "غير مترابط مقابل مستقل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "covariance",
+            "correlation coefficient",
+            "Cov(X,Y) formula",
+            "properties of covariance",
+            "uncorrelated vs independent"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "independence-of-random-variables",
+          "translations": {
+            "en": {
+              "name": "Independence of Random Variables",
+              "description": "The formal definition of independence for random variables, how to verify it using joint and marginal distributions, and the implications for computing expectations and variances of sums",
+              "keyConcepts": [
+                "independent random variables",
+                "joint equals product of marginals",
+                "Var(X+Y) for independent variables",
+                "E[XY] = E[X]E[Y]",
+                "iid random variables"
+              ]
+            },
+            "ru": {
+              "name": "Независимость случайных величин",
+              "description": "Формальное определение независимости случайных величин, как проверить её с помощью совместных и маргинальных распределений, и следствия для вычисления ожиданий и дисперсий сумм",
+              "keyConcepts": [
+                "независимые случайные величины",
+                "совместное равно произведению маргинальных",
+                "Var(X+Y) для независимых величин",
+                "E[XY] = E[X]E[Y]",
+                "одинаково распределённые независимые величины"
+              ]
+            },
+            "zh": {
+              "name": "随机变量的独立性",
+              "description": "随机变量独立性的形式定义、如何利用联合分布和边缘分布验证独立性，以及它对计算和的期望和方差的意义",
+              "keyConcepts": [
+                "独立随机变量",
+                "联合等于边缘之积",
+                "独立变量的Var(X+Y)",
+                "E[XY] = E[X]E[Y]",
+                "独立同分布随机变量"
+              ]
+            },
+            "es": {
+              "name": "Independencia de variables aleatorias",
+              "description": "La definición formal de independencia para variables aleatorias, cómo verificarla usando distribuciones conjuntas y marginales, y las implicaciones para el cálculo de esperanzas y varianzas de sumas",
+              "keyConcepts": [
+                "variables aleatorias independientes",
+                "conjunta igual al producto de marginales",
+                "Var(X+Y) para variables independientes",
+                "E[XY] = E[X]E[Y]",
+                "variables aleatorias iid"
+              ]
+            },
+            "de": {
+              "name": "Unabhängigkeit von Zufallsvariablen",
+              "description": "Die formale Definition der Unabhängigkeit von Zufallsvariablen, ihre Überprüfung und die Auswirkungen auf die Berechnung von Erwartungswerten und Varianzen von Summen",
+              "keyConcepts": [
+                "unabhängige Zufallsvariablen",
+                "gemeinsame gleich Produkt der Randverteilungen",
+                "Var(X+Y) für unabhängige Variablen",
+                "E[XY] = E[X]E[Y]",
+                "iid Zufallsvariablen"
+              ]
+            },
+            "fr": {
+              "name": "Indépendance des variables aléatoires",
+              "description": "Déterminez l'indépendance des variables aléatoires et comprenez ses implications pour la covariance et les sommes de variables",
+              "keyConcepts": [
+                "variables aléatoires indépendantes",
+                "conjointe égale au produit des marginales",
+                "Var(X+Y) pour variables indépendantes",
+                "E[XY] = E[X]E[Y]",
+                "variables aléatoires iid"
+              ]
+            },
+            "ja": {
+              "name": "確率変数の独立性",
+              "description": "確率変数の独立性の定義と判定方法、独立な確率変数の和の性質を学ぶ",
+              "keyConcepts": [
+                "独立確率変数",
+                "同時分布は周辺分布の積",
+                "独立変数のVar(X+Y)",
+                "E[XY] = E[X]E[Y]",
+                "独立同分布確率変数"
+              ]
+            },
+            "cs": {
+              "name": "Podmíněná střední hodnota",
+              "description": "Studujte podmíněnou střední hodnotu a její využití v predikci a rozhodování",
+              "keyConcepts": [
+                "nezávislé náhodné veličiny",
+                "společné rozdělení rovno součinu marginálních",
+                "Var(X+Y) pro nezávislé veličiny",
+                "E[XY] = E[X]E[Y]",
+                "iid náhodné veličiny"
+              ]
+            },
+            "hi": {
+              "name": "यादृच्छिक चरों की स्वतंत्रता",
+              "description": "यादृच्छिक चरों की स्वतंत्रता की औपचारिक परिभाषा, संयुक्त और सीमांत बंटनों का उपयोग करके इसे कैसे सत्यापित करें, और योगों की प्रत्याशा और प्रसरण गणना पर इसके प्रभाव",
+              "keyConcepts": [
+                "स्वतंत्र यादृच्छिक चर",
+                "संयुक्त सीमांतों के गुणनफल के बराबर",
+                "स्वतंत्र चरों के लिए Var(X+Y)",
+                "E[XY] = E[X]E[Y]",
+                "iid यादृच्छिक चर"
+              ]
+            },
+            "ar": {
+              "name": "استقلال المتغيرات العشوائية",
+              "description": "التعريف الصوري لاستقلال المتغيرات العشوائية وكيفية التحقق منه وانعكاساته على حساب توقعات وتباينات المجاميع",
+              "keyConcepts": [
+                "متغيرات عشوائية مستقلة",
+                "المشتركة تساوي حاصل ضرب الهامشيات",
+                "Var(X+Y) للمتغيرات المستقلة",
+                "E[XY] = E[X]E[Y]",
+                "متغيرات عشوائية مستقلة ومتماثلة التوزيع"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "independent random variables",
+            "joint equals product of marginals",
+            "Var(X+Y) for independent variables",
+            "E[XY] = E[X]E[Y]",
+            "iid random variables"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "limit-theorems",
+      "translations": {
+        "en": {
+          "name": "Limit Theorems",
+          "description": "The crown jewels of probability theory: the law of large numbers, the central limit theorem, moment generating functions, and concentration inequalities"
+        },
+        "ru": {
+          "name": "Предельные теоремы",
+          "description": "Жемчужины теории вероятностей: закон больших чисел, центральная предельная теорема, производящие функции моментов и неравенства концентрации"
+        },
+        "zh": {
+          "name": "极限定理",
+          "description": "概率论的精华：大数定律、中心极限定理、矩母函数和集中不等式"
+        },
+        "es": {
+          "name": "Teoremas límite",
+          "description": "Las joyas de la teoría de la probabilidad: la ley de los grandes números, el teorema central del límite, las funciones generadoras de momentos y las desigualdades de concentración"
+        },
+        "de": {
+          "name": "Grenzwertsätze",
+          "description": "Verstehen Sie die zentralen Konvergenzresultate, die stochastische Modelle mit statistischer Inferenz verbinden"
+        },
+        "fr": {
+          "name": "Théorèmes limites",
+          "description": "Explorez les résultats fondamentaux sur le comportement des sommes de variables aléatoires : la loi des grands nombres et le théorème central limite"
+        },
+        "ja": {
+          "name": "極限定理",
+          "description": "大数の法則と中心極限定理の内容、意味、応用を学ぶ"
+        },
+        "cs": {
+          "name": "Limitní věty",
+          "description": "Pochopte zákon velkých čísel, centrální limitní větu a jejich význam pro statistiku"
+        },
+        "hi": {
+          "name": "सीमा प्रमेय",
+          "description": "प्रायिकता सिद्धांत के सर्वोत्कृष्ट परिणाम: बड़ी संख्याओं का नियम, केंद्रीय सीमा प्रमेय, आघूर्ण जनक फलन और सांद्रण असमिकाएँ"
+        },
+        "ar": {
+          "name": "نظريات النهاية",
+          "description": "جواهر نظرية الاحتمالات: قانون الأعداد الكبيرة ونظرية النهاية المركزية والدوال المولّدة للعزوم ومتراجحات التركيز"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "markov-chebyshev-inequalities",
+          "translations": {
+            "en": {
+              "name": "Markov's & Chebyshev's Inequalities",
+              "description": "Universal probability bounds that work for any distribution — Markov's inequality for non-negative variables and Chebyshev's inequality using the mean and variance",
+              "keyConcepts": [
+                "Markov's inequality",
+                "Chebyshev's inequality",
+                "probability bounds",
+                "tail probability",
+                "k standard deviations"
+              ]
+            },
+            "ru": {
+              "name": "Неравенства Маркова и Чебышёва",
+              "description": "Универсальные вероятностные оценки для любого распределения — неравенство Маркова для неотрицательных величин и неравенство Чебышёва с использованием среднего и дисперсии",
+              "keyConcepts": [
+                "неравенство Маркова",
+                "неравенство Чебышёва",
+                "вероятностные границы",
+                "хвостовая вероятность",
+                "k стандартных отклонений"
+              ]
+            },
+            "zh": {
+              "name": "马尔可夫不等式与切比雪夫不等式",
+              "description": "适用于任何分布的通用概率界——用于非负变量的马尔可夫不等式和利用均值与方差的切比雪夫不等式",
+              "keyConcepts": [
+                "马尔可夫不等式",
+                "切比雪夫不等式",
+                "概率界",
+                "尾概率",
+                "k个标准差"
+              ]
+            },
+            "es": {
+              "name": "Desigualdades de Markov y Chebyshev",
+              "description": "Cotas probabilísticas universales válidas para cualquier distribución: la desigualdad de Markov para variables no negativas y la desigualdad de Chebyshev usando media y varianza",
+              "keyConcepts": [
+                "desigualdad de Márkov",
+                "desigualdad de Chebyshev",
+                "cotas de probabilidad",
+                "probabilidad de cola",
+                "k desviaciones estándar"
+              ]
+            },
+            "de": {
+              "name": "Markow- und Tschebyschow-Ungleichungen",
+              "description": "Universelle Wahrscheinlichkeitsschranken für beliebige Verteilungen — Markows Ungleichung für nichtnegative Variablen und Tschebyschows Ungleichung",
+              "keyConcepts": [
+                "Markow-Ungleichung",
+                "Tschebyscheff-Ungleichung",
+                "Wahrscheinlichkeitsschranken",
+                "Schwanzwahrscheinlichkeit",
+                "k Standardabweichungen"
+              ]
+            },
+            "fr": {
+              "name": "Inégalités de Markov et de Chebyshev",
+              "description": "Appliquez les inégalités de Markov et de Chebyshev pour borner les probabilités et comprendre la concentration des variables aléatoires",
+              "keyConcepts": [
+                "inégalité de Markov",
+                "inégalité de Tchebychev",
+                "bornes de probabilité",
+                "probabilité de queue",
+                "k écarts-types"
+              ]
+            },
+            "ja": {
+              "name": "マルコフ不等式とチェビシェフ不等式",
+              "description": "マルコフ不等式とチェビシェフ不等式の導出と確率の上界推定への応用を理解する",
+              "keyConcepts": [
+                "マルコフの不等式",
+                "チェビシェフの不等式",
+                "確率の上限",
+                "裾確率",
+                "k標準偏差"
+              ]
+            },
+            "cs": {
+              "name": "Nerovnosti a odhady",
+              "description": "Osvojte si Markovovu a Čebyševovu nerovnost jako nástroje pro odhad pravděpodobností",
+              "keyConcepts": [
+                "Markovova nerovnost",
+                "Čebyševova nerovnost",
+                "pravděpodobnostní meze",
+                "pravděpodobnost chvostu",
+                "k směrodatných odchylek"
+              ]
+            },
+            "hi": {
+              "name": "मार्कोव और चेबिशेव की असमिकाएँ",
+              "description": "किसी भी बंटन के लिए काम करने वाले सार्वभौमिक प्रायिकता बंध — अऋणात्मक चरों के लिए मार्कोव की असमिका और माध्य तथा प्रसरण का उपयोग करने वाली चेबिशेव की असमिका",
+              "keyConcepts": [
+                "मार्कोव असमिका",
+                "चेबिशेव असमिका",
+                "प्रायिकता सीमाएँ",
+                "पुच्छ प्रायिकता",
+                "k मानक विचलन"
+              ]
+            },
+            "ar": {
+              "name": "متراجحتا ماركوف وتشيبيشيف",
+              "description": "حدود احتمالية عامة تعمل لأي توزيع — متراجحة ماركوف للمتغيرات غير السالبة ومتراجحة تشيبيشيف باستخدام المتوسط والتباين",
+              "keyConcepts": [
+                "متباينة ماركوف",
+                "متباينة تشيبيشيف",
+                "حدود الاحتمال",
+                "احتمال الذيل",
+                "k انحراف معياري"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "Markov's inequality",
+            "Chebyshev's inequality",
+            "probability bounds",
+            "tail probability",
+            "k standard deviations"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "law-of-large-numbers",
+          "translations": {
+            "en": {
+              "name": "Law of Large Numbers",
+              "description": "Why sample averages converge to the expected value as the sample size grows — the weak and strong forms of the law of large numbers and their foundational importance",
+              "keyConcepts": [
+                "weak law of large numbers",
+                "strong law of large numbers",
+                "convergence in probability",
+                "sample mean convergence",
+                "Monte Carlo intuition"
+              ]
+            },
+            "ru": {
+              "name": "Закон больших чисел",
+              "description": "Почему выборочное среднее сходится к математическому ожиданию с ростом объёма выборки — слабая и сильная формы закона больших чисел и их фундаментальное значение",
+              "keyConcepts": [
+                "слабый закон больших чисел",
+                "усиленный закон больших чисел",
+                "сходимость по вероятности",
+                "сходимость выборочного среднего",
+                "интуиция метода Монте-Карло"
+              ]
+            },
+            "zh": {
+              "name": "大数定律",
+              "description": "为什么随着样本量增大，样本均值收敛于期望值——大数定律的弱形式和强形式及其基础性意义",
+              "keyConcepts": [
+                "弱大数定律",
+                "强大数定律",
+                "依概率收敛",
+                "样本均值收敛",
+                "蒙特卡洛直觉"
+              ]
+            },
+            "es": {
+              "name": "Ley de los grandes números",
+              "description": "Por qué los promedios muestrales convergen a la esperanza a medida que crece el tamaño de la muestra: las formas débil y fuerte de la ley de los grandes números y su importancia fundamental",
+              "keyConcepts": [
+                "ley débil de los grandes números",
+                "ley fuerte de los grandes números",
+                "convergencia en probabilidad",
+                "convergencia de la media muestral",
+                "intuición de Monte Carlo"
+              ]
+            },
+            "de": {
+              "name": "Gesetz der großen Zahlen",
+              "description": "Lernen Sie, warum sich Stichprobenmittelwerte bei großem Stichprobenumfang dem Erwartungswert annähern, sowohl im schwachen als auch im starken Gesetz der großen Zahlen",
+              "keyConcepts": [
+                "schwaches Gesetz der großen Zahlen",
+                "starkes Gesetz der großen Zahlen",
+                "Konvergenz in Wahrscheinlichkeit",
+                "Konvergenz des Stichprobenmittels",
+                "Monte-Carlo-Intuition"
+              ]
+            },
+            "fr": {
+              "name": "Loi des grands nombres",
+              "description": "Comprenez les lois faible et forte des grands nombres, l'inégalité de Chebyshev et la convergence de la moyenne d'un échantillon vers l'espérance",
+              "keyConcepts": [
+                "loi faible des grands nombres",
+                "loi forte des grands nombres",
+                "convergence en probabilité",
+                "convergence de la moyenne échantillonnale",
+                "intuition Monte-Carlo"
+              ]
+            },
+            "ja": {
+              "name": "大数の法則",
+              "description": "大数の弱法則と強法則の内容、意味、確率論における役割を理解する",
+              "keyConcepts": [
+                "大数の弱法則",
+                "大数の強法則",
+                "確率収束",
+                "標本平均の収束",
+                "モンテカルロの直観"
+              ]
+            },
+            "cs": {
+              "name": "Zákon velkých čísel",
+              "description": "Pochopte slabý a silný zákon velkých čísel a jejich praktické důsledky",
+              "keyConcepts": [
+                "slabý zákon velkých čísel",
+                "silný zákon velkých čísel",
+                "konvergence v pravděpodobnosti",
+                "konvergence výběrového průměru",
+                "intuice Monte Carlo"
+              ]
+            },
+            "hi": {
+              "name": "बड़ी संख्याओं का नियम",
+              "description": "प्रतिदर्श औसत प्रतिदर्श आकार बढ़ने पर प्रत्याशित मान में क्यों अभिसरित होते हैं — बड़ी संख्याओं के नियम के कमज़ोर और प्रबल रूप और उनकी आधारभूत महत्ता",
+              "keyConcepts": [
+                "बड़ी संख्याओं का दुर्बल नियम",
+                "बड़ी संख्याओं का प्रबल नियम",
+                "प्रायिकता में अभिसरण",
+                "प्रतिदर्श माध्य अभिसरण",
+                "मोंटे कार्लो अंतर्ज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "قانون الأعداد الكبيرة",
+              "description": "افهم لماذا تتقارب المعدلات نحو القيم المتوقعة مع ازدياد حجم العيّنة: الصيغتان الضعيفة والقوية",
+              "keyConcepts": [
+                "قانون الأعداد الكبيرة الضعيف",
+                "قانون الأعداد الكبيرة القوي",
+                "التقارب في الاحتمال",
+                "تقارب المتوسط العيني",
+                "حدس مونت كارلو"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "weak law of large numbers",
+            "strong law of large numbers",
+            "convergence in probability",
+            "sample mean convergence",
+            "Monte Carlo intuition"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "central-limit-theorem",
+          "translations": {
+            "en": {
+              "name": "Central Limit Theorem",
+              "description": "The remarkable result that the sum of many independent random variables is approximately normally distributed, regardless of the original distribution — and why this explains the ubiquity of the bell curve",
+              "keyConcepts": [
+                "central limit theorem",
+                "standardized sum",
+                "approximate normality",
+                "CLT conditions",
+                "confidence intervals"
+              ]
+            },
+            "ru": {
+              "name": "Центральная предельная теорема",
+              "description": "Замечательный результат о том, что сумма множества независимых случайных величин приближённо нормально распределена, независимо от исходного распределения — и почему это объясняет повсеместность колоколообразной кривой",
+              "keyConcepts": [
+                "центральная предельная теорема",
+                "стандартизованная сумма",
+                "приближённая нормальность",
+                "условия ЦПТ",
+                "доверительные интервалы"
+              ]
+            },
+            "zh": {
+              "name": "中心极限定理",
+              "description": "一个非凡的结果：大量独立随机变量之和近似服从正态分布，无论原始分布如何——这也解释了钟形曲线无处不在的原因",
+              "keyConcepts": [
+                "中心极限定理",
+                "标准化和",
+                "近似正态性",
+                "CLT条件",
+                "置信区间"
+              ]
+            },
+            "es": {
+              "name": "Teorema central del límite",
+              "description": "El notable resultado de que la suma de muchas variables aleatorias independientes se distribuye aproximadamente de forma normal, independientemente de la distribución original, y por qué esto explica la ubicuidad de la campana de Gauss",
+              "keyConcepts": [
+                "teorema central del límite",
+                "suma estandarizada",
+                "normalidad aproximada",
+                "condiciones del TCL",
+                "intervalos de confianza"
+              ]
+            },
+            "de": {
+              "name": "Zentraler Grenzwertsatz",
+              "description": "Verstehen Sie, warum Summen unabhängiger Zufallsvariablen gegen eine Normalverteilung konvergieren, und wenden Sie den Satz auf Näherungsberechnungen an",
+              "keyConcepts": [
+                "Zentraler Grenzwertsatz",
+                "standardisierte Summe",
+                "angenäherte Normalität",
+                "ZGS-Bedingungen",
+                "Konfidenzintervalle"
+              ]
+            },
+            "fr": {
+              "name": "Théorème central limite",
+              "description": "Maîtrisez le théorème central limite, l'approximation normale pour les sommes de variables aléatoires et les applications en statistique et en estimation",
+              "keyConcepts": [
+                "théorème central limite",
+                "somme standardisée",
+                "normalité approchée",
+                "conditions du TCL",
+                "intervalles de confiance"
+              ]
+            },
+            "ja": {
+              "name": "中心極限定理",
+              "description": "中心極限定理の内容と意味、正規近似への応用、統計学への重要性を学ぶ",
+              "keyConcepts": [
+                "中心極限定理",
+                "標準化された和",
+                "近似的正規性",
+                "CLTの条件",
+                "信頼区間"
+              ]
+            },
+            "cs": {
+              "name": "Centrální limitní věta",
+              "description": "Studujte centrální limitní větu a její klíčovou roli ve statistickém usuzování",
+              "keyConcepts": [
+                "centrální limitní věta",
+                "standardizovaný součet",
+                "přibližná normalita",
+                "podmínky CLV",
+                "intervaly spolehlivosti"
+              ]
+            },
+            "hi": {
+              "name": "केंद्रीय सीमा प्रमेय",
+              "description": "वह उल्लेखनीय परिणाम कि अनेक स्वतंत्र यादृच्छिक चरों का योग मूल बंटन की परवाह किए बिना लगभग सामान्य रूप से बंटित होता है — और यह घंटी वक्र की सर्वव्यापकता को क्यों समझाता है",
+              "keyConcepts": [
+                "केंद्रीय सीमा प्रमेय",
+                "मानकीकृत योग",
+                "सन्निकट सामान्यता",
+                "CLT शर्तें",
+                "विश्वास अंतराल"
+              ]
+            },
+            "ar": {
+              "name": "نظرية النهاية المركزية",
+              "description": "ادرس نظرية النهاية المركزية: لماذا تميل معدلات العيّنات إلى الاعتدال، والتقريب الطبيعي، والتصحيح المستمر",
+              "keyConcepts": [
+                "نظرية النهاية المركزية",
+                "المجموع المعياري",
+                "التقريب الطبيعي",
+                "شروط CLT",
+                "فترات الثقة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "central limit theorem",
+            "standardized sum",
+            "approximate normality",
+            "CLT conditions",
+            "confidence intervals"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "moment-generating-functions",
+          "translations": {
+            "en": {
+              "name": "Moment Generating Functions",
+              "description": "A powerful analytic tool that encodes all moments of a distribution in a single function — how to compute MGFs, use them to find moments, and prove that sums of independent variables have nice distributions",
+              "keyConcepts": [
+                "moment generating function",
+                "MGF of common distributions",
+                "moments from MGF",
+                "MGF of sum of independent variables",
+                "uniqueness theorem"
+              ]
+            },
+            "ru": {
+              "name": "Производящие функции моментов",
+              "description": "Мощный аналитический инструмент, кодирующий все моменты распределения в одной функции — как вычислять производящие функции, находить с их помощью моменты и доказывать свойства сумм независимых величин",
+              "keyConcepts": [
+                "производящая функция моментов",
+                "ПФМ распространённых распределений",
+                "моменты из ПФМ",
+                "ПФМ суммы независимых величин",
+                "теорема единственности"
+              ]
+            },
+            "zh": {
+              "name": "矩母函数",
+              "description": "一种将分布的所有矩编码在单一函数中的强大分析工具——如何计算矩母函数、用它求矩，以及证明独立变量之和具有良好的分布性质",
+              "keyConcepts": [
+                "矩生成函数",
+                "常见分布的MGF",
+                "从MGF求矩",
+                "独立变量之和的MGF",
+                "唯一性定理"
+              ]
+            },
+            "es": {
+              "name": "Funciones generadoras de momentos",
+              "description": "Una poderosa herramienta analítica que codifica todos los momentos de una distribución en una sola función: cómo calcular MGFs, usarlas para encontrar momentos y demostrar propiedades de sumas de variables independientes",
+              "keyConcepts": [
+                "función generadora de momentos",
+                "MGF de distribuciones comunes",
+                "momentos a partir de la MGF",
+                "MGF de la suma de variables independientes",
+                "teorema de unicidad"
+              ]
+            },
+            "de": {
+              "name": "Momenterzeugende Funktionen",
+              "description": "Verwenden Sie momenterzeugende Funktionen zur Berechnung von Momenten, zum Identifizieren von Verteilungen und zum Beweis von Grenzwertsätzen",
+              "keyConcepts": [
+                "momenterzeugende Funktion",
+                "MGF üblicher Verteilungen",
+                "Momente aus der MGF",
+                "MGF der Summe unabhängiger Variablen",
+                "Eindeutigkeitssatz"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions génératrices de moments",
+              "description": "Utilisez les fonctions génératrices de moments pour caractériser les distributions, calculer les moments et prouver les théorèmes limites",
+              "keyConcepts": [
+                "fonction génératrice des moments",
+                "MGF de distributions courantes",
+                "moments à partir de la MGF",
+                "MGF de la somme de variables indépendantes",
+                "théorème d'unicité"
+              ]
+            },
+            "ja": {
+              "name": "モーメント母関数",
+              "description": "モーメント母関数の定義と性質、分布の特性量の計算への活用を学ぶ",
+              "keyConcepts": [
+                "モーメント母関数",
+                "代表的分布のMGF",
+                "MGFからのモーメント",
+                "独立変数の和のMGF",
+                "一意性定理"
+              ]
+            },
+            "cs": {
+              "name": "Aproximace a konvergence",
+              "description": "Prozkoumejte různé typy konvergence a normální aproximaci binomického rozdělení",
+              "keyConcepts": [
+                "momentová vytvořující funkce",
+                "MGF běžných rozdělení",
+                "momenty z MGF",
+                "MGF součtu nezávislých veličin",
+                "věta o jednoznačnosti"
+              ]
+            },
+            "hi": {
+              "name": "आघूर्ण जनक फलन",
+              "description": "एक शक्तिशाली विश्लेषणात्मक उपकरण जो किसी बंटन के सभी आघूर्णों को एक ही फलन में कोडित करता है — MGF की गणना, आघूर्ण ज्ञात करने और स्वतंत्र चरों के योगों के सुंदर बंटन सिद्ध करने का तरीका",
+              "keyConcepts": [
+                "आघूर्ण जनक फलन",
+                "सामान्य वितरणों का MGF",
+                "MGF से आघूर्ण",
+                "स्वतंत्र चरों के योग का MGF",
+                "अद्वितीयता प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "الدوال المولّدة للعزوم",
+              "description": "أداة تحليلية قوية تشفّر جميع عزوم التوزيع في دالة واحدة — كيفية حسابها واستخدامها لإيجاد العزوم وإثبات خصائص مجاميع المتغيرات المستقلة",
+              "keyConcepts": [
+                "دالة توليد العزوم",
+                "MGF للتوزيعات الشائعة",
+                "العزوم من MGF",
+                "MGF لمجموع المتغيرات المستقلة",
+                "نظرية الوحدانية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "moment generating function",
+            "MGF of common distributions",
+            "moments from MGF",
+            "MGF of sum of independent variables",
+            "uniqueness theorem"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "applications-of-probability",
+      "translations": {
+        "en": {
+          "name": "Applications of Probability",
+          "description": "Putting probability theory to work: Markov chains for modeling sequential processes, Monte Carlo simulation for computational estimation, Bayesian inference, and real-world applications"
+        },
+        "ru": {
+          "name": "Приложения теории вероятностей",
+          "description": "Теория вероятностей на практике: цепи Маркова для моделирования последовательных процессов, метод Монте-Карло для вычислительных оценок, байесовский вывод и прикладные задачи"
+        },
+        "zh": {
+          "name": "概率论的应用",
+          "description": "将概率论付诸实践：用马尔可夫链建模序列过程、蒙特卡罗模拟进行计算估计、贝叶斯推断以及实际应用"
+        },
+        "es": {
+          "name": "Aplicaciones de la probabilidad",
+          "description": "La teoría de la probabilidad en acción: cadenas de Markov, simulación de Monte Carlo, inferencia bayesiana y aplicaciones en el mundo real"
+        },
+        "de": {
+          "name": "Anwendungen der Wahrscheinlichkeitstheorie",
+          "description": "Wahrscheinlichkeitstheorie in der Praxis: Markow-Ketten für sequentielle Prozesse, Monte-Carlo-Simulation, Bayesianische Inferenz und reale Anwendungen"
+        },
+        "fr": {
+          "name": "Applications des probabilités",
+          "description": "Appliquez les concepts probabilistes aux chaînes de Markov, à la simulation de Monte-Carlo et à l'inférence bayésienne"
+        },
+        "ja": {
+          "name": "確率の応用",
+          "description": "マルコフ連鎖、モンテカルロ法、ベイズ推論など確率論の実践的応用を学ぶ"
+        },
+        "cs": {
+          "name": "Aplikace a pokročilá témata",
+          "description": "Uplatněte teorii pravděpodobnosti na reálné problémy a seznamte se s pokročilými koncepty"
+        },
+        "hi": {
+          "name": "प्रायिकता के अनुप्रयोग",
+          "description": "प्रायिकता सिद्धांत को कार्य में लगाना: क्रमिक प्रक्रियाओं के मॉडलिंग के लिए मार्कोव श्रृंखलाएँ, संगणनात्मक अनुमान के लिए मोंटे कार्लो सिमुलेशन, बेजियन अनुमान और वास्तविक-विश्व अनुप्रयोग"
+        },
+        "ar": {
+          "name": "تطبيقات الاحتمالات",
+          "description": "توظيف نظرية الاحتمالات عملياً: سلاسل ماركوف لنمذجة العمليات المتتابعة ومحاكاة مونت كارلو والاستدلال البايزي والتطبيقات الواقعية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "markov-chains-intro",
+          "translations": {
+            "en": {
+              "name": "Introduction to Markov Chains",
+              "description": "Stochastic processes where the future depends only on the present — transition matrices, state diagrams, the Markov property, and multi-step transition probabilities",
+              "keyConcepts": [
+                "Markov property",
+                "transition matrix",
+                "state space",
+                "n-step transitions",
+                "state diagram"
+              ]
+            },
+            "ru": {
+              "name": "Введение в цепи Маркова",
+              "description": "Случайные процессы, где будущее зависит только от настоящего — матрицы переходов, диаграммы состояний, марковское свойство и многошаговые вероятности переходов",
+              "keyConcepts": [
+                "марковское свойство",
+                "матрица переходов",
+                "пространство состояний",
+                "n-шаговые переходы",
+                "диаграмма состояний"
+              ]
+            },
+            "zh": {
+              "name": "马尔可夫链入门",
+              "description": "未来仅取决于当前状态的随机过程——转移矩阵、状态图、马尔可夫性质和多步转移概率",
+              "keyConcepts": [
+                "马尔可夫性质",
+                "转移矩阵",
+                "状态空间",
+                "n步转移",
+                "状态图"
+              ]
+            },
+            "es": {
+              "name": "Introducción a las cadenas de Markov",
+              "description": "Procesos estocásticos donde el futuro depende solo del presente: matrices de transición, diagramas de estados, la propiedad de Markov y probabilidades de transición en varios pasos",
+              "keyConcepts": [
+                "propiedad de Márkov",
+                "matriz de transición",
+                "espacio de estados",
+                "transiciones de n pasos",
+                "diagrama de estados"
+              ]
+            },
+            "de": {
+              "name": "Einführung in Markow-Ketten",
+              "description": "Stochastische Prozesse, bei denen die Zukunft nur von der Gegenwart abhängt — Übergangsmatrizen, Zustandsdiagramme, die Markow-Eigenschaft und mehrstufige Übergangswahrscheinlichkeiten",
+              "keyConcepts": [
+                "Markow-Eigenschaft",
+                "Übergangsmatrix",
+                "Zustandsraum",
+                "n-Schritt-Übergänge",
+                "Zustandsdiagramm"
+              ]
+            },
+            "fr": {
+              "name": "Introduction aux chaînes de Markov",
+              "description": "Étudiez les chaînes de Markov à temps discret : matrices de transition, propriété de Markov et exemples classiques",
+              "keyConcepts": [
+                "propriété de Markov",
+                "matrice de transition",
+                "espace d'états",
+                "transitions en n étapes",
+                "diagramme d'états"
+              ]
+            },
+            "ja": {
+              "name": "マルコフ連鎖入門",
+              "description": "マルコフ連鎖の定義、遷移行列、マルコフ性の基本概念を理解する",
+              "keyConcepts": [
+                "マルコフ性",
+                "遷移行列",
+                "状態空間",
+                "n段階遷移",
+                "状態遷移図"
+              ]
+            },
+            "cs": {
+              "name": "Markovovy řetězce",
+              "description": "Seznamte se se základy Markovových řetězců, přechodovými maticemi a stacionárními rozděleními",
+              "keyConcepts": [
+                "Markovova vlastnost",
+                "přechodová matice",
+                "stavový prostor",
+                "n-krokové přechody",
+                "stavový diagram"
+              ]
+            },
+            "hi": {
+              "name": "मार्कोव श्रृंखलाओं का परिचय",
+              "description": "स्टोकैस्टिक प्रक्रियाएँ जहाँ भविष्य केवल वर्तमान पर निर्भर करता है — संक्रमण आव्यूह, अवस्था आरेख, मार्कोव गुणधर्म और बहु-चरण संक्रमण प्रायिकताएँ",
+              "keyConcepts": [
+                "मार्कोव गुणधर्म",
+                "संक्रमण आव्यूह",
+                "अवस्था समष्टि",
+                "n-चरण संक्रमण",
+                "अवस्था आरेख"
+              ]
+            },
+            "ar": {
+              "name": "مقدمة في سلاسل ماركوف",
+              "description": "العمليات العشوائية التي يعتمد فيها المستقبل على الحاضر فقط — مصفوفات الانتقال ومخططات الحالة وخاصية ماركوف واحتمالات الانتقال متعددة الخطوات",
+              "keyConcepts": [
+                "خاصية ماركوف",
+                "مصفوفة الانتقال",
+                "فضاء الحالات",
+                "انتقالات من n خطوة",
+                "مخطط الحالات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "Markov property",
+            "transition matrix",
+            "state space",
+            "n-step transitions",
+            "state diagram"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "steady-state-markov",
+          "translations": {
+            "en": {
+              "name": "Steady-State & Classification",
+              "description": "Long-run behavior of Markov chains — stationary distributions, ergodic chains, absorbing states, and how to classify states as transient or recurrent",
+              "keyConcepts": [
+                "stationary distribution",
+                "ergodic chain",
+                "absorbing state",
+                "transient state",
+                "recurrent state"
+              ]
+            },
+            "ru": {
+              "name": "Стационарные распределения и классификация",
+              "description": "Поведение цепей Маркова в долгосрочной перспективе — стационарные распределения, эргодические цепи, поглощающие состояния и классификация состояний на возвратные и невозвратные",
+              "keyConcepts": [
+                "стационарное распределение",
+                "эргодическая цепь",
+                "поглощающее состояние",
+                "невозвратное состояние",
+                "возвратное состояние"
+              ]
+            },
+            "zh": {
+              "name": "稳态分布与状态分类",
+              "description": "马尔可夫链的长期行为——平稳分布、遍历链、吸收态，以及如何将状态分类为暂态或常返态",
+              "keyConcepts": [
+                "平稳分布",
+                "遍历链",
+                "吸收态",
+                "瞬态",
+                "常返态"
+              ]
+            },
+            "es": {
+              "name": "Estado estacionario y clasificación",
+              "description": "Comportamiento a largo plazo de las cadenas de Markov: distribuciones estacionarias, cadenas ergódicas, estados absorbentes y clasificación de estados como transitorios o recurrentes",
+              "keyConcepts": [
+                "distribución estacionaria",
+                "cadena ergódica",
+                "estado absorbente",
+                "estado transitorio",
+                "estado recurrente"
+              ]
+            },
+            "de": {
+              "name": "Stationärer Zustand und Klassifikation",
+              "description": "Langzeitverhalten von Markow-Ketten — stationäre Verteilungen, ergodische Ketten, absorbierende Zustände und die Klassifikation als transient oder rekurrent",
+              "keyConcepts": [
+                "stationäre Verteilung",
+                "ergodische Kette",
+                "absorbierender Zustand",
+                "transienter Zustand",
+                "rekurrenter Zustand"
+              ]
+            },
+            "fr": {
+              "name": "État stationnaire et classification",
+              "description": "Analysez les distributions stationnaires, la classification des états et le comportement à long terme des chaînes de Markov",
+              "keyConcepts": [
+                "distribution stationnaire",
+                "chaîne ergodique",
+                "état absorbant",
+                "état transitoire",
+                "état récurrent"
+              ]
+            },
+            "ja": {
+              "name": "マルコフ連鎖の定常分布",
+              "description": "定常分布の存在と一意性、エルゴード定理、長期的挙動の分析を学ぶ",
+              "keyConcepts": [
+                "定常分布",
+                "エルゴード連鎖",
+                "吸収状態",
+                "一時状態",
+                "再帰状態"
+              ]
+            },
+            "cs": {
+              "name": "Vytvořující funkce",
+              "description": "Používejte momentové a pravděpodobnostní vytvořující funkce jako analytické nástroje",
+              "keyConcepts": [
+                "stacionární rozdělení",
+                "ergodický řetězec",
+                "absorbující stav",
+                "přechodný stav",
+                "rekurentní stav"
+              ]
+            },
+            "hi": {
+              "name": "स्थिर अवस्था और वर्गीकरण",
+              "description": "मार्कोव श्रृंखलाओं का दीर्घकालिक व्यवहार — स्थिर बंटन, एर्गोडिक श्रृंखलाएँ, अवशोषी अवस्थाएँ और अवस्थाओं को क्षणिक या पुनरावर्ती के रूप में कैसे वर्गीकृत करें",
+              "keyConcepts": [
+                "स्थायी वितरण",
+                "एर्गोडिक श्रृंखला",
+                "अवशोषी अवस्था",
+                "क्षणिक अवस्था",
+                "पुनरावर्ती अवस्था"
+              ]
+            },
+            "ar": {
+              "name": "الحالة المستقرة والتصنيف",
+              "description": "السلوك طويل المدى لسلاسل ماركوف — التوزيعات الثابتة والسلاسل الإرغودية والحالات الماصّة وتصنيف الحالات كعابرة أو متكررة",
+              "keyConcepts": [
+                "التوزيع المستقر",
+                "سلسلة إرغودية",
+                "حالة ممتصة",
+                "حالة عابرة",
+                "حالة راجعة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "stationary distribution",
+            "ergodic chain",
+            "absorbing state",
+            "transient state",
+            "recurrent state"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "monte-carlo-simulation",
+          "translations": {
+            "en": {
+              "name": "Monte Carlo Simulation",
+              "description": "Using random sampling to estimate quantities that are difficult to compute analytically — the method, its theoretical justification via the law of large numbers, and practical applications",
+              "keyConcepts": [
+                "Monte Carlo method",
+                "random sampling",
+                "estimating integrals",
+                "estimating probabilities",
+                "variance reduction"
+              ]
+            },
+            "ru": {
+              "name": "Метод Монте-Карло",
+              "description": "Использование случайной выборки для оценки величин, трудно вычислимых аналитически — метод, его теоретическое обоснование через закон больших чисел и практические приложения",
+              "keyConcepts": [
+                "метод Монте-Карло",
+                "случайная выборка",
+                "оценка интегралов",
+                "оценка вероятностей",
+                "снижение дисперсии"
+              ]
+            },
+            "zh": {
+              "name": "蒙特卡罗模拟",
+              "description": "使用随机抽样来估计难以解析计算的量——方法原理、大数定律提供的理论基础以及实际应用",
+              "keyConcepts": [
+                "蒙特卡洛方法",
+                "随机抽样",
+                "估计积分",
+                "估计概率",
+                "方差缩减"
+              ]
+            },
+            "es": {
+              "name": "Simulación de Monte Carlo",
+              "description": "Uso del muestreo aleatorio para estimar cantidades difíciles de calcular analíticamente: el método, su justificación teórica mediante la ley de los grandes números y sus aplicaciones prácticas",
+              "keyConcepts": [
+                "método de Monte Carlo",
+                "muestreo aleatorio",
+                "estimación de integrales",
+                "estimación de probabilidades",
+                "reducción de varianza"
+              ]
+            },
+            "de": {
+              "name": "Monte-Carlo-Simulation",
+              "description": "Verwendung von Zufallsstichproben zur Schätzung schwer analytisch berechenbarer Größen — Methode, theoretische Begründung und praktische Anwendungen",
+              "keyConcepts": [
+                "Monte-Carlo-Methode",
+                "Zufallsstichprobe",
+                "Schätzung von Integralen",
+                "Schätzung von Wahrscheinlichkeiten",
+                "Varianzreduktion"
+              ]
+            },
+            "fr": {
+              "name": "Simulation de Monte-Carlo",
+              "description": "Apprenez les méthodes de Monte-Carlo pour estimer des probabilités, des intégrales et résoudre des problèmes complexes par simulation",
+              "keyConcepts": [
+                "méthode de Monte-Carlo",
+                "échantillonnage aléatoire",
+                "estimation d'intégrales",
+                "estimation de probabilités",
+                "réduction de variance"
+              ]
+            },
+            "ja": {
+              "name": "モンテカルロシミュレーション",
+              "description": "モンテカルロ法の原理、乱数生成、シミュレーションによる確率推定を理解する",
+              "keyConcepts": [
+                "モンテカルロ法",
+                "ランダムサンプリング",
+                "積分の推定",
+                "確率の推定",
+                "分散低減"
+              ]
+            },
+            "cs": {
+              "name": "Stochastické procesy",
+              "description": "Získejte úvod do stochastických procesů a jejich modelovacích aplikací",
+              "keyConcepts": [
+                "metoda Monte Carlo",
+                "náhodný výběr",
+                "odhad integrálů",
+                "odhad pravděpodobností",
+                "redukce rozptylu"
+              ]
+            },
+            "hi": {
+              "name": "मोंटे कार्लो सिमुलेशन",
+              "description": "विश्लेषणात्मक रूप से गणना करने में कठिन मात्राओं के अनुमान के लिए यादृच्छिक प्रतिचयन का उपयोग — विधि, बड़ी संख्याओं के नियम द्वारा इसका सैद्धांतिक औचित्य और व्यावहारिक अनुप्रयोग",
+              "keyConcepts": [
+                "मोंटे कार्लो विधि",
+                "यादृच्छिक प्रतिचयन",
+                "समाकलों का अनुमान",
+                "प्रायिकताओं का अनुमान",
+                "प्रसरण न्यूनीकरण"
+              ]
+            },
+            "ar": {
+              "name": "محاكاة مونت كارلو",
+              "description": "استخدام العيّنات العشوائية لتقدير الكميات التي يصعب حسابها تحليلياً — الطريقة وتبريرها النظري عبر قانون الأعداد الكبيرة والتطبيقات العملية",
+              "keyConcepts": [
+                "طريقة مونت كارلو",
+                "أخذ العينات العشوائية",
+                "تقدير التكاملات",
+                "تقدير الاحتمالات",
+                "تخفيض التباين"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Monte Carlo method",
+            "random sampling",
+            "estimating integrals",
+            "estimating probabilities",
+            "variance reduction"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "bayesian-inference",
+          "translations": {
+            "en": {
+              "name": "Bayesian Inference",
+              "description": "Using probability to quantify uncertainty about unknown parameters — prior distributions, likelihood functions, posterior distributions, and the Bayesian approach to statistical reasoning",
+              "keyConcepts": [
+                "prior distribution",
+                "likelihood function",
+                "posterior distribution",
+                "conjugate priors",
+                "Bayesian vs frequentist"
+              ]
+            },
+            "ru": {
+              "name": "Байесовский вывод",
+              "description": "Использование вероятности для количественной оценки неопределённости в неизвестных параметрах — априорные распределения, функции правдоподобия, апостериорные распределения и байесовский подход к статистическому мышлению",
+              "keyConcepts": [
+                "априорное распределение",
+                "функция правдоподобия",
+                "апостериорное распределение",
+                "сопряжённые априорные распределения",
+                "байесовский и частотный подходы"
+              ]
+            },
+            "zh": {
+              "name": "贝叶斯推断",
+              "description": "利用概率量化未知参数的不确定性——先验分布、似然函数、后验分布，以及贝叶斯统计推理方法",
+              "keyConcepts": [
+                "先验分布",
+                "似然函数",
+                "后验分布",
+                "共轭先验",
+                "贝叶斯与频率学派"
+              ]
+            },
+            "es": {
+              "name": "Inferencia bayesiana",
+              "description": "Uso de la probabilidad para cuantificar la incertidumbre sobre parámetros desconocidos: distribuciones a priori, funciones de verosimilitud, distribuciones a posteriori y el enfoque bayesiano del razonamiento estadístico",
+              "keyConcepts": [
+                "distribución a priori",
+                "función de verosimilitud",
+                "distribución a posteriori",
+                "distribuciones a priori conjugadas",
+                "bayesiano y frecuentista"
+              ]
+            },
+            "de": {
+              "name": "Bayesianische Inferenz",
+              "description": "Verwendung der Wahrscheinlichkeit zur Quantifizierung von Unsicherheit über unbekannte Parameter — Priori-Verteilungen, Likelihood-Funktionen und Posteriori-Verteilungen",
+              "keyConcepts": [
+                "A-priori-Verteilung",
+                "Likelihood-Funktion",
+                "A-posteriori-Verteilung",
+                "konjugierte Prioren",
+                "Bayes und Frequentismus"
+              ]
+            },
+            "fr": {
+              "name": "Inférence bayésienne",
+              "description": "Découvrez comment la théorie des probabilités fonde l'inférence bayésienne : distributions a priori, vraisemblance et distributions a posteriori",
+              "keyConcepts": [
+                "distribution a priori",
+                "fonction de vraisemblance",
+                "distribution a posteriori",
+                "lois a priori conjuguées",
+                "bayésien et fréquentiste"
+              ]
+            },
+            "ja": {
+              "name": "ベイズ推論",
+              "description": "ベイズ統計の基本的枠組み、事前分布と事後分布、ベイズ推定を学ぶ",
+              "keyConcepts": [
+                "事前分布",
+                "尤度関数",
+                "事後分布",
+                "共役事前分布",
+                "ベイズ主義と頻度主義"
+              ]
+            },
+            "cs": {
+              "name": "Simulace Monte Carlo",
+              "description": "Naučte se používat simulace Monte Carlo k řešení složitých pravděpodobnostních problémů",
+              "keyConcepts": [
+                "apriorní rozdělení",
+                "věrohodnostní funkce",
+                "aposteriorní rozdělení",
+                "konjugované apriorní rozdělení",
+                "bayesovský a frekventistický přístup"
+              ]
+            },
+            "hi": {
+              "name": "बेजियन अनुमान",
+              "description": "अज्ञात प्राचलों के बारे में अनिश्चितता को परिमाणित करने के लिए प्रायिकता का उपयोग — पूर्व बंटन, संभावना फलन, पश्च बंटन और सांख्यिकीय तर्क का बेजियन दृष्टिकोण",
+              "keyConcepts": [
+                "पूर्व वितरण",
+                "प्रशक्यता फलन",
+                "पश्च वितरण",
+                "संयुग्मी पूर्व",
+                "बेज़ बनाम आवृत्तिवादी"
+              ]
+            },
+            "ar": {
+              "name": "الاستدلال البايزي",
+              "description": "استخدام الاحتمال لتحديد كمّ عدم اليقين حول المعلمات المجهولة — التوزيعات القبلية ودوال الأرجحية والتوزيعات البعدية والمقاربة البايزية في الاستدلال الإحصائي",
+              "keyConcepts": [
+                "التوزيع القبلي",
+                "دالة الترجيح",
+                "التوزيع البعدي",
+                "التوزيعات القبلية المترافقة",
+                "بايز مقابل التكرارية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "prior distribution",
+            "likelihood function",
+            "posterior distribution",
+            "conjugate priors",
+            "Bayesian vs frequentist"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "probability-in-practice",
+          "translations": {
+            "en": {
+              "name": "Probability in the Real World",
+              "description": "How probability theory underpins real-world decision-making — from insurance and finance to machine learning, quality control, and everyday reasoning under uncertainty",
+              "keyConcepts": [
+                "expected value in decision-making",
+                "risk assessment",
+                "random number generation",
+                "probabilistic models in ML",
+                "gambler's ruin"
+              ]
+            },
+            "ru": {
+              "name": "Вероятность в реальном мире",
+              "description": "Как теория вероятностей лежит в основе принятия решений в реальном мире — от страхования и финансов до машинного обучения, контроля качества и повседневного мышления в условиях неопределённости",
+              "keyConcepts": [
+                "математическое ожидание в принятии решений",
+                "оценка рисков",
+                "генерация случайных чисел",
+                "вероятностные модели в МО",
+                "разорение игрока"
+              ]
+            },
+            "zh": {
+              "name": "现实世界中的概率",
+              "description": "概率论如何支撑现实世界的决策——从保险和金融到机器学习、质量控制以及日常不确定性下的推理",
+              "keyConcepts": [
+                "决策中的期望值",
+                "风险评估",
+                "随机数生成",
+                "机器学习中的概率模型",
+                "赌徒破产问题"
+              ]
+            },
+            "es": {
+              "name": "La probabilidad en el mundo real",
+              "description": "Cómo la teoría de la probabilidad fundamenta la toma de decisiones en el mundo real: desde seguros y finanzas hasta aprendizaje automático, control de calidad y razonamiento cotidiano bajo incertidumbre",
+              "keyConcepts": [
+                "valor esperado en la toma de decisiones",
+                "evaluación de riesgos",
+                "generación de números aleatorios",
+                "modelos probabilísticos en ML",
+                "ruina del jugador"
+              ]
+            },
+            "de": {
+              "name": "Wahrscheinlichkeit in der Praxis",
+              "description": "Wie die Wahrscheinlichkeitstheorie reale Entscheidungen untermauert — von Versicherungen und Finanzen bis zu maschinellem Lernen und alltäglichem Denken unter Unsicherheit",
+              "keyConcepts": [
+                "Erwartungswert in der Entscheidungsfindung",
+                "Risikobewertung",
+                "Zufallszahlengenerierung",
+                "probabilistische Modelle im ML",
+                "Ruin des Spielers"
+              ]
+            },
+            "fr": {
+              "name": "Les probabilités dans le monde réel",
+              "description": "Appliquez les concepts probabilistes aux domaines concrets : finance, assurance, sciences et prise de décision sous incertitude",
+              "keyConcepts": [
+                "espérance dans la prise de décision",
+                "évaluation des risques",
+                "génération de nombres aléatoires",
+                "modèles probabilistes en ML",
+                "ruine du joueur"
+              ]
+            },
+            "ja": {
+              "name": "実践における確率",
+              "description": "日常生活、科学、工学における確率論の応用と確率的思考の重要性を探究する",
+              "keyConcepts": [
+                "意思決定における期待値",
+                "リスク評価",
+                "乱数生成",
+                "機械学習の確率モデル",
+                "ギャンブラーの破滅"
+              ]
+            },
+            "cs": {
+              "name": "Pravděpodobnost v praxi",
+              "description": "Aplikujte pravděpodobnostní modely na problémy ve financích, inženýrství a datové vědě",
+              "keyConcepts": [
+                "střední hodnota v rozhodování",
+                "hodnocení rizik",
+                "generování náhodných čísel",
+                "pravděpodobnostní modely v ML",
+                "hráčova záhuba"
+              ]
+            },
+            "hi": {
+              "name": "वास्तविक दुनिया में प्रायिकता",
+              "description": "प्रायिकता सिद्धांत कैसे वास्तविक-विश्व निर्णय-निर्माण का आधार है — बीमा और वित्त से लेकर मशीन लर्निंग, गुणवत्ता नियंत्रण और अनिश्चितता में दैनिक तर्क तक",
+              "keyConcepts": [
+                "निर्णय-निर्माण में प्रत्याशित मान",
+                "जोखिम आकलन",
+                "यादृच्छिक संख्या उत्पादन",
+                "ML में प्रायिकता मॉडल",
+                "जुआरी की बर्बादी"
+              ]
+            },
+            "ar": {
+              "name": "الاحتمالات في العالم الواقعي",
+              "description": "كيف تدعم نظرية الاحتمالات صنع القرار في العالم الواقعي — من التأمين والمالية إلى تعلّم الآلة وضبط الجودة والتفكير اليومي في ظل عدم اليقين",
+              "keyConcepts": [
+                "القيمة المتوقعة في صنع القرار",
+                "تقييم المخاطر",
+                "توليد الأعداد العشوائية",
+                "النماذج الاحتمالية في تعلم الآلة",
+                "خراب المقامر"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "expected value in decision-making",
+            "risk assessment",
+            "random number generation",
+            "probabilistic models in ML",
+            "gambler's ruin"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

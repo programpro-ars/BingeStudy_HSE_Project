@@ -1,0 +1,2490 @@
+{
+  "version": 4,
+  "roadmaps": [
+    {
+      "id": "calculus-i",
+      "translations": {
+        "en": {
+          "name": "Calculus I",
+          "description": "Master limits, derivatives, and integrals following a standard university single-variable calculus curriculum"
+        },
+        "ru": {
+          "name": "Математический анализ I",
+          "description": "Освойте пределы, производные и интегралы по стандартной университетской программе"
+        },
+        "zh": {
+          "name": "微积分 I",
+          "description": "掌握极限、导数和积分，遵循标准大学单变量微积分课程"
+        },
+        "es": {
+          "name": "Cálculo I",
+          "description": "Domina límites, derivadas e integrales siguiendo un programa universitario estándar de cálculo en una variable"
+        },
+        "de": {
+          "name": "Analysis I",
+          "description": "Meistern Sie Grenzwerte, Ableitungen und Integrale nach einem universitären Standardcurriculum der ein-dimensionalen Analysis"
+        },
+        "fr": {
+          "name": "Calcul différentiel et intégral I",
+          "description": "Maîtrisez les limites, les dérivées et les intégrales en suivant un programme universitaire standard de calcul en une variable"
+        },
+        "ja": {
+          "name": "微積分 I",
+          "description": "極限、導関数、積分を標準的な大学の一変数微積分カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Matematická analýza I",
+          "description": "Osvojte si limity, derivace a integrály v rámci standardního univerzitního kurzu jednorozměrného kalkulu"
+        },
+        "hi": {
+          "name": "कलन I",
+          "description": "एक मानक विश्वविद्यालय एकल-चर कलन पाठ्यक्रम के अनुसार सीमाओं, अवकलजों और समाकलों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التفاضل والتكامل I",
+          "description": "أتقن النهايات والمشتقات والتكاملات وفقاً لمنهج جامعي معياري في التفاضل والتكامل أحادي المتغير"
+        }
+      },
+      "category": "Mathematics",
+      "iconEmoji": "∫",
+      "iconImage": "assets/roadmaps/icons/calculus-i.png",
+      "estimatedHours": 55,
+      "difficulty": "Intermediate",
+      "tags": [
+        "calculus",
+        "mathematics",
+        "derivatives",
+        "integrals",
+        "limits",
+        "math",
+        "STEM"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 30
+    },
+    {
+      "id": "intro-to-computer-science",
+      "translations": {
+        "en": {
+          "name": "Introduction to Computer Science",
+          "description": "Learn computational thinking, programming fundamentals, data structures, and algorithms following a standard university CS curriculum"
+        },
+        "ru": {
+          "name": "Введение в информатику",
+          "description": "Изучите вычислительное мышление, основы программирования, структуры данных и алгоритмы по стандартной университетской программе"
+        },
+        "zh": {
+          "name": "计算机科学导论",
+          "description": "学习计算思维、编程基础、数据结构和算法，遵循标准大学计算机科学课程"
+        },
+        "es": {
+          "name": "Introducción a la Informática",
+          "description": "Aprende pensamiento computacional, fundamentos de programación, estructuras de datos y algoritmos siguiendo un programa universitario estándar de ciencias de la computación"
+        },
+        "de": {
+          "name": "Einführung in die Informatik",
+          "description": "Lernen Sie algorithmisches Denken, Programmiergrundlagen, Datenstrukturen und Algorithmen nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Introduction à l'informatique",
+          "description": "Explorez les fondements de l'informatique : pensée algorithmique, structures de données, programmation et les concepts clés de la discipline"
+        },
+        "ja": {
+          "name": "コンピュータサイエンス入門",
+          "description": "プログラミング、アルゴリズム、データ構造、コンピュータシステムの基礎を標準的な大学のCSカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do informatiky",
+          "description": "Naučte se algoritmické myšlení, základy programování, datové struktury a algoritmy v rámci standardního univerzitního kurzu"
+        },
+        "hi": {
+          "name": "कंप्यूटर विज्ञान का परिचय",
+          "description": "एक मानक विश्वविद्यालय CS पाठ्यक्रम के अनुसार कम्प्यूटेशनल सोच, प्रोग्रामिंग की मूल बातें, डेटा संरचनाएँ और एल्गोरिदम सीखें"
+        },
+        "ar": {
+          "name": "مدخل إلى علم الحاسوب",
+          "description": "تعلّم التفكير الحاسوبي وأساسيات البرمجة وبنى البيانات والخوارزميات وفقاً لمنهج جامعي معياري في علم الحاسوب"
+        }
+      },
+      "category": "Technology",
+      "iconEmoji": "💻",
+      "iconImage": "assets/roadmaps/icons/intro-to-computer-science.png",
+      "estimatedHours": 50,
+      "difficulty": "Beginner",
+      "tags": [
+        "computer science",
+        "programming",
+        "algorithms",
+        "data structures",
+        "coding",
+        "technology",
+        "CS50"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 27
+    },
+    {
+      "id": "introduction-to-biology",
+      "translations": {
+        "en": {
+          "name": "Introduction to Biology",
+          "description": "Explore the fundamental principles of life, from cellular processes to ecosystems, following a standard university biology curriculum"
+        },
+        "ru": {
+          "name": "Введение в биологию",
+          "description": "Изучите фундаментальные принципы жизни, от клеточных процессов до экосистем, по стандартной университетской программе биологии"
+        },
+        "zh": {
+          "name": "生物学导论",
+          "description": "探索生命的基本原理，从细胞过程到生态系统，遵循标准大学生物学课程"
+        },
+        "es": {
+          "name": "Introducción a la Biología",
+          "description": "Explora los principios fundamentales de la vida, desde los procesos celulares hasta los ecosistemas, siguiendo un programa universitario estándar de biología"
+        },
+        "de": {
+          "name": "Einführung in die Biologie",
+          "description": "Erkunden Sie die grundlegenden Prinzipien des Lebens, von zellulären Prozessen bis zu Ökosystemen, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Introduction à la biologie",
+          "description": "Étudiez les principes fondamentaux du vivant, de la biologie cellulaire et moléculaire à l'écologie et l'évolution, en suivant un programme universitaire standard"
+        },
+        "ja": {
+          "name": "生物学入門",
+          "description": "細胞生物学、遺伝学、進化、生態学を標準的な大学の生物学入門カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do biologie",
+          "description": "Prozkoumejte základy života od buněčné biologie přes genetiku po ekologii v rámci standardního úvodního kurzu"
+        },
+        "hi": {
+          "name": "जीवविज्ञान का परिचय",
+          "description": "एक मानक विश्वविद्यालय जीवविज्ञान पाठ्यक्रम के अनुसार कोशिकीय प्रक्रियाओं से लेकर पारिस्थितिकी तंत्र तक जीवन के मूलभूत सिद्धांतों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى علم الأحياء",
+          "description": "استكشف المبادئ الأساسية للحياة، من العمليات الخلوية إلى النظم البيئية، وفقاً لمنهج جامعي معياري في علم الأحياء"
+        }
+      },
+      "category": "Science",
+      "iconEmoji": "🧬",
+      "iconImage": "assets/roadmaps/icons/introduction-to-biology.png",
+      "estimatedHours": 50,
+      "difficulty": "Beginner",
+      "tags": [
+        "biology",
+        "cells",
+        "genetics",
+        "evolution",
+        "ecology",
+        "anatomy",
+        "science",
+        "life science"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 26
+    },
+    {
+      "id": "microeconomics",
+      "translations": {
+        "en": {
+          "name": "Microeconomics",
+          "description": "Understand how markets work, from supply and demand to market structures, following a standard university economics curriculum"
+        },
+        "ru": {
+          "name": "Микроэкономика",
+          "description": "Поймите, как работают рынки, от спроса и предложения до рыночных структур, по стандартной университетской программе экономики"
+        },
+        "zh": {
+          "name": "微观经济学",
+          "description": "了解市场运作方式，从供需到市场结构，遵循标准大学经济学课程"
+        },
+        "es": {
+          "name": "Microeconomía",
+          "description": "Comprende cómo funcionan los mercados, desde la oferta y la demanda hasta las estructuras de mercado, siguiendo un programa universitario estándar de economía"
+        },
+        "de": {
+          "name": "Mikroökonomie",
+          "description": "Verstehen Sie, wie Märkte funktionieren, von Angebot und Nachfrage bis zu Marktstrukturen, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Microéconomie",
+          "description": "Étudiez le comportement des consommateurs et des entreprises, les structures de marché et l'allocation des ressources en suivant un programme universitaire standard"
+        },
+        "ja": {
+          "name": "ミクロ経済学",
+          "description": "需要と供給、市場構造、消費者行動、市場の失敗を標準的な大学のミクロ経済学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Mikroekonomie",
+          "description": "Pochopte rozhodování spotřebitelů, firmy, tržní struktury a efektivitu v rámci standardního úvodního kurzu"
+        },
+        "hi": {
+          "name": "सूक्ष्म अर्थशास्त्र",
+          "description": "एक मानक विश्वविद्यालय अर्थशास्त्र पाठ्यक्रम के अनुसार आपूर्ति और माँग से लेकर बाज़ार संरचनाओं तक, बाज़ार कैसे काम करते हैं यह समझें"
+        },
+        "ar": {
+          "name": "الاقتصاد الجزئي",
+          "description": "افهم كيف تعمل الأسواق، من العرض والطلب إلى هياكل السوق، وفقاً لمنهج جامعي معياري في الاقتصاد"
+        }
+      },
+      "category": "Business",
+      "iconEmoji": "📊",
+      "iconImage": "assets/roadmaps/icons/microeconomics.png",
+      "estimatedHours": 40,
+      "difficulty": "Beginner",
+      "tags": [
+        "economics",
+        "microeconomics",
+        "supply and demand",
+        "markets",
+        "business",
+        "finance",
+        "trade"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 22
+    },
+    {
+      "id": "psychology-101",
+      "translations": {
+        "en": {
+          "name": "Psychology 101",
+          "description": "Master the science of mind and behavior, from biological bases to social influences, following a standard university psychology curriculum"
+        },
+        "ru": {
+          "name": "Психология 101",
+          "description": "Освойте науку о разуме и поведении — от биологических основ до социальных влияний, следуя стандартной университетской программе по психологии"
+        },
+        "zh": {
+          "name": "心理学入门",
+          "description": "掌握心理与行为科学，从生物学基础到社会影响，遵循标准大学心理学课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Psicología",
+          "description": "Domina la ciencia de la mente y el comportamiento, desde las bases biológicas hasta las influencias sociales, siguiendo un programa universitario estándar de psicología"
+        },
+        "de": {
+          "name": "Psychologie 101",
+          "description": "Meistern Sie die Wissenschaft von Geist und Verhalten, von biologischen Grundlagen bis zu sozialen Einflüssen, nach einem universitären Standardcurriculum der Psychologie"
+        },
+        "fr": {
+          "name": "Introduction à la psychologie",
+          "description": "Maîtrisez la science du psychisme et du comportement, des bases biologiques aux influences sociales, en suivant un programme universitaire standard de psychologie"
+        },
+        "ja": {
+          "name": "心理学入門",
+          "description": "生物学的基盤から社会的影響まで、心と行動の科学を標準的な大学の心理学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do psychologie",
+          "description": "Prozkoumejte lidskou mysl a chování v rámci standardního úvodního kurzu psychologie"
+        },
+        "hi": {
+          "name": "मनोविज्ञान 101",
+          "description": "एक मानक विश्वविद्यालय मनोविज्ञान पाठ्यक्रम के अनुसार जैविक आधारों से लेकर सामाजिक प्रभावों तक मन और व्यवहार के विज्ञान में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "مدخل إلى علم النفس",
+          "description": "أتقن علم العقل والسلوك، من الأسس البيولوجية إلى التأثيرات الاجتماعية، وفقاً لمنهج جامعي معياري في علم النفس"
+        }
+      },
+      "category": "Social Sciences",
+      "iconEmoji": "🧠",
+      "iconImage": "assets/roadmaps/icons/psychology-101.png",
+      "estimatedHours": 45,
+      "difficulty": "Beginner",
+      "tags": [
+        "psychology",
+        "mental health",
+        "behavior",
+        "cognition",
+        "social science",
+        "brain",
+        "therapy",
+        "disorders"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 29
+    },
+    {
+      "id": "world-history",
+      "translations": {
+        "en": {
+          "name": "World History",
+          "description": "Journey through human civilization from ancient origins to the modern era, covering empires, revolutions, and global transformations in a standard university freshman survey course"
+        },
+        "ru": {
+          "name": "Всемирная история",
+          "description": "Путешествие по истории человеческой цивилизации от древних истоков до современности, охватывающее империи, революции и глобальные трансформации в рамках стандартного университетского вводного курса"
+        },
+        "zh": {
+          "name": "世界历史",
+          "description": "从古代文明起源到现代世界，纵览帝国兴衰、革命浪潮与全球变革，遵循标准大学通识历史课程体系"
+        },
+        "es": {
+          "name": "Historia Universal",
+          "description": "Recorre la civilización humana desde los orígenes antiguos hasta la era moderna, abarcando imperios, revoluciones y transformaciones globales en un curso universitario introductorio estándar"
+        },
+        "de": {
+          "name": "Weltgeschichte",
+          "description": "Reisen Sie durch die menschliche Zivilisation von den antiken Ursprüngen bis zur modernen Ära — mit Imperien, Revolutionen und globalen Umwälzungen in einem universitären Einführungskurs"
+        },
+        "fr": {
+          "name": "Histoire universelle",
+          "description": "Parcourez la civilisation humaine depuis les origines antiques jusqu'à l'ère moderne, en couvrant empires, révolutions et transformations mondiales dans un cours introductif"
+        },
+        "ja": {
+          "name": "世界史",
+          "description": "古代の起源から現代まで、帝国、革命、グローバルな変革を標準的な大学の通史カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Světové dějiny",
+          "description": "Prozkoumejte klíčové události, civilizace a proměny lidské historie od pravěku po současnost"
+        },
+        "hi": {
+          "name": "विश्व इतिहास",
+          "description": "एक मानक विश्वविद्यालय प्रथम वर्ष सर्वेक्षण पाठ्यक्रम में साम्राज्यों, क्रांतियों और वैश्विक परिवर्तनों को कवर करते हुए प्राचीन उत्पत्ति से आधुनिक युग तक मानव सभ्यता की यात्रा करें"
+        },
+        "ar": {
+          "name": "التاريخ العالمي",
+          "description": "رحلة عبر الحضارة البشرية من الأصول القديمة إلى العصر الحديث، تغطي الإمبراطوريات والثورات والتحولات العالمية في مقرر جامعي تمهيدي معياري"
+        }
+      },
+      "category": "Humanities",
+      "iconEmoji": "🌍",
+      "iconImage": "assets/roadmaps/icons/world-history.png",
+      "estimatedHours": 17,
+      "difficulty": "Beginner",
+      "tags": [
+        "history",
+        "civilization",
+        "empire",
+        "revolution",
+        "war",
+        "culture",
+        "politics",
+        "ancient world"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 33
+    },
+    {
+      "id": "general-chemistry",
+      "translations": {
+        "en": {
+          "name": "General Chemistry",
+          "description": "Master the fundamental principles of chemistry, from atomic structure to electrochemistry, following a standard university general chemistry curriculum"
+        },
+        "ru": {
+          "name": "Общая химия",
+          "description": "Освойте фундаментальные принципы химии — от строения атома до электрохимии, следуя стандартной университетской программе по общей химии"
+        },
+        "zh": {
+          "name": "普通化学",
+          "description": "掌握化学基本原理，从原子结构到电化学，遵循标准大学普通化学课程体系"
+        },
+        "es": {
+          "name": "Química General",
+          "description": "Domina los principios fundamentales de la química, desde la estructura atómica hasta la electroquímica, siguiendo un programa universitario estándar de química general"
+        },
+        "de": {
+          "name": "Allgemeine Chemie",
+          "description": "Meistern Sie die grundlegenden Prinzipien der Chemie, von der Atomstruktur bis zur Elektrochemie, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Chimie générale",
+          "description": "Maîtrisez la structure atomique, les liaisons chimiques, la stœchiométrie et les réactions chimiques en suivant un programme universitaire standard de chimie"
+        },
+        "ja": {
+          "name": "一般化学",
+          "description": "原子構造、化学結合、反応速度論、熱力学を標準的な大学の一般化学カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Obecná chemie",
+          "description": "Osvojte si atomovou strukturu, chemické vazby, reakce a termochemii v rámci standardního univerzitního kurzu"
+        },
+        "hi": {
+          "name": "सामान्य रसायन विज्ञान",
+          "description": "एक मानक विश्वविद्यालय सामान्य रसायन विज्ञान पाठ्यक्रम के अनुसार परमाणु संरचना से विद्युत रसायन तक रसायन विज्ञान के मूलभूत सिद्धांतों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "الكيمياء العامة",
+          "description": "أتقن المبادئ الأساسية للكيمياء، من البنية الذرية إلى الكيمياء الكهربائية، وفقاً لمنهج جامعي معياري في الكيمياء العامة"
+        }
+      },
+      "category": "Science",
+      "iconEmoji": "⚗️",
+      "iconImage": "assets/roadmaps/icons/general-chemistry.png",
+      "estimatedHours": 17,
+      "difficulty": "Intermediate",
+      "tags": [
+        "chemistry",
+        "atoms",
+        "bonding",
+        "reactions",
+        "stoichiometry",
+        "thermochemistry",
+        "kinetics",
+        "equilibrium",
+        "acids",
+        "bases",
+        "electrochemistry"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 35
+    },
+    {
+      "id": "introduction-to-statistics",
+      "translations": {
+        "en": {
+          "name": "Introduction to Statistics",
+          "description": "Master the fundamentals of statistical thinking, from data exploration and probability to hypothesis testing and inference, following a standard university statistics curriculum"
+        },
+        "ru": {
+          "name": "Введение в статистику",
+          "description": "Освойте основы статистического мышления — от исследования данных и теории вероятностей до проверки гипотез и статистического вывода, следуя стандартной университетской программе по статистике"
+        },
+        "zh": {
+          "name": "统计学导论",
+          "description": "掌握统计思维的基础知识，从数据探索和概率论到假设检验和统计推断，遵循标准大学统计学课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Estadística",
+          "description": "Domina los fundamentos del pensamiento estadístico, desde la exploración de datos y la probabilidad hasta la prueba de hipótesis y la inferencia, siguiendo un programa universitario estándar"
+        },
+        "de": {
+          "name": "Einführung in die Statistik",
+          "description": "Meistern Sie die Grundlagen des statistischen Denkens, von Datenexploration und Wahrscheinlichkeit bis zu Hypothesentests und Inferenz, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Introduction à la statistique",
+          "description": "Apprenez les fondements de la statistique descriptive et inférentielle, les distributions de probabilité et les tests d'hypothèses"
+        },
+        "ja": {
+          "name": "統計学入門",
+          "description": "記述統計、確率、推測統計を標準的な大学の統計学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do statistiky",
+          "description": "Naučte se popisnou statistiku, pravděpodobnost, statistické usuzování a regresní analýzu"
+        },
+        "hi": {
+          "name": "सांख्यिकी का परिचय",
+          "description": "एक मानक विश्वविद्यालय सांख्यिकी पाठ्यक्रम के अनुसार डेटा अन्वेषण और प्रायिकता से लेकर परिकल्पना परीक्षण और अनुमान तक सांख्यिकीय सोच की मूल बातें सीखें"
+        },
+        "ar": {
+          "name": "مدخل إلى الإحصاء",
+          "description": "أتقن أسس التفكير الإحصائي، من استكشاف البيانات والاحتمالات إلى اختبار الفرضيات والاستدلال الإحصائي، وفقاً لمنهج جامعي معياري"
+        }
+      },
+      "category": "Mathematics",
+      "iconEmoji": "📐",
+      "iconImage": "assets/roadmaps/icons/introduction-to-statistics.png",
+      "estimatedHours": 17,
+      "difficulty": "Beginner",
+      "tags": [
+        "statistics",
+        "data analysis",
+        "probability",
+        "hypothesis testing",
+        "regression",
+        "inference",
+        "distributions",
+        "sampling"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 35
+    },
+    {
+      "id": "spanish-for-beginners",
+      "translations": {
+        "en": {
+          "name": "Spanish for Beginners",
+          "description": "Build a solid foundation in Spanish language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+        },
+        "ru": {
+          "name": "Испанский для начинающих",
+          "description": "Заложите прочную основу владения испанским языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+        },
+        "zh": {
+          "name": "西班牙语入门",
+          "description": "建立扎实的西班牙语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+        },
+        "es": {
+          "name": "Español para principiantes",
+          "description": "Construye una base sólida en habilidades del idioma español, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar del primer semestre"
+        },
+        "de": {
+          "name": "Spanisch für Anfänger",
+          "description": "Bauen Sie eine solide Grundlage in Spanisch auf, von Aussprache und Grammatik bis hin zur Alltagskonversation, nach einem universitären Standardcurriculum des ersten Semesters"
+        },
+        "fr": {
+          "name": "Espagnol pour débutants",
+          "description": "Construisez une base solide en espagnol, de la prononciation et la grammaire à la conversation quotidienne"
+        },
+        "ja": {
+          "name": "スペイン語入門",
+          "description": "発音と文法から日常会話まで、スペイン語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+        },
+        "cs": {
+          "name": "Španělština pro začátečníky",
+          "description": "Naučte se základy španělštiny: výslovnost, gramatiku, slovní zásobu a konverzační dovednosti"
+        },
+        "hi": {
+          "name": "शुरुआती लोगों के लिए स्पेनिश",
+          "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार उच्चारण और व्याकरण से लेकर दैनिक वार्तालाप तक स्पेनिश भाषा कौशल की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "الإسبانية للمبتدئين",
+          "description": "ابنِ أساساً متيناً في مهارات اللغة الإسبانية، من النطق والقواعد إلى المحادثة اليومية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+        }
+      },
+      "category": "Languages",
+      "iconEmoji": "🇪🇸",
+      "iconImage": "assets/roadmaps/icons/spanish-for-beginners.png",
+      "estimatedHours": 16,
+      "difficulty": "Beginner",
+      "tags": [
+        "spanish",
+        "language learning",
+        "grammar",
+        "vocabulary",
+        "conversation",
+        "pronunciation",
+        "conjugation",
+        "beginner"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 34
+    },
+    {
+      "id": "digital-marketing",
+      "translations": {
+        "en": {
+          "name": "Digital Marketing",
+          "description": "Master the strategies and tools of online marketing, from SEO and content creation to paid advertising and analytics, following a standard university digital marketing curriculum"
+        },
+        "ru": {
+          "name": "Цифровой маркетинг",
+          "description": "Освойте стратегии и инструменты интернет-маркетинга — от SEO и создания контента до платной рекламы и аналитики, следуя стандартной университетской программе по цифровому маркетингу"
+        },
+        "zh": {
+          "name": "数字营销",
+          "description": "掌握网络营销的策略与工具，从搜索引擎优化和内容创作到付费广告和数据分析，遵循标准大学数字营销课程体系"
+        },
+        "es": {
+          "name": "Marketing Digital",
+          "description": "Domina las estrategias y herramientas del marketing en línea, desde el SEO y la creación de contenido hasta la publicidad de pago y la analítica, siguiendo un programa universitario estándar de marketing digital"
+        },
+        "de": {
+          "name": "Digitales Marketing",
+          "description": "Meistern Sie Strategien und Werkzeuge des Online-Marketings, von SEO und Content-Erstellung bis zu bezahlter Werbung und Analyse, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Marketing numérique",
+          "description": "Maîtrisez le marketing en ligne : SEO, réseaux sociaux, marketing de contenu, publicité en ligne et analyse de données"
+        },
+        "ja": {
+          "name": "デジタルマーケティング",
+          "description": "SEO、SNSマーケティング、コンテンツ戦略、分析の基礎を標準的なカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Digitální marketing",
+          "description": "Osvojte si SEO, sociální média, obsahový marketing a analytiku pro efektivní online propagaci"
+        },
+        "hi": {
+          "name": "डिजिटल मार्केटिंग",
+          "description": "एक मानक विश्वविद्यालय डिजिटल मार्केटिंग पाठ्यक्रम के अनुसार SEO और कंटेंट निर्माण से लेकर सशुल्क विज्ञापन और एनालिटिक्स तक ऑनलाइन मार्केटिंग की रणनीतियों और उपकरणों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التسويق الرقمي",
+          "description": "أتقن استراتيجيات وأدوات التسويق عبر الإنترنت، من تحسين محركات البحث وإنشاء المحتوى إلى الإعلانات المدفوعة والتحليلات، وفقاً لمنهج جامعي معياري"
+        }
+      },
+      "category": "Business",
+      "iconEmoji": "📱",
+      "iconImage": "assets/roadmaps/icons/digital-marketing.png",
+      "estimatedHours": 16,
+      "difficulty": "Beginner",
+      "tags": [
+        "digital marketing",
+        "SEO",
+        "social media",
+        "content marketing",
+        "PPC",
+        "analytics",
+        "email marketing",
+        "advertising"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 35
+    },
+    {
+      "id": "linear-algebra",
+      "translations": {
+        "en": {
+          "name": "Linear Algebra",
+          "description": "Master vectors, matrices, determinants, eigenvalues, and linear transformations in a rigorous undergraduate course"
+        },
+        "ru": {
+          "name": "Линейная алгебра",
+          "description": "Освойте векторы, матрицы, определители, собственные значения и линейные преобразования в строгом университетском курсе"
+        },
+        "zh": {
+          "name": "线性代数",
+          "description": "在严谨的本科课程中掌握向量、矩阵、行列式、特征值和线性变换"
+        },
+        "es": {
+          "name": "Álgebra Lineal",
+          "description": "Domina vectores, matrices, determinantes, valores propios y transformaciones lineales en un curso universitario riguroso"
+        },
+        "de": {
+          "name": "Lineare Algebra",
+          "description": "Meistern Sie Vektoren, Matrizen, Determinanten, Eigenwerte und lineare Abbildungen in einem grundständigen Hochschulkurs"
+        },
+        "fr": {
+          "name": "Algèbre linéaire",
+          "description": "Maîtrisez les vecteurs, les matrices, les espaces vectoriels et les transformations linéaires en suivant un programme universitaire standard d'algèbre linéaire"
+        },
+        "ja": {
+          "name": "線形代数",
+          "description": "ベクトル、行列、線形変換、固有値を標準的な大学の線形代数カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Lineární algebra",
+          "description": "Zvládněte vektory, matice, lineární transformace a vlastní čísla v rámci standardního univerzitního kurzu"
+        },
+        "hi": {
+          "name": "रैखिक बीजगणित",
+          "description": "एक कठोर स्नातक पाठ्यक्रम में सदिशों, आव्यूहों, सारणिकों, आइगनमानों और रैखिक रूपांतरणों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "الجبر الخطي",
+          "description": "أتقن المتجهات والمصفوفات والمحدّدات والقيم الذاتية والتحويلات الخطية في مقرر جامعي صارم"
+        }
+      },
+      "category": "Mathematics",
+      "iconEmoji": "🔢",
+      "iconImage": "assets/roadmaps/icons/linear-algebra.png",
+      "estimatedHours": 15,
+      "difficulty": "Intermediate",
+      "tags": [
+        "linear algebra",
+        "mathematics",
+        "vectors",
+        "matrices",
+        "eigenvalues",
+        "determinants",
+        "linear transformations",
+        "math",
+        "STEM"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "discrete-mathematics",
+      "translations": {
+        "en": {
+          "name": "Discrete Mathematics",
+          "description": "Explore logic, sets, combinatorics, graph theory, and algebraic structures essential for computer science and mathematics"
+        },
+        "ru": {
+          "name": "Дискретная математика",
+          "description": "Изучите логику, множества, комбинаторику, теорию графов и алгебраические структуры, необходимые для информатики и математики"
+        },
+        "zh": {
+          "name": "离散数学",
+          "description": "探索逻辑、集合、组合学、图论和代数结构，这些是计算机科学和数学的基础"
+        },
+        "es": {
+          "name": "Matemáticas Discretas",
+          "description": "Explora lógica, conjuntos, combinatoria, teoría de grafos y estructuras algebraicas esenciales para la informática y las matemáticas"
+        },
+        "de": {
+          "name": "Diskrete Mathematik",
+          "description": "Erkunden Sie Logik, Mengen, Kombinatorik, Graphentheorie und algebraische Strukturen, die für Informatik und Mathematik grundlegend sind"
+        },
+        "fr": {
+          "name": "Mathématiques discrètes",
+          "description": "Explorez la logique, la théorie des ensembles, la combinatoire, la théorie des graphes et les preuves en suivant un programme universitaire standard"
+        },
+        "ja": {
+          "name": "離散数学",
+          "description": "論理学、集合論、グラフ理論、組合せ論をコンピュータサイエンス向けの大学カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Diskrétní matematika",
+          "description": "Studujte logiku, důkazy, kombinatoriku, teorii grafů a základy informatiky"
+        },
+        "hi": {
+          "name": "विवेचनात्मक गणित",
+          "description": "कंप्यूटर विज्ञान और गणित के लिए आवश्यक तर्कशास्त्र, समुच्चय, संयोजनशास्त्र, ग्राफ सिद्धांत और बीजगणितीय संरचनाओं का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الرياضيات المتقطعة",
+          "description": "استكشف المنطق والمجموعات والتوافقيات ونظرية البيان والبنى الجبرية الأساسية لعلم الحاسوب والرياضيات"
+        }
+      },
+      "category": "Mathematics",
+      "iconEmoji": "🎲",
+      "iconImage": "assets/roadmaps/icons/discrete-mathematics.png",
+      "estimatedHours": 14,
+      "difficulty": "Beginner",
+      "tags": [
+        "discrete mathematics",
+        "logic",
+        "set theory",
+        "combinatorics",
+        "graph theory",
+        "number theory",
+        "boolean algebra",
+        "mathematics",
+        "computer science",
+        "STEM"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "introduction-to-physics",
+      "translations": {
+        "en": {
+          "name": "Introduction to Physics",
+          "description": "Explore the fundamental laws governing motion, energy, waves, heat, and electromagnetism in this comprehensive introductory physics course"
+        },
+        "ru": {
+          "name": "Введение в физику",
+          "description": "Изучите фундаментальные законы, управляющие движением, энергией, волнами, теплотой и электромагнетизмом в этом всестороннем вводном курсе физики"
+        },
+        "zh": {
+          "name": "物理学导论",
+          "description": "在这门综合性物理入门课程中，探索支配运动、能量、波动、热学和电磁学的基本定律"
+        },
+        "es": {
+          "name": "Introducción a la Física",
+          "description": "Explora las leyes fundamentales que gobiernan el movimiento, la energía, las ondas, el calor y el electromagnetismo en este curso introductorio integral de física"
+        },
+        "de": {
+          "name": "Einführung in die Physik",
+          "description": "Erkunden Sie die Grundgesetze von Bewegung, Energie, Wellen, Wärme und Elektromagnetismus in diesem umfassenden Einführungskurs der Physik"
+        },
+        "fr": {
+          "name": "Introduction à la physique",
+          "description": "Comprenez la mécanique, la thermodynamique, les ondes et l'électromagnétisme en suivant un programme universitaire standard de physique"
+        },
+        "ja": {
+          "name": "物理学入門",
+          "description": "力学、エネルギー、波動、電磁気学を標準的な大学の物理学入門カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do fyziky",
+          "description": "Osvojte si mechaniku, termodynamiku, vlny a elektřinu v rámci standardního úvodního kurzu fyziky"
+        },
+        "hi": {
+          "name": "भौतिकी का परिचय",
+          "description": "इस व्यापक प्रारंभिक भौतिकी पाठ्यक्रम में गति, ऊर्जा, तरंगों, ऊष्मा और विद्युत चुम्बकत्व को नियंत्रित करने वाले मूलभूत नियमों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى الفيزياء",
+          "description": "استكشف القوانين الأساسية التي تحكم الحركة والطاقة والموجات والحرارة والكهرومغناطيسية في مقرر فيزياء تمهيدي شامل"
+        }
+      },
+      "category": "Science",
+      "iconEmoji": "⚛️",
+      "iconImage": "assets/roadmaps/icons/introduction-to-physics.png",
+      "estimatedHours": 14,
+      "difficulty": "Intermediate",
+      "tags": [
+        "physics",
+        "mechanics",
+        "forces",
+        "energy",
+        "waves",
+        "thermodynamics",
+        "electricity",
+        "magnetism",
+        "science"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "environmental-science",
+      "translations": {
+        "en": {
+          "name": "Environmental Science",
+          "description": "Study the interactions between human societies and the natural environment, covering ecology, pollution, climate change, and sustainability"
+        },
+        "ru": {
+          "name": "Экология и охрана окружающей среды",
+          "description": "Изучите взаимодействие между человеческим обществом и природной средой, охватывая экологию, загрязнение, изменение климата и устойчивое развитие"
+        },
+        "zh": {
+          "name": "环境科学",
+          "description": "研究人类社会与自然环境之间的相互作用，涵盖生态学、污染、气候变化和可持续发展"
+        },
+        "es": {
+          "name": "Ciencias Ambientales",
+          "description": "Estudia las interacciones entre las sociedades humanas y el medio natural, abarcando ecología, contaminación, cambio climático y sostenibilidad"
+        },
+        "de": {
+          "name": "Umweltwissenschaften",
+          "description": "Studieren Sie die Wechselwirkungen zwischen menschlichen Gesellschaften und der natürlichen Umwelt — Ökologie, Umweltverschmutzung, Klimawandel und Nachhaltigkeit"
+        },
+        "fr": {
+          "name": "Sciences de l'environnement",
+          "description": "Étudiez les écosystèmes, la biodiversité, le changement climatique et le développement durable en suivant un programme universitaire standard"
+        },
+        "ja": {
+          "name": "環境科学",
+          "description": "生態系、汚染、気候変動、持続可能性を標準的な大学の環境科学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Environmentální věda",
+          "description": "Studujte ekosystémy, biodiverzitu, znečištění a udržitelný rozvoj v rámci úvodního kurzu"
+        },
+        "hi": {
+          "name": "पर्यावरण विज्ञान",
+          "description": "पारिस्थितिकी, प्रदूषण, जलवायु परिवर्तन और सतत विकास को कवर करते हुए मानव समाज और प्राकृतिक पर्यावरण के बीच अंतर्क्रियाओं का अध्ययन करें"
+        },
+        "ar": {
+          "name": "علوم البيئة",
+          "description": "ادرس التفاعلات بين المجتمعات البشرية والبيئة الطبيعية، بما يشمل علم البيئة والتلوث وتغيّر المناخ والاستدامة"
+        }
+      },
+      "category": "Science",
+      "iconEmoji": "🌿",
+      "iconImage": "assets/roadmaps/icons/environmental-science.png",
+      "estimatedHours": 14,
+      "difficulty": "Beginner",
+      "tags": [
+        "environment",
+        "ecology",
+        "climate change",
+        "sustainability",
+        "pollution",
+        "conservation",
+        "biodiversity",
+        "natural resources",
+        "science"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "philosophy-101",
+      "translations": {
+        "en": {
+          "name": "Philosophy 101",
+          "description": "Explore the fundamental questions of existence, knowledge, ethics, and reason, following a standard introductory philosophy curriculum from ancient thinkers to modern debates"
+        },
+        "ru": {
+          "name": "Философия 101",
+          "description": "Исследуйте фундаментальные вопросы бытия, познания, этики и разума, следуя стандартному вводному курсу философии от античных мыслителей до современных дискуссий"
+        },
+        "zh": {
+          "name": "哲学导论",
+          "description": "探索存在、知识、伦理和理性的根本问题，遵循从古代思想家到现代辩论的标准哲学入门课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Filosofía",
+          "description": "Explora las preguntas fundamentales sobre la existencia, el conocimiento, la ética y la razón, siguiendo un programa introductorio estándar de filosofía desde los pensadores antiguos hasta los debates modernos"
+        },
+        "de": {
+          "name": "Philosophie 101",
+          "description": "Erkunden Sie die grundlegenden Fragen der Existenz, des Wissens, der Ethik und der Vernunft anhand eines einführenden Philosophiekurses von den antiken Denkern bis zu modernen Debatten"
+        },
+        "fr": {
+          "name": "Introduction à la philosophie",
+          "description": "Explorez les questions fondamentales de l'existence, de la connaissance, de l'éthique et de la raison, des penseurs antiques aux débats modernes"
+        },
+        "ja": {
+          "name": "哲学入門",
+          "description": "古代の思想家から現代の論争まで、存在、知識、倫理、理性の根本問題を標準的な哲学入門カリキュラムに沿って探究する"
+        },
+        "cs": {
+          "name": "Úvod do filozofie",
+          "description": "Prozkoumejte základní otázky existence, poznání, etiky a rozumu v rámci standardního úvodního kurzu filozofie"
+        },
+        "hi": {
+          "name": "दर्शनशास्त्र 101",
+          "description": "प्राचीन विचारकों से लेकर आधुनिक बहसों तक, एक मानक प्रारंभिक दर्शनशास्त्र पाठ्यक्रम के अनुसार अस्तित्व, ज्ञान, नैतिकता और तर्क के मूलभूत प्रश्नों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى الفلسفة",
+          "description": "استكشف الأسئلة الجوهرية حول الوجود والمعرفة والأخلاق والعقل، وفقاً لمنهج جامعي تمهيدي معياري في الفلسفة من المفكرين القدماء إلى النقاشات المعاصرة"
+        }
+      },
+      "category": "Humanities",
+      "iconEmoji": "💭",
+      "iconImage": "assets/roadmaps/icons/philosophy-101.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "philosophy",
+        "ethics",
+        "logic",
+        "metaphysics",
+        "epistemology",
+        "political philosophy",
+        "ancient philosophy",
+        "critical thinking"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 32
+    },
+    {
+      "id": "art-history",
+      "translations": {
+        "en": {
+          "name": "Art History",
+          "description": "Journey through the visual arts from prehistoric cave paintings to contemporary installations, exploring the styles, movements, and masterworks that define human creative expression"
+        },
+        "ru": {
+          "name": "История искусств",
+          "description": "Совершите путешествие по изобразительному искусству от наскальных рисунков до современных инсталляций, изучая стили, направления и шедевры, определяющие творческое самовыражение человечества"
+        },
+        "zh": {
+          "name": "艺术史",
+          "description": "从史前洞穴壁画到当代装置艺术，纵览视觉艺术的发展历程，探索定义人类创造性表达的风格、运动和杰作"
+        },
+        "es": {
+          "name": "Historia del Arte",
+          "description": "Recorre las artes visuales desde las pinturas rupestres prehistóricas hasta las instalaciones contemporáneas, explorando los estilos, movimientos y obras maestras que definen la expresión creativa humana"
+        },
+        "de": {
+          "name": "Kunstgeschichte",
+          "description": "Reisen Sie durch die bildenden Künste von der Höhlenmalerei bis zu zeitgenössischen Installationen und erkunden Sie Stile, Bewegungen und Meisterwerke der menschlichen Kreativität"
+        },
+        "fr": {
+          "name": "Histoire de l'art",
+          "description": "Explorez les grands mouvements artistiques de la préhistoire à l'art contemporain, en analysant les œuvres, styles et contextes culturels"
+        },
+        "ja": {
+          "name": "美術史",
+          "description": "先史時代から現代まで、主要な芸術運動、様式、作品を標準的な大学の美術史カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Dějiny umění",
+          "description": "Prozkoumejte hlavní umělecké slohy a hnutí od pravěku po současnost a naučte se analyzovat umělecká díla"
+        },
+        "hi": {
+          "name": "कला इतिहास",
+          "description": "प्रागैतिहासिक गुफा चित्रों से समकालीन स्थापनाओं तक दृश्य कलाओं की यात्रा करें, मानव रचनात्मक अभिव्यक्ति को परिभाषित करने वाली शैलियों, आंदोलनों और कृतियों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "تاريخ الفن",
+          "description": "رحلة عبر الفنون البصرية من رسوم الكهوف ما قبل التاريخ إلى الفن المعاصر، واستكشاف الأساليب والحركات والروائع التي تُحدّد التعبير الإبداعي البشري"
+        }
+      },
+      "category": "Humanities",
+      "iconEmoji": "🎨",
+      "iconImage": "assets/roadmaps/icons/art-history.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "art history",
+        "visual arts",
+        "painting",
+        "sculpture",
+        "architecture",
+        "museums",
+        "aesthetics",
+        "culture"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 32
+    },
+    {
+      "id": "french-for-beginners",
+      "translations": {
+        "en": {
+          "name": "French for Beginners",
+          "description": "Build a solid foundation in French language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+        },
+        "ru": {
+          "name": "Французский для начинающих",
+          "description": "Заложите прочную основу владения французским языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+        },
+        "zh": {
+          "name": "法语入门",
+          "description": "建立扎实的法语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+        },
+        "es": {
+          "name": "Francés para principiantes",
+          "description": "Construye una base sólida en habilidades del idioma francés, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar del primer semestre"
+        },
+        "de": {
+          "name": "Französisch für Anfänger",
+          "description": "Bauen Sie eine solide Grundlage in Französisch auf, von Aussprache und Grammatik bis zur Alltagskonversation, nach einem universitären Standardcurriculum des ersten Semesters"
+        },
+        "fr": {
+          "name": "Français pour débutants",
+          "description": "Construisez une base solide en français, de la prononciation et la grammaire à la conversation quotidienne"
+        },
+        "ja": {
+          "name": "フランス語入門",
+          "description": "発音と文法から日常会話まで、フランス語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+        },
+        "cs": {
+          "name": "Francouzština pro začátečníky",
+          "description": "Osvojte si základy francouzštiny: výslovnost, gramatiku a konverzaci pro každodenní komunikaci"
+        },
+        "hi": {
+          "name": "शुरुआती लोगों के लिए फ़्रेंच",
+          "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार उच्चारण और व्याकरण से लेकर दैनिक वार्तालाप तक फ़्रेंच भाषा कौशल की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "الفرنسية للمبتدئين",
+          "description": "ابنِ أساساً متيناً في مهارات اللغة الفرنسية، من النطق والقواعد إلى المحادثة اليومية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+        }
+      },
+      "category": "Languages",
+      "iconEmoji": "🇫🇷",
+      "iconImage": "assets/roadmaps/icons/french-for-beginners.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "french",
+        "language learning",
+        "grammar",
+        "vocabulary",
+        "conversation",
+        "pronunciation",
+        "conjugation",
+        "beginner"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "japanese-for-beginners",
+      "translations": {
+        "en": {
+          "name": "Japanese for Beginners",
+          "description": "Build a solid foundation in Japanese language skills, from writing systems and grammar to everyday conversation, following a standard first-semester university curriculum"
+        },
+        "ru": {
+          "name": "Японский для начинающих",
+          "description": "Заложите прочную основу владения японским языком — от систем письма и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+        },
+        "zh": {
+          "name": "日语入门",
+          "description": "建立扎实的日语基础，从书写系统和语法到日常会话，遵循标准大学第一学期课程体系"
+        },
+        "es": {
+          "name": "Japonés para principiantes",
+          "description": "Construye una base sólida en habilidades del idioma japonés, desde los sistemas de escritura y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar del primer semestre"
+        },
+        "de": {
+          "name": "Japanisch für Anfänger",
+          "description": "Bauen Sie eine solide Grundlage in Japanisch auf, von Schriftsystemen und Grammatik bis zur Alltagskonversation, nach einem universitären Standardcurriculum des ersten Semesters"
+        },
+        "fr": {
+          "name": "Japonais pour débutants",
+          "description": "Construisez une base solide en japonais, des systèmes d'écriture et la grammaire à la conversation quotidienne"
+        },
+        "ja": {
+          "name": "日本語入門",
+          "description": "ひらがな・カタカナから基本文法と日常会話まで、日本語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+        },
+        "cs": {
+          "name": "Japonština pro začátečníky",
+          "description": "Osvojte si hiraganu, katakanu, základní kandži, gramatiku a konverzaci v japonštině"
+        },
+        "hi": {
+          "name": "शुरुआती लोगों के लिए जापानी",
+          "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार लेखन प्रणालियों और व्याकरण से लेकर दैनिक वार्तालाप तक जापानी भाषा कौशल की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "اليابانية للمبتدئين",
+          "description": "ابنِ أساساً متيناً في مهارات اللغة اليابانية، من أنظمة الكتابة والقواعد إلى المحادثة اليومية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+        }
+      },
+      "category": "Languages",
+      "iconEmoji": "🇯🇵",
+      "iconImage": "assets/roadmaps/icons/japanese-for-beginners.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "japanese",
+        "language learning",
+        "hiragana",
+        "katakana",
+        "grammar",
+        "vocabulary",
+        "kanji",
+        "beginner"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "web-development-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Web Development Fundamentals",
+          "description": "Master the core technologies of the modern web, from HTML and CSS to JavaScript, responsive design, and introductory backend concepts following a standard university curriculum"
+        },
+        "ru": {
+          "name": "Основы веб-разработки",
+          "description": "Освойте основные технологии современного веба — от HTML и CSS до JavaScript, адаптивного дизайна и введения в серверную разработку по стандартной университетской программе"
+        },
+        "zh": {
+          "name": "Web开发基础",
+          "description": "掌握现代Web的核心技术，从HTML和CSS到JavaScript、响应式设计以及后端入门概念，遵循标准大学课程体系"
+        },
+        "es": {
+          "name": "Fundamentos del desarrollo web",
+          "description": "Domina las tecnologías centrales de la web moderna, desde HTML y CSS hasta JavaScript, diseño responsivo y conceptos introductorios de backend, siguiendo un programa universitario estándar"
+        },
+        "de": {
+          "name": "Grundlagen der Webentwicklung",
+          "description": "Meistern Sie die Kerntechnologien des modernen Webs, von HTML und CSS über JavaScript bis zu Responsive Design und grundlegenden Backend-Konzepten nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Fondamentaux du développement web",
+          "description": "Maîtrisez les technologies fondamentales du web moderne, du HTML et CSS au JavaScript, design adaptatif et concepts de backend"
+        },
+        "ja": {
+          "name": "Web開発基礎",
+          "description": "HTMLとCSSからJavaScript、レスポンシブデザイン、バックエンド入門まで、現代のWebの中核技術を標準的な大学カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Základy webového vývoje",
+          "description": "Naučte se vytvářet webové stránky a aplikace s HTML, CSS a JavaScriptem"
+        },
+        "hi": {
+          "name": "वेब विकास के मूलभूत सिद्धांत",
+          "description": "एक मानक विश्वविद्यालय पाठ्यक्रम के अनुसार HTML और CSS से लेकर JavaScript, रेस्पॉन्सिव डिज़ाइन और प्रारंभिक बैकएंड अवधारणाओं तक आधुनिक वेब की मूल प्रौद्योगिकियों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "أساسيات تطوير الويب",
+          "description": "أتقن التقنيات الأساسية للويب الحديث، من HTML وCSS إلى JavaScript والتصميم المتجاوب ومفاهيم الخادم التمهيدية وفقاً لمنهج جامعي معياري"
+        }
+      },
+      "category": "Technology",
+      "iconEmoji": "🌐",
+      "iconImage": "assets/roadmaps/icons/web-development-fundamentals.png",
+      "estimatedHours": 14,
+      "difficulty": "Beginner",
+      "tags": [
+        "web development",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "frontend",
+        "backend",
+        "programming",
+        "websites"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 32
+    },
+    {
+      "id": "data-science-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Data Science Fundamentals",
+          "description": "Build a solid foundation in data science, from Python programming and data wrangling to visualization, statistics, and introductory machine learning"
+        },
+        "ru": {
+          "name": "Основы науки о данных",
+          "description": "Создайте прочную основу в науке о данных — от программирования на Python и подготовки данных до визуализации, статистики и введения в машинное обучение"
+        },
+        "zh": {
+          "name": "数据科学基础",
+          "description": "构建扎实的数据科学基础，从Python编程和数据整理到可视化、统计学和机器学习入门"
+        },
+        "es": {
+          "name": "Fundamentos de la Ciencia de Datos",
+          "description": "Construye una base sólida en ciencia de datos, desde la programación en Python y la preparación de datos hasta la visualización, la estadística y el aprendizaje automático introductorio"
+        },
+        "de": {
+          "name": "Grundlagen der Datenwissenschaft",
+          "description": "Bauen Sie ein solides Fundament in Data Science auf, von Python-Programmierung und Datenaufbereitung bis zu Visualisierung, Statistik und Einführung in maschinelles Lernen"
+        },
+        "fr": {
+          "name": "Fondamentaux de la science des données",
+          "description": "Maîtrisez les outils et techniques de la science des données : analyse, visualisation, apprentissage automatique et traitement des données"
+        },
+        "ja": {
+          "name": "データサイエンス基礎",
+          "description": "データ分析、可視化、機械学習、統計モデリングの基礎を標準的な大学のカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Základy datové vědy",
+          "description": "Naučte se zpracování dat, vizualizaci, strojové učení a statistickou analýzu v Pythonu"
+        },
+        "hi": {
+          "name": "डेटा विज्ञान की मूल बातें",
+          "description": "पायथन प्रोग्रामिंग और डेटा प्रबंधन से लेकर विज़ुअलाइज़ेशन, सांख्यिकी और प्रारंभिक मशीन लर्निंग तक डेटा विज्ञान की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "أساسيات علم البيانات",
+          "description": "ابنِ أساساً متيناً في علم البيانات، من برمجة بايثون ومعالجة البيانات إلى التصوير البياني والإحصاء وتعلّم الآلة التمهيدي"
+        }
+      },
+      "category": "Technology",
+      "iconEmoji": "📈",
+      "iconImage": "assets/roadmaps/icons/data-science-fundamentals.png",
+      "estimatedHours": 14,
+      "difficulty": "Beginner",
+      "tags": [
+        "data science",
+        "Python",
+        "machine learning",
+        "data analysis",
+        "visualization",
+        "pandas",
+        "statistics",
+        "AI"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "cybersecurity-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Cybersecurity Fundamentals",
+          "description": "Learn the essential principles of cybersecurity, from network defense and cryptography to incident response and security operations, following a standard university curriculum"
+        },
+        "ru": {
+          "name": "Основы кибербезопасности",
+          "description": "Изучите основные принципы кибербезопасности — от сетевой защиты и криптографии до реагирования на инциденты и операций по обеспечению безопасности, следуя стандартной университетской программе"
+        },
+        "zh": {
+          "name": "网络安全基础",
+          "description": "学习网络安全的基本原理，从网络防御和密码学到事件响应和安全运营，遵循标准大学课程体系"
+        },
+        "es": {
+          "name": "Fundamentos de Ciberseguridad",
+          "description": "Aprende los principios esenciales de la ciberseguridad, desde la defensa de redes y la criptografía hasta la respuesta a incidentes y las operaciones de seguridad, siguiendo un programa universitario estándar"
+        },
+        "de": {
+          "name": "Grundlagen der Cybersicherheit",
+          "description": "Lernen Sie die wesentlichen Prinzipien der Cybersicherheit, von Netzwerkverteidigung und Kryptografie bis zu Incident Response und Sicherheitsoperationen, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Fondamentaux de la cybersécurité",
+          "description": "Apprenez les principes de la sécurité informatique, la protection des réseaux, la cryptographie et la gestion des menaces numériques"
+        },
+        "ja": {
+          "name": "サイバーセキュリティ基礎",
+          "description": "ネットワークセキュリティ、暗号技術、脅威分析、セキュリティ対策の基礎を標準的な大学のカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Základy kybernetické bezpečnosti",
+          "description": "Pochopte hrozby, obranné mechanismy, šifrování a bezpečnostní postupy v digitálním světě"
+        },
+        "hi": {
+          "name": "साइबर सुरक्षा की मूल बातें",
+          "description": "एक मानक विश्वविद्यालय पाठ्यक्रम के अनुसार नेटवर्क सुरक्षा और क्रिप्टोग्राफ़ी से लेकर घटना प्रतिक्रिया और सुरक्षा संचालन तक साइबर सुरक्षा के आवश्यक सिद्धांत सीखें"
+        },
+        "ar": {
+          "name": "أساسيات الأمن السيبراني",
+          "description": "تعلّم المبادئ الأساسية للأمن السيبراني، من الدفاع الشبكي والتشفير إلى الاستجابة للحوادث وعمليات الأمان، وفقاً لمنهج جامعي معياري"
+        }
+      },
+      "category": "Technology",
+      "iconEmoji": "🔒",
+      "iconImage": "assets/roadmaps/icons/cybersecurity-fundamentals.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "cybersecurity",
+        "network security",
+        "encryption",
+        "hacking",
+        "infosec",
+        "security",
+        "privacy"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "music-theory",
+      "translations": {
+        "en": {
+          "name": "Music Theory",
+          "description": "Explore the building blocks of music, from notation and scales to harmony and form, following a standard introductory university music theory curriculum"
+        },
+        "ru": {
+          "name": "Теория музыки",
+          "description": "Изучите основы музыки — от нотной записи и гамм до гармонии и формы, следуя стандартному вводному университетскому курсу теории музыки"
+        },
+        "zh": {
+          "name": "乐理基础",
+          "description": "探索音乐的基本要素，从记谱法和音阶到和声与曲式，遵循标准大学音乐理论入门课程体系"
+        },
+        "es": {
+          "name": "Teoría Musical",
+          "description": "Explora los elementos constitutivos de la música, desde la notación y las escalas hasta la armonía y la forma, siguiendo un programa universitario introductorio estándar de teoría musical"
+        },
+        "de": {
+          "name": "Musiktheorie",
+          "description": "Erkunden Sie die Bausteine der Musik, von Notation und Tonleitern bis zu Harmonielehre und musikalischer Form, nach einem einführenden universitären Musiktheorie-Curriculum"
+        },
+        "fr": {
+          "name": "Théorie musicale",
+          "description": "Apprenez les fondements de la musique : notation, gammes, accords, harmonie et analyse musicale"
+        },
+        "ja": {
+          "name": "音楽理論",
+          "description": "記譜法、音階、和声、リズム、楽式を標準的な大学の音楽理論カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Hudební teorie",
+          "description": "Osvojte si notový zápis, stupnice, akordy, harmonii a hudební formy od základů"
+        },
+        "hi": {
+          "name": "संगीत सिद्धांत",
+          "description": "एक मानक प्रारंभिक विश्वविद्यालय संगीत सिद्धांत पाठ्यक्रम के अनुसार स्वरलिपि और स्वरमालाओं से लेकर सामंजस्य और रूप तक संगीत के निर्माण खंडों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "نظرية الموسيقى",
+          "description": "استكشف اللبنات الأساسية للموسيقى، من التدوين والسلالم إلى التوافق والبنية، وفقاً لمنهج جامعي تمهيدي معياري في نظرية الموسيقى"
+        }
+      },
+      "category": "Humanities",
+      "iconEmoji": "🎵",
+      "iconImage": "assets/roadmaps/icons/music-theory.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "music theory",
+        "harmony",
+        "scales",
+        "chords",
+        "rhythm",
+        "notation",
+        "composition",
+        "ear training"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "german-for-beginners",
+      "translations": {
+        "en": {
+          "name": "German for Beginners",
+          "description": "Build a solid foundation in German language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+        },
+        "ru": {
+          "name": "Немецкий для начинающих",
+          "description": "Заложите прочную основу владения немецким языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+        },
+        "zh": {
+          "name": "德语入门",
+          "description": "建立扎实的德语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+        },
+        "es": {
+          "name": "Alemán para principiantes",
+          "description": "Construye una base sólida en habilidades del idioma alemán, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar del primer semestre"
+        },
+        "de": {
+          "name": "Deutsch für Anfänger",
+          "description": "Bauen Sie eine solide Grundlage in Deutsch auf, von Aussprache und Grammatik bis zur Alltagskonversation, nach einem universitären Standardcurriculum des ersten Semesters"
+        },
+        "fr": {
+          "name": "Allemand pour débutants",
+          "description": "Construisez une base solide en allemand, de la prononciation et la grammaire à la conversation quotidienne"
+        },
+        "ja": {
+          "name": "ドイツ語入門",
+          "description": "発音と文法から日常会話まで、ドイツ語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+        },
+        "cs": {
+          "name": "Němčina pro začátečníky",
+          "description": "Naučte se základy němčiny: výslovnost, gramatiku, slovní zásobu a konverzaci pro běžné situace"
+        },
+        "hi": {
+          "name": "शुरुआती लोगों के लिए जर्मन",
+          "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार उच्चारण और व्याकरण से लेकर दैनिक वार्तालाप तक जर्मन भाषा कौशल की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "الألمانية للمبتدئين",
+          "description": "ابنِ أساساً متيناً في مهارات اللغة الألمانية، من النطق والقواعد إلى المحادثة اليومية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+        }
+      },
+      "category": "Languages",
+      "iconEmoji": "🇩🇪",
+      "iconImage": "assets/roadmaps/icons/german-for-beginners.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "german",
+        "language learning",
+        "grammar",
+        "vocabulary",
+        "conversation",
+        "pronunciation",
+        "conjugation",
+        "beginner"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "personal-finance",
+      "translations": {
+        "en": {
+          "name": "Personal Finance",
+          "description": "Master the essential skills of money management, from budgeting and investing to retirement planning and wealth building, following a practical university-level curriculum"
+        },
+        "ru": {
+          "name": "Личные финансы",
+          "description": "Освойте основные навыки управления деньгами — от составления бюджета и инвестирования до пенсионного планирования и создания капитала, следуя практической университетской программе"
+        },
+        "zh": {
+          "name": "个人理财",
+          "description": "掌握资金管理的基本技能，从预算编制和投资到退休规划和财富积累，遵循实用的大学级课程体系"
+        },
+        "es": {
+          "name": "Finanzas Personales",
+          "description": "Domina las habilidades esenciales de la gestión del dinero, desde la elaboración de presupuestos e inversión hasta la planificación de la jubilación y la creación de patrimonio, siguiendo un programa universitario práctico"
+        },
+        "de": {
+          "name": "Persönliche Finanzen",
+          "description": "Meistern Sie die wesentlichen Fähigkeiten der Geldverwaltung, von Budgetierung und Investieren bis zur Altersvorsorge und Vermögensbildung, nach einem praxisnahen Hochschul-Curriculum"
+        },
+        "fr": {
+          "name": "Finances personnelles",
+          "description": "Apprenez à gérer votre budget, épargner, investir, comprendre les impôts et planifier votre avenir financier"
+        },
+        "ja": {
+          "name": "パーソナルファイナンス",
+          "description": "予算管理、貯蓄、投資、負債管理、退職計画の基礎を実践的なカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Osobní finance",
+          "description": "Naučte se sestavovat rozpočet, spořit, investovat a plánovat finanční budoucnost"
+        },
+        "hi": {
+          "name": "व्यक्तिगत वित्त",
+          "description": "एक व्यावहारिक विश्वविद्यालय स्तरीय पाठ्यक्रम के अनुसार बजट बनाने और निवेश करने से लेकर सेवानिवृत्ति योजना और संपत्ति निर्माण तक धन प्रबंधन के आवश्यक कौशल सीखें"
+        },
+        "ar": {
+          "name": "التمويل الشخصي",
+          "description": "أتقن المهارات الأساسية لإدارة المال، من وضع الميزانية والاستثمار إلى التخطيط للتقاعد وبناء الثروة، وفقاً لمنهج جامعي عملي"
+        }
+      },
+      "category": "Business",
+      "iconEmoji": "💰",
+      "iconImage": "assets/roadmaps/icons/personal-finance.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "personal finance",
+        "investing",
+        "budgeting",
+        "money management",
+        "retirement",
+        "credit",
+        "savings",
+        "wealth"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "entrepreneurship-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Entrepreneurship Fundamentals",
+          "description": "Learn the essentials of starting and growing a business, from ideation and validation to funding and scaling, following a standard university entrepreneurship curriculum"
+        },
+        "ru": {
+          "name": "Основы предпринимательства",
+          "description": "Изучите основы создания и развития бизнеса — от генерации идей и валидации до финансирования и масштабирования, следуя стандартной университетской программе по предпринимательству"
+        },
+        "zh": {
+          "name": "创业基础",
+          "description": "学习创业和发展企业的基本知识，从创意构思和验证到融资和规模化，遵循标准大学创业课程体系"
+        },
+        "es": {
+          "name": "Fundamentos del Emprendimiento",
+          "description": "Aprende lo esencial para iniciar y hacer crecer un negocio, desde la generación y validación de ideas hasta el financiamiento y la escalabilidad, siguiendo un programa universitario estándar de emprendimiento"
+        },
+        "de": {
+          "name": "Grundlagen des Unternehmertums",
+          "description": "Lernen Sie die Grundlagen der Unternehmensgründung und -führung, von der Ideenfindung über Validierung bis zu Finanzierung und Skalierung, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Fondamentaux de l'entrepreneuriat",
+          "description": "Apprenez à identifier les opportunités, élaborer un business plan, financer et lancer une entreprise"
+        },
+        "ja": {
+          "name": "起業学基礎",
+          "description": "ビジネスモデル、市場調査、資金調達、スタートアップ戦略の基礎を標準的な大学のカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Základy podnikání",
+          "description": "Naučte se vytvářet podnikatelský plán, validovat nápady a budovat úspěšný startup"
+        },
+        "hi": {
+          "name": "उद्यमिता की मूल बातें",
+          "description": "एक मानक विश्वविद्यालय उद्यमिता पाठ्यक्रम के अनुसार विचार निर्माण और सत्यापन से लेकर वित्तपोषण और विस्तार तक व्यवसाय शुरू करने और बढ़ाने की अनिवार्य बातें सीखें"
+        },
+        "ar": {
+          "name": "أساسيات ريادة الأعمال",
+          "description": "تعلّم أساسيات إنشاء الأعمال وتنميتها، من توليد الأفكار والتحقق منها إلى التمويل والتوسّع، وفقاً لمنهج جامعي معياري في ريادة الأعمال"
+        }
+      },
+      "category": "Business",
+      "iconEmoji": "🚀",
+      "iconImage": "assets/roadmaps/icons/entrepreneurship-fundamentals.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "entrepreneurship",
+        "startup",
+        "business",
+        "innovation",
+        "venture capital",
+        "marketing",
+        "strategy",
+        "leadership"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "sociology-101",
+      "translations": {
+        "en": {
+          "name": "Sociology 101",
+          "description": "Explore how societies are organized and how social forces shape individual lives, from culture and inequality to institutions and social change, following a standard university sociology curriculum"
+        },
+        "ru": {
+          "name": "Социология 101",
+          "description": "Исследуйте, как организованы общества и как социальные силы формируют жизнь людей — от культуры и неравенства до институтов и социальных изменений, следуя стандартной университетской программе по социологии"
+        },
+        "zh": {
+          "name": "社会学入门",
+          "description": "探索社会如何组织以及社会力量如何塑造个人生活，从文化和不平等到制度和社会变迁，遵循标准大学社会学课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Sociología",
+          "description": "Explora cómo se organizan las sociedades y cómo las fuerzas sociales configuran la vida individual, desde la cultura y la desigualdad hasta las instituciones y el cambio social, siguiendo un programa universitario estándar de sociología"
+        },
+        "de": {
+          "name": "Soziologie 101",
+          "description": "Erkunden Sie, wie Gesellschaften aufgebaut sind und wie soziale Kräfte das individuelle Leben formen, von Kultur und Ungleichheit bis zu Institutionen und sozialem Wandel, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Introduction à la sociologie",
+          "description": "Explorez l'organisation des sociétés et l'influence des forces sociales sur la vie individuelle, de la culture aux institutions et au changement social"
+        },
+        "ja": {
+          "name": "社会学入門",
+          "description": "文化と不平等から制度と社会変動まで、社会の仕組みと社会的力が個人の生活を形作る方法を標準的な大学の社会学カリキュラムに沿って探究する"
+        },
+        "cs": {
+          "name": "Úvod do sociologie",
+          "description": "Prozkoumejte společnost, sociální struktury, nerovnosti a kulturní procesy v rámci standardního úvodního kurzu sociologie"
+        },
+        "hi": {
+          "name": "समाजशास्त्र 101",
+          "description": "एक मानक विश्वविद्यालय समाजशास्त्र पाठ्यक्रम के अनुसार संस्कृति और असमानता से लेकर संस्थाओं और सामाजिक परिवर्तन तक, समाज कैसे संगठित होते हैं और सामाजिक शक्तियाँ व्यक्तिगत जीवन को कैसे आकार देती हैं, इसका अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى علم الاجتماع",
+          "description": "استكشف كيف تُنظَّم المجتمعات وكيف تشكّل القوى الاجتماعية حياة الأفراد، من الثقافة وعدم المساواة إلى المؤسسات والتغيّر الاجتماعي، وفقاً لمنهج جامعي معياري في علم الاجتماع"
+        }
+      },
+      "category": "Social Sciences",
+      "iconEmoji": "👥",
+      "iconImage": "assets/roadmaps/icons/sociology-101.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "sociology",
+        "society",
+        "culture",
+        "inequality",
+        "social structure",
+        "social science",
+        "institutions",
+        "globalization"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "political-science-101",
+      "translations": {
+        "en": {
+          "name": "Political Science 101",
+          "description": "Explore the study of power, government, and politics, from political systems and institutions to international relations and public policy, following a standard university political science curriculum"
+        },
+        "ru": {
+          "name": "Политология 101",
+          "description": "Исследуйте науку о власти, государстве и политике — от политических систем и институтов до международных отношений и государственной политики, следуя стандартной университетской программе по политологии"
+        },
+        "zh": {
+          "name": "政治学入门",
+          "description": "探索权力、政府和政治的研究，从政治制度和机构到国际关系和公共政策，遵循标准大学政治学课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Ciencia Política",
+          "description": "Explora el estudio del poder, el gobierno y la política, desde los sistemas e instituciones políticas hasta las relaciones internacionales y las políticas públicas, siguiendo un programa universitario estándar de ciencia política"
+        },
+        "de": {
+          "name": "Politikwissenschaft 101",
+          "description": "Erkunden Sie die Wissenschaft von Macht, Staat und Politik, von politischen Systemen und Institutionen bis zu internationalen Beziehungen und öffentlicher Politik, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Introduction à la science politique",
+          "description": "Explorez le pouvoir, le gouvernement et la politique, des systèmes politiques aux relations internationales et aux politiques publiques"
+        },
+        "ja": {
+          "name": "政治学入門",
+          "description": "政治体制と制度から国際関係と公共政策まで、権力・政府・政治の学問を標準的な大学の政治学カリキュラムに沿って探究する"
+        },
+        "cs": {
+          "name": "Úvod do politologie",
+          "description": "Pochopte politické systémy, ideologie, instituce a mezinárodní vztahy v rámci standardního úvodního kurzu politologie"
+        },
+        "hi": {
+          "name": "राजनीति विज्ञान 101",
+          "description": "एक मानक विश्वविद्यालय राजनीति विज्ञान पाठ्यक्रम के अनुसार राजनीतिक व्यवस्थाओं और संस्थाओं से लेकर अंतरराष्ट्रीय संबंधों और सार्वजनिक नीति तक, सत्ता, सरकार और राजनीति के अध्ययन का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى العلوم السياسية",
+          "description": "استكشف دراسة السلطة والحكم والسياسة، من الأنظمة السياسية والمؤسسات إلى العلاقات الدولية والسياسة العامة، وفقاً لمنهج جامعي معياري في العلوم السياسية"
+        }
+      },
+      "category": "Social Sciences",
+      "iconEmoji": "🏛️",
+      "iconImage": "assets/roadmaps/icons/political-science-101.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "political science",
+        "government",
+        "democracy",
+        "politics",
+        "international relations",
+        "public policy",
+        "elections",
+        "law"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "cultural-anthropology",
+      "translations": {
+        "en": {
+          "name": "Cultural Anthropology",
+          "description": "Explore human cultural diversity across the globe, from kinship and religion to economics and globalization, following a standard university cultural anthropology curriculum"
+        },
+        "ru": {
+          "name": "Культурная антропология",
+          "description": "Исследуйте культурное разнообразие человечества по всему миру — от родства и религии до экономики и глобализации, следуя стандартной университетской программе по культурной антропологии"
+        },
+        "zh": {
+          "name": "文化人类学",
+          "description": "探索全球人类文化多样性，从亲属关系和宗教到经济和全球化，遵循标准大学文化人类学课程体系"
+        },
+        "es": {
+          "name": "Antropología Cultural",
+          "description": "Explora la diversidad cultural humana en todo el mundo, desde el parentesco y la religión hasta la economía y la globalización, siguiendo un programa universitario estándar de antropología cultural"
+        },
+        "de": {
+          "name": "Kulturanthropologie",
+          "description": "Erkunden Sie die menschliche kulturelle Vielfalt weltweit, von Verwandtschaft und Religion bis zu Wirtschaft und Globalisierung, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Anthropologie culturelle",
+          "description": "Étudiez la diversité des cultures humaines, les systèmes de parenté, les rituels et les méthodes ethnographiques"
+        },
+        "ja": {
+          "name": "文化人類学",
+          "description": "文化、民族誌、親族関係、宗教、グローバリゼーションを標準的な大学の文化人類学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Kulturní antropologie",
+          "description": "Studujte lidské kultury, sociální organizaci a kulturní rozmanitost z antropologické perspektivy"
+        },
+        "hi": {
+          "name": "सांस्कृतिक मानवविज्ञान",
+          "description": "एक मानक विश्वविद्यालय सांस्कृतिक मानवविज्ञान पाठ्यक्रम के अनुसार नातेदारी और धर्म से लेकर अर्थव्यवस्था और वैश्वीकरण तक विश्व भर की मानव सांस्कृतिक विविधता का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الأنثروبولوجيا الثقافية",
+          "description": "استكشف التنوع الثقافي البشري حول العالم، من القرابة والدين إلى الاقتصاد والعولمة، وفقاً لمنهج جامعي معياري في الأنثروبولوجيا الثقافية"
+        }
+      },
+      "category": "Social Sciences",
+      "iconEmoji": "🌎",
+      "iconImage": "assets/roadmaps/icons/cultural-anthropology.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "anthropology",
+        "culture",
+        "ethnography",
+        "kinship",
+        "religion",
+        "globalization",
+        "social science",
+        "fieldwork"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 24
+    },
+    {
+      "id": "probability-theory",
+      "translations": {
+        "en": {
+          "name": "Probability Theory",
+          "description": "Master the mathematical foundations of probability, from counting principles and conditional probability to random variables, distributions, and limit theorems, following a standard university curriculum"
+        },
+        "ru": {
+          "name": "Теория вероятностей",
+          "description": "Освойте математические основы теории вероятностей — от комбинаторики и условной вероятности до случайных величин, распределений и предельных теорем — по стандартной университетской программе"
+        },
+        "zh": {
+          "name": "概率论",
+          "description": "掌握概率论的数学基础，从计数原理和条件概率到随机变量、概率分布和极限定理，遵循标准大学课程体系"
+        },
+        "es": {
+          "name": "Teoría de la Probabilidad",
+          "description": "Domina los fundamentos matemáticos de la probabilidad, desde los principios de conteo y la probabilidad condicional hasta las variables aleatorias, las distribuciones y los teoremas límite, siguiendo un programa universitario estándar"
+        },
+        "de": {
+          "name": "Wahrscheinlichkeitstheorie",
+          "description": "Meistern Sie die mathematischen Grundlagen der Wahrscheinlichkeitsrechnung, von Zählprinzipien und bedingter Wahrscheinlichkeit bis zu Zufallsvariablen, Verteilungen und Grenzwertsätzen, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Théorie des probabilités",
+          "description": "Maîtrisez les fondements mathématiques des probabilités, du dénombrement aux variables aléatoires, distributions et théorèmes limites"
+        },
+        "ja": {
+          "name": "確率論",
+          "description": "計数原理、条件付き確率から確率変数、分布、極限定理まで、確率の数学的基礎を標準的な大学カリキュラムに沿って習得する"
+        },
+        "cs": {
+          "name": "Teorie pravděpodobnosti",
+          "description": "Osvojte si základy pravděpodobnosti, náhodných proměnných a statistického usuzování v rámci standardního univerzitního kurzu"
+        },
+        "hi": {
+          "name": "प्रायिकता सिद्धांत",
+          "description": "एक मानक विश्वविद्यालय पाठ्यक्रम के अनुसार गणना सिद्धांतों और सशर्त प्रायिकता से लेकर यादृच्छिक चर, बंटन और सीमा प्रमेयों तक प्रायिकता की गणितीय नींव में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "نظرية الاحتمالات",
+          "description": "أتقن الأسس الرياضية للاحتمالات، من مبادئ العدّ والاحتمال الشرطي إلى المتغيرات العشوائية والتوزيعات ونظريات النهاية، وفقاً لمنهج جامعي معياري"
+        }
+      },
+      "category": "Mathematics",
+      "iconEmoji": "🎯",
+      "iconImage": "assets/roadmaps/icons/probability-theory.png",
+      "estimatedHours": 15,
+      "difficulty": "Intermediate",
+      "tags": [
+        "probability",
+        "mathematics",
+        "statistics",
+        "random variables",
+        "distributions",
+        "Bayes theorem",
+        "combinatorics",
+        "stochastic",
+        "STEM"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 32
+    },
+    {
+      "id": "introduction-to-astronomy",
+      "translations": {
+        "en": {
+          "name": "Introduction to Astronomy",
+          "description": "Explore the universe from our solar system to distant galaxies, covering celestial mechanics, stellar evolution, and cosmology in a standard university astronomy course"
+        },
+        "ru": {
+          "name": "Введение в астрономию",
+          "description": "Исследуйте Вселенную от Солнечной системы до далёких галактик, изучая небесную механику, звёздную эволюцию и космологию в рамках стандартного университетского курса астрономии"
+        },
+        "zh": {
+          "name": "天文学导论",
+          "description": "从太阳系到遥远星系，全面探索宇宙，涵盖天体力学、恒星演化和宇宙学，遵循标准大学天文学课程体系"
+        },
+        "es": {
+          "name": "Introducción a la Astronomía",
+          "description": "Explora el universo desde nuestro sistema solar hasta las galaxias lejanas, abarcando la mecánica celeste, la evolución estelar y la cosmología en un curso universitario estándar de astronomía"
+        },
+        "de": {
+          "name": "Einführung in die Astronomie",
+          "description": "Erkunden Sie das Universum von unserem Sonnensystem bis zu fernen Galaxien, mit Himmelsmechanik, Sternentwicklung und Kosmologie in einem universitären Einführungskurs"
+        },
+        "fr": {
+          "name": "Introduction à l'astronomie",
+          "description": "Explorez le système solaire, les étoiles, les galaxies et la cosmologie en suivant un programme universitaire standard d'astronomie"
+        },
+        "ja": {
+          "name": "天文学入門",
+          "description": "太陽系、恒星、銀河、宇宙論を標準的な大学の天文学入門カリキュラムに沿って探究する"
+        },
+        "cs": {
+          "name": "Úvod do astronomie",
+          "description": "Prozkoumejte sluneční soustavu, hvězdy, galaxie a vesmír v rámci úvodního kurzu astronomie"
+        },
+        "hi": {
+          "name": "खगोल विज्ञान का परिचय",
+          "description": "एक मानक विश्वविद्यालय खगोल विज्ञान पाठ्यक्रम में खगोलीय यांत्रिकी, तारकीय विकास और ब्रह्मांड विज्ञान को कवर करते हुए सौर मंडल से दूरस्थ आकाशगंगाओं तक ब्रह्मांड का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى علم الفلك",
+          "description": "استكشف الكون من نظامنا الشمسي إلى المجرات البعيدة، بما يشمل الميكانيكا السماوية وتطور النجوم وعلم الكونيات في مقرر جامعي معياري"
+        }
+      },
+      "category": "Science",
+      "iconEmoji": "🔭",
+      "iconImage": "assets/roadmaps/icons/introduction-to-astronomy.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "astronomy",
+        "space",
+        "planets",
+        "stars",
+        "galaxies",
+        "cosmology",
+        "solar system",
+        "universe",
+        "science"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 31
+    },
+    {
+      "id": "mobile-app-development",
+      "translations": {
+        "en": {
+          "name": "Mobile App Development",
+          "description": "Learn to build modern mobile applications from concept to deployment, covering UI design, platform APIs, and cross-platform frameworks in a comprehensive introductory course"
+        },
+        "ru": {
+          "name": "Разработка мобильных приложений",
+          "description": "Научитесь создавать современные мобильные приложения от концепции до публикации, охватывая дизайн интерфейсов, платформенные API и кроссплатформенные фреймворки в комплексном вводном курсе"
+        },
+        "zh": {
+          "name": "移动应用开发",
+          "description": "学习从概念到部署构建现代移动应用程序，涵盖UI设计、平台API和跨平台框架的综合入门课程"
+        },
+        "es": {
+          "name": "Desarrollo de Aplicaciones Móviles",
+          "description": "Aprende a construir aplicaciones móviles modernas desde el concepto hasta el despliegue, abarcando diseño de interfaz, APIs de plataforma y frameworks multiplataforma en un curso introductorio integral"
+        },
+        "de": {
+          "name": "Mobile App-Entwicklung",
+          "description": "Lernen Sie, moderne mobile Anwendungen von der Idee bis zur Veröffentlichung zu entwickeln, mit UI-Design, Plattform-APIs und Cross-Platform-Frameworks"
+        },
+        "fr": {
+          "name": "Développement d'applications mobiles",
+          "description": "Apprenez les bases du développement d'applications mobiles, de la conception d'interface à la programmation et au déploiement"
+        },
+        "ja": {
+          "name": "モバイルアプリ開発",
+          "description": "UI設計、アプリアーキテクチャ、クロスプラットフォーム開発を標準的なカリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Vývoj mobilních aplikací",
+          "description": "Naučte se navrhovat a vyvíjet mobilní aplikace pro iOS a Android od základů"
+        },
+        "hi": {
+          "name": "मोबाइल ऐप विकास",
+          "description": "UI डिज़ाइन, प्लेटफ़ॉर्म API और क्रॉस-प्लेटफ़ॉर्म फ़्रेमवर्क को कवर करते हुए अवधारणा से तैनाती तक आधुनिक मोबाइल एप्लिकेशन बनाना सीखें"
+        },
+        "ar": {
+          "name": "تطوير تطبيقات الهاتف المحمول",
+          "description": "تعلّم بناء تطبيقات الهاتف الحديثة من المفهوم إلى النشر، بما يشمل تصميم واجهة المستخدم وواجهات المنصة وأُطر العمل متعددة المنصات"
+        }
+      },
+      "category": "Technology",
+      "iconEmoji": "📲",
+      "iconImage": "assets/roadmaps/icons/mobile-app-development.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "mobile development",
+        "iOS",
+        "Android",
+        "Flutter",
+        "React Native",
+        "app design",
+        "programming",
+        "UI/UX"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 33
+    },
+    {
+      "id": "chinese-for-beginners",
+      "translations": {
+        "en": {
+          "name": "Mandarin Chinese for Beginners",
+          "description": "Build a solid foundation in Mandarin Chinese, from tones and pinyin to characters and basic conversation, following a standard first-semester university curriculum"
+        },
+        "ru": {
+          "name": "Китайский для начинающих",
+          "description": "Заложите прочную основу китайского языка — от тонов и пиньинь до иероглифов и базовой разговорной речи, следуя стандартной университетской программе первого семестра"
+        },
+        "zh": {
+          "name": "初级中文",
+          "description": "从声调、拼音到汉字和基础会话，按照标准大学第一学期课程体系，建立扎实的普通话基础"
+        },
+        "es": {
+          "name": "Chino mandarín para principiantes",
+          "description": "Construye una base sólida en chino mandarín, desde los tonos y el pinyin hasta los caracteres y la conversación básica, siguiendo un programa universitario estándar del primer semestre"
+        },
+        "de": {
+          "name": "Mandarin-Chinesisch für Anfänger",
+          "description": "Bauen Sie eine solide Grundlage in Mandarin-Chinesisch auf, von Tönen und Pinyin über Schriftzeichen bis zur grundlegenden Konversation, nach einem universitären Standardcurriculum des ersten Semesters"
+        },
+        "fr": {
+          "name": "Chinois pour débutants",
+          "description": "Construisez une base solide en chinois mandarin, de la prononciation et les caractères à la conversation quotidienne"
+        },
+        "ja": {
+          "name": "中国語入門",
+          "description": "声調とピンインから基本的な読み書きと会話まで、中国語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+        },
+        "cs": {
+          "name": "Čínština pro začátečníky",
+          "description": "Naučte se pinyin, základní znaky, gramatiku a konverzaci v mandarínské čínštině"
+        },
+        "hi": {
+          "name": "शुरुआती लोगों के लिए मंदारिन चीनी",
+          "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार स्वर और पिनयिन से लेकर अक्षरों और बुनियादी वार्तालाप तक मंदारिन चीनी भाषा की मज़बूत नींव बनाएँ"
+        },
+        "ar": {
+          "name": "الصينية الماندرينية للمبتدئين",
+          "description": "ابنِ أساساً متيناً في اللغة الصينية الماندرينية، من النغمات والبينيين إلى الأحرف والمحادثة الأساسية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+        }
+      },
+      "category": "Languages",
+      "iconEmoji": "🇨🇳",
+      "iconImage": "assets/roadmaps/icons/chinese-for-beginners.png",
+      "estimatedHours": 16,
+      "difficulty": "Beginner",
+      "tags": [
+        "chinese",
+        "mandarin",
+        "language learning",
+        "pinyin",
+        "characters",
+        "tones",
+        "grammar",
+        "vocabulary",
+        "beginner"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 34
+    },
+    {
+      "id": "introduction-to-literature",
+      "translations": {
+        "en": {
+          "name": "Introduction to Literature",
+          "description": "Explore the art of storytelling across fiction, poetry, and drama, developing critical reading skills and literary analysis techniques in a standard university literature survey course"
+        },
+        "ru": {
+          "name": "Введение в литературу",
+          "description": "Исследуйте искусство повествования в прозе, поэзии и драме, развивая навыки критического чтения и литературного анализа в рамках стандартного университетского обзорного курса литературы"
+        },
+        "zh": {
+          "name": "文学导论",
+          "description": "探索小说、诗歌和戏剧中的叙事艺术，在标准大学文学概论课程中培养批判性阅读能力和文学分析技巧"
+        },
+        "es": {
+          "name": "Introducción a la Literatura",
+          "description": "Explora el arte de la narrativa en la ficción, la poesía y el teatro, desarrollando habilidades de lectura crítica y técnicas de análisis literario en un curso universitario estándar de literatura"
+        },
+        "de": {
+          "name": "Einführung in die Literaturwissenschaft",
+          "description": "Erkunden Sie die Erzählkunst in Prosa, Lyrik und Drama und entwickeln Sie Fähigkeiten im kritischen Lesen und in der literarischen Analyse in einem universitären Einführungskurs"
+        },
+        "fr": {
+          "name": "Introduction à la littérature",
+          "description": "Étudiez les genres littéraires, l'analyse textuelle et les grandes œuvres de la littérature mondiale"
+        },
+        "ja": {
+          "name": "文学入門",
+          "description": "詩、散文、戯曲の読解と分析を標準的な大学の文学入門カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Úvod do literatury",
+          "description": "Prozkoumejte literární žánry, analytické techniky a klíčová díla světové literatury"
+        },
+        "hi": {
+          "name": "साहित्य का परिचय",
+          "description": "एक मानक विश्वविद्यालय साहित्य सर्वेक्षण पाठ्यक्रम में आलोचनात्मक पठन कौशल और साहित्यिक विश्लेषण तकनीकें विकसित करते हुए कथा, कविता और नाटक में कथा कला का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "مدخل إلى الأدب",
+          "description": "استكشف فن السرد في الرواية والشعر والمسرح، مع تطوير مهارات القراءة النقدية وتقنيات التحليل الأدبي في مقرر جامعي معياري"
+        }
+      },
+      "category": "Humanities",
+      "iconEmoji": "📚",
+      "iconImage": "assets/roadmaps/icons/introduction-to-literature.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "literature",
+        "fiction",
+        "poetry",
+        "drama",
+        "literary analysis",
+        "novels",
+        "writing",
+        "humanities"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 35
+    },
+    {
+      "id": "accounting-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Accounting Fundamentals",
+          "description": "Master the language of business, from double-entry bookkeeping and financial statements to ratio analysis and accounting standards, following a standard university introductory accounting curriculum"
+        },
+        "ru": {
+          "name": "Основы бухгалтерского учёта",
+          "description": "Освойте язык бизнеса — от двойной записи и финансовой отчётности до анализа коэффициентов и стандартов бухгалтерского учёта по программе университетского вводного курса"
+        },
+        "zh": {
+          "name": "会计学基础",
+          "description": "掌握商业语言，从复式记账法和财务报表到比率分析和会计准则，遵循标准大学会计入门课程体系"
+        },
+        "es": {
+          "name": "Fundamentos de Contabilidad",
+          "description": "Domina el lenguaje de los negocios, desde la partida doble y los estados financieros hasta el análisis de razones y las normas contables, siguiendo un programa universitario introductorio estándar de contabilidad"
+        },
+        "de": {
+          "name": "Grundlagen der Buchführung",
+          "description": "Meistern Sie die Sprache der Wirtschaft, von doppelter Buchführung und Jahresabschlüssen bis zur Kennzahlenanalyse und Rechnungslegungsstandards, nach einem universitären Einführungscurriculum"
+        },
+        "fr": {
+          "name": "Fondamentaux de la comptabilité",
+          "description": "Maîtrisez les principes comptables, les états financiers, la comptabilité en partie double et l'analyse financière"
+        },
+        "ja": {
+          "name": "会計学基礎",
+          "description": "財務諸表、簿記、原価計算、管理会計の基礎を標準的な大学の会計学カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Základy účetnictví",
+          "description": "Naučte se finanční účetnictví, účetní uzávěrku a analýzu finančních výkazů"
+        },
+        "hi": {
+          "name": "लेखांकन की मूल बातें",
+          "description": "एक मानक विश्वविद्यालय प्रारंभिक लेखांकन पाठ्यक्रम के अनुसार दोहरी प्रविष्टि बहीखाता और वित्तीय विवरणों से लेकर अनुपात विश्लेषण और लेखांकन मानकों तक व्यापार की भाषा में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "أساسيات المحاسبة",
+          "description": "أتقن لغة الأعمال، من القيد المزدوج والقوائم المالية إلى تحليل النسب والمعايير المحاسبية، وفقاً لمنهج جامعي تمهيدي معياري"
+        }
+      },
+      "category": "Business",
+      "iconEmoji": "📋",
+      "iconImage": "assets/roadmaps/icons/accounting-fundamentals.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "accounting",
+        "finance",
+        "bookkeeping",
+        "financial statements",
+        "debits and credits",
+        "balance sheet",
+        "business",
+        "GAAP"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 35
+    },
+    {
+      "id": "international-relations",
+      "translations": {
+        "en": {
+          "name": "International Relations",
+          "description": "Explore the dynamics of global politics, from diplomacy and conflict to international law and global governance, following a standard university international relations curriculum"
+        },
+        "ru": {
+          "name": "Международные отношения",
+          "description": "Исследуйте динамику мировой политики — от дипломатии и конфликтов до международного права и глобального управления, следуя стандартной университетской программе по международным отношениям"
+        },
+        "zh": {
+          "name": "国际关系",
+          "description": "探索全球政治的动态，从外交与冲突到国际法和全球治理，遵循标准大学国际关系课程体系"
+        },
+        "es": {
+          "name": "Relaciones Internacionales",
+          "description": "Explora las dinámicas de la política global, desde la diplomacia y el conflicto hasta el derecho internacional y la gobernanza global, siguiendo un programa universitario estándar de relaciones internacionales"
+        },
+        "de": {
+          "name": "Internationale Beziehungen",
+          "description": "Erkunden Sie die Dynamiken der Weltpolitik, von Diplomatie und Konflikten bis zu Völkerrecht und Global Governance, nach einem universitären Standardcurriculum"
+        },
+        "fr": {
+          "name": "Relations internationales",
+          "description": "Analysez les interactions entre États, les organisations internationales, les conflits et la coopération à l'échelle mondiale"
+        },
+        "ja": {
+          "name": "国際関係論",
+          "description": "国際政治、安全保障、国際機関、グローバルガバナンスを標準的な大学の国際関係カリキュラムに沿って学ぶ"
+        },
+        "cs": {
+          "name": "Mezinárodní vztahy",
+          "description": "Prozkoumejte teorie, aktéry a klíčové otázky současné mezinárodní politiky a globálního řádu"
+        },
+        "hi": {
+          "name": "अंतरराष्ट्रीय संबंध",
+          "description": "एक मानक विश्वविद्यालय अंतरराष्ट्रीय संबंध पाठ्यक्रम के अनुसार कूटनीति और संघर्ष से लेकर अंतरराष्ट्रीय कानून और वैश्विक शासन तक वैश्विक राजनीति की गतिशीलता का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "العلاقات الدولية",
+          "description": "استكشف ديناميكيات السياسة العالمية، من الدبلوماسية والنزاعات إلى القانون الدولي والحوكمة العالمية، وفقاً لمنهج جامعي معياري في العلاقات الدولية"
+        }
+      },
+      "category": "Social Sciences",
+      "iconEmoji": "🌐",
+      "iconImage": "assets/roadmaps/icons/international-relations.png",
+      "estimatedHours": 15,
+      "difficulty": "Beginner",
+      "tags": [
+        "international relations",
+        "diplomacy",
+        "global politics",
+        "foreign policy",
+        "international law",
+        "conflict",
+        "globalization",
+        "security"
+      ],
+      "sectionCount": 7,
+      "subtopicCount": 30
+    },
+    {
+      "id": "toefl-prep",
+      "translations": {
+        "en": {
+          "name": "TOEFL Prep",
+          "description": "Master the grammar, vocabulary, reading comprehension, and academic writing skills tested on the TOEFL iBT"
+        },
+        "ru": {
+          "name": "Подготовка к TOEFL",
+          "description": "Освойте грамматику, лексику, понимание текстов и академическое письмо для TOEFL iBT"
+        },
+        "zh": {
+          "name": "托福备考",
+          "description": "掌握托福iBT考试中测试的语法、词汇、阅读理解和学术写作技能"
+        },
+        "es": {
+          "name": "Preparación para el TOEFL",
+          "description": "Domina la gramática, el vocabulario, la comprensión lectora y las habilidades de escritura académica evaluadas en el TOEFL iBT"
+        },
+        "de": {
+          "name": "TOEFL-Vorbereitung",
+          "description": "Meistern Sie Grammatik, Wortschatz, Leseverständnis und akademische Schreibfähigkeiten für den TOEFL iBT"
+        },
+        "fr": {
+          "name": "Préparation au TOEFL",
+          "description": "Maîtrisez la grammaire, le vocabulaire, la compréhension écrite et la rédaction académique évalués au TOEFL iBT"
+        },
+        "ja": {
+          "name": "TOEFL対策",
+          "description": "TOEFL iBTで出題される文法、語彙、読解力、アカデミックライティングのスキルを習得する"
+        },
+        "cs": {
+          "name": "Příprava na TOEFL",
+          "description": "Komplexní příprava na test TOEFL iBT zahrnující čtení, poslech, mluvení a psaní s testovými strategiemi"
+        },
+        "hi": {
+          "name": "TOEFL तैयारी",
+          "description": "TOEFL iBT में परीक्षित व्याकरण, शब्दावली, पठन बोध और शैक्षणिक लेखन कौशल में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التحضير لاختبار TOEFL",
+          "description": "أتقن القواعد النحوية والمفردات والفهم القرائي ومهارات الكتابة الأكاديمية المُختبَرة في اختبار TOEFL iBT"
+        }
+      },
+      "category": "Exams",
+      "iconEmoji": "🎓",
+      "iconImage": "assets/roadmaps/icons/toefl-prep.png",
+      "estimatedHours": 50,
+      "difficulty": "Intermediate",
+      "tags": [
+        "TOEFL",
+        "English",
+        "language proficiency",
+        "iBT",
+        "academic English",
+        "test prep",
+        "ETS"
+      ],
+      "sectionCount": 5,
+      "subtopicCount": 16
+    },
+    {
+      "id": "ielts-prep",
+      "translations": {
+        "en": {
+          "name": "IELTS Prep",
+          "description": "Master the vocabulary, grammar, reading, and writing skills needed to achieve a high band score on the IELTS exam"
+        },
+        "ru": {
+          "name": "Подготовка к IELTS",
+          "description": "Освойте лексику, грамматику, чтение и письмо для высокого балла на экзамене IELTS"
+        },
+        "zh": {
+          "name": "雅思备考",
+          "description": "掌握在雅思考试中获得高分所需的词汇、语法、阅读和写作技能"
+        },
+        "es": {
+          "name": "Preparación para el IELTS",
+          "description": "Domina el vocabulario, la gramática, la lectura y la escritura necesarios para obtener una puntuación alta en el examen IELTS"
+        },
+        "de": {
+          "name": "IELTS-Vorbereitung",
+          "description": "Meistern Sie Wortschatz, Grammatik, Lese- und Schreibfähigkeiten, die für einen hohen Bandscore im IELTS erforderlich sind"
+        },
+        "fr": {
+          "name": "Préparation au IELTS",
+          "description": "Préparation complète au IELTS couvrant la compréhension orale, la lecture, l'écriture et l'expression orale"
+        },
+        "ja": {
+          "name": "IELTS対策",
+          "description": "IELTSのリーディング、ライティング、リスニング、スピーキングの4技能を総合的に対策する"
+        },
+        "cs": {
+          "name": "Příprava na IELTS",
+          "description": "Připravte se na test IELTS: čtení, poslech, psaní a mluvení s testovými strategiemi"
+        },
+        "hi": {
+          "name": "IELTS तैयारी",
+          "description": "IELTS परीक्षा में उच्च बैंड स्कोर प्राप्त करने के लिए आवश्यक शब्दावली, व्याकरण, पठन और लेखन कौशल में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التحضير لاختبار IELTS",
+          "description": "أتقن المفردات والقواعد والقراءة والكتابة اللازمة لتحقيق درجة عالية في اختبار IELTS"
+        }
+      },
+      "category": "Exams",
+      "iconEmoji": "🌍",
+      "iconImage": "assets/roadmaps/icons/ielts-prep.png",
+      "estimatedHours": 55,
+      "difficulty": "Intermediate",
+      "tags": [
+        "IELTS",
+        "English",
+        "language proficiency",
+        "British Council",
+        "academic English",
+        "test prep",
+        "immigration"
+      ],
+      "sectionCount": 5,
+      "subtopicCount": 16
+    },
+    {
+      "id": "sat-prep",
+      "translations": {
+        "en": {
+          "name": "SAT Prep",
+          "description": "Comprehensive preparation for the Digital SAT covering reading and writing, and math sections with proven strategies"
+        },
+        "ru": {
+          "name": "Подготовка к SAT",
+          "description": "Комплексная подготовка к цифровому SAT: чтение, письмо и математика с проверенными стратегиями"
+        },
+        "zh": {
+          "name": "SAT备考",
+          "description": "全面准备数字SAT考试，涵盖阅读与写作、数学部分及实用策略"
+        },
+        "es": {
+          "name": "Preparación para el SAT",
+          "description": "Preparación integral para el SAT Digital que abarca las secciones de lectura, escritura y matemáticas con estrategias comprobadas"
+        },
+        "de": {
+          "name": "SAT-Vorbereitung",
+          "description": "Umfassende Vorbereitung auf den digitalen SAT mit den Bereichen Lesen, Schreiben und Mathematik sowie bewährten Strategien"
+        },
+        "fr": {
+          "name": "Préparation au SAT",
+          "description": "Préparation complète au SAT numérique couvrant les sections lecture, écriture et mathématiques avec des stratégies éprouvées"
+        },
+        "ja": {
+          "name": "SAT対策",
+          "description": "デジタルSATの読解・作文セクションと数学セクションを実証済みの戦略で総合的に対策する"
+        },
+        "cs": {
+          "name": "Příprava na SAT",
+          "description": "Systematická příprava na test SAT zahrnující čtení, psaní a matematiku s testovými strategiemi"
+        },
+        "hi": {
+          "name": "SAT तैयारी",
+          "description": "सिद्ध रणनीतियों के साथ पठन और लेखन तथा गणित अनुभागों को कवर करते हुए डिजिटल SAT की व्यापक तैयारी"
+        },
+        "ar": {
+          "name": "التحضير لاختبار SAT",
+          "description": "تحضير شامل لاختبار SAT الرقمي يشمل أقسام القراءة والكتابة والرياضيات باستراتيجيات مثبتة الفعالية"
+        }
+      },
+      "category": "Exams",
+      "iconEmoji": "📝",
+      "iconImage": "assets/roadmaps/icons/sat-prep.png",
+      "estimatedHours": 65,
+      "difficulty": "Intermediate",
+      "tags": [
+        "SAT",
+        "college admissions",
+        "math",
+        "reading",
+        "writing",
+        "College Board",
+        "test prep",
+        "standardized test"
+      ],
+      "sectionCount": 5,
+      "subtopicCount": 18
+    },
+    {
+      "id": "gre-prep",
+      "translations": {
+        "en": {
+          "name": "GRE Prep",
+          "description": "Master the verbal reasoning, quantitative reasoning, and analytical writing skills tested on the GRE General Test"
+        },
+        "ru": {
+          "name": "Подготовка к GRE",
+          "description": "Освойте вербальное мышление, количественные навыки и аналитическое письмо для GRE General Test"
+        },
+        "zh": {
+          "name": "GRE备考",
+          "description": "掌握GRE通用考试中测试的语言推理、定量推理和分析写作技能"
+        },
+        "es": {
+          "name": "Preparación para el GRE",
+          "description": "Domina el razonamiento verbal, el razonamiento cuantitativo y la escritura analítica evaluados en el GRE General Test"
+        },
+        "de": {
+          "name": "GRE-Vorbereitung",
+          "description": "Meistern Sie verbales und quantitatives Denken sowie analytisches Schreiben für den GRE General Test"
+        },
+        "fr": {
+          "name": "Préparation au GRE",
+          "description": "Préparation complète au GRE couvrant le raisonnement verbal, quantitatif et la rédaction analytique avec des stratégies éprouvées"
+        },
+        "ja": {
+          "name": "GRE対策",
+          "description": "GREの言語推論、数量推論、分析的記述の各セクションを実証済みの戦略で総合的に対策する"
+        },
+        "cs": {
+          "name": "Příprava na GRE",
+          "description": "Komplexní příprava na GRE test zahrnující verbální, kvantitativní a analytickou sekci"
+        },
+        "hi": {
+          "name": "GRE तैयारी",
+          "description": "GRE सामान्य परीक्षा में परीक्षित मौखिक तर्क, मात्रात्मक तर्क और विश्लेषणात्मक लेखन कौशल में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التحضير لاختبار GRE",
+          "description": "أتقن الاستدلال اللفظي والكمّي والكتابة التحليلية المُختبَرة في اختبار GRE العام"
+        }
+      },
+      "category": "Exams",
+      "iconEmoji": "🎯",
+      "iconImage": "assets/roadmaps/icons/gre-prep.png",
+      "estimatedHours": 70,
+      "difficulty": "Advanced",
+      "tags": [
+        "GRE",
+        "graduate school",
+        "verbal reasoning",
+        "quantitative reasoning",
+        "analytical writing",
+        "ETS",
+        "test prep"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 17
+    },
+    {
+      "id": "mcat-prep",
+      "translations": {
+        "en": {
+          "name": "MCAT Prep",
+          "description": "Master the biology, chemistry, physics, psychology, and critical reasoning skills tested on the MCAT exam"
+        },
+        "ru": {
+          "name": "Подготовка к MCAT",
+          "description": "Освойте биологию, химию, физику, психологию и критическое мышление для экзамена MCAT"
+        },
+        "zh": {
+          "name": "MCAT备考",
+          "description": "掌握MCAT考试中测试的生物学、化学、物理、心理学和批判性推理技能"
+        },
+        "es": {
+          "name": "Preparación para el MCAT",
+          "description": "Domina la biología, la química, la física, la psicología y el razonamiento crítico evaluados en el examen MCAT"
+        },
+        "de": {
+          "name": "MCAT-Vorbereitung",
+          "description": "Meistern Sie Biologie, Chemie, Physik, Psychologie und kritisches Denken für die MCAT-Prüfung"
+        },
+        "fr": {
+          "name": "Préparation au MCAT",
+          "description": "Préparation complète au MCAT couvrant les sciences biologiques, physiques, le raisonnement et les sciences sociales"
+        },
+        "ja": {
+          "name": "MCAT対策",
+          "description": "MCATの生物・生化学、化学・物理、心理・社会学、批判的分析の各セクションを総合的に対策する"
+        },
+        "cs": {
+          "name": "Příprava na MCAT",
+          "description": "Systematická příprava na MCAT zahrnující přírodní vědy, psychologii a kritické myšlení"
+        },
+        "hi": {
+          "name": "MCAT तैयारी",
+          "description": "MCAT परीक्षा में परीक्षित जीवविज्ञान, रसायन विज्ञान, भौतिकी, मनोविज्ञान और आलोचनात्मक तर्क कौशल में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "التحضير لاختبار MCAT",
+          "description": "أتقن علم الأحياء والكيمياء والفيزياء وعلم النفس والاستدلال النقدي المُختبَرة في اختبار MCAT"
+        }
+      },
+      "category": "Exams",
+      "iconEmoji": "⚕️",
+      "iconImage": "assets/roadmaps/icons/mcat-prep.png",
+      "estimatedHours": 90,
+      "difficulty": "Advanced",
+      "tags": [
+        "MCAT",
+        "medical school",
+        "biology",
+        "chemistry",
+        "physics",
+        "psychology",
+        "pre-med",
+        "AAMC",
+        "test prep"
+      ],
+      "sectionCount": 6,
+      "subtopicCount": 17
+    }
+  ]
+}

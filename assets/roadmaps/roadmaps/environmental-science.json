@@ -1,0 +1,4243 @@
+{
+  "id": "environmental-science",
+  "translations": {
+    "en": {
+      "name": "Environmental Science",
+      "description": "Study the interactions between human societies and the natural environment, covering ecology, pollution, climate change, and sustainability"
+    },
+    "ru": {
+      "name": "Экология и охрана окружающей среды",
+      "description": "Изучите взаимодействие между человеческим обществом и природной средой, охватывая экологию, загрязнение, изменение климата и устойчивое развитие"
+    },
+    "zh": {
+      "name": "环境科学",
+      "description": "研究人类社会与自然环境之间的相互作用，涵盖生态学、污染、气候变化和可持续发展"
+    },
+    "es": {
+      "name": "Ciencias ambientales",
+      "description": "Estudie las interacciones entre las sociedades humanas y el medio natural, abarcando ecología, contaminación, cambio climático y sostenibilidad"
+    },
+    "de": {
+      "name": "Umweltwissenschaften",
+      "description": "Untersuchen Sie die Wechselwirkungen zwischen menschlichen Gesellschaften und der natürlichen Umwelt, einschließlich Ökologie, Umweltverschmutzung, Klimawandel und Nachhaltigkeit"
+    },
+    "fr": {
+      "name": "Sciences de l'environnement",
+      "description": "Étudiez les interactions entre les sociétés humaines et l'environnement naturel, en couvrant l'écologie, la pollution, le changement climatique et le développement durable"
+    },
+    "ja": {
+      "name": "環境科学",
+      "description": "人間社会と自然環境の相互作用を学び、生態学、汚染、気候変動、持続可能性を網羅する"
+    },
+    "cs": {
+      "name": "Environmentalistika",
+      "description": "Prozkoumejte ekosystemy Země, biodiverzitu, znečištění, klimatické změny a udržitelnost z vědecké perspektivy"
+    },
+    "hi": {
+      "name": "पर्यावरण विज्ञान",
+      "description": "पारिस्थितिकी तंत्रों, प्रदूषण, जलवायु परिवर्तन, प्राकृतिक संसाधनों और संधारणीयता के बीच संबंधों का अध्ययन करें ताकि आप समझ सकें कि मनुष्य पर्यावरण को कैसे प्रभावित करते हैं और उसकी रक्षा कैसे कर सकते हैं"
+    },
+    "ar": {
+      "name": "علوم البيئة",
+      "description": "دراسة التفاعلات بين المجتمعات البشرية والبيئة الطبيعية، تشمل علم البيئة والتلوث وتغيُّر المناخ والاستدامة"
+    }
+  },
+  "category": "Science",
+  "iconEmoji": "🌿",
+  "iconImage": "assets/roadmaps/icons/environmental-science.png",
+  "estimatedHours": 14,
+  "difficulty": "Beginner",
+  "tags": [
+    "environment",
+    "ecology",
+    "climate change",
+    "sustainability",
+    "pollution",
+    "conservation",
+    "biodiversity",
+    "natural resources",
+    "science"
+  ],
+  "sections": [
+    {
+      "id": "earth-systems-ecology",
+      "translations": {
+        "en": {
+          "name": "Earth Systems & Ecology",
+          "description": "Understand the Earth as an interconnected system and learn the foundational principles of ecology"
+        },
+        "ru": {
+          "name": "Системы Земли и экология",
+          "description": "Поймите Землю как взаимосвязанную систему и изучите фундаментальные принципы экологии"
+        },
+        "zh": {
+          "name": "地球系统与生态学",
+          "description": "将地球理解为一个相互关联的系统，学习生态学的基础原理"
+        },
+        "es": {
+          "name": "Sistemas terrestres y ecología",
+          "description": "Comprenda la Tierra como un sistema interconectado y aprenda los principios fundamentales de la ecología"
+        },
+        "de": {
+          "name": "Erdsysteme und Ökologie",
+          "description": "Verstehen Sie die Erde als vernetztes System und lernen Sie die grundlegenden Prinzipien der Ökologie kennen"
+        },
+        "fr": {
+          "name": "Systèmes terrestres et écologie",
+          "description": "Explorez les quatre systèmes terrestres, les biomes, les flux d'énergie et les dynamiques des populations et des communautés"
+        },
+        "ja": {
+          "name": "地球システムと生態学",
+          "description": "地球システムの仕組みと生態学的原理を学ぶ"
+        },
+        "cs": {
+          "name": "Zemské systémy a ekologie",
+          "description": "Pochopte, jak atmosféra, hydrosféra, litosféra a biosféra spolupůsobí v ekosystémech Země"
+        },
+        "hi": {
+          "name": "पृथ्वी प्रणालियों का परिचय",
+          "description": "पृथ्वी की परस्पर जुड़ी प्रणालियों - वायुमंडल, जलमंडल, स्थलमंडल और जैवमंडल - और पर्यावरण विज्ञान के मूल सिद्धांतों को समझें"
+        },
+        "ar": {
+          "name": "أنظمة الأرض وعلم البيئة",
+          "description": "فهم الأرض بوصفها نظاماً مترابطاً وتعلُّم المبادئ الأساسية لعلم البيئة"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "earth-spheres",
+          "translations": {
+            "en": {
+              "name": "Earth's Spheres",
+              "description": "Learn how the atmosphere, hydrosphere, lithosphere, and biosphere interact as a unified system",
+              "keyConcepts": [
+                "atmosphere",
+                "hydrosphere",
+                "lithosphere",
+                "biosphere",
+                "Earth system science"
+              ]
+            },
+            "ru": {
+              "name": "Оболочки Земли",
+              "description": "Изучите, как атмосфера, гидросфера, литосфера и биосфера взаимодействуют как единая система",
+              "keyConcepts": [
+                "атмосфера",
+                "гидросфера",
+                "литосфера",
+                "биосфера",
+                "наука о системе Земли"
+              ]
+            },
+            "zh": {
+              "name": "地球圈层",
+              "description": "学习大气圈、水圈、岩石圈和生物圈如何作为统一系统相互作用",
+              "keyConcepts": [
+                "大气圈",
+                "水圈",
+                "岩石圈",
+                "生物圈",
+                "地球系统科学"
+              ]
+            },
+            "es": {
+              "name": "Las esferas de la Tierra",
+              "description": "Aprenda cómo la atmósfera, la hidrósfera, la litósfera y la biósfera interactúan como un sistema unificado",
+              "keyConcepts": [
+                "atmósfera",
+                "hidrósfera",
+                "litósfera",
+                "biósfera",
+                "ciencia del sistema terrestre"
+              ]
+            },
+            "de": {
+              "name": "Die Sphären der Erde",
+              "description": "Lernen Sie, wie Atmosphäre, Hydrosphäre, Lithosphäre und Biosphäre als ein vernetztes System zusammenwirken",
+              "keyConcepts": [
+                "Atmosphäre",
+                "Hydrosphäre",
+                "Lithosphäre",
+                "Biosphäre",
+                "Erdsystemwissenschaft"
+              ]
+            },
+            "fr": {
+              "name": "Les sphères terrestres",
+              "description": "Comprenez l'atmosphère, l'hydrosphère, la géosphère et la biosphère, ainsi que leurs interactions",
+              "keyConcepts": [
+                "atmosphère",
+                "hydrosphère",
+                "lithosphère",
+                "biosphère",
+                "science du système terrestre"
+              ]
+            },
+            "ja": {
+              "name": "地球の圏域",
+              "description": "大気圏、水圏、岩石圏、生物圏の相互関係と地球システムの全体像を理解する",
+              "keyConcepts": [
+                "大気圏",
+                "水圏",
+                "岩石圏",
+                "生物圏",
+                "地球システム科学"
+              ]
+            },
+            "cs": {
+              "name": "Zemské sféry",
+              "description": "Pochopte, jak atmosféra, hydrosféra, litosféra a biosféra spolupůsobí jako jednotný systém",
+              "keyConcepts": [
+                "atmosféra",
+                "hydrosféra",
+                "litosféra",
+                "biosféra",
+                "věda o systému Země"
+              ]
+            },
+            "hi": {
+              "name": "पर्यावरण विज्ञान क्या है?",
+              "description": "पर्यावरण विज्ञान के दायरे, इतिहास और अंतःविषय प्रकृति का परिचय",
+              "keyConcepts": [
+                "वायुमंडल",
+                "जलमंडल",
+                "स्थलमंडल",
+                "जैवमंडल",
+                "पृथ्वी प्रणाली विज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "أغلفة الأرض",
+              "description": "استكشاف الغلاف الجوي والغلاف المائي والغلاف الصخري والغلاف الحيوي وكيفية تفاعلها معاً",
+              "keyConcepts": [
+                "الغلاف الجوي",
+                "الغلاف المائي",
+                "الغلاف الصخري",
+                "الغلاف الحيوي",
+                "علم نظام الأرض"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "atmosphere",
+            "hydrosphere",
+            "lithosphere",
+            "biosphere",
+            "Earth system science"
+          ]
+        },
+        {
+          "id": "ecosystems-biomes",
+          "translations": {
+            "en": {
+              "name": "Ecosystems & Biomes",
+              "description": "Explore the structure and function of ecosystems and the major biomes of the world",
+              "keyConcepts": [
+                "ecosystem structure",
+                "biomes",
+                "tundra",
+                "tropical rainforest",
+                "desert",
+                "grassland"
+              ]
+            },
+            "ru": {
+              "name": "Экосистемы и биомы",
+              "description": "Изучите структуру и функционирование экосистем и основные биомы мира",
+              "keyConcepts": [
+                "структура экосистемы",
+                "биомы",
+                "тундра",
+                "тропический дождевой лес",
+                "пустыня",
+                "степь"
+              ]
+            },
+            "zh": {
+              "name": "生态系统与生物群落",
+              "description": "探索生态系统的结构和功能以及世界主要生物群落",
+              "keyConcepts": [
+                "生态系统结构",
+                "生物群落",
+                "苔原",
+                "热带雨林",
+                "沙漠",
+                "草原"
+              ]
+            },
+            "es": {
+              "name": "Ecosistemas y biomas",
+              "description": "Explore la estructura y función de los ecosistemas y los principales biomas del mundo",
+              "keyConcepts": [
+                "estructura del ecosistema",
+                "biomas",
+                "tundra",
+                "selva tropical",
+                "desierto",
+                "pradera"
+              ]
+            },
+            "de": {
+              "name": "Ökosysteme und Biome",
+              "description": "Erkunden Sie Aufbau und Funktion von Ökosystemen und die wichtigsten Biome der Erde",
+              "keyConcepts": [
+                "Ökosystemstruktur",
+                "Biome",
+                "Tundra",
+                "tropischer Regenwald",
+                "Wüste",
+                "Grasland"
+              ]
+            },
+            "fr": {
+              "name": "Écosystèmes et biomes",
+              "description": "Explorez les grands biomes terrestres et aquatiques et leurs caractéristiques climatiques et biologiques",
+              "keyConcepts": [
+                "structure de l'écosystème",
+                "biomes",
+                "toundra",
+                "forêt tropicale humide",
+                "désert",
+                "prairie"
+              ]
+            },
+            "ja": {
+              "name": "生態系と生物群系",
+              "description": "主要な生態系の構造と世界の生物群系の特徴を学ぶ",
+              "keyConcepts": [
+                "生態系の構造",
+                "生物群系",
+                "ツンドラ",
+                "熱帯雨林",
+                "砂漠",
+                "草原"
+              ]
+            },
+            "cs": {
+              "name": "Ekosystémy a biomy",
+              "description": "Prozkoumejte strukturu a funkci ekosystémů a hlavní biomy světa",
+              "keyConcepts": [
+                "struktura ekosystému",
+                "biomy",
+                "tundra",
+                "tropický deštný prales",
+                "poušť",
+                "traviny"
+              ]
+            },
+            "hi": {
+              "name": "पृथ्वी की प्रणालियाँ और चक्र",
+              "description": "पृथ्वी की चार प्रमुख प्रणालियों और उनकी परस्पर क्रियाओं का अवलोकन",
+              "keyConcepts": [
+                "पारिस्थितिकी तंत्र संरचना",
+                "बायोम",
+                "टुंड्रा",
+                "उष्णकटिबंधीय वर्षावन",
+                "मरुस्थल",
+                "घासभूमि"
+              ]
+            },
+            "ar": {
+              "name": "الأنظمة البيئية والأقاليم الحيوية",
+              "description": "دراسة الأقاليم الحيوية الرئيسية في العالم وكيف يحدّد المناخ والجغرافيا توزيع الحياة",
+              "keyConcepts": [
+                "بنية النظام البيئي",
+                "الأقاليم الحيوية",
+                "التندرا",
+                "الغابات المطيرة الاستوائية",
+                "الصحراء",
+                "الأراضي العشبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "ecosystem structure",
+            "biomes",
+            "tundra",
+            "tropical rainforest",
+            "desert",
+            "grassland"
+          ]
+        },
+        {
+          "id": "energy-flow-nutrient-cycles",
+          "translations": {
+            "en": {
+              "name": "Energy Flow & Nutrient Cycles",
+              "description": "Understand how energy flows through food webs and how nutrients cycle through biogeochemical processes",
+              "keyConcepts": [
+                "food webs",
+                "trophic levels",
+                "carbon cycle",
+                "nitrogen cycle",
+                "phosphorus cycle"
+              ]
+            },
+            "ru": {
+              "name": "Поток энергии и круговорот веществ",
+              "description": "Поймите, как энергия проходит через пищевые сети и как питательные вещества циркулируют через биогеохимические процессы",
+              "keyConcepts": [
+                "пищевые сети",
+                "трофические уровни",
+                "углеродный цикл",
+                "азотный цикл",
+                "фосфорный цикл"
+              ]
+            },
+            "zh": {
+              "name": "能量流动与养分循环",
+              "description": "理解能量如何通过食物网流动以及营养物质如何通过生物地球化学过程循环",
+              "keyConcepts": [
+                "食物网",
+                "营养级",
+                "碳循环",
+                "氮循环",
+                "磷循环"
+              ]
+            },
+            "es": {
+              "name": "Flujo de energía y ciclos de nutrientes",
+              "description": "Comprenda cómo la energía fluye a través de las redes tróficas y cómo los nutrientes circulan mediante procesos biogeoquímicos",
+              "keyConcepts": [
+                "redes tróficas",
+                "niveles tróficos",
+                "ciclo del carbono",
+                "ciclo del nitrógeno",
+                "ciclo del fósforo"
+              ]
+            },
+            "de": {
+              "name": "Energiefluss und Nährstoffkreisläufe",
+              "description": "Verstehen Sie, wie Energie durch Nahrungsnetze fließt und Nährstoffe durch biogeochemische Prozesse zirkulieren",
+              "keyConcepts": [
+                "Nahrungsnetze",
+                "trophische Ebenen",
+                "Kohlenstoffkreislauf",
+                "Stickstoffkreislauf",
+                "Phosphorkreislauf"
+              ]
+            },
+            "fr": {
+              "name": "Flux d'énergie et cycles des nutriments",
+              "description": "Apprenez comment l'énergie circule et les nutriments se recyclent dans les écosystèmes à travers les réseaux trophiques et les cycles biogéochimiques",
+              "keyConcepts": [
+                "réseaux trophiques",
+                "niveaux trophiques",
+                "cycle du carbone",
+                "cycle de l'azote",
+                "cycle du phosphore"
+              ]
+            },
+            "ja": {
+              "name": "エネルギーの流れと栄養循環",
+              "description": "生態系におけるエネルギーの流れと栄養素の循環の仕組みを理解する",
+              "keyConcepts": [
+                "食物網",
+                "栄養段階",
+                "炭素循環",
+                "窒素循環",
+                "リン循環"
+              ]
+            },
+            "cs": {
+              "name": "Tok energie a koloběh živin",
+              "description": "Pochopte, jak energie proudí potravními sítěmi a jak živiny kolují biogeochemickými procesy",
+              "keyConcepts": [
+                "potravní sítě",
+                "trofické úrovně",
+                "uhlíkový cyklus",
+                "dusíkový cyklus",
+                "fosforový cyklus"
+              ]
+            },
+            "hi": {
+              "name": "जैव-भू-रासायनिक चक्र",
+              "description": "कार्बन, नाइट्रोजन, फॉस्फोरस और जल चक्रों को समझें जो जीवन को बनाए रखते हैं",
+              "keyConcepts": [
+                "खाद्य जाल",
+                "पोषण स्तर",
+                "कार्बन चक्र",
+                "नाइट्रोजन चक्र",
+                "फॉस्फोरस चक्र"
+              ]
+            },
+            "ar": {
+              "name": "تدفُّق الطاقة ودورات المغذيات",
+              "description": "فهم كيفية انتقال الطاقة عبر الأنظمة البيئية والدورات البيوجيوكيميائية الأساسية",
+              "keyConcepts": [
+                "الشبكات الغذائية",
+                "المستويات الغذائية",
+                "دورة الكربون",
+                "دورة النيتروجين",
+                "دورة الفوسفور"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "food webs",
+            "trophic levels",
+            "carbon cycle",
+            "nitrogen cycle",
+            "phosphorus cycle"
+          ]
+        },
+        {
+          "id": "population-community-ecology",
+          "translations": {
+            "en": {
+              "name": "Population & Community Ecology",
+              "description": "Study population dynamics, species interactions, and how communities change over time through succession",
+              "keyConcepts": [
+                "population growth",
+                "carrying capacity",
+                "ecological succession",
+                "symbiosis",
+                "competition"
+              ]
+            },
+            "ru": {
+              "name": "Популяционная и биоценотическая экология",
+              "description": "Изучите динамику популяций, межвидовые взаимодействия и как сообщества изменяются со временем через сукцессию",
+              "keyConcepts": [
+                "рост популяции",
+                "ёмкость среды",
+                "экологическая сукцессия",
+                "симбиоз",
+                "конкуренция"
+              ]
+            },
+            "zh": {
+              "name": "种群与群落生态学",
+              "description": "研究种群动态、物种相互作用以及群落如何通过演替随时间变化",
+              "keyConcepts": [
+                "种群增长",
+                "环境容纳量",
+                "生态演替",
+                "共生",
+                "竞争"
+              ]
+            },
+            "es": {
+              "name": "Ecología de poblaciones y comunidades",
+              "description": "Estudie la dinámica poblacional, las interacciones entre especies y cómo las comunidades cambian con el tiempo mediante la sucesión",
+              "keyConcepts": [
+                "crecimiento poblacional",
+                "capacidad de carga",
+                "sucesión ecológica",
+                "simbiosis",
+                "competencia"
+              ]
+            },
+            "de": {
+              "name": "Populations- und Gemeinschaftsökologie",
+              "description": "Untersuchen Sie Populationsdynamik, Arteninteraktionen und wie sich Lebensgemeinschaften durch Sukzession über die Zeit verändern",
+              "keyConcepts": [
+                "Populationswachstum",
+                "Tragfähigkeit",
+                "ökologische Sukzession",
+                "Symbiose",
+                "Konkurrenz"
+              ]
+            },
+            "fr": {
+              "name": "Écologie des populations et des communautés",
+              "description": "Étudiez la dynamique des populations, les interactions entre espèces et les facteurs qui contrôlent la structure des communautés",
+              "keyConcepts": [
+                "croissance démographique",
+                "capacité de charge",
+                "succession écologique",
+                "symbiose",
+                "compétition"
+              ]
+            },
+            "ja": {
+              "name": "個体群と群集の生態学",
+              "description": "個体群動態と生物群集における種間相互作用を学ぶ",
+              "keyConcepts": [
+                "個体群の成長",
+                "環境収容力",
+                "生態遷移",
+                "共生",
+                "競争"
+              ]
+            },
+            "cs": {
+              "name": "Populační a společenstevní ekologie",
+              "description": "Studujte populační dynamiku, mezidruhové interakce a jak se společenstva mění v čase díky sukcesi",
+              "keyConcepts": [
+                "populační růst",
+                "únosná kapacita",
+                "ekologická sukcese",
+                "symbióza",
+                "kompetice"
+              ]
+            },
+            "hi": {
+              "name": "वैज्ञानिक विधि और पर्यावरण अध्ययन",
+              "description": "पर्यावरण अनुसंधान में वैज्ञानिक विधि और प्रायोगिक डिज़ाइन का अनुप्रयोग",
+              "keyConcepts": [
+                "जनसंख्या वृद्धि",
+                "वहन क्षमता",
+                "पारिस्थितिक अनुक्रमण",
+                "सहजीविता",
+                "प्रतिस्पर्धा"
+              ]
+            },
+            "ar": {
+              "name": "بيئة الجماعات والمجتمعات",
+              "description": "تعلُّم ديناميكيات أعداد الكائنات الحية وتفاعلات الأنواع داخل المجتمعات البيئية",
+              "keyConcepts": [
+                "النمو السكاني",
+                "السعة الاستيعابية",
+                "التعاقب البيئي",
+                "التكافل",
+                "التنافس"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "population growth",
+            "carrying capacity",
+            "ecological succession",
+            "symbiosis",
+            "competition"
+          ]
+        },
+        {
+          "id": "ecological-footprint",
+          "translations": {
+            "en": {
+              "name": "Ecological Footprint",
+              "description": "Learn how to measure human impact on the environment using the ecological footprint concept",
+              "keyConcepts": [
+                "ecological footprint",
+                "biocapacity",
+                "overshoot",
+                "resource consumption",
+                "sustainability indicators"
+              ]
+            },
+            "ru": {
+              "name": "Экологический след",
+              "description": "Узнайте, как измерить воздействие человека на окружающую среду с помощью концепции экологического следа",
+              "keyConcepts": [
+                "экологический след",
+                "биоёмкость",
+                "экологический перерасход",
+                "потребление ресурсов",
+                "показатели устойчивости"
+              ]
+            },
+            "zh": {
+              "name": "生态足迹",
+              "description": "学习如何使用生态足迹概念衡量人类对环境的影响",
+              "keyConcepts": [
+                "生态足迹",
+                "生物承载力",
+                "生态超载",
+                "资源消耗",
+                "可持续性指标"
+              ]
+            },
+            "es": {
+              "name": "Huella ecológica",
+              "description": "Aprenda a medir el impacto humano sobre el medio ambiente utilizando el concepto de huella ecológica",
+              "keyConcepts": [
+                "huella ecológica",
+                "biocapacidad",
+                "sobregiro ecológico",
+                "consumo de recursos",
+                "indicadores de sostenibilidad"
+              ]
+            },
+            "de": {
+              "name": "Ökologischer Fußabdruck",
+              "description": "Lernen Sie, den menschlichen Einfluss auf die Umwelt mithilfe des Konzepts des ökologischen Fußabdrucks zu messen",
+              "keyConcepts": [
+                "ökologischer Fußabdruck",
+                "Biokapazität",
+                "ökologische Überlastung",
+                "Ressourcenverbrauch",
+                "Nachhaltigkeitsindikatoren"
+              ]
+            },
+            "fr": {
+              "name": "Empreinte écologique",
+              "description": "Comprenez le concept d'empreinte écologique, la biocapacité et les indicateurs de durabilité environnementale",
+              "keyConcepts": [
+                "empreinte écologique",
+                "biocapacité",
+                "dépassement écologique",
+                "consommation de ressources",
+                "indicateurs de durabilité"
+              ]
+            },
+            "ja": {
+              "name": "エコロジカル・フットプリント",
+              "description": "人間の環境への影響を測定するエコロジカル・フットプリントの概念を理解する",
+              "keyConcepts": [
+                "エコロジカル・フットプリント",
+                "生物生産力",
+                "オーバーシュート",
+                "資源消費",
+                "持続可能性指標"
+              ]
+            },
+            "cs": {
+              "name": "Ekologická stopa",
+              "description": "Naučte se měřit dopad lidské činnosti na životní prostředí pomocí konceptu ekologické stopy",
+              "keyConcepts": [
+                "ekologická stopa",
+                "biokapacita",
+                "ekologický přestřelek",
+                "spotřeba zdrojů",
+                "ukazatele udržitelnosti"
+              ]
+            },
+            "hi": {
+              "name": "मानव-पर्यावरण अंतःक्रिया",
+              "description": "मानव सभ्यता ने प्राकृतिक प्रणालियों को कैसे आकार दिया है इसकी जाँच",
+              "keyConcepts": [
+                "पारिस्थितिक पदचिह्न",
+                "जैव क्षमता",
+                "पारिस्थितिक अतिक्रमण",
+                "संसाधन उपभोग",
+                "संधारणीयता संकेतक"
+              ]
+            },
+            "ar": {
+              "name": "البصمة البيئية",
+              "description": "فهم مفهوم البصمة البيئية وقياس الأثر البشري على الموارد الطبيعية",
+              "keyConcepts": [
+                "البصمة البيئية",
+                "القدرة الحيوية",
+                "التجاوز البيئي",
+                "استهلاك الموارد",
+                "مؤشرات الاستدامة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "ecological footprint",
+            "biocapacity",
+            "overshoot",
+            "resource consumption",
+            "sustainability indicators"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biodiversity-conservation",
+      "translations": {
+        "en": {
+          "name": "Biodiversity & Conservation",
+          "description": "Explore the variety of life on Earth, the threats to biodiversity, and strategies for conservation"
+        },
+        "ru": {
+          "name": "Биоразнообразие и охрана природы",
+          "description": "Изучите разнообразие жизни на Земле, угрозы биоразнообразию и стратегии охраны природы"
+        },
+        "zh": {
+          "name": "生物多样性与保护",
+          "description": "探索地球上生命的多样性、生物多样性面临的威胁以及保护策略"
+        },
+        "es": {
+          "name": "Biodiversidad y conservación",
+          "description": "Explore la variedad de la vida en la Tierra, las amenazas a la biodiversidad y las estrategias de conservación"
+        },
+        "de": {
+          "name": "Biodiversität und Naturschutz",
+          "description": "Erkunden Sie die Vielfalt des Lebens auf der Erde, die Bedrohungen der Biodiversität und Strategien zu ihrem Schutz"
+        },
+        "fr": {
+          "name": "Biodiversité et conservation",
+          "description": "Examinez les niveaux de biodiversité, les menaces qui pèsent sur elle et les stratégies de conservation pour protéger les espèces et les habitats"
+        },
+        "ja": {
+          "name": "生物多様性と保全",
+          "description": "生物多様性の重要性、脅威、保全戦略を学ぶ"
+        },
+        "cs": {
+          "name": "Biodiverzita a ochrana přírody",
+          "description": "Prozkoumejte rozmanitost života na Zemi, hrozby pro druhy a strategie ochrany přírody"
+        },
+        "hi": {
+          "name": "पारिस्थितिकी और पारिस्थितिकी तंत्र",
+          "description": "पारिस्थितिकी तंत्र की संरचना, ऊर्जा प्रवाह, खाद्य जाल और जैव विविधता के सिद्धांतों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "التنوع الحيوي والمحافظة عليه",
+          "description": "استكشاف غنى الحياة على الأرض والتهديدات التي تواجه التنوع الحيوي واستراتيجيات صونه"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "levels-of-biodiversity",
+          "translations": {
+            "en": {
+              "name": "Levels of Biodiversity",
+              "description": "Understand genetic, species, and ecosystem diversity and why each level matters",
+              "keyConcepts": [
+                "genetic diversity",
+                "species diversity",
+                "ecosystem diversity",
+                "biodiversity hotspots"
+              ]
+            },
+            "ru": {
+              "name": "Уровни биоразнообразия",
+              "description": "Поймите генетическое, видовое и экосистемное разнообразие и значение каждого уровня",
+              "keyConcepts": [
+                "генетическое разнообразие",
+                "видовое разнообразие",
+                "экосистемное разнообразие",
+                "очаги биоразнообразия"
+              ]
+            },
+            "zh": {
+              "name": "生物多样性的层次",
+              "description": "理解基因多样性、物种多样性和生态系统多样性以及每个层次的重要性",
+              "keyConcepts": [
+                "遗传多样性",
+                "物种多样性",
+                "生态系统多样性",
+                "生物多样性热点"
+              ]
+            },
+            "es": {
+              "name": "Niveles de biodiversidad",
+              "description": "Comprenda la diversidad genética, de especies y de ecosistemas y por qué cada nivel es importante",
+              "keyConcepts": [
+                "diversidad genética",
+                "diversidad de especies",
+                "diversidad de ecosistemas",
+                "puntos calientes de biodiversidad"
+              ]
+            },
+            "de": {
+              "name": "Ebenen der Biodiversität",
+              "description": "Verstehen Sie genetische, Arten- und Ökosystemvielfalt und warum jede Ebene von Bedeutung ist",
+              "keyConcepts": [
+                "genetische Vielfalt",
+                "Artenvielfalt",
+                "Ökosystemvielfalt",
+                "Biodiversitäts-Hotspots"
+              ]
+            },
+            "fr": {
+              "name": "Niveaux de biodiversité",
+              "description": "Explorez la biodiversité génétique, spécifique et écosystémique et les méthodes de mesure de la diversité biologique",
+              "keyConcepts": [
+                "diversité génétique",
+                "diversité des espèces",
+                "diversité des écosystèmes",
+                "points chauds de biodiversité"
+              ]
+            },
+            "ja": {
+              "name": "生物多様性のレベル",
+              "description": "遺伝的多様性、種の多様性、生態系の多様性の各レベルを理解する",
+              "keyConcepts": [
+                "遺伝的多様性",
+                "種の多様性",
+                "生態系の多様性",
+                "生物多様性ホットスポット"
+              ]
+            },
+            "cs": {
+              "name": "Úrovně biodiverzity",
+              "description": "Pochopte genetickou, druhovou a ekosystémovou diverzitu a proč je každá úroveň důležitá",
+              "keyConcepts": [
+                "genetická diverzita",
+                "druhová diverzita",
+                "ekosystémová diverzita",
+                "ohniska biodiverzity"
+              ]
+            },
+            "hi": {
+              "name": "पारिस्थितिकी तंत्र की संरचना",
+              "description": "पारिस्थितिकी तंत्र के जैविक और अजैविक घटकों को समझें",
+              "keyConcepts": [
+                "आनुवंशिक विविधता",
+                "प्रजाति विविधता",
+                "पारिस्थितिकी तंत्र विविधता",
+                "जैव विविधता हॉटस्पॉट"
+              ]
+            },
+            "ar": {
+              "name": "مستويات التنوع الحيوي",
+              "description": "فهم مستويات التنوع الحيوي الجيني والنوعي والنظامي وأهميته للكوكب",
+              "keyConcepts": [
+                "التنوع الجيني",
+                "تنوع الأنواع",
+                "تنوع النظم البيئية",
+                "بؤر التنوع البيولوجي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "genetic diversity",
+            "species diversity",
+            "ecosystem diversity",
+            "biodiversity hotspots"
+          ]
+        },
+        {
+          "id": "threats-to-biodiversity",
+          "translations": {
+            "en": {
+              "name": "Threats to Biodiversity",
+              "description": "Examine the major threats including habitat destruction, invasive species, overexploitation, and pollution",
+              "keyConcepts": [
+                "habitat destruction",
+                "invasive species",
+                "overexploitation",
+                "pollution",
+                "mass extinction"
+              ]
+            },
+            "ru": {
+              "name": "Угрозы биоразнообразию",
+              "description": "Рассмотрите основные угрозы, включая разрушение среды обитания, инвазивные виды, чрезмерную эксплуатацию и загрязнение",
+              "keyConcepts": [
+                "разрушение среды обитания",
+                "инвазивные виды",
+                "чрезмерная эксплуатация",
+                "загрязнение",
+                "массовое вымирание"
+              ]
+            },
+            "zh": {
+              "name": "生物多样性面临的威胁",
+              "description": "研究主要威胁，包括栖息地破坏、入侵物种、过度开发和污染",
+              "keyConcepts": [
+                "栖息地破坏",
+                "入侵物种",
+                "过度开发",
+                "污染",
+                "大规模灭绝"
+              ]
+            },
+            "es": {
+              "name": "Amenazas a la biodiversidad",
+              "description": "Examine las principales amenazas, incluyendo la destrucción del hábitat, las especies invasoras, la sobreexplotación y la contaminación",
+              "keyConcepts": [
+                "destrucción del hábitat",
+                "especies invasoras",
+                "sobreexplotación",
+                "contaminación",
+                "extinción masiva"
+              ]
+            },
+            "de": {
+              "name": "Bedrohungen der Biodiversität",
+              "description": "Untersuchen Sie die Hauptbedrohungen einschließlich Lebensraumzerstörung, invasiver Arten, Übernutzung und Umweltverschmutzung",
+              "keyConcepts": [
+                "Lebensraumzerstörung",
+                "invasive Arten",
+                "Übernutzung",
+                "Umweltverschmutzung",
+                "Massenaussterben"
+              ]
+            },
+            "fr": {
+              "name": "Menaces pour la biodiversité",
+              "description": "Étudiez la perte d'habitat, les espèces invasives, la surexploitation, la pollution et le changement climatique comme menaces pour la biodiversité",
+              "keyConcepts": [
+                "destruction d'habitat",
+                "espèces invasives",
+                "surexploitation",
+                "pollution",
+                "extinction de masse"
+              ]
+            },
+            "ja": {
+              "name": "生物多様性への脅威",
+              "description": "生息地の喪失、外来種、乱獲など生物多様性を脅かす要因を学ぶ",
+              "keyConcepts": [
+                "生息地の破壊",
+                "侵略的外来種",
+                "過剰利用",
+                "汚染",
+                "大量絶滅"
+              ]
+            },
+            "cs": {
+              "name": "Hrozby pro biodiverzitu",
+              "description": "Prozkoumejte ztrátu stanovišť, invazní druhy, nadměrný lov a další příčiny úbytku druhů",
+              "keyConcepts": [
+                "ničení biotopů",
+                "invazní druhy",
+                "nadměrné využívání",
+                "znečištění",
+                "masové vymírání"
+              ]
+            },
+            "hi": {
+              "name": "ऊर्जा प्रवाह और पोषण स्तर",
+              "description": "पारिस्थितिकी तंत्र के पोषण स्तरों के माध्यम से ऊर्जा कैसे प्रवाहित होती है इसका अध्ययन करें",
+              "keyConcepts": [
+                "आवास विनाश",
+                "आक्रामक प्रजातियाँ",
+                "अत्यधिक दोहन",
+                "प्रदूषण",
+                "सामूहिक विलुप्ति"
+              ]
+            },
+            "ar": {
+              "name": "التهديدات التي تواجه التنوع الحيوي",
+              "description": "دراسة تدمير الموائل والأنواع الغازية والصيد الجائر والتلوث وتغيُّر المناخ",
+              "keyConcepts": [
+                "تدمير الموائل",
+                "الأنواع الغازية",
+                "الاستغلال المفرط",
+                "التلوث",
+                "الانقراض الجماعي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "habitat destruction",
+            "invasive species",
+            "overexploitation",
+            "pollution",
+            "mass extinction"
+          ]
+        },
+        {
+          "id": "conservation-strategies",
+          "translations": {
+            "en": {
+              "name": "Conservation Strategies",
+              "description": "Learn about protected areas, wildlife corridors, captive breeding, and community-based conservation",
+              "keyConcepts": [
+                "protected areas",
+                "wildlife corridors",
+                "captive breeding",
+                "community-based conservation",
+                "IUCN Red List"
+              ]
+            },
+            "ru": {
+              "name": "Стратегии охраны природы",
+              "description": "Узнайте об охраняемых территориях, экологических коридорах, разведении в неволе и природоохранной деятельности на уровне сообществ",
+              "keyConcepts": [
+                "охраняемые территории",
+                "экологические коридоры",
+                "разведение в неволе",
+                "общинная охрана природы",
+                "Красная книга МСОП"
+              ]
+            },
+            "zh": {
+              "name": "保护策略",
+              "description": "了解保护区、野生动物廊道、人工繁殖和社区参与式保护",
+              "keyConcepts": [
+                "保护区",
+                "野生动物走廊",
+                "人工繁殖",
+                "社区保护",
+                "IUCN红色名录"
+              ]
+            },
+            "es": {
+              "name": "Estrategias de conservación",
+              "description": "Conozca las áreas protegidas, los corredores biológicos, la cría en cautiverio y la conservación comunitaria",
+              "keyConcepts": [
+                "áreas protegidas",
+                "corredores ecológicos",
+                "cría en cautiverio",
+                "conservación comunitaria",
+                "Lista Roja de la UICN"
+              ]
+            },
+            "de": {
+              "name": "Naturschutzstrategien",
+              "description": "Lernen Sie Schutzgebiete, Wildtierkorridore, Nachzuchtprogramme und gemeindebasierten Naturschutz kennen",
+              "keyConcepts": [
+                "Schutzgebiete",
+                "Wildtierkorridore",
+                "Zucht in Gefangenschaft",
+                "gemeindebasierter Naturschutz",
+                "Rote Liste der IUCN"
+              ]
+            },
+            "fr": {
+              "name": "Stratégies de conservation",
+              "description": "Découvrez les aires protégées, les corridors écologiques, la restauration des habitats et les approches de conservation in situ et ex situ",
+              "keyConcepts": [
+                "aires protégées",
+                "corridors écologiques",
+                "élevage en captivité",
+                "conservation communautaire",
+                "Liste rouge de l'UICN"
+              ]
+            },
+            "ja": {
+              "name": "保全戦略",
+              "description": "生物多様性を守るための保護区、保全プログラム、持続可能な利用策を理解する",
+              "keyConcepts": [
+                "保護区",
+                "野生生物回廊",
+                "飼育下繁殖",
+                "地域主体の保全",
+                "IUCNレッドリスト"
+              ]
+            },
+            "cs": {
+              "name": "Strategie ochrany přírody",
+              "description": "Seznamte se s chráněnými územími, záchranným chovem a ekologickou obnovou",
+              "keyConcepts": [
+                "chráněná území",
+                "koridory pro volně žijící živočichy",
+                "chov v zajetí",
+                "ochrana založená na komunitách",
+                "Červený seznam IUCN"
+              ]
+            },
+            "hi": {
+              "name": "जैव विविधता और प्रजाति अंतःक्रिया",
+              "description": "जैव विविधता का महत्व और प्रजातियाँ एक-दूसरे से कैसे संबंधित हैं",
+              "keyConcepts": [
+                "संरक्षित क्षेत्र",
+                "वन्यजीव गलियारे",
+                "बंदी प्रजनन",
+                "समुदाय-आधारित संरक्षण",
+                "IUCN रेड लिस्ट"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجيات المحافظة",
+              "description": "تعلُّم مناهج حماية الأنواع والأنظمة البيئية من المحميات الطبيعية إلى التشريعات",
+              "keyConcepts": [
+                "المناطق المحمية",
+                "ممرات الحياة البرية",
+                "التربية في الأسر",
+                "الحفظ المجتمعي",
+                "القائمة الحمراء للاتحاد الدولي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "protected areas",
+            "wildlife corridors",
+            "captive breeding",
+            "community-based conservation",
+            "IUCN Red List"
+          ]
+        },
+        {
+          "id": "endangered-species-extinction",
+          "translations": {
+            "en": {
+              "name": "Endangered Species & Extinction",
+              "description": "Study the causes and consequences of species extinction and efforts to protect endangered species",
+              "keyConcepts": [
+                "endangered species",
+                "extinction rate",
+                "biodiversity loss",
+                "Endangered Species Act",
+                "rewilding"
+              ]
+            },
+            "ru": {
+              "name": "Исчезающие виды и вымирание",
+              "description": "Изучите причины и последствия вымирания видов и усилия по защите исчезающих видов",
+              "keyConcepts": [
+                "исчезающие виды",
+                "скорость вымирания",
+                "потеря биоразнообразия",
+                "Закон об исчезающих видах",
+                "ревайлдинг"
+              ]
+            },
+            "zh": {
+              "name": "濒危物种与灭绝",
+              "description": "研究物种灭绝的原因和后果以及保护濒危物种的努力",
+              "keyConcepts": [
+                "濒危物种",
+                "灭绝速率",
+                "生物多样性丧失",
+                "《濒危物种法》",
+                "再野化"
+              ]
+            },
+            "es": {
+              "name": "Especies en peligro y extinción",
+              "description": "Estudie las causas y consecuencias de la extinción de especies y los esfuerzos para proteger las especies en peligro",
+              "keyConcepts": [
+                "especies en peligro",
+                "tasa de extinción",
+                "pérdida de biodiversidad",
+                "Ley de Especies en Peligro",
+                "rewilding"
+              ]
+            },
+            "de": {
+              "name": "Gefährdete Arten und Aussterben",
+              "description": "Untersuchen Sie die Ursachen und Folgen des Artensterbens und die Bemühungen zum Schutz gefährdeter Arten",
+              "keyConcepts": [
+                "bedrohte Arten",
+                "Aussterberate",
+                "Verlust der Biodiversität",
+                "Artenschutzgesetz",
+                "Rewilding"
+              ]
+            },
+            "fr": {
+              "name": "Espèces menacées et extinction",
+              "description": "Comprenez les catégories de la Liste rouge de l'UICN, les extinctions massives et les programmes de protection des espèces",
+              "keyConcepts": [
+                "espèces menacées",
+                "taux d'extinction",
+                "perte de biodiversité",
+                "Loi sur les espèces menacées",
+                "réensauvagement"
+              ]
+            },
+            "ja": {
+              "name": "絶滅危惧種と絶滅",
+              "description": "種の絶滅の歴史、現在の絶滅の危機、レッドリストについて学ぶ",
+              "keyConcepts": [
+                "絶滅危惧種",
+                "絶滅速度",
+                "生物多様性の喪失",
+                "絶滅危惧種法",
+                "再野生化"
+              ]
+            },
+            "cs": {
+              "name": "Ohrožené druhy a vymírání",
+              "description": "Studujte příčiny a důsledky vymírání druhů a snahy o ochranu ohrožených druhů",
+              "keyConcepts": [
+                "ohrožené druhy",
+                "míra vymírání",
+                "úbytek biodiverzity",
+                "zákon o ohrožených druzích",
+                "rewilding"
+              ]
+            },
+            "hi": {
+              "name": "जैवमंडल और बायोम",
+              "description": "विश्व के प्रमुख बायोमों और उनकी विशेषताओं का अन्वेषण करें",
+              "keyConcepts": [
+                "संकटग्रस्त प्रजातियाँ",
+                "विलुप्ति दर",
+                "जैव विविधता हानि",
+                "संकटग्रस्त प्रजाति अधिनियम",
+                "पुनर्वन्यीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الأنواع المهددة والانقراض",
+              "description": "فهم أسباب انقراض الأنواع والجهود المبذولة لحماية الأنواع المهددة",
+              "keyConcepts": [
+                "الأنواع المهددة بالانقراض",
+                "معدل الانقراض",
+                "فقدان التنوع البيولوجي",
+                "قانون الأنواع المهددة",
+                "إعادة التوحش"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "endangered species",
+            "extinction rate",
+            "biodiversity loss",
+            "Endangered Species Act",
+            "rewilding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water-resources-pollution",
+      "translations": {
+        "en": {
+          "name": "Water Resources & Pollution",
+          "description": "Examine freshwater and marine resources, water pollution sources, and strategies for clean water management"
+        },
+        "ru": {
+          "name": "Водные ресурсы и загрязнение",
+          "description": "Рассмотрите пресноводные и морские ресурсы, источники загрязнения воды и стратегии управления чистой водой"
+        },
+        "zh": {
+          "name": "水资源与水污染",
+          "description": "研究淡水和海洋资源、水污染来源以及清洁水管理策略"
+        },
+        "es": {
+          "name": "Recursos hídricos y contaminación",
+          "description": "Examine los recursos de agua dulce y marinos, las fuentes de contaminación del agua y las estrategias de gestión del agua limpia"
+        },
+        "de": {
+          "name": "Wasserressourcen und Verschmutzung",
+          "description": "Untersuchen Sie Süßwassersysteme, Wasserverschmutzung und die Herausforderungen der Aufrechterhaltung der Wasserqualität und -verfügbarkeit"
+        },
+        "fr": {
+          "name": "Ressources en eau et pollution",
+          "description": "Examinez le cycle hydrologique, les ressources en eau douce et les principales sources et effets de la pollution de l'eau"
+        },
+        "ja": {
+          "name": "水資源と水質汚染",
+          "description": "水循環、淡水資源、水質汚染の原因と対策を学ぶ"
+        },
+        "cs": {
+          "name": "Vodní zdroje a znečištění",
+          "description": "Pochopte koloběh vody, sladkovodní zdroje, znečištění vod a čištění odpadních vod"
+        },
+        "hi": {
+          "name": "जनसंख्या एवं समुदाय पारिस्थितिकी",
+          "description": "जनसंख्या गतिकी, वृद्धि पैटर्न और समुदाय अंतःक्रियाओं को समझें जो पारिस्थितिकी तंत्र को आकार देते हैं"
+        },
+        "ar": {
+          "name": "الموارد المائية والتلوث",
+          "description": "دراسة موارد المياه العذبة وأسباب التلوث المائي ومعالجته وإدارة الموارد المائية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "hydrological-cycle",
+          "translations": {
+            "en": {
+              "name": "The Hydrological Cycle",
+              "description": "Understand the water cycle and how water moves through the atmosphere, land, and oceans",
+              "keyConcepts": [
+                "evaporation",
+                "condensation",
+                "precipitation",
+                "runoff",
+                "groundwater"
+              ]
+            },
+            "ru": {
+              "name": "Гидрологический цикл",
+              "description": "Поймите круговорот воды и как вода перемещается через атмосферу, сушу и океаны",
+              "keyConcepts": [
+                "испарение",
+                "конденсация",
+                "осадки",
+                "поверхностный сток",
+                "грунтовые воды"
+              ]
+            },
+            "zh": {
+              "name": "水循环",
+              "description": "理解水循环以及水如何在大气、陆地和海洋之间运动",
+              "keyConcepts": [
+                "蒸发",
+                "凝结",
+                "降水",
+                "径流",
+                "地下水"
+              ]
+            },
+            "es": {
+              "name": "El ciclo hidrológico",
+              "description": "Comprenda el ciclo del agua y cómo el agua se mueve a través de la atmósfera, la tierra y los océanos",
+              "keyConcepts": [
+                "evaporación",
+                "condensación",
+                "precipitación",
+                "escorrentía",
+                "aguas subterráneas"
+              ]
+            },
+            "de": {
+              "name": "Der Wasserkreislauf",
+              "description": "Verstehen Sie den Wasserkreislauf und wie Wasser durch Atmosphäre, Land und Ozeane zirkuliert",
+              "keyConcepts": [
+                "Verdunstung",
+                "Kondensation",
+                "Niederschlag",
+                "Oberflächenabfluss",
+                "Grundwasser"
+              ]
+            },
+            "fr": {
+              "name": "Le cycle hydrologique",
+              "description": "Comprenez les processus d'évaporation, de précipitation, d'infiltration et de ruissellement qui constituent le cycle de l'eau",
+              "keyConcepts": [
+                "évaporation",
+                "condensation",
+                "précipitation",
+                "ruissellement",
+                "eaux souterraines"
+              ]
+            },
+            "ja": {
+              "name": "水循環",
+              "description": "水の循環過程と地球の水収支を理解する",
+              "keyConcepts": [
+                "蒸発",
+                "凝結",
+                "降水",
+                "流出",
+                "地下水"
+              ]
+            },
+            "cs": {
+              "name": "Hydrologický cyklus",
+              "description": "Pochopte koloběh vody a jak se voda pohybuje atmosférou, po souši a v oceánech",
+              "keyConcepts": [
+                "výpar",
+                "kondenzace",
+                "srážky",
+                "povrchový odtok",
+                "podzemní voda"
+              ]
+            },
+            "hi": {
+              "name": "जनसंख्या गतिकी",
+              "description": "जनसंख्या वृद्धि, वहन क्षमता और नियामक कारकों का अध्ययन करें",
+              "keyConcepts": [
+                "वाष्पीकरण",
+                "संघनन",
+                "वर्षण",
+                "अपवाह",
+                "भूजल"
+              ]
+            },
+            "ar": {
+              "name": "الدورة الهيدرولوجية",
+              "description": "فهم دورة الماء في الطبيعة ومراحلها من التبخر إلى الهطول والجريان",
+              "keyConcepts": [
+                "التبخر",
+                "التكاثف",
+                "الهطول",
+                "الجريان السطحي",
+                "المياه الجوفية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "evaporation",
+            "condensation",
+            "precipitation",
+            "runoff",
+            "groundwater"
+          ]
+        },
+        {
+          "id": "freshwater-resources",
+          "translations": {
+            "en": {
+              "name": "Freshwater Resources",
+              "description": "Explore the distribution and availability of freshwater, groundwater depletion, and water scarcity",
+              "keyConcepts": [
+                "freshwater distribution",
+                "aquifers",
+                "groundwater depletion",
+                "water scarcity",
+                "desalination"
+              ]
+            },
+            "ru": {
+              "name": "Пресноводные ресурсы",
+              "description": "Изучите распределение и доступность пресной воды, истощение подземных вод и дефицит воды",
+              "keyConcepts": [
+                "распределение пресной воды",
+                "водоносные горизонты",
+                "истощение грунтовых вод",
+                "дефицит воды",
+                "опреснение"
+              ]
+            },
+            "zh": {
+              "name": "淡水资源",
+              "description": "探索淡水的分布和可用性、地下水耗竭和水资源短缺",
+              "keyConcepts": [
+                "淡水分布",
+                "含水层",
+                "地下水耗竭",
+                "水资源短缺",
+                "海水淡化"
+              ]
+            },
+            "es": {
+              "name": "Recursos de agua dulce",
+              "description": "Explore la distribución y disponibilidad del agua dulce, el agotamiento de acuíferos y la escasez hídrica",
+              "keyConcepts": [
+                "distribución de agua dulce",
+                "acuíferos",
+                "agotamiento de aguas subterráneas",
+                "escasez de agua",
+                "desalinización"
+              ]
+            },
+            "de": {
+              "name": "Süßwasserressourcen",
+              "description": "Erkunden Sie die Verteilung und Verfügbarkeit von Süßwasser, die Grundwasserabsenkung und die Wasserknappheit",
+              "keyConcepts": [
+                "Süßwasserverteilung",
+                "Aquifere",
+                "Grundwasserabsenkung",
+                "Wasserknappheit",
+                "Entsalzung"
+              ]
+            },
+            "fr": {
+              "name": "Ressources en eau douce",
+              "description": "Étudiez la distribution de l'eau douce, les eaux souterraines, les aquifères et les défis liés à la rareté de l'eau",
+              "keyConcepts": [
+                "distribution d'eau douce",
+                "aquifères",
+                "épuisement des eaux souterraines",
+                "pénurie d'eau",
+                "dessalement"
+              ]
+            },
+            "ja": {
+              "name": "淡水資源",
+              "description": "地下水、帯水層、世界の淡水供給の課題を学ぶ",
+              "keyConcepts": [
+                "淡水の分布",
+                "帯水層",
+                "地下水の枯渇",
+                "水不足",
+                "淡水化"
+              ]
+            },
+            "cs": {
+              "name": "Sladkovodní zdroje",
+              "description": "Prozkoumejte rozložení a dostupnost sladké vody, úbytek podzemních vod a nedostatek vody",
+              "keyConcepts": [
+                "rozložení sladké vody",
+                "zvodně",
+                "vyčerpání podzemních vod",
+                "nedostatek vody",
+                "odsolování"
+              ]
+            },
+            "hi": {
+              "name": "मानव जनसंख्या वृद्धि",
+              "description": "मानव जनसंख्या के रुझान, जनसांख्यिकीय संक्रमण और पर्यावरणीय प्रभाव",
+              "keyConcepts": [
+                "मीठे पानी का वितरण",
+                "जलभृत",
+                "भूजल का ह्रास",
+                "जल की कमी",
+                "विलवणीकरण"
+              ]
+            },
+            "ar": {
+              "name": "موارد المياه العذبة",
+              "description": "دراسة المياه الجوفية والأنهار والبحيرات وإدارة الموارد المائية",
+              "keyConcepts": [
+                "توزيع المياه العذبة",
+                "الطبقات الحاملة للمياه",
+                "نضوب المياه الجوفية",
+                "شح المياه",
+                "تحلية المياه"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "freshwater distribution",
+            "aquifers",
+            "groundwater depletion",
+            "water scarcity",
+            "desalination"
+          ]
+        },
+        {
+          "id": "water-pollution",
+          "translations": {
+            "en": {
+              "name": "Water Pollution",
+              "description": "Identify the major sources and types of water pollution and their effects on aquatic ecosystems",
+              "keyConcepts": [
+                "point source pollution",
+                "nonpoint source pollution",
+                "eutrophication",
+                "heavy metals",
+                "pathogens"
+              ]
+            },
+            "ru": {
+              "name": "Загрязнение воды",
+              "description": "Определите основные источники и виды загрязнения воды и их влияние на водные экосистемы",
+              "keyConcepts": [
+                "точечное загрязнение",
+                "диффузное загрязнение",
+                "эвтрофикация",
+                "тяжёлые металлы",
+                "патогены"
+              ]
+            },
+            "zh": {
+              "name": "水污染",
+              "description": "识别水污染的主要来源和类型及其对水生生态系统的影响",
+              "keyConcepts": [
+                "点源污染",
+                "面源污染",
+                "富营养化",
+                "重金属",
+                "病原体"
+              ]
+            },
+            "es": {
+              "name": "Contaminación del agua",
+              "description": "Identifique las principales fuentes y tipos de contaminación del agua y sus efectos en los ecosistemas acuáticos",
+              "keyConcepts": [
+                "contaminación puntual",
+                "contaminación difusa",
+                "eutrofización",
+                "metales pesados",
+                "patógenos"
+              ]
+            },
+            "de": {
+              "name": "Wasserverschmutzung",
+              "description": "Identifizieren Sie die wichtigsten Quellen und Arten der Wasserverschmutzung und ihre Auswirkungen auf aquatische Ökosysteme",
+              "keyConcepts": [
+                "Punktquellenverschmutzung",
+                "diffuse Verschmutzung",
+                "Eutrophierung",
+                "Schwermetalle",
+                "Krankheitserreger"
+              ]
+            },
+            "fr": {
+              "name": "Pollution de l'eau",
+              "description": "Identifiez les sources ponctuelles et diffuses de pollution, les polluants courants et la manière dont la qualité de l'eau est mesurée",
+              "keyConcepts": [
+                "pollution ponctuelle",
+                "pollution diffuse",
+                "eutrophisation",
+                "métaux lourds",
+                "agents pathogènes"
+              ]
+            },
+            "ja": {
+              "name": "水質汚染",
+              "description": "点源・非点源汚染、富栄養化、水質基準について理解する",
+              "keyConcepts": [
+                "点源汚染",
+                "非点源汚染",
+                "富栄養化",
+                "重金属",
+                "病原体"
+              ]
+            },
+            "cs": {
+              "name": "Znečištění vod",
+              "description": "Identifikujte hlavní zdroje a typy znečištění vod a jejich dopady na vodní ekosystémy",
+              "keyConcepts": [
+                "bodové zdroje znečištění",
+                "plošné zdroje znečištění",
+                "eutrofizace",
+                "těžké kovy",
+                "patogeny"
+              ]
+            },
+            "hi": {
+              "name": "समुदाय पारिस्थितिकी",
+              "description": "प्रजाति अंतःक्रियाएँ, प्रतिस्पर्धा, परभक्षण और सहजीवन",
+              "keyConcepts": [
+                "बिंदु स्रोत प्रदूषण",
+                "अबिंदु स्रोत प्रदूषण",
+                "सुपोषण",
+                "भारी धातुएँ",
+                "रोगजनक"
+              ]
+            },
+            "ar": {
+              "name": "تلوث المياه",
+              "description": "فهم مصادر تلوث المياه وأنواعه وتأثيراته على الأنظمة البيئية والصحة البشرية",
+              "keyConcepts": [
+                "التلوث من مصادر محددة",
+                "التلوث من مصادر منتشرة",
+                "التخثث",
+                "المعادن الثقيلة",
+                "الكائنات الممرضة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "point source pollution",
+            "nonpoint source pollution",
+            "eutrophication",
+            "heavy metals",
+            "pathogens"
+          ]
+        },
+        {
+          "id": "water-treatment-management",
+          "translations": {
+            "en": {
+              "name": "Water Treatment & Management",
+              "description": "Learn about wastewater treatment processes and sustainable water management practices",
+              "keyConcepts": [
+                "wastewater treatment",
+                "water purification",
+                "water conservation",
+                "wetland restoration",
+                "integrated water management"
+              ]
+            },
+            "ru": {
+              "name": "Очистка и управление водными ресурсами",
+              "description": "Узнайте о процессах очистки сточных вод и устойчивых методах управления водными ресурсами",
+              "keyConcepts": [
+                "очистка сточных вод",
+                "водоподготовка",
+                "экономия воды",
+                "восстановление водно-болотных угодий",
+                "комплексное управление водными ресурсами"
+              ]
+            },
+            "zh": {
+              "name": "水处理与管理",
+              "description": "了解废水处理工艺和可持续水资源管理措施",
+              "keyConcepts": [
+                "废水处理",
+                "水净化",
+                "节约用水",
+                "湿地恢复",
+                "综合水资源管理"
+              ]
+            },
+            "es": {
+              "name": "Tratamiento y gestión del agua",
+              "description": "Conozca los procesos de tratamiento de aguas residuales y las prácticas de gestión sostenible del agua",
+              "keyConcepts": [
+                "tratamiento de aguas residuales",
+                "purificación del agua",
+                "conservación del agua",
+                "restauración de humedales",
+                "gestión integrada del agua"
+              ]
+            },
+            "de": {
+              "name": "Wasseraufbereitung und -management",
+              "description": "Lernen Sie Verfahren der Abwasserbehandlung und Praktiken des nachhaltigen Wassermanagements kennen",
+              "keyConcepts": [
+                "Abwasserbehandlung",
+                "Wasseraufbereitung",
+                "Wassersparen",
+                "Feuchtgebietsrenaturierung",
+                "integriertes Wasserressourcenmanagement"
+              ]
+            },
+            "fr": {
+              "name": "Traitement et gestion de l'eau",
+              "description": "Explorez les méthodes de traitement des eaux usées, les technologies de purification et les stratégies de gestion durable de l'eau",
+              "keyConcepts": [
+                "traitement des eaux usées",
+                "purification de l'eau",
+                "économie d'eau",
+                "restauration des zones humides",
+                "gestion intégrée de l'eau"
+              ]
+            },
+            "ja": {
+              "name": "水処理と管理",
+              "description": "上水処理、下水処理、持続可能な水資源管理を探る",
+              "keyConcepts": [
+                "下水処理",
+                "浄水",
+                "水資源の節約",
+                "湿地の再生",
+                "統合水資源管理"
+              ]
+            },
+            "cs": {
+              "name": "Úprava vody a hospodaření s vodou",
+              "description": "Seznamte se s procesy čištění odpadních vod a udržitelným hospodařením s vodními zdroji",
+              "keyConcepts": [
+                "čištění odpadních vod",
+                "úprava pitné vody",
+                "úspora vody",
+                "obnova mokřadů",
+                "integrované hospodaření s vodou"
+              ]
+            },
+            "hi": {
+              "name": "संरक्षण जीवविज्ञान",
+              "description": "लुप्तप्राय प्रजातियों और उनके आवासों की सुरक्षा के लिए रणनीतियाँ",
+              "keyConcepts": [
+                "अपशिष्ट जल उपचार",
+                "जल शोधन",
+                "जल संरक्षण",
+                "आर्द्रभूमि पुनर्स्थापन",
+                "एकीकृत जल प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "معالجة المياه وإدارتها",
+              "description": "تعلُّم تقنيات معالجة المياه وتنقيتها واستراتيجيات المحافظة على المياه المستدامة",
+              "keyConcepts": [
+                "معالجة مياه الصرف",
+                "تنقية المياه",
+                "ترشيد المياه",
+                "استعادة الأراضي الرطبة",
+                "الإدارة المتكاملة للموارد المائية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "wastewater treatment",
+            "water purification",
+            "water conservation",
+            "wetland restoration",
+            "integrated water management"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atmosphere-climate-change",
+      "translations": {
+        "en": {
+          "name": "Atmosphere & Climate Change",
+          "description": "Study the composition of the atmosphere, the greenhouse effect, and the science of global climate change"
+        },
+        "ru": {
+          "name": "Атмосфера и изменение климата",
+          "description": "Изучите состав атмосферы, парниковый эффект и науку о глобальном изменении климата"
+        },
+        "zh": {
+          "name": "大气与气候变化",
+          "description": "研究大气的组成、温室效应以及全球气候变化的科学"
+        },
+        "es": {
+          "name": "Atmósfera y cambio climático",
+          "description": "Estudie la composición de la atmósfera, el efecto invernadero y la ciencia del cambio climático global"
+        },
+        "de": {
+          "name": "Atmosphäre und Klimawandel",
+          "description": "Untersuchen Sie die Zusammensetzung der Atmosphäre, den Treibhauseffekt und die Wissenschaft des globalen Klimawandels"
+        },
+        "fr": {
+          "name": "Atmosphère et changement climatique",
+          "description": "Comprenez la composition de l'atmosphère, l'effet de serre, les preuves et les impacts du changement climatique mondial"
+        },
+        "ja": {
+          "name": "大気と気候変動",
+          "description": "大気科学、気候システム、人為的気候変動を理解する"
+        },
+        "cs": {
+          "name": "Atmosféra a klimatické změny",
+          "description": "Prozkoumejte složení atmosféry, skleníkový efekt, globální oteplování a dopady změny klimatu"
+        },
+        "hi": {
+          "name": "जल और वायु संसाधन",
+          "description": "जल और वायु प्रदूषण के स्रोतों, प्रभावों और प्रबंधन रणनीतियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الغلاف الجوي وتغيُّر المناخ",
+          "description": "فهم تركيب الغلاف الجوي وملوثات الهواء وعلم تغيُّر المناخ واستراتيجيات التخفيف والتكيُّف"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "atmospheric-composition",
+          "translations": {
+            "en": {
+              "name": "Atmospheric Composition & Structure",
+              "description": "Learn about the layers and composition of Earth's atmosphere and their environmental significance",
+              "keyConcepts": [
+                "troposphere",
+                "stratosphere",
+                "ozone layer",
+                "atmospheric gases",
+                "air pressure"
+              ]
+            },
+            "ru": {
+              "name": "Состав и строение атмосферы",
+              "description": "Изучите слои и состав атмосферы Земли и их экологическое значение",
+              "keyConcepts": [
+                "тропосфера",
+                "стратосфера",
+                "озоновый слой",
+                "атмосферные газы",
+                "атмосферное давление"
+              ]
+            },
+            "zh": {
+              "name": "大气组成与结构",
+              "description": "了解地球大气层的层次和组成及其环境意义",
+              "keyConcepts": [
+                "对流层",
+                "平流层",
+                "臭氧层",
+                "大气成分",
+                "气压"
+              ]
+            },
+            "es": {
+              "name": "Composición y estructura atmosférica",
+              "description": "Aprenda sobre las capas y la composición de la atmósfera terrestre y su importancia ambiental",
+              "keyConcepts": [
+                "troposfera",
+                "estratosfera",
+                "capa de ozono",
+                "gases atmosféricos",
+                "presión atmosférica"
+              ]
+            },
+            "de": {
+              "name": "Zusammensetzung und Aufbau der Atmosphäre",
+              "description": "Lernen Sie die Schichten und die Zusammensetzung der Erdatmosphäre und ihre Umweltbedeutung kennen",
+              "keyConcepts": [
+                "Troposphäre",
+                "Stratosphäre",
+                "Ozonschicht",
+                "atmosphärische Gase",
+                "Luftdruck"
+              ]
+            },
+            "fr": {
+              "name": "Composition de l'atmosphère",
+              "description": "Apprenez les couches de l'atmosphère, la composition de l'air et le rôle des gaz trace",
+              "keyConcepts": [
+                "troposphère",
+                "stratosphère",
+                "couche d'ozone",
+                "gaz atmosphériques",
+                "pression atmosphérique"
+              ]
+            },
+            "ja": {
+              "name": "大気の組成と構造",
+              "description": "大気の層構造、化学組成、大気循環の基礎を学ぶ",
+              "keyConcepts": [
+                "対流圏",
+                "成層圏",
+                "オゾン層",
+                "大気組成",
+                "気圧"
+              ]
+            },
+            "cs": {
+              "name": "Složení atmosféry",
+              "description": "Pochopte vrstvy atmosféry, atmosférické plyny a jejich vliv na počasí a klima",
+              "keyConcepts": [
+                "troposféra",
+                "stratosféra",
+                "ozonová vrstva",
+                "atmosférické plyny",
+                "atmosférický tlak"
+              ]
+            },
+            "hi": {
+              "name": "जल संसाधन और प्रदूषण",
+              "description": "मीठे पानी के संसाधन, जल प्रदूषण के स्रोत और उपचार विधियाँ",
+              "keyConcepts": [
+                "क्षोभमंडल",
+                "समतापमंडल",
+                "ओजोन परत",
+                "वायुमंडलीय गैसें",
+                "वायुदाब"
+              ]
+            },
+            "ar": {
+              "name": "تركيب الغلاف الجوي وبنيته",
+              "description": "تعلُّم طبقات الغلاف الجوي وتركيبه الكيميائي ودوره في دعم الحياة",
+              "keyConcepts": [
+                "التروبوسفير",
+                "الستراتوسفير",
+                "طبقة الأوزون",
+                "الغازات الجوية",
+                "الضغط الجوي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "troposphere",
+            "stratosphere",
+            "ozone layer",
+            "atmospheric gases",
+            "air pressure"
+          ]
+        },
+        {
+          "id": "greenhouse-effect",
+          "translations": {
+            "en": {
+              "name": "The Greenhouse Effect",
+              "description": "Understand how greenhouse gases trap heat and the difference between the natural and enhanced greenhouse effect",
+              "keyConcepts": [
+                "greenhouse gases",
+                "CO2",
+                "methane",
+                "radiative forcing",
+                "global warming potential"
+              ]
+            },
+            "ru": {
+              "name": "Парниковый эффект",
+              "description": "Поймите, как парниковые газы удерживают тепло, и разницу между естественным и усиленным парниковым эффектом",
+              "keyConcepts": [
+                "парниковые газы",
+                "CO₂",
+                "метан",
+                "радиационное воздействие",
+                "потенциал глобального потепления"
+              ]
+            },
+            "zh": {
+              "name": "温室效应",
+              "description": "理解温室气体如何截留热量以及自然温室效应和增强温室效应之间的区别",
+              "keyConcepts": [
+                "温室气体",
+                "CO₂",
+                "甲烷",
+                "辐射强迫",
+                "全球变暖潜能值"
+              ]
+            },
+            "es": {
+              "name": "El efecto invernadero",
+              "description": "Comprenda cómo los gases de efecto invernadero retienen el calor y la diferencia entre el efecto invernadero natural y el intensificado",
+              "keyConcepts": [
+                "gases de efecto invernadero",
+                "CO₂",
+                "metano",
+                "forzamiento radiativo",
+                "potencial de calentamiento global"
+              ]
+            },
+            "de": {
+              "name": "Der Treibhauseffekt",
+              "description": "Verstehen Sie, wie Treibhausgase Wärme speichern, und den Unterschied zwischen natürlichem und verstärktem Treibhauseffekt",
+              "keyConcepts": [
+                "Treibhausgase",
+                "CO₂",
+                "Methan",
+                "Strahlungsantrieb",
+                "Treibhauspotenzial"
+              ]
+            },
+            "fr": {
+              "name": "L'effet de serre",
+              "description": "Comprenez le mécanisme naturel de l'effet de serre et comment les émissions humaines le renforcent",
+              "keyConcepts": [
+                "gaz à effet de serre",
+                "CO₂",
+                "méthane",
+                "forçage radiatif",
+                "potentiel de réchauffement global"
+              ]
+            },
+            "ja": {
+              "name": "温室効果",
+              "description": "温室効果ガスと温室効果のメカニズムを理解する",
+              "keyConcepts": [
+                "温室効果ガス",
+                "CO₂",
+                "メタン",
+                "放射強制力",
+                "地球温暖化係数"
+              ]
+            },
+            "cs": {
+              "name": "Skleníkový efekt",
+              "description": "Pochopte, jak skleníkové plyny zachycují teplo, a rozdíl mezi přirozeným a zesíleným skleníkovým efektem",
+              "keyConcepts": [
+                "skleníkové plyny",
+                "CO₂",
+                "metan",
+                "radiační působení",
+                "potenciál globálního oteplování"
+              ]
+            },
+            "hi": {
+              "name": "वायु गुणवत्ता और प्रदूषण",
+              "description": "वायु प्रदूषकों के प्रकार, स्रोत और स्वास्थ्य व पर्यावरणीय प्रभाव",
+              "keyConcepts": [
+                "ग्रीनहाउस गैसें",
+                "CO₂",
+                "मीथेन",
+                "विकिरण बल",
+                "वैश्विक तापन क्षमता"
+              ]
+            },
+            "ar": {
+              "name": "تأثير الاحتباس الحراري",
+              "description": "فهم الاحتباس الحراري الطبيعي والمعزَّز وغازات الدفيئة وأدلة الاحترار العالمي",
+              "keyConcepts": [
+                "غازات الدفيئة",
+                "CO₂",
+                "الميثان",
+                "التأثير الإشعاعي",
+                "قدرة الاحترار العالمي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "greenhouse gases",
+            "CO2",
+            "methane",
+            "radiative forcing",
+            "global warming potential"
+          ]
+        },
+        {
+          "id": "climate-change-evidence",
+          "translations": {
+            "en": {
+              "name": "Climate Change Evidence & Impacts",
+              "description": "Examine the scientific evidence for climate change and its impacts on ecosystems and human societies",
+              "keyConcepts": [
+                "ice core data",
+                "sea level rise",
+                "ocean acidification",
+                "extreme weather",
+                "IPCC reports"
+              ]
+            },
+            "ru": {
+              "name": "Свидетельства и последствия изменения климата",
+              "description": "Рассмотрите научные свидетельства изменения климата и его воздействие на экосистемы и человеческое общество",
+              "keyConcepts": [
+                "данные ледяных кернов",
+                "повышение уровня моря",
+                "закисление океана",
+                "экстремальные погодные явления",
+                "доклады МГЭИК"
+              ]
+            },
+            "zh": {
+              "name": "气候变化的证据与影响",
+              "description": "研究气候变化的科学证据及其对生态系统和人类社会的影响",
+              "keyConcepts": [
+                "冰芯数据",
+                "海平面上升",
+                "海洋酸化",
+                "极端天气",
+                "IPCC报告"
+              ]
+            },
+            "es": {
+              "name": "Evidencias e impactos del cambio climático",
+              "description": "Examine las evidencias científicas del cambio climático y sus impactos en los ecosistemas y las sociedades humanas",
+              "keyConcepts": [
+                "datos de núcleos de hielo",
+                "aumento del nivel del mar",
+                "acidificación oceánica",
+                "fenómenos meteorológicos extremos",
+                "informes del IPCC"
+              ]
+            },
+            "de": {
+              "name": "Belege und Auswirkungen des Klimawandels",
+              "description": "Untersuchen Sie die wissenschaftlichen Belege für den Klimawandel und seine Auswirkungen auf Ökosysteme und menschliche Gesellschaften",
+              "keyConcepts": [
+                "Eisbohrkern-Daten",
+                "Meeresspiegelanstieg",
+                "Ozeanversauerung",
+                "Extremwetterereignisse",
+                "IPCC-Berichte"
+              ]
+            },
+            "fr": {
+              "name": "Preuves et causes du changement climatique",
+              "description": "Examinez les données scientifiques du changement climatique, les activités humaines qui l'aggravent et les projections futures",
+              "keyConcepts": [
+                "données des carottes de glace",
+                "élévation du niveau de la mer",
+                "acidification des océans",
+                "phénomènes météorologiques extrêmes",
+                "rapports du GIEC"
+              ]
+            },
+            "ja": {
+              "name": "気候変動の証拠と影響",
+              "description": "気候変動の科学的証拠とその環境的・社会的影響を学ぶ",
+              "keyConcepts": [
+                "氷床コアデータ",
+                "海面上昇",
+                "海洋酸性化",
+                "異常気象",
+                "IPCC報告書"
+              ]
+            },
+            "cs": {
+              "name": "Důkazy a dopady klimatických změn",
+              "description": "Prozkoumejte vědecké důkazy klimatických změn a jejich dopady na ekosystémy a lidskou společnost",
+              "keyConcepts": [
+                "data z ledových jader",
+                "vzestup hladiny moří",
+                "acidifikace oceánů",
+                "extrémní počasí",
+                "zprávy IPCC"
+              ]
+            },
+            "hi": {
+              "name": "ओज़ोन परत का क्षरण",
+              "description": "ओज़ोन परत के क्षरण के कारण, प्रभाव और अंतर्राष्ट्रीय प्रतिक्रिया",
+              "keyConcepts": [
+                "हिम कोर डेटा",
+                "समुद्र स्तर वृद्धि",
+                "महासागर अम्लीकरण",
+                "चरम मौसम",
+                "IPCC रिपोर्ट"
+              ]
+            },
+            "ar": {
+              "name": "أدلة تغيُّر المناخ",
+              "description": "دراسة الأدلة العلمية على تغيُّر المناخ من السجلات الجليدية والأرصاد الحديثة",
+              "keyConcepts": [
+                "بيانات لبّ الجليد",
+                "ارتفاع مستوى سطح البحر",
+                "تحمض المحيطات",
+                "الظواهر الجوية المتطرفة",
+                "تقارير الهيئة الحكومية الدولية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "ice core data",
+            "sea level rise",
+            "ocean acidification",
+            "extreme weather",
+            "IPCC reports"
+          ]
+        },
+        {
+          "id": "air-pollution",
+          "translations": {
+            "en": {
+              "name": "Air Pollution",
+              "description": "Study the sources, types, and health effects of air pollutants including smog and acid rain",
+              "keyConcepts": [
+                "particulate matter",
+                "ozone depletion",
+                "smog",
+                "acid rain",
+                "Clean Air Act"
+              ]
+            },
+            "ru": {
+              "name": "Загрязнение воздуха",
+              "description": "Изучите источники, виды и воздействие загрязнителей воздуха на здоровье, включая смог и кислотные дожди",
+              "keyConcepts": [
+                "твёрдые частицы",
+                "разрушение озонового слоя",
+                "смог",
+                "кислотные дожди",
+                "Закон о чистом воздухе"
+              ]
+            },
+            "zh": {
+              "name": "空气污染",
+              "description": "研究空气污染物的来源、类型和健康影响，包括雾霾和酸雨",
+              "keyConcepts": [
+                "颗粒物",
+                "臭氧层消耗",
+                "雾霾",
+                "酸雨",
+                "《清洁空气法》"
+              ]
+            },
+            "es": {
+              "name": "Contaminación del aire",
+              "description": "Estudie las fuentes, los tipos y los efectos en la salud de los contaminantes atmosféricos, incluyendo el smog y la lluvia ácida",
+              "keyConcepts": [
+                "material particulado",
+                "agotamiento del ozono",
+                "smog",
+                "lluvia ácida",
+                "Ley de Aire Limpio"
+              ]
+            },
+            "de": {
+              "name": "Luftverschmutzung",
+              "description": "Untersuchen Sie Quellen, Arten und Gesundheitsauswirkungen von Luftschadstoffen einschließlich Smog und saurem Regen",
+              "keyConcepts": [
+                "Feinstaub",
+                "Ozonabbau",
+                "Smog",
+                "saurer Regen",
+                "Luftreinhaltegesetz"
+              ]
+            },
+            "fr": {
+              "name": "Pollution atmosphérique",
+              "description": "Étudiez les principaux polluants atmosphériques, le smog, la destruction de la couche d'ozone et les pluies acides",
+              "keyConcepts": [
+                "particules fines",
+                "appauvrissement de l'ozone",
+                "smog",
+                "pluies acides",
+                "Loi sur l'air pur"
+              ]
+            },
+            "ja": {
+              "name": "大気汚染",
+              "description": "大気汚染物質の種類、発生源、健康と環境への影響を理解する",
+              "keyConcepts": [
+                "粒子状物質",
+                "オゾン層破壊",
+                "スモッグ",
+                "酸性雨",
+                "大気浄化法"
+              ]
+            },
+            "cs": {
+              "name": "Znečištění ovzduší",
+              "description": "Seznamte se s hlavními látkami znečišťujícími ovzduší, smogem, kyselými dešti a jejich zdravotními dopady",
+              "keyConcepts": [
+                "prachové částice",
+                "úbytek ozonu",
+                "smog",
+                "kyselé deště",
+                "zákon o čistém ovzduší"
+              ]
+            },
+            "hi": {
+              "name": "अम्लीय वर्षा और धूम कुहरा",
+              "description": "अम्लीय वर्षा और धूम कुहरा कैसे बनता है और पारिस्थितिकी तंत्र को कैसे प्रभावित करता है",
+              "keyConcepts": [
+                "कणिकीय पदार्थ",
+                "ओजोन क्षरण",
+                "धूम कोहरा",
+                "अम्लीय वर्षा",
+                "स्वच्छ वायु अधिनियम"
+              ]
+            },
+            "ar": {
+              "name": "تلوث الهواء",
+              "description": "فهم مصادر ملوثات الهواء الرئيسية وآثارها الصحية وأساليب الرقابة عليها",
+              "keyConcepts": [
+                "الجسيمات الدقيقة",
+                "استنفاد الأوزون",
+                "الضباب الدخاني",
+                "الأمطار الحمضية",
+                "قانون الهواء النظيف"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "particulate matter",
+            "ozone depletion",
+            "smog",
+            "acid rain",
+            "Clean Air Act"
+          ]
+        },
+        {
+          "id": "climate-mitigation-adaptation",
+          "translations": {
+            "en": {
+              "name": "Climate Mitigation & Adaptation",
+              "description": "Explore strategies to reduce greenhouse gas emissions and adapt to the effects of climate change",
+              "keyConcepts": [
+                "carbon capture",
+                "Paris Agreement",
+                "renewable energy transition",
+                "climate adaptation",
+                "carbon footprint"
+              ]
+            },
+            "ru": {
+              "name": "Смягчение и адаптация к изменению климата",
+              "description": "Изучите стратегии снижения выбросов парниковых газов и адаптации к последствиям изменения климата",
+              "keyConcepts": [
+                "улавливание углерода",
+                "Парижское соглашение",
+                "переход на возобновляемую энергию",
+                "адаптация к изменению климата",
+                "углеродный след"
+              ]
+            },
+            "zh": {
+              "name": "气候减缓与适应",
+              "description": "探索减少温室气体排放和适应气候变化影响的策略",
+              "keyConcepts": [
+                "碳捕获",
+                "《巴黎协定》",
+                "可再生能源转型",
+                "气候适应",
+                "碳足迹"
+              ]
+            },
+            "es": {
+              "name": "Mitigación y adaptación al cambio climático",
+              "description": "Explore estrategias para reducir las emisiones de gases de efecto invernadero y adaptarse a los efectos del cambio climático",
+              "keyConcepts": [
+                "captura de carbono",
+                "Acuerdo de París",
+                "transición energética renovable",
+                "adaptación climática",
+                "huella de carbono"
+              ]
+            },
+            "de": {
+              "name": "Klimaschutz und Anpassung",
+              "description": "Erkunden Sie Strategien zur Reduzierung von Treibhausgasemissionen und zur Anpassung an die Folgen des Klimawandels",
+              "keyConcepts": [
+                "CO₂-Abscheidung",
+                "Pariser Abkommen",
+                "Umstieg auf erneuerbare Energien",
+                "Klimaanpassung",
+                "CO₂-Fußabdruck"
+              ]
+            },
+            "fr": {
+              "name": "Atténuation et adaptation climatiques",
+              "description": "Explorez les stratégies de réduction des émissions de gaz à effet de serre et les mesures d'adaptation au changement climatique",
+              "keyConcepts": [
+                "captage du carbone",
+                "Accord de Paris",
+                "transition vers les énergies renouvelables",
+                "adaptation climatique",
+                "empreinte carbone"
+              ]
+            },
+            "ja": {
+              "name": "気候変動の緩和と適応",
+              "description": "温室効果ガス排出削減と気候変動への適応戦略を学ぶ",
+              "keyConcepts": [
+                "炭素回収",
+                "パリ協定",
+                "再生可能エネルギーへの移行",
+                "気候適応",
+                "カーボンフットプリント"
+              ]
+            },
+            "cs": {
+              "name": "Zmírnění a adaptace na klimatické změny",
+              "description": "Prozkoumejte strategie snižování emisí skleníkových plynů a přizpůsobení se dopadům klimatických změn",
+              "keyConcepts": [
+                "zachycování uhlíku",
+                "Pařížská dohoda",
+                "přechod na obnovitelné zdroje",
+                "klimatická adaptace",
+                "uhlíková stopa"
+              ]
+            },
+            "hi": {
+              "name": "जलवायु शमन और अनुकूलन",
+              "description": "ग्रीनहाउस गैस उत्सर्जन को कम करने और जलवायु परिवर्तन के प्रभावों के अनुकूल होने की रणनीतियों का अन्वेषण करें",
+              "keyConcepts": [
+                "कार्बन कैप्चर",
+                "पेरिस समझौता",
+                "नवीकरणीय ऊर्जा संक्रमण",
+                "जलवायु अनुकूलन",
+                "कार्बन पदचिह्न"
+              ]
+            },
+            "ar": {
+              "name": "التخفيف من تغيُّر المناخ والتكيُّف معه",
+              "description": "استكشاف مناهج تقليل الانبعاثات والتكيُّف مع آثار التغيُّر المناخي",
+              "keyConcepts": [
+                "احتجاز الكربون",
+                "اتفاق باريس",
+                "التحول إلى الطاقة المتجددة",
+                "التكيف المناخي",
+                "البصمة الكربونية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "carbon capture",
+            "Paris Agreement",
+            "renewable energy transition",
+            "climate adaptation",
+            "carbon footprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy-resources-sustainability",
+      "translations": {
+        "en": {
+          "name": "Energy Resources & Sustainability",
+          "description": "Compare fossil fuels, nuclear energy, and renewable energy sources and their environmental impacts"
+        },
+        "ru": {
+          "name": "Энергетические ресурсы и устойчивое развитие",
+          "description": "Сравните ископаемое топливо, ядерную энергию и возобновляемые источники энергии и их воздействие на окружающую среду"
+        },
+        "zh": {
+          "name": "能源资源与可持续发展",
+          "description": "比较化石燃料、核能和可再生能源及其环境影响"
+        },
+        "es": {
+          "name": "Recursos energéticos y sostenibilidad",
+          "description": "Compare los combustibles fósiles, la energía nuclear y las fuentes de energía renovable y sus impactos ambientales"
+        },
+        "de": {
+          "name": "Energieressourcen und Nachhaltigkeit",
+          "description": "Vergleichen Sie fossile Brennstoffe, Kernenergie und erneuerbare Energiequellen und ihre Umweltauswirkungen"
+        },
+        "fr": {
+          "name": "Énergie, ressources et durabilité",
+          "description": "Comparez les sources d'énergie fossile et renouvelable, évaluez leurs compromis et leur impact environnemental"
+        },
+        "ja": {
+          "name": "エネルギー資源と持続可能性",
+          "description": "化石燃料から再生可能エネルギーまで、エネルギー源と環境への影響を学ぶ"
+        },
+        "cs": {
+          "name": "Energie, zdroje a udržitelnost",
+          "description": "Porovnejte fosilní paliva a obnovitelné zdroje energie a pochopte principy udržitelného rozvoje"
+        },
+        "hi": {
+          "name": "जलवायु परिवर्तन और ऊर्जा",
+          "description": "वैश्विक जलवायु परिवर्तन, ग्रीनहाउस प्रभाव और ऊर्जा उत्पादन एवं उपभोग के पर्यावरणीय प्रभावों की जाँच करें"
+        },
+        "ar": {
+          "name": "موارد الطاقة والاستدامة",
+          "description": "دراسة مصادر الطاقة التقليدية والمتجددة وتأثيراتها البيئية واستراتيجيات الاستدامة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "fossil-fuels",
+          "translations": {
+            "en": {
+              "name": "Fossil Fuels",
+              "description": "Understand the formation, extraction, and environmental consequences of coal, oil, and natural gas use",
+              "keyConcepts": [
+                "coal",
+                "petroleum",
+                "natural gas",
+                "carbon emissions",
+                "environmental degradation"
+              ]
+            },
+            "ru": {
+              "name": "Ископаемое топливо",
+              "description": "Поймите образование, добычу и экологические последствия использования угля, нефти и природного газа",
+              "keyConcepts": [
+                "уголь",
+                "нефть",
+                "природный газ",
+                "выбросы углерода",
+                "деградация окружающей среды"
+              ]
+            },
+            "zh": {
+              "name": "化石燃料",
+              "description": "了解煤炭、石油和天然气的形成、开采及其使用的环境后果",
+              "keyConcepts": [
+                "煤炭",
+                "石油",
+                "天然气",
+                "碳排放",
+                "环境退化"
+              ]
+            },
+            "es": {
+              "name": "Combustibles fósiles",
+              "description": "Comprenda la formación, extracción y consecuencias ambientales del uso de carbón, petróleo y gas natural",
+              "keyConcepts": [
+                "carbón",
+                "petróleo",
+                "gas natural",
+                "emisiones de carbono",
+                "degradación ambiental"
+              ]
+            },
+            "de": {
+              "name": "Fossile Brennstoffe",
+              "description": "Verstehen Sie die Entstehung, Gewinnung und Umweltfolgen der Nutzung von Kohle, Erdöl und Erdgas",
+              "keyConcepts": [
+                "Kohle",
+                "Erdöl",
+                "Erdgas",
+                "CO₂-Emissionen",
+                "Umweltdegradation"
+              ]
+            },
+            "fr": {
+              "name": "Combustibles fossiles",
+              "description": "Comprenez la formation, l'extraction et les conséquences environnementales du charbon, du pétrole et du gaz naturel",
+              "keyConcepts": [
+                "charbon",
+                "pétrole",
+                "gaz naturel",
+                "émissions de carbone",
+                "dégradation environnementale"
+              ]
+            },
+            "ja": {
+              "name": "化石燃料",
+              "description": "石炭、石油、天然ガスの利用と環境への影響を理解する",
+              "keyConcepts": [
+                "石炭",
+                "石油",
+                "天然ガス",
+                "炭素排出",
+                "環境劣化"
+              ]
+            },
+            "cs": {
+              "name": "Fosilní paliva",
+              "description": "Pochopte vznik, těžbu a environmentální dopady uhlí, ropy a zemního plynu",
+              "keyConcepts": [
+                "uhlí",
+                "ropa",
+                "zemní plyn",
+                "emise uhlíku",
+                "degradace životního prostředí"
+              ]
+            },
+            "hi": {
+              "name": "जलवायु विज्ञान",
+              "description": "जलवायु प्रणाली, ग्रीनहाउस प्रभाव और प्राकृतिक जलवायु परिवर्तनशीलता",
+              "keyConcepts": [
+                "कोयला",
+                "पेट्रोलियम",
+                "प्राकृतिक गैस",
+                "कार्बन उत्सर्जन",
+                "पर्यावरणीय क्षरण"
+              ]
+            },
+            "ar": {
+              "name": "الوقود الأحفوري",
+              "description": "فهم تكوُّن الفحم والنفط والغاز الطبيعي واستخراجها وآثارها البيئية",
+              "keyConcepts": [
+                "الفحم",
+                "النفط",
+                "الغاز الطبيعي",
+                "انبعاثات الكربون",
+                "التدهور البيئي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "coal",
+            "petroleum",
+            "natural gas",
+            "carbon emissions",
+            "environmental degradation"
+          ]
+        },
+        {
+          "id": "nuclear-energy",
+          "translations": {
+            "en": {
+              "name": "Nuclear Energy",
+              "description": "Explore nuclear fission as an energy source, its benefits, risks, and the challenge of radioactive waste",
+              "keyConcepts": [
+                "nuclear fission",
+                "nuclear power plants",
+                "radioactive waste",
+                "Chernobyl",
+                "nuclear safety"
+              ]
+            },
+            "ru": {
+              "name": "Ядерная энергия",
+              "description": "Изучите ядерное деление как источник энергии, его преимущества, риски и проблему радиоактивных отходов",
+              "keyConcepts": [
+                "ядерное деление",
+                "атомные электростанции",
+                "радиоактивные отходы",
+                "Чернобыль",
+                "ядерная безопасность"
+              ]
+            },
+            "zh": {
+              "name": "核能",
+              "description": "探索核裂变作为能源的用途、其优势、风险以及放射性废物的挑战",
+              "keyConcepts": [
+                "核裂变",
+                "核电站",
+                "放射性废物",
+                "切尔诺贝利",
+                "核安全"
+              ]
+            },
+            "es": {
+              "name": "Energía nuclear",
+              "description": "Explore la fisión nuclear como fuente de energía, sus beneficios, riesgos y el desafío de los residuos radiactivos",
+              "keyConcepts": [
+                "fisión nuclear",
+                "centrales nucleares",
+                "residuos radiactivos",
+                "Chernóbil",
+                "seguridad nuclear"
+              ]
+            },
+            "de": {
+              "name": "Kernenergie",
+              "description": "Erkunden Sie die Kernspaltung als Energiequelle, ihre Vorteile, Risiken und die Herausforderung des radioaktiven Abfalls",
+              "keyConcepts": [
+                "Kernspaltung",
+                "Kernkraftwerke",
+                "radioaktiver Abfall",
+                "Tschernobyl",
+                "nukleare Sicherheit"
+              ]
+            },
+            "fr": {
+              "name": "Énergie nucléaire",
+              "description": "Étudiez la fission nucléaire, les centrales nucléaires, les déchets radioactifs et les avantages et risques de l'énergie nucléaire",
+              "keyConcepts": [
+                "fission nucléaire",
+                "centrales nucléaires",
+                "déchets radioactifs",
+                "Tchernobyl",
+                "sûreté nucléaire"
+              ]
+            },
+            "ja": {
+              "name": "原子力エネルギー",
+              "description": "原子力発電の仕組み、利点、リスク、放射性廃棄物の管理を学ぶ",
+              "keyConcepts": [
+                "核分裂",
+                "原子力発電所",
+                "放射性廃棄物",
+                "チェルノブイリ",
+                "原子力安全"
+              ]
+            },
+            "cs": {
+              "name": "Jaderná energie",
+              "description": "Prozkoumejte jaderné štěpení jako zdroj energie, jeho přínosy, rizika a problém radioaktivního odpadu",
+              "keyConcepts": [
+                "jaderné štěpení",
+                "jaderné elektrárny",
+                "radioaktivní odpad",
+                "Černobyl",
+                "jaderná bezpečnost"
+              ]
+            },
+            "hi": {
+              "name": "वैश्विक तापमान वृद्धि",
+              "description": "मानव-जनित जलवायु परिवर्तन के प्रमाण, कारण और अनुमान",
+              "keyConcepts": [
+                "नाभिकीय विखंडन",
+                "परमाणु ऊर्जा संयंत्र",
+                "रेडियोधर्मी अपशिष्ट",
+                "चेर्नोबिल",
+                "परमाणु सुरक्षा"
+              ]
+            },
+            "ar": {
+              "name": "الطاقة النووية",
+              "description": "دراسة الانشطار النووي ومحطات الطاقة النووية ومسائل النفايات والسلامة",
+              "keyConcepts": [
+                "الانشطار النووي",
+                "محطات الطاقة النووية",
+                "النفايات المشعة",
+                "تشيرنوبل",
+                "السلامة النووية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "nuclear fission",
+            "nuclear power plants",
+            "radioactive waste",
+            "Chernobyl",
+            "nuclear safety"
+          ]
+        },
+        {
+          "id": "renewable-energy",
+          "translations": {
+            "en": {
+              "name": "Renewable Energy Sources",
+              "description": "Learn about solar, wind, hydroelectric, geothermal, and biomass energy and their potential",
+              "keyConcepts": [
+                "solar energy",
+                "wind energy",
+                "hydroelectric power",
+                "geothermal energy",
+                "biomass"
+              ]
+            },
+            "ru": {
+              "name": "Возобновляемые источники энергии",
+              "description": "Узнайте о солнечной, ветровой, гидроэлектрической, геотермальной энергии и биомассе и их потенциале",
+              "keyConcepts": [
+                "солнечная энергия",
+                "ветровая энергия",
+                "гидроэлектроэнергия",
+                "геотермальная энергия",
+                "биомасса"
+              ]
+            },
+            "zh": {
+              "name": "可再生能源",
+              "description": "了解太阳能、风能、水力发电、地热能和生物质能及其潜力",
+              "keyConcepts": [
+                "太阳能",
+                "风能",
+                "水力发电",
+                "地热能",
+                "生物质能"
+              ]
+            },
+            "es": {
+              "name": "Fuentes de energía renovable",
+              "description": "Conozca la energía solar, eólica, hidroeléctrica, geotérmica y de biomasa y su potencial",
+              "keyConcepts": [
+                "energía solar",
+                "energía eólica",
+                "energía hidroeléctrica",
+                "energía geotérmica",
+                "biomasa"
+              ]
+            },
+            "de": {
+              "name": "Erneuerbare Energiequellen",
+              "description": "Lernen Sie Solar-, Wind-, Wasserkraft-, Geothermie- und Biomasseenergie und ihr Potenzial kennen",
+              "keyConcepts": [
+                "Solarenergie",
+                "Windenergie",
+                "Wasserkraft",
+                "Geothermie",
+                "Biomasse"
+              ]
+            },
+            "fr": {
+              "name": "Sources d'énergie renouvelable",
+              "description": "Explorez l'énergie solaire, éolienne, hydraulique, géothermique et la biomasse, ainsi que leurs avantages et limites",
+              "keyConcepts": [
+                "énergie solaire",
+                "énergie éolienne",
+                "énergie hydroélectrique",
+                "énergie géothermique",
+                "biomasse"
+              ]
+            },
+            "ja": {
+              "name": "再生可能エネルギー源",
+              "description": "太陽光、風力、水力、地熱などの再生可能エネルギーの技術と展望を理解する",
+              "keyConcepts": [
+                "太陽エネルギー",
+                "風力エネルギー",
+                "水力発電",
+                "地熱エネルギー",
+                "バイオマス"
+              ]
+            },
+            "cs": {
+              "name": "Obnovitelné zdroje energie",
+              "description": "Prozkoumejte solární, větrnou, vodní a geotermální energii a jejich výhody i omezení",
+              "keyConcepts": [
+                "solární energie",
+                "větrná energie",
+                "vodní energie",
+                "geotermální energie",
+                "biomasa"
+              ]
+            },
+            "hi": {
+              "name": "जीवाश्म ईंधन और ऊर्जा",
+              "description": "जीवाश्म ईंधन निष्कर्षण, उपयोग और पर्यावरणीय परिणाम",
+              "keyConcepts": [
+                "सौर ऊर्जा",
+                "पवन ऊर्जा",
+                "जलविद्युत",
+                "भूतापीय ऊर्जा",
+                "जैवभार"
+              ]
+            },
+            "ar": {
+              "name": "مصادر الطاقة المتجددة",
+              "description": "استكشاف الطاقة الشمسية والرياح والمائية والحرارية الأرضية والكتلة الحيوية",
+              "keyConcepts": [
+                "الطاقة الشمسية",
+                "طاقة الرياح",
+                "الطاقة الكهرومائية",
+                "الطاقة الحرارية الأرضية",
+                "الكتلة الحيوية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "solar energy",
+            "wind energy",
+            "hydroelectric power",
+            "geothermal energy",
+            "biomass"
+          ]
+        },
+        {
+          "id": "energy-efficiency-conservation",
+          "translations": {
+            "en": {
+              "name": "Energy Efficiency & Conservation",
+              "description": "Explore strategies for reducing energy consumption and improving efficiency in buildings, transport, and industry",
+              "keyConcepts": [
+                "energy efficiency",
+                "green buildings",
+                "sustainable transport",
+                "energy audit",
+                "smart grid"
+              ]
+            },
+            "ru": {
+              "name": "Энергоэффективность и энергосбережение",
+              "description": "Изучите стратегии снижения потребления энергии и повышения эффективности в зданиях, на транспорте и в промышленности",
+              "keyConcepts": [
+                "энергоэффективность",
+                "зелёное строительство",
+                "устойчивый транспорт",
+                "энергоаудит",
+                "умная электросеть"
+              ]
+            },
+            "zh": {
+              "name": "能源效率与节约",
+              "description": "探索在建筑、交通和工业中减少能源消耗和提高效率的策略",
+              "keyConcepts": [
+                "能源效率",
+                "绿色建筑",
+                "可持续交通",
+                "能源审计",
+                "智能电网"
+              ]
+            },
+            "es": {
+              "name": "Eficiencia energética y conservación",
+              "description": "Explore estrategias para reducir el consumo de energía y mejorar la eficiencia en edificios, transporte e industria",
+              "keyConcepts": [
+                "eficiencia energética",
+                "edificios verdes",
+                "transporte sostenible",
+                "auditoría energética",
+                "red inteligente"
+              ]
+            },
+            "de": {
+              "name": "Energieeffizienz und Energieeinsparung",
+              "description": "Erkunden Sie Strategien zur Senkung des Energieverbrauchs und Steigerung der Effizienz in Gebäuden, im Verkehr und in der Industrie",
+              "keyConcepts": [
+                "Energieeffizienz",
+                "grünes Bauen",
+                "nachhaltige Mobilität",
+                "Energieaudit",
+                "intelligentes Stromnetz"
+              ]
+            },
+            "fr": {
+              "name": "Efficacité énergétique et conservation",
+              "description": "Découvrez les technologies d'efficacité énergétique, les bâtiments verts et les stratégies de conservation individuelles et industrielles",
+              "keyConcepts": [
+                "efficacité énergétique",
+                "bâtiments verts",
+                "transport durable",
+                "audit énergétique",
+                "réseau intelligent"
+              ]
+            },
+            "ja": {
+              "name": "エネルギー効率と省エネ",
+              "description": "エネルギー効率の向上策と省エネルギーの取り組みを学ぶ",
+              "keyConcepts": [
+                "エネルギー効率",
+                "グリーンビルディング",
+                "持続可能な交通",
+                "エネルギー監査",
+                "スマートグリッド"
+              ]
+            },
+            "cs": {
+              "name": "Energetická účinnost a úspory",
+              "description": "Prozkoumejte strategie snižování spotřeby energie a zvyšování účinnosti v budovách, dopravě a průmyslu",
+              "keyConcepts": [
+                "energetická účinnost",
+                "zelené budovy",
+                "udržitelná doprava",
+                "energetický audit",
+                "chytrá rozvodná síť"
+              ]
+            },
+            "hi": {
+              "name": "नवीकरणीय ऊर्जा स्रोत",
+              "description": "सौर, पवन, जल और भू-तापीय ऊर्जा प्रौद्योगिकियों का अन्वेषण",
+              "keyConcepts": [
+                "ऊर्जा दक्षता",
+                "हरित भवन",
+                "सतत परिवहन",
+                "ऊर्जा लेखापरीक्षा",
+                "स्मार्ट ग्रिड"
+              ]
+            },
+            "ar": {
+              "name": "كفاءة الطاقة والحفاظ عليها",
+              "description": "تعلُّم استراتيجيات الحفاظ على الطاقة والتقنيات الناشئة والتحوُّل في قطاع الطاقة",
+              "keyConcepts": [
+                "كفاءة الطاقة",
+                "المباني الخضراء",
+                "النقل المستدام",
+                "تدقيق الطاقة",
+                "الشبكة الذكية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "energy efficiency",
+            "green buildings",
+            "sustainable transport",
+            "energy audit",
+            "smart grid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soil-land-use",
+      "translations": {
+        "en": {
+          "name": "Soil & Land Use",
+          "description": "Study soil formation, agriculture's environmental impact, and sustainable land management practices"
+        },
+        "ru": {
+          "name": "Почва и землепользование",
+          "description": "Изучите почвообразование, экологическое воздействие сельского хозяйства и устойчивые методы управления землёй"
+        },
+        "zh": {
+          "name": "土壤与土地利用",
+          "description": "研究土壤形成、农业的环境影响以及可持续土地管理措施"
+        },
+        "es": {
+          "name": "Suelo y uso del territorio",
+          "description": "Estudie la formación del suelo, el impacto ambiental de la agricultura y las prácticas de gestión sostenible del territorio"
+        },
+        "de": {
+          "name": "Boden und Landnutzung",
+          "description": "Untersuchen Sie Bodenbildung, die Umweltauswirkungen der Landwirtschaft und nachhaltige Bodenbewirtschaftung"
+        },
+        "fr": {
+          "name": "Sols et utilisation des terres",
+          "description": "Examinez la science des sols, la dégradation, l'agriculture et les pratiques de gestion durable des terres"
+        },
+        "ja": {
+          "name": "土壌と土地利用",
+          "description": "土壌の形成、劣化、農業、持続可能な土地管理を学ぶ"
+        },
+        "cs": {
+          "name": "Půda a využití krajiny",
+          "description": "Prozkoumejte půdní ekologii, erozi, zemědělské postupy a urbanizaci krajiny"
+        },
+        "hi": {
+          "name": "भूमि उपयोग और कृषि",
+          "description": "भूमि उपयोग पैटर्न, कृषि पद्धतियों और मिट्टी के संसाधनों पर उनके प्रभाव की जाँच करें"
+        },
+        "ar": {
+          "name": "التربة واستخدام الأراضي",
+          "description": "دراسة تكوين التربة وخصائصها وتدهورها والزراعة المستدامة وإدارة الأراضي"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "soil-formation-composition",
+          "translations": {
+            "en": {
+              "name": "Soil Formation & Composition",
+              "description": "Learn how soil forms over time and the physical, chemical, and biological components of soil",
+              "keyConcepts": [
+                "soil horizons",
+                "weathering",
+                "humus",
+                "soil texture",
+                "soil organisms"
+              ]
+            },
+            "ru": {
+              "name": "Почвообразование и состав почв",
+              "description": "Изучите, как формируется почва с течением времени, и физические, химические и биологические компоненты почвы",
+              "keyConcepts": [
+                "почвенные горизонты",
+                "выветривание",
+                "гумус",
+                "текстура почвы",
+                "почвенные организмы"
+              ]
+            },
+            "zh": {
+              "name": "土壤形成与组成",
+              "description": "了解土壤随时间的形成过程以及土壤的物理、化学和生物组成",
+              "keyConcepts": [
+                "土壤层位",
+                "风化作用",
+                "腐殖质",
+                "土壤质地",
+                "土壤生物"
+              ]
+            },
+            "es": {
+              "name": "Formación y composición del suelo",
+              "description": "Aprenda cómo se forma el suelo a lo largo del tiempo y los componentes físicos, químicos y biológicos del suelo",
+              "keyConcepts": [
+                "horizontes del suelo",
+                "meteorización",
+                "humus",
+                "textura del suelo",
+                "organismos del suelo"
+              ]
+            },
+            "de": {
+              "name": "Bodenbildung und -zusammensetzung",
+              "description": "Lernen Sie, wie Boden im Laufe der Zeit entsteht und welche physikalischen, chemischen und biologischen Bestandteile er hat",
+              "keyConcepts": [
+                "Bodenhorizonte",
+                "Verwitterung",
+                "Humus",
+                "Bodentextur",
+                "Bodenorganismen"
+              ]
+            },
+            "fr": {
+              "name": "Formation et composition des sols",
+              "description": "Apprenez les processus de formation des sols, les horizons, la texture, la structure et la fertilité des sols",
+              "keyConcepts": [
+                "horizons du sol",
+                "altération",
+                "humus",
+                "texture du sol",
+                "organismes du sol"
+              ]
+            },
+            "ja": {
+              "name": "土壌の形成と組成",
+              "description": "土壌の生成過程、土壌断面、土壌の物理的・化学的・生物学的性質を理解する",
+              "keyConcepts": [
+                "土壌層位",
+                "風化作用",
+                "腐植",
+                "土壌粒度",
+                "土壌生物"
+              ]
+            },
+            "cs": {
+              "name": "Vznik a složení půdy",
+              "description": "Zjistěte, jak se půda tvoří v průběhu času, a poznejte její fyzikální, chemické a biologické složky",
+              "keyConcepts": [
+                "půdní horizonty",
+                "zvětrávání",
+                "humus",
+                "půdní textura",
+                "půdní organismy"
+              ]
+            },
+            "hi": {
+              "name": "मृदा संसाधन",
+              "description": "मृदा निर्माण, संरचना, क्षरण और संरक्षण",
+              "keyConcepts": [
+                "मृदा क्षितिज",
+                "अपक्षय",
+                "ह्यूमस",
+                "मृदा गठन",
+                "मृदा जीव"
+              ]
+            },
+            "ar": {
+              "name": "تكوين التربة وتركيبها",
+              "description": "فهم عمليات تكوين التربة وطبقاتها وخصائصها الفيزيائية والكيميائية",
+              "keyConcepts": [
+                "آفاق التربة",
+                "التجوية",
+                "الدبال",
+                "قوام التربة",
+                "كائنات التربة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "soil horizons",
+            "weathering",
+            "humus",
+            "soil texture",
+            "soil organisms"
+          ]
+        },
+        {
+          "id": "soil-degradation-erosion",
+          "translations": {
+            "en": {
+              "name": "Soil Degradation & Erosion",
+              "description": "Examine the causes and consequences of soil erosion, compaction, salinization, and desertification",
+              "keyConcepts": [
+                "soil erosion",
+                "desertification",
+                "salinization",
+                "soil compaction",
+                "topsoil loss"
+              ]
+            },
+            "ru": {
+              "name": "Деградация и эрозия почв",
+              "description": "Рассмотрите причины и последствия эрозии почв, уплотнения, засоления и опустынивания",
+              "keyConcepts": [
+                "эрозия почвы",
+                "опустынивание",
+                "засоление",
+                "уплотнение почвы",
+                "потеря верхнего слоя почвы"
+              ]
+            },
+            "zh": {
+              "name": "土壤退化与侵蚀",
+              "description": "研究土壤侵蚀、压实、盐碱化和荒漠化的原因和后果",
+              "keyConcepts": [
+                "土壤侵蚀",
+                "荒漠化",
+                "盐碱化",
+                "土壤压实",
+                "表土流失"
+              ]
+            },
+            "es": {
+              "name": "Degradación y erosión del suelo",
+              "description": "Examine las causas y consecuencias de la erosión del suelo, la compactación, la salinización y la desertificación",
+              "keyConcepts": [
+                "erosión del suelo",
+                "desertificación",
+                "salinización",
+                "compactación del suelo",
+                "pérdida de capa superficial"
+              ]
+            },
+            "de": {
+              "name": "Bodendegradation und Erosion",
+              "description": "Untersuchen Sie Ursachen und Folgen von Bodenerosion, Verdichtung, Versalzung und Desertifikation",
+              "keyConcepts": [
+                "Bodenerosion",
+                "Desertifikation",
+                "Versalzung",
+                "Bodenverdichtung",
+                "Oberbodenverlust"
+              ]
+            },
+            "fr": {
+              "name": "Dégradation et érosion des sols",
+              "description": "Étudiez les causes et les conséquences de l'érosion, de la salinisation et de la désertification des sols",
+              "keyConcepts": [
+                "érosion des sols",
+                "désertification",
+                "salinisation",
+                "compaction du sol",
+                "perte de terre arable"
+              ]
+            },
+            "ja": {
+              "name": "土壌の劣化と侵食",
+              "description": "土壌侵食、砂漠化、土壌汚染の原因と対策を学ぶ",
+              "keyConcepts": [
+                "土壌侵食",
+                "砂漠化",
+                "塩類集積",
+                "土壌圧密",
+                "表土の喪失"
+              ]
+            },
+            "cs": {
+              "name": "Degradace a eroze půdy",
+              "description": "Prozkoumejte příčiny eroze půdy, desertifikaci, zasolení a ztrátu úrodnosti",
+              "keyConcepts": [
+                "eroze půdy",
+                "dezertifikace",
+                "zasolení",
+                "zhutnění půdy",
+                "ztráta ornice"
+              ]
+            },
+            "hi": {
+              "name": "कृषि और खाद्य उत्पादन",
+              "description": "आधुनिक कृषि पद्धतियाँ, हरित क्रांति और खाद्य सुरक्षा",
+              "keyConcepts": [
+                "मृदा अपरदन",
+                "मरुस्थलीकरण",
+                "लवणीकरण",
+                "मृदा संघनन",
+                "ऊपरी मृदा हानि"
+              ]
+            },
+            "ar": {
+              "name": "تدهور التربة والتعرية",
+              "description": "دراسة أسباب تدهور التربة والتعرية والتصحُّر وتأثيراتها البيئية",
+              "keyConcepts": [
+                "تآكل التربة",
+                "التصحر",
+                "التملح",
+                "تراص التربة",
+                "فقدان التربة السطحية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "soil erosion",
+            "desertification",
+            "salinization",
+            "soil compaction",
+            "topsoil loss"
+          ]
+        },
+        {
+          "id": "agriculture-food-production",
+          "translations": {
+            "en": {
+              "name": "Agriculture & Food Production",
+              "description": "Study the environmental impacts of modern agriculture including pesticides, fertilizers, and monocultures",
+              "keyConcepts": [
+                "pesticides",
+                "fertilizers",
+                "monoculture",
+                "GMOs",
+                "organic farming"
+              ]
+            },
+            "ru": {
+              "name": "Сельское хозяйство и производство продовольствия",
+              "description": "Изучите экологическое воздействие современного сельского хозяйства, включая пестициды, удобрения и монокультуры",
+              "keyConcepts": [
+                "пестициды",
+                "удобрения",
+                "монокультура",
+                "ГМО",
+                "органическое земледелие"
+              ]
+            },
+            "zh": {
+              "name": "农业与粮食生产",
+              "description": "研究现代农业的环境影响，包括农药、化肥和单一种植",
+              "keyConcepts": [
+                "农药",
+                "化肥",
+                "单一种植",
+                "转基因生物",
+                "有机农业"
+              ]
+            },
+            "es": {
+              "name": "Agricultura y producción de alimentos",
+              "description": "Estudie los impactos ambientales de la agricultura moderna, incluyendo pesticidas, fertilizantes y monocultivos",
+              "keyConcepts": [
+                "pesticidas",
+                "fertilizantes",
+                "monocultivo",
+                "OGM",
+                "agricultura orgánica"
+              ]
+            },
+            "de": {
+              "name": "Landwirtschaft und Nahrungsmittelproduktion",
+              "description": "Untersuchen Sie die Umweltauswirkungen der modernen Landwirtschaft einschließlich Pestiziden, Düngemitteln und Monokulturen",
+              "keyConcepts": [
+                "Pestizide",
+                "Düngemittel",
+                "Monokultur",
+                "GVO",
+                "ökologische Landwirtschaft"
+              ]
+            },
+            "fr": {
+              "name": "Agriculture et production alimentaire",
+              "description": "Explorez les pratiques agricoles, les pesticides, les OGM et les défis de la sécurité alimentaire mondiale",
+              "keyConcepts": [
+                "pesticides",
+                "engrais",
+                "monoculture",
+                "OGM",
+                "agriculture biologique"
+              ]
+            },
+            "ja": {
+              "name": "農業と食料生産",
+              "description": "現代農業の環境への影響と持続可能な農業の手法を理解する",
+              "keyConcepts": [
+                "農薬",
+                "肥料",
+                "単一栽培",
+                "遺伝子組換え生物",
+                "有機農業"
+              ]
+            },
+            "cs": {
+              "name": "Zemědělství a produkce potravin",
+              "description": "Studujte environmentální dopady moderního zemědělství včetně pesticidů, hnojiv a monokultur",
+              "keyConcepts": [
+                "pesticidy",
+                "hnojiva",
+                "monokultura",
+                "GMO",
+                "ekologické zemědělství"
+              ]
+            },
+            "hi": {
+              "name": "वनोन्मूलन और भूमि क्षरण",
+              "description": "वनों के विनाश और भूमि क्षरण के कारण और परिणाम",
+              "keyConcepts": [
+                "कीटनाशक",
+                "उर्वरक",
+                "एकल फसली खेती",
+                "जीएमओ",
+                "जैविक खेती"
+              ]
+            },
+            "ar": {
+              "name": "الزراعة وإنتاج الغذاء",
+              "description": "فهم نظم الزراعة الحديثة والأمن الغذائي والتأثيرات البيئية للإنتاج الزراعي",
+              "keyConcepts": [
+                "المبيدات الحشرية",
+                "الأسمدة",
+                "الزراعة الأحادية",
+                "الكائنات المعدلة وراثيًا",
+                "الزراعة العضوية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "pesticides",
+            "fertilizers",
+            "monoculture",
+            "GMOs",
+            "organic farming"
+          ]
+        },
+        {
+          "id": "sustainable-land-management",
+          "translations": {
+            "en": {
+              "name": "Sustainable Land Management",
+              "description": "Explore sustainable farming practices, urban planning, and land conservation strategies",
+              "keyConcepts": [
+                "crop rotation",
+                "agroforestry",
+                "terracing",
+                "urban sprawl",
+                "land conservation"
+              ]
+            },
+            "ru": {
+              "name": "Устойчивое управление земельными ресурсами",
+              "description": "Изучите устойчивые методы ведения сельского хозяйства, градостроительного планирования и стратегии охраны земель",
+              "keyConcepts": [
+                "севооборот",
+                "агролесоводство",
+                "террасирование",
+                "разрастание городов",
+                "охрана земель"
+              ]
+            },
+            "zh": {
+              "name": "可持续土地管理",
+              "description": "探索可持续农业实践、城市规划和土地保护策略",
+              "keyConcepts": [
+                "轮作",
+                "农林复合经营",
+                "梯田",
+                "城市蔓延",
+                "土地保护"
+              ]
+            },
+            "es": {
+              "name": "Gestión sostenible del territorio",
+              "description": "Explore prácticas agrícolas sostenibles, planificación urbana y estrategias de conservación del territorio",
+              "keyConcepts": [
+                "rotación de cultivos",
+                "agroforestería",
+                "terrazas",
+                "expansión urbana",
+                "conservación de tierras"
+              ]
+            },
+            "de": {
+              "name": "Nachhaltige Bodenbewirtschaftung",
+              "description": "Erkunden Sie nachhaltige Anbaumethoden, Stadtplanung und Strategien zum Schutz von Landflächen",
+              "keyConcepts": [
+                "Fruchtfolge",
+                "Agroforstwirtschaft",
+                "Terrassierung",
+                "Zersiedelung",
+                "Flächenschutz"
+              ]
+            },
+            "fr": {
+              "name": "Gestion durable des terres",
+              "description": "Découvrez l'agriculture biologique, la conservation des sols, l'agroforesterie et les pratiques durables d'utilisation des terres",
+              "keyConcepts": [
+                "rotation des cultures",
+                "agroforesterie",
+                "culture en terrasses",
+                "étalement urbain",
+                "conservation des terres"
+              ]
+            },
+            "ja": {
+              "name": "持続可能な土地管理",
+              "description": "持続可能な土地利用の計画と実践方法を学ぶ",
+              "keyConcepts": [
+                "輪作",
+                "アグロフォレストリー",
+                "段々畑",
+                "都市のスプロール",
+                "土地保全"
+              ]
+            },
+            "cs": {
+              "name": "Udržitelné hospodaření s půdou",
+              "description": "Prozkoumejte udržitelné zemědělské postupy, územní plánování a strategie ochrany krajiny",
+              "keyConcepts": [
+                "střídání plodin",
+                "agrolesnictví",
+                "terasování",
+                "suburbanizace",
+                "ochrana půdy"
+              ]
+            },
+            "hi": {
+              "name": "संधारणीय कृषि",
+              "description": "जैविक खेती, कृषि-पारिस्थितिकी और संधारणीय खाद्य प्रणालियाँ",
+              "keyConcepts": [
+                "फसल चक्र",
+                "कृषि-वानिकी",
+                "सीढ़ीदार खेती",
+                "शहरी फैलाव",
+                "भूमि संरक्षण"
+              ]
+            },
+            "ar": {
+              "name": "الإدارة المستدامة للأراضي",
+              "description": "تعلُّم ممارسات الزراعة المستدامة والحفاظ على التربة والتخطيط الحكيم لاستخدام الأراضي",
+              "keyConcepts": [
+                "الدورة الزراعية",
+                "الحراجة الزراعية",
+                "الزراعة المدرجة",
+                "الزحف العمراني",
+                "حفظ الأراضي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "crop rotation",
+            "agroforestry",
+            "terracing",
+            "urban sprawl",
+            "land conservation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environmental-policy-ethics",
+      "translations": {
+        "en": {
+          "name": "Environmental Policy & Ethics",
+          "description": "Explore environmental legislation, international agreements, and the ethical frameworks guiding environmental decision-making"
+        },
+        "ru": {
+          "name": "Экологическая политика и этика",
+          "description": "Изучите экологическое законодательство, международные соглашения и этические рамки, направляющие экологические решения"
+        },
+        "zh": {
+          "name": "环境政策与伦理",
+          "description": "探索环境立法、国际协议以及指导环境决策的伦理框架"
+        },
+        "es": {
+          "name": "Política y ética ambiental",
+          "description": "Explore la legislación ambiental, los acuerdos internacionales y los marcos éticos que guían la toma de decisiones ambientales"
+        },
+        "de": {
+          "name": "Umweltpolitik und Umweltethik",
+          "description": "Erkunden Sie Umweltgesetze, internationale Abkommen und ethische Rahmenkonzepte für Umweltentscheidungen"
+        },
+        "fr": {
+          "name": "Politique et éthique environnementales",
+          "description": "Explorez les cadres juridiques, les accords internationaux, l'éthique et l'économie de la protection de l'environnement"
+        },
+        "ja": {
+          "name": "環境政策と倫理",
+          "description": "環境法規制、国際協定、環境倫理、持続可能な発展を学ぶ"
+        },
+        "cs": {
+          "name": "Environmentální politika a etika",
+          "description": "Pochopte environmentální legislativu, mezinárodní dohody a etické otázky životního prostředí"
+        },
+        "hi": {
+          "name": "संधारणीयता और पर्यावरण नीति",
+          "description": "संधारणीय विकास, पर्यावरण नीति और भविष्य की पर्यावरणीय चुनौतियों का पता लगाएँ"
+        },
+        "ar": {
+          "name": "السياسة البيئية والأخلاقيات",
+          "description": "استكشاف التشريعات البيئية والاتفاقيات الدولية والأبعاد الأخلاقية والاقتصادية للقضايا البيئية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "environmental-legislation",
+          "translations": {
+            "en": {
+              "name": "Environmental Legislation",
+              "description": "Learn about key environmental laws and regulations that protect natural resources and public health",
+              "keyConcepts": [
+                "Clean Water Act",
+                "NEPA",
+                "EPA",
+                "environmental impact assessment",
+                "polluter pays principle"
+              ]
+            },
+            "ru": {
+              "name": "Экологическое законодательство",
+              "description": "Узнайте о ключевых экологических законах и нормативных актах, защищающих природные ресурсы и общественное здоровье",
+              "keyConcepts": [
+                "Закон о чистой воде",
+                "NEPA",
+                "Агентство по охране окружающей среды",
+                "оценка воздействия на окружающую среду",
+                "принцип «загрязнитель платит»"
+              ]
+            },
+            "zh": {
+              "name": "环境立法",
+              "description": "了解保护自然资源和公众健康的关键环境法律法规",
+              "keyConcepts": [
+                "《清洁水法》",
+                "NEPA",
+                "美国环保署",
+                "环境影响评价",
+                "污染者付费原则"
+              ]
+            },
+            "es": {
+              "name": "Legislación ambiental",
+              "description": "Conozca las principales leyes y regulaciones ambientales que protegen los recursos naturales y la salud pública",
+              "keyConcepts": [
+                "Ley de Agua Limpia",
+                "NEPA",
+                "EPA",
+                "evaluación de impacto ambiental",
+                "principio de quien contamina paga"
+              ]
+            },
+            "de": {
+              "name": "Umweltgesetzgebung",
+              "description": "Lernen Sie wichtige Umweltgesetze und -vorschriften kennen, die natürliche Ressourcen und die öffentliche Gesundheit schützen",
+              "keyConcepts": [
+                "Gewässerschutzgesetz",
+                "NEPA",
+                "EPA",
+                "Umweltverträglichkeitsprüfung",
+                "Verursacherprinzip"
+              ]
+            },
+            "fr": {
+              "name": "Législation environnementale",
+              "description": "Étudiez les grandes lois environnementales, les institutions réglementaires et les études d'impact sur l'environnement",
+              "keyConcepts": [
+                "Loi sur l'eau propre",
+                "NEPA",
+                "EPA",
+                "évaluation d'impact environnemental",
+                "principe pollueur-payeur"
+              ]
+            },
+            "ja": {
+              "name": "環境法規制",
+              "description": "主要な環境保護法と規制の枠組みを理解する",
+              "keyConcepts": [
+                "水質浄化法",
+                "NEPA",
+                "EPA",
+                "環境影響評価",
+                "汚染者負担の原則"
+              ]
+            },
+            "cs": {
+              "name": "Environmentální legislativa",
+              "description": "Seznamte se s klíčovými environmentálními zákony a předpisy na ochranu přírodních zdrojů a veřejného zdraví",
+              "keyConcepts": [
+                "zákon o čisté vodě",
+                "NEPA",
+                "EPA",
+                "hodnocení vlivů na životní prostředí",
+                "princip znečišťovatel platí"
+              ]
+            },
+            "hi": {
+              "name": "संधारणीय विकास",
+              "description": "संधारणीयता की अवधारणा और सतत विकास लक्ष्य",
+              "keyConcepts": [
+                "स्वच्छ जल अधिनियम",
+                "NEPA",
+                "EPA",
+                "पर्यावरण प्रभाव मूल्यांकन",
+                "प्रदूषक भुगतान सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "التشريعات البيئية",
+              "description": "فهم القوانين واللوائح البيئية الرئيسية ودور الحكومات في حماية البيئة",
+              "keyConcepts": [
+                "قانون المياه النظيفة",
+                "NEPA",
+                "وكالة حماية البيئة",
+                "تقييم الأثر البيئي",
+                "مبدأ الملوِّث يدفع"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Clean Water Act",
+            "NEPA",
+            "EPA",
+            "environmental impact assessment",
+            "polluter pays principle"
+          ]
+        },
+        {
+          "id": "international-agreements",
+          "translations": {
+            "en": {
+              "name": "International Environmental Agreements",
+              "description": "Study major international treaties and protocols addressing global environmental challenges",
+              "keyConcepts": [
+                "Paris Agreement",
+                "Kyoto Protocol",
+                "Montreal Protocol",
+                "CBD",
+                "UN Sustainable Development Goals"
+              ]
+            },
+            "ru": {
+              "name": "Международные экологические соглашения",
+              "description": "Изучите основные международные договоры и протоколы, направленные на решение глобальных экологических проблем",
+              "keyConcepts": [
+                "Парижское соглашение",
+                "Киотский протокол",
+                "Монреальский протокол",
+                "Конвенция о биоразнообразии",
+                "Цели устойчивого развития ООН"
+              ]
+            },
+            "zh": {
+              "name": "国际环境协议",
+              "description": "研究应对全球环境挑战的主要国际条约和议定书",
+              "keyConcepts": [
+                "《巴黎协定》",
+                "《京都议定书》",
+                "《蒙特利尔议定书》",
+                "《生物多样性公约》",
+                "联合国可持续发展目标"
+              ]
+            },
+            "es": {
+              "name": "Acuerdos ambientales internacionales",
+              "description": "Estudie los principales tratados y protocolos internacionales que abordan los desafíos ambientales globales",
+              "keyConcepts": [
+                "Acuerdo de París",
+                "Protocolo de Kioto",
+                "Protocolo de Montreal",
+                "CDB",
+                "Objetivos de Desarrollo Sostenible de la ONU"
+              ]
+            },
+            "de": {
+              "name": "Internationale Umweltabkommen",
+              "description": "Untersuchen Sie wichtige internationale Verträge und Protokolle zu globalen Umweltherausforderungen",
+              "keyConcepts": [
+                "Pariser Abkommen",
+                "Kyoto-Protokoll",
+                "Montrealer Protokoll",
+                "CBD",
+                "UN-Nachhaltigkeitsziele"
+              ]
+            },
+            "fr": {
+              "name": "Accords internationaux",
+              "description": "Examinez le Protocole de Kyoto, l'Accord de Paris, les objectifs de développement durable de l'ONU et la coopération environnementale mondiale",
+              "keyConcepts": [
+                "Accord de Paris",
+                "Protocole de Kyoto",
+                "Protocole de Montréal",
+                "CDB",
+                "Objectifs de développement durable de l'ONU"
+              ]
+            },
+            "ja": {
+              "name": "国際環境協定",
+              "description": "京都議定書、パリ協定など主要な国際環境条約を学ぶ",
+              "keyConcepts": [
+                "パリ協定",
+                "京都議定書",
+                "モントリオール議定書",
+                "生物多様性条約",
+                "国連持続可能な開発目標"
+              ]
+            },
+            "cs": {
+              "name": "Mezinárodní dohody",
+              "description": "Prozkoumejte Pařížskou dohodu, Kjótský protokol, úmluvy OSN a globální spolupráci v ochraně prostředí",
+              "keyConcepts": [
+                "Pařížská dohoda",
+                "Kjótský protokol",
+                "Montrealský protokol",
+                "Úmluva o biodiverzitě",
+                "Cíle udržitelného rozvoje OSN"
+              ]
+            },
+            "hi": {
+              "name": "अपशिष्ट प्रबंधन",
+              "description": "ठोस अपशिष्ट, खतरनाक अपशिष्ट और पुनर्चक्रण रणनीतियाँ",
+              "keyConcepts": [
+                "पेरिस समझौता",
+                "क्योटो प्रोटोकॉल",
+                "मॉन्ट्रियल प्रोटोकॉल",
+                "जैव विविधता सम्मेलन",
+                "संयुक्त राष्ट्र सतत विकास लक्ष्य"
+              ]
+            },
+            "ar": {
+              "name": "الاتفاقيات الدولية",
+              "description": "دراسة المعاهدات والاتفاقيات البيئية الدولية من بروتوكول كيوتو إلى اتفاقية باريس",
+              "keyConcepts": [
+                "اتفاق باريس",
+                "بروتوكول كيوتو",
+                "بروتوكول مونتريال",
+                "اتفاقية التنوع البيولوجي",
+                "أهداف التنمية المستدامة للأمم المتحدة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Paris Agreement",
+            "Kyoto Protocol",
+            "Montreal Protocol",
+            "CBD",
+            "UN Sustainable Development Goals"
+          ]
+        },
+        {
+          "id": "environmental-ethics",
+          "translations": {
+            "en": {
+              "name": "Environmental Ethics",
+              "description": "Explore ethical perspectives on humanity's relationship with nature, from anthropocentrism to deep ecology",
+              "keyConcepts": [
+                "anthropocentrism",
+                "biocentrism",
+                "ecocentrism",
+                "deep ecology",
+                "environmental justice"
+              ]
+            },
+            "ru": {
+              "name": "Экологическая этика",
+              "description": "Изучите этические воззрения на взаимоотношения человечества с природой, от антропоцентризма до глубинной экологии",
+              "keyConcepts": [
+                "антропоцентризм",
+                "биоцентризм",
+                "экоцентризм",
+                "глубинная экология",
+                "экологическая справедливость"
+              ]
+            },
+            "zh": {
+              "name": "环境伦理学",
+              "description": "探索从人类中心主义到深层生态学等关于人类与自然关系的伦理视角",
+              "keyConcepts": [
+                "人类中心主义",
+                "生物中心主义",
+                "生态中心主义",
+                "深层生态学",
+                "环境正义"
+              ]
+            },
+            "es": {
+              "name": "Ética ambiental",
+              "description": "Explore las perspectivas éticas sobre la relación de la humanidad con la naturaleza, desde el antropocentrismo hasta la ecología profunda",
+              "keyConcepts": [
+                "antropocentrismo",
+                "biocentrismo",
+                "ecocentrismo",
+                "ecología profunda",
+                "justicia ambiental"
+              ]
+            },
+            "de": {
+              "name": "Umweltethik",
+              "description": "Erkunden Sie ethische Perspektiven auf das Verhältnis des Menschen zur Natur, vom Anthropozentrismus bis zur Tiefenökologie",
+              "keyConcepts": [
+                "Anthropozentrismus",
+                "Biozentrismus",
+                "Ökozentrismus",
+                "Tiefenökologie",
+                "Umweltgerechtigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Éthique environnementale",
+              "description": "Explorez les perspectives éthiques sur l'environnement : anthropocentrisme, biocentrisme, écocentrisme et justice environnementale",
+              "keyConcepts": [
+                "anthropocentrisme",
+                "biocentrisme",
+                "écocentrisme",
+                "écologie profonde",
+                "justice environnementale"
+              ]
+            },
+            "ja": {
+              "name": "環境倫理",
+              "description": "環境倫理の諸学派と自然に対する人間の責任を考察する",
+              "keyConcepts": [
+                "人間中心主義",
+                "生命中心主義",
+                "生態中心主義",
+                "ディープエコロジー",
+                "環境正義"
+              ]
+            },
+            "cs": {
+              "name": "Environmentální etika",
+              "description": "Prozkoumejte etické pohledy na vztah člověka k přírodě od antropocentrismu po hlubokou ekologii",
+              "keyConcepts": [
+                "antropocentrismus",
+                "biocentrismus",
+                "ekocentrismus",
+                "hluboká ekologie",
+                "environmentální spravedlnost"
+              ]
+            },
+            "hi": {
+              "name": "पर्यावरण नीति और कानून",
+              "description": "राष्ट्रीय और अंतर्राष्ट्रीय पर्यावरण कानून, नीतियाँ और समझौते",
+              "keyConcepts": [
+                "मानव-केंद्रवाद",
+                "जैव-केंद्रवाद",
+                "पारिस्थितिकी-केंद्रवाद",
+                "गहन पारिस्थितिकी",
+                "पर्यावरणीय न्याय"
+              ]
+            },
+            "ar": {
+              "name": "الأخلاقيات البيئية",
+              "description": "استكشاف الأطر الأخلاقية المختلفة في التعامل مع القضايا البيئية والعدالة البيئية",
+              "keyConcepts": [
+                "المركزية البشرية",
+                "المركزية الحيوية",
+                "المركزية البيئية",
+                "علم البيئة العميق",
+                "العدالة البيئية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "anthropocentrism",
+            "biocentrism",
+            "ecocentrism",
+            "deep ecology",
+            "environmental justice"
+          ]
+        },
+        {
+          "id": "economics-environment",
+          "translations": {
+            "en": {
+              "name": "Economics & the Environment",
+              "description": "Understand how economic tools like carbon pricing and ecosystem valuation can address environmental problems",
+              "keyConcepts": [
+                "externalities",
+                "carbon pricing",
+                "cap and trade",
+                "ecosystem services",
+                "cost-benefit analysis"
+              ]
+            },
+            "ru": {
+              "name": "Экономика и окружающая среда",
+              "description": "Поймите, как экономические инструменты, такие как углеродное ценообразование и оценка экосистем, помогают решать экологические проблемы",
+              "keyConcepts": [
+                "экстерналии",
+                "углеродное ценообразование",
+                "ограничение и торговля квотами",
+                "экосистемные услуги",
+                "анализ затрат и выгод"
+              ]
+            },
+            "zh": {
+              "name": "经济学与环境",
+              "description": "理解碳定价和生态系统价值评估等经济工具如何解决环境问题",
+              "keyConcepts": [
+                "外部性",
+                "碳定价",
+                "总量控制与交易",
+                "生态系统服务",
+                "成本效益分析"
+              ]
+            },
+            "es": {
+              "name": "Economía y medio ambiente",
+              "description": "Comprenda cómo herramientas económicas como la fijación del precio del carbono y la valoración de ecosistemas pueden abordar los problemas ambientales",
+              "keyConcepts": [
+                "externalidades",
+                "fijación de precio del carbono",
+                "comercio de emisiones",
+                "servicios ecosistémicos",
+                "análisis coste-beneficio"
+              ]
+            },
+            "de": {
+              "name": "Wirtschaft und Umwelt",
+              "description": "Verstehen Sie, wie wirtschaftliche Instrumente wie CO₂-Bepreisung und Ökosystembewertung Umweltprobleme lösen können",
+              "keyConcepts": [
+                "Externalitäten",
+                "CO₂-Bepreisung",
+                "Emissionshandel",
+                "Ökosystemleistungen",
+                "Kosten-Nutzen-Analyse"
+              ]
+            },
+            "fr": {
+              "name": "Économie et environnement",
+              "description": "Comprenez les instruments économiques de la politique environnementale : taxes, marchés du carbone, évaluation des services écosystémiques",
+              "keyConcepts": [
+                "externalités",
+                "tarification du carbone",
+                "plafonnement et échange",
+                "services écosystémiques",
+                "analyse coûts-avantages"
+              ]
+            },
+            "ja": {
+              "name": "経済と環境",
+              "description": "環境経済学、外部費用、環境税・排出権取引を理解する",
+              "keyConcepts": [
+                "外部性",
+                "炭素価格付け",
+                "排出量取引",
+                "生態系サービス",
+                "費用便益分析"
+              ]
+            },
+            "cs": {
+              "name": "Ekonomika a životní prostředí",
+              "description": "Pochopte, jak ekonomické nástroje jako uhlíkové poplatky a oceňování ekosystémů řeší environmentální problémy",
+              "keyConcepts": [
+                "externality",
+                "cena uhlíku",
+                "obchodování s emisemi",
+                "ekosystémové služby",
+                "analýza nákladů a přínosů"
+              ]
+            },
+            "hi": {
+              "name": "पर्यावरण का भविष्य",
+              "description": "उभरती पर्यावरणीय चुनौतियाँ और हरित प्रौद्योगिकी में नवाचार",
+              "keyConcepts": [
+                "बाह्यताएँ",
+                "कार्बन मूल्य निर्धारण",
+                "कैप और ट्रेड",
+                "पारिस्थितिकी तंत्र सेवाएँ",
+                "लागत-लाभ विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "الاقتصاد والبيئة",
+              "description": "فهم التقييم الاقتصادي للموارد البيئية والتكاليف الخارجية وأدوات السوق",
+              "keyConcepts": [
+                "العوامل الخارجية",
+                "تسعير الكربون",
+                "تحديد سقف وتجارة الانبعاثات",
+                "خدمات النظم البيئية",
+                "تحليل التكلفة والعائد"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "externalities",
+            "carbon pricing",
+            "cap and trade",
+            "ecosystem services",
+            "cost-benefit analysis"
+          ]
+        },
+        {
+          "id": "sustainable-development",
+          "translations": {
+            "en": {
+              "name": "Sustainable Development",
+              "description": "Learn about the concept of sustainable development and how to balance economic growth with environmental protection",
+              "keyConcepts": [
+                "sustainable development",
+                "triple bottom line",
+                "circular economy",
+                "green GDP",
+                "intergenerational equity"
+              ]
+            },
+            "ru": {
+              "name": "Устойчивое развитие",
+              "description": "Узнайте о концепции устойчивого развития и о том, как сбалансировать экономический рост с охраной окружающей среды",
+              "keyConcepts": [
+                "устойчивое развитие",
+                "тройной итог",
+                "циркулярная экономика",
+                "зелёный ВВП",
+                "межпоколенческая справедливость"
+              ]
+            },
+            "zh": {
+              "name": "可持续发展",
+              "description": "了解可持续发展的概念以及如何平衡经济增长与环境保护",
+              "keyConcepts": [
+                "可持续发展",
+                "三重底线",
+                "循环经济",
+                "绿色GDP",
+                "代际公平"
+              ]
+            },
+            "es": {
+              "name": "Desarrollo sostenible",
+              "description": "Conozca el concepto de desarrollo sostenible y cómo equilibrar el crecimiento económico con la protección ambiental",
+              "keyConcepts": [
+                "desarrollo sostenible",
+                "triple resultado",
+                "economía circular",
+                "PIB verde",
+                "equidad intergeneracional"
+              ]
+            },
+            "de": {
+              "name": "Nachhaltige Entwicklung",
+              "description": "Lernen Sie das Konzept der nachhaltigen Entwicklung kennen und wie sich Wirtschaftswachstum und Umweltschutz in Einklang bringen lassen",
+              "keyConcepts": [
+                "nachhaltige Entwicklung",
+                "Triple Bottom Line",
+                "Kreislaufwirtschaft",
+                "grünes BIP",
+                "Generationengerechtigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Développement durable",
+              "description": "Étudiez les principes du développement durable, l'empreinte écologique, l'analyse du cycle de vie et la responsabilité sociale des entreprises",
+              "keyConcepts": [
+                "développement durable",
+                "triple résultat",
+                "économie circulaire",
+                "PIB vert",
+                "équité intergénérationnelle"
+              ]
+            },
+            "ja": {
+              "name": "持続可能な発展",
+              "description": "持続可能性の概念、SDGs、持続可能な社会の構築を学ぶ",
+              "keyConcepts": [
+                "持続可能な開発",
+                "トリプルボトムライン",
+                "循環型経済",
+                "グリーンGDP",
+                "世代間衡平"
+              ]
+            },
+            "cs": {
+              "name": "Udržitelný rozvoj",
+              "description": "Seznamte se s konceptem udržitelného rozvoje a vyváženým přístupem k ekonomickému růstu a ochraně prostředí",
+              "keyConcepts": [
+                "udržitelný rozvoj",
+                "trojitá bilance",
+                "oběhové hospodářství",
+                "zelený HDP",
+                "mezigenerační spravedlnost"
+              ]
+            },
+            "hi": {
+              "name": "सतत विकास",
+              "description": "सतत विकास की अवधारणा और आर्थिक विकास तथा पर्यावरण संरक्षण के बीच संतुलन के बारे में जानें",
+              "keyConcepts": [
+                "सतत विकास",
+                "त्रिस्तरीय लाभ रेखा",
+                "चक्रीय अर्थव्यवस्था",
+                "हरित सकल घरेलू उत्पाद",
+                "अंतरपीढ़ी समता"
+              ]
+            },
+            "ar": {
+              "name": "التنمية المستدامة",
+              "description": "دراسة مفهوم التنمية المستدامة وأهداف الأمم المتحدة للتنمية المستدامة",
+              "keyConcepts": [
+                "التنمية المستدامة",
+                "المحصلة الثلاثية",
+                "الاقتصاد الدائري",
+                "الناتج المحلي الأخضر",
+                "العدالة بين الأجيال"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "sustainable development",
+            "triple bottom line",
+            "circular economy",
+            "green GDP",
+            "intergenerational equity"
+          ]
+        }
+      ]
+    }
+  ]
+}

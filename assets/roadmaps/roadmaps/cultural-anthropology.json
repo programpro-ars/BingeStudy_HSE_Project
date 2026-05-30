@@ -1,0 +1,3326 @@
+{
+  "id": "cultural-anthropology",
+  "translations": {
+    "en": {
+      "name": "Cultural Anthropology",
+      "description": "Explore human cultural diversity across the globe, from kinship and religion to economics and globalization, following a standard university cultural anthropology curriculum"
+    },
+    "ru": {
+      "name": "Культурная антропология",
+      "description": "Исследуйте культурное разнообразие человечества по всему миру — от родства и религии до экономики и глобализации, следуя стандартной университетской программе по культурной антропологии"
+    },
+    "zh": {
+      "name": "文化人类学",
+      "description": "探索全球人类文化多样性，从亲属关系和宗教到经济与全球化，遵循标准大学文化人类学课程体系"
+    },
+    "es": {
+      "name": "Antropología cultural",
+      "description": "Explore la diversidad cultural humana a escala global, desde el parentesco y la religión hasta la economía y la globalización, siguiendo un programa universitario estándar de antropología cultural"
+    },
+    "de": {
+      "name": "Kulturanthropologie",
+      "description": "Erkunden Sie die kulturelle Vielfalt der Menschheit weltweit – von Verwandtschaft und Religion bis zu Wirtschaft und Globalisierung, orientiert an einem universitären Grundkurs in Kulturanthropologie"
+    },
+    "fr": {
+      "name": "Anthropologie culturelle",
+      "description": "Explorez la diversité des cultures humaines à travers les concepts fondamentaux de l'anthropologie : parenté, religion, économie, pouvoir politique et mondialisation, en suivant un programme universitaire d'introduction"
+    },
+    "ja": {
+      "name": "文化人類学",
+      "description": "親族関係と宗教から経済とグローバリゼーションまで、標準的な大学文化人類学カリキュラムに沿って世界の人間文化の多様性を探究する"
+    },
+    "cs": {
+      "name": "Kulturní antropologie",
+      "description": "Prozkoumejte kulturní rozmanitost lidstva po celém světě, od příbuzenství a náboženství po ekonomiku a globalizaci, v souladu se standardním univerzitním kurzem kulturní antropologie"
+    },
+    "hi": {
+      "name": "सांस्कृतिक मानवविज्ञान",
+      "description": "विश्व भर की संस्कृतियों का अध्ययन करें — सामाजिक संरचनाओं, धर्म, भाषा और वैश्वीकरण के प्रभावों सहित, मानक विश्वविद्यालय मानवविज्ञान पाठ्यक्रम के अनुसार"
+    },
+    "ar": {
+      "name": "الأنثروبولوجيا الثقافية",
+      "description": "استكشف التنوع الثقافي البشري حول العالم، من القرابة والدين إلى الاقتصاد والعولمة، وفقاً لمنهج جامعي معياري في الأنثروبولوجيا الثقافية"
+    }
+  },
+  "category": "Social Sciences",
+  "iconEmoji": "🌎",
+  "iconImage": "assets/roadmaps/icons/cultural-anthropology.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "anthropology",
+    "culture",
+    "ethnography",
+    "kinship",
+    "religion",
+    "globalization",
+    "social science",
+    "fieldwork"
+  ],
+  "sections": [
+    {
+      "id": "what-is-anthropology",
+      "translations": {
+        "en": {
+          "name": "What Is Anthropology?",
+          "description": "Discover the scope and methods of anthropology, including its four major fields, core principles, and the practice of ethnographic fieldwork"
+        },
+        "ru": {
+          "name": "Что такое антропология?",
+          "description": "Откройте для себя предмет и методы антропологии, включая четыре основных направления, ключевые принципы и практику этнографической полевой работы"
+        },
+        "zh": {
+          "name": "什么是人类学？",
+          "description": "了解人类学的范围和方法，包括四大分支领域、核心原则以及民族志田野调查的实践"
+        },
+        "es": {
+          "name": "¿Qué es la antropología?",
+          "description": "Descubra el alcance y los métodos de la antropología, incluyendo sus cuatro subdisciplinas principales, sus principios fundamentales y la práctica de la etnografía de campo"
+        },
+        "de": {
+          "name": "Was ist Anthropologie?",
+          "description": "Entdecken Sie Gegenstand und Methoden der Anthropologie, einschließlich ihrer vier Teildisziplinen, zentraler Grundsätze und der Praxis ethnografischer Feldforschung"
+        },
+        "fr": {
+          "name": "Qu'est-ce que l'anthropologie culturelle ?",
+          "description": "Les fondements de la discipline : sa définition, ses méthodes et les concepts clés qui permettent de comprendre la diversité culturelle humaine"
+        },
+        "ja": {
+          "name": "人類学とは何か",
+          "description": "人類学の学問的位置づけ、下位分野、方法論を概観し、文化人類学の独自の視点を理解する"
+        },
+        "cs": {
+          "name": "Co je antropologie?",
+          "description": "Objevte rozsah a metody antropologie, včetně jejích čtyř hlavních oborů, klíčových principů a praxe etnografického terénního výzkumu"
+        },
+        "hi": {
+          "name": "मानवविज्ञान क्या है",
+          "description": "मानवविज्ञान के क्षेत्र, उसकी उपशाखाओं और सांस्कृतिक अध्ययन की मूल विधियों को समझें"
+        },
+        "ar": {
+          "name": "ما هي الأنثروبولوجيا؟",
+          "description": "اكتشف نطاق الأنثروبولوجيا ومناهجها بما في ذلك فروعها الأربعة الرئيسية ومبادئها الجوهرية وممارسة البحث الإثنوغرافي الميداني"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "the-four-fields-of-anthropology",
+          "translations": {
+            "en": {
+              "name": "The Four Fields of Anthropology",
+              "description": "Learn about the four traditional subfields of anthropology — cultural, biological, linguistic, and archaeological — and how they work together to provide a holistic understanding of humanity.",
+              "keyConcepts": [
+                "Cultural anthropology",
+                "Biological anthropology",
+                "Linguistic anthropology",
+                "Archaeology",
+                "Holism"
+              ]
+            },
+            "ru": {
+              "name": "Четыре направления антропологии",
+              "description": "Узнайте о четырёх традиционных разделах антропологии — культурном, биологическом, лингвистическом и археологическом — и о том, как они дополняют друг друга для целостного понимания человечества.",
+              "keyConcepts": [
+                "Культурная антропология",
+                "Биологическая антропология",
+                "Лингвистическая антропология",
+                "Археология",
+                "Холизм"
+              ]
+            },
+            "zh": {
+              "name": "人类学的四大分支",
+              "description": "了解人类学的四个传统分支——文化人类学、体质人类学、语言人类学和考古学——以及它们如何协同提供对人类的整体性理解。",
+              "keyConcepts": [
+                "文化人类学",
+                "体质人类学",
+                "语言人类学",
+                "考古学",
+                "整体论"
+              ]
+            },
+            "es": {
+              "name": "Las cuatro ramas de la antropología",
+              "description": "Conozca las cuatro subdisciplinas tradicionales de la antropología —cultural, biológica, lingüística y arqueológica— y cómo se complementan para ofrecer una comprensión integral de la humanidad",
+              "keyConcepts": [
+                "Antropología cultural",
+                "Antropología biológica",
+                "Antropología lingüística",
+                "Arqueología",
+                "Holismo"
+              ]
+            },
+            "de": {
+              "name": "Die vier Teilgebiete der Anthropologie",
+              "description": "Lernen Sie die vier traditionellen Teilgebiete der Anthropologie kennen – Kultur-, Biologische, Linguistische und Archäologische Anthropologie – und wie sie zusammenwirken, um ein ganzheitliches Verständnis der Menschheit zu ermöglichen.",
+              "keyConcepts": [
+                "Kulturanthropologie",
+                "Biologische Anthropologie",
+                "Linguistische Anthropologie",
+                "Archäologie",
+                "Holismus"
+              ]
+            },
+            "fr": {
+              "name": "Définition et champs de l'anthropologie",
+              "description": "Les quatre sous-disciplines de l'anthropologie et la place spécifique de l'anthropologie culturelle dans l'étude de la diversité humaine",
+              "keyConcepts": [
+                "Anthropologie culturelle",
+                "Anthropologie biologique",
+                "Anthropologie linguistique",
+                "Archéologie",
+                "Holisme"
+              ]
+            },
+            "ja": {
+              "name": "人類学の四分野",
+              "description": "文化人類学、自然人類学、考古学、言語人類学の四分野と相互関係を概観する",
+              "keyConcepts": [
+                "文化人類学",
+                "自然人類学",
+                "言語人類学",
+                "考古学",
+                "全体論"
+              ]
+            },
+            "cs": {
+              "name": "Čtyři obory antropologie",
+              "description": "Seznamte se se čtyřmi tradičními podobory antropologie — kulturní, biologickou, lingvistickou a archeologickou — a jak společně poskytují celistvé pochopení lidstva",
+              "keyConcepts": [
+                "Kulturní antropologie",
+                "Biologická antropologie",
+                "Lingvistická antropologie",
+                "Archeologie",
+                "Holismus"
+              ]
+            },
+            "hi": {
+              "name": "मानवविज्ञान के चार क्षेत्र",
+              "description": "सांस्कृतिक, भौतिक, भाषाई और पुरातात्विक मानवविज्ञान की चार उपशाखाओं को समझें",
+              "keyConcepts": [
+                "सांस्कृतिक मानवविज्ञान",
+                "जैविक मानवविज्ञान",
+                "भाषाई मानवविज्ञान",
+                "पुरातत्व",
+                "समग्रतावाद"
+              ]
+            },
+            "ar": {
+              "name": "الفروع الأربعة للأنثروبولوجيا",
+              "description": "تعرّف على الفروع الأربعة التقليدية للأنثروبولوجيا — الثقافية والبيولوجية واللغوية والأثرية — وكيف تتكامل لتقديم فهم شامل للإنسانية.",
+              "keyConcepts": [
+                "الأنثروبولوجيا الثقافية",
+                "الأنثروبولوجيا البيولوجية",
+                "الأنثروبولوجيا اللغوية",
+                "علم الآثار",
+                "الشمولية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cultural anthropology",
+            "Biological anthropology",
+            "Linguistic anthropology",
+            "Archaeology",
+            "Holism"
+          ]
+        },
+        {
+          "id": "ethnography-and-fieldwork",
+          "translations": {
+            "en": {
+              "name": "Ethnography & Fieldwork",
+              "description": "Explore the core method of cultural anthropology: ethnographic fieldwork, including participant observation, interviews, and the challenges of living within another culture.",
+              "keyConcepts": [
+                "Participant observation",
+                "Ethnography",
+                "Key informants",
+                "Field notes",
+                "Rapport"
+              ]
+            },
+            "ru": {
+              "name": "Этнография и полевая работа",
+              "description": "Изучите основной метод культурной антропологии — этнографическую полевую работу, включая включённое наблюдение, интервью и трудности проживания в другой культуре.",
+              "keyConcepts": [
+                "Включённое наблюдение",
+                "Этнография",
+                "Ключевые информанты",
+                "Полевые заметки",
+                "Раппорт"
+              ]
+            },
+            "zh": {
+              "name": "民族志与田野调查",
+              "description": "探索文化人类学的核心方法——民族志田野调查，包括参与观察、访谈以及在异文化中生活的挑战。",
+              "keyConcepts": [
+                "参与观察",
+                "民族志",
+                "关键报道人",
+                "田野笔记",
+                "信任关系"
+              ]
+            },
+            "es": {
+              "name": "Etnografía y trabajo de campo",
+              "description": "Explore el método central de la antropología cultural: el trabajo de campo etnográfico, incluyendo la observación participante, las entrevistas y los desafíos de vivir en otra cultura",
+              "keyConcepts": [
+                "Observación participante",
+                "Etnografía",
+                "Informantes clave",
+                "Notas de campo",
+                "Rapport"
+              ]
+            },
+            "de": {
+              "name": "Ethnografie und Feldforschung",
+              "description": "Erkunden Sie die zentrale Methode der Kulturanthropologie: die ethnografische Feldforschung mit teilnehmender Beobachtung, Interviews und den Herausforderungen des Lebens in einer fremden Kultur.",
+              "keyConcepts": [
+                "Teilnehmende Beobachtung",
+                "Ethnografie",
+                "Schlüsselinformanten",
+                "Feldnotizen",
+                "Rapport"
+              ]
+            },
+            "fr": {
+              "name": "Le concept de culture",
+              "description": "Les définitions de la culture en anthropologie : ensemble appris de croyances, valeurs, pratiques et symboles partagés par un groupe humain",
+              "keyConcepts": [
+                "Observation participante",
+                "Ethnographie",
+                "Informateurs clés",
+                "Notes de terrain",
+                "Rapport"
+              ]
+            },
+            "ja": {
+              "name": "文化の概念",
+              "description": "文化の定義、特性、機能について人類学的視点から多面的に理解する",
+              "keyConcepts": [
+                "参与観察",
+                "民族誌",
+                "キーインフォーマント",
+                "フィールドノート",
+                "ラポール"
+              ]
+            },
+            "cs": {
+              "name": "Etnografie a terénní výzkum",
+              "description": "Prozkoumejte klíčovou metodu kulturní antropologie: etnografický terénní výzkum, včetně zúčastněného pozorování, rozhovorů a výzev života v jiné kultuře",
+              "keyConcepts": [
+                "Zúčastněné pozorování",
+                "Etnografie",
+                "Klíčoví informátoři",
+                "Terénní zápisky",
+                "Rapport"
+              ]
+            },
+            "hi": {
+              "name": "नृवंशविज्ञान और क्षेत्र कार्य",
+              "description": "सहभागी अवलोकन, नृवंशलेखन और क्षेत्र अनुसंधान की विधियों को समझें",
+              "keyConcepts": [
+                "सहभागी अवलोकन",
+                "नृवंशलेखन",
+                "मुख्य सूचनादाता",
+                "क्षेत्र टिप्पणियाँ",
+                "विश्वास-संबंध"
+              ]
+            },
+            "ar": {
+              "name": "الإثنوغرافيا والعمل الميداني",
+              "description": "استكشف المنهج الأساسي للأنثروبولوجيا الثقافية: البحث الإثنوغرافي الميداني بما في ذلك الملاحظة بالمشاركة والمقابلات وتحديات العيش في ثقافة أخرى.",
+              "keyConcepts": [
+                "الملاحظة بالمشاركة",
+                "الإثنوغرافيا",
+                "المخبرون الرئيسيون",
+                "الملاحظات الميدانية",
+                "بناء الثقة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Participant observation",
+            "Ethnography",
+            "Key informants",
+            "Field notes",
+            "Rapport"
+          ]
+        },
+        {
+          "id": "cultural-relativism-and-ethnocentrism",
+          "translations": {
+            "en": {
+              "name": "Cultural Relativism & Ethnocentrism",
+              "description": "Understand two opposing lenses for viewing other cultures: cultural relativism, which seeks to understand practices within their own context, and ethnocentrism, the tendency to judge others by one's own cultural standards.",
+              "keyConcepts": [
+                "Cultural relativism",
+                "Ethnocentrism",
+                "Franz Boas",
+                "Emic and etic perspectives",
+                "Human rights debate"
+              ]
+            },
+            "ru": {
+              "name": "Культурный релятивизм и этноцентризм",
+              "description": "Изучите два противоположных подхода к восприятию других культур: культурный релятивизм, стремящийся понять обычаи в их собственном контексте, и этноцентризм — склонность судить о других по стандартам собственной культуры.",
+              "keyConcepts": [
+                "Культурный релятивизм",
+                "Этноцентризм",
+                "Франц Боас",
+                "Эмический и этический подходы",
+                "Дискуссия о правах человека"
+              ]
+            },
+            "zh": {
+              "name": "文化相对主义与民族中心主义",
+              "description": "理解看待其他文化的两种对立视角：文化相对主义力图在其自身语境中理解文化实践，而民族中心主义则倾向于以本文化标准评判他人。",
+              "keyConcepts": [
+                "文化相对主义",
+                "民族中心主义",
+                "弗朗茨·博厄斯",
+                "主位与客位视角",
+                "人权争论"
+              ]
+            },
+            "es": {
+              "name": "Relativismo cultural y etnocentrismo",
+              "description": "Comprenda dos enfoques opuestos para observar otras culturas: el relativismo cultural, que busca entender las prácticas en su propio contexto, y el etnocentrismo, la tendencia a juzgar según los propios estándares",
+              "keyConcepts": [
+                "Relativismo cultural",
+                "Etnocentrismo",
+                "Franz Boas",
+                "Perspectivas émica y ética",
+                "Debate sobre derechos humanos"
+              ]
+            },
+            "de": {
+              "name": "Kulturrelativismus und Ethnozentrismus",
+              "description": "Verstehen Sie zwei gegensätzliche Perspektiven auf andere Kulturen: den Kulturrelativismus, der Praktiken im eigenen Kontext zu verstehen sucht, und den Ethnozentrismus als Neigung, andere nach eigenen kulturellen Maßstäben zu beurteilen.",
+              "keyConcepts": [
+                "Kulturrelativismus",
+                "Ethnozentrismus",
+                "Franz Boas",
+                "Emische und etische Perspektiven",
+                "Menschenrechtsdebatte"
+              ]
+            },
+            "fr": {
+              "name": "Ethnocentrisme et relativisme culturel",
+              "description": "La tension entre le jugement des autres cultures selon ses propres normes et l'effort de compréhension des pratiques culturelles dans leur contexte propre",
+              "keyConcepts": [
+                "Relativisme culturel",
+                "Ethnocentrisme",
+                "Franz Boas",
+                "Perspectives émique et étique",
+                "Débat sur les droits humains"
+              ]
+            },
+            "ja": {
+              "name": "民族誌とフィールドワーク",
+              "description": "参与観察を中心とした民族誌的フィールドワークの方法と倫理を学ぶ",
+              "keyConcepts": [
+                "文化相対主義",
+                "自民族中心主義",
+                "フランツ・ボアズ",
+                "イーミックとエティックの視点",
+                "人権論争"
+              ]
+            },
+            "cs": {
+              "name": "Kulturní relativismus a etnocentrismus",
+              "description": "Pochopte dva protichůdné přístupy k nahlížení na jiné kultury: kulturní relativismus, který usiluje o pochopení praktik v jejich vlastním kontextu, a etnocentrismus jako sklon posuzovat druhé podle vlastních kulturních měřítek",
+              "keyConcepts": [
+                "Kulturní relativismus",
+                "Etnocentrismus",
+                "Franz Boas",
+                "Emická a etická perspektiva",
+                "Debata o lidských právech"
+              ]
+            },
+            "hi": {
+              "name": "सांस्कृतिक सापेक्षवाद और नृजातिकेंद्रवाद",
+              "description": "सांस्कृतिक सापेक्षवाद बनाम नृजातिकेंद्रवाद की अवधारणाओं और नैतिक बहसों को समझें",
+              "keyConcepts": [
+                "सांस्कृतिक सापेक्षवाद",
+                "नृजातिकेंद्रवाद",
+                "फ्रांज़ बोआस",
+                "एमिक और एटिक दृष्टिकोण",
+                "मानवाधिकार बहस"
+              ]
+            },
+            "ar": {
+              "name": "النسبية الثقافية والتمركز العرقي",
+              "description": "افهم منظورين متقابلين لرؤية الثقافات الأخرى: النسبية الثقافية التي تسعى لفهم الممارسات في سياقها، والتمركز العرقي كميل للحكم على الآخرين بمعايير الثقافة الذاتية.",
+              "keyConcepts": [
+                "النسبية الثقافية",
+                "التمركز العرقي",
+                "فرانز بواس",
+                "المنظور الإيمي والإيتي",
+                "جدل حقوق الإنسان"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cultural relativism",
+            "Ethnocentrism",
+            "Franz Boas",
+            "Emic and etic perspectives",
+            "Human rights debate"
+          ]
+        },
+        {
+          "id": "history-of-anthropological-thought",
+          "translations": {
+            "en": {
+              "name": "History of Anthropological Thought",
+              "description": "Trace the development of anthropological theory from 19th-century evolutionism through functionalism, structuralism, and contemporary interpretive approaches.",
+              "keyConcepts": [
+                "Evolutionism",
+                "Functionalism",
+                "Structuralism",
+                "Interpretive anthropology",
+                "Clifford Geertz"
+              ]
+            },
+            "ru": {
+              "name": "История антропологической мысли",
+              "description": "Проследите развитие антропологической теории от эволюционизма XIX века через функционализм, структурализм до современных интерпретативных подходов.",
+              "keyConcepts": [
+                "Эволюционизм",
+                "Функционализм",
+                "Структурализм",
+                "Интерпретативная антропология",
+                "Клиффорд Гирц"
+              ]
+            },
+            "zh": {
+              "name": "人类学思想史",
+              "description": "追溯人类学理论的发展历程，从19世纪的进化论到功能主义、结构主义以及当代阐释学方法。",
+              "keyConcepts": [
+                "进化论",
+                "功能主义",
+                "结构主义",
+                "阐释人类学",
+                "克利福德·格尔茨"
+              ]
+            },
+            "es": {
+              "name": "Historia del pensamiento antropológico",
+              "description": "Siga el desarrollo de la teoría antropológica desde el evolucionismo del siglo XIX hasta el funcionalismo, el estructuralismo y los enfoques interpretativos contemporáneos",
+              "keyConcepts": [
+                "Evolucionismo",
+                "Funcionalismo",
+                "Estructuralismo",
+                "Antropología interpretativa",
+                "Clifford Geertz"
+              ]
+            },
+            "de": {
+              "name": "Geschichte des anthropologischen Denkens",
+              "description": "Verfolgen Sie die Entwicklung der anthropologischen Theorie vom Evolutionismus des 19. Jahrhunderts über Funktionalismus und Strukturalismus bis zu zeitgenössischen interpretativen Ansätzen.",
+              "keyConcepts": [
+                "Evolutionismus",
+                "Funktionalismus",
+                "Strukturalismus",
+                "Interpretative Anthropologie",
+                "Clifford Geertz"
+              ]
+            },
+            "fr": {
+              "name": "L'observation participante et le terrain",
+              "description": "La méthode fondamentale de l'anthropologie culturelle : l'immersion prolongée dans une communauté et les questions éthiques qu'elle soulève",
+              "keyConcepts": [
+                "Évolutionnisme",
+                "Fonctionnalisme",
+                "Structuralisme",
+                "Anthropologie interprétative",
+                "Clifford Geertz"
+              ]
+            },
+            "ja": {
+              "name": "文化相対主義と自民族中心主義",
+              "description": "文化相対主義の意義と自民族中心主義の問題点を検討する",
+              "keyConcepts": [
+                "進化主義",
+                "機能主義",
+                "構造主義",
+                "解釈人類学",
+                "クリフォード・ギアツ"
+              ]
+            },
+            "cs": {
+              "name": "Dějiny antropologického myšlení",
+              "description": "Sledujte vývoj antropologické teorie od evolucionismu 19. století přes funkcionalismus, strukturalismus až po současné interpretativní přístupy",
+              "keyConcepts": [
+                "Evolucionismus",
+                "Funkcionalismus",
+                "Strukturalismus",
+                "Interpretativní antropologie",
+                "Clifford Geertz"
+              ]
+            },
+            "hi": {
+              "name": "मानवशास्त्रीय विचार का इतिहास",
+              "description": "मानवविज्ञान के प्रमुख सिद्धांतकारों और वैचारिक विकास का अध्ययन करें",
+              "keyConcepts": [
+                "विकासवाद",
+                "प्रकार्यवाद",
+                "संरचनावाद",
+                "व्याख्यात्मक मानवविज्ञान",
+                "क्लिफोर्ड गीर्ट्ज़"
+              ]
+            },
+            "ar": {
+              "name": "تاريخ الفكر الأنثروبولوجي",
+              "description": "تتبّع تطور النظرية الأنثروبولوجية من التطورية في القرن التاسع عشر مروراً بالوظيفية والبنيوية وصولاً إلى المقاربات التأويلية المعاصرة.",
+              "keyConcepts": [
+                "التطورية",
+                "الوظيفية",
+                "البنيوية",
+                "الأنثروبولوجيا التأويلية",
+                "كليفورد غيرتز"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Evolutionism",
+            "Functionalism",
+            "Structuralism",
+            "Interpretive anthropology",
+            "Clifford Geertz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "language-and-communication",
+      "translations": {
+        "en": {
+          "name": "Language & Communication",
+          "description": "Investigate how language shapes culture and thought, from the structure of linguistic systems to nonverbal expression and the dynamics of language change"
+        },
+        "ru": {
+          "name": "Язык и коммуникация",
+          "description": "Исследуйте, как язык формирует культуру и мышление — от структуры лингвистических систем до невербального общения и динамики языковых изменений"
+        },
+        "zh": {
+          "name": "语言与交流",
+          "description": "研究语言如何塑造文化和思维，从语言系统的结构到非言语表达以及语言变化的动态"
+        },
+        "es": {
+          "name": "Lengua y comunicación",
+          "description": "Investigue cómo el lenguaje configura la cultura y el pensamiento, desde la estructura de los sistemas lingüísticos hasta la expresión no verbal y la dinámica del cambio lingüístico"
+        },
+        "de": {
+          "name": "Sprache und Kommunikation",
+          "description": "Untersuchen Sie, wie Sprache Kultur und Denken formt – von der Struktur linguistischer Systeme bis hin zu nonverbaler Kommunikation und Sprachwandel"
+        },
+        "fr": {
+          "name": "Langue et communication",
+          "description": "Le rôle central du langage dans la culture : comment les langues structurent la pensée, l'identité et les rapports sociaux"
+        },
+        "ja": {
+          "name": "言語と文化",
+          "description": "言語が文化を形成し文化が言語に影響する相互関係を、言語人類学の視点から探究する"
+        },
+        "cs": {
+          "name": "Jazyk a komunikace",
+          "description": "Zkoumejte, jak jazyk utváří kulturu a myšlení, od struktury jazykových systémů po neverbální vyjadřování a dynamiku jazykových změn"
+        },
+        "hi": {
+          "name": "भाषा और संवाद",
+          "description": "भाषा, संस्कृति और संवाद के बीच संबंध तथा भाषाई मानवविज्ञान का अध्ययन करें"
+        },
+        "ar": {
+          "name": "اللغة والتواصل",
+          "description": "ابحث في كيفية تشكيل اللغة للثقافة والفكر، من بنية الأنظمة اللغوية إلى التعبير غير اللفظي وديناميكيات التغيّر اللغوي"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "linguistic-anthropology",
+          "translations": {
+            "en": {
+              "name": "Linguistic Anthropology",
+              "description": "Explore the subfield that studies the relationship between language and culture, including how linguistic practices reflect social identity and power.",
+              "keyConcepts": [
+                "Linguistic anthropology",
+                "Sapir-Whorf hypothesis",
+                "Language and thought",
+                "Sociolinguistics",
+                "Discourse analysis"
+              ]
+            },
+            "ru": {
+              "name": "Лингвистическая антропология",
+              "description": "Изучите субдисциплину, исследующую взаимосвязь языка и культуры, включая то, как языковые практики отражают социальную идентичность и власть.",
+              "keyConcepts": [
+                "Лингвистическая антропология",
+                "Гипотеза Сепира — Уорфа",
+                "Язык и мышление",
+                "Социолингвистика",
+                "Дискурс-анализ"
+              ]
+            },
+            "zh": {
+              "name": "语言人类学",
+              "description": "探索研究语言与文化关系的分支学科，包括语言实践如何反映社会认同和权力关系。",
+              "keyConcepts": [
+                "语言人类学",
+                "萨丕尔-沃尔夫假说",
+                "语言与思维",
+                "社会语言学",
+                "话语分析"
+              ]
+            },
+            "es": {
+              "name": "Antropología lingüística",
+              "description": "Explore la subdisciplina que estudia la relación entre lengua y cultura, incluyendo cómo las prácticas lingüísticas reflejan la identidad social y el poder",
+              "keyConcepts": [
+                "Antropología lingüística",
+                "Hipótesis de Sapir-Whorf",
+                "Lengua y pensamiento",
+                "Sociolingüística",
+                "Análisis del discurso"
+              ]
+            },
+            "de": {
+              "name": "Linguistische Anthropologie",
+              "description": "Erkunden Sie das Teilgebiet, das die Beziehung zwischen Sprache und Kultur untersucht, einschließlich der Frage, wie sprachliche Praktiken soziale Identität und Machtverhältnisse widerspiegeln.",
+              "keyConcepts": [
+                "Linguistische Anthropologie",
+                "Sapir-Whorf-Hypothese",
+                "Sprache und Denken",
+                "Soziolinguistik",
+                "Diskursanalyse"
+              ]
+            },
+            "fr": {
+              "name": "Langue, culture et pensée",
+              "description": "L'hypothèse de Sapir-Whorf et le débat sur l'influence de la langue sur la perception du monde et les catégories de pensée",
+              "keyConcepts": [
+                "Anthropologie linguistique",
+                "Hypothèse de Sapir-Whorf",
+                "Langue et pensée",
+                "Sociolinguistique",
+                "Analyse du discours"
+              ]
+            },
+            "ja": {
+              "name": "言語の構造と機能",
+              "description": "音韻論・形態論・統語論の基礎と、言語の社会的機能を概観する",
+              "keyConcepts": [
+                "言語人類学",
+                "サピア＝ウォーフ仮説",
+                "言語と思考",
+                "社会言語学",
+                "談話分析"
+              ]
+            },
+            "cs": {
+              "name": "Lingvistická antropologie",
+              "description": "Prozkoumejte podobor studující vztah mezi jazykem a kulturou, včetně toho, jak jazykové praktiky odrážejí sociální identitu a moc",
+              "keyConcepts": [
+                "Lingvistická antropologie",
+                "Sapir-Whorfova hypotéza",
+                "Jazyk a myšlení",
+                "Sociolingvistika",
+                "Analýza diskurzu"
+              ]
+            },
+            "hi": {
+              "name": "भाषाई मानवविज्ञान",
+              "description": "भाषाई मानवविज्ञान के क्षेत्र और भाषा के सामाजिक-सांस्कृतिक अध्ययन को समझें",
+              "keyConcepts": [
+                "भाषाई मानवविज्ञान",
+                "सेपिर-व्हॉर्फ परिकल्पना",
+                "भाषा और विचार",
+                "समाजभाषाविज्ञान",
+                "प्रवचन विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "الأنثروبولوجيا اللغوية",
+              "description": "استكشف الفرع الذي يدرس العلاقة بين اللغة والثقافة بما في ذلك كيف تعكس الممارسات اللغوية الهوية الاجتماعية والسلطة.",
+              "keyConcepts": [
+                "الأنثروبولوجيا اللغوية",
+                "فرضية سابير-وورف",
+                "اللغة والفكر",
+                "علم اللغة الاجتماعي",
+                "تحليل الخطاب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Linguistic anthropology",
+            "Sapir-Whorf hypothesis",
+            "Language and thought",
+            "Sociolinguistics",
+            "Discourse analysis"
+          ]
+        },
+        {
+          "id": "language-and-culture",
+          "translations": {
+            "en": {
+              "name": "Language & Culture",
+              "description": "Examine how vocabulary, grammar, and speech patterns encode cultural values, worldviews, and social hierarchies across different societies.",
+              "keyConcepts": [
+                "Color terminology",
+                "Kinship terminology",
+                "Code-switching",
+                "Language ideology",
+                "Linguistic relativity"
+              ]
+            },
+            "ru": {
+              "name": "Язык и культура",
+              "description": "Рассмотрите, как словарный запас, грамматика и речевые модели кодируют культурные ценности, мировоззрения и социальные иерархии в различных обществах.",
+              "keyConcepts": [
+                "Цветовая терминология",
+                "Терминология родства",
+                "Переключение кодов",
+                "Языковая идеология",
+                "Лингвистическая относительность"
+              ]
+            },
+            "zh": {
+              "name": "语言与文化",
+              "description": "考察词汇、语法和言语模式如何在不同社会中编码文化价值观、世界观和社会等级制度。",
+              "keyConcepts": [
+                "颜色词汇",
+                "亲属称谓",
+                "语码转换",
+                "语言意识形态",
+                "语言相对论"
+              ]
+            },
+            "es": {
+              "name": "Lengua y cultura",
+              "description": "Examine cómo el vocabulario, la gramática y los patrones del habla codifican valores culturales, cosmovisiones y jerarquías sociales en distintas sociedades",
+              "keyConcepts": [
+                "Terminología cromática",
+                "Terminología de parentesco",
+                "Alternancia de códigos",
+                "Ideología lingüística",
+                "Relatividad lingüística"
+              ]
+            },
+            "de": {
+              "name": "Sprache und Kultur",
+              "description": "Untersuchen Sie, wie Wortschatz, Grammatik und Sprechmuster kulturelle Werte, Weltanschauungen und soziale Hierarchien in verschiedenen Gesellschaften kodieren.",
+              "keyConcepts": [
+                "Farbterminologie",
+                "Verwandtschaftsterminologie",
+                "Code-Switching",
+                "Sprachideologie",
+                "Linguistische Relativität"
+              ]
+            },
+            "fr": {
+              "name": "Sociolinguistique et variation linguistique",
+              "description": "Les dialectes, registres et codes linguistiques comme marqueurs d'identité sociale, de classe et de pouvoir",
+              "keyConcepts": [
+                "Terminologie des couleurs",
+                "Terminologie de parenté",
+                "Alternance codique",
+                "Idéologie linguistique",
+                "Relativité linguistique"
+              ]
+            },
+            "ja": {
+              "name": "サピア＝ウォーフ仮説",
+              "description": "言語相対性仮説（言語が思考を規定するという理論）の内容と議論を学ぶ",
+              "keyConcepts": [
+                "色彩語彙",
+                "親族名称",
+                "コード・スイッチング",
+                "言語イデオロギー",
+                "言語相対性"
+              ]
+            },
+            "cs": {
+              "name": "Jazyk a kultura",
+              "description": "Zkoumejte, jak slovní zásoba, gramatika a řečové vzorce kódují kulturní hodnoty, světonázory a společenské hierarchie v různých společnostech",
+              "keyConcepts": [
+                "Terminologie barev",
+                "Příbuzenská terminologie",
+                "Přepínání kódů",
+                "Jazyková ideologie",
+                "Jazyková relativita"
+              ]
+            },
+            "hi": {
+              "name": "भाषा और संस्कृति",
+              "description": "भाषा और विचार के बीच संबंध तथा सेपिर-व्हार्फ परिकल्पना को समझें",
+              "keyConcepts": [
+                "रंग शब्दावली",
+                "नातेदारी शब्दावली",
+                "कोड-स्विचिंग",
+                "भाषा विचारधारा",
+                "भाषाई सापेक्षता"
+              ]
+            },
+            "ar": {
+              "name": "اللغة والثقافة",
+              "description": "ادرس كيف يُرمّز المفردات والقواعد وأنماط الكلام القيم الثقافية والرؤى الكونية والتراتبيات الاجتماعية عبر المجتمعات المختلفة.",
+              "keyConcepts": [
+                "مصطلحات الألوان",
+                "مصطلحات القرابة",
+                "التبديل اللغوي",
+                "الأيديولوجيا اللغوية",
+                "النسبية اللغوية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Color terminology",
+            "Kinship terminology",
+            "Code-switching",
+            "Language ideology",
+            "Linguistic relativity"
+          ]
+        },
+        {
+          "id": "nonverbal-communication",
+          "translations": {
+            "en": {
+              "name": "Nonverbal Communication",
+              "description": "Discover how gestures, facial expressions, proxemics, and body language vary across cultures and carry culturally specific meanings.",
+              "keyConcepts": [
+                "Proxemics",
+                "Kinesics",
+                "Gestures",
+                "Facial expressions",
+                "Cultural context"
+              ]
+            },
+            "ru": {
+              "name": "Невербальная коммуникация",
+              "description": "Узнайте, как жесты, мимика, проксемика и язык тела различаются в разных культурах и несут культурно обусловленные значения.",
+              "keyConcepts": [
+                "Проксемика",
+                "Кинесика",
+                "Жесты",
+                "Мимика",
+                "Культурный контекст"
+              ]
+            },
+            "zh": {
+              "name": "非言语交流",
+              "description": "了解手势、面部表情、空间距离学和肢体语言如何因文化而异，并承载着特定的文化含义。",
+              "keyConcepts": [
+                "空间距离学",
+                "身势学",
+                "手势",
+                "面部表情",
+                "文化语境"
+              ]
+            },
+            "es": {
+              "name": "Comunicación no verbal",
+              "description": "Descubra cómo los gestos, las expresiones faciales, la proxémica y el lenguaje corporal varían entre culturas y portan significados culturalmente específicos",
+              "keyConcepts": [
+                "Proxémica",
+                "Kinésica",
+                "Gestos",
+                "Expresiones faciales",
+                "Contexto cultural"
+              ]
+            },
+            "de": {
+              "name": "Nonverbale Kommunikation",
+              "description": "Entdecken Sie, wie Gesten, Mimik, Proxemik und Körpersprache kulturübergreifend variieren und kulturspezifische Bedeutungen tragen.",
+              "keyConcepts": [
+                "Proxemik",
+                "Kinesik",
+                "Gesten",
+                "Gesichtsausdrücke",
+                "Kultureller Kontext"
+              ]
+            },
+            "fr": {
+              "name": "Communication non verbale et interculturelle",
+              "description": "Les systèmes de signes au-delà des mots — gestes, proxémie, silence — et les malentendus dans la communication entre cultures",
+              "keyConcepts": [
+                "Proxémie",
+                "Kinésique",
+                "Gestes",
+                "Expressions faciales",
+                "Contexte culturel"
+              ]
+            },
+            "ja": {
+              "name": "社会言語学",
+              "description": "社会階層、ジェンダー、権力関係が言語使用に与える影響を探る",
+              "keyConcepts": [
+                "プロクセミクス",
+                "キネシクス",
+                "ジェスチャー",
+                "表情",
+                "文化的文脈"
+              ]
+            },
+            "cs": {
+              "name": "Neverbální komunikace",
+              "description": "Objevte, jak se gesta, výrazy obličeje, proxemika a řeč těla liší napříč kulturami a nesou kulturně specifické významy",
+              "keyConcepts": [
+                "Proxemika",
+                "Kinezika",
+                "Gesta",
+                "Výrazy obličeje",
+                "Kulturní kontext"
+              ]
+            },
+            "hi": {
+              "name": "अशाब्दिक संवाद",
+              "description": "शारीरिक भाषा, हाव-भाव और अशाब्दिक संकेतों की सांस्कृतिक विविधता को समझें",
+              "keyConcepts": [
+                "प्रॉक्सेमिक्स",
+                "काइनेसिक्स",
+                "हाव-भाव",
+                "चेहरे के भाव",
+                "सांस्कृतिक संदर्भ"
+              ]
+            },
+            "ar": {
+              "name": "التواصل غير اللفظي",
+              "description": "اكتشف كيف تتباين الإيماءات وتعبيرات الوجه ولغة الجسد وعلم المسافات عبر الثقافات وتحمل دلالات ثقافية خاصة.",
+              "keyConcepts": [
+                "علم المسافات",
+                "علم الحركات",
+                "الإيماءات",
+                "تعبيرات الوجه",
+                "السياق الثقافي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Proxemics",
+            "Kinesics",
+            "Gestures",
+            "Facial expressions",
+            "Cultural context"
+          ]
+        },
+        {
+          "id": "language-change-and-endangerment",
+          "translations": {
+            "en": {
+              "name": "Language Change & Endangerment",
+              "description": "Study how languages evolve, spread, and die out, and understand the global crisis of language endangerment and efforts to revitalize threatened tongues.",
+              "keyConcepts": [
+                "Language endangerment",
+                "Language revitalization",
+                "Pidgins and creoles",
+                "Lingua franca",
+                "Linguistic diversity"
+              ]
+            },
+            "ru": {
+              "name": "Языковые изменения и исчезновение языков",
+              "description": "Изучите, как языки развиваются, распространяются и вымирают, и узнайте о глобальном кризисе исчезновения языков и усилиях по возрождению находящихся под угрозой языков.",
+              "keyConcepts": [
+                "Угроза исчезновения языков",
+                "Ревитализация языков",
+                "Пиджины и креольские языки",
+                "Лингва франка",
+                "Языковое разнообразие"
+              ]
+            },
+            "zh": {
+              "name": "语言变迁与濒危",
+              "description": "研究语言如何演变、传播和消亡，理解全球语言濒危危机以及为振兴濒危语言所做的努力。",
+              "keyConcepts": [
+                "语言濒危",
+                "语言复兴",
+                "皮钦语和克里奥尔语",
+                "通用语",
+                "语言多样性"
+              ]
+            },
+            "es": {
+              "name": "Cambio lingüístico y lenguas en peligro",
+              "description": "Estudie cómo las lenguas evolucionan, se difunden y desaparecen, y comprenda la crisis mundial de las lenguas en peligro y los esfuerzos de revitalización",
+              "keyConcepts": [
+                "Lenguas en peligro",
+                "Revitalización lingüística",
+                "Pidgins y criollos",
+                "Lengua franca",
+                "Diversidad lingüística"
+              ]
+            },
+            "de": {
+              "name": "Sprachwandel und Sprachgefährdung",
+              "description": "Erfahren Sie, wie Sprachen sich entwickeln, verbreiten und aussterben, und verstehen Sie die globale Krise der Sprachgefährdung sowie Bemühungen zur Revitalisierung bedrohter Sprachen.",
+              "keyConcepts": [
+                "Sprachgefährdung",
+                "Sprachrevitalisierung",
+                "Pidgin- und Kreolsprachen",
+                "Lingua franca",
+                "Sprachliche Vielfalt"
+              ]
+            },
+            "fr": {
+              "name": "Langues en danger et revitalisation",
+              "description": "La disparition accélérée des langues dans le monde, ses causes et les efforts de préservation et de revitalisation linguistique",
+              "keyConcepts": [
+                "Langues en danger",
+                "Revitalisation linguistique",
+                "Pidgins et créoles",
+                "Lingua franca",
+                "Diversité linguistique"
+              ]
+            },
+            "ja": {
+              "name": "言語の変化と消滅",
+              "description": "言語の変化メカニズムと世界的な言語消滅の問題を理解する",
+              "keyConcepts": [
+                "言語の危機",
+                "言語再活性化",
+                "ピジン語とクレオール語",
+                "リンガフランカ",
+                "言語的多様性"
+              ]
+            },
+            "cs": {
+              "name": "Jazykové změny a ohrožení jazyků",
+              "description": "Studujte, jak se jazyky vyvíjejí, šíří a zanikají, a pochopte celosvětovou krizi ohrožení jazyků a snahy o oživení ohrožených jazyků",
+              "keyConcepts": [
+                "Ohrožení jazyků",
+                "Revitalizace jazyků",
+                "Pidžiny a kreolštiny",
+                "Lingua franca",
+                "Jazyková rozmanitost"
+              ]
+            },
+            "hi": {
+              "name": "भाषा परिवर्तन और संकट",
+              "description": "भाषा विकास, विलुप्ति और भाषाई अधिकारों के प्रश्नों का अध्ययन करें",
+              "keyConcepts": [
+                "भाषा संकट",
+                "भाषा पुनरुद्धार",
+                "पिजिन और क्रियोल",
+                "सम्पर्क भाषा",
+                "भाषाई विविधता"
+              ]
+            },
+            "ar": {
+              "name": "التغيّر اللغوي واللغات المهددة",
+              "description": "ادرس كيف تتطور اللغات وتنتشر وتندثر، وافهم الأزمة العالمية لانقراض اللغات وجهود إحياء اللغات المهددة.",
+              "keyConcepts": [
+                "اللغات المهددة",
+                "إحياء اللغات",
+                "البيدجين والكريول",
+                "اللغة المشتركة",
+                "التنوع اللغوي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Language endangerment",
+            "Language revitalization",
+            "Pidgins and creoles",
+            "Lingua franca",
+            "Linguistic diversity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinship-and-social-organization",
+      "translations": {
+        "en": {
+          "name": "Kinship & Social Organization",
+          "description": "Analyze how human societies organize themselves through kinship ties, marriage rules, family structures, and systems of descent and lineage"
+        },
+        "ru": {
+          "name": "Родство и социальная организация",
+          "description": "Проанализируйте, как человеческие общества организуются через родственные связи, брачные правила, семейные структуры и системы счёта родства и линиджа"
+        },
+        "zh": {
+          "name": "亲属关系与社会组织",
+          "description": "分析人类社会如何通过亲属纽带、婚姻规则、家庭结构以及世系和血统制度来组织自身"
+        },
+        "es": {
+          "name": "Parentesco y organización social",
+          "description": "Analice cómo las sociedades humanas se organizan mediante lazos de parentesco, reglas matrimoniales, estructuras familiares y sistemas de descendencia y linaje"
+        },
+        "de": {
+          "name": "Verwandtschaft und Sozialorganisation",
+          "description": "Analysieren Sie, wie menschliche Gesellschaften sich durch Verwandtschaftsbeziehungen, Heiratsregeln, Familienstrukturen sowie Abstammungs- und Lineagesysteme organisieren"
+        },
+        "fr": {
+          "name": "Parenté, famille et genre",
+          "description": "Les systèmes de parenté, les formes d'organisation familiale et les constructions sociales du genre à travers les cultures"
+        },
+        "ja": {
+          "name": "親族と社会組織",
+          "description": "家族、親族体系、婚姻制度など社会組織の多様な形態を比較文化的に学ぶ"
+        },
+        "cs": {
+          "name": "Příbuzenství a společenská organizace",
+          "description": "Analyzujte, jak se lidské společnosti organizují prostřednictvím příbuzenských vazeb, manželských pravidel, rodinných struktur a systémů původu a rodové linie"
+        },
+        "hi": {
+          "name": "नातेदारी और सामाजिक संगठन",
+          "description": "नातेदारी प्रणालियों, विवाह पद्धतियों और पारिवारिक संरचनाओं का सांस्कृतिक अध्ययन करें"
+        },
+        "ar": {
+          "name": "القرابة والتنظيم الاجتماعي",
+          "description": "حلّل كيف تنظّم المجتمعات البشرية نفسها من خلال روابط القرابة وقواعد الزواج والبنى الأسرية وأنظمة النسب والسلالة"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "kinship-systems-and-terminology",
+          "translations": {
+            "en": {
+              "name": "Kinship Systems & Terminology",
+              "description": "Learn the major kinship classification systems used across cultures and how kinship terminology reveals social relationships and obligations.",
+              "keyConcepts": [
+                "Eskimo kinship system",
+                "Hawaiian kinship system",
+                "Iroquois kinship system",
+                "Classificatory kinship",
+                "Descriptive kinship"
+              ]
+            },
+            "ru": {
+              "name": "Системы и терминология родства",
+              "description": "Узнайте основные системы классификации родства, используемые в различных культурах, и как терминология родства раскрывает социальные отношения и обязательства.",
+              "keyConcepts": [
+                "Эскимосская система родства",
+                "Гавайская система родства",
+                "Ирокезская система родства",
+                "Классификационное родство",
+                "Описательное родство"
+              ]
+            },
+            "zh": {
+              "name": "亲属制度与称谓",
+              "description": "学习不同文化中使用的主要亲属分类体系，以及亲属称谓如何揭示社会关系和义务。",
+              "keyConcepts": [
+                "爱斯基摩式亲属制度",
+                "夏威夷式亲属制度",
+                "易洛魁式亲属制度",
+                "分类式亲属制度",
+                "描述式亲属制度"
+              ]
+            },
+            "es": {
+              "name": "Sistemas y terminología de parentesco",
+              "description": "Conozca los principales sistemas de clasificación del parentesco utilizados en distintas culturas y cómo la terminología revela relaciones y obligaciones sociales",
+              "keyConcepts": [
+                "Sistema de parentesco esquimal",
+                "Sistema de parentesco hawaiano",
+                "Sistema de parentesco iroqués",
+                "Parentesco clasificatorio",
+                "Parentesco descriptivo"
+              ]
+            },
+            "de": {
+              "name": "Verwandtschaftssysteme und -terminologie",
+              "description": "Lernen Sie die wichtigsten kulturübergreifenden Verwandtschaftsklassifikationssysteme kennen und wie Verwandtschaftsterminologie soziale Beziehungen und Verpflichtungen offenlegt.",
+              "keyConcepts": [
+                "Eskimo-Verwandtschaftssystem",
+                "Hawaii-Verwandtschaftssystem",
+                "Irokesen-Verwandtschaftssystem",
+                "Klassifikatorische Verwandtschaft",
+                "Deskriptive Verwandtschaft"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes de parenté et terminologie",
+              "description": "Les différents systèmes de classification de la parenté (esquimau, hawaïen, iroquois, etc.) et ce qu'ils révèlent de l'organisation sociale",
+              "keyConcepts": [
+                "Système de parenté esquimau",
+                "Système de parenté hawaïen",
+                "Système de parenté iroquois",
+                "Parenté classificatoire",
+                "Parenté descriptive"
+              ]
+            },
+            "ja": {
+              "name": "親族の類型",
+              "description": "双系・父系・母系など親族体系の類型と出自規則を理解する",
+              "keyConcepts": [
+                "エスキモー型親族体系",
+                "ハワイ型親族体系",
+                "イロクォイ型親族体系",
+                "類別的親族名称",
+                "記述的親族名称"
+              ]
+            },
+            "cs": {
+              "name": "Příbuzenské systémy a terminologie",
+              "description": "Seznamte se s hlavními systémy klasifikace příbuzenství používanými v různých kulturách a jak příbuzenská terminologie odhaluje společenské vztahy a povinnosti",
+              "keyConcepts": [
+                "Eskymácký příbuzenský systém",
+                "Havajský příbuzenský systém",
+                "Irokézský příbuzenský systém",
+                "Klasifikační příbuzenství",
+                "Deskriptivní příbuzenství"
+              ]
+            },
+            "hi": {
+              "name": "नातेदारी प्रणालियाँ और शब्दावली",
+              "description": "वंशानुक्रम, नातेदारी शब्दावली और पारिवारिक संगठन की विभिन्न प्रणालियों को समझें",
+              "keyConcepts": [
+                "एस्किमो नातेदारी प्रणाली",
+                "हवाईयन नातेदारी प्रणाली",
+                "इरोक्वॉइस नातेदारी प्रणाली",
+                "वर्गीकरणात्मक नातेदारी",
+                "वर्णनात्मक नातेदारी"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة القرابة ومصطلحاتها",
+              "description": "تعلّم أنظمة تصنيف القرابة الرئيسية المستخدمة عبر الثقافات وكيف تكشف مصطلحات القرابة عن العلاقات والالتزامات الاجتماعية.",
+              "keyConcepts": [
+                "نظام القرابة الإسكيمو",
+                "نظام القرابة الهاوايي",
+                "نظام القرابة الإيروكوي",
+                "القرابة التصنيفية",
+                "القرابة الوصفية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Eskimo kinship system",
+            "Hawaiian kinship system",
+            "Iroquois kinship system",
+            "Classificatory kinship",
+            "Descriptive kinship"
+          ]
+        },
+        {
+          "id": "marriage-patterns",
+          "translations": {
+            "en": {
+              "name": "Marriage Patterns",
+              "description": "Examine the diverse forms of marriage found across cultures, including monogamy, polygyny, polyandry, and the social functions of bridewealth and dowry.",
+              "keyConcepts": [
+                "Monogamy",
+                "Polygyny",
+                "Polyandry",
+                "Bridewealth",
+                "Dowry"
+              ]
+            },
+            "ru": {
+              "name": "Формы брака",
+              "description": "Рассмотрите разнообразные формы брака, встречающиеся в различных культурах, включая моногамию, полигинию, полиандрию, а также социальные функции выкупа за невесту и приданого.",
+              "keyConcepts": [
+                "Моногамия",
+                "Полигиния",
+                "Полиандрия",
+                "Выкуп за невесту",
+                "Приданое"
+              ]
+            },
+            "zh": {
+              "name": "婚姻模式",
+              "description": "考察不同文化中多样的婚姻形式，包括一夫一妻制、一夫多妻制、一妻多夫制，以及聘礼和嫁妆的社会功能。",
+              "keyConcepts": [
+                "一夫一妻制",
+                "一夫多妻制",
+                "一妻多夫制",
+                "聘礼",
+                "嫁妆"
+              ]
+            },
+            "es": {
+              "name": "Patrones matrimoniales",
+              "description": "Examine las diversas formas de matrimonio en distintas culturas, incluyendo la monogamia, la poliginia, la poliandria y las funciones sociales de la dote y el precio de la novia",
+              "keyConcepts": [
+                "Monogamia",
+                "Poliginia",
+                "Poliandria",
+                "Precio de la novia",
+                "Dote"
+              ]
+            },
+            "de": {
+              "name": "Heiratsformen",
+              "description": "Untersuchen Sie die vielfältigen Heiratsformen in verschiedenen Kulturen, darunter Monogamie, Polygynie, Polyandrie sowie die sozialen Funktionen von Brautpreis und Mitgift.",
+              "keyConcepts": [
+                "Monogamie",
+                "Polygynie",
+                "Polyandrie",
+                "Brautpreis",
+                "Mitgift"
+              ]
+            },
+            "fr": {
+              "name": "Mariage et alliance",
+              "description": "Les formes de mariage à travers les cultures — monogamie, polygynie, polyandrie — les règles d'exogamie et d'endogamie et les échanges matrimoniaux",
+              "keyConcepts": [
+                "Monogamie",
+                "Polygynie",
+                "Polyandrie",
+                "Prix de la fiancée",
+                "Dot"
+              ]
+            },
+            "ja": {
+              "name": "婚姻制度",
+              "description": "一夫一婦制、一夫多妻制など多様な婚姻形態と婚資・持参金の慣行を学ぶ",
+              "keyConcepts": [
+                "一夫一婦制",
+                "一夫多妻制",
+                "一妻多夫制",
+                "婚資",
+                "持参金"
+              ]
+            },
+            "cs": {
+              "name": "Vzorce manželství",
+              "description": "Prozkoumejte rozmanité formy manželství v různých kulturách, včetně monogamie, polygynie, polyandrie a společenských funkcí věna a nevěstince",
+              "keyConcepts": [
+                "Monogamie",
+                "Polygynie",
+                "Polyandrie",
+                "Cena za nevěstu",
+                "Věno"
+              ]
+            },
+            "hi": {
+              "name": "विवाह पद्धतियाँ",
+              "description": "विभिन्न संस्कृतियों में विवाह के रूपों, नियमों और प्रथाओं का अध्ययन करें",
+              "keyConcepts": [
+                "एकविवाह",
+                "बहुपत्नीत्व",
+                "बहुपतित्व",
+                "वधू-मूल्य",
+                "दहेज"
+              ]
+            },
+            "ar": {
+              "name": "أنماط الزواج",
+              "description": "ادرس أشكال الزواج المتنوعة عبر الثقافات بما في ذلك الزواج الأحادي وتعدد الزوجات وتعدد الأزواج والوظائف الاجتماعية للمهر وثمن العروس.",
+              "keyConcepts": [
+                "الزواج الأحادي",
+                "تعدد الزوجات",
+                "تعدد الأزواج",
+                "ثمن العروس",
+                "المهر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Monogamy",
+            "Polygyny",
+            "Polyandry",
+            "Bridewealth",
+            "Dowry"
+          ]
+        },
+        {
+          "id": "family-structures",
+          "translations": {
+            "en": {
+              "name": "Family Structures",
+              "description": "Compare nuclear, extended, and other family forms across cultures, and understand how residence rules shape household composition after marriage.",
+              "keyConcepts": [
+                "Nuclear family",
+                "Extended family",
+                "Patrilocal residence",
+                "Matrilocal residence",
+                "Neolocal residence"
+              ]
+            },
+            "ru": {
+              "name": "Семейные структуры",
+              "description": "Сравните нуклеарные, расширенные и другие семейные формы в различных культурах и узнайте, как правила проживания формируют состав домохозяйства после брака.",
+              "keyConcepts": [
+                "Нуклеарная семья",
+                "Расширенная семья",
+                "Патрилокальное поселение",
+                "Матрилокальное поселение",
+                "Неолокальное поселение"
+              ]
+            },
+            "zh": {
+              "name": "家庭结构",
+              "description": "比较不同文化中的核心家庭、大家庭及其他家庭形式，理解居住规则如何在婚后塑造家庭构成。",
+              "keyConcepts": [
+                "核心家庭",
+                "大家庭",
+                "从父居",
+                "从母居",
+                "新居制"
+              ]
+            },
+            "es": {
+              "name": "Estructuras familiares",
+              "description": "Compare la familia nuclear, la familia extensa y otras formas familiares en distintas culturas, y comprenda cómo las reglas de residencia configuran la composición del hogar tras el matrimonio",
+              "keyConcepts": [
+                "Familia nuclear",
+                "Familia extensa",
+                "Residencia patrilocal",
+                "Residencia matrilocal",
+                "Residencia neolocal"
+              ]
+            },
+            "de": {
+              "name": "Familienstrukturen",
+              "description": "Vergleichen Sie Kern-, Groß- und andere Familienformen in verschiedenen Kulturen und verstehen Sie, wie Residenzregeln die Haushaltszusammensetzung nach der Heirat bestimmen.",
+              "keyConcepts": [
+                "Kernfamilie",
+                "Großfamilie",
+                "Patrilokale Residenz",
+                "Matrilokale Residenz",
+                "Neolokale Residenz"
+              ]
+            },
+            "fr": {
+              "name": "Filiation et résidence",
+              "description": "Les règles de filiation (patrilinéaire, matrilinéaire, bilatérale), les modes de résidence post-maritale et leur impact sur la vie sociale",
+              "keyConcepts": [
+                "Famille nucléaire",
+                "Famille étendue",
+                "Résidence patrilocale",
+                "Résidence matrilocale",
+                "Résidence néolocale"
+              ]
+            },
+            "ja": {
+              "name": "家族の形態",
+              "description": "核家族、拡大家族、複合家族など世界各地の家族形態を比較する",
+              "keyConcepts": [
+                "核家族",
+                "拡大家族",
+                "夫方居住",
+                "妻方居住",
+                "新居居住"
+              ]
+            },
+            "cs": {
+              "name": "Rodinné struktury",
+              "description": "Porovnejte nukleární, rozšířenou a další formy rodiny v různých kulturách a pochopte, jak pravidla rezidence utvářejí složení domácnosti po sňatku",
+              "keyConcepts": [
+                "Nukleární rodina",
+                "Rozšířená rodina",
+                "Patrilokální rezidence",
+                "Matrilokální rezidence",
+                "Neolokální rezidence"
+              ]
+            },
+            "hi": {
+              "name": "पारिवारिक संरचनाएँ",
+              "description": "एकल परिवार, संयुक्त परिवार और विविध पारिवारिक संरचनाओं का तुलनात्मक अध्ययन करें",
+              "keyConcepts": [
+                "एकल परिवार",
+                "संयुक्त परिवार",
+                "पितृस्थानीय निवास",
+                "मातृस्थानीय निवास",
+                "नवस्थानीय निवास"
+              ]
+            },
+            "ar": {
+              "name": "البنى الأسرية",
+              "description": "قارن بين الأسرة النووية والأسرة الممتدة وغيرها من الأشكال الأسرية عبر الثقافات، وافهم كيف تشكّل قواعد الإقامة تركيبة الأسرة بعد الزواج.",
+              "keyConcepts": [
+                "الأسرة النووية",
+                "الأسرة الممتدة",
+                "الإقامة الأبوية",
+                "الإقامة الأمومية",
+                "الإقامة الجديدة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Nuclear family",
+            "Extended family",
+            "Patrilocal residence",
+            "Matrilocal residence",
+            "Neolocal residence"
+          ]
+        },
+        {
+          "id": "descent-and-lineage",
+          "translations": {
+            "en": {
+              "name": "Descent & Lineage",
+              "description": "Understand how societies trace ancestry through patrilineal, matrilineal, and bilateral descent systems, and the role of clans and lineages in social life.",
+              "keyConcepts": [
+                "Patrilineal descent",
+                "Matrilineal descent",
+                "Bilateral descent",
+                "Clan",
+                "Lineage"
+              ]
+            },
+            "ru": {
+              "name": "Счёт родства и линидж",
+              "description": "Узнайте, как общества прослеживают происхождение через патрилинейные, матрилинейные и билатеральные системы, а также о роли кланов и линиджей в общественной жизни.",
+              "keyConcepts": [
+                "Патрилинейный счёт родства",
+                "Матрилинейный счёт родства",
+                "Билатеральный счёт родства",
+                "Клан",
+                "Линидж"
+              ]
+            },
+            "zh": {
+              "name": "世系与宗族",
+              "description": "理解社会如何通过父系、母系和双系继嗣制度追溯祖先，以及氏族和宗族在社会生活中的作用。",
+              "keyConcepts": [
+                "父系继嗣",
+                "母系继嗣",
+                "双系继嗣",
+                "氏族",
+                "宗族"
+              ]
+            },
+            "es": {
+              "name": "Descendencia y linaje",
+              "description": "Comprenda cómo las sociedades trazan la ascendencia a través de sistemas de descendencia patrilineal, matrilineal y bilateral, y el papel de los clanes y linajes en la vida social",
+              "keyConcepts": [
+                "Descendencia patrilineal",
+                "Descendencia matrilineal",
+                "Descendencia bilateral",
+                "Clan",
+                "Linaje"
+              ]
+            },
+            "de": {
+              "name": "Abstammung und Lineage",
+              "description": "Verstehen Sie, wie Gesellschaften Abstammung durch patrilineare, matrilineare und bilaterale Systeme nachverfolgen und welche Rolle Clans und Lineages im sozialen Leben spielen.",
+              "keyConcepts": [
+                "Patrilineare Abstammung",
+                "Matrilineare Abstammung",
+                "Bilaterale Abstammung",
+                "Clan",
+                "Lineage"
+              ]
+            },
+            "fr": {
+              "name": "Genre et sexualité en perspective transculturelle",
+              "description": "La construction sociale du genre au-delà de la binarité, les rôles de genre variables et les identités de genre non occidentales (hijra, two-spirit, etc.)",
+              "keyConcepts": [
+                "Filiation patrilinéaire",
+                "Filiation matrilinéaire",
+                "Filiation bilatérale",
+                "Clan",
+                "Lignage"
+              ]
+            },
+            "ja": {
+              "name": "居住規則と出自集団",
+              "description": "夫方居住・妻方居住の規則と氏族・リニージの概念を理解する",
+              "keyConcepts": [
+                "父系出自",
+                "母系出自",
+                "双系出自",
+                "氏族",
+                "リニージ"
+              ]
+            },
+            "cs": {
+              "name": "Původ a rodová linie",
+              "description": "Pochopte, jak společnosti sledují předky prostřednictvím patrilineárních, matrilineárních a bilaterálních systémů, a roli klanů a rodových linií ve společenském životě",
+              "keyConcepts": [
+                "Patrilineární původ",
+                "Matrilineární původ",
+                "Bilaterální původ",
+                "Klan",
+                "Rodová linie"
+              ]
+            },
+            "hi": {
+              "name": "वंश और वंशावली",
+              "description": "पितृवंशीय, मातृवंशीय और द्विपक्षीय वंश प्रणालियों को समझें",
+              "keyConcepts": [
+                "पितृवंशीय वंश",
+                "मातृवंशीय वंश",
+                "द्विपक्षीय वंश",
+                "कुल",
+                "वंशावली"
+              ]
+            },
+            "ar": {
+              "name": "النسب والسلالة",
+              "description": "افهم كيف تتتبّع المجتمعات أصولها عبر أنظمة النسب الأبوي والأمومي والثنائي، ودور العشائر والسلالات في الحياة الاجتماعية.",
+              "keyConcepts": [
+                "النسب الأبوي",
+                "النسب الأمومي",
+                "النسب الثنائي",
+                "العشيرة",
+                "السلالة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Patrilineal descent",
+            "Matrilineal descent",
+            "Bilateral descent",
+            "Clan",
+            "Lineage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "religion-ritual-and-belief",
+      "translations": {
+        "en": {
+          "name": "Religion, Ritual & Belief",
+          "description": "Explore the anthropology of religion, examining how belief systems, rituals, and spiritual practices function across human societies"
+        },
+        "ru": {
+          "name": "Религия, ритуал и верования",
+          "description": "Исследуйте антропологию религии, рассматривая, как системы верований, ритуалы и духовные практики функционируют в различных обществах"
+        },
+        "zh": {
+          "name": "宗教、仪式与信仰",
+          "description": "探索宗教人类学，考察信仰体系、仪式和灵性实践如何在人类社会中运作"
+        },
+        "es": {
+          "name": "Religión, ritual y creencias",
+          "description": "Explore la antropología de la religión, examinando cómo los sistemas de creencias, los rituales y las prácticas espirituales funcionan en las sociedades humanas"
+        },
+        "de": {
+          "name": "Religion, Ritual und Glaube",
+          "description": "Erkunden Sie die Anthropologie der Religion und untersuchen Sie, wie Glaubenssysteme, Rituale und spirituelle Praktiken in menschlichen Gesellschaften funktionieren"
+        },
+        "fr": {
+          "name": "Économie et moyens de subsistance",
+          "description": "Les systèmes économiques en anthropologie : modes de production, échange, réciprocité et redistribution dans les sociétés humaines"
+        },
+        "ja": {
+          "name": "経済人類学",
+          "description": "さまざまな社会における生産・分配・消費の仕組みを経済人類学の視点から分析する"
+        },
+        "cs": {
+          "name": "Náboženství, rituál a víra",
+          "description": "Prozkoumejte antropologii náboženství a zkoumejte, jak systémy víry, rituály a duchovní praktiky fungují v lidských společnostech"
+        },
+        "hi": {
+          "name": "धर्म, अनुष्ठान और विश्वास",
+          "description": "धार्मिक विश्वासों, अनुष्ठानों और आध्यात्मिक प्रथाओं का मानवशास्त्रीय अध्ययन करें"
+        },
+        "ar": {
+          "name": "الدين والطقوس والمعتقدات",
+          "description": "استكشف أنثروبولوجيا الدين ودراسة كيفية عمل أنظمة المعتقدات والطقوس والممارسات الروحية عبر المجتمعات البشرية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "animism-and-supernatural-beliefs",
+          "translations": {
+            "en": {
+              "name": "Animism & Supernatural Beliefs",
+              "description": "Examine animism, the belief that spirits inhabit natural objects and phenomena, and other foundational concepts in the anthropological study of the supernatural.",
+              "keyConcepts": [
+                "Animism",
+                "Mana",
+                "Taboo",
+                "E.B. Tylor",
+                "Supernatural"
+              ]
+            },
+            "ru": {
+              "name": "Анимизм и сверхъестественные верования",
+              "description": "Рассмотрите анимизм — веру в то, что духи населяют природные объекты и явления, — а также другие основополагающие концепции антропологического изучения сверхъестественного.",
+              "keyConcepts": [
+                "Анимизм",
+                "Мана",
+                "Табу",
+                "Э. Б. Тайлор",
+                "Сверхъестественное"
+              ]
+            },
+            "zh": {
+              "name": "万物有灵论与超自然信仰",
+              "description": "考察万物有灵论——认为精灵栖居于自然物体和现象中的信仰，以及超自然人类学研究中的其他基础概念。",
+              "keyConcepts": [
+                "万物有灵论",
+                "玛纳",
+                "禁忌",
+                "泰勒",
+                "超自然"
+              ]
+            },
+            "es": {
+              "name": "Animismo y creencias sobrenaturales",
+              "description": "Examine el animismo —la creencia de que los espíritus habitan objetos y fenómenos naturales— y otros conceptos fundamentales del estudio antropológico de lo sobrenatural",
+              "keyConcepts": [
+                "Animismo",
+                "Mana",
+                "Tabú",
+                "E. B. Tylor",
+                "Sobrenatural"
+              ]
+            },
+            "de": {
+              "name": "Animismus und übernatürliche Glaubensvorstellungen",
+              "description": "Untersuchen Sie den Animismus – den Glauben, dass Geister in natürlichen Objekten und Phänomenen wohnen – sowie weitere grundlegende Konzepte der anthropologischen Erforschung des Übernatürlichen.",
+              "keyConcepts": [
+                "Animismus",
+                "Mana",
+                "Tabu",
+                "E. B. Tylor",
+                "Übernatürliches"
+              ]
+            },
+            "fr": {
+              "name": "Modes de subsistance",
+              "description": "Les grandes stratégies de subsistance — cueillette-chasse, pastoralisme, horticulture, agriculture et industrialisme — et leurs implications sociales",
+              "keyConcepts": [
+                "Animisme",
+                "Mana",
+                "Tabou",
+                "E. B. Tylor",
+                "Surnaturel"
+              ]
+            },
+            "ja": {
+              "name": "生業形態",
+              "description": "狩猟採集、牧畜、農耕、工業など主要な生業形態とその社会的影響を学ぶ",
+              "keyConcepts": [
+                "アニミズム",
+                "マナ",
+                "タブー",
+                "E・B・タイラー",
+                "超自然"
+              ]
+            },
+            "cs": {
+              "name": "Animismus a nadpřirozené víry",
+              "description": "Prozkoumejte animismus — víru, že duchové obývají přírodní objekty a jevy — a další základní koncepty antropologického studia nadpřirozena",
+              "keyConcepts": [
+                "Animismus",
+                "Mana",
+                "Tabu",
+                "E. B. Tylor",
+                "Nadpřirozeno"
+              ]
+            },
+            "hi": {
+              "name": "सर्वात्मवाद और अलौकिक विश्वास",
+              "description": "सर्वात्मवाद, अलौकिक शक्तियों में विश्वास और जादू की मानवशास्त्रीय समझ विकसित करें",
+              "keyConcepts": [
+                "सर्वात्मवाद",
+                "माना",
+                "वर्जना",
+                "ई. बी. टाइलर",
+                "अलौकिक"
+              ]
+            },
+            "ar": {
+              "name": "الإحيائية والمعتقدات الخارقة",
+              "description": "ادرس الإحيائية — الاعتقاد بأن الأرواح تسكن الأشياء والظواهر الطبيعية — والمفاهيم التأسيسية الأخرى في الدراسة الأنثروبولوجية للخوارق.",
+              "keyConcepts": [
+                "الإحيائية",
+                "المانا",
+                "التابو",
+                "إ. ب. تايلور",
+                "الخوارق"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Animism",
+            "Mana",
+            "Taboo",
+            "E.B. Tylor",
+            "Supernatural"
+          ]
+        },
+        {
+          "id": "totemism-and-symbolism",
+          "translations": {
+            "en": {
+              "name": "Totemism & Symbolism",
+              "description": "Study totemism as a system that connects human groups to natural symbols, and explore how myths and symbols encode cultural meaning and social identity.",
+              "keyConcepts": [
+                "Totemism",
+                "Claude Lévi-Strauss",
+                "Myth",
+                "Symbolism",
+                "Sacred and profane"
+              ]
+            },
+            "ru": {
+              "name": "Тотемизм и символизм",
+              "description": "Изучите тотемизм как систему, связывающую человеческие группы с природными символами, и исследуйте, как мифы и символы кодируют культурные смыслы и социальную идентичность.",
+              "keyConcepts": [
+                "Тотемизм",
+                "Клод Леви-Стросс",
+                "Миф",
+                "Символизм",
+                "Сакральное и профанное"
+              ]
+            },
+            "zh": {
+              "name": "图腾制度与象征主义",
+              "description": "研究图腾制度作为一种将人类群体与自然象征联系起来的系统，探索神话和象征如何编码文化意义和社会认同。",
+              "keyConcepts": [
+                "图腾制度",
+                "克洛德·列维-斯特劳斯",
+                "神话",
+                "象征主义",
+                "神圣与世俗"
+              ]
+            },
+            "es": {
+              "name": "Totemismo y simbolismo",
+              "description": "Estudie el totemismo como un sistema que conecta grupos humanos con símbolos naturales, y explore cómo los mitos y símbolos codifican significados culturales e identidad social",
+              "keyConcepts": [
+                "Totemismo",
+                "Claude Lévi-Strauss",
+                "Mito",
+                "Simbolismo",
+                "Sagrado y profano"
+              ]
+            },
+            "de": {
+              "name": "Totemismus und Symbolik",
+              "description": "Studieren Sie den Totemismus als System, das menschliche Gruppen mit Natursymbolen verbindet, und erforschen Sie, wie Mythen und Symbole kulturelle Bedeutung und soziale Identität kodieren.",
+              "keyConcepts": [
+                "Totemismus",
+                "Claude Lévi-Strauss",
+                "Mythos",
+                "Symbolik",
+                "Heiliges und Profanes"
+              ]
+            },
+            "fr": {
+              "name": "Réciprocité et redistribution",
+              "description": "Les formes d'échange non marchandes : réciprocité généralisée, équilibrée et négative, et les systèmes de redistribution comme le potlatch",
+              "keyConcepts": [
+                "Totémisme",
+                "Claude Lévi-Strauss",
+                "Mythe",
+                "Symbolisme",
+                "Sacré et profane"
+              ]
+            },
+            "ja": {
+              "name": "交換と互酬性",
+              "description": "互酬的交換、再分配、市場交換の三類型を理解する",
+              "keyConcepts": [
+                "トーテミズム",
+                "クロード・レヴィ＝ストロース",
+                "神話",
+                "象徴主義",
+                "聖と俗"
+              ]
+            },
+            "cs": {
+              "name": "Totemismus a symbolismus",
+              "description": "Studujte totemismus jako systém spojující lidské skupiny s přírodními symboly a zkoumejte, jak mýty a symboly kódují kulturní význam a sociální identitu",
+              "keyConcepts": [
+                "Totemismus",
+                "Claude Lévi-Strauss",
+                "Mýtus",
+                "Symbolismus",
+                "Posvátné a profánní"
+              ]
+            },
+            "hi": {
+              "name": "टोटमवाद और प्रतीकवाद",
+              "description": "टोटमवाद, पवित्र प्रतीकों और सांस्कृतिक अर्थ-निर्माण की प्रक्रियाओं को समझें",
+              "keyConcepts": [
+                "टोटमवाद",
+                "क्लाड लेवी-स्ट्रॉस",
+                "मिथक",
+                "प्रतीकवाद",
+                "पवित्र और लौकिक"
+              ]
+            },
+            "ar": {
+              "name": "الطوطمية والرمزية",
+              "description": "ادرس الطوطمية كنظام يربط المجموعات البشرية بالرموز الطبيعية، واستكشف كيف تُرمّز الأساطير والرموز المعاني الثقافية والهوية الاجتماعية.",
+              "keyConcepts": [
+                "الطوطمية",
+                "كلود ليفي-ستروس",
+                "الأسطورة",
+                "الرمزية",
+                "المقدس والمدنس"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Totemism",
+            "Claude Lévi-Strauss",
+            "Myth",
+            "Symbolism",
+            "Sacred and profane"
+          ]
+        },
+        {
+          "id": "rites-of-passage",
+          "translations": {
+            "en": {
+              "name": "Rites of Passage",
+              "description": "Analyze the three-stage structure of rites of passage — separation, liminality, and incorporation — and their role in marking life transitions across cultures.",
+              "keyConcepts": [
+                "Arnold van Gennep",
+                "Victor Turner",
+                "Liminality",
+                "Communitas",
+                "Ritual"
+              ]
+            },
+            "ru": {
+              "name": "Обряды перехода",
+              "description": "Проанализируйте трёхстадийную структуру обрядов перехода — отделение, лиминальность и включение — и их роль в обозначении жизненных переходов в различных культурах.",
+              "keyConcepts": [
+                "Арнольд ван Геннеп",
+                "Виктор Тёрнер",
+                "Лиминальность",
+                "Коммунитас",
+                "Ритуал"
+              ]
+            },
+            "zh": {
+              "name": "通过仪式",
+              "description": "分析通过仪式的三阶段结构——分离、阈限和融合——及其在不同文化中标志人生转变的作用。",
+              "keyConcepts": [
+                "阿诺尔德·范热内普",
+                "维克多·特纳",
+                "阈限",
+                "交融",
+                "仪式"
+              ]
+            },
+            "es": {
+              "name": "Ritos de paso",
+              "description": "Analice la estructura tripartita de los ritos de paso —separación, liminalidad e incorporación— y su papel en la señalización de transiciones vitales en distintas culturas",
+              "keyConcepts": [
+                "Arnold van Gennep",
+                "Victor Turner",
+                "Liminalidad",
+                "Communitas",
+                "Ritual"
+              ]
+            },
+            "de": {
+              "name": "Übergangsriten",
+              "description": "Analysieren Sie die Dreiphasenstruktur der Übergangsriten – Trennung, Liminalität und Eingliederung – und ihre Rolle bei der Markierung von Lebensübergängen in verschiedenen Kulturen.",
+              "keyConcepts": [
+                "Arnold van Gennep",
+                "Victor Turner",
+                "Liminalität",
+                "Communitas",
+                "Ritual"
+              ]
+            },
+            "fr": {
+              "name": "Économie de marché et mondialisation",
+              "description": "L'intégration des sociétés dans l'économie de marché mondiale, ses effets sur les modes de vie traditionnels et les inégalités qui en résultent",
+              "keyConcepts": [
+                "Arnold van Gennep",
+                "Victor Turner",
+                "Liminalité",
+                "Communitas",
+                "Rituel"
+              ]
+            },
+            "ja": {
+              "name": "所有と資源管理",
+              "description": "土地や資源の所有概念の文化的多様性を探る",
+              "keyConcepts": [
+                "ファン・ヘネップ",
+                "ヴィクター・ターナー",
+                "リミナリティ",
+                "コミュニタス",
+                "儀礼"
+              ]
+            },
+            "cs": {
+              "name": "Přechodové rituály",
+              "description": "Analyzujte třístupňovou strukturu přechodových rituálů — oddělení, liminalitu a začlenění — a jejich roli v označování životních přechodů v různých kulturách",
+              "keyConcepts": [
+                "Arnold van Gennep",
+                "Victor Turner",
+                "Liminalita",
+                "Communitas",
+                "Rituál"
+              ]
+            },
+            "hi": {
+              "name": "संस्कार",
+              "description": "जन्म, वयस्कता, विवाह और मृत्यु से जुड़े संस्कारों और अनुष्ठानों का अध्ययन करें",
+              "keyConcepts": [
+                "आर्नोल्ड वान गेनेप",
+                "विक्टर टर्नर",
+                "सीमांतता",
+                "कम्यूनिटास",
+                "अनुष्ठान"
+              ]
+            },
+            "ar": {
+              "name": "طقوس العبور",
+              "description": "حلّل البنية ثلاثية المراحل لطقوس العبور — الانفصال والعتبة والاندماج — ودورها في تمييز التحولات الحياتية عبر الثقافات.",
+              "keyConcepts": [
+                "أرنولد فان جينيب",
+                "فيكتور تيرنر",
+                "العتبة",
+                "الكومونيتاس",
+                "الطقس"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Arnold van Gennep",
+            "Victor Turner",
+            "Liminality",
+            "Communitas",
+            "Ritual"
+          ]
+        },
+        {
+          "id": "shamanism-and-religious-specialists",
+          "translations": {
+            "en": {
+              "name": "Shamanism & Religious Specialists",
+              "description": "Explore the roles of shamans, priests, and other religious specialists, and understand how different societies organize spiritual authority and healing practices.",
+              "keyConcepts": [
+                "Shaman",
+                "Priest",
+                "Prophet",
+                "Divination",
+                "Healing rituals"
+              ]
+            },
+            "ru": {
+              "name": "Шаманизм и религиозные специалисты",
+              "description": "Исследуйте роли шаманов, жрецов и других религиозных специалистов и поймите, как различные общества организуют духовную власть и целительские практики.",
+              "keyConcepts": [
+                "Шаман",
+                "Жрец",
+                "Пророк",
+                "Гадание",
+                "Целительские ритуалы"
+              ]
+            },
+            "zh": {
+              "name": "萨满教与宗教专家",
+              "description": "探索萨满、祭司和其他宗教专家的角色，理解不同社会如何组织灵性权威和治疗实践。",
+              "keyConcepts": [
+                "萨满",
+                "祭司",
+                "先知",
+                "占卜",
+                "治疗仪式"
+              ]
+            },
+            "es": {
+              "name": "Chamanismo y especialistas religiosos",
+              "description": "Explore los roles de chamanes, sacerdotes y otros especialistas religiosos, y comprenda cómo las distintas sociedades organizan la autoridad espiritual y las prácticas de sanación",
+              "keyConcepts": [
+                "Chamán",
+                "Sacerdote",
+                "Profeta",
+                "Adivinación",
+                "Rituales de sanación"
+              ]
+            },
+            "de": {
+              "name": "Schamanismus und religiöse Spezialisten",
+              "description": "Erkunden Sie die Rollen von Schamanen, Priestern und anderen religiösen Spezialisten und verstehen Sie, wie verschiedene Gesellschaften spirituelle Autorität und Heilpraktiken organisieren.",
+              "keyConcepts": [
+                "Schamane",
+                "Priester",
+                "Prophet",
+                "Divination",
+                "Heilrituale"
+              ]
+            },
+            "fr": {
+              "name": "Anthropologie de la consommation",
+              "description": "L'étude anthropologique de la consommation, de la valeur symbolique des biens et du rôle de la culture matérielle dans la construction des identités",
+              "keyConcepts": [
+                "Chamane",
+                "Prêtre",
+                "Prophète",
+                "Divination",
+                "Rituels de guérison"
+              ]
+            },
+            "ja": {
+              "name": "グローバル経済と在地社会",
+              "description": "グローバリゼーションが地域社会の経済と生活に及ぼす影響を分析する",
+              "keyConcepts": [
+                "シャーマン",
+                "司祭",
+                "預言者",
+                "占い",
+                "治癒儀礼"
+              ]
+            },
+            "cs": {
+              "name": "Šamanismus a náboženští specialisté",
+              "description": "Prozkoumejte role šamanů, kněží a dalších náboženských specialistů a pochopte, jak různé společnosti organizují duchovní autoritu a léčitelské praktiky",
+              "keyConcepts": [
+                "Šaman",
+                "Kněz",
+                "Prorok",
+                "Věštění",
+                "Léčitelské rituály"
+              ]
+            },
+            "hi": {
+              "name": "शामनवाद और धार्मिक विशेषज्ञ",
+              "description": "शामन, पुजारी और धार्मिक विशेषज्ञों की सांस्कृतिक भूमिका को समझें",
+              "keyConcepts": [
+                "शामन",
+                "पुजारी",
+                "भविष्यवक्ता",
+                "भविष्यकथन",
+                "उपचार अनुष्ठान"
+              ]
+            },
+            "ar": {
+              "name": "الشامانية والمتخصصون الدينيون",
+              "description": "استكشف أدوار الشامان والكهنة وغيرهم من المتخصصين الدينيين، وافهم كيف تنظّم المجتمعات المختلفة السلطة الروحية وممارسات الشفاء.",
+              "keyConcepts": [
+                "الشامان",
+                "الكاهن",
+                "النبي",
+                "العرافة",
+                "طقوس الشفاء"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Shaman",
+            "Priest",
+            "Prophet",
+            "Divination",
+            "Healing rituals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-and-subsistence",
+      "translations": {
+        "en": {
+          "name": "Economics & Subsistence",
+          "description": "Study the diverse ways human societies produce, distribute, and consume resources, from foraging bands to agricultural states and systems of exchange"
+        },
+        "ru": {
+          "name": "Экономика и жизнеобеспечение",
+          "description": "Изучите разнообразные способы, которыми человеческие общества производят, распределяют и потребляют ресурсы — от собирательских групп до аграрных государств и систем обмена"
+        },
+        "zh": {
+          "name": "经济与生计",
+          "description": "研究人类社会生产、分配和消费资源的多种方式，从采集群体到农业国家和交换体系"
+        },
+        "es": {
+          "name": "Economía y subsistencia",
+          "description": "Estudie las diversas formas en que las sociedades humanas producen, distribuyen y consumen recursos, desde las bandas recolectoras hasta los estados agrícolas y los sistemas de intercambio"
+        },
+        "de": {
+          "name": "Wirtschaft und Subsistenz",
+          "description": "Untersuchen Sie die verschiedenen Weisen, wie menschliche Gesellschaften Ressourcen produzieren, verteilen und verbrauchen – von Wildbeutergruppen über Agrarstaaten bis hin zu Tauschsystemen"
+        },
+        "fr": {
+          "name": "Pouvoir, politique et inégalités",
+          "description": "Les formes d'organisation politique et les structures de pouvoir dans les sociétés humaines, de la bande à l'État moderne"
+        },
+        "ja": {
+          "name": "宗教と世界観",
+          "description": "宗教、儀礼、神話、呪術など人間の信仰体系の多様性を人類学的に分析する"
+        },
+        "cs": {
+          "name": "Ekonomika a obživa",
+          "description": "Studujte rozmanité způsoby, jakými lidské společnosti produkují, rozdělují a spotřebovávají zdroje, od lovecko-sběračských skupin po zemědělské státy a systémy směny"
+        },
+        "hi": {
+          "name": "अर्थव्यवस्था और जीविका",
+          "description": "विभिन्न संस्कृतियों में जीविका रणनीतियों, आर्थिक प्रणालियों और विनिमय पद्धतियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الاقتصاد والمعيشة",
+          "description": "ادرس الطرق المتنوعة التي تنتج بها المجتمعات البشرية الموارد وتوزعها وتستهلكها، من مجتمعات الجمع والالتقاط إلى الدول الزراعية وأنظمة التبادل"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "foraging-societies",
+          "translations": {
+            "en": {
+              "name": "Foraging Societies",
+              "description": "Learn about hunting and gathering as the oldest human subsistence strategy, examining how foragers organize labor, share food, and relate to their environment.",
+              "keyConcepts": [
+                "Hunting and gathering",
+                "Band society",
+                "Egalitarianism",
+                "Nomadism",
+                "Generalized reciprocity"
+              ]
+            },
+            "ru": {
+              "name": "Общества собирателей",
+              "description": "Узнайте об охоте и собирательстве как древнейшей стратегии жизнеобеспечения человека, рассматривая организацию труда, раздел пищи и отношения с окружающей средой.",
+              "keyConcepts": [
+                "Охота и собирательство",
+                "Группа-банда",
+                "Эгалитаризм",
+                "Номадизм",
+                "Генерализованная реципрокность"
+              ]
+            },
+            "zh": {
+              "name": "采集社会",
+              "description": "了解狩猎采集作为最古老的人类生计策略，考察采集者如何组织劳动、分享食物以及与环境的关系。",
+              "keyConcepts": [
+                "狩猎采集",
+                "游群社会",
+                "平等主义",
+                "游牧",
+                "一般性互惠"
+              ]
+            },
+            "es": {
+              "name": "Sociedades recolectoras",
+              "description": "Conozca la caza y la recolección como la estrategia de subsistencia más antigua, examinando cómo los recolectores organizan el trabajo, comparten alimentos y se relacionan con su entorno",
+              "keyConcepts": [
+                "Caza y recolección",
+                "Sociedad de banda",
+                "Igualitarismo",
+                "Nomadismo",
+                "Reciprocidad generalizada"
+              ]
+            },
+            "de": {
+              "name": "Wildbeutergesellschaften",
+              "description": "Erfahren Sie mehr über Jagen und Sammeln als älteste Subsistenzstrategie der Menschheit, einschließlich Arbeitsorganisation, Nahrungsteilung und Umweltbeziehungen.",
+              "keyConcepts": [
+                "Jagen und Sammeln",
+                "Bandgesellschaft",
+                "Egalitarismus",
+                "Nomadismus",
+                "Generalisierte Reziprozität"
+              ]
+            },
+            "fr": {
+              "name": "Organisation politique : bandes, tribus, chefferies et États",
+              "description": "La typologie des systèmes politiques selon leur échelle et leur complexité, et les transitions entre ces formes d'organisation",
+              "keyConcepts": [
+                "Chasse et cueillette",
+                "Société de bande",
+                "Égalitarisme",
+                "Nomadisme",
+                "Réciprocité généralisée"
+              ]
+            },
+            "ja": {
+              "name": "宗教の人類学的定義",
+              "description": "タイラー、デュルケム、ギアツらの宗教理論を比較し、宗教の多面的理解を深める",
+              "keyConcepts": [
+                "狩猟採集",
+                "バンド社会",
+                "平等主義",
+                "遊動生活",
+                "一般的互酬性"
+              ]
+            },
+            "cs": {
+              "name": "Lovecko-sběračské společnosti",
+              "description": "Seznamte se s lovem a sběrem jako nejstarší strategií obživy člověka a zkoumejte, jak lovci-sběrači organizují práci, sdílejí potravu a vztahují se k svému prostředí",
+              "keyConcepts": [
+                "Lov a sběr",
+                "Tlupová společnost",
+                "Egalitářství",
+                "Nomádství",
+                "Zobecněná reciprocita"
+              ]
+            },
+            "hi": {
+              "name": "शिकार-संग्रहण समाज",
+              "description": "शिकार-संग्रहण समाजों की जीविका रणनीतियों और सामाजिक संगठन को समझें",
+              "keyConcepts": [
+                "शिकार और संग्रहण",
+                "बैंड समाज",
+                "समतावाद",
+                "घुमंतूवाद",
+                "सामान्यीकृत पारस्परिकता"
+              ]
+            },
+            "ar": {
+              "name": "مجتمعات الجمع والالتقاط",
+              "description": "تعرّف على الصيد والجمع بوصفهما أقدم استراتيجية بشرية للمعيشة، وكيف ينظّم الجامعون العمل ويتقاسمون الطعام ويتفاعلون مع بيئتهم.",
+              "keyConcepts": [
+                "الصيد والجمع",
+                "مجتمع العصبة",
+                "المساواتية",
+                "الترحال",
+                "المعاملة بالمثل المعممة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hunting and gathering",
+            "Band society",
+            "Egalitarianism",
+            "Nomadism",
+            "Generalized reciprocity"
+          ]
+        },
+        {
+          "id": "pastoralism",
+          "translations": {
+            "en": {
+              "name": "Pastoralism",
+              "description": "Examine pastoral societies that depend on herding domesticated animals, and understand how mobility, territory, and herd management shape their social organization.",
+              "keyConcepts": [
+                "Pastoralism",
+                "Transhumance",
+                "Nomadic pastoralism",
+                "Herd management",
+                "Cattle complex"
+              ]
+            },
+            "ru": {
+              "name": "Скотоводство",
+              "description": "Рассмотрите скотоводческие общества, зависящие от разведения домашних животных, и поймите, как мобильность, территория и управление стадом формируют их социальную организацию.",
+              "keyConcepts": [
+                "Скотоводство",
+                "Отгонное скотоводство",
+                "Кочевое скотоводство",
+                "Управление стадом",
+                "Скотоводческий комплекс"
+              ]
+            },
+            "zh": {
+              "name": "游牧社会",
+              "description": "考察依赖放牧驯养动物的游牧社会，理解流动性、领地和畜群管理如何塑造其社会组织。",
+              "keyConcepts": [
+                "畜牧业",
+                "季节性游牧",
+                "游牧畜牧",
+                "畜群管理",
+                "牛群情结"
+              ]
+            },
+            "es": {
+              "name": "Pastoreo",
+              "description": "Examine las sociedades pastoriles que dependen de la cría de animales domésticos, y comprenda cómo la movilidad, el territorio y el manejo del rebaño configuran su organización social",
+              "keyConcepts": [
+                "Pastoreo",
+                "Trashumancia",
+                "Pastoreo nómada",
+                "Manejo del rebaño",
+                "Complejo ganadero"
+              ]
+            },
+            "de": {
+              "name": "Hirtennomadismus",
+              "description": "Untersuchen Sie Hirtengesellschaften, die auf der Haltung domestizierter Tiere basieren, und verstehen Sie, wie Mobilität, Territorium und Herdenmanagement ihre Sozialorganisation prägen.",
+              "keyConcepts": [
+                "Pastoralismus",
+                "Transhumanz",
+                "Nomadischer Pastoralismus",
+                "Herdenmanagement",
+                "Rinderkomplex"
+              ]
+            },
+            "fr": {
+              "name": "Pouvoir, autorité et résistance",
+              "description": "Les concepts de pouvoir légitime et illégitime, les formes de domination et les stratégies de résistance des groupes marginalisés",
+              "keyConcepts": [
+                "Pastoralisme",
+                "Transhumance",
+                "Pastoralisme nomade",
+                "Gestion du troupeau",
+                "Complexe bovin"
+              ]
+            },
+            "ja": {
+              "name": "儀礼と通過儀礼",
+              "description": "ファン・ヘネップの通過儀礼論とターナーのリミナリティの概念を学ぶ",
+              "keyConcepts": [
+                "牧畜",
+                "移牧",
+                "遊牧",
+                "家畜管理",
+                "牛群複合"
+              ]
+            },
+            "cs": {
+              "name": "Pastevectví",
+              "description": "Prozkoumejte pastevecké společnosti závislé na chovu domestikovaných zvířat a pochopte, jak mobilita, teritorium a správa stád utvářejí jejich společenskou organizaci",
+              "keyConcepts": [
+                "Pastevectví",
+                "Transhumance",
+                "Kočovné pastevectví",
+                "Správa stád",
+                "Dobytčí komplex"
+              ]
+            },
+            "hi": {
+              "name": "पशुपालन",
+              "description": "पशुपालक समाजों की जीवनशैली, गतिशीलता और सामाजिक संरचना का अध्ययन करें",
+              "keyConcepts": [
+                "पशुपालन",
+                "मौसमी प्रवास",
+                "घुमंतू पशुपालन",
+                "पशुधन प्रबंधन",
+                "पशु-संकुल"
+              ]
+            },
+            "ar": {
+              "name": "الرعي",
+              "description": "ادرس المجتمعات الرعوية التي تعتمد على تربية الحيوانات المستأنسة، وافهم كيف تشكّل الحركة والأراضي وإدارة القطعان تنظيمها الاجتماعي.",
+              "keyConcepts": [
+                "الرعي",
+                "الانتجاع الموسمي",
+                "الرعي الرحّال",
+                "إدارة القطعان",
+                "مركّب الماشية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Pastoralism",
+            "Transhumance",
+            "Nomadic pastoralism",
+            "Herd management",
+            "Cattle complex"
+          ]
+        },
+        {
+          "id": "agriculture-and-intensification",
+          "translations": {
+            "en": {
+              "name": "Agriculture & Intensification",
+              "description": "Study the transition from horticulture to intensive agriculture, the rise of surplus production, and how farming systems led to social stratification and state formation.",
+              "keyConcepts": [
+                "Horticulture",
+                "Intensive agriculture",
+                "Surplus production",
+                "Social stratification",
+                "Neolithic Revolution"
+              ]
+            },
+            "ru": {
+              "name": "Земледелие и интенсификация",
+              "description": "Изучите переход от мотыжного земледелия к интенсивному сельскому хозяйству, возникновение избыточного производства и то, как сельскохозяйственные системы привели к социальной стратификации и формированию государств.",
+              "keyConcepts": [
+                "Мотыжное земледелие",
+                "Интенсивное земледелие",
+                "Избыточное производство",
+                "Социальная стратификация",
+                "Неолитическая революция"
+              ]
+            },
+            "zh": {
+              "name": "农业与集约化",
+              "description": "研究从园艺向集约农业的转变、剩余生产的出现，以及农业系统如何导致社会分层和国家形成。",
+              "keyConcepts": [
+                "园艺农业",
+                "集约农业",
+                "剩余生产",
+                "社会分层",
+                "新石器革命"
+              ]
+            },
+            "es": {
+              "name": "Agricultura e intensificación",
+              "description": "Estudie la transición de la horticultura a la agricultura intensiva, el surgimiento de la producción excedentaria y cómo los sistemas agrícolas condujeron a la estratificación social y la formación del Estado",
+              "keyConcepts": [
+                "Horticultura",
+                "Agricultura intensiva",
+                "Producción excedentaria",
+                "Estratificación social",
+                "Revolución neolítica"
+              ]
+            },
+            "de": {
+              "name": "Ackerbau und Intensivierung",
+              "description": "Studieren Sie den Übergang vom Gartenbau zur intensiven Landwirtschaft, die Entstehung von Überschussproduktion und wie Agrarsysteme zu sozialer Schichtung und Staatsbildung führten.",
+              "keyConcepts": [
+                "Gartenbau",
+                "Intensivlandwirtschaft",
+                "Überschussproduktion",
+                "Soziale Stratifikation",
+                "Neolithische Revolution"
+              ]
+            },
+            "fr": {
+              "name": "Race, ethnicité et identité",
+              "description": "La construction sociale de la race et de l'ethnicité, les processus d'ethnicisation et les politiques identitaires dans le monde contemporain",
+              "keyConcepts": [
+                "Horticulture",
+                "Agriculture intensive",
+                "Production excédentaire",
+                "Stratification sociale",
+                "Révolution néolithique"
+              ]
+            },
+            "ja": {
+              "name": "シャーマニズムと呪術",
+              "description": "シャーマニズム、呪術、魔術など非制度的宗教実践の人類学的分析を学ぶ",
+              "keyConcepts": [
+                "園耕",
+                "集約農業",
+                "余剰生産",
+                "社会的階層化",
+                "新石器革命"
+              ]
+            },
+            "cs": {
+              "name": "Zemědělství a intenzifikace",
+              "description": "Studujte přechod od zahradnictví k intenzivnímu zemědělství, vznik nadprodukce a jak zemědělské systémy vedly ke společenské stratifikaci a vzniku států",
+              "keyConcepts": [
+                "Zahradnictví",
+                "Intenzivní zemědělství",
+                "Nadprodukce",
+                "Společenská stratifikace",
+                "Neolitická revoluce"
+              ]
+            },
+            "hi": {
+              "name": "कृषि और गहनीकरण",
+              "description": "कृषि क्रांति, खेती पद्धतियों और कृषि गहनीकरण के प्रभावों को समझें",
+              "keyConcepts": [
+                "बागवानी कृषि",
+                "गहन कृषि",
+                "अतिरिक्त उत्पादन",
+                "सामाजिक स्तरीकरण",
+                "नवपाषाण क्रांति"
+              ]
+            },
+            "ar": {
+              "name": "الزراعة والتكثيف",
+              "description": "ادرس الانتقال من البستنة إلى الزراعة المكثفة ونشوء فائض الإنتاج وكيف أدت النظم الزراعية إلى التراتب الاجتماعي وتشكّل الدولة.",
+              "keyConcepts": [
+                "البستنة",
+                "الزراعة المكثفة",
+                "فائض الإنتاج",
+                "التراتب الاجتماعي",
+                "الثورة النيوليثية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Horticulture",
+            "Intensive agriculture",
+            "Surplus production",
+            "Social stratification",
+            "Neolithic Revolution"
+          ]
+        },
+        {
+          "id": "economic-exchange-and-reciprocity",
+          "translations": {
+            "en": {
+              "name": "Economic Exchange & Reciprocity",
+              "description": "Analyze the three main forms of economic exchange — reciprocity, redistribution, and market exchange — and understand cross-cultural systems like the kula ring and potlatch.",
+              "keyConcepts": [
+                "Reciprocity",
+                "Redistribution",
+                "Market exchange",
+                "Kula ring",
+                "Potlatch"
+              ]
+            },
+            "ru": {
+              "name": "Экономический обмен и реципрокность",
+              "description": "Проанализируйте три основные формы экономического обмена — реципрокность, перераспределение и рыночный обмен — и изучите кросс-культурные системы, такие как кула и потлач.",
+              "keyConcepts": [
+                "Реципрокность",
+                "Перераспределение",
+                "Рыночный обмен",
+                "Кольцо кула",
+                "Потлач"
+              ]
+            },
+            "zh": {
+              "name": "经济交换与互惠",
+              "description": "分析三种主要的经济交换形式——互惠、再分配和市场交换——并理解库拉圈和夸富宴等跨文化交换体系。",
+              "keyConcepts": [
+                "互惠",
+                "再分配",
+                "市场交换",
+                "库拉圈",
+                "夸富宴"
+              ]
+            },
+            "es": {
+              "name": "Intercambio económico y reciprocidad",
+              "description": "Analice las tres formas principales de intercambio económico —reciprocidad, redistribución e intercambio de mercado— y comprenda sistemas interculturales como el kula y el potlatch",
+              "keyConcepts": [
+                "Reciprocidad",
+                "Redistribución",
+                "Intercambio de mercado",
+                "Anillo kula",
+                "Potlatch"
+              ]
+            },
+            "de": {
+              "name": "Wirtschaftlicher Tausch und Reziprozität",
+              "description": "Analysieren Sie die drei Hauptformen des wirtschaftlichen Austauschs – Reziprozität, Umverteilung und Markttausch – und verstehen Sie kulturübergreifende Systeme wie den Kula-Ring und den Potlatch.",
+              "keyConcepts": [
+                "Reziprozität",
+                "Umverteilung",
+                "Markttausch",
+                "Kula-Ring",
+                "Potlatch"
+              ]
+            },
+            "fr": {
+              "name": "Stratification sociale et inégalités",
+              "description": "Les systèmes de stratification — castes, classes, statuts — et les mécanismes de reproduction des inégalités sociales à travers les cultures",
+              "keyConcepts": [
+                "Réciprocité",
+                "Redistribution",
+                "Échange marchand",
+                "Cercle kula",
+                "Potlatch"
+              ]
+            },
+            "ja": {
+              "name": "神話と象徴体系",
+              "description": "神話の構造分析と象徴的意味の解釈方法を理解する",
+              "keyConcepts": [
+                "互酬性",
+                "再分配",
+                "市場交換",
+                "クラ交換",
+                "ポトラッチ"
+              ]
+            },
+            "cs": {
+              "name": "Ekonomická směna a reciprocita",
+              "description": "Analyzujte tři hlavní formy ekonomické směny — reciprocitu, redistribuci a tržní směnu — a pochopte mezikulturní systémy jako okruh kula a potlač",
+              "keyConcepts": [
+                "Reciprocita",
+                "Redistribuce",
+                "Tržní směna",
+                "Okruh kula",
+                "Potlač"
+              ]
+            },
+            "hi": {
+              "name": "आर्थिक विनिमय और पारस्परिकता",
+              "description": "उपहार विनिमय, पारस्परिकता और पुनर्वितरण की आर्थिक प्रणालियों का अध्ययन करें",
+              "keyConcepts": [
+                "पारस्परिकता",
+                "पुनर्वितरण",
+                "बाज़ार विनिमय",
+                "कुला वलय",
+                "पोटलैच"
+              ]
+            },
+            "ar": {
+              "name": "التبادل الاقتصادي والمعاملة بالمثل",
+              "description": "حلّل الأشكال الثلاثة الرئيسية للتبادل الاقتصادي — المعاملة بالمثل وإعادة التوزيع والتبادل السوقي — وأنظمة التبادل عبر الثقافات كحلقة الكولا والبوتلاتش.",
+              "keyConcepts": [
+                "المعاملة بالمثل",
+                "إعادة التوزيع",
+                "التبادل السوقي",
+                "حلقة الكولا",
+                "البوتلاتش"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Reciprocity",
+            "Redistribution",
+            "Market exchange",
+            "Kula ring",
+            "Potlatch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "globalization-and-applied-anthropology",
+      "translations": {
+        "en": {
+          "name": "Globalization & Applied Anthropology",
+          "description": "Examine how globalization transforms cultures worldwide and how anthropologists apply their knowledge to address real-world problems in health, migration, and human rights"
+        },
+        "ru": {
+          "name": "Глобализация и прикладная антропология",
+          "description": "Рассмотрите, как глобализация трансформирует культуры по всему миру, и как антропологи применяют свои знания для решения реальных проблем в сфере здоровья, миграции и прав человека"
+        },
+        "zh": {
+          "name": "全球化与应用人类学",
+          "description": "考察全球化如何改变世界各地的文化，以及人类学家如何运用其知识解决健康、移民和人权等现实问题"
+        },
+        "es": {
+          "name": "Globalización y antropología aplicada",
+          "description": "Examine cómo la globalización transforma las culturas en todo el mundo y cómo los antropólogos aplican sus conocimientos para abordar problemas reales en salud, migración y derechos humanos"
+        },
+        "de": {
+          "name": "Globalisierung und angewandte Anthropologie",
+          "description": "Untersuchen Sie, wie Globalisierung Kulturen weltweit verändert und wie Anthropologen ihr Wissen zur Lösung realer Probleme in Gesundheit, Migration und Menschenrechten einsetzen"
+        },
+        "fr": {
+          "name": "Religion, rituel et vision du monde",
+          "description": "L'étude anthropologique de la religion : croyances, rituels, mythes et pratiques spirituelles dans leur diversité culturelle"
+        },
+        "ja": {
+          "name": "政治人類学と法",
+          "description": "国家形成以前の政治組織から近代国家まで、権力・権威・法の多様な形態を探究する"
+        },
+        "cs": {
+          "name": "Globalizace a aplikovaná antropologie",
+          "description": "Zkoumejte, jak globalizace proměňuje kultury po celém světě a jak antropologové aplikují své znalosti k řešení reálných problémů v oblasti zdraví, migrace a lidských práv"
+        },
+        "hi": {
+          "name": "वैश्वीकरण और अनुप्रयुक्त मानवविज्ञान",
+          "description": "वैश्वीकरण के सांस्कृतिक प्रभावों और मानवविज्ञान के व्यावहारिक अनुप्रयोगों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "العولمة والأنثروبولوجيا التطبيقية",
+          "description": "ادرس كيف تُحوّل العولمة الثقافات حول العالم وكيف يطبّق الأنثروبولوجيون معارفهم لمعالجة مشكلات واقعية في الصحة والهجرة وحقوق الإنسان"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "cultural-change-and-globalization",
+          "translations": {
+            "en": {
+              "name": "Cultural Change & Globalization",
+              "description": "Understand the processes of cultural change, including acculturation, diffusion, and hybridization, driven by global flows of people, goods, and ideas.",
+              "keyConcepts": [
+                "Acculturation",
+                "Cultural diffusion",
+                "Hybridization",
+                "Westernization",
+                "Glocalization"
+              ]
+            },
+            "ru": {
+              "name": "Культурные изменения и глобализация",
+              "description": "Изучите процессы культурных изменений, включая аккультурацию, диффузию и гибридизацию, обусловленные глобальными потоками людей, товаров и идей.",
+              "keyConcepts": [
+                "Аккультурация",
+                "Культурная диффузия",
+                "Гибридизация",
+                "Вестернизация",
+                "Глокализация"
+              ]
+            },
+            "zh": {
+              "name": "文化变迁与全球化",
+              "description": "理解文化变迁的过程，包括涵化、传播和混杂化，这些过程由人员、商品和思想的全球流动所驱动。",
+              "keyConcepts": [
+                "涵化",
+                "文化传播",
+                "混杂化",
+                "西方化",
+                "全球本土化"
+              ]
+            },
+            "es": {
+              "name": "Cambio cultural y globalización",
+              "description": "Comprenda los procesos de cambio cultural, incluyendo la aculturación, la difusión y la hibridación, impulsados por los flujos globales de personas, bienes e ideas",
+              "keyConcepts": [
+                "Aculturación",
+                "Difusión cultural",
+                "Hibridación",
+                "Occidentalización",
+                "Glocalización"
+              ]
+            },
+            "de": {
+              "name": "Kulturwandel und Globalisierung",
+              "description": "Verstehen Sie die Prozesse kulturellen Wandels, einschließlich Akkulturation, Diffusion und Hybridisierung, angetrieben durch globale Ströme von Menschen, Waren und Ideen.",
+              "keyConcepts": [
+                "Akkulturation",
+                "Kulturelle Diffusion",
+                "Hybridisierung",
+                "Verwestlichung",
+                "Glokalisierung"
+              ]
+            },
+            "fr": {
+              "name": "Approches anthropologiques de la religion",
+              "description": "Les théories classiques de la religion en anthropologie, de Tylor et Frazer à Durkheim, Geertz et Turner",
+              "keyConcepts": [
+                "Acculturation",
+                "Diffusion culturelle",
+                "Hybridation",
+                "Occidentalisation",
+                "Glocalisation"
+              ]
+            },
+            "ja": {
+              "name": "政治組織の類型",
+              "description": "バンド、部族、首長制、国家という政治組織の類型を比較分析する",
+              "keyConcepts": [
+                "文化変容",
+                "文化伝播",
+                "混成化",
+                "西洋化",
+                "グローカリゼーション"
+              ]
+            },
+            "cs": {
+              "name": "Kulturní změna a globalizace",
+              "description": "Pochopte procesy kulturní změny, včetně akulturace, difuze a hybridizace, poháněné globálními toky lidí, zboží a myšlenek",
+              "keyConcepts": [
+                "Akulturace",
+                "Kulturní difuze",
+                "Hybridizace",
+                "Westernizace",
+                "Glokalizace"
+              ]
+            },
+            "hi": {
+              "name": "सांस्कृतिक परिवर्तन और वैश्वीकरण",
+              "description": "वैश्वीकरण के सांस्कृतिक प्रभावों और स्थानीय प्रतिक्रियाओं का विश्लेषण करें",
+              "keyConcepts": [
+                "सांस्कृतिक अनुकूलन",
+                "सांस्कृतिक प्रसार",
+                "संकरीकरण",
+                "पश्चिमीकरण",
+                "वैश्व-स्थानीयकरण"
+              ]
+            },
+            "ar": {
+              "name": "التغيّر الثقافي والعولمة",
+              "description": "افهم عمليات التغيّر الثقافي بما في ذلك التثاقف والانتشار والتهجين التي تحرّكها التدفقات العالمية للأشخاص والسلع والأفكار.",
+              "keyConcepts": [
+                "التثاقف",
+                "الانتشار الثقافي",
+                "التهجين",
+                "التغريب",
+                "العولمحلية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Acculturation",
+            "Cultural diffusion",
+            "Hybridization",
+            "Westernization",
+            "Glocalization"
+          ]
+        },
+        {
+          "id": "migration-and-diaspora",
+          "translations": {
+            "en": {
+              "name": "Migration & Diaspora",
+              "description": "Explore how migration creates transnational communities, shapes cultural identities, and produces both opportunities and challenges for migrants and host societies.",
+              "keyConcepts": [
+                "Transnationalism",
+                "Diaspora",
+                "Push-pull factors",
+                "Cultural identity",
+                "Refugees"
+              ]
+            },
+            "ru": {
+              "name": "Миграция и диаспора",
+              "description": "Исследуйте, как миграция создаёт транснациональные сообщества, формирует культурные идентичности и порождает возможности и вызовы как для мигрантов, так и для принимающих обществ.",
+              "keyConcepts": [
+                "Транснационализм",
+                "Диаспора",
+                "Факторы притяжения и выталкивания",
+                "Культурная идентичность",
+                "Беженцы"
+              ]
+            },
+            "zh": {
+              "name": "移民与离散社群",
+              "description": "探索移民如何创建跨国社区、塑造文化认同，并为移民和东道国社会带来机遇与挑战。",
+              "keyConcepts": [
+                "跨国主义",
+                "离散社群",
+                "推拉因素",
+                "文化认同",
+                "难民"
+              ]
+            },
+            "es": {
+              "name": "Migración y diáspora",
+              "description": "Explore cómo la migración crea comunidades transnacionales, configura identidades culturales y genera oportunidades y desafíos tanto para los migrantes como para las sociedades receptoras",
+              "keyConcepts": [
+                "Transnacionalismo",
+                "Diáspora",
+                "Factores de atracción y expulsión",
+                "Identidad cultural",
+                "Refugiados"
+              ]
+            },
+            "de": {
+              "name": "Migration und Diaspora",
+              "description": "Erkunden Sie, wie Migration transnationale Gemeinschaften schafft, kulturelle Identitäten formt und sowohl Chancen als auch Herausforderungen für Migranten und Aufnahmegesellschaften erzeugt.",
+              "keyConcepts": [
+                "Transnationalismus",
+                "Diaspora",
+                "Push-Pull-Faktoren",
+                "Kulturelle Identität",
+                "Flüchtlinge"
+              ]
+            },
+            "fr": {
+              "name": "Mythes, symboles et cosmologies",
+              "description": "Le rôle des récits mythiques et des systèmes symboliques dans la construction du sens et de l'ordre social",
+              "keyConcepts": [
+                "Transnationalisme",
+                "Diaspora",
+                "Facteurs d'attraction et de répulsion",
+                "Identité culturelle",
+                "Réfugiés"
+              ]
+            },
+            "ja": {
+              "name": "権力と権威",
+              "description": "権力の獲得・維持・正統化のメカニズムを人類学的に分析する",
+              "keyConcepts": [
+                "トランスナショナリズム",
+                "ディアスポラ",
+                "プッシュ・プル要因",
+                "文化的アイデンティティ",
+                "難民"
+              ]
+            },
+            "cs": {
+              "name": "Migrace a diaspora",
+              "description": "Prozkoumejte, jak migrace vytváří transnacionální komunity, utváří kulturní identity a přináší příležitosti i výzvy pro migranty i hostitelské společnosti",
+              "keyConcepts": [
+                "Transnacionalismus",
+                "Diaspora",
+                "Push-pull faktory",
+                "Kulturní identita",
+                "Uprchlíci"
+              ]
+            },
+            "hi": {
+              "name": "प्रवास और प्रवासी समुदाय",
+              "description": "प्रवास, प्रवासी समुदायों और अंतरसांस्कृतिक अनुकूलन का अध्ययन करें",
+              "keyConcepts": [
+                "अंतरराष्ट्रीयवाद",
+                "प्रवासी समुदाय",
+                "आकर्षण-विकर्षण कारक",
+                "सांस्कृतिक पहचान",
+                "शरणार्थी"
+              ]
+            },
+            "ar": {
+              "name": "الهجرة والشتات",
+              "description": "استكشف كيف تُنشئ الهجرة مجتمعات عابرة للحدود وتشكّل الهويات الثقافية وتولّد فرصاً وتحديات للمهاجرين والمجتمعات المضيفة.",
+              "keyConcepts": [
+                "العابرية للقوميات",
+                "الشتات",
+                "عوامل الجذب والطرد",
+                "الهوية الثقافية",
+                "اللاجئون"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Transnationalism",
+            "Diaspora",
+            "Push-pull factors",
+            "Cultural identity",
+            "Refugees"
+          ]
+        },
+        {
+          "id": "medical-anthropology",
+          "translations": {
+            "en": {
+              "name": "Medical Anthropology",
+              "description": "Discover how different cultures understand health, illness, and healing, and how anthropological perspectives improve public health interventions across diverse populations.",
+              "keyConcepts": [
+                "Ethnomedical systems",
+                "Disease vs illness",
+                "Cultural competence",
+                "Structural violence",
+                "Bioethics"
+              ]
+            },
+            "ru": {
+              "name": "Медицинская антропология",
+              "description": "Узнайте, как различные культуры понимают здоровье, болезнь и исцеление, и как антропологические перспективы улучшают вмешательства в области общественного здравоохранения среди разнообразных групп населения.",
+              "keyConcepts": [
+                "Этномедицинские системы",
+                "Болезнь и недуг",
+                "Культурная компетентность",
+                "Структурное насилие",
+                "Биоэтика"
+              ]
+            },
+            "zh": {
+              "name": "医学人类学",
+              "description": "了解不同文化如何理解健康、疾病和治疗，以及人类学视角如何改善面向多元人群的公共卫生干预措施。",
+              "keyConcepts": [
+                "民族医学体系",
+                "疾病与病痛",
+                "文化胜任力",
+                "结构性暴力",
+                "生命伦理学"
+              ]
+            },
+            "es": {
+              "name": "Antropología médica",
+              "description": "Descubra cómo distintas culturas entienden la salud, la enfermedad y la curación, y cómo las perspectivas antropológicas mejoran las intervenciones de salud pública en poblaciones diversas",
+              "keyConcepts": [
+                "Sistemas etnomédicos",
+                "Enfermedad objetiva vs subjetiva",
+                "Competencia cultural",
+                "Violencia estructural",
+                "Bioética"
+              ]
+            },
+            "de": {
+              "name": "Medizinethnologie",
+              "description": "Entdecken Sie, wie verschiedene Kulturen Gesundheit, Krankheit und Heilung verstehen und wie anthropologische Perspektiven gesundheitspolitische Maßnahmen in diversen Bevölkerungsgruppen verbessern.",
+              "keyConcepts": [
+                "Ethnomedizinische Systeme",
+                "Krankheit vs Kranksein",
+                "Kulturelle Kompetenz",
+                "Strukturelle Gewalt",
+                "Bioethik"
+              ]
+            },
+            "fr": {
+              "name": "Rituels et rites de passage",
+              "description": "La structure des rituels selon Van Gennep et Turner : séparation, liminalité et réintégration dans les transitions de la vie sociale",
+              "keyConcepts": [
+                "Systèmes ethnomédicaux",
+                "Maladie objective vs vécue",
+                "Compétence culturelle",
+                "Violence structurelle",
+                "Bioéthique"
+              ]
+            },
+            "ja": {
+              "name": "紛争解決",
+              "description": "調停、裁判、復讐など異なる社会における紛争解決の方法を比較する",
+              "keyConcepts": [
+                "民族医療体系",
+                "疾患と病い",
+                "文化的能力",
+                "構造的暴力",
+                "生命倫理"
+              ]
+            },
+            "cs": {
+              "name": "Lékařská antropologie",
+              "description": "Objevte, jak různé kultury chápou zdraví, nemoc a léčení, a jak antropologické perspektivy zlepšují intervence veřejného zdraví v rozmanitých populacích",
+              "keyConcepts": [
+                "Etnomedicínské systémy",
+                "Nemoc vs choroba",
+                "Kulturní kompetence",
+                "Strukturální násilí",
+                "Bioetika"
+              ]
+            },
+            "hi": {
+              "name": "चिकित्सा मानवविज्ञान",
+              "description": "स्वास्थ्य, रोग और चिकित्सा प्रणालियों के सांस्कृतिक दृष्टिकोणों का अध्ययन करें",
+              "keyConcepts": [
+                "नृजातीय चिकित्सा प्रणालियाँ",
+                "रोग बनाम बीमारी",
+                "सांस्कृतिक दक्षता",
+                "संरचनात्मक हिंसा",
+                "जैवनैतिकता"
+              ]
+            },
+            "ar": {
+              "name": "الأنثروبولوجيا الطبية",
+              "description": "اكتشف كيف تفهم الثقافات المختلفة الصحة والمرض والشفاء، وكيف تحسّن المنظورات الأنثروبولوجية تدخلات الصحة العامة بين الفئات السكانية المتنوعة.",
+              "keyConcepts": [
+                "الأنظمة الطبية الإثنية",
+                "المرض مقابل العلة",
+                "الكفاءة الثقافية",
+                "العنف البنيوي",
+                "أخلاقيات الطب الحيوي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ethnomedical systems",
+            "Disease vs illness",
+            "Cultural competence",
+            "Structural violence",
+            "Bioethics"
+          ]
+        },
+        {
+          "id": "indigenous-rights-and-advocacy",
+          "translations": {
+            "en": {
+              "name": "Indigenous Rights & Advocacy",
+              "description": "Explore the struggles of indigenous peoples for land rights, cultural preservation, and self-determination, and understand the role of anthropologists in advocacy and ethical engagement.",
+              "keyConcepts": [
+                "Indigenous rights",
+                "Cultural preservation",
+                "Self-determination",
+                "UNDRIP",
+                "Applied anthropology"
+              ]
+            },
+            "ru": {
+              "name": "Права коренных народов и правозащитная деятельность",
+              "description": "Исследуйте борьбу коренных народов за земельные права, сохранение культуры и самоопределение, а также роль антропологов в правозащитной деятельности и этичном взаимодействии.",
+              "keyConcepts": [
+                "Права коренных народов",
+                "Сохранение культуры",
+                "Самоопределение",
+                "Декларация ООН о правах коренных народов",
+                "Прикладная антропология"
+              ]
+            },
+            "zh": {
+              "name": "原住民权利与倡导",
+              "description": "探索原住民为土地权利、文化保护和自决而进行的抗争，理解人类学家在倡导和伦理参与中的角色。",
+              "keyConcepts": [
+                "原住民权利",
+                "文化保护",
+                "自决权",
+                "联合国原住民权利宣言",
+                "应用人类学"
+              ]
+            },
+            "es": {
+              "name": "Derechos indígenas y activismo",
+              "description": "Explore las luchas de los pueblos indígenas por los derechos territoriales, la preservación cultural y la autodeterminación, y comprenda el papel de los antropólogos en la defensa y el compromiso ético",
+              "keyConcepts": [
+                "Derechos indígenas",
+                "Preservación cultural",
+                "Autodeterminación",
+                "DNUDPI",
+                "Antropología aplicada"
+              ]
+            },
+            "de": {
+              "name": "Indigene Rechte und Interessenvertretung",
+              "description": "Erkunden Sie den Kampf indigener Völker um Landrechte, Kulturerhalt und Selbstbestimmung sowie die Rolle von Anthropologen in der Interessenvertretung und ethischen Zusammenarbeit.",
+              "keyConcepts": [
+                "Indigene Rechte",
+                "Kulturerhaltung",
+                "Selbstbestimmung",
+                "UN-Erklärung über die Rechte indigener Völker",
+                "Angewandte Anthropologie"
+              ]
+            },
+            "fr": {
+              "name": "Chamanisme, sorcellerie et guérison",
+              "description": "Les pratiques de guérison traditionnelles, le rôle du chamane et les systèmes d'explication du malheur par la sorcellerie et la magie",
+              "keyConcepts": [
+                "Droits des peuples autochtones",
+                "Préservation culturelle",
+                "Autodétermination",
+                "DNUDPA",
+                "Anthropologie appliquée"
+              ]
+            },
+            "ja": {
+              "name": "法と社会規範",
+              "description": "慣習法、成文法、社会規範の関係と文化的多様性を探る",
+              "keyConcepts": [
+                "先住民の権利",
+                "文化の保全",
+                "自決権",
+                "先住民族の権利宣言",
+                "応用人類学"
+              ]
+            },
+            "cs": {
+              "name": "Práva domorodých národů a advokacie",
+              "description": "Prozkoumejte boje domorodých národů za pozemková práva, zachování kultury a sebeurčení a pochopte roli antropologů v advokacii a etickém angažmá",
+              "keyConcepts": [
+                "Práva domorodých národů",
+                "Zachování kultury",
+                "Sebeurčení",
+                "Deklarace OSN o právech domorodých národů",
+                "Aplikovaná antropologie"
+              ]
+            },
+            "hi": {
+              "name": "आदिवासी अधिकार और पक्षसमर्थन",
+              "description": "आदिवासी अधिकारों, भूमि अधिकारों और मानवशास्त्रीय पक्षसमर्थन को समझें",
+              "keyConcepts": [
+                "आदिवासी अधिकार",
+                "सांस्कृतिक संरक्षण",
+                "आत्मनिर्णय",
+                "संयुक्त राष्ट्र आदिवासी अधिकार घोषणा",
+                "अनुप्रयुक्त मानवविज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "حقوق الشعوب الأصلية والمناصرة",
+              "description": "استكشف نضالات الشعوب الأصلية من أجل حقوق الأرض والحفاظ على الثقافة وتقرير المصير، وافهم دور الأنثروبولوجيين في المناصرة والمشاركة الأخلاقية.",
+              "keyConcepts": [
+                "حقوق الشعوب الأصلية",
+                "الحفاظ على الثقافة",
+                "تقرير المصير",
+                "إعلان الأمم المتحدة لحقوق الشعوب الأصلية",
+                "الأنثروبولوجيا التطبيقية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Indigenous rights",
+            "Cultural preservation",
+            "Self-determination",
+            "UNDRIP",
+            "Applied anthropology"
+          ]
+        }
+      ]
+    }
+  ]
+}

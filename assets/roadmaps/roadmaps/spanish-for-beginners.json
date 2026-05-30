@@ -1,0 +1,4350 @@
+{
+  "id": "spanish-for-beginners",
+  "translations": {
+    "en": {
+      "name": "Spanish for Beginners",
+      "description": "Build a solid foundation in Spanish language skills, from pronunciation and grammar to everyday conversation, following a standard first-semester university curriculum"
+    },
+    "ru": {
+      "name": "Испанский для начинающих",
+      "description": "Заложите прочную основу владения испанским языком — от произношения и грамматики до повседневного общения, следуя стандартной университетской программе первого семестра"
+    },
+    "zh": {
+      "name": "西班牙语入门",
+      "description": "建立扎实的西班牙语基础，从发音和语法到日常会话，遵循标准大学第一学期课程体系"
+    },
+    "es": {
+      "name": "Español para principiantes",
+      "description": "Construye una base sólida en habilidades del idioma español, desde la pronunciación y la gramática hasta la conversación cotidiana, siguiendo un programa universitario estándar del primer semestre"
+    },
+    "de": {
+      "name": "Spanisch für Anfänger",
+      "description": "Bauen Sie eine solide Grundlage in Spanisch auf, von Aussprache und Grammatik bis hin zur Alltagskonversation, nach einem universitären Standardcurriculum des ersten Semesters"
+    },
+    "fr": {
+      "name": "Espagnol pour débutants",
+      "description": "Construisez une base solide en espagnol, de la prononciation et la grammaire à la conversation quotidienne, en suivant un programme universitaire standard du premier semestre"
+    },
+    "ja": {
+      "name": "スペイン語入門",
+      "description": "発音と文法から日常会話まで、スペイン語の確かな基礎を標準的な大学一学期のカリキュラムに沿って築く"
+    },
+    "cs": {
+      "name": "Španělština pro začátečníky",
+      "description": "Naučte se základy španělštiny: výslovnost, gramatiku, slovní zásobu a konverzační dovednosti pro každodenní komunikaci"
+    },
+    "hi": {
+      "name": "शुरुआती लोगों के लिए स्पेनिश",
+      "description": "एक मानक प्रथम-सत्र विश्वविद्यालय पाठ्यक्रम के अनुसार उच्चारण और व्याकरण से लेकर दैनिक वार्तालाप तक स्पेनिश भाषा कौशल की मज़बूत नींव बनाएँ"
+    },
+    "ar": {
+      "name": "الإسبانية للمبتدئين",
+      "description": "ابنِ أساساً متيناً في مهارات اللغة الإسبانية، من النطق والقواعد إلى المحادثة اليومية، وفقاً لمنهج جامعي معياري للفصل الدراسي الأول"
+    }
+  },
+  "category": "Languages",
+  "iconEmoji": "🇪🇸",
+  "iconImage": "assets/roadmaps/icons/spanish-for-beginners.png",
+  "estimatedHours": 16,
+  "difficulty": "Beginner",
+  "tags": [
+    "spanish",
+    "language learning",
+    "grammar",
+    "vocabulary",
+    "conversation",
+    "pronunciation",
+    "conjugation",
+    "beginner"
+  ],
+  "sections": [
+    {
+      "id": "greetings-and-basics",
+      "translations": {
+        "en": {
+          "name": "Greetings & Basics",
+          "description": "Learn the Spanish alphabet, pronunciation rules, essential greetings, numbers, and basic everyday phrases"
+        },
+        "ru": {
+          "name": "Приветствия и основы",
+          "description": "Изучите испанский алфавит, правила произношения, основные приветствия, числа и базовые повседневные фразы"
+        },
+        "zh": {
+          "name": "问候与基础",
+          "description": "学习西班牙语字母表、发音规则、基本问候语、数字和日常基础短语"
+        },
+        "es": {
+          "name": "Saludos y conceptos básicos",
+          "description": "Aprende el alfabeto español, las reglas de pronunciación, los saludos esenciales, los números y las frases cotidianas básicas"
+        },
+        "de": {
+          "name": "Begrüßungen und Grundlagen",
+          "description": "Lernen Sie das spanische Alphabet, Ausspracheregeln, grundlegende Begrüßungen, Zahlen und alltägliche Wendungen"
+        },
+        "fr": {
+          "name": "Salutations et bases",
+          "description": "Maîtrisez le système phonétique espagnol, l'alphabet, les salutations et les premières expressions pour communiquer dès le début"
+        },
+        "ja": {
+          "name": "挨拶と基本表現",
+          "description": "基本的な挨拶、自己紹介、スペイン語の音声体系と発音を学ぶ"
+        },
+        "cs": {
+          "name": "Základy španělštiny",
+          "description": "Začněte s výslovností, abecedou a základními frázemi pro první konverzace ve španělštině"
+        },
+        "hi": {
+          "name": "अभिवादन और मूलभूत बातें",
+          "description": "स्पेनिश वर्णमाला, उच्चारण नियम, आवश्यक अभिवादन, संख्याएँ और बुनियादी दैनिक वाक्यांश सीखें"
+        },
+        "ar": {
+          "name": "التحيات والأساسيات",
+          "description": "تعلّم الأبجدية الإسبانية وقواعد النطق والتحيات الأساسية والأرقام والعبارات اليومية الضرورية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "spanish-alphabet-and-pronunciation",
+          "translations": {
+            "en": {
+              "name": "The Spanish Alphabet & Pronunciation",
+              "description": "Master the 27-letter Spanish alphabet, vowel sounds, and key pronunciation rules including ñ, ll, and rr",
+              "keyConcepts": [
+                "Spanish alphabet",
+                "Vowel sounds",
+                "Consonant pronunciation",
+                "Accent marks",
+                "Syllable stress rules"
+              ]
+            },
+            "ru": {
+              "name": "Испанский алфавит и произношение",
+              "description": "Освойте испанский алфавит из 27 букв, гласные звуки и ключевые правила произношения, включая ñ, ll и rr",
+              "keyConcepts": [
+                "Испанский алфавит",
+                "Гласные звуки",
+                "Произношение согласных",
+                "Знаки ударения",
+                "Правила слогового ударения"
+              ]
+            },
+            "zh": {
+              "name": "西班牙语字母表与发音",
+              "description": "掌握27个字母的西班牙语字母表、元音发音以及关键发音规则，包括ñ、ll和rr",
+              "keyConcepts": [
+                "西班牙语字母表",
+                "元音发音",
+                "辅音发音",
+                "重音符号",
+                "音节重读规则"
+              ]
+            },
+            "es": {
+              "name": "El alfabeto y la pronunciación del español",
+              "description": "Domina el alfabeto español de 27 letras, los sonidos vocálicos y las reglas clave de pronunciación, incluyendo ñ, ll y rr",
+              "keyConcepts": [
+                "Alfabeto español",
+                "Sonidos vocálicos",
+                "Pronunciación de consonantes",
+                "Tildes",
+                "Reglas de acentuación"
+              ]
+            },
+            "de": {
+              "name": "Das spanische Alphabet und die Aussprache",
+              "description": "Beherrschen Sie das 27-buchstabige spanische Alphabet, die Vokallaute und wichtige Ausspracheregeln wie ñ, ll und rr",
+              "keyConcepts": [
+                "Spanisches Alphabet",
+                "Vokallaute",
+                "Konsonantenaussprache",
+                "Akzentzeichen",
+                "Betonungsregeln"
+              ]
+            },
+            "fr": {
+              "name": "L'alphabet et la prononciation espagnols",
+              "description": "Apprenez l'alphabet espagnol, les voyelles, les consonnes distinctives et les règles de prononciation fondamentales",
+              "keyConcepts": [
+                "Alphabet espagnol",
+                "Sons des voyelles",
+                "Prononciation des consonnes",
+                "Accents écrits",
+                "Règles d'accentuation"
+              ]
+            },
+            "ja": {
+              "name": "スペイン語のアルファベットと発音",
+              "description": "スペイン語のアルファベット、母音と子音の発音、アクセント規則を学ぶ",
+              "keyConcepts": [
+                "スペイン語のアルファベット",
+                "母音の発音",
+                "子音の発音",
+                "アクセント記号",
+                "音節アクセントの規則"
+              ]
+            },
+            "cs": {
+              "name": "Španělská abeceda a výslovnost",
+              "description": "Osvojte si španělskou abecedu, výslovnost hlásek a základní pravidla přízvuku",
+              "keyConcepts": [
+                "Španělská abeceda",
+                "Samohláskové zvuky",
+                "Výslovnost souhlásek",
+                "Přízvučné značky",
+                "Pravidla přízvuku"
+              ]
+            },
+            "hi": {
+              "name": "स्पेनिश वर्णमाला और उच्चारण",
+              "description": "27-अक्षर की स्पेनिश वर्णमाला, स्वर ध्वनियों और ñ, ll तथा rr सहित प्रमुख उच्चारण नियमों में महारत हासिल करें",
+              "keyConcepts": [
+                "स्पेनिश वर्णमाला",
+                "स्वर ध्वनियाँ",
+                "व्यंजन उच्चारण",
+                "उच्चारण चिह्न",
+                "शब्दांश बलाघात नियम"
+              ]
+            },
+            "ar": {
+              "name": "الأبجدية الإسبانية والنطق",
+              "description": "أتقن الأبجدية الإسبانية والحروف الصوتية والنبر وقواعد النطق التي تختلف عن الإنجليزية",
+              "keyConcepts": [
+                "الأبجدية الإسبانية",
+                "أصوات العلة",
+                "نطق الحروف الساكنة",
+                "علامات النبر",
+                "قواعد نبر المقاطع"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Spanish alphabet",
+            "Vowel sounds",
+            "Consonant pronunciation",
+            "Accent marks",
+            "Syllable stress rules"
+          ]
+        },
+        {
+          "id": "greetings-and-introductions",
+          "translations": {
+            "en": {
+              "name": "Greetings & Introductions",
+              "description": "Learn how to greet people, introduce yourself, and use basic polite expressions in formal and informal contexts",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú vs. usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "ru": {
+              "name": "Приветствия и знакомство",
+              "description": "Научитесь здороваться, представляться и использовать основные вежливые выражения в формальном и неформальном общении",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú и usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "zh": {
+              "name": "问候与自我介绍",
+              "description": "学习如何打招呼、自我介绍，以及在正式和非正式场合使用基本礼貌用语",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú与usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "es": {
+              "name": "Saludos y presentaciones",
+              "description": "Aprende a saludar, presentarte y usar expresiones básicas de cortesía en contextos formales e informales",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú vs. usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "de": {
+              "name": "Begrüßungen und Vorstellungen",
+              "description": "Üben Sie höfliche und informelle Begrüßungen, stellen Sie sich vor und verabschieden Sie sich auf Spanisch",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú vs. usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "fr": {
+              "name": "Salutations et présentations",
+              "description": "Apprenez les salutations courantes, les formules de politesse, le tutoiement et le vouvoiement pour les premières interactions",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú vs. usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "ja": {
+              "name": "挨拶と自己紹介",
+              "description": "フォーマルとインフォーマルな挨拶、自己紹介の仕方、別れの表現を学ぶ",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Túとusted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "cs": {
+              "name": "Pozdravy a představování se",
+              "description": "Naučte se zdravit, představit se a vést základní zdvořilostní konverzaci",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú vs. usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "hi": {
+              "name": "अभिवादन और परिचय",
+              "description": "औपचारिक और अनौपचारिक संदर्भों में लोगों का अभिवादन करना, अपना परिचय देना और बुनियादी शिष्ट अभिव्यक्तियों का उपयोग करना सीखें",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú बनाम usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            },
+            "ar": {
+              "name": "التحيات والتعريف بالنفس",
+              "description": "تعلّم إلقاء التحية والوداع وتقديم نفسك وطرح أسئلة المعرفة الأولى بالإسبانية",
+              "keyConcepts": [
+                "Hola, buenos días, buenas tardes",
+                "Tú مقابل usted",
+                "Me llamo / Soy",
+                "Mucho gusto",
+                "Adiós, hasta luego"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hola, buenos días, buenas tardes",
+            "Tú vs. usted",
+            "Me llamo / Soy",
+            "Mucho gusto",
+            "Adiós, hasta luego"
+          ]
+        },
+        {
+          "id": "numbers-and-counting",
+          "translations": {
+            "en": {
+              "name": "Numbers & Counting",
+              "description": "Learn Spanish numbers from 0 to 1000, ordinal numbers, and how to use them in everyday situations",
+              "keyConcepts": [
+                "Cardinal numbers 0-100",
+                "Numbers 100-1000",
+                "Ordinal numbers",
+                "Phone numbers and addresses"
+              ]
+            },
+            "ru": {
+              "name": "Числа и счёт",
+              "description": "Выучите испанские числа от 0 до 1000, порядковые числительные и их использование в повседневных ситуациях",
+              "keyConcepts": [
+                "Количественные числительные 0–100",
+                "Числа 100–1000",
+                "Порядковые числительные",
+                "Номера телефонов и адреса"
+              ]
+            },
+            "zh": {
+              "name": "数字与计数",
+              "description": "学习从0到1000的西班牙语数字、序数词及其在日常情境中的使用",
+              "keyConcepts": [
+                "基数词0-100",
+                "数字100-1000",
+                "序数词",
+                "电话号码和地址"
+              ]
+            },
+            "es": {
+              "name": "Números y conteo",
+              "description": "Aprende los números en español del 0 al 1000, los números ordinales y cómo usarlos en situaciones cotidianas",
+              "keyConcepts": [
+                "Números cardinales 0-100",
+                "Números 100-1000",
+                "Números ordinales",
+                "Números de teléfono y direcciones"
+              ]
+            },
+            "de": {
+              "name": "Zahlen und Zählen",
+              "description": "Lernen Sie die spanischen Zahlen von 0 bis 1000, Ordnungszahlen und deren Verwendung in Alltagssituationen",
+              "keyConcepts": [
+                "Grundzahlen 0–100",
+                "Zahlen 100–1000",
+                "Ordnungszahlen",
+                "Telefonnummern und Adressen"
+              ]
+            },
+            "fr": {
+              "name": "Les nombres et le comptage",
+              "description": "Comptez en espagnol, apprenez les nombres cardinaux et ordinaux et utilisez-les dans des contextes pratiques",
+              "keyConcepts": [
+                "Nombres cardinaux 0-100",
+                "Nombres 100-1000",
+                "Nombres ordinaux",
+                "Numéros de téléphone et adresses"
+              ]
+            },
+            "ja": {
+              "name": "数字と計算",
+              "description": "基数と序数、数を使った表現、簡単な計算を学ぶ",
+              "keyConcepts": [
+                "基数詞 0〜100",
+                "100〜1000の数字",
+                "序数詞",
+                "電話番号と住所"
+              ]
+            },
+            "cs": {
+              "name": "Čísla, barvy a dny",
+              "description": "Osvojte si čísla, barvy, dny v týdnu, měsíce a další základní slovní zásobu",
+              "keyConcepts": [
+                "Základní číslovky 0–100",
+                "Čísla 100–1000",
+                "Řadové číslovky",
+                "Telefonní čísla a adresy"
+              ]
+            },
+            "hi": {
+              "name": "संख्याएँ और गिनती",
+              "description": "0 से 1000 तक स्पेनिश संख्याएँ, क्रमसूचक संख्याएँ और दैनिक स्थितियों में उनका उपयोग कैसे करें, सीखें",
+              "keyConcepts": [
+                "मूल संख्याएँ 0-100",
+                "संख्याएँ 100-1000",
+                "क्रमसूचक संख्याएँ",
+                "फ़ोन नंबर और पते"
+              ]
+            },
+            "ar": {
+              "name": "الأرقام والعدّ",
+              "description": "تعلّم الأرقام الإسبانية من 0 إلى 1000 والأعداد الترتيبية وكيفية استخدامها في المواقف اليومية",
+              "keyConcepts": [
+                "الأعداد الأصلية 0-100",
+                "الأعداد 100-1000",
+                "الأعداد الترتيبية",
+                "أرقام الهواتف والعناوين"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Cardinal numbers 0-100",
+            "Numbers 100-1000",
+            "Ordinal numbers",
+            "Phone numbers and addresses"
+          ]
+        },
+        {
+          "id": "days-months-and-seasons",
+          "translations": {
+            "en": {
+              "name": "Days, Months & Seasons",
+              "description": "Learn the days of the week, months of the year, seasons, and how to talk about dates in Spanish",
+              "keyConcepts": [
+                "Days of the week",
+                "Months of the year",
+                "Seasons",
+                "Expressing dates",
+                "Prepositions with time"
+              ]
+            },
+            "ru": {
+              "name": "Дни, месяцы и времена года",
+              "description": "Выучите дни недели, месяцы года, времена года и научитесь говорить о датах на испанском",
+              "keyConcepts": [
+                "Дни недели",
+                "Месяцы года",
+                "Времена года",
+                "Выражение дат",
+                "Предлоги времени"
+              ]
+            },
+            "zh": {
+              "name": "星期、月份与季节",
+              "description": "学习星期、月份、季节以及如何用西班牙语表达日期",
+              "keyConcepts": [
+                "星期",
+                "月份",
+                "季节",
+                "表达日期",
+                "时间介词"
+              ]
+            },
+            "es": {
+              "name": "Días, meses y estaciones",
+              "description": "Aprende los días de la semana, los meses del año, las estaciones y cómo hablar de fechas en español",
+              "keyConcepts": [
+                "Días de la semana",
+                "Meses del año",
+                "Estaciones",
+                "Expresar fechas",
+                "Preposiciones de tiempo"
+              ]
+            },
+            "de": {
+              "name": "Wochentage, Monate und Jahreszeiten",
+              "description": "Lernen Sie die Wochentage, Monate, Jahreszeiten und wie man auf Spanisch über Daten spricht",
+              "keyConcepts": [
+                "Wochentage",
+                "Monate des Jahres",
+                "Jahreszeiten",
+                "Datumsangaben",
+                "Zeitpräpositionen"
+              ]
+            },
+            "fr": {
+              "name": "Jours, mois et saisons",
+              "description": "Maîtrisez les jours de la semaine, les mois de l'année, les saisons et les expressions temporelles courantes en espagnol",
+              "keyConcepts": [
+                "Jours de la semaine",
+                "Mois de l'année",
+                "Saisons",
+                "Exprimer les dates",
+                "Prépositions de temps"
+              ]
+            },
+            "ja": {
+              "name": "曜日・月・季節",
+              "description": "曜日、月の名前、季節、日付の言い方を学ぶ",
+              "keyConcepts": [
+                "曜日",
+                "月名",
+                "季節",
+                "日付の表現",
+                "時間の前置詞"
+              ]
+            },
+            "cs": {
+              "name": "Základní věty a otázky",
+              "description": "Tvořte jednoduché věty a otázky pro každodenní situace",
+              "keyConcepts": [
+                "Dny v týdnu",
+                "Měsíce v roce",
+                "Roční období",
+                "Vyjadřování dat",
+                "Předložky času"
+              ]
+            },
+            "hi": {
+              "name": "दिन, महीने और ऋतुएँ",
+              "description": "सप्ताह के दिन, वर्ष के महीने, ऋतुएँ और स्पेनिश में तिथियों के बारे में कैसे बात करें, सीखें",
+              "keyConcepts": [
+                "सप्ताह के दिन",
+                "वर्ष के महीने",
+                "ऋतुएँ",
+                "तिथि व्यक्त करना",
+                "समय के पूर्वसर्ग"
+              ]
+            },
+            "ar": {
+              "name": "الأيام والأشهر والفصول",
+              "description": "تعلّم أيام الأسبوع وأشهر السنة والفصول وكيفية التحدث عن التواريخ بالإسبانية",
+              "keyConcepts": [
+                "أيام الأسبوع",
+                "أشهر السنة",
+                "الفصول",
+                "التعبير عن التواريخ",
+                "حروف الجر الزمنية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Days of the week",
+            "Months of the year",
+            "Seasons",
+            "Expressing dates",
+            "Prepositions with time"
+          ]
+        },
+        {
+          "id": "basic-phrases-and-classroom-expressions",
+          "translations": {
+            "en": {
+              "name": "Basic Phrases & Classroom Expressions",
+              "description": "Build a toolkit of essential survival phrases for asking questions, expressing needs, and navigating common situations",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Question words (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Common classroom phrases",
+                "Survival expressions"
+              ]
+            },
+            "ru": {
+              "name": "Базовые фразы и выражения для занятий",
+              "description": "Сформируйте набор необходимых фраз для вопросов, выражения потребностей и ориентирования в типичных ситуациях",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Вопросительные слова (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Распространённые фразы в классе",
+                "Фразы для выживания"
+              ]
+            },
+            "zh": {
+              "name": "基础短语与课堂用语",
+              "description": "积累提问、表达需求和应对常见场景所需的基本实用短语",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "疑问词（qué, quién, dónde, cuándo, cómo, por qué）",
+                "常用课堂短语",
+                "生存用语"
+              ]
+            },
+            "es": {
+              "name": "Frases básicas y expresiones de clase",
+              "description": "Construye un repertorio de frases esenciales de supervivencia para hacer preguntas, expresar necesidades y desenvolverse en situaciones comunes",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Palabras interrogativas (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Frases comunes en el aula",
+                "Expresiones de supervivencia"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Redewendungen und Unterrichtssprache",
+              "description": "Bauen Sie ein Repertoire an grundlegenden Überlebensphrasen auf, um Fragen zu stellen, Bedürfnisse auszudrücken und sich in häufigen Situationen zurechtzufinden",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Fragewörter (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Häufige Unterrichtsphrasen",
+                "Überlebensausdrücke"
+              ]
+            },
+            "fr": {
+              "name": "Expressions de base et vocabulaire de classe",
+              "description": "Apprenez les phrases indispensables pour la vie quotidienne et les expressions utiles dans un contexte d'apprentissage",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Mots interrogatifs (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Phrases courantes en classe",
+                "Expressions de survie"
+              ]
+            },
+            "ja": {
+              "name": "基本フレーズと教室用語",
+              "description": "教室で使う基本的なフレーズ、質問の仕方、よく使う表現を学ぶ",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "疑問詞（qué, quién, dónde, cuándo, cómo, por qué）",
+                "教室でよく使うフレーズ",
+                "サバイバル表現"
+              ]
+            },
+            "cs": {
+              "name": "Základní fráze a výrazy",
+              "description": "Osvojte si základní fráze pro každodenní konverzaci a běžné situace",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "Tázací slova (qué, quién, dónde, cuándo, cómo, por qué)",
+                "Běžné výrazy ve třídě",
+                "Základní přežití fráze"
+              ]
+            },
+            "hi": {
+              "name": "बुनियादी वाक्यांश और कक्षा अभिव्यक्तियाँ",
+              "description": "प्रश्न पूछने, आवश्यकताएँ व्यक्त करने और सामान्य स्थितियों में मार्गदर्शन के लिए आवश्यक उत्तरजीविता वाक्यांशों का एक टूलकिट बनाएँ",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "प्रश्नवाचक शब्द (qué, quién, dónde, cuándo, cómo, por qué)",
+                "सामान्य कक्षा वाक्यांश",
+                "अत्यावश्यक अभिव्यक्तियाँ"
+              ]
+            },
+            "ar": {
+              "name": "العبارات الأساسية وتعبيرات الفصل",
+              "description": "ابنِ حقيبة أدوات من عبارات البقاء الأساسية لطرح الأسئلة والتعبير عن الاحتياجات والتعامل مع المواقف الشائعة",
+              "keyConcepts": [
+                "Por favor, gracias, de nada",
+                "أدوات الاستفهام (qué, quién, dónde, cuándo, cómo, por qué)",
+                "عبارات شائعة في الفصل",
+                "تعبيرات البقاء الأساسية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Por favor, gracias, de nada",
+            "Question words (qué, quién, dónde, cuándo, cómo, por qué)",
+            "Common classroom phrases",
+            "Survival expressions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns-articles-and-adjectives",
+      "translations": {
+        "en": {
+          "name": "Nouns, Articles & Adjectives",
+          "description": "Understand the grammatical gender system, articles, adjective agreement, and the essential distinction between ser and estar"
+        },
+        "ru": {
+          "name": "Существительные, артикли и прилагательные",
+          "description": "Освойте систему грамматического рода, артикли, согласование прилагательных и ключевое различие между ser и estar"
+        },
+        "zh": {
+          "name": "名词、冠词与形容词",
+          "description": "理解语法性别系统、冠词、形容词的性数配合，以及ser与estar的核心区别"
+        },
+        "es": {
+          "name": "Sustantivos, artículos y adjetivos",
+          "description": "Comprende el sistema de género gramatical, los artículos, la concordancia de adjetivos y la distinción esencial entre ser y estar"
+        },
+        "de": {
+          "name": "Substantive, Artikel und Adjektive",
+          "description": "Verstehen Sie das System von Genus und Numerus im Spanischen und wie Artikel und Adjektive mit Substantiven übereinstimmen"
+        },
+        "fr": {
+          "name": "Noms, articles et adjectifs",
+          "description": "Comprenez le système de genre et de nombre en espagnol, l'usage des articles et l'accord des adjectifs"
+        },
+        "ja": {
+          "name": "名詞・冠詞・形容詞",
+          "description": "スペイン語の名詞の性、冠詞の使い方、形容詞の一致規則を学ぶ"
+        },
+        "cs": {
+          "name": "Základní gramatika I",
+          "description": "Pochopte podstatná jména, členy, přídavná jména a základy španělské větné stavby"
+        },
+        "hi": {
+          "name": "संज्ञा, लेख और विशेषण",
+          "description": "व्याकरणिक लिंग प्रणाली, लेख, विशेषण सहमति और ser तथा estar के बीच आवश्यक अंतर को समझें"
+        },
+        "ar": {
+          "name": "الأسماء والأدوات والصفات",
+          "description": "أتقن نظام الجنس والعدد في الإسبانية، وكيفية استخدام الأسماء مع أدوات التعريف والتنكير والصفات المتوافقة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "grammatical-gender",
+          "translations": {
+            "en": {
+              "name": "Grammatical Gender",
+              "description": "Learn how Spanish nouns are classified as masculine or feminine and the patterns that help predict gender",
+              "keyConcepts": [
+                "Masculine nouns (-o ending)",
+                "Feminine nouns (-a ending)",
+                "Gender exceptions",
+                "Noun plurals"
+              ]
+            },
+            "ru": {
+              "name": "Грамматический род",
+              "description": "Узнайте, как испанские существительные классифицируются по мужскому и женскому роду, и закономерности, помогающие определить род",
+              "keyConcepts": [
+                "Существительные мужского рода (окончание -o)",
+                "Существительные женского рода (окончание -a)",
+                "Исключения из правил рода",
+                "Множественное число существительных"
+              ]
+            },
+            "zh": {
+              "name": "语法性别",
+              "description": "学习西班牙语名词如何分为阳性和阴性，以及帮助预测性别的规律",
+              "keyConcepts": [
+                "阳性名词（-o结尾）",
+                "阴性名词（-a结尾）",
+                "性别例外",
+                "名词复数"
+              ]
+            },
+            "es": {
+              "name": "Género gramatical",
+              "description": "Aprende cómo los sustantivos españoles se clasifican como masculinos o femeninos y los patrones que ayudan a predecir el género",
+              "keyConcepts": [
+                "Sustantivos masculinos (terminación -o)",
+                "Sustantivos femeninos (terminación -a)",
+                "Excepciones de género",
+                "Plurales de sustantivos"
+              ]
+            },
+            "de": {
+              "name": "Grammatisches Geschlecht",
+              "description": "Lernen Sie, wie spanische Substantive als maskulin oder feminin klassifiziert werden, und die Muster, die das Geschlecht vorhersagen helfen",
+              "keyConcepts": [
+                "Maskuline Substantive (Endung -o)",
+                "Feminine Substantive (Endung -a)",
+                "Ausnahmen beim Genus",
+                "Pluralbildung"
+              ]
+            },
+            "fr": {
+              "name": "Le genre grammatical",
+              "description": "Apprenez le genre masculin et féminin des noms, les règles générales et les exceptions courantes du système nominal espagnol",
+              "keyConcepts": [
+                "Noms masculins (terminaison -o)",
+                "Noms féminins (terminaison -a)",
+                "Exceptions de genre",
+                "Pluriels des noms"
+              ]
+            },
+            "ja": {
+              "name": "文法上の性",
+              "description": "男性名詞と女性名詞の見分け方、性の規則と例外を理解する",
+              "keyConcepts": [
+                "男性名詞（-o語尾）",
+                "女性名詞（-a語尾）",
+                "性の例外",
+                "名詞の複数形"
+              ]
+            },
+            "cs": {
+              "name": "Rod a číslo podstatných jmen",
+              "description": "Naučte se rozlišovat mužský a ženský rod a tvořit množné číslo ve španělštině",
+              "keyConcepts": [
+                "Podstatná jména mužského rodu (koncovka -o)",
+                "Podstatná jména ženského rodu (koncovka -a)",
+                "Výjimky rodů",
+                "Množné číslo podstatných jmen"
+              ]
+            },
+            "hi": {
+              "name": "व्याकरणिक लिंग",
+              "description": "जानें कि स्पेनिश संज्ञाओं को पुल्लिंग और स्त्रीलिंग में कैसे वर्गीकृत किया जाता है और लिंग का अनुमान लगाने में मदद करने वाले पैटर्न",
+              "keyConcepts": [
+                "पुल्लिंग संज्ञाएँ (-o अंत)",
+                "स्त्रीलिंग संज्ञाएँ (-a अंत)",
+                "लिंग अपवाद",
+                "संज्ञा बहुवचन"
+              ]
+            },
+            "ar": {
+              "name": "الجنس النحوي",
+              "description": "تعلّم كيف تُصنَّف الأسماء الإسبانية إلى مذكر ومؤنث والأنماط التي تساعد في توقّع الجنس",
+              "keyConcepts": [
+                "الأسماء المذكرة (نهاية -o)",
+                "الأسماء المؤنثة (نهاية -a)",
+                "استثناءات الجنس النحوي",
+                "جمع الأسماء"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Masculine nouns (-o ending)",
+            "Feminine nouns (-a ending)",
+            "Gender exceptions",
+            "Noun plurals"
+          ]
+        },
+        {
+          "id": "definite-and-indefinite-articles",
+          "translations": {
+            "en": {
+              "name": "Definite & Indefinite Articles",
+              "description": "Master the use of el, la, los, las and un, una, unos, unas to express specificity and quantity",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Article-noun agreement",
+                "Contractions al and del"
+              ]
+            },
+            "ru": {
+              "name": "Определённые и неопределённые артикли",
+              "description": "Освойте использование el, la, los, las и un, una, unos, unas для выражения определённости и количества",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Согласование артикля с существительным",
+                "Слитные формы al и del"
+              ]
+            },
+            "zh": {
+              "name": "定冠词与不定冠词",
+              "description": "掌握el、la、los、las和un、una、unos、unas的用法，表达特指和数量",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "冠词与名词的一致",
+                "缩合形式al和del"
+              ]
+            },
+            "es": {
+              "name": "Artículos definidos e indefinidos",
+              "description": "Domina el uso de el, la, los, las y un, una, unos, unas para expresar especificidad y cantidad",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Concordancia artículo-sustantivo",
+                "Contracciones al y del"
+              ]
+            },
+            "de": {
+              "name": "Bestimmte und unbestimmte Artikel",
+              "description": "Beherrschen Sie die Verwendung von el, la, los, las, un, una, unos und unas in unterschiedlichen Kontexten",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Artikel-Nomen-Kongruenz",
+                "Kontraktionen al und del"
+              ]
+            },
+            "fr": {
+              "name": "Les articles définis et indéfinis",
+              "description": "Maîtrisez les articles el, la, los, las, un, una, unos, unas et les contractions fondamentales en espagnol",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Accord article-nom",
+                "Contractions al et del"
+              ]
+            },
+            "ja": {
+              "name": "定冠詞と不定冠詞",
+              "description": "el/la/los/lasとun/una/unos/unasの使い方と使い分けを学ぶ",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "冠詞と名詞の一致",
+                "縮約形alとdel"
+              ]
+            },
+            "cs": {
+              "name": "Členy a přídavná jména",
+              "description": "Osvojte si určité a neurčité členy a shodu přídavných jmen s podstatnými jmény",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "Shoda členu a podstatného jména",
+                "Stažené tvary al a del"
+              ]
+            },
+            "hi": {
+              "name": "निश्चित और अनिश्चित लेख",
+              "description": "विशिष्टता और मात्रा व्यक्त करने के लिए el, la, los, las और un, una, unos, unas के उपयोग में महारत हासिल करें",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "उपपद-संज्ञा अनुरूपता",
+                "संकुचित रूप al और del"
+              ]
+            },
+            "ar": {
+              "name": "أدوات التعريف والتنكير",
+              "description": "تعلّم متى وكيف تستخدم أدوات التعريف والتنكير الإسبانية مع الأسماء في سياقات مختلفة",
+              "keyConcepts": [
+                "El, la, los, las",
+                "Un, una, unos, unas",
+                "مطابقة أداة التعريف مع الاسم",
+                "الأشكال المدمجة al وdel"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "El, la, los, las",
+            "Un, una, unos, unas",
+            "Article-noun agreement",
+            "Contractions al and del"
+          ]
+        },
+        {
+          "id": "adjective-agreement-and-placement",
+          "translations": {
+            "en": {
+              "name": "Adjective Agreement & Placement",
+              "description": "Learn how adjectives must agree in gender and number with nouns, and understand where to place them in a sentence",
+              "keyConcepts": [
+                "Gender agreement",
+                "Number agreement",
+                "Adjective placement after noun",
+                "Adjectives that change meaning with position",
+                "Common descriptive adjectives"
+              ]
+            },
+            "ru": {
+              "name": "Согласование и расположение прилагательных",
+              "description": "Узнайте, как прилагательные должны согласовываться в роде и числе с существительными, и поймите их место в предложении",
+              "keyConcepts": [
+                "Согласование в роде",
+                "Согласование в числе",
+                "Положение прилагательного после существительного",
+                "Прилагательные, меняющие значение в зависимости от позиции",
+                "Распространённые описательные прилагательные"
+              ]
+            },
+            "zh": {
+              "name": "形容词的性数配合与位置",
+              "description": "学习形容词如何在性和数上与名词保持一致，以及在句中的位置规则",
+              "keyConcepts": [
+                "性数一致",
+                "数的一致",
+                "形容词置于名词之后",
+                "位置不同意义不同的形容词",
+                "常用描述性形容词"
+              ]
+            },
+            "es": {
+              "name": "Concordancia y posición de adjetivos",
+              "description": "Aprende cómo los adjetivos deben concordar en género y número con los sustantivos, y dónde colocarlos en la oración",
+              "keyConcepts": [
+                "Concordancia de género",
+                "Concordancia de número",
+                "Posición del adjetivo después del sustantivo",
+                "Adjetivos que cambian de significado según posición",
+                "Adjetivos descriptivos comunes"
+              ]
+            },
+            "de": {
+              "name": "Adjektivanpassung und -stellung",
+              "description": "Verstehen Sie, wie Adjektive im Spanischen in Genus und Numerus angeglichen werden und wann sie vor oder nach dem Substantiv stehen",
+              "keyConcepts": [
+                "Genuskongruenz",
+                "Numeruskongruenz",
+                "Adjektivstellung nach dem Substantiv",
+                "Adjektive mit Bedeutungswechsel je nach Position",
+                "Häufige beschreibende Adjektive"
+              ]
+            },
+            "fr": {
+              "name": "Accord et placement des adjectifs",
+              "description": "Pratiquez l'accord en genre et en nombre des adjectifs, leur placement et les adjectifs qui changent de sens selon leur position",
+              "keyConcepts": [
+                "Accord en genre",
+                "Accord en nombre",
+                "Placement de l'adjectif après le nom",
+                "Adjectifs changeant de sens selon la position",
+                "Adjectifs descriptifs courants"
+              ]
+            },
+            "ja": {
+              "name": "形容詞の一致と位置",
+              "description": "形容詞の性数変化、名詞との位置関係、よく使う形容詞を学ぶ",
+              "keyConcepts": [
+                "性の一致",
+                "数の一致",
+                "名詞の後の形容詞配置",
+                "位置で意味が変わる形容詞",
+                "よく使う記述形容詞"
+              ]
+            },
+            "cs": {
+              "name": "Zájmena a předložky",
+              "description": "Studujte osobní, přivlastňovací a ukazovací zájmena a základní předložky",
+              "keyConcepts": [
+                "Shoda v rodě",
+                "Shoda v čísle",
+                "Umístění přídavného jména za podstatným jménem",
+                "Přídavná jména měnící význam podle pozice",
+                "Běžná popisná přídavná jména"
+              ]
+            },
+            "hi": {
+              "name": "विशेषण सहमति और स्थान",
+              "description": "जानें कि विशेषणों को संज्ञाओं के साथ लिंग और वचन में कैसे सहमत होना चाहिए, और वाक्य में उन्हें कहाँ रखा जाता है",
+              "keyConcepts": [
+                "लिंग अनुरूपता",
+                "वचन अनुरूपता",
+                "संज्ञा के बाद विशेषण स्थान",
+                "स्थिति से अर्थ बदलने वाले विशेषण",
+                "सामान्य वर्णनात्मक विशेषण"
+              ]
+            },
+            "ar": {
+              "name": "توافق الصفة وموقعها",
+              "description": "تعلّم كيف يجب أن تتوافق الصفات في الجنس والعدد مع الأسماء، وافهم مكان وضعها في الجملة",
+              "keyConcepts": [
+                "مطابقة الجنس",
+                "مطابقة العدد",
+                "وضع الصفة بعد الاسم",
+                "صفات يتغيّر معناها بتغيّر موقعها",
+                "صفات وصفية شائعة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gender agreement",
+            "Number agreement",
+            "Adjective placement after noun",
+            "Adjectives that change meaning with position",
+            "Common descriptive adjectives"
+          ]
+        },
+        {
+          "id": "ser-vs-estar",
+          "translations": {
+            "en": {
+              "name": "Ser vs. Estar",
+              "description": "Understand the crucial difference between the two Spanish verbs for 'to be' and when to use each one",
+              "keyConcepts": [
+                "Ser for identity and characteristics",
+                "Estar for location and states",
+                "Ser conjugation",
+                "Estar conjugation",
+                "Adjectives that change meaning with ser/estar"
+              ]
+            },
+            "ru": {
+              "name": "Ser и estar",
+              "description": "Поймите ключевое различие между двумя испанскими глаголами со значением «быть» и когда использовать каждый из них",
+              "keyConcepts": [
+                "Ser для идентичности и характеристик",
+                "Estar для местоположения и состояний",
+                "Спряжение ser",
+                "Спряжение estar",
+                "Прилагательные, меняющие значение с ser/estar"
+              ]
+            },
+            "zh": {
+              "name": "Ser与Estar的区别",
+              "description": "理解西班牙语中两个表示'是/在'的动词之间的关键区别及各自的使用场景",
+              "keyConcepts": [
+                "Ser表示身份和特征",
+                "Estar表示位置和状态",
+                "Ser变位",
+                "Estar变位",
+                "与ser/estar搭配意义不同的形容词"
+              ]
+            },
+            "es": {
+              "name": "Ser y estar",
+              "description": "Comprende la diferencia crucial entre los dos verbos españoles para 'ser/estar' y cuándo usar cada uno",
+              "keyConcepts": [
+                "Ser para identidad y características",
+                "Estar para ubicación y estados",
+                "Conjugación de ser",
+                "Conjugación de estar",
+                "Adjetivos que cambian de significado con ser/estar"
+              ]
+            },
+            "de": {
+              "name": "Ser vs. Estar",
+              "description": "Verstehen Sie den grundlegenden Unterschied zwischen ser und estar, den beiden spanischen Verben für 'sein', und wann man welches verwendet",
+              "keyConcepts": [
+                "Ser für Identität und Eigenschaften",
+                "Estar für Ort und Zustände",
+                "Konjugation von ser",
+                "Konjugation von estar",
+                "Adjektive mit Bedeutungswechsel bei ser/estar"
+              ]
+            },
+            "fr": {
+              "name": "Ser et Estar",
+              "description": "Distinguez les deux verbes « être » en espagnol : ser pour les caractéristiques permanentes et estar pour les états temporaires et la localisation",
+              "keyConcepts": [
+                "Ser pour l'identité et les caractéristiques",
+                "Estar pour le lieu et les états",
+                "Conjugaison de ser",
+                "Conjugaison de estar",
+                "Adjectifs changeant de sens avec ser/estar"
+              ]
+            },
+            "ja": {
+              "name": "serとestarの使い分け",
+              "description": "「〜である」を表す2つの動詞serとestarの違いと正しい使い方を理解する",
+              "keyConcepts": [
+                "Ser：本質と特徴",
+                "Estar：場所と状態",
+                "Serの活用",
+                "Estarの活用",
+                "ser/estarで意味が変わる形容詞"
+              ]
+            },
+            "cs": {
+              "name": "Ser a estar",
+              "description": "Pochopte rozdíl mezi dvěma slovesy pro 'být' a jejich správné použití",
+              "keyConcepts": [
+                "Ser pro identitu a vlastnosti",
+                "Estar pro polohu a stavy",
+                "Časování ser",
+                "Časování estar",
+                "Přídavná jména měnící význam se ser/estar"
+              ]
+            },
+            "hi": {
+              "name": "Ser बनाम Estar",
+              "description": "'होना' के लिए दो स्पेनिश क्रियाओं के बीच महत्वपूर्ण अंतर और प्रत्येक का कब उपयोग करें, समझें",
+              "keyConcepts": [
+                "Ser पहचान और विशेषताओं के लिए",
+                "Estar स्थान और अवस्थाओं के लिए",
+                "Ser का रूपांतरण",
+                "Estar का रूपांतरण",
+                "Ser/estar के साथ अर्थ बदलने वाले विशेषण"
+              ]
+            },
+            "ar": {
+              "name": "الفرق بين Ser وEstar",
+              "description": "افهم الفرق الجوهري بين فعلي الكينونة الإسبانيين وقواعد استخدام كل منهما",
+              "keyConcepts": [
+                "Ser للهوية والصفات",
+                "Estar للموقع والحالات",
+                "تصريف ser",
+                "تصريف estar",
+                "صفات يتغيّر معناها مع ser/estar"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ser for identity and characteristics",
+            "Estar for location and states",
+            "Ser conjugation",
+            "Estar conjugation",
+            "Adjectives that change meaning with ser/estar"
+          ]
+        },
+        {
+          "id": "hay-and-basic-sentence-structure",
+          "translations": {
+            "en": {
+              "name": "Hay & Basic Sentence Structure",
+              "description": "Learn to express existence with hay, form basic sentences, and understand fundamental Spanish word order",
+              "keyConcepts": [
+                "Hay (there is / there are)",
+                "Subject-verb-object order",
+                "Negation with no",
+                "Basic question formation",
+                "Subject pronoun omission"
+              ]
+            },
+            "ru": {
+              "name": "Hay и базовая структура предложения",
+              "description": "Научитесь выражать наличие с помощью hay, строить базовые предложения и понимать основной порядок слов в испанском",
+              "keyConcepts": [
+                "Hay (есть / имеется)",
+                "Порядок подлежащее-сказуемое-дополнение",
+                "Отрицание с no",
+                "Образование вопросов",
+                "Опущение местоимения-подлежащего"
+              ]
+            },
+            "zh": {
+              "name": "Hay与基本句子结构",
+              "description": "学习用hay表达存在，构建基本句子，并理解西班牙语的基本语序",
+              "keyConcepts": [
+                "Hay（有）",
+                "主-动-宾语序",
+                "用no否定",
+                "基本疑问句构成",
+                "主语代词省略"
+              ]
+            },
+            "es": {
+              "name": "Hay y estructura oracional básica",
+              "description": "Aprende a expresar existencia con hay, formar oraciones básicas y comprender el orden fundamental de palabras en español",
+              "keyConcepts": [
+                "Hay (hay)",
+                "Orden sujeto-verbo-objeto",
+                "Negación con no",
+                "Formación básica de preguntas",
+                "Omisión del pronombre sujeto"
+              ]
+            },
+            "de": {
+              "name": "Hay und grundlegender Satzbau",
+              "description": "Lernen Sie, Existenz mit hay auszudrücken, einfache Sätze zu bilden und die grundlegende spanische Wortstellung zu verstehen",
+              "keyConcepts": [
+                "Hay (es gibt)",
+                "Subjekt-Verb-Objekt-Stellung",
+                "Verneinung mit no",
+                "Grundlegende Fragebildung",
+                "Auslassung des Subjektpronomens"
+              ]
+            },
+            "fr": {
+              "name": "Hay et la structure de base de la phrase",
+              "description": "Utilisez hay pour exprimer l'existence, construisez des phrases simples et comprenez l'ordre basique des mots en espagnol",
+              "keyConcepts": [
+                "Hay (il y a)",
+                "Ordre sujet-verbe-objet",
+                "Négation avec no",
+                "Formation des questions",
+                "Omission du pronom sujet"
+              ]
+            },
+            "ja": {
+              "name": "hayと基本文構造",
+              "description": "存在を表すhayの使い方、スペイン語の基本的な文の構造を学ぶ",
+              "keyConcepts": [
+                "Hay（～がある）",
+                "主語-動詞-目的語の語順",
+                "noによる否定",
+                "基本的な疑問文の作り方",
+                "主語代名詞の省略"
+              ]
+            },
+            "cs": {
+              "name": "Hay a základní větná stavba",
+              "description": "Naučte se používat hay pro vyjádření existence a tvořit základní španělské věty",
+              "keyConcepts": [
+                "Hay (je / jsou)",
+                "Pořadí podmět-přísudek-předmět",
+                "Zápor s no",
+                "Základní tvorba otázek",
+                "Vynechání podmětového zájmena"
+              ]
+            },
+            "hi": {
+              "name": "Hay और बुनियादी वाक्य संरचना",
+              "description": "hay के साथ अस्तित्व व्यक्त करना, बुनियादी वाक्य बनाना और मूलभूत स्पेनिश शब्द क्रम समझना सीखें",
+              "keyConcepts": [
+                "Hay (है / हैं)",
+                "कर्ता-क्रिया-कर्म क्रम",
+                "No से नकार",
+                "बुनियादी प्रश्न निर्माण",
+                "कर्ता सर्वनाम का लोप"
+              ]
+            },
+            "ar": {
+              "name": "Hay وبنية الجملة الأساسية",
+              "description": "تعلّم التعبير عن الوجود باستخدام hay وتكوين الجمل الأساسية وفهم ترتيب الكلمات في الإسبانية",
+              "keyConcepts": [
+                "Hay (يوجد / توجد)",
+                "ترتيب فاعل-فعل-مفعول",
+                "النفي بـ no",
+                "تكوين الأسئلة الأساسية",
+                "حذف ضمير الفاعل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Hay (there is / there are)",
+            "Subject-verb-object order",
+            "Negation with no",
+            "Basic question formation",
+            "Subject pronoun omission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "present-tense-verbs",
+      "translations": {
+        "en": {
+          "name": "Present Tense Verbs",
+          "description": "Master the conjugation of regular and irregular verbs in the present tense, including stem-changing and reflexive verbs"
+        },
+        "ru": {
+          "name": "Глаголы в настоящем времени",
+          "description": "Освойте спряжение правильных и неправильных глаголов в настоящем времени, включая глаголы с изменением корня и возвратные глаголы"
+        },
+        "zh": {
+          "name": "现在时动词",
+          "description": "掌握现在时中规则和不规则动词的变位，包括词干变化动词和自复动词"
+        },
+        "es": {
+          "name": "Verbos en presente",
+          "description": "Domina la conjugación de verbos regulares e irregulares en presente, incluyendo verbos con cambio de raíz y verbos reflexivos"
+        },
+        "de": {
+          "name": "Verben im Präsens",
+          "description": "Beherrschen Sie die regelmäßigen und wichtigsten unregelmäßigen Verbkonjugationen im Präsens für den täglichen Gebrauch"
+        },
+        "fr": {
+          "name": "Le présent de l'indicatif",
+          "description": "Conjuguez les verbes réguliers et irréguliers au présent, maîtrisez les verbes essentiels et exprimez les actions quotidiennes en espagnol"
+        },
+        "ja": {
+          "name": "現在形の動詞",
+          "description": "規則動詞の現在形活用（-ar、-er、-ir）と基本的な語幹母音変化動詞を学ぶ"
+        },
+        "cs": {
+          "name": "Základní gramatika II",
+          "description": "Osvojte si časování pravidelných i nepravidelných sloves v přítomném čase"
+        },
+        "hi": {
+          "name": "वर्तमान काल की क्रियाएँ",
+          "description": "नियमित और अनियमित क्रियाओं, मूल-परिवर्ती और सकर्मक क्रियाओं सहित वर्तमान काल की क्रिया रूपावली में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "أفعال المضارع",
+          "description": "أتقن تصريف الأفعال النظامية وغير النظامية في المضارع البسيط واستخدمها في الجمل اليومية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "regular-ar-verbs",
+          "translations": {
+            "en": {
+              "name": "Regular -ar Verbs",
+              "description": "Learn the conjugation pattern for regular -ar verbs, the largest verb group in Spanish",
+              "keyConcepts": [
+                "Hablar conjugation pattern",
+                "Subject pronouns yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Common -ar verbs (hablar, estudiar, trabajar, comprar)",
+                "Present tense usage"
+              ]
+            },
+            "ru": {
+              "name": "Правильные глаголы на -ar",
+              "description": "Изучите модель спряжения правильных глаголов на -ar — самой большой группы глаголов в испанском языке",
+              "keyConcepts": [
+                "Модель спряжения hablar",
+                "Личные местоимения yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Распространённые глаголы на -ar (hablar, estudiar, trabajar, comprar)",
+                "Употребление настоящего времени"
+              ]
+            },
+            "zh": {
+              "name": "规则-ar动词",
+              "description": "学习规则-ar动词的变位模式，这是西班牙语中最大的动词组",
+              "keyConcepts": [
+                "Hablar变位规律",
+                "主语代词yo, tú, él/ella, nosotros, vosotros, ellos",
+                "常见-ar动词（hablar, estudiar, trabajar, comprar）",
+                "现在时用法"
+              ]
+            },
+            "es": {
+              "name": "Verbos regulares en -ar",
+              "description": "Aprende el patrón de conjugación de los verbos regulares en -ar, el grupo verbal más grande del español",
+              "keyConcepts": [
+                "Patrón de conjugación de hablar",
+                "Pronombres sujeto yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Verbos comunes en -ar (hablar, estudiar, trabajar, comprar)",
+                "Uso del presente"
+              ]
+            },
+            "de": {
+              "name": "Regelmäßige -ar-Verben",
+              "description": "Konjugieren und üben Sie die häufigsten regelmäßigen Verben auf -ar wie hablar, estudiar und trabajar",
+              "keyConcepts": [
+                "Konjugationsmuster von hablar",
+                "Subjektpronomen yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Häufige -ar-Verben (hablar, estudiar, trabajar, comprar)",
+                "Gebrauch des Präsens"
+              ]
+            },
+            "fr": {
+              "name": "Les verbes réguliers en -ar",
+              "description": "Conjuguez les verbes réguliers du premier groupe au présent de l'indicatif et utilisez-les dans des phrases simples",
+              "keyConcepts": [
+                "Modèle de conjugaison de hablar",
+                "Pronoms sujets yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Verbes courants en -ar (hablar, estudiar, trabajar, comprar)",
+                "Emploi du présent"
+              ]
+            },
+            "ja": {
+              "name": "-ar動詞（規則変化）",
+              "description": "hablar、estudiar、trabajarなど-ar動詞の現在形活用パターンを習得する",
+              "keyConcepts": [
+                "Hablarの活用パターン",
+                "主語代名詞 yo, tú, él/ella, nosotros, vosotros, ellos",
+                "よく使う-ar動詞（hablar, estudiar, trabajar, comprar）",
+                "現在時制の用法"
+              ]
+            },
+            "cs": {
+              "name": "Pravidelná slovesa v přítomném čase",
+              "description": "Naučte se časovat slovesa zakončená na -ar, -er a -ir v přítomném čase",
+              "keyConcepts": [
+                "Vzor časování hablar",
+                "Podmětová zájmena yo, tú, él/ella, nosotros, vosotros, ellos",
+                "Běžná slovesa na -ar (hablar, estudiar, trabajar, comprar)",
+                "Použití přítomného času"
+              ]
+            },
+            "hi": {
+              "name": "नियमित -ar क्रियाएँ",
+              "description": "स्पेनिश में सबसे बड़े क्रिया समूह, नियमित -ar क्रियाओं की रूपावली पैटर्न सीखें",
+              "keyConcepts": [
+                "Hablar रूपांतरण पद्धति",
+                "कर्ता सर्वनाम yo, tú, él/ella, nosotros, vosotros, ellos",
+                "सामान्य -ar क्रियाएँ (hablar, estudiar, trabajar, comprar)",
+                "वर्तमान काल का प्रयोग"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال النظامية -ar",
+              "description": "تعلّم نمط تصريف الأفعال النظامية المنتهية بـ -ar، وهي أكبر مجموعة أفعال في الإسبانية",
+              "keyConcepts": [
+                "نمط تصريف hablar",
+                "ضمائر الفاعل yo, tú, él/ella, nosotros, vosotros, ellos",
+                "أفعال شائعة بـ -ar (hablar, estudiar, trabajar, comprar)",
+                "استخدام المضارع"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hablar conjugation pattern",
+            "Subject pronouns yo, tú, él/ella, nosotros, vosotros, ellos",
+            "Common -ar verbs (hablar, estudiar, trabajar, comprar)",
+            "Present tense usage"
+          ]
+        },
+        {
+          "id": "regular-er-ir-verbs",
+          "translations": {
+            "en": {
+              "name": "Regular -er & -ir Verbs",
+              "description": "Master the conjugation patterns for regular -er and -ir verbs and compare them with -ar endings",
+              "keyConcepts": [
+                "Comer conjugation pattern",
+                "Vivir conjugation pattern",
+                "Common -er verbs (comer, beber, leer, aprender)",
+                "Common -ir verbs (vivir, escribir, abrir)"
+              ]
+            },
+            "ru": {
+              "name": "Правильные глаголы на -er и -ir",
+              "description": "Освойте модели спряжения правильных глаголов на -er и -ir и сравните их с окончаниями -ar",
+              "keyConcepts": [
+                "Модель спряжения comer",
+                "Модель спряжения vivir",
+                "Распространённые глаголы на -er (comer, beber, leer, aprender)",
+                "Распространённые глаголы на -ir (vivir, escribir, abrir)"
+              ]
+            },
+            "zh": {
+              "name": "规则-er和-ir动词",
+              "description": "掌握规则-er和-ir动词的变位模式，并与-ar词尾进行比较",
+              "keyConcepts": [
+                "Comer变位规律",
+                "Vivir变位规律",
+                "常见-er动词（comer, beber, leer, aprender）",
+                "常见-ir动词（vivir, escribir, abrir）"
+              ]
+            },
+            "es": {
+              "name": "Verbos regulares en -er e -ir",
+              "description": "Domina los patrones de conjugación de los verbos regulares en -er e -ir y compáralos con las terminaciones en -ar",
+              "keyConcepts": [
+                "Patrón de conjugación de comer",
+                "Patrón de conjugación de vivir",
+                "Verbos comunes en -er (comer, beber, leer, aprender)",
+                "Verbos comunes en -ir (vivir, escribir, abrir)"
+              ]
+            },
+            "de": {
+              "name": "Regelmäßige -er- und -ir-Verben",
+              "description": "Beherrschen Sie die Konjugationsmuster für regelmäßige Verben auf -er und -ir und vergleichen Sie sie mit den -ar-Endungen",
+              "keyConcepts": [
+                "Konjugationsmuster von comer",
+                "Konjugationsmuster von vivir",
+                "Häufige -er-Verben (comer, beber, leer, aprender)",
+                "Häufige -ir-Verben (vivir, escribir, abrir)"
+              ]
+            },
+            "fr": {
+              "name": "Les verbes réguliers en -er et -ir",
+              "description": "Conjuguez les verbes réguliers des deuxième et troisième groupes au présent et élargissez votre vocabulaire verbal",
+              "keyConcepts": [
+                "Modèle de conjugaison de comer",
+                "Modèle de conjugaison de vivir",
+                "Verbes courants en -er (comer, beber, leer, aprender)",
+                "Verbes courants en -ir (vivir, escribir, abrir)"
+              ]
+            },
+            "ja": {
+              "name": "-er/-ir動詞（規則変化）",
+              "description": "comer、vivir、leerなど-er動詞と-ir動詞の現在形活用パターンを習得する",
+              "keyConcepts": [
+                "Comerの活用パターン",
+                "Vivirの活用パターン",
+                "よく使う-er動詞（comer, beber, leer, aprender）",
+                "よく使う-ir動詞（vivir, escribir, abrir）"
+              ]
+            },
+            "cs": {
+              "name": "Nepravidelná slovesa",
+              "description": "Osvojte si nejdůležitější nepravidelná slovesa: ir, tener, hacer, poder, querer a další",
+              "keyConcepts": [
+                "Vzor časování comer",
+                "Vzor časování vivir",
+                "Běžná slovesa na -er (comer, beber, leer, aprender)",
+                "Běžná slovesa na -ir (vivir, escribir, abrir)"
+              ]
+            },
+            "hi": {
+              "name": "नियमित -er और -ir क्रियाएँ",
+              "description": "नियमित -er और -ir क्रियाओं की रूपावली पैटर्न में महारत हासिल करें और उनकी तुलना -ar प्रत्ययों से करें",
+              "keyConcepts": [
+                "Comer रूपांतरण पद्धति",
+                "Vivir रूपांतरण पद्धति",
+                "सामान्य -er क्रियाएँ (comer, beber, leer, aprender)",
+                "सामान्य -ir क्रियाएँ (vivir, escribir, abrir)"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال النظامية -er و-ir",
+              "description": "أتقن أنماط تصريف الأفعال النظامية المنتهية بـ -er و-ir وقارنها بنهايات -ar",
+              "keyConcepts": [
+                "نمط تصريف comer",
+                "نمط تصريف vivir",
+                "أفعال شائعة بـ -er (comer, beber, leer, aprender)",
+                "أفعال شائعة بـ -ir (vivir, escribir, abrir)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Comer conjugation pattern",
+            "Vivir conjugation pattern",
+            "Common -er verbs (comer, beber, leer, aprender)",
+            "Common -ir verbs (vivir, escribir, abrir)"
+          ]
+        },
+        {
+          "id": "stem-changing-verbs",
+          "translations": {
+            "en": {
+              "name": "Stem-Changing Verbs",
+              "description": "Understand verbs that undergo vowel changes in their stem when conjugated, such as e→ie, o→ue, and e→i",
+              "keyConcepts": [
+                "e→ie verbs (querer, pensar, preferir)",
+                "o→ue verbs (poder, dormir, volver)",
+                "e→i verbs (pedir, servir, repetir)",
+                "Boot verb pattern"
+              ]
+            },
+            "ru": {
+              "name": "Глаголы с изменением корневой гласной",
+              "description": "Разберитесь в глаголах, у которых при спряжении происходит чередование гласных в корне: e→ie, o→ue и e→i",
+              "keyConcepts": [
+                "Глаголы e→ie (querer, pensar, preferir)",
+                "Глаголы o→ue (poder, dormir, volver)",
+                "Глаголы e→i (pedir, servir, repetir)",
+                "Форма «сапога»"
+              ]
+            },
+            "zh": {
+              "name": "词干变化动词",
+              "description": "理解在变位时词干元音发生变化的动词，如e→ie、o→ue和e→i",
+              "keyConcepts": [
+                "e→ie变化动词（querer, pensar, preferir）",
+                "o→ue变化动词（poder, dormir, volver）",
+                "e→i变化动词（pedir, servir, repetir）",
+                "靴形动词规律"
+              ]
+            },
+            "es": {
+              "name": "Verbos con cambio de raíz",
+              "description": "Comprende los verbos que experimentan cambios vocálicos en su raíz al conjugarse, como e→ie, o→ue y e→i",
+              "keyConcepts": [
+                "Verbos e→ie (querer, pensar, preferir)",
+                "Verbos o→ue (poder, dormir, volver)",
+                "Verbos e→i (pedir, servir, repetir)",
+                "Patrón de bota"
+              ]
+            },
+            "de": {
+              "name": "Stammwechselnde Verben",
+              "description": "Verstehen Sie Verben mit Vokalwechsel im Stamm bei der Konjugation, wie e→ie, o→ue und e→i",
+              "keyConcepts": [
+                "e→ie-Verben (querer, pensar, preferir)",
+                "o→ue-Verben (poder, dormir, volver)",
+                "e→i-Verben (pedir, servir, repetir)",
+                "Stiefel-Muster"
+              ]
+            },
+            "fr": {
+              "name": "Verbes à diphtongaison",
+              "description": "Maîtrisez les verbes à changement de radical (e→ie, o→ue, e→i) et les irréguliers fréquents comme ir, tener, hacer et decir",
+              "keyConcepts": [
+                "Verbes e→ie (querer, pensar, preferir)",
+                "Verbes o→ue (poder, dormir, volver)",
+                "Verbes e→i (pedir, servir, repetir)",
+                "Forme en botte"
+              ]
+            },
+            "ja": {
+              "name": "語幹母音変化動詞",
+              "description": "e→ie、o→ue、e→i型の語幹母音変化動詞の現在形活用を習得する",
+              "keyConcepts": [
+                "e→ie動詞（querer, pensar, preferir）",
+                "o→ue動詞（poder, dormir, volver）",
+                "e→i動詞（pedir, servir, repetir）",
+                "ブーツ型パターン"
+              ]
+            },
+            "cs": {
+              "name": "Zvratná slovesa",
+              "description": "Pochopte zvratná slovesa a jejich použití v každodenní španělštině",
+              "keyConcepts": [
+                "Slovesa e→ie (querer, pensar, preferir)",
+                "Slovesa o→ue (poder, dormir, volver)",
+                "Slovesa e→i (pedir, servir, repetir)",
+                "Vzor boty"
+              ]
+            },
+            "hi": {
+              "name": "मूल-परिवर्ती क्रियाएँ",
+              "description": "उन क्रियाओं को समझें जिनके मूल में रूपावली के समय स्वर परिवर्तन होता है, जैसे e→ie, o→ue और e→i",
+              "keyConcepts": [
+                "e→ie क्रियाएँ (querer, pensar, preferir)",
+                "o→ue क्रियाएँ (poder, dormir, volver)",
+                "e→i क्रियाएँ (pedir, servir, repetir)",
+                "बूट क्रिया पद्धति"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال المتغيرة الجذر",
+              "description": "افهم الأفعال التي يتغيّر حرف العلة في جذرها عند التصريف، مثل e→ie وo→ue وe→i",
+              "keyConcepts": [
+                "أفعال e→ie (querer, pensar, preferir)",
+                "أفعال o→ue (poder, dormir, volver)",
+                "أفعال e→i (pedir, servir, repetir)",
+                "نمط الحذاء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "e→ie verbs (querer, pensar, preferir)",
+            "o→ue verbs (poder, dormir, volver)",
+            "e→i verbs (pedir, servir, repetir)",
+            "Boot verb pattern"
+          ]
+        },
+        {
+          "id": "common-irregular-verbs",
+          "translations": {
+            "en": {
+              "name": "Common Irregular Verbs",
+              "description": "Learn the most frequently used irregular verbs in Spanish: ir, tener, hacer, decir, venir, and more",
+              "keyConcepts": [
+                "Ir (to go)",
+                "Tener (to have)",
+                "Hacer (to do/make)",
+                "Decir (to say/tell)",
+                "Venir (to come)",
+                "Yo-go verbs"
+              ]
+            },
+            "ru": {
+              "name": "Распространённые неправильные глаголы",
+              "description": "Выучите наиболее употребительные неправильные глаголы испанского языка: ir, tener, hacer, decir, venir и другие",
+              "keyConcepts": [
+                "Ir (идти)",
+                "Tener (иметь)",
+                "Hacer (делать)",
+                "Decir (говорить)",
+                "Venir (приходить)",
+                "Глаголы yo-go"
+              ]
+            },
+            "zh": {
+              "name": "常见不规则动词",
+              "description": "学习西班牙语中最常用的不规则动词：ir、tener、hacer、decir、venir等",
+              "keyConcepts": [
+                "Ir（去）",
+                "Tener（有）",
+                "Hacer（做）",
+                "Decir（说）",
+                "Venir（来）",
+                "Yo-go动词"
+              ]
+            },
+            "es": {
+              "name": "Verbos irregulares comunes",
+              "description": "Aprende los verbos irregulares más usados en español: ir, tener, hacer, decir, venir y más",
+              "keyConcepts": [
+                "Ir (ir)",
+                "Tener (tener)",
+                "Hacer (hacer)",
+                "Decir (decir)",
+                "Venir (venir)",
+                "Verbos yo-go"
+              ]
+            },
+            "de": {
+              "name": "Häufige unregelmäßige Verben",
+              "description": "Lernen Sie die Konjugation unverzichtbarer unregelmäßiger Verben wie ir, tener, hacer und querer im Präsens",
+              "keyConcepts": [
+                "Ir (gehen)",
+                "Tener (haben)",
+                "Hacer (tun/machen)",
+                "Decir (sagen)",
+                "Venir (kommen)",
+                "Yo-go-Verben"
+              ]
+            },
+            "fr": {
+              "name": "Les verbes irréguliers courants",
+              "description": "Maîtrisez les verbes irréguliers fréquents au présent : ir, tener, hacer, decir, poder et les verbes à diphtongaison",
+              "keyConcepts": [
+                "Ir (aller)",
+                "Tener (avoir)",
+                "Hacer (faire)",
+                "Decir (dire)",
+                "Venir (venir)",
+                "Verbes yo-go"
+              ]
+            },
+            "ja": {
+              "name": "よく使う不規則動詞",
+              "description": "ir、tener、hacer、decir、ponerなど頻出の不規則動詞の活用を学ぶ",
+              "keyConcepts": [
+                "Ir（行く）",
+                "Tener（持つ）",
+                "Hacer（する／作る）",
+                "Decir（言う）",
+                "Venir（来る）",
+                "Yo-go動詞"
+              ]
+            },
+            "cs": {
+              "name": "Gustar a podobná slovesa",
+              "description": "Naučte se vyjadřovat preference a pocity pomocí slovesa gustar a dalších",
+              "keyConcepts": [
+                "Ir (jít)",
+                "Tener (mít)",
+                "Hacer (dělat)",
+                "Decir (říci)",
+                "Venir (přijít)",
+                "Slovesa yo-go"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य अनियमित क्रियाएँ",
+              "description": "स्पेनिश की सबसे अधिक प्रयुक्त अनियमित क्रियाएँ सीखें: ir, tener, hacer, decir, venir और अन्य",
+              "keyConcepts": [
+                "Ir (जाना)",
+                "Tener (रखना)",
+                "Hacer (करना/बनाना)",
+                "Decir (कहना)",
+                "Venir (आना)",
+                "Yo-go क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال غير النظامية الشائعة",
+              "description": "تعلّم أكثر الأفعال غير النظامية استخداماً في الإسبانية: ir وtener وhacer وdecir وvenir وغيرها",
+              "keyConcepts": [
+                "Ir (يذهب)",
+                "Tener (يملك)",
+                "Hacer (يفعل/يصنع)",
+                "Decir (يقول)",
+                "Venir (يأتي)",
+                "أفعال yo-go"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ir (to go)",
+            "Tener (to have)",
+            "Hacer (to do/make)",
+            "Decir (to say/tell)",
+            "Venir (to come)",
+            "Yo-go verbs"
+          ]
+        },
+        {
+          "id": "reflexive-verbs",
+          "translations": {
+            "en": {
+              "name": "Reflexive Verbs",
+              "description": "Discover how reflexive verbs work in Spanish to express actions performed on oneself, including daily routines",
+              "keyConcepts": [
+                "Reflexive pronouns (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Daily routine verbs",
+                "Placement of reflexive pronouns"
+              ]
+            },
+            "ru": {
+              "name": "Возвратные глаголы",
+              "description": "Узнайте, как возвратные глаголы в испанском выражают действия, направленные на самого субъекта, включая распорядок дня",
+              "keyConcepts": [
+                "Возвратные местоимения (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Глаголы повседневных действий",
+                "Расположение возвратных местоимений"
+              ]
+            },
+            "zh": {
+              "name": "自复动词",
+              "description": "了解西班牙语自复动词如何表达对自身执行的动作，包括日常作息",
+              "keyConcepts": [
+                "自复代词（me, te, se, nos, os, se）",
+                "Levantarse, ducharse, vestirse",
+                "日常活动动词",
+                "自复代词的位置"
+              ]
+            },
+            "es": {
+              "name": "Verbos reflexivos",
+              "description": "Descubre cómo funcionan los verbos reflexivos en español para expresar acciones realizadas sobre uno mismo, incluyendo rutinas diarias",
+              "keyConcepts": [
+                "Pronombres reflexivos (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Verbos de rutina diaria",
+                "Colocación de pronombres reflexivos"
+              ]
+            },
+            "de": {
+              "name": "Reflexive Verben",
+              "description": "Entdecken Sie, wie reflexive Verben im Spanischen funktionieren, um Handlungen auszudrücken, die an sich selbst gerichtet sind, einschließlich Tagesroutinen",
+              "keyConcepts": [
+                "Reflexivpronomen (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Verben des Tagesablaufs",
+                "Stellung der Reflexivpronomen"
+              ]
+            },
+            "fr": {
+              "name": "Verbes pronominaux",
+              "description": "Apprenez les verbes pronominaux pour décrire la routine quotidienne et les constructions réfléchies courantes en espagnol",
+              "keyConcepts": [
+                "Pronoms réfléchis (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Verbes de la routine quotidienne",
+                "Place des pronoms réfléchis"
+              ]
+            },
+            "ja": {
+              "name": "再帰動詞",
+              "description": "再帰動詞の構造と活用、日課を表す再帰動詞、再帰代名詞の位置を理解する",
+              "keyConcepts": [
+                "再帰代名詞（me, te, se, nos, os, se）",
+                "Levantarse, ducharse, vestirse",
+                "日常の動作動詞",
+                "再帰代名詞の位置"
+              ]
+            },
+            "cs": {
+              "name": "Slovesné vazby a infinitiv",
+              "description": "Osvojte si základní slovesné vazby s infinitivem pro vyjádření záměru a možnosti",
+              "keyConcepts": [
+                "Zvratná zájmena (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "Slovesa denní rutiny",
+                "Umístění zvratných zájmen"
+              ]
+            },
+            "hi": {
+              "name": "सकर्मक क्रियाएँ",
+              "description": "जानें कि दैनिक दिनचर्या सहित, स्वयं पर किए गए कार्यों को व्यक्त करने के लिए स्पेनिश में सकर्मक क्रियाएँ कैसे काम करती हैं",
+              "keyConcepts": [
+                "निजवाचक सर्वनाम (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "दैनिक दिनचर्या क्रियाएँ",
+                "निजवाचक सर्वनामों का स्थान"
+              ]
+            },
+            "ar": {
+              "name": "الأفعال الانعكاسية",
+              "description": "اكتشف كيف تعمل الأفعال الانعكاسية في الإسبانية للتعبير عن أفعال يقوم بها الشخص على نفسه، بما في ذلك الروتين اليومي",
+              "keyConcepts": [
+                "ضمائر الانعكاس (me, te, se, nos, os, se)",
+                "Levantarse, ducharse, vestirse",
+                "أفعال الروتين اليومي",
+                "موضع ضمائر الانعكاس"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Reflexive pronouns (me, te, se, nos, os, se)",
+            "Levantarse, ducharse, vestirse",
+            "Daily routine verbs",
+            "Placement of reflexive pronouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-life-and-conversation",
+      "translations": {
+        "en": {
+          "name": "Daily Life & Conversation",
+          "description": "Build practical vocabulary and conversational skills for talking about family, food, time, weather, and directions"
+        },
+        "ru": {
+          "name": "Повседневная жизнь и общение",
+          "description": "Пополните практический словарный запас и навыки общения для разговоров о семье, еде, времени, погоде и направлениях"
+        },
+        "zh": {
+          "name": "日常生活与会话",
+          "description": "积累关于家庭、饮食、时间、天气和方向的实用词汇和会话技能"
+        },
+        "es": {
+          "name": "Vida cotidiana y conversación",
+          "description": "Amplía el vocabulario práctico y las habilidades conversacionales para hablar sobre familia, comida, hora, clima y direcciones"
+        },
+        "de": {
+          "name": "Alltag und Konversation",
+          "description": "Bauen Sie praktischen Wortschatz und Konversationsfähigkeiten auf, um über Familie, Essen, Uhrzeit, Wetter und Wegbeschreibungen zu sprechen"
+        },
+        "fr": {
+          "name": "Vie quotidienne et conversation",
+          "description": "Développez les compétences pratiques pour communiquer dans les situations de la vie courante en espagnol"
+        },
+        "ja": {
+          "name": "日常生活と会話",
+          "description": "家族、食事、買い物、時間などの日常場面に必要な語彙と表現を学ぶ"
+        },
+        "cs": {
+          "name": "Každodenní konverzace",
+          "description": "Procvičte si praktickou konverzaci pro běžné životní situace"
+        },
+        "hi": {
+          "name": "दैनिक जीवन और वार्तालाप",
+          "description": "परिवार, भोजन, समय, मौसम और दिशाओं के बारे में बात करने के लिए व्यावहारिक शब्दावली और वार्तालाप कौशल बनाएँ"
+        },
+        "ar": {
+          "name": "الحياة اليومية والمحادثة",
+          "description": "ابنِ مفردات عملية ومهارات محادثة للتحدث عن العائلة والطعام والوقت والطقس والاتجاهات"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "family-and-descriptions",
+          "translations": {
+            "en": {
+              "name": "Family & Descriptions",
+              "description": "Learn vocabulary for family members and how to describe people's physical appearance and personality",
+              "keyConcepts": [
+                "Family vocabulary (madre, padre, hermano, abuelo)",
+                "Physical descriptions",
+                "Personality adjectives",
+                "Possessive adjectives with family"
+              ]
+            },
+            "ru": {
+              "name": "Семья и описания",
+              "description": "Изучите лексику для обозначения членов семьи и научитесь описывать внешность и характер людей",
+              "keyConcepts": [
+                "Лексика семьи (madre, padre, hermano, abuelo)",
+                "Описание внешности",
+                "Прилагательные характера",
+                "Притяжательные прилагательные с членами семьи"
+              ]
+            },
+            "zh": {
+              "name": "家庭与描述",
+              "description": "学习家庭成员词汇以及如何描述人的外貌和性格",
+              "keyConcepts": [
+                "家庭词汇（madre, padre, hermano, abuelo）",
+                "外貌描述",
+                "性格形容词",
+                "家庭中的物主形容词"
+              ]
+            },
+            "es": {
+              "name": "Familia y descripciones",
+              "description": "Aprende vocabulario de miembros de la familia y cómo describir la apariencia física y la personalidad de las personas",
+              "keyConcepts": [
+                "Vocabulario familiar (madre, padre, hermano, abuelo)",
+                "Descripciones físicas",
+                "Adjetivos de personalidad",
+                "Adjetivos posesivos con la familia"
+              ]
+            },
+            "de": {
+              "name": "Familie und Beschreibungen",
+              "description": "Lernen Sie Vokabeln für Familienmitglieder und wie man das Aussehen und den Charakter von Personen beschreibt",
+              "keyConcepts": [
+                "Familienwortschatz (madre, padre, hermano, abuelo)",
+                "Körperliche Beschreibungen",
+                "Persönlichkeitsadjektive",
+                "Possessivadjektive bei der Familie"
+              ]
+            },
+            "fr": {
+              "name": "Famille et descriptions",
+              "description": "Décrivez les membres de votre famille, parlez de vos relations, exprimez les âges et décrivez les personnes physiquement et moralement",
+              "keyConcepts": [
+                "Vocabulaire de la famille (madre, padre, hermano, abuelo)",
+                "Descriptions physiques",
+                "Adjectifs de personnalité",
+                "Adjectifs possessifs avec la famille"
+              ]
+            },
+            "ja": {
+              "name": "家族と人物描写",
+              "description": "家族構成の語彙、外見と性格を表す表現、人物を描写する方法を学ぶ",
+              "keyConcepts": [
+                "家族の語彙（madre, padre, hermano, abuelo）",
+                "外見の描写",
+                "性格の形容詞",
+                "家族に使う所有形容詞"
+              ]
+            },
+            "cs": {
+              "name": "V restauraci a při nakupování",
+              "description": "Naučte se objednat jídlo, nakupovat a řešit běžné situace ve španělsky mluvících zemích",
+              "keyConcepts": [
+                "Slovní zásoba rodiny (madre, padre, hermano, abuelo)",
+                "Popis vzhledu",
+                "Přídavná jména osobnosti",
+                "Přivlastňovací přídavná jména s rodinou"
+              ]
+            },
+            "hi": {
+              "name": "परिवार और वर्णन",
+              "description": "परिवार के सदस्यों के लिए शब्दावली और लोगों की शारीरिक बनावट तथा व्यक्तित्व का वर्णन कैसे करें, सीखें",
+              "keyConcepts": [
+                "परिवार शब्दावली (madre, padre, hermano, abuelo)",
+                "शारीरिक वर्णन",
+                "व्यक्तित्व विशेषण",
+                "परिवार के साथ अधिकारवाचक विशेषण"
+              ]
+            },
+            "ar": {
+              "name": "العائلة والأوصاف",
+              "description": "تعلّم مفردات أفراد العائلة وكيفية وصف المظهر الجسدي والشخصية",
+              "keyConcepts": [
+                "مفردات العائلة (madre, padre, hermano, abuelo)",
+                "الأوصاف الجسدية",
+                "صفات الشخصية",
+                "صفات الملكية مع العائلة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Family vocabulary (madre, padre, hermano, abuelo)",
+            "Physical descriptions",
+            "Personality adjectives",
+            "Possessive adjectives with family"
+          ]
+        },
+        {
+          "id": "food-and-restaurant",
+          "translations": {
+            "en": {
+              "name": "Food & Restaurant",
+              "description": "Master food vocabulary, how to order at a restaurant, and express likes and dislikes about food",
+              "keyConcepts": [
+                "Food categories (frutas, verduras, carnes)",
+                "Ordering phrases (Quisiera, Me gustaría)",
+                "Restaurant vocabulary (menú, cuenta, propina)",
+                "Meals (desayuno, almuerzo, cena)"
+              ]
+            },
+            "ru": {
+              "name": "Еда и ресторан",
+              "description": "Освойте лексику о еде, научитесь делать заказ в ресторане и выражать предпочтения в еде",
+              "keyConcepts": [
+                "Категории еды (frutas, verduras, carnes)",
+                "Фразы для заказа (Quisiera, Me gustaría)",
+                "Ресторанная лексика (menú, cuenta, propina)",
+                "Приёмы пищи (desayuno, almuerzo, cena)"
+              ]
+            },
+            "zh": {
+              "name": "食物与餐厅",
+              "description": "掌握食物词汇、餐厅点餐方式以及表达对食物的喜好",
+              "keyConcepts": [
+                "食物类别（frutas, verduras, carnes）",
+                "点餐用语（Quisiera, Me gustaría）",
+                "餐厅词汇（menú, cuenta, propina）",
+                "三餐（desayuno, almuerzo, cena）"
+              ]
+            },
+            "es": {
+              "name": "Comida y restaurante",
+              "description": "Domina el vocabulario de alimentos, cómo pedir en un restaurante y expresar gustos y preferencias sobre la comida",
+              "keyConcepts": [
+                "Categorías de alimentos (frutas, verduras, carnes)",
+                "Frases para pedir (Quisiera, Me gustaría)",
+                "Vocabulario de restaurante (menú, cuenta, propina)",
+                "Comidas (desayuno, almuerzo, cena)"
+              ]
+            },
+            "de": {
+              "name": "Essen und Restaurant",
+              "description": "Beherrschen Sie den Wortschatz rund ums Essen, wie man im Restaurant bestellt und Vorlieben und Abneigungen ausdrückt",
+              "keyConcepts": [
+                "Lebensmittelkategorien (frutas, verduras, carnes)",
+                "Bestellphrasen (Quisiera, Me gustaría)",
+                "Restaurantvokabular (menú, cuenta, propina)",
+                "Mahlzeiten (desayuno, almuerzo, cena)"
+              ]
+            },
+            "fr": {
+              "name": "Nourriture et restaurant",
+              "description": "Apprenez le vocabulaire de la nourriture et des boissons, commandez au restaurant et parlez de la cuisine et des habitudes alimentaires",
+              "keyConcepts": [
+                "Catégories d'aliments (frutas, verduras, carnes)",
+                "Phrases pour commander (Quisiera, Me gustaría)",
+                "Vocabulaire du restaurant (menú, cuenta, propina)",
+                "Repas (desayuno, almuerzo, cena)"
+              ]
+            },
+            "ja": {
+              "name": "食べ物とレストラン",
+              "description": "食べ物と飲み物の語彙、レストランでの注文方法、食事のマナーを学ぶ",
+              "keyConcepts": [
+                "食べ物のカテゴリー（frutas, verduras, carnes）",
+                "注文のフレーズ（Quisiera, Me gustaría）",
+                "レストランの語彙（menú, cuenta, propina）",
+                "食事（desayuno, almuerzo, cena）"
+              ]
+            },
+            "cs": {
+              "name": "Rodina a popis osob",
+              "description": "Osvojte si slovní zásobu pro popis rodiny, přátel a fyzického vzhledu",
+              "keyConcepts": [
+                "Kategorie jídla (frutas, verduras, carnes)",
+                "Fráze pro objednávání (Quisiera, Me gustaría)",
+                "Slovní zásoba restaurace (menú, cuenta, propina)",
+                "Jídla dne (desayuno, almuerzo, cena)"
+              ]
+            },
+            "hi": {
+              "name": "भोजन और रेस्तरां",
+              "description": "खाद्य शब्दावली, रेस्तरां में ऑर्डर कैसे दें, और भोजन के बारे में पसंद-नापसंद कैसे व्यक्त करें, में महारत हासिल करें",
+              "keyConcepts": [
+                "भोजन श्रेणियाँ (frutas, verduras, carnes)",
+                "ऑर्डर करने के वाक्यांश (Quisiera, Me gustaría)",
+                "रेस्तराँ शब्दावली (menú, cuenta, propina)",
+                "भोजन (desayuno, almuerzo, cena)"
+              ]
+            },
+            "ar": {
+              "name": "الطعام والمطعم",
+              "description": "أتقن مفردات الطعام وكيفية الطلب في المطعم والتعبير عن الإعجاب والكراهية تجاه الأطعمة",
+              "keyConcepts": [
+                "فئات الطعام (frutas, verduras, carnes)",
+                "عبارات الطلب (Quisiera, Me gustaría)",
+                "مفردات المطعم (menú, cuenta, propina)",
+                "الوجبات (desayuno, almuerzo, cena)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Food categories (frutas, verduras, carnes)",
+            "Ordering phrases (Quisiera, Me gustaría)",
+            "Restaurant vocabulary (menú, cuenta, propina)",
+            "Meals (desayuno, almuerzo, cena)"
+          ]
+        },
+        {
+          "id": "telling-time",
+          "translations": {
+            "en": {
+              "name": "Telling Time",
+              "description": "Learn how to ask for and tell the time in Spanish, schedule events, and discuss daily routines",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "A.M. and P.M. expressions",
+                "Scheduling with a la / a las"
+              ]
+            },
+            "ru": {
+              "name": "Определение времени",
+              "description": "Научитесь спрашивать и называть время на испанском, планировать события и обсуждать распорядок дня",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "Выражения утра и вечера",
+                "Назначение времени с a la / a las"
+              ]
+            },
+            "zh": {
+              "name": "表达时间",
+              "description": "学习如何用西班牙语询问和表达时间、安排活动及讨论日常作息",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "上午和下午的表达",
+                "用a la / a las安排时间"
+              ]
+            },
+            "es": {
+              "name": "Decir la hora",
+              "description": "Aprende a preguntar y decir la hora en español, programar eventos y hablar sobre rutinas diarias",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "Expresiones de A.M. y P.M.",
+                "Programación con a la / a las"
+              ]
+            },
+            "de": {
+              "name": "Die Uhrzeit sagen",
+              "description": "Lernen Sie, auf Spanisch nach der Uhrzeit zu fragen und sie anzugeben, Termine zu planen und über den Tagesablauf zu sprechen",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "Vormittags- und Nachmittagsausdrücke",
+                "Zeitangaben mit a la / a las"
+              ]
+            },
+            "fr": {
+              "name": "Dire l'heure",
+              "description": "Apprenez à demander et donner l'heure en espagnol, utilisez les expressions temporelles et parlez des horaires quotidiens",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "Expressions du matin et du soir",
+                "Planifier avec a la / a las"
+              ]
+            },
+            "ja": {
+              "name": "時刻の表現",
+              "description": "時間の聞き方と答え方、日常的な時間表現を習得する",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "午前・午後の表現",
+                "a la / a lasで予定を伝える"
+              ]
+            },
+            "cs": {
+              "name": "Denní rutina a volný čas",
+              "description": "Popisujte svůj denní program, záliby a volnočasové aktivity ve španělštině",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "Výrazy pro dopoledne a odpoledne",
+                "Plánování s a la / a las"
+              ]
+            },
+            "hi": {
+              "name": "समय बताना",
+              "description": "स्पेनिश में समय कैसे पूछें और बताएँ, कार्यक्रम निर्धारित करें और दैनिक दिनचर्या पर चर्चा करें, सीखें",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "पूर्वाह्न और अपराह्न अभिव्यक्तियाँ",
+                "A la / a las से समय-निर्धारण"
+              ]
+            },
+            "ar": {
+              "name": "إخبار الوقت",
+              "description": "تعلّم كيف تسأل عن الوقت وتخبره بالإسبانية وتحدد المواعيد وتناقش الروتين اليومي",
+              "keyConcepts": [
+                "¿Qué hora es?",
+                "Es la una / Son las dos",
+                "Y media, y cuarto, menos cuarto",
+                "تعبيرات صباحاً ومساءً",
+                "جدولة المواعيد بـ a la / a las"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "¿Qué hora es?",
+            "Es la una / Son las dos",
+            "Y media, y cuarto, menos cuarto",
+            "A.M. and P.M. expressions",
+            "Scheduling with a la / a las"
+          ]
+        },
+        {
+          "id": "weather-expressions",
+          "translations": {
+            "en": {
+              "name": "Weather Expressions",
+              "description": "Learn to describe weather conditions and climate using hacer, estar, and other weather expressions",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Seasons and weather vocabulary"
+              ]
+            },
+            "ru": {
+              "name": "Выражения о погоде",
+              "description": "Научитесь описывать погодные условия и климат, используя hacer, estar и другие выражения о погоде",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Лексика времён года и погоды"
+              ]
+            },
+            "zh": {
+              "name": "天气表达",
+              "description": "学习使用hacer、estar和其他天气表达来描述天气状况和气候",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "季节和天气词汇"
+              ]
+            },
+            "es": {
+              "name": "Expresiones del clima",
+              "description": "Aprende a describir las condiciones climáticas usando hacer, estar y otras expresiones meteorológicas",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Vocabulario de estaciones y clima"
+              ]
+            },
+            "de": {
+              "name": "Wetterausdrücke",
+              "description": "Lernen Sie, Wetterbedingungen und Klima mit hacer, estar und anderen Wetterausdrücken zu beschreiben",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Jahreszeiten- und Wetterwortschatz"
+              ]
+            },
+            "fr": {
+              "name": "Les expressions météorologiques",
+              "description": "Décrivez le temps qu'il fait en espagnol, utilisez les verbes et expressions météorologiques et parlez des saisons et du climat",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Vocabulaire des saisons et de la météo"
+              ]
+            },
+            "ja": {
+              "name": "天気の表現",
+              "description": "天気に関する表現、hacerを使った天気表現、季節の気候を述べる方法を学ぶ",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "季節と天気の語彙"
+              ]
+            },
+            "cs": {
+              "name": "Cestování a orientace",
+              "description": "Zvládněte komunikaci při cestování: ptaní se na cestu, doprava a ubytování",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "Slovní zásoba ročních období a počasí"
+              ]
+            },
+            "hi": {
+              "name": "मौसम अभिव्यक्तियाँ",
+              "description": "hacer, estar और अन्य मौसम अभिव्यक्तियों का उपयोग करके मौसम की स्थिति और जलवायु का वर्णन करना सीखें",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "ऋतु और मौसम शब्दावली"
+              ]
+            },
+            "ar": {
+              "name": "تعبيرات الطقس",
+              "description": "تعلّم وصف أحوال الطقس والمناخ باستخدام hacer وestar وتعبيرات الطقس الأخرى",
+              "keyConcepts": [
+                "Hace calor, hace frío, hace sol",
+                "Está nublado, está lloviendo",
+                "Llueve, nieva",
+                "مفردات الفصول والطقس"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Hace calor, hace frío, hace sol",
+            "Está nublado, está lloviendo",
+            "Llueve, nieva",
+            "Seasons and weather vocabulary"
+          ]
+        },
+        {
+          "id": "directions-and-places",
+          "translations": {
+            "en": {
+              "name": "Directions & Places",
+              "description": "Build vocabulary for common places in a city, asking for and giving directions, and using prepositions of location",
+              "keyConcepts": [
+                "City places (banco, hospital, tienda, parque)",
+                "Direction phrases (a la derecha, a la izquierda, todo recto)",
+                "Prepositions of location (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "ru": {
+              "name": "Направления и места",
+              "description": "Пополните словарь для обозначения мест в городе, научитесь спрашивать и указывать дорогу и использовать предлоги места",
+              "keyConcepts": [
+                "Городские места (banco, hospital, tienda, parque)",
+                "Указание направлений (a la derecha, a la izquierda, todo recto)",
+                "Предлоги места (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "zh": {
+              "name": "方向与地点",
+              "description": "积累城市常见地点词汇，学习问路和指路，以及使用方位介词",
+              "keyConcepts": [
+                "城市场所（banco, hospital, tienda, parque）",
+                "方向短语（a la derecha, a la izquierda, todo recto）",
+                "地点介词（cerca de, lejos de, al lado de）",
+                "¿Dónde está...?"
+              ]
+            },
+            "es": {
+              "name": "Direcciones y lugares",
+              "description": "Amplía el vocabulario de lugares comunes en la ciudad, aprende a pedir y dar indicaciones y a usar preposiciones de lugar",
+              "keyConcepts": [
+                "Lugares de la ciudad (banco, hospital, tienda, parque)",
+                "Frases de dirección (a la derecha, a la izquierda, todo recto)",
+                "Preposiciones de ubicación (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "de": {
+              "name": "Wegbeschreibungen und Orte",
+              "description": "Lernen Sie, auf Spanisch nach dem Weg zu fragen und Wegbeschreibungen zu geben, mit Ortspräpositionen und Sehenswürdigkeiten",
+              "keyConcepts": [
+                "Orte in der Stadt (banco, hospital, tienda, parque)",
+                "Wegbeschreibungen (a la derecha, a la izquierda, todo recto)",
+                "Ortspräpositionen (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "fr": {
+              "name": "Directions et lieux",
+              "description": "Demandez et indiquez votre chemin, décrivez les lieux de la ville et utilisez les prépositions de lieu et les moyens de transport",
+              "keyConcepts": [
+                "Lieux en ville (banco, hospital, tienda, parque)",
+                "Indications de direction (a la derecha, a la izquierda, todo recto)",
+                "Prépositions de lieu (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "ja": {
+              "name": "道案内と場所",
+              "description": "方向を示す語彙、場所を表す表現、道を尋ねる・教えるフレーズを学ぶ",
+              "keyConcepts": [
+                "街の場所（banco, hospital, tienda, parque）",
+                "方向のフレーズ（a la derecha, a la izquierda, todo recto）",
+                "場所の前置詞（cerca de, lejos de, al lado de）",
+                "¿Dónde está...?"
+              ]
+            },
+            "cs": {
+              "name": "Směry a místa",
+              "description": "Naučte se ptát na cestu, popisovat polohu a orientovat se ve městě ve španělštině",
+              "keyConcepts": [
+                "Místa ve městě (banco, hospital, tienda, parque)",
+                "Fráze pro směr (a la derecha, a la izquierda, todo recto)",
+                "Předložky místa (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "hi": {
+              "name": "दिशाएँ और स्थान",
+              "description": "शहर में सामान्य स्थानों, दिशा पूछने और बताने, और स्थान के पूर्वसर्गों के उपयोग के लिए शब्दावली बनाएँ",
+              "keyConcepts": [
+                "शहर के स्थान (banco, hospital, tienda, parque)",
+                "दिशा वाक्यांश (a la derecha, a la izquierda, todo recto)",
+                "स्थान सम्बन्धी पूर्वसर्ग (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            },
+            "ar": {
+              "name": "الاتجاهات والأماكن",
+              "description": "ابنِ مفرداتك حول الأماكن الشائعة في المدينة وطلب وإعطاء الاتجاهات واستخدام حروف الجر المكانية",
+              "keyConcepts": [
+                "أماكن المدينة (banco, hospital, tienda, parque)",
+                "عبارات الاتجاه (a la derecha, a la izquierda, todo recto)",
+                "حروف جر المكان (cerca de, lejos de, al lado de)",
+                "¿Dónde está...?"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "City places (banco, hospital, tienda, parque)",
+            "Direction phrases (a la derecha, a la izquierda, todo recto)",
+            "Prepositions of location (cerca de, lejos de, al lado de)",
+            "¿Dónde está...?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-tenses",
+      "translations": {
+        "en": {
+          "name": "Past Tenses",
+          "description": "Learn to narrate past events using the preterite and imperfect tenses, and understand when to use each one"
+        },
+        "ru": {
+          "name": "Прошедшие времена",
+          "description": "Научитесь рассказывать о прошлых событиях, используя претерит и имперфект, и поймите, когда использовать каждое из них"
+        },
+        "zh": {
+          "name": "过去时态",
+          "description": "学习使用简单过去时和未完成过去时叙述过去的事件，并理解何时使用哪种时态"
+        },
+        "es": {
+          "name": "Tiempos pasados",
+          "description": "Aprende a narrar eventos pasados usando el pretérito y el imperfecto, y comprende cuándo usar cada uno"
+        },
+        "de": {
+          "name": "Vergangenheitsformen",
+          "description": "Lernen Sie, vergangene Ereignisse mithilfe des Pretérito und Imperfecto zu erzählen, und verstehen Sie, wann welche Form verwendet wird"
+        },
+        "fr": {
+          "name": "Les temps du passé",
+          "description": "Apprenez à raconter des événements passés en utilisant le pretérito et l'imparfait et comprenez quand utiliser chaque temps"
+        },
+        "ja": {
+          "name": "過去時制",
+          "description": "点過去（プレテリト）と線過去（インペルフェクト）の活用と使い分けを学ぶ"
+        },
+        "cs": {
+          "name": "Minulé časy",
+          "description": "Naučte se vyprávět o minulosti pomocí dvou základních minulých časů"
+        },
+        "hi": {
+          "name": "भूतकाल",
+          "description": "अतीत भूतकाल और अपूर्ण भूतकाल का उपयोग करके बीती घटनाओं का वर्णन करना सीखें, और समझें कि प्रत्येक का कब उपयोग करें"
+        },
+        "ar": {
+          "name": "أزمنة الماضي",
+          "description": "تعلّم سرد الأحداث الماضية باستخدام الماضي البسيط والماضي الناقص وافهم متى تستخدم كلاً منهما"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "preterite-tense-regular",
+          "translations": {
+            "en": {
+              "name": "Preterite Tense: Regular Verbs",
+              "description": "Master the preterite tense conjugation for regular -ar, -er, and -ir verbs to describe completed past actions",
+              "keyConcepts": [
+                "Preterite -ar endings (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Preterite -er/-ir endings (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Time markers (ayer, la semana pasada, anoche)",
+                "Completed actions in the past"
+              ]
+            },
+            "ru": {
+              "name": "Претерит: правильные глаголы",
+              "description": "Освойте спряжение правильных глаголов на -ar, -er и -ir в претерите для описания завершённых прошлых действий",
+              "keyConcepts": [
+                "Окончания претерита -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Окончания претерита -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Временные маркеры (ayer, la semana pasada, anoche)",
+                "Завершённые действия в прошлом"
+              ]
+            },
+            "zh": {
+              "name": "简单过去时：规则动词",
+              "description": "掌握规则-ar、-er和-ir动词的简单过去时变位，用于描述已完成的过去动作",
+              "keyConcepts": [
+                "简单过去时-ar词尾（-é, -aste, -ó, -amos, -asteis, -aron）",
+                "简单过去时-er/-ir词尾（-í, -iste, -ió, -imos, -isteis, -ieron）",
+                "时间标记词（ayer, la semana pasada, anoche）",
+                "过去完成的动作"
+              ]
+            },
+            "es": {
+              "name": "Pretérito: verbos regulares",
+              "description": "Domina la conjugación del pretérito para verbos regulares en -ar, -er e -ir para describir acciones pasadas completadas",
+              "keyConcepts": [
+                "Terminaciones del pretérito -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Terminaciones del pretérito -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Marcadores temporales (ayer, la semana pasada, anoche)",
+                "Acciones completadas en el pasado"
+              ]
+            },
+            "de": {
+              "name": "Pretérito: Regelmäßige Verben",
+              "description": "Beherrschen Sie die Pretérito-Konjugation regelmäßiger -ar-, -er- und -ir-Verben, um abgeschlossene Handlungen in der Vergangenheit zu beschreiben",
+              "keyConcepts": [
+                "Pretérito-Endungen -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Pretérito-Endungen -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Zeitmarkierungen (ayer, la semana pasada, anoche)",
+                "Abgeschlossene Handlungen in der Vergangenheit"
+              ]
+            },
+            "fr": {
+              "name": "Le pretérito : verbes réguliers",
+              "description": "Conjuguez les verbes réguliers au pretérito et utilisez-les pour raconter des actions ponctuelles et terminées dans le passé",
+              "keyConcepts": [
+                "Terminaisons du prétérit -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Terminaisons du prétérit -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Marqueurs temporels (ayer, la semana pasada, anoche)",
+                "Actions achevées dans le passé"
+              ]
+            },
+            "ja": {
+              "name": "規則動詞の点過去",
+              "description": "-ar動詞、-er動詞、-ir動詞の点過去形の活用パターンを習得する",
+              "keyConcepts": [
+                "点過去-ar語尾（-é, -aste, -ó, -amos, -asteis, -aron）",
+                "点過去-er/-ir語尾（-í, -iste, -ió, -imos, -isteis, -ieron）",
+                "時間の目印（ayer, la semana pasada, anoche）",
+                "過去に完了した行為"
+              ]
+            },
+            "cs": {
+              "name": "Pretérito indefinido",
+              "description": "Osvojte si jednoduchý minulý čas pro vyjádření dokončených dějů v minulosti",
+              "keyConcepts": [
+                "Koncovky préterita -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "Koncovky préterita -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "Časové ukazatele (ayer, la semana pasada, anoche)",
+                "Dokončené děje v minulosti"
+              ]
+            },
+            "hi": {
+              "name": "अतीत भूतकाल: नियमित क्रियाएँ",
+              "description": "पूर्ण भूतकालीन क्रियाओं का वर्णन करने के लिए नियमित -ar, -er और -ir क्रियाओं की अतीत भूतकाल रूपावली में महारत हासिल करें",
+              "keyConcepts": [
+                "प्रेटेरिट -ar प्रत्यय (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "प्रेटेरिट -er/-ir प्रत्यय (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "समय चिह्नक (ayer, la semana pasada, anoche)",
+                "भूतकाल में पूर्ण क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الماضي البسيط: الأفعال النظامية",
+              "description": "أتقن تصريف الماضي البسيط للأفعال النظامية -ar و-er و-ir لوصف أحداث ماضية مكتملة",
+              "keyConcepts": [
+                "لواحق الماضي البسيط -ar (-é, -aste, -ó, -amos, -asteis, -aron)",
+                "لواحق الماضي البسيط -er/-ir (-í, -iste, -ió, -imos, -isteis, -ieron)",
+                "علامات الزمن (ayer, la semana pasada, anoche)",
+                "أفعال مكتملة في الماضي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Preterite -ar endings (-é, -aste, -ó, -amos, -asteis, -aron)",
+            "Preterite -er/-ir endings (-í, -iste, -ió, -imos, -isteis, -ieron)",
+            "Time markers (ayer, la semana pasada, anoche)",
+            "Completed actions in the past"
+          ]
+        },
+        {
+          "id": "imperfect-tense",
+          "translations": {
+            "en": {
+              "name": "Imperfect Tense",
+              "description": "Learn the imperfect tense to describe ongoing past actions, habitual routines, and background descriptions",
+              "keyConcepts": [
+                "Imperfect -ar endings (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Imperfect -er/-ir endings (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Irregular imperfect verbs (ser, ir, ver)",
+                "Time markers (siempre, a menudo, de niño)"
+              ]
+            },
+            "ru": {
+              "name": "Имперфект",
+              "description": "Изучите имперфект для описания длительных прошлых действий, привычек и фоновых описаний",
+              "keyConcepts": [
+                "Окончания имперфекта -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Окончания имперфекта -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Неправильные глаголы имперфекта (ser, ir, ver)",
+                "Временные маркеры (siempre, a menudo, de niño)"
+              ]
+            },
+            "zh": {
+              "name": "未完成过去时",
+              "description": "学习未完成过去时来描述持续的过去动作、习惯性行为和背景描述",
+              "keyConcepts": [
+                "未完成过去时-ar词尾（-aba, -abas, -aba, -ábamos, -abais, -aban）",
+                "未完成过去时-er/-ir词尾（-ía, -ías, -ía, -íamos, -íais, -ían）",
+                "未完成过去时不规则动词（ser, ir, ver）",
+                "时间标记词（siempre, a menudo, de niño）"
+              ]
+            },
+            "es": {
+              "name": "Imperfecto",
+              "description": "Aprende el imperfecto para describir acciones pasadas continuas, rutinas habituales y descripciones de fondo",
+              "keyConcepts": [
+                "Terminaciones del imperfecto -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Terminaciones del imperfecto -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Verbos irregulares en imperfecto (ser, ir, ver)",
+                "Marcadores temporales (siempre, a menudo, de niño)"
+              ]
+            },
+            "de": {
+              "name": "Imperfecto",
+              "description": "Lernen Sie das Imperfecto, um andauernde vergangene Handlungen, gewohnheitsmäßige Abläufe und Hintergrundbeschreibungen auszudrücken",
+              "keyConcepts": [
+                "Imperfekt-Endungen -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Imperfekt-Endungen -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Unregelmäßige Imperfekt-Verben (ser, ir, ver)",
+                "Zeitmarkierungen (siempre, a menudo, de niño)"
+              ]
+            },
+            "fr": {
+              "name": "L'imparfait",
+              "description": "Formez et utilisez l'imparfait pour les descriptions, les habitudes et les actions en cours dans le passé ; apprenez les marqueurs temporels associés",
+              "keyConcepts": [
+                "Terminaisons de l'imparfait -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Terminaisons de l'imparfait -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Verbes irréguliers à l'imparfait (ser, ir, ver)",
+                "Marqueurs temporels (siempre, a menudo, de niño)"
+              ]
+            },
+            "ja": {
+              "name": "線過去（不完了過去）",
+              "description": "線過去の活用パターンと、過去の習慣・状態・進行中の動作を表す用法を学ぶ",
+              "keyConcepts": [
+                "線過去-ar語尾（-aba, -abas, -aba, -ábamos, -abais, -aban）",
+                "線過去-er/-ir語尾（-ía, -ías, -ía, -íamos, -íais, -ían）",
+                "線過去の不規則動詞（ser, ir, ver）",
+                "時間の目印（siempre, a menudo, de niño）"
+              ]
+            },
+            "cs": {
+              "name": "Pretérito imperfecto",
+              "description": "Naučte se imperfektum pro popis zvyků, probíhajících dějů a pozadí v minulosti",
+              "keyConcepts": [
+                "Koncovky imperfekta -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "Koncovky imperfekta -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "Nepravidelná slovesa imperfekta (ser, ir, ver)",
+                "Časové ukazatele (siempre, a menudo, de niño)"
+              ]
+            },
+            "hi": {
+              "name": "अपूर्ण भूतकाल",
+              "description": "चल रही भूतकालीन क्रियाओं, आदतन दिनचर्या और पृष्ठभूमि वर्णन करने के लिए अपूर्ण भूतकाल सीखें",
+              "keyConcepts": [
+                "अपूर्ण भूतकाल -ar प्रत्यय (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "अपूर्ण भूतकाल -er/-ir प्रत्यय (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "अनियमित अपूर्ण भूतकाल क्रियाएँ (ser, ir, ver)",
+                "समय चिह्नक (siempre, a menudo, de niño)"
+              ]
+            },
+            "ar": {
+              "name": "الماضي الناقص",
+              "description": "تعلّم استخدام الماضي الناقص لوصف الخلفيات والعادات والأحداث المستمرة في الماضي",
+              "keyConcepts": [
+                "لواحق الماضي المستمر -ar (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+                "لواحق الماضي المستمر -er/-ir (-ía, -ías, -ía, -íamos, -íais, -ían)",
+                "أفعال شاذة في الماضي المستمر (ser, ir, ver)",
+                "علامات الزمن (siempre, a menudo, de niño)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Imperfect -ar endings (-aba, -abas, -aba, -ábamos, -abais, -aban)",
+            "Imperfect -er/-ir endings (-ía, -ías, -ía, -íamos, -íais, -ían)",
+            "Irregular imperfect verbs (ser, ir, ver)",
+            "Time markers (siempre, a menudo, de niño)"
+          ]
+        },
+        {
+          "id": "preterite-vs-imperfect",
+          "translations": {
+            "en": {
+              "name": "Preterite vs. Imperfect",
+              "description": "Understand the key differences between preterite and imperfect and learn to combine them in narration",
+              "keyConcepts": [
+                "Completed vs. ongoing actions",
+                "Interrupting actions (imperfect + preterite)",
+                "Background vs. foreground in narration",
+                "Key trigger words for each tense"
+              ]
+            },
+            "ru": {
+              "name": "Претерит и имперфект",
+              "description": "Поймите ключевые различия между претеритом и имперфектом и научитесь сочетать их в повествовании",
+              "keyConcepts": [
+                "Завершённые и продолжавшиеся действия",
+                "Прерывающие действия (имперфект + претерит)",
+                "Фон и передний план повествования",
+                "Ключевые слова-маркеры для каждого времени"
+              ]
+            },
+            "zh": {
+              "name": "简单过去时与未完成过去时对比",
+              "description": "理解简单过去时和未完成过去时的关键区别，并学习在叙述中结合使用",
+              "keyConcepts": [
+                "完成与持续动作",
+                "打断动作（未完成过去时+简单过去时）",
+                "叙事中的背景与前景",
+                "各时态的关键触发词"
+              ]
+            },
+            "es": {
+              "name": "Pretérito e imperfecto",
+              "description": "Comprende las diferencias clave entre el pretérito y el imperfecto y aprende a combinarlos en la narración",
+              "keyConcepts": [
+                "Acciones completadas vs. en curso",
+                "Acciones interrumpidas (imperfecto + pretérito)",
+                "Fondo vs. primer plano en la narración",
+                "Palabras clave para cada tiempo"
+              ]
+            },
+            "de": {
+              "name": "Pretérito vs. Imperfecto",
+              "description": "Verstehen Sie die zentralen Unterschiede zwischen Pretérito und Imperfecto und lernen Sie, beide in Erzählungen zu kombinieren",
+              "keyConcepts": [
+                "Abgeschlossene vs. andauernde Handlungen",
+                "Unterbrechende Handlungen (Imperfekt + Pretérito)",
+                "Hintergrund vs. Vordergrund in der Erzählung",
+                "Schlüsselwörter für jede Zeitform"
+              ]
+            },
+            "fr": {
+              "name": "Pretérito ou imparfait ?",
+              "description": "Apprenez à choisir entre le pretérito et l'imparfait dans un récit, à les combiner pour raconter des histoires et à éviter les erreurs courantes",
+              "keyConcepts": [
+                "Actions achevées vs. en cours",
+                "Actions interrompues (imparfait + prétérit)",
+                "Arrière-plan et premier plan narratif",
+                "Mots déclencheurs pour chaque temps"
+              ]
+            },
+            "ja": {
+              "name": "点過去と線過去の使い分け",
+              "description": "点過去と線過去の意味的違いと、物語の中での使い分けを理解する",
+              "keyConcepts": [
+                "完了した行為と継続中の行為",
+                "中断する行為（線過去＋点過去）",
+                "語りにおける背景と前景",
+                "各時制のキーワード"
+              ]
+            },
+            "cs": {
+              "name": "Kontrast minulých časů",
+              "description": "Pochopte, kdy použít indefinido a kdy imperfecto při vyprávění příběhů",
+              "keyConcepts": [
+                "Dokončené vs. probíhající děje",
+                "Přerušující děje (imperfektum + préteritum)",
+                "Pozadí vs. popředí vyprávění",
+                "Klíčová slova pro každý čas"
+              ]
+            },
+            "hi": {
+              "name": "अतीत भूतकाल बनाम अपूर्ण भूतकाल",
+              "description": "अतीत भूतकाल और अपूर्ण भूतकाल के बीच मुख्य अंतर समझें और उन्हें कथावाचन में कैसे मिलाएँ, सीखें",
+              "keyConcepts": [
+                "पूर्ण बनाम जारी क्रियाएँ",
+                "बाधित करने वाली क्रियाएँ (अपूर्ण + प्रेटेरिट)",
+                "कथा में पृष्ठभूमि बनाम अग्रभूमि",
+                "प्रत्येक काल के मुख्य संकेतक शब्द"
+              ]
+            },
+            "ar": {
+              "name": "الماضي البسيط مقابل الماضي الناقص",
+              "description": "افهم متى تستخدم كل صيغة وتدرّب على دمجهما معاً في السرد",
+              "keyConcepts": [
+                "أفعال مكتملة مقابل مستمرة",
+                "الأفعال المقاطِعة (ماضٍ مستمر + ماضٍ بسيط)",
+                "الخلفية مقابل المقدمة في السرد",
+                "الكلمات المفتاحية لكل زمن"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Completed vs. ongoing actions",
+            "Interrupting actions (imperfect + preterite)",
+            "Background vs. foreground in narration",
+            "Key trigger words for each tense"
+          ]
+        },
+        {
+          "id": "irregular-preterite-verbs",
+          "translations": {
+            "en": {
+              "name": "Irregular Preterite Verbs",
+              "description": "Learn the most important irregular verbs in the preterite, including ir, ser, estar, tener, hacer, and more",
+              "keyConcepts": [
+                "Ir/ser preterite (fui, fuiste, fue...)",
+                "Estar preterite (estuve, estuviste...)",
+                "Tener preterite (tuve, tuviste...)",
+                "Hacer preterite (hice, hiciste...)",
+                "U-stem and J-stem irregulars"
+              ]
+            },
+            "ru": {
+              "name": "Неправильные глаголы в претерите",
+              "description": "Выучите важнейшие неправильные глаголы в претерите, включая ir, ser, estar, tener, hacer и другие",
+              "keyConcepts": [
+                "Претерит ir/ser (fui, fuiste, fue...)",
+                "Претерит estar (estuve, estuviste...)",
+                "Претерит tener (tuve, tuviste...)",
+                "Претерит hacer (hice, hiciste...)",
+                "Неправильные глаголы с основой на u и j"
+              ]
+            },
+            "zh": {
+              "name": "不规则简单过去时动词",
+              "description": "学习简单过去时中最重要的不规则动词，包括ir、ser、estar、tener、hacer等",
+              "keyConcepts": [
+                "Ir/ser的简单过去时（fui, fuiste, fue...）",
+                "Estar的简单过去时（estuve, estuviste...）",
+                "Tener的简单过去时（tuve, tuviste...）",
+                "Hacer的简单过去时（hice, hiciste...）",
+                "U词干和J词干不规则动词"
+              ]
+            },
+            "es": {
+              "name": "Verbos irregulares en pretérito",
+              "description": "Aprende los verbos irregulares más importantes en pretérito, incluyendo ir, ser, estar, tener, hacer y más",
+              "keyConcepts": [
+                "Pretérito de ir/ser (fui, fuiste, fue...)",
+                "Pretérito de estar (estuve, estuviste...)",
+                "Pretérito de tener (tuve, tuviste...)",
+                "Pretérito de hacer (hice, hiciste...)",
+                "Irregulares de raíz u y j"
+              ]
+            },
+            "de": {
+              "name": "Unregelmäßige Pretérito-Verben",
+              "description": "Lernen Sie die wichtigsten unregelmäßigen Verben im Pretérito, einschließlich ir, ser, estar, tener, hacer und weitere",
+              "keyConcepts": [
+                "Pretérito von ir/ser (fui, fuiste, fue...)",
+                "Pretérito von estar (estuve, estuviste...)",
+                "Pretérito von tener (tuve, tuviste...)",
+                "Pretérito von hacer (hice, hiciste...)",
+                "Unregelmäßige U- und J-Stämme"
+              ]
+            },
+            "fr": {
+              "name": "Les verbes irréguliers au pretérito",
+              "description": "Maîtrisez les verbes irréguliers au pretérito : ir, ser, hacer, tener, estar et les verbes à changement orthographique",
+              "keyConcepts": [
+                "Prétérit de ir/ser (fui, fuiste, fue...)",
+                "Prétérit de estar (estuve, estuviste...)",
+                "Prétérit de tener (tuve, tuviste...)",
+                "Prétérit de hacer (hice, hiciste...)",
+                "Irréguliers à radical en u et j"
+              ]
+            },
+            "ja": {
+              "name": "不規則動詞の点過去",
+              "description": "ser/ir、hacer、tener、estarなど頻出の不規則動詞の点過去形を学ぶ",
+              "keyConcepts": [
+                "Ir/serの点過去（fui, fuiste, fue...）",
+                "Estarの点過去（estuve, estuviste...）",
+                "Tenerの点過去（tuve, tuviste...）",
+                "Hacerの点過去（hice, hiciste...）",
+                "U語幹・J語幹の不規則動詞"
+              ]
+            },
+            "cs": {
+              "name": "Pretérito perfecto",
+              "description": "Osvojte si předpřítomný čas pro nedávné a dosud relevantní děje",
+              "keyConcepts": [
+                "Préteritum ir/ser (fui, fuiste, fue...)",
+                "Préteritum estar (estuve, estuviste...)",
+                "Préteritum tener (tuve, tuviste...)",
+                "Préteritum hacer (hice, hiciste...)",
+                "Nepravidelné kmeny na u a j"
+              ]
+            },
+            "hi": {
+              "name": "अनियमित अतीत भूतकाल क्रियाएँ",
+              "description": "अतीत भूतकाल में सबसे महत्वपूर्ण अनियमित क्रियाएँ सीखें, जिसमें ir, ser, estar, tener, hacer और अन्य शामिल हैं",
+              "keyConcepts": [
+                "Ir/ser का प्रेटेरिट (fui, fuiste, fue...)",
+                "Estar का प्रेटेरिट (estuve, estuviste...)",
+                "Tener का प्रेटेरिट (tuve, tuviste...)",
+                "Hacer का प्रेटेरिट (hice, hiciste...)",
+                "U-धातु और J-धातु अनियमित क्रियाएँ"
+              ]
+            },
+            "ar": {
+              "name": "أفعال الماضي البسيط غير النظامية",
+              "description": "تعلّم أهم الأفعال غير النظامية في الماضي البسيط، بما في ذلك ir وser وestar وtener وhacer وغيرها",
+              "keyConcepts": [
+                "ماضي ir/ser البسيط (fui, fuiste, fue...)",
+                "ماضي estar البسيط (estuve, estuviste...)",
+                "ماضي tener البسيط (tuve, tuviste...)",
+                "ماضي hacer البسيط (hice, hiciste...)",
+                "الأفعال الشاذة ذات جذع u وj"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Ir/ser preterite (fui, fuiste, fue...)",
+            "Estar preterite (estuve, estuviste...)",
+            "Tener preterite (tuve, tuviste...)",
+            "Hacer preterite (hice, hiciste...)",
+            "U-stem and J-stem irregulars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns-and-object-constructions",
+      "translations": {
+        "en": {
+          "name": "Pronouns & Object Constructions",
+          "description": "Master direct and indirect object pronouns, the gustar construction, possessives, and demonstratives"
+        },
+        "ru": {
+          "name": "Местоимения и объектные конструкции",
+          "description": "Освойте прямые и косвенные объектные местоимения, конструкцию с gustar, притяжательные и указательные местоимения"
+        },
+        "zh": {
+          "name": "代词与宾语结构",
+          "description": "掌握直接宾语和间接宾语代词、gustar结构、物主代词和指示代词"
+        },
+        "es": {
+          "name": "Pronombres y construcciones con objeto",
+          "description": "Domina los pronombres de objeto directo e indirecto, la construcción con gustar, los posesivos y los demostrativos"
+        },
+        "de": {
+          "name": "Pronomen und Objektkonstruktionen",
+          "description": "Beherrschen Sie direkte und indirekte Objektpronomen, die Gustar-Konstruktion, Possessiv- und Demonstrativpronomen"
+        },
+        "fr": {
+          "name": "Pronoms et constructions d'objet",
+          "description": "Maîtrisez les pronoms compléments, les possessifs, les démonstratifs et les verbes comme gustar en espagnol"
+        },
+        "ja": {
+          "name": "代名詞と目的語構文",
+          "description": "直接目的語・間接目的語の代名詞、gustar型動詞、所有表現を学ぶ"
+        },
+        "cs": {
+          "name": "Budoucnost a podmínka",
+          "description": "Vyjadřujte plány, přání a hypotetické situace ve španělštině"
+        },
+        "hi": {
+          "name": "सर्वनाम और कर्म निर्माण",
+          "description": "प्रत्यक्ष और अप्रत्यक्ष कर्म सर्वनाम, gustar निर्माण, स्वामित्ववाचक और संकेतवाचक में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "الضمائر وتراكيب المفعول",
+          "description": "أتقن ضمائر المفعول المباشر وغير المباشر وتركيبة gustar والملكية وأدوات الإشارة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "direct-object-pronouns",
+          "translations": {
+            "en": {
+              "name": "Direct Object Pronouns",
+              "description": "Learn the direct object pronouns (lo, la, los, las) and how to place them correctly in sentences",
+              "keyConcepts": [
+                "Direct object pronouns (me, te, lo/la, nos, os, los/las)",
+                "Pronoun placement before conjugated verbs",
+                "Pronoun attachment to infinitives and gerunds",
+                "Personal a"
+              ]
+            },
+            "ru": {
+              "name": "Местоимения прямого дополнения",
+              "description": "Изучите местоимения прямого дополнения (lo, la, los, las) и их правильное расположение в предложении",
+              "keyConcepts": [
+                "Местоимения прямого дополнения (me, te, lo/la, nos, os, los/las)",
+                "Место местоимения перед спрягаемым глаголом",
+                "Присоединение местоимения к инфинитиву и герундию",
+                "Предлог a перед лицом"
+              ]
+            },
+            "zh": {
+              "name": "直接宾语代词",
+              "description": "学习直接宾语代词（lo, la, los, las）及其在句中的正确位置",
+              "keyConcepts": [
+                "直接宾语代词（me, te, lo/la, nos, os, los/las）",
+                "代词放在变位动词前",
+                "代词附加于不定式和副动词",
+                "人称a"
+              ]
+            },
+            "es": {
+              "name": "Pronombres de objeto directo",
+              "description": "Aprende los pronombres de objeto directo (lo, la, los, las) y cómo colocarlos correctamente en las oraciones",
+              "keyConcepts": [
+                "Pronombres de objeto directo (me, te, lo/la, nos, os, los/las)",
+                "Colocación del pronombre antes del verbo conjugado",
+                "Pronombre unido a infinitivos y gerundios",
+                "A personal"
+              ]
+            },
+            "de": {
+              "name": "Direkte Objektpronomen",
+              "description": "Lernen Sie die direkten Objektpronomen (lo, la, los, las) und ihre korrekte Stellung im Satz",
+              "keyConcepts": [
+                "Direktobjektpronomen (me, te, lo/la, nos, os, los/las)",
+                "Pronomenstellung vor konjugierten Verben",
+                "Pronomenanhängung an Infinitive und Gerundien",
+                "Personales a"
+              ]
+            },
+            "fr": {
+              "name": "Les pronoms compléments d'objet direct",
+              "description": "Apprenez les pronoms COD en espagnol, leur placement dans la phrase et leur utilisation pour éviter les répétitions",
+              "keyConcepts": [
+                "Pronoms compléments d'objet direct (me, te, lo/la, nos, os, los/las)",
+                "Place du pronom avant le verbe conjugué",
+                "Pronom attaché à l'infinitif et au gérondif",
+                "Le a personnel"
+              ]
+            },
+            "ja": {
+              "name": "直接目的語代名詞",
+              "description": "直接目的語代名詞の形と用法、文中での位置を理解する",
+              "keyConcepts": [
+                "直接目的語代名詞（me, te, lo/la, nos, os, los/las）",
+                "活用動詞の前への代名詞配置",
+                "不定詞・現在分詞への代名詞付加",
+                "人称前置詞a"
+              ]
+            },
+            "cs": {
+              "name": "Budoucí čas",
+              "description": "Naučte se vyjadřovat budoucnost pomocí ir + a + infinitiv a jednoduchého budoucího času",
+              "keyConcepts": [
+                "Zájmena přímého předmětu (me, te, lo/la, nos, os, los/las)",
+                "Umístění zájmena před časovaným slovesem",
+                "Připojení zájmena k infinitivu a gerundu",
+                "Osobní a"
+              ]
+            },
+            "hi": {
+              "name": "प्रत्यक्ष कर्म सर्वनाम",
+              "description": "प्रत्यक्ष कर्म सर्वनाम (lo, la, los, las) और वाक्यों में उन्हें सही ढंग से कैसे रखें, सीखें",
+              "keyConcepts": [
+                "प्रत्यक्ष कर्म सर्वनाम (me, te, lo/la, nos, os, los/las)",
+                "क्रियारूप से पहले सर्वनाम का स्थान",
+                "कृदंत और क्रियावाचक संज्ञा से सर्वनाम का जुड़ाव",
+                "व्यक्तिवाचक a"
+              ]
+            },
+            "ar": {
+              "name": "ضمائر المفعول المباشر",
+              "description": "تعلّم ضمائر المفعول المباشر (lo, la, los, las) وكيفية وضعها بشكل صحيح في الجمل",
+              "keyConcepts": [
+                "ضمائر المفعول المباشر (me, te, lo/la, nos, os, los/las)",
+                "موضع الضمير قبل الفعل المصرّف",
+                "إلحاق الضمير بالمصدر واسم الفاعل",
+                "حرف الجر a الشخصي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Direct object pronouns (me, te, lo/la, nos, os, los/las)",
+            "Pronoun placement before conjugated verbs",
+            "Pronoun attachment to infinitives and gerunds",
+            "Personal a"
+          ]
+        },
+        {
+          "id": "indirect-object-pronouns",
+          "translations": {
+            "en": {
+              "name": "Indirect Object Pronouns",
+              "description": "Understand indirect object pronouns (me, te, le, nos, os, les) and how to use them to indicate to whom or for whom",
+              "keyConcepts": [
+                "Indirect object pronouns (me, te, le, nos, os, les)",
+                "Double object pronoun sequences",
+                "Le/les → se before lo/la/los/las",
+                "Clarification with a + prepositional pronoun"
+              ]
+            },
+            "ru": {
+              "name": "Местоимения косвенного дополнения",
+              "description": "Разберитесь в местоимениях косвенного дополнения (me, te, le, nos, os, les) и их использовании для указания кому или для кого",
+              "keyConcepts": [
+                "Местоимения косвенного дополнения (me, te, le, nos, os, les)",
+                "Последовательность двойных местоимений",
+                "Le/les → se перед lo/la/los/las",
+                "Уточнение с a + предложным местоимением"
+              ]
+            },
+            "zh": {
+              "name": "间接宾语代词",
+              "description": "理解间接宾语代词（me, te, le, nos, os, les）以及如何用它们表示'给谁'或'为谁'",
+              "keyConcepts": [
+                "间接宾语代词（me, te, le, nos, os, les）",
+                "双宾代词序列",
+                "Le/les在lo/la/los/las前变为se",
+                "用a+介词代词进行澄清"
+              ]
+            },
+            "es": {
+              "name": "Pronombres de objeto indirecto",
+              "description": "Comprende los pronombres de objeto indirecto (me, te, le, nos, os, les) y cómo usarlos para indicar a quién o para quién",
+              "keyConcepts": [
+                "Pronombres de objeto indirecto (me, te, le, nos, os, les)",
+                "Secuencias de doble pronombre",
+                "Le/les → se antes de lo/la/los/las",
+                "Clarificación con a + pronombre preposicional"
+              ]
+            },
+            "de": {
+              "name": "Indirekte Objektpronomen",
+              "description": "Verstehen Sie die indirekten Objektpronomen (me, te, le, nos, os, les) und wie man ausdrückt, wem oder für wen etwas getan wird",
+              "keyConcepts": [
+                "Indirekte Objektpronomen (me, te, le, nos, os, les)",
+                "Doppelte Pronomenfolgen",
+                "Le/les → se vor lo/la/los/las",
+                "Verdeutlichung mit a + Präpositionalpronomen"
+              ]
+            },
+            "fr": {
+              "name": "Les pronoms compléments d'objet indirect",
+              "description": "Maîtrisez les pronoms COI, la duplication du pronom et les combinaisons de pronoms COD et COI dans la phrase",
+              "keyConcepts": [
+                "Pronoms compléments d'objet indirect (me, te, le, nos, os, les)",
+                "Séquences de doubles pronoms",
+                "Le/les → se devant lo/la/los/las",
+                "Clarification avec a + pronom prépositionnel"
+              ]
+            },
+            "ja": {
+              "name": "間接目的語代名詞",
+              "description": "間接目的語代名詞の形と用法、二重目的語代名詞の組み合わせを学ぶ",
+              "keyConcepts": [
+                "間接目的語代名詞（me, te, le, nos, os, les）",
+                "二重目的語代名詞の順序",
+                "Lo/la/los/lasの前でle/les→se",
+                "A＋前置詞格代名詞による明確化"
+              ]
+            },
+            "cs": {
+              "name": "Podmíněný způsob",
+              "description": "Osvojte si podmiňovací způsob pro zdvořilé žádosti a hypotetické situace",
+              "keyConcepts": [
+                "Zájmena nepřímého předmětu (me, te, le, nos, os, les)",
+                "Sekvence dvojitých zájmen",
+                "Le/les → se před lo/la/los/las",
+                "Upřesnění pomocí a + předložkového zájmena"
+              ]
+            },
+            "hi": {
+              "name": "अप्रत्यक्ष कर्म सर्वनाम",
+              "description": "अप्रत्यक्ष कर्म सर्वनाम (me, te, le, nos, os, les) और किसके लिए या किसको इंगित करने के लिए उनका उपयोग कैसे करें, समझें",
+              "keyConcepts": [
+                "अप्रत्यक्ष कर्म सर्वनाम (me, te, le, nos, os, les)",
+                "दोहरे कर्म सर्वनाम अनुक्रम",
+                "Lo/la/los/las से पहले le/les → se",
+                "A + पूर्वसर्गीय सर्वनाम से स्पष्टीकरण"
+              ]
+            },
+            "ar": {
+              "name": "ضمائر المفعول غير المباشر",
+              "description": "افهم ضمائر المفعول غير المباشر (me, te, le, nos, os, les) وكيفية استخدامها للإشارة إلى مَن ولمَن",
+              "keyConcepts": [
+                "ضمائر المفعول غير المباشر (me, te, le, nos, os, les)",
+                "تسلسلات الضمائر المزدوجة",
+                "Le/les → se قبل lo/la/los/las",
+                "التوضيح بـ a + ضمير مجرور"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Indirect object pronouns (me, te, le, nos, os, les)",
+            "Double object pronoun sequences",
+            "Le/les → se before lo/la/los/las",
+            "Clarification with a + prepositional pronoun"
+          ]
+        },
+        {
+          "id": "gustar-and-similar-verbs",
+          "translations": {
+            "en": {
+              "name": "Gustar & Similar Verbs",
+              "description": "Master the unique construction of gustar and other verbs like encantar, importar, and molestar",
+              "keyConcepts": [
+                "Gustar construction (indirect object + gusta/gustan)",
+                "Me gusta vs. me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Expressing preferences and opinions"
+              ]
+            },
+            "ru": {
+              "name": "Gustar и аналогичные глаголы",
+              "description": "Освойте уникальную конструкцию gustar и аналогичных глаголов: encantar, importar, molestar",
+              "keyConcepts": [
+                "Конструкция с gustar (косвенное дополнение + gusta/gustan)",
+                "Me gusta и me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Выражение предпочтений и мнений"
+              ]
+            },
+            "zh": {
+              "name": "Gustar及类似动词",
+              "description": "掌握gustar及encantar、importar、molestar等类似动词的独特结构",
+              "keyConcepts": [
+                "Gustar结构（间接宾语+gusta/gustan）",
+                "Me gusta与me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "表达偏好和观点"
+              ]
+            },
+            "es": {
+              "name": "Gustar y verbos similares",
+              "description": "Domina la construcción única de gustar y otros verbos como encantar, importar y molestar",
+              "keyConcepts": [
+                "Construcción con gustar (objeto indirecto + gusta/gustan)",
+                "Me gusta vs. me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Expresar preferencias y opiniones"
+              ]
+            },
+            "de": {
+              "name": "Gustar und ähnliche Verben",
+              "description": "Beherrschen Sie die besondere Struktur von gustar (gefallen) und ähnlichen Verben, die im Spanischen umgekehrt konstruiert werden",
+              "keyConcepts": [
+                "Gustar-Konstruktion (indirektes Objekt + gusta/gustan)",
+                "Me gusta vs. me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Vorlieben und Meinungen ausdrücken"
+              ]
+            },
+            "fr": {
+              "name": "Gustar et les verbes similaires",
+              "description": "Comprenez la construction particulière de gustar et des verbes similaires pour exprimer les goûts, préférences et sentiments",
+              "keyConcepts": [
+                "Construction avec gustar (objet indirect + gusta/gustan)",
+                "Me gusta vs. me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Exprimer des préférences et des opinions"
+              ]
+            },
+            "ja": {
+              "name": "gustarと類似動詞",
+              "description": "gustar（〜が好きである）の構文と、同じパターンの動詞の使い方を学ぶ",
+              "keyConcepts": [
+                "Gustar構文（間接目的語＋gusta/gustan）",
+                "Me gustaとme gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "好みや意見の表現"
+              ]
+            },
+            "cs": {
+              "name": "Subjuntivo: úvod",
+              "description": "Seznamte se se základy konjunktivu a jeho použitím pro vyjádření přání a emocí",
+              "keyConcepts": [
+                "Vazba s gustar (nepřímý předmět + gusta/gustan)",
+                "Me gusta vs. me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "Vyjadřování preferencí a názorů"
+              ]
+            },
+            "hi": {
+              "name": "Gustar और समान क्रियाएँ",
+              "description": "gustar और encantar, importar तथा molestar जैसी अन्य क्रियाओं की अनूठी निर्माण में महारत हासिल करें",
+              "keyConcepts": [
+                "Gustar रचना (अप्रत्यक्ष कर्म + gusta/gustan)",
+                "Me gusta बनाम me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "पसंद और राय व्यक्त करना"
+              ]
+            },
+            "ar": {
+              "name": "Gustar والأفعال المشابهة",
+              "description": "أتقن التركيب الفريد لـ gustar والأفعال الأخرى مثل encantar وimportar وmolestar",
+              "keyConcepts": [
+                "بنية gustar (مفعول غير مباشر + gusta/gustan)",
+                "Me gusta مقابل me gustan",
+                "Encantar, interesar, importar, molestar, faltar",
+                "التعبير عن التفضيلات والآراء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gustar construction (indirect object + gusta/gustan)",
+            "Me gusta vs. me gustan",
+            "Encantar, interesar, importar, molestar, faltar",
+            "Expressing preferences and opinions"
+          ]
+        },
+        {
+          "id": "possessive-adjectives-and-pronouns",
+          "translations": {
+            "en": {
+              "name": "Possessive Adjectives & Pronouns",
+              "description": "Learn short and long forms of possessives to express ownership in Spanish",
+              "keyConcepts": [
+                "Short forms (mi, tu, su, nuestro, vuestro, su)",
+                "Long forms (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Agreement in gender and number",
+                "De quién for asking ownership"
+              ]
+            },
+            "ru": {
+              "name": "Притяжательные прилагательные и местоимения",
+              "description": "Изучите краткие и полные формы притяжательных слов для выражения принадлежности в испанском",
+              "keyConcepts": [
+                "Краткие формы (mi, tu, su, nuestro, vuestro, su)",
+                "Полные формы (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Согласование в роде и числе",
+                "De quién для вопроса о принадлежности"
+              ]
+            },
+            "zh": {
+              "name": "物主形容词与物主代词",
+              "description": "学习物主词的短式和长式，在西班牙语中表达所属关系",
+              "keyConcepts": [
+                "短形式（mi, tu, su, nuestro, vuestro, su）",
+                "长形式（mío, tuyo, suyo, nuestro, vuestro, suyo）",
+                "性数一致",
+                "用de quién询问所属"
+              ]
+            },
+            "es": {
+              "name": "Adjetivos y pronombres posesivos",
+              "description": "Aprende las formas cortas y largas de los posesivos para expresar pertenencia en español",
+              "keyConcepts": [
+                "Formas cortas (mi, tu, su, nuestro, vuestro, su)",
+                "Formas largas (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Concordancia en género y número",
+                "De quién para preguntar posesión"
+              ]
+            },
+            "de": {
+              "name": "Possessivadjektive und -pronomen",
+              "description": "Lernen Sie kurze und lange Possessivformen, um Besitz im Spanischen auszudrücken",
+              "keyConcepts": [
+                "Kurzformen (mi, tu, su, nuestro, vuestro, su)",
+                "Langformen (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Genus- und Numeruskongruenz",
+                "De quién zur Besitzfrage"
+              ]
+            },
+            "fr": {
+              "name": "Adjectifs et pronoms possessifs",
+              "description": "Utilisez les adjectifs et pronoms possessifs courts et longs pour exprimer la possession en espagnol",
+              "keyConcepts": [
+                "Formes courtes (mi, tu, su, nuestro, vuestro, su)",
+                "Formes longues (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Accord en genre et en nombre",
+                "De quién pour demander la possession"
+              ]
+            },
+            "ja": {
+              "name": "所有形容詞と所有代名詞",
+              "description": "所有形容詞（mi、tu、su等）と所有代名詞の使い方を理解する",
+              "keyConcepts": [
+                "短形（mi, tu, su, nuestro, vuestro, su）",
+                "長形（mío, tuyo, suyo, nuestro, vuestro, suyo）",
+                "性と数の一致",
+                "De quiénで所有を問う"
+              ]
+            },
+            "cs": {
+              "name": "Přivlastňovací přídavná jména a zájmena",
+              "description": "Osvojte si přivlastňovací tvary pro vyjádření vlastnictví a příslušnosti",
+              "keyConcepts": [
+                "Krátké tvary (mi, tu, su, nuestro, vuestro, su)",
+                "Dlouhé tvary (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "Shoda v rodě a čísle",
+                "De quién pro dotaz na vlastnictví"
+              ]
+            },
+            "hi": {
+              "name": "स्वामित्ववाचक विशेषण और सर्वनाम",
+              "description": "स्पेनिश में स्वामित्व व्यक्त करने के लिए स्वामित्ववाचकों के लघु और दीर्घ रूप सीखें",
+              "keyConcepts": [
+                "लघु रूप (mi, tu, su, nuestro, vuestro, su)",
+                "दीर्घ रूप (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "लिंग और वचन में अनुरूपता",
+                "De quién से स्वामित्व पूछना"
+              ]
+            },
+            "ar": {
+              "name": "صفات وضمائر الملكية",
+              "description": "تعلّم الأشكال القصيرة والطويلة للملكية للتعبير عن التملّك بالإسبانية",
+              "keyConcepts": [
+                "الأشكال القصيرة (mi, tu, su, nuestro, vuestro, su)",
+                "الأشكال الطويلة (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+                "المطابقة في الجنس والعدد",
+                "De quién للسؤال عن الملكية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Short forms (mi, tu, su, nuestro, vuestro, su)",
+            "Long forms (mío, tuyo, suyo, nuestro, vuestro, suyo)",
+            "Agreement in gender and number",
+            "De quién for asking ownership"
+          ]
+        },
+        {
+          "id": "demonstrative-adjectives-and-pronouns",
+          "translations": {
+            "en": {
+              "name": "Demonstrative Adjectives & Pronouns",
+              "description": "Learn to point out specific things using este, ese, and aquel and their forms",
+              "keyConcepts": [
+                "Este/esta/estos/estas (this/these - near)",
+                "Ese/esa/esos/esas (that/those - middle distance)",
+                "Aquel/aquella/aquellos/aquellas (that/those - far)",
+                "Neuter demonstratives (esto, eso, aquello)"
+              ]
+            },
+            "ru": {
+              "name": "Указательные прилагательные и местоимения",
+              "description": "Научитесь указывать на конкретные предметы, используя este, ese и aquel и их формы",
+              "keyConcepts": [
+                "Este/esta/estos/estas (этот — близко)",
+                "Ese/esa/esos/esas (тот — средняя дистанция)",
+                "Aquel/aquella/aquellos/aquellas (тот — далеко)",
+                "Средний род указательных (esto, eso, aquello)"
+              ]
+            },
+            "zh": {
+              "name": "指示形容词与指示代词",
+              "description": "学习使用este、ese和aquel及其各种形式来指示具体事物",
+              "keyConcepts": [
+                "Este/esta/estos/estas（这——近处）",
+                "Ese/esa/esos/esas（那——中等距离）",
+                "Aquel/aquella/aquellos/aquellas（那——远处）",
+                "中性指示代词（esto, eso, aquello）"
+              ]
+            },
+            "es": {
+              "name": "Adjetivos y pronombres demostrativos",
+              "description": "Aprende a señalar cosas específicas usando este, ese y aquel y sus formas",
+              "keyConcepts": [
+                "Este/esta/estos/estas (cerca)",
+                "Ese/esa/esos/esas (distancia media)",
+                "Aquel/aquella/aquellos/aquellas (lejos)",
+                "Demostrativos neutros (esto, eso, aquello)"
+              ]
+            },
+            "de": {
+              "name": "Demonstrativadjektive und -pronomen",
+              "description": "Lernen Sie, mit este, ese und aquel und ihren Formen auf bestimmte Dinge hinzuweisen",
+              "keyConcepts": [
+                "Este/esta/estos/estas (dies — nah)",
+                "Ese/esa/esos/esas (jenes — mittlere Entfernung)",
+                "Aquel/aquella/aquellos/aquellas (jenes — fern)",
+                "Neutrale Demonstrativa (esto, eso, aquello)"
+              ]
+            },
+            "fr": {
+              "name": "Adjectifs et pronoms démonstratifs",
+              "description": "Maîtrisez les démonstratifs espagnols este, ese, aquel et leurs formes pour désigner des objets selon la distance",
+              "keyConcepts": [
+                "Este/esta/estos/estas (ceci — proche)",
+                "Ese/esa/esos/esas (cela — distance moyenne)",
+                "Aquel/aquella/aquellos/aquellas (cela — loin)",
+                "Démonstratifs neutres (esto, eso, aquello)"
+              ]
+            },
+            "ja": {
+              "name": "指示形容詞と指示代名詞",
+              "description": "este/ese/aquelの指示体系と、距離に応じた使い分けを学ぶ",
+              "keyConcepts": [
+                "Este/esta/estos/estas（これ——近く）",
+                "Ese/esa/esos/esas（それ——中距離）",
+                "Aquel/aquella/aquellos/aquellas（あれ——遠く）",
+                "中性指示代名詞（esto, eso, aquello）"
+              ]
+            },
+            "cs": {
+              "name": "Ukazovací přídavná jména a zájmena",
+              "description": "Naučte se používat ukazovací tvary pro odkazování na předměty v prostoru",
+              "keyConcepts": [
+                "Este/esta/estos/estas (tento — blízko)",
+                "Ese/esa/esos/esas (ten — střední vzdálenost)",
+                "Aquel/aquella/aquellos/aquellas (tamten — daleko)",
+                "Středová ukazovací zájmena (esto, eso, aquello)"
+              ]
+            },
+            "hi": {
+              "name": "संकेतवाचक विशेषण और सर्वनाम",
+              "description": "este, ese और aquel तथा उनके रूपों का उपयोग करके विशिष्ट वस्तुओं को इंगित करना सीखें",
+              "keyConcepts": [
+                "Este/esta/estos/estas (यह — निकट)",
+                "Ese/esa/esos/esas (वह — मध्य दूरी)",
+                "Aquel/aquella/aquellos/aquellas (वह — दूर)",
+                "नपुंसकलिंग संकेतवाचक (esto, eso, aquello)"
+              ]
+            },
+            "ar": {
+              "name": "صفات وضمائر الإشارة",
+              "description": "تعلّم الإشارة إلى أشياء محددة باستخدام este وese وaquel وأشكالها",
+              "keyConcepts": [
+                "Este/esta/estos/estas (هذا — قريب)",
+                "Ese/esa/esos/esas (ذلك — مسافة متوسطة)",
+                "Aquel/aquella/aquellos/aquellas (ذلك — بعيد)",
+                "أسماء الإشارة المحايدة (esto, eso, aquello)"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Este/esta/estos/estas (this/these - near)",
+            "Ese/esa/esos/esas (that/those - middle distance)",
+            "Aquel/aquella/aquellos/aquellas (that/those - far)",
+            "Neuter demonstratives (esto, eso, aquello)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-and-commands",
+      "translations": {
+        "en": {
+          "name": "Future & Commands",
+          "description": "Learn to express future plans and give commands using the near future, simple future, imperative forms, and a first look at the subjunctive"
+        },
+        "ru": {
+          "name": "Будущее время и повелительное наклонение",
+          "description": "Научитесь выражать планы на будущее и давать команды, используя ближайшее будущее, простое будущее, формы императива и первое знакомство с сослагательным наклонением"
+        },
+        "zh": {
+          "name": "将来时与命令式",
+          "description": "学习使用近将来时、简单将来时、命令式来表达未来计划和发出指令，并初步了解虚拟式"
+        },
+        "es": {
+          "name": "Futuro e imperativo",
+          "description": "Aprende a expresar planes futuros y dar órdenes usando el futuro próximo, el futuro simple, las formas imperativas y una primera aproximación al subjuntivo"
+        },
+        "de": {
+          "name": "Zukunft und Befehlsformen",
+          "description": "Lernen Sie, Zukunftspläne auszudrücken und Befehle zu erteilen mit naher Zukunft, einfachem Futur, Imperativ und einem ersten Einblick in den Subjuntivo"
+        },
+        "fr": {
+          "name": "Le futur et l'impératif",
+          "description": "Exprimez des projets, des prédictions et des ordres en utilisant le futur et les formes de l'impératif en espagnol"
+        },
+        "ja": {
+          "name": "未来形と命令法",
+          "description": "未来を表す表現、直説法未来形、命令法の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Pokročilejší témata",
+          "description": "Rozšiřte své dovednosti o pokročilejší gramatiku a kulturní kontexty"
+        },
+        "hi": {
+          "name": "भविष्य काल और आदेश",
+          "description": "निकट भविष्य, सरल भविष्य, आदेशात्मक रूपों और सबजंक्टिव की पहली झलक का उपयोग करके भविष्य की योजनाएँ व्यक्त करना और आदेश देना सीखें"
+        },
+        "ar": {
+          "name": "المستقبل والأوامر",
+          "description": "تعلّم التعبير عن الخطط المستقبلية وإصدار الأوامر باستخدام المستقبل القريب والبسيط وصيغ الأمر ونظرة أولى على الشرطية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "near-future-ir-a-infinitive",
+          "translations": {
+            "en": {
+              "name": "Near Future: Ir + a + Infinitive",
+              "description": "Learn the most common way to express future plans in everyday Spanish using the ir + a + infinitive construction",
+              "keyConcepts": [
+                "Ir conjugation + a + infinitive",
+                "Voy a estudiar, vas a comer",
+                "Future time expressions (mañana, el próximo año)",
+                "Negation of near future"
+              ]
+            },
+            "ru": {
+              "name": "Ближайшее будущее: ir + a + инфинитив",
+              "description": "Изучите самый распространённый способ выражения планов на будущее в повседневном испанском с помощью конструкции ir + a + инфинитив",
+              "keyConcepts": [
+                "Спряжение ir + a + инфинитив",
+                "Voy a estudiar, vas a comer",
+                "Выражения будущего времени (mañana, el próximo año)",
+                "Отрицание ближайшего будущего"
+              ]
+            },
+            "zh": {
+              "name": "近将来时：ir + a + 不定式",
+              "description": "学习日常西班牙语中最常用的表达未来计划的方式——ir + a + 不定式结构",
+              "keyConcepts": [
+                "Ir的变位 + a + 不定式",
+                "Voy a estudiar, vas a comer",
+                "将来时间表达（mañana, el próximo año）",
+                "近将来时的否定"
+              ]
+            },
+            "es": {
+              "name": "Futuro próximo: ir + a + infinitivo",
+              "description": "Aprende la forma más común de expresar planes futuros en el español cotidiano usando la construcción ir + a + infinitivo",
+              "keyConcepts": [
+                "Conjugación de ir + a + infinitivo",
+                "Voy a estudiar, vas a comer",
+                "Expresiones de tiempo futuro (mañana, el próximo año)",
+                "Negación del futuro próximo"
+              ]
+            },
+            "de": {
+              "name": "Nahe Zukunft: Ir + a + Infinitiv",
+              "description": "Lernen Sie die geläufigste Art, im Alltagsspanischen Zukunftspläne auszudrücken, mit der Konstruktion ir + a + Infinitiv",
+              "keyConcepts": [
+                "Konjugation von ir + a + Infinitiv",
+                "Voy a estudiar, vas a comer",
+                "Zukunftsausdrücke (mañana, el próximo año)",
+                "Verneinung des nahen Futurs"
+              ]
+            },
+            "fr": {
+              "name": "Le futur proche : ir + a + infinitif",
+              "description": "Utilisez la construction ir a + infinitif pour exprimer les projets immédiats et les actions futures proches",
+              "keyConcepts": [
+                "Conjugaison de ir + a + infinitif",
+                "Voy a estudiar, vas a comer",
+                "Expressions temporelles du futur (mañana, el próximo año)",
+                "Négation du futur proche"
+              ]
+            },
+            "ja": {
+              "name": "近接未来（ir a + 不定詞）",
+              "description": "ir a + 不定詞の形で近い未来の予定や意図を表す方法を学ぶ",
+              "keyConcepts": [
+                "Irの活用 + a + 不定詞",
+                "Voy a estudiar, vas a comer",
+                "未来の時間表現（mañana, el próximo año）",
+                "近接未来の否定"
+              ]
+            },
+            "cs": {
+              "name": "Rozkazovací způsob",
+              "description": "Naučte se tvořit kladné a záporné rozkazy v neformálním i formálním stylu",
+              "keyConcepts": [
+                "Časování ir + a + infinitiv",
+                "Voy a estudiar, vas a comer",
+                "Výrazy budoucího času (mañana, el próximo año)",
+                "Zápor blízké budoucnosti"
+              ]
+            },
+            "hi": {
+              "name": "निकट भविष्य: Ir + a + कृदंत",
+              "description": "ir + a + infinitive निर्माण का उपयोग करके दैनिक स्पेनिश में भविष्य की योजनाएँ व्यक्त करने का सबसे सामान्य तरीका सीखें",
+              "keyConcepts": [
+                "Ir का रूपांतरण + a + कृदंत",
+                "Voy a estudiar, vas a comer",
+                "भविष्य काल की अभिव्यक्तियाँ (mañana, el próximo año)",
+                "निकट भविष्य का नकार"
+              ]
+            },
+            "ar": {
+              "name": "المستقبل القريب: Ir + a + مصدر",
+              "description": "تعلّم الطريقة الأكثر شيوعاً للتعبير عن الخطط المستقبلية في الإسبانية اليومية باستخدام تركيبة ir + a + مصدر",
+              "keyConcepts": [
+                "تصريف ir + a + المصدر",
+                "Voy a estudiar, vas a comer",
+                "تعبيرات الزمن المستقبلي (mañana, el próximo año)",
+                "نفي المستقبل القريب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Ir conjugation + a + infinitive",
+            "Voy a estudiar, vas a comer",
+            "Future time expressions (mañana, el próximo año)",
+            "Negation of near future"
+          ]
+        },
+        {
+          "id": "simple-future-tense",
+          "translations": {
+            "en": {
+              "name": "Simple Future Tense",
+              "description": "Master the simple future tense conjugation for regular and irregular verbs to express predictions and firm intentions",
+              "keyConcepts": [
+                "Future endings (-é, -ás, -á, -emos, -éis, -án)",
+                "Irregular future stems (tendr-, pondr-, saldr-, vendr-)",
+                "Future for predictions and probability",
+                "Contrast with ir + a + infinitive"
+              ]
+            },
+            "ru": {
+              "name": "Простое будущее время",
+              "description": "Освойте спряжение простого будущего времени для правильных и неправильных глаголов для выражения предсказаний и твёрдых намерений",
+              "keyConcepts": [
+                "Окончания будущего времени (-é, -ás, -á, -emos, -éis, -án)",
+                "Неправильные основы будущего (tendr-, pondr-, saldr-, vendr-)",
+                "Будущее время для прогнозов и вероятности",
+                "Сравнение с ir + a + инфинитив"
+              ]
+            },
+            "zh": {
+              "name": "简单将来时",
+              "description": "掌握规则和不规则动词的简单将来时变位，用于表达预测和坚定的意图",
+              "keyConcepts": [
+                "将来时词尾（-é, -ás, -á, -emos, -éis, -án）",
+                "不规则将来时词干（tendr-, pondr-, saldr-, vendr-）",
+                "将来时表推测和可能性",
+                "与ir + a + 不定式的对比"
+              ]
+            },
+            "es": {
+              "name": "Futuro simple",
+              "description": "Domina la conjugación del futuro simple para verbos regulares e irregulares para expresar predicciones e intenciones firmes",
+              "keyConcepts": [
+                "Terminaciones del futuro (-é, -ás, -á, -emos, -éis, -án)",
+                "Raíces irregulares del futuro (tendr-, pondr-, saldr-, vendr-)",
+                "Futuro para predicciones y probabilidad",
+                "Contraste con ir + a + infinitivo"
+              ]
+            },
+            "de": {
+              "name": "Einfaches Futur",
+              "description": "Beherrschen Sie die Futur-Konjugation für regelmäßige und unregelmäßige Verben, um Vorhersagen und feste Absichten auszudrücken",
+              "keyConcepts": [
+                "Futur-Endungen (-é, -ás, -á, -emos, -éis, -án)",
+                "Unregelmäßige Futurstämme (tendr-, pondr-, saldr-, vendr-)",
+                "Futur für Vorhersagen und Wahrscheinlichkeit",
+                "Kontrast mit ir + a + Infinitiv"
+              ]
+            },
+            "fr": {
+              "name": "Le futur simple",
+              "description": "Conjuguez les verbes au futur simple, y compris les irréguliers, pour les prédictions, les promesses et les projets formels",
+              "keyConcepts": [
+                "Terminaisons du futur (-é, -ás, -á, -emos, -éis, -án)",
+                "Radicaux irréguliers du futur (tendr-, pondr-, saldr-, vendr-)",
+                "Futur pour prédictions et probabilités",
+                "Contraste avec ir + a + infinitif"
+              ]
+            },
+            "ja": {
+              "name": "直説法未来形",
+              "description": "規則動詞と不規則動詞の未来形の活用パターンを習得する",
+              "keyConcepts": [
+                "未来時制の語尾（-é, -ás, -á, -emos, -éis, -án）",
+                "不規則未来語幹（tendr-, pondr-, saldr-, vendr-）",
+                "予測と可能性の未来形",
+                "Ir + a + 不定詞との対比"
+              ]
+            },
+            "cs": {
+              "name": "Předměty a zájmena v akuzativu a dativu",
+              "description": "Osvojte si přímé a nepřímé předměty a jejich zájmenné nahrazení",
+              "keyConcepts": [
+                "Koncovky budoucího času (-é, -ás, -á, -emos, -éis, -án)",
+                "Nepravidelné kmeny budoucího času (tendr-, pondr-, saldr-, vendr-)",
+                "Budoucí čas pro předpovědi a pravděpodobnost",
+                "Kontrast s ir + a + infinitiv"
+              ]
+            },
+            "hi": {
+              "name": "सरल भविष्य काल",
+              "description": "भविष्यवाणियों और दृढ़ इरादों को व्यक्त करने के लिए नियमित और अनियमित क्रियाओं की सरल भविष्य काल रूपावली में महारत हासिल करें",
+              "keyConcepts": [
+                "भविष्य काल के प्रत्यय (-é, -ás, -á, -emos, -éis, -án)",
+                "अनियमित भविष्य धातुएँ (tendr-, pondr-, saldr-, vendr-)",
+                "भविष्यवाणी और संभावना के लिए भविष्य काल",
+                "Ir + a + कृदंत से तुलना"
+              ]
+            },
+            "ar": {
+              "name": "المستقبل البسيط",
+              "description": "أتقن تصريف المستقبل البسيط للأفعال النظامية وغير النظامية للتعبير عن التنبؤات والنوايا الراسخة",
+              "keyConcepts": [
+                "لواحق المستقبل (-é, -ás, -á, -emos, -éis, -án)",
+                "جذور المستقبل الشاذة (tendr-, pondr-, saldr-, vendr-)",
+                "المستقبل للتنبؤات والاحتمال",
+                "المقارنة مع ir + a + المصدر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Future endings (-é, -ás, -á, -emos, -éis, -án)",
+            "Irregular future stems (tendr-, pondr-, saldr-, vendr-)",
+            "Future for predictions and probability",
+            "Contrast with ir + a + infinitive"
+          ]
+        },
+        {
+          "id": "informal-commands",
+          "translations": {
+            "en": {
+              "name": "Informal Commands (Tú)",
+              "description": "Learn to form affirmative and negative tú commands for giving instructions to friends, family, and peers",
+              "keyConcepts": [
+                "Affirmative tú commands (third person singular form)",
+                "Irregular affirmative tú commands (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Negative tú commands (subjunctive forms)",
+                "Pronoun placement with commands"
+              ]
+            },
+            "ru": {
+              "name": "Неформальные команды (tú)",
+              "description": "Научитесь образовывать утвердительные и отрицательные команды на tú для обращения к друзьям, семье и сверстникам",
+              "keyConcepts": [
+                "Утвердительные команды tú (форма 3-го лица ед. ч.)",
+                "Неправильные утвердительные команды tú (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Отрицательные команды tú (формы сослагательного)",
+                "Место местоимения с командами"
+              ]
+            },
+            "zh": {
+              "name": "非正式命令（tú）",
+              "description": "学习构成肯定和否定的tú命令式，用于向朋友、家人和同龄人发出指令",
+              "keyConcepts": [
+                "肯定式tú命令（第三人称单数形式）",
+                "不规则肯定式tú命令（di, haz, ve, pon, sal, sé, ten, ven）",
+                "否定式tú命令（虚拟式形式）",
+                "命令句中代词的位置"
+              ]
+            },
+            "es": {
+              "name": "Mandatos informales (tú)",
+              "description": "Aprende a formar mandatos afirmativos y negativos con tú para dar instrucciones a amigos, familia y compañeros",
+              "keyConcepts": [
+                "Imperativos afirmativos de tú (tercera persona singular)",
+                "Imperativos irregulares de tú (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Imperativos negativos de tú (formas del subjuntivo)",
+                "Colocación de pronombres con imperativos"
+              ]
+            },
+            "de": {
+              "name": "Informelle Befehlsformen (Tú)",
+              "description": "Lernen Sie, bejahende und verneinte Tú-Befehle zu bilden, um Freunden, Familie und Gleichaltrigen Anweisungen zu geben",
+              "keyConcepts": [
+                "Bejahende tú-Befehle (3. Person Singular)",
+                "Unregelmäßige tú-Befehle (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Verneinte tú-Befehle (Subjunktivformen)",
+                "Pronomenstellung bei Befehlen"
+              ]
+            },
+            "fr": {
+              "name": "L'impératif informel (tú)",
+              "description": "Formez et utilisez les impératifs affirmatifs et négatifs pour tú afin de donner des conseils et des instructions informels",
+              "keyConcepts": [
+                "Impératifs affirmatifs de tú (3e personne du singulier)",
+                "Impératifs irréguliers de tú (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Impératifs négatifs de tú (formes du subjonctif)",
+                "Place des pronoms avec l'impératif"
+              ]
+            },
+            "ja": {
+              "name": "親称命令法",
+              "description": "túに対する肯定命令と否定命令の作り方と使い方を学ぶ",
+              "keyConcepts": [
+                "肯定のtú命令（三人称単数形）",
+                "不規則なtú命令（di, haz, ve, pon, sal, sé, ten, ven）",
+                "否定のtú命令（接続法形）",
+                "命令文での代名詞の位置"
+              ]
+            },
+            "cs": {
+              "name": "Kultura a regionální rozdíly",
+              "description": "Prozkoumejte kulturní rozmanitost španělsky mluvícího světa a regionální jazykové varianty",
+              "keyConcepts": [
+                "Kladné rozkazy tú (tvar 3. osoby jednotného čísla)",
+                "Nepravidelné kladné rozkazy tú (di, haz, ve, pon, sal, sé, ten, ven)",
+                "Záporné rozkazy tú (tvary subjunktivu)",
+                "Umístění zájmen u rozkazů"
+              ]
+            },
+            "hi": {
+              "name": "अनौपचारिक आदेश (Tú)",
+              "description": "मित्रों, परिवार और साथियों को निर्देश देने के लिए सकारात्मक और नकारात्मक tú आदेश बनाना सीखें",
+              "keyConcepts": [
+                "सकारात्मक tú आदेश (तृतीय पुरुष एकवचन रूप)",
+                "अनियमित सकारात्मक tú आदेश (di, haz, ve, pon, sal, sé, ten, ven)",
+                "नकारात्मक tú आदेश (सब्जंक्टिव रूप)",
+                "आदेशों में सर्वनाम का स्थान"
+              ]
+            },
+            "ar": {
+              "name": "الأوامر غير الرسمية (Tú)",
+              "description": "تعلّم تكوين أوامر tú الإيجابية والسلبية لإعطاء التعليمات للأصدقاء والعائلة والأقران",
+              "keyConcepts": [
+                "أوامر tú الإيجابية (صيغة الغائب المفرد)",
+                "أوامر tú الشاذة (di, haz, ve, pon, sal, sé, ten, ven)",
+                "أوامر tú السلبية (صيغ المنصوب)",
+                "موضع الضمائر مع الأوامر"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Affirmative tú commands (third person singular form)",
+            "Irregular affirmative tú commands (di, haz, ve, pon, sal, sé, ten, ven)",
+            "Negative tú commands (subjunctive forms)",
+            "Pronoun placement with commands"
+          ]
+        },
+        {
+          "id": "formal-commands",
+          "translations": {
+            "en": {
+              "name": "Formal Commands (Usted/Ustedes)",
+              "description": "Learn to form polite commands using usted and ustedes for professional and respectful interactions",
+              "keyConcepts": [
+                "Usted command formation (opposite vowel ending)",
+                "Ustedes command formation",
+                "Irregular formal commands",
+                "Pronoun placement with formal commands"
+              ]
+            },
+            "ru": {
+              "name": "Формальные команды (usted/ustedes)",
+              "description": "Научитесь образовывать вежливые команды на usted и ustedes для профессионального и уважительного общения",
+              "keyConcepts": [
+                "Образование команд usted (противоположное гласное окончание)",
+                "Образование команд ustedes",
+                "Неправильные формальные команды",
+                "Место местоимения с формальными командами"
+              ]
+            },
+            "zh": {
+              "name": "正式命令（Usted/Ustedes）",
+              "description": "学习使用usted和ustedes构成礼貌的命令式，用于专业和尊敬的交际场合",
+              "keyConcepts": [
+                "Usted命令的构成（相反元音词尾）",
+                "Ustedes命令的构成",
+                "不规则正式命令",
+                "正式命令中代词的位置"
+              ]
+            },
+            "es": {
+              "name": "Mandatos formales (usted/ustedes)",
+              "description": "Aprende a formar mandatos corteses usando usted y ustedes para interacciones profesionales y respetuosas",
+              "keyConcepts": [
+                "Formación del imperativo de usted (vocal opuesta)",
+                "Formación del imperativo de ustedes",
+                "Imperativos formales irregulares",
+                "Colocación de pronombres con imperativos formales"
+              ]
+            },
+            "de": {
+              "name": "Formelle Befehlsformen (Usted/Ustedes)",
+              "description": "Lernen Sie, höfliche Befehlsformen mit usted und ustedes für berufliche und respektvolle Interaktionen zu bilden",
+              "keyConcepts": [
+                "Bildung der usted-Befehle (entgegengesetzte Vokalendung)",
+                "Bildung der ustedes-Befehle",
+                "Unregelmäßige formelle Befehle",
+                "Pronomenstellung bei formellen Befehlen"
+              ]
+            },
+            "fr": {
+              "name": "L'impératif formel (usted/ustedes)",
+              "description": "Formez et utilisez les impératifs formels pour usted et ustedes dans les contextes professionnels et de politesse",
+              "keyConcepts": [
+                "Formation de l'impératif usted (voyelle opposée)",
+                "Formation de l'impératif ustedes",
+                "Impératifs formels irréguliers",
+                "Place des pronoms avec l'impératif formel"
+              ]
+            },
+            "ja": {
+              "name": "敬称命令法",
+              "description": "usted/ustedesに対する肯定命令と否定命令の作り方と使い方を学ぶ",
+              "keyConcepts": [
+                "Usted命令の作り方（逆の母音語尾）",
+                "Ustedes命令の作り方",
+                "不規則な敬称命令",
+                "敬称命令での代名詞の位置"
+              ]
+            },
+            "cs": {
+              "name": "Čtení a poslech",
+              "description": "Procvičte porozumění čtenému a slyšenému textu s autentickými materiály",
+              "keyConcepts": [
+                "Tvorba rozkazů usted (opačná samohláska)",
+                "Tvorba rozkazů ustedes",
+                "Nepravidelné formální rozkazy",
+                "Umístění zájmen u formálních rozkazů"
+              ]
+            },
+            "hi": {
+              "name": "औपचारिक आदेश (Usted/Ustedes)",
+              "description": "पेशेवर और सम्मानजनक बातचीत के लिए usted और ustedes का उपयोग करके विनम्र आदेश बनाना सीखें",
+              "keyConcepts": [
+                "Usted आदेश का निर्माण (विपरीत स्वर अंत)",
+                "Ustedes आदेश का निर्माण",
+                "अनियमित औपचारिक आदेश",
+                "औपचारिक आदेशों में सर्वनाम का स्थान"
+              ]
+            },
+            "ar": {
+              "name": "الأوامر الرسمية (Usted/Ustedes)",
+              "description": "تعلّم تكوين الأوامر المهذبة باستخدام usted وustedes للتعاملات المهنية والمحترمة",
+              "keyConcepts": [
+                "تكوين أمر usted (نهاية حرف علة معاكس)",
+                "تكوين أمر ustedes",
+                "الأوامر الرسمية الشاذة",
+                "موضع الضمائر مع الأوامر الرسمية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Usted command formation (opposite vowel ending)",
+            "Ustedes command formation",
+            "Irregular formal commands",
+            "Pronoun placement with formal commands"
+          ]
+        },
+        {
+          "id": "introduction-to-subjunctive",
+          "translations": {
+            "en": {
+              "name": "Introduction to the Subjunctive",
+              "description": "Get a first look at the subjunctive mood, understanding when it is used and how to form basic present subjunctive verbs",
+              "keyConcepts": [
+                "Indicative vs. subjunctive mood",
+                "WEIRDO triggers (Wishes, Emotions, Impersonal expressions, Recommendations, Doubt, Ojalá)",
+                "Present subjunctive formation (opposite vowel)",
+                "Common subjunctive phrases (quiero que, es importante que)"
+              ]
+            },
+            "ru": {
+              "name": "Введение в сослагательное наклонение",
+              "description": "Познакомьтесь с сослагательным наклонением, поймите, когда оно используется и как образуются базовые формы presente de subjuntivo",
+              "keyConcepts": [
+                "Изъявительное и сослагательное наклонение",
+                "Триггеры WEIRDO (желания, эмоции, безличные выражения, рекомендации, сомнение, Ojalá)",
+                "Образование настоящего сослагательного (противоположная гласная)",
+                "Распространённые фразы с сослагательным (quiero que, es importante que)"
+              ]
+            },
+            "zh": {
+              "name": "虚拟式入门",
+              "description": "初步了解虚拟式，理解其使用场景以及如何构成基本的现在虚拟式动词",
+              "keyConcepts": [
+                "陈述式与虚拟式",
+                "WEIRDO触发词（愿望、情感、非人称表达、建议、怀疑、Ojalá）",
+                "现在虚拟式的构成（相反元音）",
+                "常见虚拟式短语（quiero que, es importante que）"
+              ]
+            },
+            "es": {
+              "name": "Introducción al subjuntivo",
+              "description": "Primera aproximación al modo subjuntivo: comprende cuándo se usa y cómo formar los verbos básicos del presente de subjuntivo",
+              "keyConcepts": [
+                "Indicativo vs. subjuntivo",
+                "Disparadores WEIRDO (deseos, emociones, expresiones impersonales, recomendaciones, duda, Ojalá)",
+                "Formación del presente de subjuntivo (vocal opuesta)",
+                "Frases comunes con subjuntivo (quiero que, es importante que)"
+              ]
+            },
+            "de": {
+              "name": "Einführung in den Subjuntivo",
+              "description": "Erhalten Sie einen ersten Einblick in den Subjuntivo, verstehen Sie, wann er verwendet wird, und lernen Sie die Grundformen des Presente de Subjuntivo",
+              "keyConcepts": [
+                "Indikativ vs. Konjunktiv",
+                "WEIRDO-Auslöser (Wünsche, Emotionen, unpersönliche Ausdrücke, Empfehlungen, Zweifel, Ojalá)",
+                "Bildung des Presente de subjuntivo (entgegengesetzter Vokal)",
+                "Häufige Subjunktiv-Phrasen (quiero que, es importante que)"
+              ]
+            },
+            "fr": {
+              "name": "Introduction au subjonctif",
+              "description": "Découvrez les bases du subjonctif présent pour exprimer les souhaits, les émotions et les doutes, préparant les niveaux avancés",
+              "keyConcepts": [
+                "Indicatif vs. subjonctif",
+                "Déclencheurs WEIRDO (souhaits, émotions, expressions impersonnelles, recommandations, doute, Ojalá)",
+                "Formation du subjonctif présent (voyelle opposée)",
+                "Phrases courantes au subjonctif (quiero que, es importante que)"
+              ]
+            },
+            "ja": {
+              "name": "接続法入門",
+              "description": "接続法現在の概念、活用、主な用法（願望、感情、疑い）の基礎を学ぶ",
+              "keyConcepts": [
+                "直説法と接続法",
+                "WEIRDOトリガー（願望、感情、非人称表現、勧告、疑念、Ojalá）",
+                "現在接続法の作り方（逆の母音）",
+                "よく使う接続法の表現（quiero que, es importante que）"
+              ]
+            },
+            "cs": {
+              "name": "Úvod do subjuntivu",
+              "description": "Seznamte se se základy konjunktivu a jeho nejčastějším použitím ve španělštině",
+              "keyConcepts": [
+                "Indikativ vs. subjunktiv",
+                "Spouštěče WEIRDO (přání, emoce, neosobní výrazy, doporučení, pochybnost, Ojalá)",
+                "Tvorba přítomného subjunktivu (opačná samohláska)",
+                "Běžné fráze se subjunktivem (quiero que, es importante que)"
+              ]
+            },
+            "hi": {
+              "name": "सबजंक्टिव का परिचय",
+              "description": "सबजंक्टिव मूड की पहली झलक प्राप्त करें, यह समझते हुए कि इसका कब उपयोग होता है और बुनियादी वर्तमान सबजंक्टिव क्रियाएँ कैसे बनाएँ",
+              "keyConcepts": [
+                "निर्देशात्मक बनाम संभावनार्थक वृत्ति",
+                "WEIRDO ट्रिगर (इच्छाएँ, भावनाएँ, अव्यक्तिगत अभिव्यक्तियाँ, सिफारिशें, संदेह, Ojalá)",
+                "वर्तमान सब्जंक्टिव का निर्माण (विपरीत स्वर)",
+                "सामान्य सब्जंक्टिव वाक्यांश (quiero que, es importante que)"
+              ]
+            },
+            "ar": {
+              "name": "مقدمة في صيغة الشرطية",
+              "description": "ألقِ نظرة أولى على صيغة الشرطية، وافهم متى تُستخدم وكيفية تكوين أفعال الشرطية الحاضرة الأساسية",
+              "keyConcepts": [
+                "الإخبارية مقابل صيغة الشك",
+                "محفزات WEIRDO (أمنيات، عواطف، تعبيرات غير شخصية، توصيات، شك، Ojalá)",
+                "تكوين المضارع المنصوب (حرف علة معاكس)",
+                "عبارات شائعة مع صيغة الشك (quiero que, es importante que)"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Indicative vs. subjunctive mood",
+            "WEIRDO triggers (Wishes, Emotions, Impersonal expressions, Recommendations, Doubt, Ojalá)",
+            "Present subjunctive formation (opposite vowel)",
+            "Common subjunctive phrases (quiero que, es importante que)"
+          ]
+        }
+      ]
+    }
+  ]
+}

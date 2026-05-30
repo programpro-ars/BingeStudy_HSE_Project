@@ -1,0 +1,4895 @@
+{
+  "id": "general-chemistry",
+  "translations": {
+    "en": {
+      "name": "General Chemistry",
+      "description": "Master the fundamental principles of chemistry, from atomic structure to electrochemistry, following a standard university general chemistry curriculum"
+    },
+    "ru": {
+      "name": "Общая химия",
+      "description": "Освойте фундаментальные принципы химии — от строения атома до электрохимии, следуя стандартной университетской программе по общей химии"
+    },
+    "zh": {
+      "name": "普通化学",
+      "description": "掌握化学基本原理，从原子结构到电化学，遵循标准大学普通化学课程体系"
+    },
+    "es": {
+      "name": "Química general",
+      "description": "Domine los principios fundamentales de la química, desde la estructura atómica hasta la electroquímica, siguiendo un programa universitario estándar de química general"
+    },
+    "de": {
+      "name": "Allgemeine Chemie",
+      "description": "Beherrschen Sie die grundlegenden Prinzipien der Chemie, vom Atombau bis zur Elektrochemie, nach einem standardmäßigen universitären Lehrplan der Allgemeinen Chemie"
+    },
+    "fr": {
+      "name": "Chimie générale",
+      "description": "Maîtrisez les principes fondamentaux de la chimie, de la structure atomique à l'électrochimie, en suivant un programme universitaire standard de chimie générale"
+    },
+    "ja": {
+      "name": "一般化学",
+      "description": "原子構造から電気化学まで、標準的な大学一般化学カリキュラムに沿って化学の基本原理を習得する"
+    },
+    "cs": {
+      "name": "Obecná chemie",
+      "description": "Osvojte si základní principy chemie od atomové struktury přes chemické vazby a reakce až po termochemii a elektrochemii"
+    },
+    "hi": {
+      "name": "सामान्य रसायन विज्ञान",
+      "description": "परमाणु संरचना, रासायनिक बंधन, अभिक्रियाओं, स्टॉइकियोमेट्री और पदार्थ के गुणों के मूल सिद्धांतों में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "الكيمياء العامة",
+      "description": "إتقان المبادئ الأساسية للكيمياء من البنية الذرية إلى الكيمياء الكهربائية وفقاً لمنهج جامعي معياري في الكيمياء العامة"
+    }
+  },
+  "category": "Science",
+  "iconEmoji": "⚗️",
+  "iconImage": "assets/roadmaps/icons/general-chemistry.png",
+  "estimatedHours": 17,
+  "difficulty": "Intermediate",
+  "tags": [
+    "chemistry",
+    "atoms",
+    "bonding",
+    "reactions",
+    "stoichiometry",
+    "thermochemistry",
+    "kinetics",
+    "equilibrium",
+    "acids",
+    "bases",
+    "electrochemistry"
+  ],
+  "sections": [
+    {
+      "id": "matter-and-atomic-structure",
+      "translations": {
+        "en": {
+          "name": "Matter & Atomic Structure",
+          "description": "Explore the classification of matter and the building blocks of atoms, from subatomic particles to electron configurations"
+        },
+        "ru": {
+          "name": "Вещество и строение атома",
+          "description": "Изучите классификацию веществ и строительные блоки атомов — от субатомных частиц до электронных конфигураций"
+        },
+        "zh": {
+          "name": "物质与原子结构",
+          "description": "探索物质的分类和原子的组成，从亚原子粒子到电子构型"
+        },
+        "es": {
+          "name": "Materia y estructura atómica",
+          "description": "Explore la clasificación de la materia y los componentes del átomo, desde las partículas subatómicas hasta las configuraciones electrónicas"
+        },
+        "de": {
+          "name": "Materie und Atombau",
+          "description": "Erkunden Sie die Klassifizierung der Materie und die Bausteine der Atome, von subatomaren Teilchen bis zu Elektronenkonfigurationen"
+        },
+        "fr": {
+          "name": "Matière et structure atomique",
+          "description": "Explorez la classification de la matière, les modèles atomiques, la configuration électronique et le tableau périodique"
+        },
+        "ja": {
+          "name": "物質と原子構造",
+          "description": "物質の分類、原子の構造、電子配置の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Hmota a atomová struktura",
+          "description": "Prozkoumejte vlastnosti hmoty, atomový model, periodickou tabulku a elektronovou konfiguraci"
+        },
+        "hi": {
+          "name": "परमाणु संरचना और आवर्त सारणी",
+          "description": "परमाणु संरचना, इलेक्ट्रॉन विन्यास और आवर्त सारणी के संगठन को समझें"
+        },
+        "ar": {
+          "name": "المادة والبنية الذرية",
+          "description": "استكشاف تصنيف المادة ومكونات الذرة من الجسيمات دون الذرية إلى التوزيع الإلكتروني"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "classification-of-matter",
+          "translations": {
+            "en": {
+              "name": "Classification of Matter",
+              "description": "Learn to distinguish between elements, compounds, and mixtures, and understand the states of matter and physical versus chemical properties",
+              "keyConcepts": [
+                "Elements",
+                "Compounds",
+                "Homogeneous mixtures",
+                "Heterogeneous mixtures",
+                "Physical and chemical properties"
+              ]
+            },
+            "ru": {
+              "name": "Классификация веществ",
+              "description": "Научитесь различать элементы, соединения и смеси, понимать агрегатные состояния и физические и химические свойства",
+              "keyConcepts": [
+                "Элементы",
+                "Соединения",
+                "Гомогенные смеси",
+                "Гетерогенные смеси",
+                "Физические и химические свойства"
+              ]
+            },
+            "zh": {
+              "name": "物质的分类",
+              "description": "学会区分元素、化合物和混合物，理解物质的状态以及物理性质与化学性质的区别",
+              "keyConcepts": [
+                "元素",
+                "化合物",
+                "均匀混合物",
+                "非均匀混合物",
+                "物理性质和化学性质"
+              ]
+            },
+            "es": {
+              "name": "Clasificación de la materia",
+              "description": "Aprenda a distinguir entre elementos, compuestos y mezclas, y comprenda los estados de la materia y las propiedades físicas y químicas",
+              "keyConcepts": [
+                "Elementos",
+                "Compuestos",
+                "Mezclas homogéneas",
+                "Mezclas heterogéneas",
+                "Propiedades físicas y químicas"
+              ]
+            },
+            "de": {
+              "name": "Klassifizierung der Materie",
+              "description": "Unterscheiden Sie zwischen reinen Stoffen und Gemischen, Elementen und Verbindungen und verstehen Sie physikalische und chemische Stoffeigenschaften",
+              "keyConcepts": [
+                "Elemente",
+                "Verbindungen",
+                "Homogene Gemische",
+                "Heterogene Gemische",
+                "Physikalische und chemische Eigenschaften"
+              ]
+            },
+            "fr": {
+              "name": "Classification de la matière",
+              "description": "Distinguez les éléments, les composés et les mélanges, et comprenez les propriétés physiques et chimiques de la matière",
+              "keyConcepts": [
+                "Éléments",
+                "Composés",
+                "Mélanges homogènes",
+                "Mélanges hétérogènes",
+                "Propriétés physiques et chimiques"
+              ]
+            },
+            "ja": {
+              "name": "物質の分類",
+              "description": "物質の状態、純物質と混合物、物理変化と化学変化を理解する",
+              "keyConcepts": [
+                "元素",
+                "化合物",
+                "均一混合物",
+                "不均一混合物",
+                "物理的性質と化学的性質"
+              ]
+            },
+            "cs": {
+              "name": "Klasifikace hmoty",
+              "description": "Rozlišujte prvky, sloučeniny a směsi a pochopte fyzikální a chemické vlastnosti",
+              "keyConcepts": [
+                "Prvky",
+                "Sloučeniny",
+                "Homogenní směsi",
+                "Heterogenní směsi",
+                "Fyzikální a chemické vlastnosti"
+              ]
+            },
+            "hi": {
+              "name": "परमाणु मॉडल का इतिहास",
+              "description": "डाल्टन से आधुनिक क्वांटम मॉडल तक परमाणु सिद्धांत का विकास",
+              "keyConcepts": [
+                "तत्व",
+                "यौगिक",
+                "समांगी मिश्रण",
+                "विषमांगी मिश्रण",
+                "भौतिक और रासायनिक गुण"
+              ]
+            },
+            "ar": {
+              "name": "تصنيف المادة",
+              "description": "فهم العناصر والمركبات والمخاليط وحالات المادة والخصائص الفيزيائية والكيميائية",
+              "keyConcepts": [
+                "العناصر",
+                "المركبات",
+                "المخاليط المتجانسة",
+                "المخاليط غير المتجانسة",
+                "الخصائص الفيزيائية والكيميائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Elements",
+            "Compounds",
+            "Homogeneous mixtures",
+            "Heterogeneous mixtures",
+            "Physical and chemical properties"
+          ]
+        },
+        {
+          "id": "atomic-theory-and-subatomic-particles",
+          "translations": {
+            "en": {
+              "name": "Atomic Theory & Subatomic Particles",
+              "description": "Trace the evolution of atomic models from Dalton to the modern quantum mechanical model, and identify protons, neutrons, and electrons",
+              "keyConcepts": [
+                "Dalton's atomic theory",
+                "Thomson model",
+                "Rutherford model",
+                "Bohr model",
+                "Protons, neutrons, electrons",
+                "Atomic number and mass number"
+              ]
+            },
+            "ru": {
+              "name": "Атомная теория и субатомные частицы",
+              "description": "Проследите эволюцию моделей атома от Дальтона до современной квантово-механической модели и определите протоны, нейтроны и электроны",
+              "keyConcepts": [
+                "Атомная теория Дальтона",
+                "Модель Томсона",
+                "Модель Резерфорда",
+                "Модель Бора",
+                "Протоны, нейтроны, электроны",
+                "Атомный номер и массовое число"
+              ]
+            },
+            "zh": {
+              "name": "原子理论与亚原子粒子",
+              "description": "追溯原子模型的演变，从道尔顿到现代量子力学模型，并认识质子、中子和电子",
+              "keyConcepts": [
+                "道尔顿原子论",
+                "汤姆孙模型",
+                "卢瑟福模型",
+                "玻尔模型",
+                "质子、中子、电子",
+                "原子序数和质量数"
+              ]
+            },
+            "es": {
+              "name": "Teoría atómica y partículas subatómicas",
+              "description": "Siga la evolución de los modelos atómicos desde Dalton hasta el modelo mecánico-cuántico moderno, e identifique protones, neutrones y electrones",
+              "keyConcepts": [
+                "Teoría atómica de Dalton",
+                "Modelo de Thomson",
+                "Modelo de Rutherford",
+                "Modelo de Bohr",
+                "Protones, neutrones, electrones",
+                "Número atómico y número másico"
+              ]
+            },
+            "de": {
+              "name": "Atomtheorie und subatomare Teilchen",
+              "description": "Verfolgen Sie die Entwicklung der Atomtheorie und lernen Sie die Eigenschaften von Protonen, Neutronen und Elektronen",
+              "keyConcepts": [
+                "Daltons Atomtheorie",
+                "Thomson-Modell",
+                "Rutherford-Modell",
+                "Bohr-Modell",
+                "Protonen, Neutronen, Elektronen",
+                "Ordnungszahl und Massenzahl"
+              ]
+            },
+            "fr": {
+              "name": "Théorie atomique et particules subatomiques",
+              "description": "Retracez l'évolution des modèles atomiques et étudiez les protons, les neutrons et les électrons",
+              "keyConcepts": [
+                "Théorie atomique de Dalton",
+                "Modèle de Thomson",
+                "Modèle de Rutherford",
+                "Modèle de Bohr",
+                "Protons, neutrons, électrons",
+                "Numéro atomique et nombre de masse"
+              ]
+            },
+            "ja": {
+              "name": "原子論と素粒子",
+              "description": "原子の構造、陽子・中性子・電子の性質を学ぶ",
+              "keyConcepts": [
+                "ドルトンの原子論",
+                "トムソンモデル",
+                "ラザフォードモデル",
+                "ボーアモデル",
+                "陽子・中性子・電子",
+                "原子番号と質量数"
+              ]
+            },
+            "cs": {
+              "name": "Atomová teorie a subatomární částice",
+              "description": "Sledujte vývoj atomových modelů od Daltona po moderní kvantově mechanický model a identifikujte protony, neutrony a elektrony",
+              "keyConcepts": [
+                "Daltonova atomová teorie",
+                "Thomsonův model",
+                "Rutherfordův model",
+                "Bohrův model",
+                "Protony, neutrony, elektrony",
+                "Atomové číslo a hmotnostní číslo"
+              ]
+            },
+            "hi": {
+              "name": "उप-परमाणवीय कण",
+              "description": "प्रोटॉन, न्यूट्रॉन और इलेक्ट्रॉन: गुण, आवेश और द्रव्यमान",
+              "keyConcepts": [
+                "डाल्टन का परमाणु सिद्धांत",
+                "थॉमसन मॉडल",
+                "रदरफोर्ड मॉडल",
+                "बोर मॉडल",
+                "प्रोटॉन, न्यूट्रॉन, इलेक्ट्रॉन",
+                "परमाणु क्रमांक और द्रव्यमान संख्या"
+              ]
+            },
+            "ar": {
+              "name": "النظرية الذرية والجسيمات دون الذرية",
+              "description": "تتبُّع تطور النموذج الذري من دالتون إلى النموذج الكمي والبروتونات والنيوترونات والإلكترونات",
+              "keyConcepts": [
+                "نظرية دالتون الذرية",
+                "نموذج طومسون",
+                "نموذج رذرفورد",
+                "نموذج بور",
+                "البروتونات والنيوترونات والإلكترونات",
+                "العدد الذري والعدد الكتلي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Dalton's atomic theory",
+            "Thomson model",
+            "Rutherford model",
+            "Bohr model",
+            "Protons, neutrons, electrons",
+            "Atomic number and mass number"
+          ]
+        },
+        {
+          "id": "isotopes-and-atomic-mass",
+          "translations": {
+            "en": {
+              "name": "Isotopes & Atomic Mass",
+              "description": "Understand isotopes, calculate average atomic masses, and explore applications of radioactive isotopes",
+              "keyConcepts": [
+                "Isotopes",
+                "Mass number",
+                "Average atomic mass",
+                "Mass spectrometry",
+                "Radioactive isotopes"
+              ]
+            },
+            "ru": {
+              "name": "Изотопы и атомная масса",
+              "description": "Разберитесь в изотопах, рассчитайте средние атомные массы и изучите применение радиоактивных изотопов",
+              "keyConcepts": [
+                "Изотопы",
+                "Массовое число",
+                "Средняя атомная масса",
+                "Масс-спектрометрия",
+                "Радиоактивные изотопы"
+              ]
+            },
+            "zh": {
+              "name": "同位素与原子质量",
+              "description": "理解同位素，计算平均原子质量，探索放射性同位素的应用",
+              "keyConcepts": [
+                "同位素",
+                "质量数",
+                "平均原子质量",
+                "质谱法",
+                "放射性同位素"
+              ]
+            },
+            "es": {
+              "name": "Isótopos y masa atómica",
+              "description": "Comprenda los isótopos, calcule las masas atómicas promedio y explore las aplicaciones de los isótopos radiactivos",
+              "keyConcepts": [
+                "Isótopos",
+                "Número másico",
+                "Masa atómica promedio",
+                "Espectrometría de masas",
+                "Isótopos radiactivos"
+              ]
+            },
+            "de": {
+              "name": "Isotope und Atommasse",
+              "description": "Verstehen Sie Isotope, berechnen Sie mittlere Atommassen und erkunden Sie Anwendungen radioaktiver Isotope",
+              "keyConcepts": [
+                "Isotope",
+                "Massenzahl",
+                "Mittlere Atommasse",
+                "Massenspektrometrie",
+                "Radioaktive Isotope"
+              ]
+            },
+            "fr": {
+              "name": "Isotopes et masse atomique",
+              "description": "Comprenez les isotopes, la masse atomique moyenne et la spectrométrie de masse",
+              "keyConcepts": [
+                "Isotopes",
+                "Nombre de masse",
+                "Masse atomique moyenne",
+                "Spectrométrie de masse",
+                "Isotopes radioactifs"
+              ]
+            },
+            "ja": {
+              "name": "同位体と原子量",
+              "description": "同位体の概念と原子量の計算方法を理解する",
+              "keyConcepts": [
+                "同位体",
+                "質量数",
+                "平均原子質量",
+                "質量分析法",
+                "放射性同位体"
+              ]
+            },
+            "cs": {
+              "name": "Izotopy a atomová hmotnost",
+              "description": "Pochopte izotopy, vypočtěte průměrné atomové hmotnosti a prozkoumejte aplikace radioaktivních izotopů",
+              "keyConcepts": [
+                "Izotopy",
+                "Hmotnostní číslo",
+                "Průměrná atomová hmotnost",
+                "Hmotnostní spektrometrie",
+                "Radioaktivní izotopy"
+              ]
+            },
+            "hi": {
+              "name": "इलेक्ट्रॉन विन्यास",
+              "description": "ऑर्बिटल, ऊर्जा स्तर और इलेक्ट्रॉन विन्यास लिखना",
+              "keyConcepts": [
+                "समस्थानिक",
+                "द्रव्यमान संख्या",
+                "औसत परमाणु द्रव्यमान",
+                "द्रव्यमान स्पेक्ट्रोमेट्री",
+                "रेडियोधर्मी समस्थानिक"
+              ]
+            },
+            "ar": {
+              "name": "النظائر والكتلة الذرية",
+              "description": "فهم النظائر وحساب الكتلة الذرية المتوسطة واستخدام مطياف الكتلة",
+              "keyConcepts": [
+                "النظائر",
+                "العدد الكتلي",
+                "الكتلة الذرية المتوسطة",
+                "مطيافية الكتلة",
+                "النظائر المشعة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Isotopes",
+            "Mass number",
+            "Average atomic mass",
+            "Mass spectrometry",
+            "Radioactive isotopes"
+          ]
+        },
+        {
+          "id": "periodic-table",
+          "translations": {
+            "en": {
+              "name": "The Periodic Table",
+              "description": "Navigate the periodic table and understand periodic trends in atomic radius, ionization energy, electron affinity, and electronegativity",
+              "keyConcepts": [
+                "Periods and groups",
+                "Metals, nonmetals, metalloids",
+                "Atomic radius",
+                "Ionization energy",
+                "Electronegativity",
+                "Electron affinity"
+              ]
+            },
+            "ru": {
+              "name": "Периодическая таблица",
+              "description": "Ориентируйтесь в периодической таблице и разберитесь в периодических закономерностях атомного радиуса, энергии ионизации, сродства к электрону и электроотрицательности",
+              "keyConcepts": [
+                "Периоды и группы",
+                "Металлы, неметаллы, полуметаллы",
+                "Атомный радиус",
+                "Энергия ионизации",
+                "Электроотрицательность",
+                "Сродство к электрону"
+              ]
+            },
+            "zh": {
+              "name": "元素周期表",
+              "description": "掌握元素周期表的结构，理解原子半径、电离能、电子亲和能和电负性的周期性趋势",
+              "keyConcepts": [
+                "周期和族",
+                "金属、非金属、准金属",
+                "原子半径",
+                "电离能",
+                "电负性",
+                "电子亲和能"
+              ]
+            },
+            "es": {
+              "name": "La tabla periódica",
+              "description": "Navegue por la tabla periódica y comprenda las tendencias periódicas del radio atómico, la energía de ionización, la afinidad electrónica y la electronegatividad",
+              "keyConcepts": [
+                "Periodos y grupos",
+                "Metales, no metales, metaloides",
+                "Radio atómico",
+                "Energía de ionización",
+                "Electronegatividad",
+                "Afinidad electrónica"
+              ]
+            },
+            "de": {
+              "name": "Das Periodensystem",
+              "description": "Navigieren Sie durch das Periodensystem und verstehen Sie periodische Trends bei Atomradius, Ionisierungsenergie, Elektronenaffinität und Elektronegativität",
+              "keyConcepts": [
+                "Perioden und Gruppen",
+                "Metalle, Nichtmetalle, Halbmetalle",
+                "Atomradius",
+                "Ionisierungsenergie",
+                "Elektronegativität",
+                "Elektronenaffinität"
+              ]
+            },
+            "fr": {
+              "name": "Le tableau périodique",
+              "description": "Explorez l'organisation du tableau périodique et les tendances périodiques : rayon atomique, énergie d'ionisation et électronégativité",
+              "keyConcepts": [
+                "Périodes et groupes",
+                "Métaux, non-métaux, métalloïdes",
+                "Rayon atomique",
+                "Énergie d'ionisation",
+                "Électronégativité",
+                "Affinité électronique"
+              ]
+            },
+            "ja": {
+              "name": "周期表",
+              "description": "周期表の構成、族と周期、元素の分類を学ぶ",
+              "keyConcepts": [
+                "周期と族",
+                "金属・非金属・半金属",
+                "原子半径",
+                "イオン化エネルギー",
+                "電気陰性度",
+                "電子親和力"
+              ]
+            },
+            "cs": {
+              "name": "Periodická tabulka",
+              "description": "Orientujte se v periodické tabulce a pochopte periodické trendy v atomovém poloměru, ionizační energii a elektronegativitě",
+              "keyConcepts": [
+                "Periody a skupiny",
+                "Kovy, nekovy, polokovy",
+                "Atomový poloměr",
+                "Ionizační energie",
+                "Elektronegativita",
+                "Elektronová afinita"
+              ]
+            },
+            "hi": {
+              "name": "आवर्त सारणी के रुझान",
+              "description": "परमाणु त्रिज्या, आयनन ऊर्जा, विद्युत ऋणात्मकता और अन्य आवर्ती प्रवृत्तियाँ",
+              "keyConcepts": [
+                "आवर्त और समूह",
+                "धातु, अधातु, उपधातु",
+                "परमाणु त्रिज्या",
+                "आयनीकरण ऊर्जा",
+                "विद्युतऋणात्मकता",
+                "इलेक्ट्रॉन बंधुता"
+              ]
+            },
+            "ar": {
+              "name": "الجدول الدوري",
+              "description": "فهم تنظيم الجدول الدوري والاتجاهات الدورية وخصائص المجموعات الرئيسية",
+              "keyConcepts": [
+                "الدورات والمجموعات",
+                "الفلزات واللافلزات وأشباه الفلزات",
+                "نصف القطر الذري",
+                "طاقة التأين",
+                "الكهروسالبية",
+                "ألفة الإلكترون"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Periods and groups",
+            "Metals, nonmetals, metalloids",
+            "Atomic radius",
+            "Ionization energy",
+            "Electronegativity",
+            "Electron affinity"
+          ]
+        },
+        {
+          "id": "electron-configuration",
+          "translations": {
+            "en": {
+              "name": "Electron Configuration",
+              "description": "Master the rules for filling atomic orbitals and write electron configurations using the Aufbau principle, Hund's rule, and the Pauli exclusion principle",
+              "keyConcepts": [
+                "Aufbau principle",
+                "Hund's rule",
+                "Pauli exclusion principle",
+                "Orbital notation",
+                "Valence electrons",
+                "Noble gas shorthand"
+              ]
+            },
+            "ru": {
+              "name": "Электронная конфигурация",
+              "description": "Освойте правила заполнения атомных орбиталей и записывайте электронные конфигурации, используя принцип Ауфбау, правило Хунда и принцип Паули",
+              "keyConcepts": [
+                "Принцип Ауфбау",
+                "Правило Хунда",
+                "Принцип исключения Паули",
+                "Орбитальная запись",
+                "Валентные электроны",
+                "Сокращение с благородным газом"
+              ]
+            },
+            "zh": {
+              "name": "电子构型",
+              "description": "掌握原子轨道的填充规则，运用构造原理、洪德规则和泡利不相容原理书写电子构型",
+              "keyConcepts": [
+                "构造原理",
+                "洪特规则",
+                "泡利不相容原理",
+                "轨道表示法",
+                "价电子",
+                "稀有气体简写"
+              ]
+            },
+            "es": {
+              "name": "Configuración electrónica",
+              "description": "Domine las reglas para llenar orbitales atómicos y escriba configuraciones electrónicas usando el principio de Aufbau, la regla de Hund y el principio de exclusión de Pauli",
+              "keyConcepts": [
+                "Principio de Aufbau",
+                "Regla de Hund",
+                "Principio de exclusión de Pauli",
+                "Notación orbital",
+                "Electrones de valencia",
+                "Configuración abreviada con gas noble"
+              ]
+            },
+            "de": {
+              "name": "Elektronenkonfiguration",
+              "description": "Beherrschen Sie die Regeln zur Besetzung von Atomorbitalen und schreiben Sie Elektronenkonfigurationen nach dem Aufbauprinzip, der Hundschen Regel und dem Pauli-Prinzip",
+              "keyConcepts": [
+                "Aufbauprinzip",
+                "Hundsche Regel",
+                "Pauli-Ausschlussprinzip",
+                "Orbitalschreibweise",
+                "Valenzelektronen",
+                "Edelgaskurzschreibweise"
+              ]
+            },
+            "fr": {
+              "name": "Configuration électronique",
+              "description": "Apprenez les niveaux d'énergie, les sous-couches, les orbitales et les règles de remplissage pour écrire les configurations électroniques",
+              "keyConcepts": [
+                "Principe d'Aufbau",
+                "Règle de Hund",
+                "Principe d'exclusion de Pauli",
+                "Notation orbitale",
+                "Électrons de valence",
+                "Abréviation par gaz noble"
+              ]
+            },
+            "ja": {
+              "name": "電子配置",
+              "description": "量子数、軌道、電子配置の構築原理を理解する",
+              "keyConcepts": [
+                "構成原理",
+                "フントの規則",
+                "パウリの排他原理",
+                "軌道表記",
+                "価電子",
+                "貴ガス略記"
+              ]
+            },
+            "cs": {
+              "name": "Elektronová konfigurace",
+              "description": "Naučte se zapisovat elektronové konfigurace pomocí principu výstavby a Hundova pravidla",
+              "keyConcepts": [
+                "Výstavbový princip",
+                "Hundovo pravidlo",
+                "Pauliho vylučovací princip",
+                "Orbitalový zápis",
+                "Valenční elektrony",
+                "Zkrácený zápis s vzácným plynem"
+              ]
+            },
+            "hi": {
+              "name": "समस्थानिक और परमाणु द्रव्यमान",
+              "description": "समस्थानिक, औसत परमाणु द्रव्यमान और रेडियोसक्रियता",
+              "keyConcepts": [
+                "ऑफबाउ सिद्धांत",
+                "हुंड का नियम",
+                "पाउली का अपवर्जन सिद्धांत",
+                "कक्षक संकेतन",
+                "संयोजी इलेक्ट्रॉन",
+                "अक्रिय गैस संक्षेप"
+              ]
+            },
+            "ar": {
+              "name": "التوزيع الإلكتروني",
+              "description": "تعلُّم الأعداد الكمية ومبدأ أوفباو وقاعدة هوند وكتابة التوزيع الإلكتروني",
+              "keyConcepts": [
+                "مبدأ البناء التصاعدي",
+                "قاعدة هوند",
+                "مبدأ استبعاد باولي",
+                "الترميز المداري",
+                "إلكترونات التكافؤ",
+                "اختصار الغاز النبيل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Aufbau principle",
+            "Hund's rule",
+            "Pauli exclusion principle",
+            "Orbital notation",
+            "Valence electrons",
+            "Noble gas shorthand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemical-bonding",
+      "translations": {
+        "en": {
+          "name": "Chemical Bonding",
+          "description": "Understand how atoms connect through ionic and covalent bonds, and predict molecular shapes using Lewis structures and VSEPR theory"
+        },
+        "ru": {
+          "name": "Химическая связь",
+          "description": "Поймите, как атомы соединяются через ионные и ковалентные связи, и предсказывайте формы молекул с помощью структур Льюиса и теории VSEPR"
+        },
+        "zh": {
+          "name": "化学键",
+          "description": "理解原子如何通过离子键和共价键连接，并利用路易斯结构和VSEPR理论预测分子形状"
+        },
+        "es": {
+          "name": "Enlace químico",
+          "description": "Comprenda cómo los átomos se unen mediante enlaces iónicos y covalentes, y prediga las formas moleculares usando estructuras de Lewis y la teoría VSEPR"
+        },
+        "de": {
+          "name": "Chemische Bindung",
+          "description": "Verstehen Sie, wie Atome durch ionische, kovalente und metallische Bindungen zusammengehalten werden, und sagen Sie die Molekülgeometrie vorher"
+        },
+        "fr": {
+          "name": "Liaisons chimiques",
+          "description": "Comprenez les liaisons ioniques, covalentes et métalliques, les structures de Lewis et la géométrie moléculaire"
+        },
+        "ja": {
+          "name": "化学結合",
+          "description": "イオン結合、共有結合の形成と分子の形状を学ぶ"
+        },
+        "cs": {
+          "name": "Chemické vazby",
+          "description": "Pochopte iontové, kovalentní a kovové vazby, Lewisovy struktury a tvary molekul"
+        },
+        "hi": {
+          "name": "रासायनिक बंधन",
+          "description": "रासायनिक बंधन के प्रकार और अणुओं की संरचना का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الروابط الكيميائية",
+          "description": "فهم كيفية ارتباط الذرات ببعضها من خلال الروابط الأيونية والتساهمية والقوى بين الجزيئية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "ionic-bonding",
+          "translations": {
+            "en": {
+              "name": "Ionic Bonding",
+              "description": "Learn how electrons are transferred between atoms to form ionic compounds, and predict their properties and formulas",
+              "keyConcepts": [
+                "Cations and anions",
+                "Electron transfer",
+                "Lattice energy",
+                "Ionic compound formulas",
+                "Properties of ionic compounds"
+              ]
+            },
+            "ru": {
+              "name": "Ионная связь",
+              "description": "Узнайте, как электроны переносятся между атомами с образованием ионных соединений, и предсказывайте их свойства и формулы",
+              "keyConcepts": [
+                "Катионы и анионы",
+                "Перенос электронов",
+                "Энергия кристаллической решётки",
+                "Формулы ионных соединений",
+                "Свойства ионных соединений"
+              ]
+            },
+            "zh": {
+              "name": "离子键",
+              "description": "学习电子如何在原子间转移形成离子化合物，并预测其性质和化学式",
+              "keyConcepts": [
+                "阳离子和阴离子",
+                "电子转移",
+                "晶格能",
+                "离子化合物化学式",
+                "离子化合物的性质"
+              ]
+            },
+            "es": {
+              "name": "Enlace iónico",
+              "description": "Aprenda cómo los electrones se transfieren entre átomos para formar compuestos iónicos, y prediga sus propiedades y fórmulas",
+              "keyConcepts": [
+                "Cationes y aniones",
+                "Transferencia de electrones",
+                "Energía reticular",
+                "Fórmulas de compuestos iónicos",
+                "Propiedades de compuestos iónicos"
+              ]
+            },
+            "de": {
+              "name": "Ionenbindung",
+              "description": "Lernen Sie, wie Elektronen zwischen Atomen übertragen werden, um ionische Verbindungen zu bilden, und sagen Sie deren Eigenschaften und Formeln vorher",
+              "keyConcepts": [
+                "Kationen und Anionen",
+                "Elektronenübertragung",
+                "Gitterenergie",
+                "Formeln ionischer Verbindungen",
+                "Eigenschaften ionischer Verbindungen"
+              ]
+            },
+            "fr": {
+              "name": "Liaisons ioniques",
+              "description": "Apprenez comment les liaisons ioniques se forment par transfert d'électrons et les propriétés des composés ioniques",
+              "keyConcepts": [
+                "Cations et anions",
+                "Transfert d'électrons",
+                "Énergie réticulaire",
+                "Formules de composés ioniques",
+                "Propriétés des composés ioniques"
+              ]
+            },
+            "ja": {
+              "name": "イオン結合",
+              "description": "イオンの形成とイオン結合の性質を理解する",
+              "keyConcepts": [
+                "陽イオンと陰イオン",
+                "電子移動",
+                "格子エネルギー",
+                "イオン化合物の化学式",
+                "イオン化合物の性質"
+              ]
+            },
+            "cs": {
+              "name": "Iontová vazba",
+              "description": "Pochopte vznik iontové vazby, krystalové mřížky a vlastnosti iontových sloučenin",
+              "keyConcepts": [
+                "Kationty a anionty",
+                "Přenos elektronů",
+                "Mřížková energie",
+                "Vzorce iontových sloučenin",
+                "Vlastnosti iontových sloučenin"
+              ]
+            },
+            "hi": {
+              "name": "आयनिक बंधन",
+              "description": "आयनिक यौगिकों का निर्माण, गुण और नामकरण",
+              "keyConcepts": [
+                "धनायन और ऋणायन",
+                "इलेक्ट्रॉन स्थानांतरण",
+                "जालक ऊर्जा",
+                "आयनिक यौगिक सूत्र",
+                "आयनिक यौगिकों के गुण"
+              ]
+            },
+            "ar": {
+              "name": "الرابطة الأيونية",
+              "description": "فهم تكوُّن الأيونات وبنية المركبات الأيونية وخصائصها وقاعدة الثمانية",
+              "keyConcepts": [
+                "الكاتيونات والأنيونات",
+                "نقل الإلكترونات",
+                "طاقة الشبكة",
+                "صيغ المركبات الأيونية",
+                "خصائص المركبات الأيونية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cations and anions",
+            "Electron transfer",
+            "Lattice energy",
+            "Ionic compound formulas",
+            "Properties of ionic compounds"
+          ]
+        },
+        {
+          "id": "covalent-bonding",
+          "translations": {
+            "en": {
+              "name": "Covalent Bonding",
+              "description": "Understand how atoms share electrons to form covalent bonds, and distinguish between polar and nonpolar bonds",
+              "keyConcepts": [
+                "Electron sharing",
+                "Single, double, triple bonds",
+                "Bond polarity",
+                "Electronegativity difference",
+                "Polar and nonpolar molecules"
+              ]
+            },
+            "ru": {
+              "name": "Ковалентная связь",
+              "description": "Поймите, как атомы обобществляют электроны для образования ковалентных связей, и различайте полярные и неполярные связи",
+              "keyConcepts": [
+                "Обобществление электронов",
+                "Одинарные, двойные, тройные связи",
+                "Полярность связи",
+                "Разность электроотрицательностей",
+                "Полярные и неполярные молекулы"
+              ]
+            },
+            "zh": {
+              "name": "共价键",
+              "description": "理解原子如何共享电子形成共价键，区分极性键和非极性键",
+              "keyConcepts": [
+                "电子共享",
+                "单键、双键、三键",
+                "键的极性",
+                "电负性差值",
+                "极性分子和非极性分子"
+              ]
+            },
+            "es": {
+              "name": "Enlace covalente",
+              "description": "Comprenda cómo los átomos comparten electrones para formar enlaces covalentes, y distinga entre enlaces polares y no polares",
+              "keyConcepts": [
+                "Compartición de electrones",
+                "Enlaces simples, dobles, triples",
+                "Polaridad del enlace",
+                "Diferencia de electronegatividad",
+                "Moléculas polares y no polares"
+              ]
+            },
+            "de": {
+              "name": "Kovalente Bindung",
+              "description": "Verstehen Sie, wie Atome Elektronen teilen, um kovalente Bindungen zu bilden, und unterscheiden Sie zwischen polaren und unpolaren Bindungen",
+              "keyConcepts": [
+                "Elektronenteilung",
+                "Einfach-, Doppel-, Dreifachbindungen",
+                "Bindungspolarität",
+                "Elektronegativitätsdifferenz",
+                "Polare und unpolare Moleküle"
+              ]
+            },
+            "fr": {
+              "name": "Liaisons covalentes",
+              "description": "Maîtrisez les liaisons covalentes, les liaisons simples, doubles et triples, et le partage d'électrons",
+              "keyConcepts": [
+                "Partage d'électrons",
+                "Liaisons simples, doubles, triples",
+                "Polarité de liaison",
+                "Différence d'électronégativité",
+                "Molécules polaires et non polaires"
+              ]
+            },
+            "ja": {
+              "name": "共有結合",
+              "description": "共有結合の形成と結合の極性を学ぶ",
+              "keyConcepts": [
+                "電子の共有",
+                "単結合・二重結合・三重結合",
+                "結合の極性",
+                "電気陰性度の差",
+                "極性分子と無極性分子"
+              ]
+            },
+            "cs": {
+              "name": "Kovalentní vazba",
+              "description": "Pochopte, jak atomy sdílejí elektrony při tvorbě kovalentních vazeb, a rozlišujte polární a nepolární vazby",
+              "keyConcepts": [
+                "Sdílení elektronů",
+                "Jednoduché, dvojné, trojné vazby",
+                "Polarita vazby",
+                "Rozdíl elektronegativit",
+                "Polární a nepolární molekuly"
+              ]
+            },
+            "hi": {
+              "name": "सहसंयोजी बंधन",
+              "description": "सहसंयोजी बंधन, लुईस संरचना और ध्रुवीयता",
+              "keyConcepts": [
+                "इलेक्ट्रॉन साझा करना",
+                "एकल, द्वि, त्रि बंध",
+                "बंध ध्रुवता",
+                "विद्युतऋणात्मकता अंतर",
+                "ध्रुवीय और अध्रुवीय अणु"
+              ]
+            },
+            "ar": {
+              "name": "الرابطة التساهمية",
+              "description": "تعلُّم مشاركة الإلكترونات والروابط القطبية وغير القطبية والسالبية الكهربائية",
+              "keyConcepts": [
+                "مشاركة الإلكترونات",
+                "الروابط الأحادية والمزدوجة والثلاثية",
+                "قطبية الرابطة",
+                "فرق الكهروسالبية",
+                "الجزيئات القطبية وغير القطبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Electron sharing",
+            "Single, double, triple bonds",
+            "Bond polarity",
+            "Electronegativity difference",
+            "Polar and nonpolar molecules"
+          ]
+        },
+        {
+          "id": "lewis-structures",
+          "translations": {
+            "en": {
+              "name": "Lewis Structures",
+              "description": "Draw Lewis dot structures for molecules and polyatomic ions, including resonance structures and formal charge analysis",
+              "keyConcepts": [
+                "Octet rule",
+                "Lone pairs",
+                "Bonding pairs",
+                "Resonance structures",
+                "Formal charge",
+                "Exceptions to the octet rule"
+              ]
+            },
+            "ru": {
+              "name": "Структуры Льюиса",
+              "description": "Рисуйте точечные структуры Льюиса для молекул и многоатомных ионов, включая резонансные структуры и анализ формальных зарядов",
+              "keyConcepts": [
+                "Правило октета",
+                "Неподелённые пары",
+                "Связывающие пары",
+                "Резонансные структуры",
+                "Формальный заряд",
+                "Исключения из правила октета"
+              ]
+            },
+            "zh": {
+              "name": "路易斯结构",
+              "description": "绘制分子和多原子离子的路易斯电子点结构，包括共振结构和形式电荷分析",
+              "keyConcepts": [
+                "八隅规则",
+                "孤对电子",
+                "成键电子对",
+                "共振结构",
+                "形式电荷",
+                "八隅规则的例外"
+              ]
+            },
+            "es": {
+              "name": "Estructuras de Lewis",
+              "description": "Dibuje estructuras de puntos de Lewis para moléculas e iones poliatómicos, incluyendo estructuras de resonancia y análisis de carga formal",
+              "keyConcepts": [
+                "Regla del octeto",
+                "Pares solitarios",
+                "Pares enlazantes",
+                "Estructuras de resonancia",
+                "Carga formal",
+                "Excepciones a la regla del octeto"
+              ]
+            },
+            "de": {
+              "name": "Lewis-Strukturen",
+              "description": "Zeichnen Sie Lewis-Strukturen für Moleküle und mehratomige Ionen, einschließlich Resonanzstrukturen und Formalladungsanalyse",
+              "keyConcepts": [
+                "Oktettregel",
+                "Einsame Elektronenpaare",
+                "Bindende Elektronenpaare",
+                "Resonanzstrukturen",
+                "Formalladung",
+                "Ausnahmen von der Oktettregel"
+              ]
+            },
+            "fr": {
+              "name": "Structures de Lewis",
+              "description": "Apprenez à dessiner les structures de Lewis, la charge formelle et les exceptions à la règle de l'octet",
+              "keyConcepts": [
+                "Règle de l'octet",
+                "Paires libres",
+                "Paires liantes",
+                "Structures de résonance",
+                "Charge formelle",
+                "Exceptions à la règle de l'octet"
+              ]
+            },
+            "ja": {
+              "name": "ルイス構造",
+              "description": "ルイス構造の描き方と形式電荷を習得する",
+              "keyConcepts": [
+                "オクテット則",
+                "孤立電子対",
+                "結合電子対",
+                "共鳴構造",
+                "形式電荷",
+                "オクテット則の例外"
+              ]
+            },
+            "cs": {
+              "name": "Lewisovy struktury",
+              "description": "Kreslete Lewisovy struktury pro molekuly a polyatomické ionty včetně rezonančních struktur a analýzy formálního náboje",
+              "keyConcepts": [
+                "Pravidlo oktetu",
+                "Volné elektronové páry",
+                "Vazebné páry",
+                "Rezonanční struktury",
+                "Formální náboj",
+                "Výjimky z pravidla oktetu"
+              ]
+            },
+            "hi": {
+              "name": "धात्विक बंधन",
+              "description": "धातुओं में बंधन, इलेक्ट्रॉन सागर मॉडल और धात्विक गुण",
+              "keyConcepts": [
+                "अष्टक नियम",
+                "एकाकी इलेक्ट्रॉन युग्म",
+                "बंधकारी युग्म",
+                "अनुनाद संरचनाएँ",
+                "औपचारिक आवेश",
+                "अष्टक नियम के अपवाद"
+              ]
+            },
+            "ar": {
+              "name": "تراكيب لويس",
+              "description": "إتقان رسم تراكيب لويس والرنين والاستثناءات من قاعدة الثمانية",
+              "keyConcepts": [
+                "قاعدة الثمانية",
+                "الأزواج الحرة",
+                "أزواج الربط",
+                "البنى الرنينية",
+                "الشحنة الرسمية",
+                "استثناءات قاعدة الثمانية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Octet rule",
+            "Lone pairs",
+            "Bonding pairs",
+            "Resonance structures",
+            "Formal charge",
+            "Exceptions to the octet rule"
+          ]
+        },
+        {
+          "id": "molecular-geometry-and-vsepr",
+          "translations": {
+            "en": {
+              "name": "Molecular Geometry & VSEPR",
+              "description": "Predict three-dimensional molecular shapes using VSEPR theory and understand how geometry determines molecular polarity",
+              "keyConcepts": [
+                "VSEPR theory",
+                "Electron-pair geometry",
+                "Molecular geometry",
+                "Linear, trigonal planar, tetrahedral",
+                "Bent, trigonal pyramidal",
+                "Molecular polarity"
+              ]
+            },
+            "ru": {
+              "name": "Геометрия молекул и теория VSEPR",
+              "description": "Предсказывайте трёхмерные формы молекул с помощью теории VSEPR и понимайте, как геометрия определяет полярность молекулы",
+              "keyConcepts": [
+                "Теория VSEPR",
+                "Геометрия электронных пар",
+                "Молекулярная геометрия",
+                "Линейная, тригонально-плоская, тетраэдрическая",
+                "Угловая, тригонально-пирамидальная",
+                "Полярность молекулы"
+              ]
+            },
+            "zh": {
+              "name": "分子几何与VSEPR理论",
+              "description": "运用VSEPR理论预测分子的三维形状，理解几何构型如何决定分子极性",
+              "keyConcepts": [
+                "VSEPR理论",
+                "电子对几何",
+                "分子几何",
+                "直线形、三角形、四面体",
+                "角形、三角锥形",
+                "分子极性"
+              ]
+            },
+            "es": {
+              "name": "Geometría molecular y VSEPR",
+              "description": "Prediga las formas moleculares tridimensionales usando la teoría VSEPR y comprenda cómo la geometría determina la polaridad molecular",
+              "keyConcepts": [
+                "Teoría VSEPR",
+                "Geometría de pares electrónicos",
+                "Geometría molecular",
+                "Lineal, trigonal plana, tetraédrica",
+                "Angular, piramidal trigonal",
+                "Polaridad molecular"
+              ]
+            },
+            "de": {
+              "name": "Molekülgeometrie und VSEPR-Theorie",
+              "description": "Sagen Sie dreidimensionale Molekülformen mithilfe der VSEPR-Theorie vorher und verstehen Sie, wie die Geometrie die Molekülpolarität bestimmt",
+              "keyConcepts": [
+                "VSEPR-Theorie",
+                "Elektronenpaar-Geometrie",
+                "Molekülgeometrie",
+                "Linear, trigonal planar, tetraedrisch",
+                "Gewinkelt, trigonal pyramidal",
+                "Molekülpolarität"
+              ]
+            },
+            "fr": {
+              "name": "Géométrie moléculaire et VSEPR",
+              "description": "Utilisez la théorie VSEPR pour prédire les formes moléculaires et déterminez la polarité des molécules",
+              "keyConcepts": [
+                "Théorie VSEPR",
+                "Géométrie des paires d'électrons",
+                "Géométrie moléculaire",
+                "Linéaire, trigonale plane, tétraédrique",
+                "Coudée, pyramidale trigonale",
+                "Polarité moléculaire"
+              ]
+            },
+            "ja": {
+              "name": "分子の形状とVSEPR理論",
+              "description": "VSEPR理論による分子の形状予測を理解する",
+              "keyConcepts": [
+                "VSEPR理論",
+                "電子対の幾何学",
+                "分子の幾何学",
+                "直線形・三角形・四面体形",
+                "折れ線形・三角錐形",
+                "分子の極性"
+              ]
+            },
+            "cs": {
+              "name": "Molekulová geometrie a VSEPR",
+              "description": "Předpovídejte trojrozměrné tvary molekul pomocí teorie VSEPR a pochopte, jak geometrie určuje polaritu",
+              "keyConcepts": [
+                "Teorie VSEPR",
+                "Geometrie elektronových párů",
+                "Molekulární geometrie",
+                "Lineární, trigonální planární, tetraedrická",
+                "Lomená, trigonální pyramidální",
+                "Molekulární polarita"
+              ]
+            },
+            "hi": {
+              "name": "आणविक ज्यामिति",
+              "description": "VSEPR सिद्धांत और अणुओं की त्रि-आयामी संरचना",
+              "keyConcepts": [
+                "VSEPR सिद्धांत",
+                "इलेक्ट्रॉन-युग्म ज्यामिति",
+                "अणु ज्यामिति",
+                "रैखिक, त्रिकोणीय समतलीय, चतुष्फलकीय",
+                "वक्र, त्रिकोणीय पिरामिडी",
+                "आणविक ध्रुवता"
+              ]
+            },
+            "ar": {
+              "name": "الشكل الجزيئي ونظرية VSEPR",
+              "description": "التنبؤ بالأشكال الجزيئية باستخدام نظرية تنافر أزواج الإلكترونات وفهم القطبية",
+              "keyConcepts": [
+                "نظرية VSEPR",
+                "هندسة أزواج الإلكترونات",
+                "الهندسة الجزيئية",
+                "خطي، مثلث مستوٍ، رباعي الأوجه",
+                "منحني، هرمي ثلاثي",
+                "القطبية الجزيئية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "VSEPR theory",
+            "Electron-pair geometry",
+            "Molecular geometry",
+            "Linear, trigonal planar, tetrahedral",
+            "Bent, trigonal pyramidal",
+            "Molecular polarity"
+          ]
+        },
+        {
+          "id": "bond-properties",
+          "translations": {
+            "en": {
+              "name": "Bond Properties",
+              "description": "Explore bond length, bond energy, and bond order, and understand how these properties relate to molecular stability",
+              "keyConcepts": [
+                "Bond length",
+                "Bond energy",
+                "Bond order",
+                "Sigma and pi bonds",
+                "Metallic bonding"
+              ]
+            },
+            "ru": {
+              "name": "Свойства связей",
+              "description": "Изучите длину связи, энергию связи и порядок связи и поймите, как эти свойства связаны с устойчивостью молекул",
+              "keyConcepts": [
+                "Длина связи",
+                "Энергия связи",
+                "Порядок связи",
+                "Сигма- и пи-связи",
+                "Металлическая связь"
+              ]
+            },
+            "zh": {
+              "name": "键的性质",
+              "description": "探索键长、键能和键级，理解这些性质与分子稳定性的关系",
+              "keyConcepts": [
+                "键长",
+                "键能",
+                "键级",
+                "σ键和π键",
+                "金属键"
+              ]
+            },
+            "es": {
+              "name": "Propiedades del enlace",
+              "description": "Explore la longitud de enlace, la energía de enlace y el orden de enlace, y comprenda cómo estas propiedades se relacionan con la estabilidad molecular",
+              "keyConcepts": [
+                "Longitud de enlace",
+                "Energía de enlace",
+                "Orden de enlace",
+                "Enlaces sigma y pi",
+                "Enlace metálico"
+              ]
+            },
+            "de": {
+              "name": "Bindungseigenschaften",
+              "description": "Erkunden Sie Bindungslänge, Bindungsenergie und Bindungsordnung und verstehen Sie deren Zusammenhang mit der Molekülstabilität",
+              "keyConcepts": [
+                "Bindungslänge",
+                "Bindungsenergie",
+                "Bindungsordnung",
+                "Sigma- und Pi-Bindungen",
+                "Metallische Bindung"
+              ]
+            },
+            "fr": {
+              "name": "Propriétés des liaisons",
+              "description": "Étudiez les forces intermoléculaires, la longueur et l'énergie des liaisons, et leur influence sur les propriétés physiques",
+              "keyConcepts": [
+                "Longueur de liaison",
+                "Énergie de liaison",
+                "Ordre de liaison",
+                "Liaisons sigma et pi",
+                "Liaison métallique"
+              ]
+            },
+            "ja": {
+              "name": "結合の性質",
+              "description": "結合エネルギー、結合長、結合の極性を学ぶ",
+              "keyConcepts": [
+                "結合長",
+                "結合エネルギー",
+                "結合次数",
+                "σ結合とπ結合",
+                "金属結合"
+              ]
+            },
+            "cs": {
+              "name": "Vlastnosti vazeb",
+              "description": "Prozkoumejte délku, energii a řád vazby a pochopte, jak tyto vlastnosti souvisejí se stabilitou molekul",
+              "keyConcepts": [
+                "Délka vazby",
+                "Energie vazby",
+                "Řád vazby",
+                "Sigma a pí vazby",
+                "Kovová vazba"
+              ]
+            },
+            "hi": {
+              "name": "अंतराआणविक बल",
+              "description": "वान डर वाल्स बल, हाइड्रोजन बंधन और द्विध्रुव-द्विध्रुव अंतःक्रियाएँ",
+              "keyConcepts": [
+                "बंध लंबाई",
+                "बंध ऊर्जा",
+                "बंध कोटि",
+                "सिग्मा और पाई बंध",
+                "धात्विक बंधन"
+              ]
+            },
+            "ar": {
+              "name": "خصائص الروابط",
+              "description": "فهم طاقة الرابطة وطولها ورتبتها وتأثيرها على خصائص المادة",
+              "keyConcepts": [
+                "طول الرابطة",
+                "طاقة الرابطة",
+                "رتبة الرابطة",
+                "الروابط سيجما وباي",
+                "الرابطة الفلزية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Bond length",
+            "Bond energy",
+            "Bond order",
+            "Sigma and pi bonds",
+            "Metallic bonding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stoichiometry-and-reactions",
+      "translations": {
+        "en": {
+          "name": "Stoichiometry & Reactions",
+          "description": "Master the quantitative relationships in chemical reactions, from mole calculations to identifying reaction types and determining yields"
+        },
+        "ru": {
+          "name": "Стехиометрия и реакции",
+          "description": "Освойте количественные соотношения в химических реакциях — от расчётов в молях до определения типов реакций и выхода продукта"
+        },
+        "zh": {
+          "name": "化学计量与反应",
+          "description": "掌握化学反应中的定量关系，从摩尔计算到识别反应类型和确定产率"
+        },
+        "es": {
+          "name": "Estequiometría y reacciones",
+          "description": "Domine las relaciones cuantitativas en las reacciones químicas, desde cálculos de moles hasta la identificación de tipos de reacciones y el cálculo de rendimientos"
+        },
+        "de": {
+          "name": "Stöchiometrie und Reaktionen",
+          "description": "Beherrschen Sie Reaktionsgleichungen, Stöchiometrie, Massen- und Stoffmengenberechnungen sowie die Identifizierung von Reaktionstypen"
+        },
+        "fr": {
+          "name": "Stœchiométrie et réactions",
+          "description": "Classifiez les réactions chimiques, équilibrez les équations et effectuez des calculs stœchiométriques"
+        },
+        "ja": {
+          "name": "化学量論と反応",
+          "description": "モルの概念、反応式のバランス、化学量論計算を学ぶ"
+        },
+        "cs": {
+          "name": "Stechiometrie a chemické reakce",
+          "description": "Naučte se vyčíslovat rovnice, provádět stechiometrické výpočty a klasifikovat chemické reakce"
+        },
+        "hi": {
+          "name": "रासायनिक अभिक्रियाएँ और स्टॉइकियोमेट्री",
+          "description": "रासायनिक अभिक्रियाओं के प्रकार, समीकरण संतुलन और स्टॉइकियोमेट्रिक गणनाएँ सीखें"
+        },
+        "ar": {
+          "name": "القياس الكيميائي والتفاعلات",
+          "description": "إتقان موازنة المعادلات الكيميائية وحسابات المول والعامل المحدِّد والمردود"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "the-mole-concept",
+          "translations": {
+            "en": {
+              "name": "The Mole Concept",
+              "description": "Understand Avogadro's number and the mole as the bridge between the atomic and macroscopic worlds of chemistry",
+              "keyConcepts": [
+                "Avogadro's number",
+                "Molar mass",
+                "Mole conversions",
+                "Percent composition",
+                "Empirical and molecular formulas"
+              ]
+            },
+            "ru": {
+              "name": "Понятие моля",
+              "description": "Разберитесь в числе Авогадро и моле как связующем звене между атомным и макроскопическим мирами химии",
+              "keyConcepts": [
+                "Число Авогадро",
+                "Молярная масса",
+                "Расчёты с молями",
+                "Процентный состав",
+                "Эмпирическая и молекулярная формулы"
+              ]
+            },
+            "zh": {
+              "name": "摩尔概念",
+              "description": "理解阿伏伽德罗常数和摩尔作为原子世界与宏观世界之间的桥梁",
+              "keyConcepts": [
+                "阿伏伽德罗常数",
+                "摩尔质量",
+                "摩尔换算",
+                "质量百分组成",
+                "实验式和分子式"
+              ]
+            },
+            "es": {
+              "name": "El concepto de mol",
+              "description": "Comprenda el número de Avogadro y el mol como puente entre los mundos atómico y macroscópico de la química",
+              "keyConcepts": [
+                "Número de Avogadro",
+                "Masa molar",
+                "Conversiones de moles",
+                "Composición porcentual",
+                "Fórmulas empírica y molecular"
+              ]
+            },
+            "de": {
+              "name": "Das Mol-Konzept",
+              "description": "Verstehen Sie die Avogadro-Zahl und das Mol als Brücke zwischen der atomaren und der makroskopischen Welt der Chemie",
+              "keyConcepts": [
+                "Avogadro-Zahl",
+                "Molare Masse",
+                "Molumrechnungen",
+                "Prozentuale Zusammensetzung",
+                "Empirische und Summenformel"
+              ]
+            },
+            "fr": {
+              "name": "Le concept de mole",
+              "description": "Maîtrisez la mole, le nombre d'Avogadro, la masse molaire et les conversions mole-gramme",
+              "keyConcepts": [
+                "Nombre d'Avogadro",
+                "Masse molaire",
+                "Conversions de moles",
+                "Composition en pourcentage",
+                "Formules empirique et moléculaire"
+              ]
+            },
+            "ja": {
+              "name": "モルの概念",
+              "description": "モル、アボガドロ数、モル質量の計算を理解する",
+              "keyConcepts": [
+                "アボガドロ数",
+                "モル質量",
+                "モル換算",
+                "質量百分率",
+                "実験式と分子式"
+              ]
+            },
+            "cs": {
+              "name": "Molový koncept",
+              "description": "Pochopte Avogadrovo číslo a mol jako most mezi atomárním a makroskopickým světem chemie",
+              "keyConcepts": [
+                "Avogadrova konstanta",
+                "Molární hmotnost",
+                "Přepočty molů",
+                "Procentuální složení",
+                "Empirický a molekulový vzorec"
+              ]
+            },
+            "hi": {
+              "name": "रासायनिक अभिक्रियाओं के प्रकार",
+              "description": "संश्लेषण, अपघटन, विस्थापन, दहन और रेडॉक्स अभिक्रियाएँ",
+              "keyConcepts": [
+                "एवोगैड्रो संख्या",
+                "मोलर द्रव्यमान",
+                "मोल रूपांतरण",
+                "प्रतिशत संघटन",
+                "मूलानुपाती और अणुसूत्र"
+              ]
+            },
+            "ar": {
+              "name": "مفهوم المول",
+              "description": "فهم عدد أفوغادرو والكتلة المولية وتحويلات المول والكتلة والعدد",
+              "keyConcepts": [
+                "عدد أفوجادرو",
+                "الكتلة المولية",
+                "تحويلات المول",
+                "التركيب المئوي",
+                "الصيغة التجريبية والجزيئية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Avogadro's number",
+            "Molar mass",
+            "Mole conversions",
+            "Percent composition",
+            "Empirical and molecular formulas"
+          ]
+        },
+        {
+          "id": "balancing-chemical-equations",
+          "translations": {
+            "en": {
+              "name": "Balancing Chemical Equations",
+              "description": "Apply the law of conservation of mass to balance chemical equations and interpret their stoichiometric meaning",
+              "keyConcepts": [
+                "Conservation of mass",
+                "Coefficients",
+                "Stoichiometric ratios",
+                "Balancing by inspection",
+                "Net ionic equations"
+              ]
+            },
+            "ru": {
+              "name": "Уравнивание химических уравнений",
+              "description": "Применяйте закон сохранения массы для уравнивания химических уравнений и интерпретируйте их стехиометрический смысл",
+              "keyConcepts": [
+                "Закон сохранения массы",
+                "Коэффициенты",
+                "Стехиометрические соотношения",
+                "Подбор коэффициентов",
+                "Суммарные ионные уравнения"
+              ]
+            },
+            "zh": {
+              "name": "配平化学方程式",
+              "description": "运用质量守恒定律配平化学方程式，并解读其化学计量含义",
+              "keyConcepts": [
+                "质量守恒定律",
+                "系数",
+                "化学计量比",
+                "观察法配平",
+                "净离子方程式"
+              ]
+            },
+            "es": {
+              "name": "Balanceo de ecuaciones químicas",
+              "description": "Aplique la ley de conservación de la masa para balancear ecuaciones químicas e interprete su significado estequiométrico",
+              "keyConcepts": [
+                "Conservación de la masa",
+                "Coeficientes",
+                "Relaciones estequiométricas",
+                "Balanceo por inspección",
+                "Ecuaciones iónicas netas"
+              ]
+            },
+            "de": {
+              "name": "Ausgleichen chemischer Gleichungen",
+              "description": "Wenden Sie das Gesetz der Massenerhaltung an, um chemische Gleichungen auszugleichen und ihre stöchiometrische Bedeutung zu interpretieren",
+              "keyConcepts": [
+                "Massenerhaltungssatz",
+                "Koeffizienten",
+                "Stöchiometrische Verhältnisse",
+                "Ausgleichen durch Inspektion",
+                "Netto-Ionengleichungen"
+              ]
+            },
+            "fr": {
+              "name": "Équilibrage des équations chimiques",
+              "description": "Apprenez à équilibrer les équations chimiques en respectant la conservation de la masse",
+              "keyConcepts": [
+                "Conservation de la masse",
+                "Coefficients",
+                "Rapports stœchiométriques",
+                "Équilibrage par inspection",
+                "Équations ioniques nettes"
+              ]
+            },
+            "ja": {
+              "name": "化学反応式のバランス",
+              "description": "化学反応式の書き方と係数の付け方を習得する",
+              "keyConcepts": [
+                "質量保存の法則",
+                "係数",
+                "化学量論比",
+                "目視による平衡",
+                "正味イオン方程式"
+              ]
+            },
+            "cs": {
+              "name": "Vyčíslování chemických rovnic",
+              "description": "Aplikujte zákon zachování hmotnosti k vyčíslování chemických rovnic a interpretujte jejich stechiometrický význam",
+              "keyConcepts": [
+                "Zákon zachování hmotnosti",
+                "Koeficienty",
+                "Stechiometrické poměry",
+                "Vyčíslování inspekcí",
+                "Čisté iontové rovnice"
+              ]
+            },
+            "hi": {
+              "name": "रासायनिक समीकरण संतुलित करना",
+              "description": "द्रव्यमान संरक्षण और रासायनिक समीकरणों को संतुलित करने की विधियाँ",
+              "keyConcepts": [
+                "द्रव्यमान संरक्षण",
+                "गुणांक",
+                "रससमीकरणमितीय अनुपात",
+                "निरीक्षण द्वारा संतुलन",
+                "नेट आयनिक समीकरण"
+              ]
+            },
+            "ar": {
+              "name": "موازنة المعادلات الكيميائية",
+              "description": "تعلُّم موازنة المعادلات الكيميائية بالطريقة التقليدية",
+              "keyConcepts": [
+                "حفظ الكتلة",
+                "المعاملات",
+                "النسب الستويكيومترية",
+                "الموازنة بالفحص",
+                "المعادلات الأيونية الصافية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Conservation of mass",
+            "Coefficients",
+            "Stoichiometric ratios",
+            "Balancing by inspection",
+            "Net ionic equations"
+          ]
+        },
+        {
+          "id": "types-of-chemical-reactions",
+          "translations": {
+            "en": {
+              "name": "Types of Chemical Reactions",
+              "description": "Classify reactions as synthesis, decomposition, single replacement, double replacement, and combustion, and predict products",
+              "keyConcepts": [
+                "Synthesis reactions",
+                "Decomposition reactions",
+                "Single replacement",
+                "Double replacement",
+                "Combustion reactions",
+                "Activity series"
+              ]
+            },
+            "ru": {
+              "name": "Типы химических реакций",
+              "description": "Классифицируйте реакции как синтез, разложение, замещение, обмен и горение и предсказывайте продукты",
+              "keyConcepts": [
+                "Реакции синтеза",
+                "Реакции разложения",
+                "Реакции замещения",
+                "Реакции обмена",
+                "Реакции горения",
+                "Ряд активности"
+              ]
+            },
+            "zh": {
+              "name": "化学反应类型",
+              "description": "将反应分类为合成反应、分解反应、单取代反应、双取代反应和燃烧反应，并预测产物",
+              "keyConcepts": [
+                "合成反应",
+                "分解反应",
+                "单置换反应",
+                "双置换反应",
+                "燃烧反应",
+                "活动性序列"
+              ]
+            },
+            "es": {
+              "name": "Tipos de reacciones químicas",
+              "description": "Clasifique las reacciones como síntesis, descomposición, sustitución simple, sustitución doble y combustión, y prediga los productos",
+              "keyConcepts": [
+                "Reacciones de síntesis",
+                "Reacciones de descomposición",
+                "Sustitución simple",
+                "Sustitución doble",
+                "Reacciones de combustión",
+                "Serie de actividad"
+              ]
+            },
+            "de": {
+              "name": "Typen chemischer Reaktionen",
+              "description": "Klassifizieren Sie Reaktionen in Synthese-, Zersetzungs-, Verdrängungsreaktionen und Verbrennungsreaktionen und sagen Sie Reaktionsprodukte vorher",
+              "keyConcepts": [
+                "Synthesereaktionen",
+                "Zersetzungsreaktionen",
+                "Einfache Substitution",
+                "Doppelte Substitution",
+                "Verbrennungsreaktionen",
+                "Aktivitätsreihe"
+              ]
+            },
+            "fr": {
+              "name": "Types de réactions chimiques",
+              "description": "Identifiez les réactions de synthèse, de décomposition, de substitution, de combustion et d'oxydoréduction",
+              "keyConcepts": [
+                "Réactions de synthèse",
+                "Réactions de décomposition",
+                "Substitution simple",
+                "Substitution double",
+                "Réactions de combustion",
+                "Série d'activité"
+              ]
+            },
+            "ja": {
+              "name": "化学反応の種類",
+              "description": "合成、分解、置換、複分解反応の分類を学ぶ",
+              "keyConcepts": [
+                "合成反応",
+                "分解反応",
+                "単置換反応",
+                "複置換反応",
+                "燃焼反応",
+                "活動度列"
+              ]
+            },
+            "cs": {
+              "name": "Typy chemických reakcí",
+              "description": "Klasifikujte reakce jako syntézu, rozklad, jednoduchou záměnu, dvojitou záměnu a spalování a předvídejte produkty",
+              "keyConcepts": [
+                "Syntézní reakce",
+                "Rozkladné reakce",
+                "Jednoduché zástupné reakce",
+                "Podvojné zástupné reakce",
+                "Spalovací reakce",
+                "Řada reaktivity"
+              ]
+            },
+            "hi": {
+              "name": "मोल अवधारणा",
+              "description": "आवोगाद्रो संख्या, मोलर द्रव्यमान और मोल रूपांतरण",
+              "keyConcepts": [
+                "संश्लेषण अभिक्रियाएँ",
+                "विघटन अभिक्रियाएँ",
+                "एकल विस्थापन",
+                "द्विविस्थापन",
+                "दहन अभिक्रियाएँ",
+                "सक्रियता श्रेणी"
+              ]
+            },
+            "ar": {
+              "name": "أنواع التفاعلات الكيميائية",
+              "description": "تصنيف التفاعلات الرئيسية: التركيب والتحلل والإحلال والاحتراق",
+              "keyConcepts": [
+                "تفاعلات التركيب",
+                "تفاعلات التحلل",
+                "الإحلال البسيط",
+                "الإحلال المزدوج",
+                "تفاعلات الاحتراق",
+                "سلسلة النشاط"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Synthesis reactions",
+            "Decomposition reactions",
+            "Single replacement",
+            "Double replacement",
+            "Combustion reactions",
+            "Activity series"
+          ]
+        },
+        {
+          "id": "limiting-reagents",
+          "translations": {
+            "en": {
+              "name": "Limiting Reagents",
+              "description": "Identify the limiting reagent in a reaction and calculate the theoretical yield of products",
+              "keyConcepts": [
+                "Limiting reagent",
+                "Excess reagent",
+                "Theoretical yield",
+                "Mole-to-mole calculations"
+              ]
+            },
+            "ru": {
+              "name": "Лимитирующие реагенты",
+              "description": "Определяйте лимитирующий реагент в реакции и рассчитывайте теоретический выход продуктов",
+              "keyConcepts": [
+                "Лимитирующий реагент",
+                "Избыточный реагент",
+                "Теоретический выход",
+                "Расчёты «моль-моль»"
+              ]
+            },
+            "zh": {
+              "name": "限量试剂",
+              "description": "确定反应中的限量试剂，计算产物的理论产量",
+              "keyConcepts": [
+                "限量试剂",
+                "过量试剂",
+                "理论产率",
+                "摩尔-摩尔计算"
+              ]
+            },
+            "es": {
+              "name": "Reactivos limitantes",
+              "description": "Identifique el reactivo limitante en una reacción y calcule el rendimiento teórico de los productos",
+              "keyConcepts": [
+                "Reactivo limitante",
+                "Reactivo en exceso",
+                "Rendimiento teórico",
+                "Cálculos mol a mol"
+              ]
+            },
+            "de": {
+              "name": "Limitierende Reagenzien",
+              "description": "Identifizieren Sie das limitierende Reagenz einer Reaktion und berechnen Sie die theoretische Ausbeute der Produkte",
+              "keyConcepts": [
+                "Limitierender Reaktant",
+                "Überschüssiger Reaktant",
+                "Theoretische Ausbeute",
+                "Mol-zu-Mol-Berechnungen"
+              ]
+            },
+            "fr": {
+              "name": "Réactifs limitants",
+              "description": "Déterminez le réactif limitant et calculez la quantité de produit formé dans une réaction",
+              "keyConcepts": [
+                "Réactif limitant",
+                "Réactif en excès",
+                "Rendement théorique",
+                "Calculs mole à mole"
+              ]
+            },
+            "ja": {
+              "name": "制限試薬",
+              "description": "制限試薬の決定方法と理論収率の計算を理解する",
+              "keyConcepts": [
+                "制限試薬",
+                "過剰試薬",
+                "理論収量",
+                "モル比計算"
+              ]
+            },
+            "cs": {
+              "name": "Limitující reaktanty",
+              "description": "Identifikujte limitující reaktant v reakci a vypočtěte teoretický výtěžek produktů",
+              "keyConcepts": [
+                "Limitující činidlo",
+                "Přebytkové činidlo",
+                "Teoretický výtěžek",
+                "Výpočty mol na mol"
+              ]
+            },
+            "hi": {
+              "name": "स्टॉइकियोमेट्री गणनाएँ",
+              "description": "सीमांत अभिकर्मक, प्रतिशत उत्पाद और गणना विधियाँ",
+              "keyConcepts": [
+                "सीमांत अभिकर्मक",
+                "अधिक अभिकर्मक",
+                "सैद्धांतिक लब्धि",
+                "मोल-से-मोल गणना"
+              ]
+            },
+            "ar": {
+              "name": "العامل المحدِّد",
+              "description": "تحديد العامل المحدِّد والفائض وحساب كمية النواتج",
+              "keyConcepts": [
+                "المادة المحددة للتفاعل",
+                "المادة الزائدة",
+                "الناتج النظري",
+                "حسابات المول إلى المول"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Limiting reagent",
+            "Excess reagent",
+            "Theoretical yield",
+            "Mole-to-mole calculations"
+          ]
+        },
+        {
+          "id": "percent-yield-and-solution-stoichiometry",
+          "translations": {
+            "en": {
+              "name": "Percent Yield & Solution Stoichiometry",
+              "description": "Calculate percent yield from experimental data and apply stoichiometry to reactions occurring in aqueous solution",
+              "keyConcepts": [
+                "Percent yield",
+                "Actual yield",
+                "Molarity",
+                "Dilution calculations",
+                "Titration basics"
+              ]
+            },
+            "ru": {
+              "name": "Процентный выход и стехиометрия растворов",
+              "description": "Рассчитывайте процентный выход по экспериментальным данным и применяйте стехиометрию к реакциям в водном растворе",
+              "keyConcepts": [
+                "Процентный выход",
+                "Фактический выход",
+                "Молярность",
+                "Расчёты разбавления",
+                "Основы титрования"
+              ]
+            },
+            "zh": {
+              "name": "百分产率与溶液计量",
+              "description": "根据实验数据计算百分产率，并将化学计量学应用于溶液中的反应",
+              "keyConcepts": [
+                "百分产率",
+                "实际产率",
+                "摩尔浓度",
+                "稀释计算",
+                "滴定基础"
+              ]
+            },
+            "es": {
+              "name": "Rendimiento porcentual y estequiometría de soluciones",
+              "description": "Calcule el rendimiento porcentual a partir de datos experimentales y aplique la estequiometría a reacciones en solución acuosa",
+              "keyConcepts": [
+                "Rendimiento porcentual",
+                "Rendimiento real",
+                "Molaridad",
+                "Cálculos de dilución",
+                "Fundamentos de titulación"
+              ]
+            },
+            "de": {
+              "name": "Prozentuale Ausbeute und Lösungsstöchiometrie",
+              "description": "Berechnen Sie die prozentuale Ausbeute aus experimentellen Daten und wenden Sie Stöchiometrie auf Reaktionen in wässriger Lösung an",
+              "keyConcepts": [
+                "Prozentuale Ausbeute",
+                "Tatsächliche Ausbeute",
+                "Molarität",
+                "Verdünnungsberechnungen",
+                "Titrations-Grundlagen"
+              ]
+            },
+            "fr": {
+              "name": "Rendement et stœchiométrie en solution",
+              "description": "Calculez le rendement théorique et réel, et effectuez des calculs de stœchiométrie en solution",
+              "keyConcepts": [
+                "Rendement en pourcentage",
+                "Rendement réel",
+                "Molarité",
+                "Calculs de dilution",
+                "Bases du titrage"
+              ]
+            },
+            "ja": {
+              "name": "百分率収率と溶液の化学量論",
+              "description": "実際の収率の計算と溶液中の化学量論を学ぶ",
+              "keyConcepts": [
+                "収率",
+                "実収量",
+                "モル濃度",
+                "希釈計算",
+                "滴定の基礎"
+              ]
+            },
+            "cs": {
+              "name": "Procentuální výtěžek a stechiometrie roztoků",
+              "description": "Vypočtěte procentuální výtěžek z experimentálních dat a aplikujte stechiometrii na reakce ve vodném roztoku",
+              "keyConcepts": [
+                "Procentuální výtěžek",
+                "Skutečný výtěžek",
+                "Molarita",
+                "Výpočty ředění",
+                "Základy titrace"
+              ]
+            },
+            "hi": {
+              "name": "विलयन स्टॉइकियोमेट्री",
+              "description": "मोलरता, तनुकरण और विलयन अभिक्रियाओं की गणनाएँ",
+              "keyConcepts": [
+                "प्रतिशत लब्धि",
+                "वास्तविक लब्धि",
+                "मोलरता",
+                "तनुकरण गणना",
+                "अनुमापन की मूल बातें"
+              ]
+            },
+            "ar": {
+              "name": "المردود المئوي وقياس المحاليل الكيميائي",
+              "description": "حساب المردود النظري والفعلي والمئوي وإجراء حسابات المحاليل",
+              "keyConcepts": [
+                "نسبة الناتج المئوية",
+                "الناتج الفعلي",
+                "المولارية",
+                "حسابات التخفيف",
+                "أساسيات المعايرة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Percent yield",
+            "Actual yield",
+            "Molarity",
+            "Dilution calculations",
+            "Titration basics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "states-of-matter-and-solutions",
+      "translations": {
+        "en": {
+          "name": "States of Matter & Solutions",
+          "description": "Investigate the behavior of gases, liquids, and solids, and understand how intermolecular forces govern phase transitions and solution properties"
+        },
+        "ru": {
+          "name": "Агрегатные состояния и растворы",
+          "description": "Исследуйте поведение газов, жидкостей и твёрдых тел и поймите, как межмолекулярные силы управляют фазовыми переходами и свойствами растворов"
+        },
+        "zh": {
+          "name": "物质状态与溶液",
+          "description": "研究气体、液体和固体的行为，理解分子间作用力如何控制相变和溶液性质"
+        },
+        "es": {
+          "name": "Estados de la materia y soluciones",
+          "description": "Investigue el comportamiento de gases, líquidos y sólidos, y comprenda cómo las fuerzas intermoleculares rigen las transiciones de fase y las propiedades de las soluciones"
+        },
+        "de": {
+          "name": "Aggregatzustände und Lösungen",
+          "description": "Untersuchen Sie das Verhalten von Gasen, Flüssigkeiten und Feststoffen und verstehen Sie, wie intermolekulare Kräfte Phasenübergänge und Lösungseigenschaften bestimmen"
+        },
+        "fr": {
+          "name": "États de la matière et solutions",
+          "description": "Étudiez les propriétés des gaz, des liquides et des solides, les lois des gaz et le comportement des solutions"
+        },
+        "ja": {
+          "name": "物質の状態と溶液",
+          "description": "気体の法則、分子間力、溶液の性質を学ぶ"
+        },
+        "cs": {
+          "name": "Skupenství hmoty a roztoky",
+          "description": "Prozkoumejte vlastnosti plynů, kapalin a pevných látek a pochopte chování roztoků"
+        },
+        "hi": {
+          "name": "पदार्थ की अवस्थाएँ",
+          "description": "गैसों, द्रवों और ठोसों के गुणों और व्यवहार का अध्ययन करें"
+        },
+        "ar": {
+          "name": "حالات المادة والمحاليل",
+          "description": "دراسة سلوك الغازات وخصائص السوائل والمواد الصلبة وكيمياء المحاليل"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "gas-laws",
+          "translations": {
+            "en": {
+              "name": "Gas Laws",
+              "description": "Apply Boyle's, Charles's, Avogadro's, and the ideal gas law to solve problems involving gas behavior under varying conditions",
+              "keyConcepts": [
+                "Boyle's law",
+                "Charles's law",
+                "Avogadro's law",
+                "Ideal gas law (PV=nRT)",
+                "Dalton's law of partial pressures",
+                "Gas stoichiometry"
+              ]
+            },
+            "ru": {
+              "name": "Газовые законы",
+              "description": "Применяйте законы Бойля, Шарля, Авогадро и уравнение идеального газа для решения задач о поведении газов при различных условиях",
+              "keyConcepts": [
+                "Закон Бойля",
+                "Закон Шарля",
+                "Закон Авогадро",
+                "Уравнение идеального газа (PV=nRT)",
+                "Закон парциальных давлений Дальтона",
+                "Стехиометрия газов"
+              ]
+            },
+            "zh": {
+              "name": "气体定律",
+              "description": "运用波义耳定律、查理定律、阿伏伽德罗定律和理想气体方程求解不同条件下的气体行为问题",
+              "keyConcepts": [
+                "波义耳定律",
+                "查理定律",
+                "阿伏伽德罗定律",
+                "理想气体定律（PV=nRT）",
+                "道尔顿分压定律",
+                "气体化学计量"
+              ]
+            },
+            "es": {
+              "name": "Leyes de los gases",
+              "description": "Aplique las leyes de Boyle, Charles, Avogadro y la ley del gas ideal para resolver problemas de comportamiento de gases en distintas condiciones",
+              "keyConcepts": [
+                "Ley de Boyle",
+                "Ley de Charles",
+                "Ley de Avogadro",
+                "Ley del gas ideal (PV=nRT)",
+                "Ley de presiones parciales de Dalton",
+                "Estequiometría de gases"
+              ]
+            },
+            "de": {
+              "name": "Gasgesetze",
+              "description": "Wenden Sie die Gesetze von Boyle, Charles und Avogadro sowie das ideale Gasgesetz zur Lösung von Aufgaben zum Gasverhalten unter verschiedenen Bedingungen an",
+              "keyConcepts": [
+                "Gesetz von Boyle",
+                "Gesetz von Charles",
+                "Gesetz von Avogadro",
+                "Ideales Gasgesetz (PV=nRT)",
+                "Daltons Gesetz der Partialdrücke",
+                "Gasstöchiometrie"
+              ]
+            },
+            "fr": {
+              "name": "Lois des gaz",
+              "description": "Maîtrisez les lois de Boyle, Charles, Avogadro et la loi des gaz parfaits",
+              "keyConcepts": [
+                "Loi de Boyle",
+                "Loi de Charles",
+                "Loi d'Avogadro",
+                "Loi des gaz parfaits (PV=nRT)",
+                "Loi des pressions partielles de Dalton",
+                "Stœchiométrie des gaz"
+              ]
+            },
+            "ja": {
+              "name": "気体の法則",
+              "description": "ボイル、シャルル、理想気体の法則と計算を理解する",
+              "keyConcepts": [
+                "ボイルの法則",
+                "シャルルの法則",
+                "アボガドロの法則",
+                "理想気体の状態方程式（PV=nRT）",
+                "ドルトンの分圧の法則",
+                "気体の化学量論"
+              ]
+            },
+            "cs": {
+              "name": "Plynové zákony",
+              "description": "Pochopte Boyleův, Charlesův a Avogadrův zákon a rovnici ideálního plynu",
+              "keyConcepts": [
+                "Boyleův zákon",
+                "Charlesův zákon",
+                "Avogadrův zákon",
+                "Stavová rovnice ideálního plynu (PV=nRT)",
+                "Daltonův zákon parciálních tlaků",
+                "Stechiometrie plynů"
+              ]
+            },
+            "hi": {
+              "name": "गैस नियम",
+              "description": "बॉयल, चार्ल्स, आदर्श गैस नियम और गैस गणनाएँ",
+              "keyConcepts": [
+                "बॉयल का नियम",
+                "चार्ल्स का नियम",
+                "एवोगैड्रो का नियम",
+                "आदर्श गैस नियम (PV=nRT)",
+                "डाल्टन का आंशिक दाब नियम",
+                "गैस रससमीकरणमिति"
+              ]
+            },
+            "ar": {
+              "name": "قوانين الغازات",
+              "description": "إتقان قوانين بويل وشارل وأفوغادرو وقانون الغاز المثالي وقانون دالتون",
+              "keyConcepts": [
+                "قانون بويل",
+                "قانون شارل",
+                "قانون أفوجادرو",
+                "قانون الغاز المثالي (PV=nRT)",
+                "قانون دالتون للضغوط الجزئية",
+                "ستويكيومتريا الغازات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Boyle's law",
+            "Charles's law",
+            "Avogadro's law",
+            "Ideal gas law (PV=nRT)",
+            "Dalton's law of partial pressures",
+            "Gas stoichiometry"
+          ]
+        },
+        {
+          "id": "intermolecular-forces",
+          "translations": {
+            "en": {
+              "name": "Intermolecular Forces",
+              "description": "Identify and compare London dispersion forces, dipole-dipole interactions, and hydrogen bonding, and relate them to physical properties",
+              "keyConcepts": [
+                "London dispersion forces",
+                "Dipole-dipole interactions",
+                "Hydrogen bonding",
+                "Ion-dipole forces",
+                "Boiling and melting points"
+              ]
+            },
+            "ru": {
+              "name": "Межмолекулярные силы",
+              "description": "Определяйте и сравнивайте дисперсионные силы Лондона, диполь-дипольные взаимодействия и водородные связи и связывайте их с физическими свойствами",
+              "keyConcepts": [
+                "Дисперсионные силы Лондона",
+                "Диполь-дипольные взаимодействия",
+                "Водородная связь",
+                "Ион-дипольные силы",
+                "Температуры кипения и плавления"
+              ]
+            },
+            "zh": {
+              "name": "分子间作用力",
+              "description": "识别并比较伦敦色散力、偶极-偶极相互作用和氢键，并将其与物理性质联系起来",
+              "keyConcepts": [
+                "伦敦色散力",
+                "偶极-偶极相互作用",
+                "氢键",
+                "离子-偶极力",
+                "沸点和熔点"
+              ]
+            },
+            "es": {
+              "name": "Fuerzas intermoleculares",
+              "description": "Identifique y compare las fuerzas de dispersión de London, las interacciones dipolo-dipolo y los puentes de hidrógeno, y relaciónelos con las propiedades físicas",
+              "keyConcepts": [
+                "Fuerzas de dispersión de London",
+                "Interacciones dipolo-dipolo",
+                "Enlace de hidrógeno",
+                "Fuerzas ion-dipolo",
+                "Puntos de ebullición y fusión"
+              ]
+            },
+            "de": {
+              "name": "Intermolekulare Kräfte",
+              "description": "Verstehen Sie Wasserstoffbrückenbindungen, Dipol-Dipol-Wechselwirkungen und Londoner Dispersionskräfte und ihre Auswirkungen auf physikalische Eigenschaften",
+              "keyConcepts": [
+                "London-Dispersionskräfte",
+                "Dipol-Dipol-Wechselwirkungen",
+                "Wasserstoffbrückenbindung",
+                "Ion-Dipol-Kräfte",
+                "Siede- und Schmelzpunkte"
+              ]
+            },
+            "fr": {
+              "name": "Forces intermoléculaires",
+              "description": "Étudiez les forces de London, les interactions dipôle-dipôle et les liaisons hydrogène",
+              "keyConcepts": [
+                "Forces de dispersion de London",
+                "Interactions dipôle-dipôle",
+                "Liaison hydrogène",
+                "Forces ion-dipôle",
+                "Points d'ébullition et de fusion"
+              ]
+            },
+            "ja": {
+              "name": "分子間力",
+              "description": "水素結合、双極子相互作用、分散力の種類と強さを学ぶ",
+              "keyConcepts": [
+                "ロンドン分散力",
+                "双極子-双極子相互作用",
+                "水素結合",
+                "イオン-双極子力",
+                "沸点と融点"
+              ]
+            },
+            "cs": {
+              "name": "Mezimolekulární síly",
+              "description": "Identifikujte a porovnejte londýnské disperzní síly, dipól-dipól interakce a vodíkové vazby a vztáhněte je k fyzikálním vlastnostem",
+              "keyConcepts": [
+                "Londonovy disperzní síly",
+                "Dipól-dipólové interakce",
+                "Vodíková vazba",
+                "Iont-dipólové síly",
+                "Body varu a tání"
+              ]
+            },
+            "hi": {
+              "name": "गतिज आणविक सिद्धांत",
+              "description": "गैसों का गतिज सिद्धांत और अणुओं की गति",
+              "keyConcepts": [
+                "लंदन परिक्षेपण बल",
+                "द्विध्रुव-द्विध्रुव अन्योन्यक्रिया",
+                "हाइड्रोजन बंधन",
+                "आयन-द्विध्रुव बल",
+                "क्वथनांक और गलनांक"
+              ]
+            },
+            "ar": {
+              "name": "القوى بين الجزيئية",
+              "description": "دراسة قوى فان دير فالس والروابط الهيدروجينية وتأثيرها على الخصائص الفيزيائية",
+              "keyConcepts": [
+                "قوى تشتت لندن",
+                "التفاعلات ثنائية القطب",
+                "الرابطة الهيدروجينية",
+                "قوى أيون-ثنائي القطب",
+                "درجتا الغليان والانصهار"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "London dispersion forces",
+            "Dipole-dipole interactions",
+            "Hydrogen bonding",
+            "Ion-dipole forces",
+            "Boiling and melting points"
+          ]
+        },
+        {
+          "id": "phase-diagrams-and-changes",
+          "translations": {
+            "en": {
+              "name": "Phase Diagrams & Changes",
+              "description": "Read and interpret phase diagrams, and understand the energy changes involved in phase transitions",
+              "keyConcepts": [
+                "Phase diagram",
+                "Triple point",
+                "Critical point",
+                "Heat of fusion",
+                "Heat of vaporization",
+                "Heating curves"
+              ]
+            },
+            "ru": {
+              "name": "Фазовые диаграммы и превращения",
+              "description": "Читайте и интерпретируйте фазовые диаграммы и понимайте энергетические изменения при фазовых переходах",
+              "keyConcepts": [
+                "Фазовая диаграмма",
+                "Тройная точка",
+                "Критическая точка",
+                "Теплота плавления",
+                "Теплота парообразования",
+                "Кривые нагревания"
+              ]
+            },
+            "zh": {
+              "name": "相图与相变",
+              "description": "阅读和解读相图，理解相变过程中的能量变化",
+              "keyConcepts": [
+                "相图",
+                "三相点",
+                "临界点",
+                "熔化热",
+                "汽化热",
+                "加热曲线"
+              ]
+            },
+            "es": {
+              "name": "Diagramas de fase y cambios de fase",
+              "description": "Lea e interprete diagramas de fase y comprenda los cambios de energía involucrados en las transiciones de fase",
+              "keyConcepts": [
+                "Diagrama de fases",
+                "Punto triple",
+                "Punto crítico",
+                "Calor de fusión",
+                "Calor de vaporización",
+                "Curvas de calentamiento"
+              ]
+            },
+            "de": {
+              "name": "Phasendiagramme und Phasenübergänge",
+              "description": "Lesen und interpretieren Sie Phasendiagramme und verstehen Sie die Energieänderungen bei Phasenübergängen",
+              "keyConcepts": [
+                "Phasendiagramm",
+                "Tripelpunkt",
+                "Kritischer Punkt",
+                "Schmelzwärme",
+                "Verdampfungswärme",
+                "Heizkurven"
+              ]
+            },
+            "fr": {
+              "name": "Diagrammes de phase et changements d'état",
+              "description": "Explorez les diagrammes de phase, les points de fusion et d'ébullition et les transitions de phase",
+              "keyConcepts": [
+                "Diagramme de phase",
+                "Point triple",
+                "Point critique",
+                "Chaleur de fusion",
+                "Chaleur de vaporisation",
+                "Courbes de chauffage"
+              ]
+            },
+            "ja": {
+              "name": "相図と状態変化",
+              "description": "相図の読み方と物質の状態変化を理解する",
+              "keyConcepts": [
+                "相図",
+                "三重点",
+                "臨界点",
+                "融解熱",
+                "蒸発熱",
+                "加熱曲線"
+              ]
+            },
+            "cs": {
+              "name": "Fázové diagramy a přeměny",
+              "description": "Čtěte a interpretujte fázové diagramy a pochopte energetické změny při fázových přeměnách",
+              "keyConcepts": [
+                "Fázový diagram",
+                "Trojný bod",
+                "Kritický bod",
+                "Skupenské teplo tání",
+                "Skupenské teplo varu",
+                "Ohřívací křivky"
+              ]
+            },
+            "hi": {
+              "name": "द्रव और ठोस",
+              "description": "द्रवों और ठोसों के गुण, क्रिस्टलीय संरचना",
+              "keyConcepts": [
+                "प्रावस्था आरेख",
+                "त्रिक बिंदु",
+                "क्रांतिक बिंदु",
+                "संगलन ऊष्मा",
+                "वाष्पीकरण ऊष्मा",
+                "तापन वक्र"
+              ]
+            },
+            "ar": {
+              "name": "مخططات الطور وتحولاته",
+              "description": "فهم مخططات الطور وتحولات المادة بين الحالات الصلبة والسائلة والغازية",
+              "keyConcepts": [
+                "مخطط الأطوار",
+                "النقطة الثلاثية",
+                "النقطة الحرجة",
+                "حرارة الانصهار",
+                "حرارة التبخر",
+                "منحنيات التسخين"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Phase diagram",
+            "Triple point",
+            "Critical point",
+            "Heat of fusion",
+            "Heat of vaporization",
+            "Heating curves"
+          ]
+        },
+        {
+          "id": "solubility-and-concentration",
+          "translations": {
+            "en": {
+              "name": "Solubility & Concentration",
+              "description": "Understand factors affecting solubility and express solution concentrations using molarity, molality, and other units",
+              "keyConcepts": [
+                "Solubility rules",
+                "Molarity",
+                "Molality",
+                "Mole fraction",
+                "Like dissolves like"
+              ]
+            },
+            "ru": {
+              "name": "Растворимость и концентрация",
+              "description": "Разберитесь в факторах, влияющих на растворимость, и выражайте концентрации растворов в молярности, моляльности и других единицах",
+              "keyConcepts": [
+                "Правила растворимости",
+                "Молярность",
+                "Моляльность",
+                "Мольная доля",
+                "Подобное растворяет подобное"
+              ]
+            },
+            "zh": {
+              "name": "溶解度与浓度",
+              "description": "理解影响溶解度的因素，用摩尔浓度、质量摩尔浓度等单位表示溶液浓度",
+              "keyConcepts": [
+                "溶解度规则",
+                "摩尔浓度",
+                "质量摩尔浓度",
+                "摩尔分数",
+                "相似相溶"
+              ]
+            },
+            "es": {
+              "name": "Solubilidad y concentración",
+              "description": "Comprenda los factores que afectan la solubilidad y exprese las concentraciones de las soluciones en molaridad, molalidad y otras unidades",
+              "keyConcepts": [
+                "Reglas de solubilidad",
+                "Molaridad",
+                "Molalidad",
+                "Fracción molar",
+                "Semejante disuelve a semejante"
+              ]
+            },
+            "de": {
+              "name": "Löslichkeit und Konzentration",
+              "description": "Verstehen Sie die Faktoren, die die Löslichkeit beeinflussen, und drücken Sie Konzentrationen mithilfe von Molarität, Molalität und anderen Einheiten aus",
+              "keyConcepts": [
+                "Löslichkeitsregeln",
+                "Molarität",
+                "Molalität",
+                "Molenbruch",
+                "Gleiches löst Gleiches"
+              ]
+            },
+            "fr": {
+              "name": "Solubilité et concentration",
+              "description": "Apprenez les processus de dissolution, les unités de concentration et les facteurs affectant la solubilité",
+              "keyConcepts": [
+                "Règles de solubilité",
+                "Molarité",
+                "Molalité",
+                "Fraction molaire",
+                "Le semblable dissout le semblable"
+              ]
+            },
+            "ja": {
+              "name": "溶解度と濃度",
+              "description": "溶解度の要因とモル濃度などの濃度表現を学ぶ",
+              "keyConcepts": [
+                "溶解度のルール",
+                "モル濃度",
+                "質量モル濃度",
+                "モル分率",
+                "似たものは似たものを溶かす"
+              ]
+            },
+            "cs": {
+              "name": "Rozpustnost a koncentrace",
+              "description": "Pochopte faktory ovlivňující rozpustnost a vyjadřujte koncentrace roztoků pomocí molarity, molality a dalších jednotek",
+              "keyConcepts": [
+                "Pravidla rozpustnosti",
+                "Molarita",
+                "Molalita",
+                "Molární zlomek",
+                "Podobné rozpouští podobné"
+              ]
+            },
+            "hi": {
+              "name": "प्रावस्था परिवर्तन",
+              "description": "गलनांक, क्वथनांक, वाष्पीकरण और प्रावस्था आरेख",
+              "keyConcepts": [
+                "विलेयता नियम",
+                "मोलरता",
+                "मोललता",
+                "मोल भिन्न",
+                "समान समान को घोलता है"
+              ]
+            },
+            "ar": {
+              "name": "الذوبانية والتركيز",
+              "description": "تعلُّم العوامل المؤثرة في الذوبانية وطرق التعبير عن التركيز وحسابات التخفيف",
+              "keyConcepts": [
+                "قواعد الذوبانية",
+                "المولارية",
+                "المولالية",
+                "الكسر المولي",
+                "المثل يذيب المثل"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Solubility rules",
+            "Molarity",
+            "Molality",
+            "Mole fraction",
+            "Like dissolves like"
+          ]
+        },
+        {
+          "id": "colligative-properties",
+          "translations": {
+            "en": {
+              "name": "Colligative Properties",
+              "description": "Explore how dissolved solute particles affect boiling point, freezing point, vapor pressure, and osmotic pressure of solutions",
+              "keyConcepts": [
+                "Boiling point elevation",
+                "Freezing point depression",
+                "Vapor pressure lowering",
+                "Osmotic pressure",
+                "Van't Hoff factor"
+              ]
+            },
+            "ru": {
+              "name": "Коллигативные свойства",
+              "description": "Изучите, как растворённые частицы влияют на температуру кипения, температуру замерзания, давление пара и осмотическое давление растворов",
+              "keyConcepts": [
+                "Повышение температуры кипения",
+                "Понижение температуры замерзания",
+                "Понижение давления пара",
+                "Осмотическое давление",
+                "Фактор Вант-Гоффа"
+              ]
+            },
+            "zh": {
+              "name": "依数性",
+              "description": "探索溶解的溶质粒子如何影响溶液的沸点、凝固点、蒸气压和渗透压",
+              "keyConcepts": [
+                "沸点升高",
+                "凝固点下降",
+                "蒸汽压下降",
+                "渗透压",
+                "范特霍夫因子"
+              ]
+            },
+            "es": {
+              "name": "Propiedades coligativas",
+              "description": "Explore cómo las partículas de soluto disueltas afectan el punto de ebullición, el punto de congelación, la presión de vapor y la presión osmótica de las soluciones",
+              "keyConcepts": [
+                "Elevación del punto de ebullición",
+                "Descenso del punto de congelación",
+                "Disminución de la presión de vapor",
+                "Presión osmótica",
+                "Factor de Van't Hoff"
+              ]
+            },
+            "de": {
+              "name": "Kolligative Eigenschaften",
+              "description": "Erkunden Sie, wie gelöste Teilchen den Siedepunkt, Gefrierpunkt, Dampfdruck und osmotischen Druck von Lösungen beeinflussen",
+              "keyConcepts": [
+                "Siedepunktserhöhung",
+                "Gefrierpunktserniedrigung",
+                "Dampfdruckerniedrigung",
+                "Osmotischer Druck",
+                "Van-'t-Hoff-Faktor"
+              ]
+            },
+            "fr": {
+              "name": "Propriétés colligatives",
+              "description": "Étudiez l'abaissement du point de congélation, l'élévation du point d'ébullition, la pression osmotique et l'abaissement de la pression de vapeur",
+              "keyConcepts": [
+                "Élévation du point d'ébullition",
+                "Abaissement du point de congélation",
+                "Abaissement de la pression de vapeur",
+                "Pression osmotique",
+                "Facteur de Van't Hoff"
+              ]
+            },
+            "ja": {
+              "name": "束一的性質",
+              "description": "沸点上昇、凝固点降下、浸透圧など束一的性質を理解する",
+              "keyConcepts": [
+                "沸点上昇",
+                "凝固点降下",
+                "蒸気圧降下",
+                "浸透圧",
+                "ファントホッフ係数"
+              ]
+            },
+            "cs": {
+              "name": "Koligativní vlastnosti",
+              "description": "Prozkoumejte snížení tlaku par, zvýšení bodu varu, snížení bodu tuhnutí a osmotický tlak",
+              "keyConcepts": [
+                "Zvýšení bodu varu",
+                "Snížení bodu tuhnutí",
+                "Snížení tlaku par",
+                "Osmotický tlak",
+                "Van't Hoffův faktor"
+              ]
+            },
+            "hi": {
+              "name": "विलयन और सांद्रता",
+              "description": "विलेयता, सांद्रता इकाइयाँ और अणुसंख्यक गुण",
+              "keyConcepts": [
+                "क्वथनांक उन्नयन",
+                "हिमांक अवनमन",
+                "वाष्प दाब में कमी",
+                "परासरणी दाब",
+                "वांट हॉफ गुणांक"
+              ]
+            },
+            "ar": {
+              "name": "الخصائص التجميعية",
+              "description": "فهم انخفاض نقطة التجمد وارتفاع نقطة الغليان والضغط الأسموزي",
+              "keyConcepts": [
+                "ارتفاع درجة الغليان",
+                "انخفاض درجة التجمد",
+                "انخفاض ضغط البخار",
+                "الضغط الأسموزي",
+                "عامل فانت هوف"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Boiling point elevation",
+            "Freezing point depression",
+            "Vapor pressure lowering",
+            "Osmotic pressure",
+            "Van't Hoff factor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thermochemistry",
+      "translations": {
+        "en": {
+          "name": "Thermochemistry",
+          "description": "Study energy changes in chemical reactions, including enthalpy, calorimetry, and the application of Hess's law"
+        },
+        "ru": {
+          "name": "Термохимия",
+          "description": "Изучите энергетические изменения в химических реакциях, включая энтальпию, калориметрию и применение закона Гесса"
+        },
+        "zh": {
+          "name": "热化学",
+          "description": "研究化学反应中的能量变化，包括焓、量热法和盖斯定律的应用"
+        },
+        "es": {
+          "name": "Termoquímica",
+          "description": "Estudie los cambios de energía en las reacciones químicas, incluyendo entalpía, calorimetría y la aplicación de la ley de Hess"
+        },
+        "de": {
+          "name": "Thermochemie",
+          "description": "Untersuchen Sie die Energieänderungen bei chemischen Reaktionen und beherrschen Sie kalorimetrische Berechnungen und den Satz von Hess"
+        },
+        "fr": {
+          "name": "Thermochimie",
+          "description": "Explorez les échanges d'énergie dans les réactions chimiques, l'enthalpie, la calorimétrie et les énergies de liaison"
+        },
+        "ja": {
+          "name": "熱化学",
+          "description": "反応に伴うエネルギー変化とエンタルピーを理解する"
+        },
+        "cs": {
+          "name": "Termochemie",
+          "description": "Pochopte energetické změny při chemických reakcích, entalpii a Hessův zákon"
+        },
+        "hi": {
+          "name": "ऊष्मागतिकी और ऊष्मारसायन",
+          "description": "रासायनिक अभिक्रियाओं में ऊर्जा परिवर्तन, एन्थैल्पी और एन्ट्रॉपी का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الكيمياء الحرارية",
+          "description": "فهم تحولات الطاقة في التفاعلات الكيميائية بما في ذلك المحتوى الحراري والإنتروبيا"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "energy-and-thermodynamic-concepts",
+          "translations": {
+            "en": {
+              "name": "Energy & Thermodynamic Concepts",
+              "description": "Understand the first law of thermodynamics, distinguish between system and surroundings, and define work and heat in chemical contexts",
+              "keyConcepts": [
+                "First law of thermodynamics",
+                "System and surroundings",
+                "Exothermic and endothermic",
+                "Internal energy",
+                "State functions"
+              ]
+            },
+            "ru": {
+              "name": "Энергия и термодинамические понятия",
+              "description": "Поймите первый закон термодинамики, различайте систему и окружающую среду и определяйте работу и теплоту в химическом контексте",
+              "keyConcepts": [
+                "Первый закон термодинамики",
+                "Система и окружение",
+                "Экзотермические и эндотермические процессы",
+                "Внутренняя энергия",
+                "Функции состояния"
+              ]
+            },
+            "zh": {
+              "name": "能量与热力学概念",
+              "description": "理解热力学第一定律，区分体系与环境，定义化学过程中的功和热",
+              "keyConcepts": [
+                "热力学第一定律",
+                "系统和环境",
+                "放热和吸热",
+                "内能",
+                "状态函数"
+              ]
+            },
+            "es": {
+              "name": "Energía y conceptos termodinámicos",
+              "description": "Comprenda la primera ley de la termodinámica, distinga entre sistema y entorno, y defina trabajo y calor en contextos químicos",
+              "keyConcepts": [
+                "Primera ley de la termodinámica",
+                "Sistema y entorno",
+                "Exotérmico y endotérmico",
+                "Energía interna",
+                "Funciones de estado"
+              ]
+            },
+            "de": {
+              "name": "Energie und thermodynamische Grundbegriffe",
+              "description": "Verstehen Sie den Ersten Hauptsatz der Thermodynamik, unterscheiden Sie zwischen System und Umgebung und definieren Sie Arbeit und Wärme im chemischen Kontext",
+              "keyConcepts": [
+                "Erster Hauptsatz der Thermodynamik",
+                "System und Umgebung",
+                "Exotherm und endotherm",
+                "Innere Energie",
+                "Zustandsfunktionen"
+              ]
+            },
+            "fr": {
+              "name": "Énergie et concepts thermodynamiques",
+              "description": "Comprenez l'énergie interne, le travail, la chaleur et le premier principe de la thermodynamique",
+              "keyConcepts": [
+                "Premier principe de la thermodynamique",
+                "Système et environnement",
+                "Exothermique et endothermique",
+                "Énergie interne",
+                "Fonctions d'état"
+              ]
+            },
+            "ja": {
+              "name": "エネルギーと熱力学の概念",
+              "description": "エネルギーの種類、系と外界、熱力学第一法則を理解する",
+              "keyConcepts": [
+                "熱力学第一法則",
+                "系と外界",
+                "発熱反応と吸熱反応",
+                "内部エネルギー",
+                "状態関数"
+              ]
+            },
+            "cs": {
+              "name": "Energie a termodynamické pojmy",
+              "description": "Pochopte první zákon termodynamiky, rozlišujte systém a okolí a definujte práci a teplo v chemickém kontextu",
+              "keyConcepts": [
+                "První zákon termodynamiky",
+                "Systém a okolí",
+                "Exotermické a endotermické děje",
+                "Vnitřní energie",
+                "Stavové funkce"
+              ]
+            },
+            "hi": {
+              "name": "ऊर्जा और ऊष्मा",
+              "description": "ऊर्जा के प्रकार, ऊष्मा अंतरण और ऊष्मा धारिता",
+              "keyConcepts": [
+                "ऊष्मागतिकी का प्रथम नियम",
+                "निकाय और परिवेश",
+                "ऊष्माक्षेपी और ऊष्माशोषी",
+                "आंतरिक ऊर्जा",
+                "अवस्था फलन"
+              ]
+            },
+            "ar": {
+              "name": "مفاهيم الطاقة والديناميكا الحرارية",
+              "description": "فهم القانون الأول للديناميكا الحرارية والطاقة الداخلية والشغل والحرارة",
+              "keyConcepts": [
+                "القانون الأول للديناميكا الحرارية",
+                "النظام والمحيط",
+                "الطاردة والماصة للحرارة",
+                "الطاقة الداخلية",
+                "دوال الحالة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "First law of thermodynamics",
+            "System and surroundings",
+            "Exothermic and endothermic",
+            "Internal energy",
+            "State functions"
+          ]
+        },
+        {
+          "id": "enthalpy-and-enthalpy-changes",
+          "translations": {
+            "en": {
+              "name": "Enthalpy & Enthalpy Changes",
+              "description": "Define enthalpy, interpret enthalpy diagrams, and calculate standard enthalpies of formation for chemical reactions",
+              "keyConcepts": [
+                "Enthalpy (H)",
+                "Standard enthalpy of formation",
+                "Enthalpy diagrams",
+                "Thermochemical equations",
+                "Standard conditions"
+              ]
+            },
+            "ru": {
+              "name": "Энтальпия и изменения энтальпии",
+              "description": "Определите энтальпию, интерпретируйте энтальпийные диаграммы и рассчитывайте стандартные энтальпии образования для химических реакций",
+              "keyConcepts": [
+                "Энтальпия (H)",
+                "Стандартная энтальпия образования",
+                "Энтальпийные диаграммы",
+                "Термохимические уравнения",
+                "Стандартные условия"
+              ]
+            },
+            "zh": {
+              "name": "焓与焓变",
+              "description": "定义焓，解读焓图，计算化学反应的标准生成焓",
+              "keyConcepts": [
+                "焓（H）",
+                "标准生成焓",
+                "焓图",
+                "热化学方程式",
+                "标准条件"
+              ]
+            },
+            "es": {
+              "name": "Entalpía y cambios de entalpía",
+              "description": "Defina la entalpía, interprete diagramas de entalpía y calcule las entalpías estándar de formación para reacciones químicas",
+              "keyConcepts": [
+                "Entalpía (H)",
+                "Entalpía estándar de formación",
+                "Diagramas de entalpía",
+                "Ecuaciones termoquímicas",
+                "Condiciones estándar"
+              ]
+            },
+            "de": {
+              "name": "Enthalpie und Enthalpieänderungen",
+              "description": "Definieren Sie die Enthalpie, interpretieren Sie Enthalpiediagramme und berechnen Sie Standardbildungsenthalpien chemischer Reaktionen",
+              "keyConcepts": [
+                "Enthalpie (H)",
+                "Standardbildungsenthalpie",
+                "Enthalpiediagramme",
+                "Thermochemische Gleichungen",
+                "Standardbedingungen"
+              ]
+            },
+            "fr": {
+              "name": "Enthalpie et variations d'enthalpie",
+              "description": "Étudiez les réactions exothermiques et endothermiques, les enthalpies standard de formation et de réaction",
+              "keyConcepts": [
+                "Enthalpie (H)",
+                "Enthalpie standard de formation",
+                "Diagrammes enthalpiques",
+                "Équations thermochimiques",
+                "Conditions standard"
+              ]
+            },
+            "ja": {
+              "name": "エンタルピーとエンタルピー変化",
+              "description": "反応エンタルピーと熱化学方程式を学ぶ",
+              "keyConcepts": [
+                "エンタルピー（H）",
+                "標準生成エンタルピー",
+                "エンタルピー図",
+                "熱化学方程式",
+                "標準条件"
+              ]
+            },
+            "cs": {
+              "name": "Enthalpie a změny enthalpie",
+              "description": "Definujte enthalpii, interpretujte entalpické diagramy a vypočtěte standardní slučovací enthalpie chemických reakcí",
+              "keyConcepts": [
+                "Entalpie (H)",
+                "Standardní slučovací entalpie",
+                "Entalpické diagramy",
+                "Termochemické rovnice",
+                "Standardní podmínky"
+              ]
+            },
+            "hi": {
+              "name": "एन्थैल्पी और ऊष्माक्षेपी/ऊष्माशोषी",
+              "description": "अभिक्रिया एन्थैल्पी, हेस का नियम और ऊष्मारासायनिक समीकरण",
+              "keyConcepts": [
+                "एन्थैल्पी (H)",
+                "मानक संभवन एन्थैल्पी",
+                "एन्थैल्पी आरेख",
+                "ऊष्मारासायनिक समीकरण",
+                "मानक शर्तें"
+              ]
+            },
+            "ar": {
+              "name": "المحتوى الحراري وتغيراته",
+              "description": "فهم التفاعلات الطاردة والماصة للحرارة وحساب التغيرات في المحتوى الحراري",
+              "keyConcepts": [
+                "الإنثالبي (H)",
+                "إنثالبي التكوين المعيارية",
+                "مخططات الإنثالبي",
+                "المعادلات الكيميائية الحرارية",
+                "الظروف المعيارية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Enthalpy (H)",
+            "Standard enthalpy of formation",
+            "Enthalpy diagrams",
+            "Thermochemical equations",
+            "Standard conditions"
+          ]
+        },
+        {
+          "id": "hesss-law",
+          "translations": {
+            "en": {
+              "name": "Hess's Law",
+              "description": "Use Hess's law to calculate enthalpy changes for reactions that cannot be measured directly by combining known thermochemical equations",
+              "keyConcepts": [
+                "Hess's law",
+                "Enthalpy of reaction",
+                "Manipulating equations",
+                "Standard enthalpy of formation method",
+                "Path independence"
+              ]
+            },
+            "ru": {
+              "name": "Закон Гесса",
+              "description": "Используйте закон Гесса для расчёта изменений энтальпии реакций, которые нельзя измерить напрямую, комбинируя известные термохимические уравнения",
+              "keyConcepts": [
+                "Закон Гесса",
+                "Энтальпия реакции",
+                "Преобразование уравнений",
+                "Метод стандартных энтальпий образования",
+                "Независимость от пути"
+              ]
+            },
+            "zh": {
+              "name": "盖斯定律",
+              "description": "利用盖斯定律，通过组合已知热化学方程式来计算无法直接测量的反应焓变",
+              "keyConcepts": [
+                "赫斯定律",
+                "反应焓",
+                "方程式操作",
+                "标准生成焓法",
+                "路径无关性"
+              ]
+            },
+            "es": {
+              "name": "Ley de Hess",
+              "description": "Use la ley de Hess para calcular cambios de entalpía en reacciones que no se pueden medir directamente, combinando ecuaciones termoquímicas conocidas",
+              "keyConcepts": [
+                "Ley de Hess",
+                "Entalpía de reacción",
+                "Manipulación de ecuaciones",
+                "Método de entalpía estándar de formación",
+                "Independencia del camino"
+              ]
+            },
+            "de": {
+              "name": "Satz von Hess",
+              "description": "Nutzen Sie den Satz von Hess zur Berechnung von Enthalpieänderungen für nicht direkt messbare Reaktionen durch Kombination bekannter thermochemischer Gleichungen",
+              "keyConcepts": [
+                "Hessscher Satz",
+                "Reaktionsenthalpie",
+                "Gleichungen umformen",
+                "Methode der Standardbildungsenthalpie",
+                "Wegunabhängigkeit"
+              ]
+            },
+            "fr": {
+              "name": "La loi de Hess",
+              "description": "Apprenez à appliquer la loi de Hess pour calculer les variations d'enthalpie de réactions complexes",
+              "keyConcepts": [
+                "Loi de Hess",
+                "Enthalpie de réaction",
+                "Manipulation d'équations",
+                "Méthode de l'enthalpie standard de formation",
+                "Indépendance du chemin"
+              ]
+            },
+            "ja": {
+              "name": "ヘスの法則",
+              "description": "ヘスの法則を用いた反応熱の計算方法を習得する",
+              "keyConcepts": [
+                "ヘスの法則",
+                "反応エンタルピー",
+                "方程式の操作",
+                "標準生成エンタルピー法",
+                "経路無依存性"
+              ]
+            },
+            "cs": {
+              "name": "Hessův zákon",
+              "description": "Použijte Hessův zákon k výpočtu entalpických změn pro reakce, které nelze měřit přímo, kombinací známých termochemických rovnic",
+              "keyConcepts": [
+                "Hessův zákon",
+                "Reakční entalpie",
+                "Manipulace s rovnicemi",
+                "Metoda standardních slučovacích entalpií",
+                "Nezávislost na cestě"
+              ]
+            },
+            "hi": {
+              "name": "एन्ट्रॉपी और मुक्त ऊर्जा",
+              "description": "एन्ट्रॉपी, गिब्स मुक्त ऊर्जा और अभिक्रिया की स्वतःस्फूर्तता",
+              "keyConcepts": [
+                "हेस का नियम",
+                "अभिक्रिया एन्थैल्पी",
+                "समीकरणों का परिवर्तन",
+                "मानक संभवन एन्थैल्पी विधि",
+                "पथ स्वतंत्रता"
+              ]
+            },
+            "ar": {
+              "name": "قانون هس",
+              "description": "استخدام قانون هس والمحتوى الحراري المعياري للتكوين لحساب التغيرات الحرارية",
+              "keyConcepts": [
+                "قانون هس",
+                "إنثالبي التفاعل",
+                "معالجة المعادلات",
+                "طريقة إنثالبي التكوين المعيارية",
+                "استقلالية المسار"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hess's law",
+            "Enthalpy of reaction",
+            "Manipulating equations",
+            "Standard enthalpy of formation method",
+            "Path independence"
+          ]
+        },
+        {
+          "id": "calorimetry",
+          "translations": {
+            "en": {
+              "name": "Calorimetry",
+              "description": "Measure heat flow in chemical and physical processes using calorimeters, and apply the relationship between heat, mass, and temperature change",
+              "keyConcepts": [
+                "Specific heat capacity",
+                "q = mcDeltaT",
+                "Coffee-cup calorimeter",
+                "Bomb calorimeter",
+                "Heat capacity"
+              ]
+            },
+            "ru": {
+              "name": "Калориметрия",
+              "description": "Измеряйте тепловой поток в химических и физических процессах с помощью калориметров и применяйте связь между теплотой, массой и изменением температуры",
+              "keyConcepts": [
+                "Удельная теплоёмкость",
+                "q = mcΔT",
+                "Калориметр-стаканчик",
+                "Бомбовый калориметр",
+                "Теплоёмкость"
+              ]
+            },
+            "zh": {
+              "name": "量热法",
+              "description": "使用量热计测量化学和物理过程中的热量流动，并应用热量、质量和温度变化之间的关系",
+              "keyConcepts": [
+                "比热容",
+                "q = mcΔT",
+                "杯式量热计",
+                "弹式量热计",
+                "热容"
+              ]
+            },
+            "es": {
+              "name": "Calorimetría",
+              "description": "Mida el flujo de calor en procesos químicos y físicos usando calorímetros, y aplique la relación entre calor, masa y cambio de temperatura",
+              "keyConcepts": [
+                "Capacidad calorífica específica",
+                "q = mcΔT",
+                "Calorímetro de taza",
+                "Calorímetro de bomba",
+                "Capacidad calorífica"
+              ]
+            },
+            "de": {
+              "name": "Kalorimetrie",
+              "description": "Messen Sie den Wärmefluss bei chemischen und physikalischen Vorgängen mittels Kalorimeter und wenden Sie den Zusammenhang zwischen Wärme, Masse und Temperaturänderung an",
+              "keyConcepts": [
+                "Spezifische Wärmekapazität",
+                "q = mcΔT",
+                "Kaffeetassen-Kalorimeter",
+                "Bombenkalorimeter",
+                "Wärmekapazität"
+              ]
+            },
+            "fr": {
+              "name": "Calorimétrie",
+              "description": "Maîtrisez les principes de la calorimétrie, la capacité calorifique et les calculs de transfert de chaleur",
+              "keyConcepts": [
+                "Capacité thermique massique",
+                "q = mcΔT",
+                "Calorimètre à tasse",
+                "Calorimètre à bombe",
+                "Capacité thermique"
+              ]
+            },
+            "ja": {
+              "name": "熱量測定",
+              "description": "カロリメトリーと比熱容量を用いた計算を学ぶ",
+              "keyConcepts": [
+                "比熱容量",
+                "q = mcΔT",
+                "コーヒーカップ熱量計",
+                "ボンブ熱量計",
+                "熱容量"
+              ]
+            },
+            "cs": {
+              "name": "Kalorimetrie",
+              "description": "Měřte tok tepla v chemických a fyzikálních procesech pomocí kalorimetrů a vztah mezi teplem, hmotností a teplotou",
+              "keyConcepts": [
+                "Měrná tepelná kapacita",
+                "q = mcΔT",
+                "Kávový kalorimetr",
+                "Bombový kalorimetr",
+                "Tepelná kapacita"
+              ]
+            },
+            "hi": {
+              "name": "ऊष्मागतिकी के नियम",
+              "description": "ऊष्मागतिकी के तीन नियम और उनके अनुप्रयोग",
+              "keyConcepts": [
+                "विशिष्ट ऊष्मा धारिता",
+                "q = mcΔT",
+                "कॉफ़ी-कप कैलोरीमीटर",
+                "बम कैलोरीमीटर",
+                "ऊष्मा धारिता"
+              ]
+            },
+            "ar": {
+              "name": "المسعرية الحرارية",
+              "description": "تعلُّم قياس التغيرات الحرارية باستخدام المسعرات وحسابات السعة الحرارية النوعية",
+              "keyConcepts": [
+                "السعة الحرارية النوعية",
+                "q = mcΔT",
+                "مسعر الكوب",
+                "المسعر القنبلي",
+                "السعة الحرارية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Specific heat capacity",
+            "q = mcDeltaT",
+            "Coffee-cup calorimeter",
+            "Bomb calorimeter",
+            "Heat capacity"
+          ]
+        },
+        {
+          "id": "bond-energies",
+          "translations": {
+            "en": {
+              "name": "Bond Energies",
+              "description": "Estimate enthalpy changes using average bond energies and understand the energetic basis of chemical reactions",
+              "keyConcepts": [
+                "Bond dissociation energy",
+                "Average bond energies",
+                "Energy of bonds broken vs formed",
+                "Exothermic vs endothermic from bond energies"
+              ]
+            },
+            "ru": {
+              "name": "Энергии связей",
+              "description": "Оценивайте изменения энтальпии с помощью средних энергий связей и понимайте энергетическую основу химических реакций",
+              "keyConcepts": [
+                "Энергия диссоциации связи",
+                "Средние энергии связей",
+                "Энергия разрыва и образования связей",
+                "Экзотермичность и эндотермичность по энергиям связей"
+              ]
+            },
+            "zh": {
+              "name": "键能",
+              "description": "利用平均键能估算焓变，理解化学反应的能量基础",
+              "keyConcepts": [
+                "键解离能",
+                "平均键能",
+                "断键与成键的能量",
+                "从键能判断放热与吸热"
+              ]
+            },
+            "es": {
+              "name": "Energías de enlace",
+              "description": "Estime los cambios de entalpía utilizando energías de enlace promedio y comprenda la base energética de las reacciones químicas",
+              "keyConcepts": [
+                "Energía de disociación de enlace",
+                "Energías de enlace promedio",
+                "Energía de enlaces rotos vs. formados",
+                "Exotérmico vs. endotérmico según energías de enlace"
+              ]
+            },
+            "de": {
+              "name": "Bindungsenergien",
+              "description": "Schätzen Sie Enthalpieänderungen mithilfe mittlerer Bindungsenergien ab und verstehen Sie die energetischen Grundlagen chemischer Reaktionen",
+              "keyConcepts": [
+                "Bindungsdissoziationsenergie",
+                "Mittlere Bindungsenergien",
+                "Energie gebrochener vs. gebildeter Bindungen",
+                "Exotherm vs. endotherm anhand von Bindungsenergien"
+              ]
+            },
+            "fr": {
+              "name": "Énergies de liaison",
+              "description": "Utilisez les énergies de liaison pour estimer les variations d'enthalpie des réactions chimiques",
+              "keyConcepts": [
+                "Énergie de dissociation de liaison",
+                "Énergies de liaison moyennes",
+                "Énergie des liaisons rompues vs. formées",
+                "Exothermique vs. endothermique par les énergies de liaison"
+              ]
+            },
+            "ja": {
+              "name": "結合エネルギー",
+              "description": "結合エネルギーを用いた反応エンタルピーの推定を理解する",
+              "keyConcepts": [
+                "結合解離エネルギー",
+                "平均結合エネルギー",
+                "切断と生成の結合エネルギー比較",
+                "結合エネルギーから見た発熱・吸熱"
+              ]
+            },
+            "cs": {
+              "name": "Vazebné energie",
+              "description": "Odhadujte entalpické změny pomocí průměrných vazebných energií a pochopte energetický základ chemických reakcí",
+              "keyConcepts": [
+                "Disociační energie vazby",
+                "Průměrné energie vazeb",
+                "Energie přerušených vs. utvořených vazeb",
+                "Exotermní vs. endotermní z energií vazeb"
+              ]
+            },
+            "hi": {
+              "name": "बंध ऊर्जाएँ",
+              "description": "औसत बंध ऊर्जाओं का उपयोग करके एन्थैल्पी परिवर्तन का अनुमान लगाएँ और रासायनिक अभिक्रियाओं के ऊर्जा आधार को समझें",
+              "keyConcepts": [
+                "बंध वियोजन ऊर्जा",
+                "औसत बंध ऊर्जाएँ",
+                "टूटे बंधों बनाम बने बंधों की ऊर्जा",
+                "बंध ऊर्जा से ऊष्माक्षेपी बनाम ऊष्माशोषी"
+              ]
+            },
+            "ar": {
+              "name": "طاقات الروابط",
+              "description": "استخدام طاقات الروابط لتقدير التغيرات في المحتوى الحراري للتفاعلات",
+              "keyConcepts": [
+                "طاقة تفكك الرابطة",
+                "متوسط طاقات الروابط",
+                "طاقة الروابط المكسورة مقابل المتكونة",
+                "ماص أم طارد للحرارة من طاقات الروابط"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bond dissociation energy",
+            "Average bond energies",
+            "Energy of bonds broken vs formed",
+            "Exothermic vs endothermic from bond energies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemical-kinetics-and-equilibrium",
+      "translations": {
+        "en": {
+          "name": "Chemical Kinetics & Equilibrium",
+          "description": "Analyze the speed of chemical reactions and the dynamic balance achieved when forward and reverse reactions occur simultaneously"
+        },
+        "ru": {
+          "name": "Химическая кинетика и равновесие",
+          "description": "Анализируйте скорость химических реакций и динамическое равновесие, достигаемое при одновременном протекании прямой и обратной реакций"
+        },
+        "zh": {
+          "name": "化学动力学与平衡",
+          "description": "分析化学反应速率以及正逆反应同时进行时达到的动态平衡"
+        },
+        "es": {
+          "name": "Cinética química y equilibrio",
+          "description": "Analice la velocidad de las reacciones químicas y el equilibrio dinámico alcanzado cuando las reacciones directa e inversa ocurren simultáneamente"
+        },
+        "de": {
+          "name": "Chemische Kinetik und Gleichgewicht",
+          "description": "Untersuchen Sie Reaktionsgeschwindigkeiten, Geschwindigkeitsgesetze, chemisches Gleichgewicht und die Faktoren, die beide beeinflussen"
+        },
+        "fr": {
+          "name": "Cinétique chimique et équilibre",
+          "description": "Étudiez les vitesses de réaction, les lois de vitesse, les catalyseurs et les principes de l'équilibre chimique"
+        },
+        "ja": {
+          "name": "化学反応速度論と平衡",
+          "description": "反応速度、速度法則、化学平衡の原理を学ぶ"
+        },
+        "cs": {
+          "name": "Chemická kinetika a rovnováha",
+          "description": "Prozkoumejte rychlosti reakcí, katalýzu a principy chemické rovnováhy"
+        },
+        "hi": {
+          "name": "अम्ल, क्षार और रासायनिक साम्य",
+          "description": "अम्ल-क्षार रसायन और रासायनिक साम्य के सिद्धांतों को समझें"
+        },
+        "ar": {
+          "name": "الحركية الكيميائية والاتزان",
+          "description": "دراسة معدلات التفاعل والعوامل المؤثرة فيها والاتزان الكيميائي ومبدأ لوشاتلييه"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "reaction-rates",
+          "translations": {
+            "en": {
+              "name": "Reaction Rates",
+              "description": "Define and measure reaction rates, and understand how concentration, temperature, and surface area affect the speed of reactions",
+              "keyConcepts": [
+                "Reaction rate",
+                "Collision theory",
+                "Activation energy",
+                "Temperature effect",
+                "Concentration effect",
+                "Surface area effect"
+              ]
+            },
+            "ru": {
+              "name": "Скорости реакций",
+              "description": "Определяйте и измеряйте скорости реакций и понимайте, как концентрация, температура и площадь поверхности влияют на скорость реакций",
+              "keyConcepts": [
+                "Скорость реакции",
+                "Теория столкновений",
+                "Энергия активации",
+                "Влияние температуры",
+                "Влияние концентрации",
+                "Влияние площади поверхности"
+              ]
+            },
+            "zh": {
+              "name": "反应速率",
+              "description": "定义和测量反应速率，理解浓度、温度和表面积如何影响反应速度",
+              "keyConcepts": [
+                "反应速率",
+                "碰撞理论",
+                "活化能",
+                "温度的影响",
+                "浓度的影响",
+                "表面积的影响"
+              ]
+            },
+            "es": {
+              "name": "Velocidades de reacción",
+              "description": "Defina y mida las velocidades de reacción, y comprenda cómo la concentración, la temperatura y el área superficial afectan la rapidez de las reacciones",
+              "keyConcepts": [
+                "Velocidad de reacción",
+                "Teoría de colisiones",
+                "Energía de activación",
+                "Efecto de la temperatura",
+                "Efecto de la concentración",
+                "Efecto del área superficial"
+              ]
+            },
+            "de": {
+              "name": "Reaktionsgeschwindigkeiten",
+              "description": "Definieren und messen Sie Reaktionsgeschwindigkeiten und verstehen Sie, wie Konzentration, Temperatur und Oberfläche die Geschwindigkeit von Reaktionen beeinflussen",
+              "keyConcepts": [
+                "Reaktionsgeschwindigkeit",
+                "Stoßtheorie",
+                "Aktivierungsenergie",
+                "Temperatureinfluss",
+                "Konzentrationseinfluss",
+                "Oberflächeneinfluss"
+              ]
+            },
+            "fr": {
+              "name": "Vitesses de réaction",
+              "description": "Apprenez les facteurs influençant la vitesse des réactions et les méthodes de mesure des vitesses",
+              "keyConcepts": [
+                "Vitesse de réaction",
+                "Théorie des collisions",
+                "Énergie d'activation",
+                "Effet de la température",
+                "Effet de la concentration",
+                "Effet de la surface"
+              ]
+            },
+            "ja": {
+              "name": "反応速度",
+              "description": "反応速度の測定と速度に影響する要因を理解する",
+              "keyConcepts": [
+                "反応速度",
+                "衝突理論",
+                "活性化エネルギー",
+                "温度の効果",
+                "濃度の効果",
+                "表面積の効果"
+              ]
+            },
+            "cs": {
+              "name": "Reakční rychlosti",
+              "description": "Pochopte faktory ovlivňující rychlost reakcí a naučte se vyjadřovat rychlost reakce",
+              "keyConcepts": [
+                "Rychlost reakce",
+                "Teorie srážek",
+                "Aktivační energie",
+                "Vliv teploty",
+                "Vliv koncentrace",
+                "Vliv plochy povrchu"
+              ]
+            },
+            "hi": {
+              "name": "अम्ल-क्षार सिद्धांत",
+              "description": "अर्हेनियस, ब्रॉन्स्टेड-लॉरी और लुईस अम्ल-क्षार सिद्धांत",
+              "keyConcepts": [
+                "अभिक्रिया दर",
+                "टक्कर सिद्धांत",
+                "सक्रियण ऊर्जा",
+                "तापमान का प्रभाव",
+                "सांद्रता का प्रभाव",
+                "पृष्ठ क्षेत्रफल का प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "معدلات التفاعل",
+              "description": "فهم معدل التفاعل والعوامل المؤثرة فيه كدرجة الحرارة والتركيز والمساحة السطحية",
+              "keyConcepts": [
+                "سرعة التفاعل",
+                "نظرية التصادم",
+                "طاقة التنشيط",
+                "تأثير درجة الحرارة",
+                "تأثير التركيز",
+                "تأثير مساحة السطح"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Reaction rate",
+            "Collision theory",
+            "Activation energy",
+            "Temperature effect",
+            "Concentration effect",
+            "Surface area effect"
+          ]
+        },
+        {
+          "id": "rate-laws-and-reaction-order",
+          "translations": {
+            "en": {
+              "name": "Rate Laws & Reaction Order",
+              "description": "Derive and use rate laws to express the mathematical relationship between reaction rate and reactant concentrations",
+              "keyConcepts": [
+                "Rate law",
+                "Rate constant",
+                "Reaction order",
+                "Zero, first, second order",
+                "Integrated rate laws",
+                "Half-life"
+              ]
+            },
+            "ru": {
+              "name": "Кинетические уравнения и порядок реакции",
+              "description": "Выводите и используйте кинетические уравнения для выражения математической связи между скоростью реакции и концентрациями реагентов",
+              "keyConcepts": [
+                "Кинетическое уравнение",
+                "Константа скорости",
+                "Порядок реакции",
+                "Нулевой, первый, второй порядок",
+                "Интегральные кинетические уравнения",
+                "Период полураспада"
+              ]
+            },
+            "zh": {
+              "name": "速率方程与反应级数",
+              "description": "推导并使用速率方程来表达反应速率与反应物浓度之间的数学关系",
+              "keyConcepts": [
+                "速率方程",
+                "速率常数",
+                "反应级数",
+                "零级、一级、二级",
+                "积分速率方程",
+                "半衰期"
+              ]
+            },
+            "es": {
+              "name": "Leyes de velocidad y orden de reacción",
+              "description": "Derive y use leyes de velocidad para expresar la relación matemática entre la velocidad de reacción y las concentraciones de los reactivos",
+              "keyConcepts": [
+                "Ley de velocidad",
+                "Constante de velocidad",
+                "Orden de reacción",
+                "Orden cero, primero, segundo",
+                "Leyes de velocidad integradas",
+                "Vida media"
+              ]
+            },
+            "de": {
+              "name": "Geschwindigkeitsgesetze und Reaktionsordnung",
+              "description": "Leiten Sie Geschwindigkeitsgesetze ab und verwenden Sie sie, um den mathematischen Zusammenhang zwischen Reaktionsgeschwindigkeit und Reaktandenkonzentrationen auszudrücken",
+              "keyConcepts": [
+                "Geschwindigkeitsgesetz",
+                "Geschwindigkeitskonstante",
+                "Reaktionsordnung",
+                "Nullte, erste, zweite Ordnung",
+                "Integrierte Geschwindigkeitsgesetze",
+                "Halbwertszeit"
+              ]
+            },
+            "fr": {
+              "name": "Lois de vitesse et ordre de réaction",
+              "description": "Maîtrisez les lois de vitesse, la détermination de l'ordre de réaction et les graphiques cinétiques",
+              "keyConcepts": [
+                "Loi de vitesse",
+                "Constante de vitesse",
+                "Ordre de réaction",
+                "Ordre zéro, premier, deuxième",
+                "Lois de vitesse intégrées",
+                "Demi-vie"
+              ]
+            },
+            "ja": {
+              "name": "速度法則と反応次数",
+              "description": "速度法則の決定と反応次数の概念を学ぶ",
+              "keyConcepts": [
+                "速度式",
+                "速度定数",
+                "反応次数",
+                "ゼロ次・一次・二次",
+                "積分型速度式",
+                "半減期"
+              ]
+            },
+            "cs": {
+              "name": "Kinetické rovnice a řád reakce",
+              "description": "Odvozujte a používejte kinetické rovnice vyjadřující matematický vztah mezi reakční rychlostí a koncentracemi reaktantů",
+              "keyConcepts": [
+                "Rychlostní zákon",
+                "Rychlostní konstanta",
+                "Řád reakce",
+                "Nultý, první, druhý řád",
+                "Integrované rychlostní zákony",
+                "Poločas"
+              ]
+            },
+            "hi": {
+              "name": "pH और pOH",
+              "description": "pH स्केल, pH गणनाएँ और सूचक",
+              "keyConcepts": [
+                "दर नियम",
+                "दर स्थिरांक",
+                "अभिक्रिया कोटि",
+                "शून्य, प्रथम, द्वितीय कोटि",
+                "समाकलित दर नियम",
+                "अर्ध-आयु"
+              ]
+            },
+            "ar": {
+              "name": "قوانين السرعة ورتبة التفاعل",
+              "description": "تعلُّم كتابة قوانين السرعة وتحديد رتبة التفاعل والثابت الزمني",
+              "keyConcepts": [
+                "قانون السرعة",
+                "ثابت السرعة",
+                "رتبة التفاعل",
+                "الرتبة صفر والأولى والثانية",
+                "قوانين السرعة التكاملية",
+                "عمر النصف"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Rate law",
+            "Rate constant",
+            "Reaction order",
+            "Zero, first, second order",
+            "Integrated rate laws",
+            "Half-life"
+          ]
+        },
+        {
+          "id": "catalysts-and-reaction-mechanisms",
+          "translations": {
+            "en": {
+              "name": "Catalysts & Reaction Mechanisms",
+              "description": "Understand how catalysts speed up reactions without being consumed, and analyze multi-step reaction mechanisms",
+              "keyConcepts": [
+                "Catalyst",
+                "Activation energy lowering",
+                "Homogeneous and heterogeneous catalysts",
+                "Reaction mechanism",
+                "Rate-determining step",
+                "Intermediates"
+              ]
+            },
+            "ru": {
+              "name": "Катализаторы и механизмы реакций",
+              "description": "Поймите, как катализаторы ускоряют реакции, не расходуясь, и анализируйте многоступенчатые механизмы реакций",
+              "keyConcepts": [
+                "Катализатор",
+                "Снижение энергии активации",
+                "Гомогенные и гетерогенные катализаторы",
+                "Механизм реакции",
+                "Лимитирующая стадия",
+                "Промежуточные продукты"
+              ]
+            },
+            "zh": {
+              "name": "催化剂与反应机理",
+              "description": "理解催化剂如何在不被消耗的情况下加速反应，并分析多步反应机理",
+              "keyConcepts": [
+                "催化剂",
+                "降低活化能",
+                "均相和非均相催化剂",
+                "反应机理",
+                "速率决定步骤",
+                "中间体"
+              ]
+            },
+            "es": {
+              "name": "Catalizadores y mecanismos de reacción",
+              "description": "Comprenda cómo los catalizadores aceleran las reacciones sin consumirse, y analice los mecanismos de reacción de múltiples pasos",
+              "keyConcepts": [
+                "Catalizador",
+                "Reducción de la energía de activación",
+                "Catalizadores homogéneos y heterogéneos",
+                "Mecanismo de reacción",
+                "Paso determinante de la velocidad",
+                "Intermedios"
+              ]
+            },
+            "de": {
+              "name": "Katalysatoren und Reaktionsmechanismen",
+              "description": "Verstehen Sie, wie Katalysatoren Reaktionen beschleunigen, ohne verbraucht zu werden, und analysieren Sie mehrstufige Reaktionsmechanismen",
+              "keyConcepts": [
+                "Katalysator",
+                "Absenkung der Aktivierungsenergie",
+                "Homogene und heterogene Katalysatoren",
+                "Reaktionsmechanismus",
+                "Geschwindigkeitsbestimmender Schritt",
+                "Zwischenprodukte"
+              ]
+            },
+            "fr": {
+              "name": "Catalyseurs et mécanismes réactionnels",
+              "description": "Comprenez le rôle des catalyseurs, les réactions élémentaires et les étapes déterminantes",
+              "keyConcepts": [
+                "Catalyseur",
+                "Abaissement de l'énergie d'activation",
+                "Catalyseurs homogènes et hétérogènes",
+                "Mécanisme réactionnel",
+                "Étape cinétiquement déterminante",
+                "Intermédiaires"
+              ]
+            },
+            "ja": {
+              "name": "触媒と反応機構",
+              "description": "触媒の働きと反応機構の概念を理解する",
+              "keyConcepts": [
+                "触媒",
+                "活性化エネルギーの低下",
+                "均一触媒と不均一触媒",
+                "反応機構",
+                "律速段階",
+                "中間体"
+              ]
+            },
+            "cs": {
+              "name": "Katalyzátory a reakční mechanismy",
+              "description": "Pochopte, jak katalyzátory urychlují reakce, aniž by se spotřebovávaly, a analyzujte vícekrokové reakční mechanismy",
+              "keyConcepts": [
+                "Katalyzátor",
+                "Snížení aktivační energie",
+                "Homogenní a heterogenní katalyzátory",
+                "Reakční mechanismus",
+                "Rychlost určující krok",
+                "Meziprodukty"
+              ]
+            },
+            "hi": {
+              "name": "बफर विलयन",
+              "description": "बफर कैसे काम करते हैं, बफर क्षमता और हेंडरसन-हैसलबाख समीकरण",
+              "keyConcepts": [
+                "उत्प्रेरक",
+                "सक्रियण ऊर्जा में कमी",
+                "समांगी और विषमांगी उत्प्रेरक",
+                "अभिक्रिया क्रियाविधि",
+                "दर निर्धारण चरण",
+                "मध्यवर्ती"
+              ]
+            },
+            "ar": {
+              "name": "العوامل الحفازة وآليات التفاعل",
+              "description": "فهم دور العوامل الحفازة والخطوات الأولية وفرضية الحالة المستقرة",
+              "keyConcepts": [
+                "المحفز",
+                "خفض طاقة التنشيط",
+                "المحفزات المتجانسة وغير المتجانسة",
+                "آلية التفاعل",
+                "الخطوة المحددة للسرعة",
+                "المواد الوسيطة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Catalyst",
+            "Activation energy lowering",
+            "Homogeneous and heterogeneous catalysts",
+            "Reaction mechanism",
+            "Rate-determining step",
+            "Intermediates"
+          ]
+        },
+        {
+          "id": "chemical-equilibrium",
+          "translations": {
+            "en": {
+              "name": "Chemical Equilibrium",
+              "description": "Define dynamic equilibrium, write equilibrium expressions, and calculate equilibrium constants for reversible reactions",
+              "keyConcepts": [
+                "Dynamic equilibrium",
+                "Equilibrium constant (K)",
+                "Equilibrium expression",
+                "Reaction quotient (Q)",
+                "ICE tables",
+                "Kp and Kc"
+              ]
+            },
+            "ru": {
+              "name": "Химическое равновесие",
+              "description": "Определите динамическое равновесие, запишите выражения равновесия и рассчитайте константы равновесия для обратимых реакций",
+              "keyConcepts": [
+                "Динамическое равновесие",
+                "Константа равновесия (K)",
+                "Выражение равновесия",
+                "Реакционная частная (Q)",
+                "Таблицы ICE",
+                "Kp и Kc"
+              ]
+            },
+            "zh": {
+              "name": "化学平衡",
+              "description": "定义动态平衡，书写平衡表达式，计算可逆反应的平衡常数",
+              "keyConcepts": [
+                "动态平衡",
+                "平衡常数（K）",
+                "平衡表达式",
+                "反应商（Q）",
+                "ICE表格",
+                "Kp和Kc"
+              ]
+            },
+            "es": {
+              "name": "Equilibrio químico",
+              "description": "Defina el equilibrio dinámico, escriba expresiones de equilibrio y calcule las constantes de equilibrio para reacciones reversibles",
+              "keyConcepts": [
+                "Equilibrio dinámico",
+                "Constante de equilibrio (K)",
+                "Expresión de equilibrio",
+                "Cociente de reacción (Q)",
+                "Tablas ICE",
+                "Kp y Kc"
+              ]
+            },
+            "de": {
+              "name": "Chemisches Gleichgewicht",
+              "description": "Definieren Sie das dynamische Gleichgewicht, formulieren Sie Gleichgewichtsausdrücke und berechnen Sie Gleichgewichtskonstanten für reversible Reaktionen",
+              "keyConcepts": [
+                "Dynamisches Gleichgewicht",
+                "Gleichgewichtskonstante (K)",
+                "Gleichgewichtsausdruck",
+                "Reaktionsquotient (Q)",
+                "ICE-Tabellen",
+                "Kp und Kc"
+              ]
+            },
+            "fr": {
+              "name": "Équilibre chimique",
+              "description": "Apprenez les expressions d'équilibre, les constantes Kc et Kp et leur interprétation",
+              "keyConcepts": [
+                "Équilibre dynamique",
+                "Constante d'équilibre (K)",
+                "Expression de l'équilibre",
+                "Quotient réactionnel (Q)",
+                "Tableaux ICE",
+                "Kp et Kc"
+              ]
+            },
+            "ja": {
+              "name": "化学平衡",
+              "description": "動的平衡と平衡定数の表現を学ぶ",
+              "keyConcepts": [
+                "動的平衡",
+                "平衡定数（K）",
+                "平衡式",
+                "反応商（Q）",
+                "ICE表",
+                "KpとKc"
+              ]
+            },
+            "cs": {
+              "name": "Chemická rovnováha",
+              "description": "Definujte dynamickou rovnováhu, zapisujte rovnovážné výrazy a vypočtěte rovnovážné konstanty pro reverzibilní reakce",
+              "keyConcepts": [
+                "Dynamická rovnováha",
+                "Rovnovážná konstanta (K)",
+                "Rovnovážný výraz",
+                "Reakční kvocient (Q)",
+                "ICE tabulky",
+                "Kp a Kc"
+              ]
+            },
+            "hi": {
+              "name": "रासायनिक साम्य",
+              "description": "साम्य स्थिरांक, ली शातेलिए का सिद्धांत और साम्य गणनाएँ",
+              "keyConcepts": [
+                "गतिक साम्यावस्था",
+                "साम्य स्थिरांक (K)",
+                "साम्य व्यंजक",
+                "अभिक्रिया भागफल (Q)",
+                "ICE सारणी",
+                "Kp और Kc"
+              ]
+            },
+            "ar": {
+              "name": "الاتزان الكيميائي",
+              "description": "فهم ثابت الاتزان وإجراء حسابات ICE والتنبؤ باتجاه التفاعل",
+              "keyConcepts": [
+                "التوازن الديناميكي",
+                "ثابت التوازن (K)",
+                "تعبير التوازن",
+                "حاصل التفاعل (Q)",
+                "جداول ICE",
+                "Kp و Kc"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Dynamic equilibrium",
+            "Equilibrium constant (K)",
+            "Equilibrium expression",
+            "Reaction quotient (Q)",
+            "ICE tables",
+            "Kp and Kc"
+          ]
+        },
+        {
+          "id": "le-chateliers-principle",
+          "translations": {
+            "en": {
+              "name": "Le Chatelier's Principle",
+              "description": "Predict how changes in concentration, pressure, and temperature shift the position of equilibrium in a reversible reaction",
+              "keyConcepts": [
+                "Le Chatelier's principle",
+                "Concentration changes",
+                "Pressure changes",
+                "Temperature changes",
+                "Effect of catalysts on equilibrium"
+              ]
+            },
+            "ru": {
+              "name": "Принцип Ле Шателье",
+              "description": "Предсказывайте, как изменения концентрации, давления и температуры смещают положение равновесия в обратимой реакции",
+              "keyConcepts": [
+                "Принцип Ле Шателье",
+                "Изменение концентрации",
+                "Изменение давления",
+                "Изменение температуры",
+                "Влияние катализаторов на равновесие"
+              ]
+            },
+            "zh": {
+              "name": "勒夏特列原理",
+              "description": "预测浓度、压强和温度的变化如何使可逆反应的平衡位置发生移动",
+              "keyConcepts": [
+                "勒夏特列原理",
+                "浓度变化",
+                "压力变化",
+                "温度变化",
+                "催化剂对平衡的影响"
+              ]
+            },
+            "es": {
+              "name": "Principio de Le Chatelier",
+              "description": "Prediga cómo los cambios de concentración, presión y temperatura desplazan la posición de equilibrio en una reacción reversible",
+              "keyConcepts": [
+                "Principio de Le Chatelier",
+                "Cambios de concentración",
+                "Cambios de presión",
+                "Cambios de temperatura",
+                "Efecto de los catalizadores en el equilibrio"
+              ]
+            },
+            "de": {
+              "name": "Das Prinzip von Le Chatelier",
+              "description": "Sagen Sie vorher, wie Änderungen von Konzentration, Druck und Temperatur die Gleichgewichtslage einer reversiblen Reaktion verschieben",
+              "keyConcepts": [
+                "Prinzip von Le Chatelier",
+                "Konzentrationsänderungen",
+                "Druckänderungen",
+                "Temperaturänderungen",
+                "Einfluss von Katalysatoren auf das Gleichgewicht"
+              ]
+            },
+            "fr": {
+              "name": "Le principe de Le Chatelier",
+              "description": "Prédisez l'effet des perturbations de concentration, pression et température sur un système en équilibre",
+              "keyConcepts": [
+                "Principe de Le Chatelier",
+                "Changements de concentration",
+                "Changements de pression",
+                "Changements de température",
+                "Effet des catalyseurs sur l'équilibre"
+              ]
+            },
+            "ja": {
+              "name": "ルシャトリエの原理",
+              "description": "平衡の移動とルシャトリエの原理を理解する",
+              "keyConcepts": [
+                "ル・シャトリエの原理",
+                "濃度の変化",
+                "圧力の変化",
+                "温度の変化",
+                "触媒の平衡への影響"
+              ]
+            },
+            "cs": {
+              "name": "Le Chatelierův princip",
+              "description": "Předpovídejte, jak změny koncentrace, tlaku a teploty posouvají polohu rovnováhy v reverzibilní reakci",
+              "keyConcepts": [
+                "Le Chatelierův princip",
+                "Změny koncentrace",
+                "Změny tlaku",
+                "Změny teploty",
+                "Vliv katalyzátorů na rovnováhu"
+              ]
+            },
+            "hi": {
+              "name": "अनुमापन",
+              "description": "अम्ल-क्षार अनुमापन, अनुमापन वक्र और तुल्यता बिंदु",
+              "keyConcepts": [
+                "ली शातेलिए का सिद्धांत",
+                "सांद्रता परिवर्तन",
+                "दाब परिवर्तन",
+                "तापमान परिवर्तन",
+                "साम्य पर उत्प्रेरकों का प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "مبدأ لوشاتلييه",
+              "description": "التنبؤ بتأثير التغيرات في التركيز والضغط ودرجة الحرارة على الاتزان",
+              "keyConcepts": [
+                "مبدأ لوشاتلييه",
+                "تغيرات التركيز",
+                "تغيرات الضغط",
+                "تغيرات درجة الحرارة",
+                "تأثير المحفزات على التوازن"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Le Chatelier's principle",
+            "Concentration changes",
+            "Pressure changes",
+            "Temperature changes",
+            "Effect of catalysts on equilibrium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-and-electrochemistry",
+      "translations": {
+        "en": {
+          "name": "Acids, Bases & Electrochemistry",
+          "description": "Study acid-base chemistry, pH calculations, buffer systems, and the principles of oxidation-reduction reactions and electrochemical cells"
+        },
+        "ru": {
+          "name": "Кислоты, основания и электрохимия",
+          "description": "Изучите химию кислот и оснований, расчёты pH, буферные системы и принципы окислительно-восстановительных реакций и электрохимических ячеек"
+        },
+        "zh": {
+          "name": "酸碱与电化学",
+          "description": "学习酸碱化学、pH计算、缓冲体系，以及氧化还原反应和电化学电池的原理"
+        },
+        "es": {
+          "name": "Ácidos, bases y electroquímica",
+          "description": "Estudie la química ácido-base, los cálculos de pH, los sistemas amortiguadores y los principios de las reacciones de oxidación-reducción y las celdas electroquímicas"
+        },
+        "de": {
+          "name": "Säuren, Basen und Elektrochemie",
+          "description": "Verstehen Sie Säure-Base-Theorie, pH-Berechnungen, Pufferlösungen und die Grundlagen elektrochemischer Reaktionen"
+        },
+        "fr": {
+          "name": "Acides, bases et électrochimie",
+          "description": "Explorez les théories acido-basiques, le pH, les solutions tampons et les réactions d'oxydoréduction"
+        },
+        "ja": {
+          "name": "酸・塩基と電気化学",
+          "description": "酸塩基理論、pH、酸化還元反応、電気化学を学ぶ"
+        },
+        "cs": {
+          "name": "Kyseliny, zásady a elektrochemie",
+          "description": "Pochopte acidobazické teorie, pH, pufry a základy elektrochemie"
+        },
+        "hi": {
+          "name": "अभिक्रिया गतिकी और विद्युत रसायन",
+          "description": "अभिक्रिया दर, उत्प्रेरण और विद्युत रासायनिक प्रक्रियाओं का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الأحماض والقواعد والكيمياء الكهربائية",
+          "description": "فهم نظريات الحمض والقاعدة والرقم الهيدروجيني وتفاعلات الأكسدة والاختزال والخلايا الكهروكيميائية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "ph-scale-and-acid-base-theories",
+          "translations": {
+            "en": {
+              "name": "pH Scale & Acid-Base Theories",
+              "description": "Understand the pH scale, calculate pH and pOH, and compare the Arrhenius, Bronsted-Lowry, and Lewis definitions of acids and bases",
+              "keyConcepts": [
+                "pH scale",
+                "pOH",
+                "Arrhenius definition",
+                "Bronsted-Lowry definition",
+                "Lewis definition",
+                "Conjugate acid-base pairs"
+              ]
+            },
+            "ru": {
+              "name": "Шкала pH и теории кислот и оснований",
+              "description": "Разберитесь в шкале pH, рассчитывайте pH и pOH и сравнивайте определения кислот и оснований по Аррениусу, Брёнстеду-Лоури и Льюису",
+              "keyConcepts": [
+                "Шкала pH",
+                "pOH",
+                "Определение Аррениуса",
+                "Определение Бренстеда-Лоури",
+                "Определение Льюиса",
+                "Сопряжённые кислотно-основные пары"
+              ]
+            },
+            "zh": {
+              "name": "pH标度与酸碱理论",
+              "description": "理解pH标度，计算pH和pOH，比较阿伦尼乌斯、布朗斯特-劳里和路易斯的酸碱定义",
+              "keyConcepts": [
+                "pH值",
+                "pOH",
+                "阿伦尼乌斯定义",
+                "布朗斯特-劳里定义",
+                "路易斯定义",
+                "共轭酸碱对"
+              ]
+            },
+            "es": {
+              "name": "Escala de pH y teorías ácido-base",
+              "description": "Comprenda la escala de pH, calcule pH y pOH, y compare las definiciones de ácidos y bases de Arrhenius, Brønsted-Lowry y Lewis",
+              "keyConcepts": [
+                "Escala de pH",
+                "pOH",
+                "Definición de Arrhenius",
+                "Definición de Brønsted-Lowry",
+                "Definición de Lewis",
+                "Pares ácido-base conjugados"
+              ]
+            },
+            "de": {
+              "name": "pH-Skala und Säure-Base-Theorien",
+              "description": "Verstehen Sie die pH-Skala, berechnen Sie pH und pOH und vergleichen Sie die Definitionen von Arrhenius, Brønsted-Lowry und Lewis für Säuren und Basen",
+              "keyConcepts": [
+                "pH-Skala",
+                "pOH",
+                "Arrhenius-Definition",
+                "Brønsted-Lowry-Definition",
+                "Lewis-Definition",
+                "Konjugierte Säure-Base-Paare"
+              ]
+            },
+            "fr": {
+              "name": "Échelle de pH et théories acido-basiques",
+              "description": "Étudiez les théories d'Arrhenius, de Brønsted-Lowry et de Lewis, et les calculs de pH",
+              "keyConcepts": [
+                "Échelle de pH",
+                "pOH",
+                "Définition d'Arrhenius",
+                "Définition de Brønsted-Lowry",
+                "Définition de Lewis",
+                "Paires acide-base conjuguées"
+              ]
+            },
+            "ja": {
+              "name": "pHスケールと酸塩基理論",
+              "description": "pHの計算と主要な酸塩基理論を理解する",
+              "keyConcepts": [
+                "pH尺度",
+                "pOH",
+                "アレニウスの定義",
+                "ブレンステッド-ローリーの定義",
+                "ルイスの定義",
+                "共役酸塩基対"
+              ]
+            },
+            "cs": {
+              "name": "Stupnice pH a teorie kyselin a zásad",
+              "description": "Pochopte stupnici pH, vypočtěte pH a pOH a porovnejte Arrheniovu, Brønsted-Lowryho a Lewisovu definici",
+              "keyConcepts": [
+                "Stupnice pH",
+                "pOH",
+                "Arrheniova definice",
+                "Brønstedova-Lowryho definice",
+                "Lewisova definice",
+                "Konjugované páry kyselin a zásad"
+              ]
+            },
+            "hi": {
+              "name": "अभिक्रिया दर",
+              "description": "दर नियम, अभिक्रिया कोटि और दर स्थिरांक",
+              "keyConcepts": [
+                "pH पैमाना",
+                "pOH",
+                "अर्हीनियस परिभाषा",
+                "ब्रोन्स्टेड-लाउरी परिभाषा",
+                "लुईस परिभाषा",
+                "संयुग्मी अम्ल-क्षार युग्म"
+              ]
+            },
+            "ar": {
+              "name": "مقياس pH ونظريات الأحماض والقواعد",
+              "description": "فهم نظريات أرهينيوس وبرونستد-لوري ولويس ومقياس الرقم الهيدروجيني",
+              "keyConcepts": [
+                "مقياس الأس الهيدروجيني",
+                "pOH",
+                "تعريف أرينيوس",
+                "تعريف برونستد-لاوري",
+                "تعريف لويس",
+                "الأزواج المترافقة حمض-قاعدة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "pH scale",
+            "pOH",
+            "Arrhenius definition",
+            "Bronsted-Lowry definition",
+            "Lewis definition",
+            "Conjugate acid-base pairs"
+          ]
+        },
+        {
+          "id": "strong-and-weak-acids-and-bases",
+          "translations": {
+            "en": {
+              "name": "Strong & Weak Acids and Bases",
+              "description": "Distinguish between strong and weak acids and bases, and calculate pH using Ka and Kb values",
+              "keyConcepts": [
+                "Strong acids and bases",
+                "Weak acids and bases",
+                "Ka (acid dissociation constant)",
+                "Kb (base dissociation constant)",
+                "Percent ionization",
+                "Kw (ion-product of water)"
+              ]
+            },
+            "ru": {
+              "name": "Сильные и слабые кислоты и основания",
+              "description": "Различайте сильные и слабые кислоты и основания и рассчитывайте pH, используя значения Ka и Kb",
+              "keyConcepts": [
+                "Сильные кислоты и основания",
+                "Слабые кислоты и основания",
+                "Ka (константа диссоциации кислоты)",
+                "Kb (константа диссоциации основания)",
+                "Степень ионизации",
+                "Kw (ионное произведение воды)"
+              ]
+            },
+            "zh": {
+              "name": "强弱酸碱",
+              "description": "区分强弱酸碱，利用Ka和Kb值计算pH",
+              "keyConcepts": [
+                "强酸和强碱",
+                "弱酸和弱碱",
+                "Ka（酸解离常数）",
+                "Kb（碱解离常数）",
+                "电离百分率",
+                "Kw（水的离子积）"
+              ]
+            },
+            "es": {
+              "name": "Ácidos y bases fuertes y débiles",
+              "description": "Distinga entre ácidos y bases fuertes y débiles, y calcule el pH usando los valores de Ka y Kb",
+              "keyConcepts": [
+                "Ácidos y bases fuertes",
+                "Ácidos y bases débiles",
+                "Ka (constante de disociación ácida)",
+                "Kb (constante de disociación básica)",
+                "Porcentaje de ionización",
+                "Kw (producto iónico del agua)"
+              ]
+            },
+            "de": {
+              "name": "Starke und schwache Säuren und Basen",
+              "description": "Unterscheiden Sie zwischen starken und schwachen Säuren und Basen und berechnen Sie den pH-Wert mithilfe von Ka- und Kb-Werten",
+              "keyConcepts": [
+                "Starke Säuren und Basen",
+                "Schwache Säuren und Basen",
+                "Ka (Säuredissoziationskonstante)",
+                "Kb (Basendissoziationskonstante)",
+                "Ionisierungsgrad",
+                "Kw (Ionenprodukt des Wassers)"
+              ]
+            },
+            "fr": {
+              "name": "Acides et bases forts et faibles",
+              "description": "Comprenez la différence entre acides et bases forts et faibles, le Ka, le Kb et les calculs d'équilibre",
+              "keyConcepts": [
+                "Acides et bases forts",
+                "Acides et bases faibles",
+                "Ka (constante de dissociation acide)",
+                "Kb (constante de dissociation basique)",
+                "Pourcentage d'ionisation",
+                "Kw (produit ionique de l'eau)"
+              ]
+            },
+            "ja": {
+              "name": "強酸・強塩基と弱酸・弱塩基",
+              "description": "強酸塩基と弱酸塩基の違いと解離定数を学ぶ",
+              "keyConcepts": [
+                "強酸と強塩基",
+                "弱酸と弱塩基",
+                "Ka（酸解離定数）",
+                "Kb（塩基解離定数）",
+                "電離度",
+                "Kw（水のイオン積）"
+              ]
+            },
+            "cs": {
+              "name": "Silné a slabé kyseliny a zásady",
+              "description": "Rozlišujte silné a slabé kyseliny a zásady a vypočtěte pH pomocí Ka a Kb",
+              "keyConcepts": [
+                "Silné kyseliny a zásady",
+                "Slabé kyseliny a zásady",
+                "Ka (disociační konstanta kyseliny)",
+                "Kb (disociační konstanta zásady)",
+                "Stupeň ionizace",
+                "Kw (iontový součin vody)"
+              ]
+            },
+            "hi": {
+              "name": "दर को प्रभावित करने वाले कारक",
+              "description": "तापमान, सांद्रता, उत्प्रेरक और सक्रियण ऊर्जा",
+              "keyConcepts": [
+                "प्रबल अम्ल और क्षार",
+                "दुर्बल अम्ल और क्षार",
+                "Ka (अम्ल वियोजन स्थिरांक)",
+                "Kb (क्षार वियोजन स्थिरांक)",
+                "आयनीकरण प्रतिशत",
+                "Kw (जल का आयन गुणनफल)"
+              ]
+            },
+            "ar": {
+              "name": "الأحماض والقواعد القوية والضعيفة",
+              "description": "التمييز بين الأحماض والقواعد القوية والضعيفة وحساب pH المحاليل",
+              "keyConcepts": [
+                "الأحماض والقواعد القوية",
+                "الأحماض والقواعد الضعيفة",
+                "Ka (ثابت تأين الحمض)",
+                "Kb (ثابت تأين القاعدة)",
+                "نسبة التأين",
+                "Kw (حاصل ضرب أيونات الماء)"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Strong acids and bases",
+            "Weak acids and bases",
+            "Ka (acid dissociation constant)",
+            "Kb (base dissociation constant)",
+            "Percent ionization",
+            "Kw (ion-product of water)"
+          ]
+        },
+        {
+          "id": "buffers",
+          "translations": {
+            "en": {
+              "name": "Buffers",
+              "description": "Understand how buffer solutions resist changes in pH, and use the Henderson-Hasselbalch equation to design buffer systems",
+              "keyConcepts": [
+                "Buffer solution",
+                "Henderson-Hasselbalch equation",
+                "Buffer capacity",
+                "Buffer range",
+                "Common ion effect"
+              ]
+            },
+            "ru": {
+              "name": "Буферные растворы",
+              "description": "Поймите, как буферные растворы сопротивляются изменениям pH, и используйте уравнение Гендерсона-Хассельбальха для создания буферных систем",
+              "keyConcepts": [
+                "Буферный раствор",
+                "Уравнение Гендерсона-Хассельбаха",
+                "Буферная ёмкость",
+                "Буферный диапазон",
+                "Эффект общего иона"
+              ]
+            },
+            "zh": {
+              "name": "缓冲溶液",
+              "description": "理解缓冲溶液如何抵抗pH变化，并使用亨德森-哈塞尔巴赫方程设计缓冲体系",
+              "keyConcepts": [
+                "缓冲溶液",
+                "亨德森-哈塞尔巴赫方程",
+                "缓冲容量",
+                "缓冲范围",
+                "同离子效应"
+              ]
+            },
+            "es": {
+              "name": "Soluciones amortiguadoras",
+              "description": "Comprenda cómo las soluciones amortiguadoras resisten los cambios de pH y use la ecuación de Henderson-Hasselbalch para diseñar sistemas amortiguadores",
+              "keyConcepts": [
+                "Solución tampón",
+                "Ecuación de Henderson-Hasselbalch",
+                "Capacidad tampón",
+                "Rango tampón",
+                "Efecto del ion común"
+              ]
+            },
+            "de": {
+              "name": "Pufferlösungen",
+              "description": "Verstehen Sie, wie Pufferlösungen pH-Änderungen widerstehen, und nutzen Sie die Henderson-Hasselbalch-Gleichung zur Konzeption von Puffersystemen",
+              "keyConcepts": [
+                "Pufferlösung",
+                "Henderson-Hasselbalch-Gleichung",
+                "Pufferkapazität",
+                "Pufferbereich",
+                "Gleichioniger Effekt"
+              ]
+            },
+            "fr": {
+              "name": "Solutions tampons",
+              "description": "Apprenez les solutions tampons, l'équation de Henderson-Hasselbalch et les courbes de titrage",
+              "keyConcepts": [
+                "Solution tampon",
+                "Équation de Henderson-Hasselbalch",
+                "Capacité tampon",
+                "Domaine tampon",
+                "Effet d'ion commun"
+              ]
+            },
+            "ja": {
+              "name": "緩衝液",
+              "description": "緩衝液の仕組みとヘンダーソン-ハッセルバルヒの式を理解する",
+              "keyConcepts": [
+                "緩衝液",
+                "ヘンダーソン-ハッセルバルヒの式",
+                "緩衝能",
+                "緩衝範囲",
+                "共通イオン効果"
+              ]
+            },
+            "cs": {
+              "name": "Pufry",
+              "description": "Pochopte, jak pufrové roztoky odolávají změnám pH, a používejte Henderson-Hasselbalchovu rovnici k návrhu pufrů",
+              "keyConcepts": [
+                "Pufr",
+                "Henderson-Hasselbalchova rovnice",
+                "Kapacita pufru",
+                "Rozsah pufru",
+                "Efekt společného iontu"
+              ]
+            },
+            "hi": {
+              "name": "विद्युत रासायनिक सेल",
+              "description": "गैल्वेनिक और वैद्युत अपघटनी सेल, सेल विभव",
+              "keyConcepts": [
+                "बफ़र विलयन",
+                "हेंडरसन-हैसलबाख समीकरण",
+                "बफ़र क्षमता",
+                "बफ़र परास",
+                "समान आयन प्रभाव"
+              ]
+            },
+            "ar": {
+              "name": "المحاليل المنظِّمة",
+              "description": "فهم عمل المحاليل المنظمة ومعادلة هندرسون-هاسلبالخ ومنحنيات المعايرة",
+              "keyConcepts": [
+                "المحلول المنظم",
+                "معادلة هندرسون-هاسلبالخ",
+                "سعة المحلول المنظم",
+                "نطاق المحلول المنظم",
+                "تأثير الأيون المشترك"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Buffer solution",
+            "Henderson-Hasselbalch equation",
+            "Buffer capacity",
+            "Buffer range",
+            "Common ion effect"
+          ]
+        },
+        {
+          "id": "oxidation-reduction-reactions",
+          "translations": {
+            "en": {
+              "name": "Oxidation-Reduction Reactions",
+              "description": "Assign oxidation states, identify oxidizing and reducing agents, and balance redox equations using the half-reaction method",
+              "keyConcepts": [
+                "Oxidation states",
+                "Oxidizing agent",
+                "Reducing agent",
+                "Half-reaction method",
+                "Electron transfer",
+                "Balancing redox equations"
+              ]
+            },
+            "ru": {
+              "name": "Окислительно-восстановительные реакции",
+              "description": "Определяйте степени окисления, идентифицируйте окислители и восстановители и уравнивайте ОВР методом полуреакций",
+              "keyConcepts": [
+                "Степени окисления",
+                "Окислитель",
+                "Восстановитель",
+                "Метод полуреакций",
+                "Перенос электронов",
+                "Балансировка окислительно-восстановительных уравнений"
+              ]
+            },
+            "zh": {
+              "name": "氧化还原反应",
+              "description": "指定氧化态，识别氧化剂和还原剂，用半反应法配平氧化还原方程式",
+              "keyConcepts": [
+                "氧化态",
+                "氧化剂",
+                "还原剂",
+                "半反应法",
+                "电子转移",
+                "配平氧化还原方程式"
+              ]
+            },
+            "es": {
+              "name": "Reacciones de oxidación-reducción",
+              "description": "Asigne estados de oxidación, identifique agentes oxidantes y reductores, y balancee ecuaciones redox usando el método de semirreacciones",
+              "keyConcepts": [
+                "Estados de oxidación",
+                "Agente oxidante",
+                "Agente reductor",
+                "Método de semirreacciones",
+                "Transferencia de electrones",
+                "Balanceo de ecuaciones redox"
+              ]
+            },
+            "de": {
+              "name": "Oxidation-Reduktion-Reaktionen",
+              "description": "Bestimmen Sie Oxidationszahlen, identifizieren Sie Oxidations- und Reduktionsmittel und gleichen Sie Redoxgleichungen mit der Halbzellenmethode aus",
+              "keyConcepts": [
+                "Oxidationsstufen",
+                "Oxidationsmittel",
+                "Reduktionsmittel",
+                "Halbreaktion-Methode",
+                "Elektronenübertragung",
+                "Ausgleichen von Redoxgleichungen"
+              ]
+            },
+            "fr": {
+              "name": "Réactions d'oxydoréduction",
+              "description": "Identifiez l'oxydation et la réduction, attribuez les nombres d'oxydation et équilibrez les réactions redox",
+              "keyConcepts": [
+                "États d'oxydation",
+                "Agent oxydant",
+                "Agent réducteur",
+                "Méthode des demi-réactions",
+                "Transfert d'électrons",
+                "Équilibrage des équations redox"
+              ]
+            },
+            "ja": {
+              "name": "酸化還元反応",
+              "description": "酸化数の決定と酸化還元反応の均衡化を学ぶ",
+              "keyConcepts": [
+                "酸化数",
+                "酸化剤",
+                "還元剤",
+                "半反応法",
+                "電子移動",
+                "酸化還元式の平衡"
+              ]
+            },
+            "cs": {
+              "name": "Oxidačně-redukční reakce",
+              "description": "Přiřazujte oxidační čísla, identifikujte oxidační a redukční činidla a vyčíslujte redoxní rovnice metodou polorovnic",
+              "keyConcepts": [
+                "Oxidační stavy",
+                "Oxidační činidlo",
+                "Redukční činidlo",
+                "Metoda polorovnic",
+                "Přenos elektronů",
+                "Vyčíslování redoxních rovnic"
+              ]
+            },
+            "hi": {
+              "name": "रेडॉक्स अभिक्रियाएँ",
+              "description": "ऑक्सीकरण-अपचयन अभिक्रियाएँ, ऑक्सीकरण अंक और संतुलन",
+              "keyConcepts": [
+                "ऑक्सीकरण अवस्थाएँ",
+                "ऑक्सीकारक",
+                "अपचायक",
+                "अर्ध-अभिक्रिया विधि",
+                "इलेक्ट्रॉन स्थानांतरण",
+                "रेडॉक्स समीकरण संतुलन"
+              ]
+            },
+            "ar": {
+              "name": "تفاعلات الأكسدة والاختزال",
+              "description": "تعلُّم أعداد الأكسدة وموازنة تفاعلات الأكسدة والاختزال وتحديد العوامل المؤكسدة والمختزلة",
+              "keyConcepts": [
+                "حالات الأكسدة",
+                "العامل المؤكسد",
+                "العامل المختزل",
+                "طريقة أنصاف التفاعلات",
+                "نقل الإلكترونات",
+                "موازنة معادلات الأكسدة والاختزال"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Oxidation states",
+            "Oxidizing agent",
+            "Reducing agent",
+            "Half-reaction method",
+            "Electron transfer",
+            "Balancing redox equations"
+          ]
+        },
+        {
+          "id": "galvanic-and-electrolytic-cells",
+          "translations": {
+            "en": {
+              "name": "Galvanic & Electrolytic Cells",
+              "description": "Understand how galvanic cells convert chemical energy to electrical energy, and how electrolytic cells drive non-spontaneous reactions",
+              "keyConcepts": [
+                "Galvanic (voltaic) cell",
+                "Electrolytic cell",
+                "Anode and cathode",
+                "Cell potential (EMF)",
+                "Standard reduction potentials",
+                "Faraday's law"
+              ]
+            },
+            "ru": {
+              "name": "Гальванические и электролитические ячейки",
+              "description": "Поймите, как гальванические элементы преобразуют химическую энергию в электрическую, и как электролитические ячейки проводят несамопроизвольные реакции",
+              "keyConcepts": [
+                "Гальванический элемент",
+                "Электролитическая ячейка",
+                "Анод и катод",
+                "Электродвижущая сила (ЭДС)",
+                "Стандартные восстановительные потенциалы",
+                "Закон Фарадея"
+              ]
+            },
+            "zh": {
+              "name": "原电池与电解池",
+              "description": "理解原电池如何将化学能转化为电能，以及电解池如何驱动非自发反应",
+              "keyConcepts": [
+                "原电池",
+                "电解池",
+                "阳极和阴极",
+                "电池电位（电动势）",
+                "标准还原电位",
+                "法拉第定律"
+              ]
+            },
+            "es": {
+              "name": "Celdas galvánicas y electrolíticas",
+              "description": "Comprenda cómo las celdas galvánicas convierten energía química en eléctrica, y cómo las celdas electrolíticas impulsan reacciones no espontáneas",
+              "keyConcepts": [
+                "Celda galvánica (voltaica)",
+                "Celda electrolítica",
+                "Ánodo y cátodo",
+                "Potencial de celda (FEM)",
+                "Potenciales estándar de reducción",
+                "Ley de Faraday"
+              ]
+            },
+            "de": {
+              "name": "Galvanische und elektrolytische Zellen",
+              "description": "Verstehen Sie, wie galvanische Zellen chemische in elektrische Energie umwandeln und wie Elektrolysezellen nicht-spontane Reaktionen antreiben",
+              "keyConcepts": [
+                "Galvanische Zelle",
+                "Elektrolysezelle",
+                "Anode und Kathode",
+                "Zellspannung (EMK)",
+                "Standardreduktionspotenziale",
+                "Faradaysches Gesetz"
+              ]
+            },
+            "fr": {
+              "name": "Piles galvaniques et cellules électrolytiques",
+              "description": "Comprenez les piles galvaniques, les potentiels standard de réduction, l'électrolyse et les lois de Faraday",
+              "keyConcepts": [
+                "Pile galvanique",
+                "Cellule électrolytique",
+                "Anode et cathode",
+                "Potentiel de cellule (FEM)",
+                "Potentiels standard de réduction",
+                "Loi de Faraday"
+              ]
+            },
+            "ja": {
+              "name": "ガルバニ電池と電解セル",
+              "description": "電気化学セルの仕組み、電極電位、電解を理解する",
+              "keyConcepts": [
+                "ガルバニ電池",
+                "電解槽",
+                "アノードとカソード",
+                "電池電位（起電力）",
+                "標準還元電位",
+                "ファラデーの法則"
+              ]
+            },
+            "cs": {
+              "name": "Galvanické a elektrolytické články",
+              "description": "Pochopte, jak galvanické články přeměňují chemickou energii na elektrickou a jak elektrolytické články pohánějí nespontánní reakce",
+              "keyConcepts": [
+                "Galvanický článek",
+                "Elektrolytický článek",
+                "Anoda a katoda",
+                "Napětí článku (EMF)",
+                "Standardní redukční potenciály",
+                "Faradayův zákon"
+              ]
+            },
+            "hi": {
+              "name": "नाभिकीय रसायन",
+              "description": "रेडियोसक्रिय क्षय, अर्ध-आयु और नाभिकीय अभिक्रियाएँ",
+              "keyConcepts": [
+                "गैल्वेनिक (वोल्टेइक) सेल",
+                "विद्युत अपघटनी सेल",
+                "एनोड और कैथोड",
+                "सेल विभव (EMF)",
+                "मानक अपचयन विभव",
+                "फैराडे का नियम"
+              ]
+            },
+            "ar": {
+              "name": "الخلايا الغلفانية والتحليلية",
+              "description": "فهم الخلايا الغلفانية والتحليل الكهربائي وجهود الاختزال المعيارية ومعادلة نرنست",
+              "keyConcepts": [
+                "الخلية الجلفانية",
+                "الخلية الإلكتروليتية",
+                "المصعد والمهبط",
+                "جهد الخلية (القوة الدافعة)",
+                "جهود الاختزال المعيارية",
+                "قانون فاراداي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Galvanic (voltaic) cell",
+            "Electrolytic cell",
+            "Anode and cathode",
+            "Cell potential (EMF)",
+            "Standard reduction potentials",
+            "Faraday's law"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4075 @@
+{
+  "id": "intro-to-computer-science",
+  "translations": {
+    "en": {
+      "name": "Introduction to Computer Science",
+      "description": "Learn computational thinking, programming fundamentals, data structures, and algorithms following a standard university CS curriculum"
+    },
+    "ru": {
+      "name": "Введение в информатику",
+      "description": "Изучите вычислительное мышление, основы программирования, структуры данных и алгоритмы по стандартной университетской программе"
+    },
+    "zh": {
+      "name": "计算机科学导论",
+      "description": "学习计算思维、编程基础、数据结构和算法，遵循标准大学计算机科学课程"
+    },
+    "es": {
+      "name": "Introducción a la informática",
+      "description": "Aprenda pensamiento computacional, fundamentos de programación, estructuras de datos y algoritmos siguiendo un programa universitario estándar de ciencias de la computación"
+    },
+    "de": {
+      "name": "Einführung in die Informatik",
+      "description": "Lernen Sie algorithmisches Denken, Programmiergrundlagen, Datenstrukturen und Algorithmen nach einem standardmäßigen universitären Informatiklehrplan"
+    },
+    "fr": {
+      "name": "Introduction à l'informatique",
+      "description": "Apprenez la pensée computationnelle, les fondamentaux de la programmation, les structures de données et les algorithmes en suivant un programme universitaire standard d'informatique"
+    },
+    "ja": {
+      "name": "コンピュータサイエンス入門",
+      "description": "標準的な大学CSカリキュラムに沿って計算的思考、プログラミングの基礎、データ構造、アルゴリズムを学ぶ"
+    },
+    "cs": {
+      "name": "Úvod do informatiky",
+      "description": "Osvojte si základy informatiky od výpočetního myšlení přes programování a datové struktury až po databáze"
+    },
+    "hi": {
+      "name": "कंप्यूटर विज्ञान का परिचय",
+      "description": "कंप्यूटर विज्ञान की मूल अवधारणाओं — एल्गोरिदम, डेटा संरचनाओं, प्रोग्रामिंग और कम्प्यूटेशनल सोच — का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مقدمة في علوم الحاسوب",
+      "description": "تعلُّم التفكير الحاسوبي وأساسيات البرمجة وهياكل البيانات والخوارزميات وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Technology",
+  "iconEmoji": "💻",
+  "iconImage": "assets/roadmaps/icons/intro-to-computer-science.png",
+  "estimatedHours": 50,
+  "difficulty": "Beginner",
+  "tags": [
+    "computer science",
+    "programming",
+    "algorithms",
+    "data structures",
+    "coding",
+    "technology",
+    "CS50"
+  ],
+  "sections": [
+    {
+      "id": "computational-thinking",
+      "translations": {
+        "en": {
+          "name": "Computational Thinking",
+          "description": "Develop the foundational mindset for solving problems like a computer scientist"
+        },
+        "ru": {
+          "name": "Вычислительное мышление",
+          "description": "Развейте фундаментальный подход к решению задач как учёный-информатик"
+        },
+        "zh": {
+          "name": "计算思维",
+          "description": "培养像计算机科学家一样解决问题的基础思维方式"
+        },
+        "es": {
+          "name": "Pensamiento computacional",
+          "description": "Desarrolle la mentalidad fundamental para resolver problemas como un científico de la computación"
+        },
+        "de": {
+          "name": "Algorithmisches Denken",
+          "description": "Entwickeln Sie die grundlegende Denkweise für das Lösen von Problemen wie ein Informatiker"
+        },
+        "fr": {
+          "name": "Pensée computationnelle",
+          "description": "Développez les compétences fondamentales en résolution de problèmes et en pensée algorithmique qui constituent la base de l'informatique"
+        },
+        "ja": {
+          "name": "計算的思考",
+          "description": "コンピュータサイエンティストのように問題を解くための基礎的思考法を身につける"
+        },
+        "cs": {
+          "name": "Výpočetní myšlení",
+          "description": "Rozvíjejte schopnost řešit problémy systematickým rozkladem, abstrakcí a algoritmickým přístupem"
+        },
+        "hi": {
+          "name": "कम्प्यूटेशनल सोच और मूल बातें",
+          "description": "कम्प्यूटेशनल सोच, समस्या समाधान और कंप्यूटर विज्ञान की बुनियादी अवधारणाओं का परिचय"
+        },
+        "ar": {
+          "name": "التفكير الحاسوبي",
+          "description": "تطوير العقلية الأساسية لحل المشكلات كعالم حاسوب"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-cs",
+          "translations": {
+            "en": {
+              "name": "What is Computer Science",
+              "description": "Explore the scope and purpose of computer science as a discipline, including core principles of computational thinking",
+              "keyConcepts": [
+                "computational thinking",
+                "abstraction",
+                "problem decomposition",
+                "pattern recognition",
+                "algorithm design"
+              ]
+            },
+            "ru": {
+              "name": "Что такое информатика",
+              "description": "Изучите область и цели информатики как дисциплины, включая основные принципы вычислительного мышления",
+              "keyConcepts": [
+                "вычислительное мышление",
+                "абстракция",
+                "декомпозиция задач",
+                "распознавание паттернов",
+                "проектирование алгоритмов"
+              ]
+            },
+            "zh": {
+              "name": "什么是计算机科学",
+              "description": "探索计算机科学作为一门学科的范围和目的，包括计算思维的核心原则",
+              "keyConcepts": [
+                "计算思维",
+                "抽象",
+                "问题分解",
+                "模式识别",
+                "算法设计"
+              ]
+            },
+            "es": {
+              "name": "Qué es la informática",
+              "description": "Explore el alcance y el propósito de la informática como disciplina, incluyendo los principios fundamentales del pensamiento computacional",
+              "keyConcepts": [
+                "pensamiento computacional",
+                "abstracción",
+                "descomposición de problemas",
+                "reconocimiento de patrones",
+                "diseño de algoritmos"
+              ]
+            },
+            "de": {
+              "name": "Was ist Informatik?",
+              "description": "Erkunden Sie Gegenstand und Zweck der Informatik als Disziplin, einschließlich der Grundprinzipien des algorithmischen Denkens",
+              "keyConcepts": [
+                "Computational Thinking",
+                "Abstraktion",
+                "Problemzerlegung",
+                "Mustererkennung",
+                "Algorithmendesign"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que l'informatique ?",
+              "description": "Découvrez le domaine de l'informatique, son histoire et les principaux axes de recherche et d'application",
+              "keyConcepts": [
+                "pensée computationnelle",
+                "abstraction",
+                "décomposition de problèmes",
+                "reconnaissance de motifs",
+                "conception d'algorithmes"
+              ]
+            },
+            "ja": {
+              "name": "コンピュータサイエンスとは",
+              "description": "コンピュータサイエンスの定義、分野、計算的思考の基本概念を理解する",
+              "keyConcepts": [
+                "計算論的思考",
+                "抽象化",
+                "問題の分解",
+                "パターン認識",
+                "アルゴリズム設計"
+              ]
+            },
+            "cs": {
+              "name": "Co je informatika",
+              "description": "Prozkoumejte rozsah a účel informatiky jako oboru včetně základních principů výpočetního myšlení",
+              "keyConcepts": [
+                "výpočetní myšlení",
+                "abstrakce",
+                "dekompozice problémů",
+                "rozpoznávání vzorů",
+                "návrh algoritmů"
+              ]
+            },
+            "hi": {
+              "name": "कंप्यूटर विज्ञान क्या है?",
+              "description": "कंप्यूटर विज्ञान का दायरा, इतिहास और कैरियर संभावनाएँ",
+              "keyConcepts": [
+                "संगणनात्मक सोच",
+                "अमूर्तन",
+                "समस्या विघटन",
+                "पैटर्न पहचान",
+                "एल्गोरिथम डिज़ाइन"
+              ]
+            },
+            "ar": {
+              "name": "ما علوم الحاسوب؟",
+              "description": "فهم نطاق علوم الحاسوب وتاريخها ودورها في العالم الحديث",
+              "keyConcepts": [
+                "التفكير الحسابي",
+                "التجريد",
+                "تفكيك المشكلات",
+                "التعرف على الأنماط",
+                "تصميم الخوارزميات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "computational thinking",
+            "abstraction",
+            "problem decomposition",
+            "pattern recognition",
+            "algorithm design"
+          ],
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "binary-data",
+          "translations": {
+            "en": {
+              "name": "Binary & Data Representation",
+              "description": "Understand how computers represent information using binary, including numbers, text, and other data types",
+              "keyConcepts": [
+                "binary system",
+                "bits and bytes",
+                "ASCII",
+                "Unicode",
+                "number systems",
+                "data representation"
+              ]
+            },
+            "ru": {
+              "name": "Двоичная система и представление данных",
+              "description": "Поймите, как компьютеры представляют информацию с помощью двоичной системы, включая числа, текст и другие типы данных",
+              "keyConcepts": [
+                "двоичная система",
+                "биты и байты",
+                "ASCII",
+                "Юникод",
+                "системы счисления",
+                "представление данных"
+              ]
+            },
+            "zh": {
+              "name": "二进制与数据表示",
+              "description": "理解计算机如何使用二进制表示信息，包括数字、文本和其他数据类型",
+              "keyConcepts": [
+                "二进制系统",
+                "位与字节",
+                "ASCII",
+                "Unicode",
+                "数制",
+                "数据表示"
+              ]
+            },
+            "es": {
+              "name": "Binario y representación de datos",
+              "description": "Comprenda cómo las computadoras representan información mediante el sistema binario, incluyendo números, texto y otros tipos de datos",
+              "keyConcepts": [
+                "sistema binario",
+                "bits y bytes",
+                "ASCII",
+                "Unicode",
+                "sistemas numéricos",
+                "representación de datos"
+              ]
+            },
+            "de": {
+              "name": "Binärsystem und Datenrepräsentation",
+              "description": "Verstehen Sie, wie Computer Informationen im Binärsystem darstellen, einschließlich Zahlen, Text und anderer Datentypen",
+              "keyConcepts": [
+                "Binärsystem",
+                "Bits und Bytes",
+                "ASCII",
+                "Unicode",
+                "Zahlensysteme",
+                "Datendarstellung"
+              ]
+            },
+            "fr": {
+              "name": "Données binaires",
+              "description": "Apprenez comment les ordinateurs représentent les données en binaire : nombres, texte, images et sons",
+              "keyConcepts": [
+                "système binaire",
+                "bits et octets",
+                "ASCII",
+                "Unicode",
+                "systèmes de numération",
+                "représentation des données"
+              ]
+            },
+            "ja": {
+              "name": "二進数とデータ表現",
+              "description": "二進法、ビット・バイト、テキスト・画像・音声のデジタル表現を学ぶ",
+              "keyConcepts": [
+                "二進法",
+                "ビットとバイト",
+                "ASCII",
+                "Unicode",
+                "数体系",
+                "データ表現"
+              ]
+            },
+            "cs": {
+              "name": "Binární soustava a reprezentace dat",
+              "description": "Pochopte, jak počítače reprezentují informace pomocí binární soustavy včetně čísel, textu a dalších datových typů",
+              "keyConcepts": [
+                "binární soustava",
+                "bity a bajty",
+                "ASCII",
+                "Unicode",
+                "číselné soustavy",
+                "reprezentace dat"
+              ]
+            },
+            "hi": {
+              "name": "कम्प्यूटेशनल सोच",
+              "description": "अपघटन, पैटर्न पहचान, अमूर्तन और एल्गोरिदम डिज़ाइन",
+              "keyConcepts": [
+                "द्विआधारी प्रणाली",
+                "बिट और बाइट",
+                "ASCII",
+                "यूनिकोड",
+                "संख्या प्रणालियाँ",
+                "डेटा निरूपण"
+              ]
+            },
+            "ar": {
+              "name": "النظام الثنائي وتمثيل البيانات",
+              "description": "فهم كيفية تمثيل الحاسوب للأعداد والنصوص والصور باستخدام النظام الثنائي",
+              "keyConcepts": [
+                "النظام الثنائي",
+                "البتات والبايتات",
+                "ASCII",
+                "يونيكود",
+                "أنظمة العد",
+                "تمثيل البيانات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "binary system",
+            "bits and bytes",
+            "ASCII",
+            "Unicode",
+            "number systems",
+            "data representation"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "algorithms-pseudocode",
+          "translations": {
+            "en": {
+              "name": "Algorithms & Pseudocode",
+              "description": "Learn to express step-by-step problem-solving procedures using pseudocode and flowcharts",
+              "keyConcepts": [
+                "algorithm",
+                "pseudocode",
+                "flowcharts",
+                "step-by-step instructions",
+                "efficiency"
+              ]
+            },
+            "ru": {
+              "name": "Алгоритмы и псевдокод",
+              "description": "Научитесь выражать пошаговые процедуры решения задач с помощью псевдокода и блок-схем",
+              "keyConcepts": [
+                "алгоритм",
+                "псевдокод",
+                "блок-схемы",
+                "пошаговые инструкции",
+                "эффективность"
+              ]
+            },
+            "zh": {
+              "name": "算法与伪代码",
+              "description": "学习使用伪代码和流程图来表达逐步解决问题的过程",
+              "keyConcepts": [
+                "算法",
+                "伪代码",
+                "流程图",
+                "分步指令",
+                "效率"
+              ]
+            },
+            "es": {
+              "name": "Algoritmos y pseudocódigo",
+              "description": "Aprenda a expresar procedimientos de resolución de problemas paso a paso usando pseudocódigo y diagramas de flujo",
+              "keyConcepts": [
+                "algoritmo",
+                "pseudocódigo",
+                "diagramas de flujo",
+                "instrucciones paso a paso",
+                "eficiencia"
+              ]
+            },
+            "de": {
+              "name": "Algorithmen und Pseudocode",
+              "description": "Lernen Sie, schrittweise Problemlösungsverfahren mithilfe von Pseudocode und Flussdiagrammen auszudrücken",
+              "keyConcepts": [
+                "Algorithmus",
+                "Pseudocode",
+                "Flussdiagramme",
+                "Schritt-für-Schritt-Anweisungen",
+                "Effizienz"
+              ]
+            },
+            "fr": {
+              "name": "Algorithmes et pseudocode",
+              "description": "Comprenez ce qu'est un algorithme, les notions de correction, d'efficacité et la représentation en pseudocode et organigrammes",
+              "keyConcepts": [
+                "algorithme",
+                "pseudocode",
+                "organigrammes",
+                "instructions pas à pas",
+                "efficacité"
+              ]
+            },
+            "ja": {
+              "name": "アルゴリズムと擬似コード",
+              "description": "擬似コードとフローチャートを用いたアルゴリズムの設計と表現を学ぶ",
+              "keyConcepts": [
+                "アルゴリズム",
+                "擬似コード",
+                "フローチャート",
+                "段階的手順",
+                "効率性"
+              ]
+            },
+            "cs": {
+              "name": "Algoritmy a pseudokód",
+              "description": "Naučte se vyjadřovat postupy řešení problémů krok za krokem pomocí pseudokódu a vývojových diagramů",
+              "keyConcepts": [
+                "algoritmus",
+                "pseudokód",
+                "vývojové diagramy",
+                "kroková instrukce",
+                "efektivita"
+              ]
+            },
+            "hi": {
+              "name": "बाइनरी और डेटा प्रतिनिधित्व",
+              "description": "बाइनरी संख्या प्रणाली, बिट, बाइट और डेटा एन्कोडिंग",
+              "keyConcepts": [
+                "एल्गोरिथम",
+                "छद्म कोड",
+                "फ्लोचार्ट",
+                "चरणबद्ध निर्देश",
+                "दक्षता"
+              ]
+            },
+            "ar": {
+              "name": "الخوارزميات والرمز الزائف",
+              "description": "فهم مفهوم الخوارزمية وتمثيلها بالمخططات الانسيابية والرمز الزائف",
+              "keyConcepts": [
+                "خوارزمية",
+                "شبه كود",
+                "مخططات انسيابية",
+                "تعليمات خطوة بخطوة",
+                "الكفاءة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "algorithm",
+            "pseudocode",
+            "flowcharts",
+            "step-by-step instructions",
+            "efficiency"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "programming-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Programming Fundamentals",
+          "description": "Master the core building blocks of programming used in virtually every language"
+        },
+        "ru": {
+          "name": "Основы программирования",
+          "description": "Освойте основные строительные блоки программирования, используемые практически в каждом языке"
+        },
+        "zh": {
+          "name": "编程基础",
+          "description": "掌握几乎所有编程语言中使用的核心编程构建块"
+        },
+        "es": {
+          "name": "Fundamentos de programación",
+          "description": "Domine los bloques de construcción básicos de la programación utilizados en prácticamente todos los lenguajes"
+        },
+        "de": {
+          "name": "Programmiergrundlagen",
+          "description": "Beherrschen Sie die grundlegenden Bausteine der Programmierung, die in praktisch jeder Programmiersprache verwendet werden"
+        },
+        "fr": {
+          "name": "Fondamentaux de la programmation",
+          "description": "Maîtrisez les bases de la programmation : variables, types de données, structures de contrôle, boucles et fonctions"
+        },
+        "ja": {
+          "name": "プログラミングの基礎",
+          "description": "変数、制御構造、関数などプログラミングの基本要素を学ぶ"
+        },
+        "cs": {
+          "name": "Základy programování",
+          "description": "Naučte se základní programátorské koncepty: proměnné, podmínky, cykly a funkce"
+        },
+        "hi": {
+          "name": "प्रोग्रामिंग की बुनियाद",
+          "description": "प्रोग्रामिंग भाषाओं, चर, डेटा प्रकारों और नियंत्रण संरचनाओं के मूल सिद्धांत"
+        },
+        "ar": {
+          "name": "أساسيات البرمجة",
+          "description": "تعلُّم المفاهيم الأساسية للبرمجة كالمتغيرات والشروط والحلقات والدوال"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "variables-types",
+          "translations": {
+            "en": {
+              "name": "Variables & Data Types",
+              "description": "Learn how programs store and manipulate data using variables and fundamental data types",
+              "keyConcepts": [
+                "variables",
+                "data types",
+                "integers",
+                "floats",
+                "strings",
+                "booleans",
+                "type casting"
+              ]
+            },
+            "ru": {
+              "name": "Переменные и типы данных",
+              "description": "Узнайте, как программы хранят и обрабатывают данные с помощью переменных и основных типов данных",
+              "keyConcepts": [
+                "переменные",
+                "типы данных",
+                "целые числа",
+                "числа с плавающей точкой",
+                "строки",
+                "логические значения",
+                "приведение типов"
+              ]
+            },
+            "zh": {
+              "name": "变量与数据类型",
+              "description": "学习程序如何使用变量和基本数据类型来存储和操作数据",
+              "keyConcepts": [
+                "变量",
+                "数据类型",
+                "整数",
+                "浮点数",
+                "字符串",
+                "布尔值",
+                "类型转换"
+              ]
+            },
+            "es": {
+              "name": "Variables y tipos de datos",
+              "description": "Aprenda cómo los programas almacenan y manipulan datos usando variables y tipos de datos fundamentales",
+              "keyConcepts": [
+                "variables",
+                "tipos de datos",
+                "enteros",
+                "flotantes",
+                "cadenas",
+                "booleanos",
+                "conversión de tipos"
+              ]
+            },
+            "de": {
+              "name": "Variablen und Datentypen",
+              "description": "Lernen Sie, wie Programme Daten mithilfe von Variablen und grundlegenden Datentypen speichern und verarbeiten",
+              "keyConcepts": [
+                "Variablen",
+                "Datentypen",
+                "Ganzzahlen",
+                "Gleitkommazahlen",
+                "Zeichenketten",
+                "Boolesche Werte",
+                "Typumwandlung"
+              ]
+            },
+            "fr": {
+              "name": "Variables et types de données",
+              "description": "Apprenez les variables, les types de données fondamentaux (entiers, flottants, chaînes, booléens) et les opérations de base",
+              "keyConcepts": [
+                "variables",
+                "types de données",
+                "entiers",
+                "flottants",
+                "chaînes",
+                "booléens",
+                "conversion de type"
+              ]
+            },
+            "ja": {
+              "name": "変数とデータ型",
+              "description": "プログラミングにおける変数と基本データ型を理解する",
+              "keyConcepts": [
+                "変数",
+                "データ型",
+                "整数",
+                "浮動小数点数",
+                "文字列",
+                "ブール値",
+                "型変換"
+              ]
+            },
+            "cs": {
+              "name": "Proměnné a datové typy",
+              "description": "Naučte se deklarovat proměnné a pracovat se základními datovými typy: čísla, řetězce, booleany",
+              "keyConcepts": [
+                "proměnné",
+                "datové typy",
+                "celá čísla",
+                "čísla s plovoucí řádovou čárkou",
+                "řetězce",
+                "booleovské hodnoty",
+                "přetypování"
+              ]
+            },
+            "hi": {
+              "name": "प्रोग्रामिंग भाषाएँ",
+              "description": "प्रोग्रामिंग भाषाओं के प्रकार, उच्च और निम्न स्तरीय भाषाएँ",
+              "keyConcepts": [
+                "चर",
+                "डेटा प्रकार",
+                "पूर्णांक",
+                "फ्लोट",
+                "स्ट्रिंग",
+                "बूलियन",
+                "प्रकार रूपांतरण"
+              ]
+            },
+            "ar": {
+              "name": "المتغيرات والأنواع",
+              "description": "فهم أنواع البيانات والمتغيرات والعوامل الحسابية والمنطقية",
+              "keyConcepts": [
+                "المتغيرات",
+                "أنواع البيانات",
+                "الأعداد الصحيحة",
+                "الأعداد العشرية",
+                "السلاسل النصية",
+                "القيم المنطقية",
+                "تحويل الأنواع"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "variables",
+            "data types",
+            "integers",
+            "floats",
+            "strings",
+            "booleans",
+            "type casting"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "control-flow",
+          "translations": {
+            "en": {
+              "name": "Control Flow",
+              "description": "Understand how programs make decisions and branch execution based on conditions",
+              "keyConcepts": [
+                "if-else statements",
+                "conditional logic",
+                "switch statements",
+                "boolean operators",
+                "nested conditionals"
+              ]
+            },
+            "ru": {
+              "name": "Управление потоком выполнения",
+              "description": "Поймите, как программы принимают решения и разветвляют выполнение на основе условий",
+              "keyConcepts": [
+                "конструкции if-else",
+                "условная логика",
+                "оператор switch",
+                "логические операторы",
+                "вложенные условия"
+              ]
+            },
+            "zh": {
+              "name": "控制流",
+              "description": "理解程序如何根据条件做出决策和分支执行",
+              "keyConcepts": [
+                "if-else语句",
+                "条件逻辑",
+                "switch语句",
+                "布尔运算符",
+                "嵌套条件"
+              ]
+            },
+            "es": {
+              "name": "Flujo de control",
+              "description": "Comprenda cómo los programas toman decisiones y ramifican la ejecución en función de condiciones",
+              "keyConcepts": [
+                "sentencias if-else",
+                "lógica condicional",
+                "sentencias switch",
+                "operadores booleanos",
+                "condicionales anidados"
+              ]
+            },
+            "de": {
+              "name": "Kontrollfluss",
+              "description": "Verstehen Sie, wie Programme Entscheidungen treffen und die Ausführung anhand von Bedingungen verzweigen",
+              "keyConcepts": [
+                "If-Else-Anweisungen",
+                "bedingte Logik",
+                "Switch-Anweisungen",
+                "boolesche Operatoren",
+                "verschachtelte Bedingungen"
+              ]
+            },
+            "fr": {
+              "name": "Structures de contrôle",
+              "description": "Maîtrisez les conditionnelles (if/else) et le flux logique des programmes",
+              "keyConcepts": [
+                "instructions if-else",
+                "logique conditionnelle",
+                "instructions switch",
+                "opérateurs booléens",
+                "conditions imbriquées"
+              ]
+            },
+            "ja": {
+              "name": "制御フロー",
+              "description": "if文、条件分岐による制御フローの仕組みを学ぶ",
+              "keyConcepts": [
+                "if-else文",
+                "条件論理",
+                "switch文",
+                "ブール演算子",
+                "ネストされた条件"
+              ]
+            },
+            "cs": {
+              "name": "Řízení toku programu",
+              "description": "Osvojte si podmínkové příkazy if/else, cykly for a while a větvení programu",
+              "keyConcepts": [
+                "příkazy if-else",
+                "podmínková logika",
+                "příkazy switch",
+                "logické operátory",
+                "vnořené podmínky"
+              ]
+            },
+            "hi": {
+              "name": "चर और डेटा प्रकार",
+              "description": "चर, डेटा प्रकार, ऑपरेटर और अभिव्यक्तियाँ",
+              "keyConcepts": [
+                "if-else कथन",
+                "सशर्त तर्क",
+                "switch कथन",
+                "बूलियन संकारक",
+                "नेस्टेड शर्तें"
+              ]
+            },
+            "ar": {
+              "name": "التحكم في التدفق",
+              "description": "تعلُّم بنى التحكم كجمل if/else والتعبيرات المنطقية",
+              "keyConcepts": [
+                "جمل if-else",
+                "المنطق الشرطي",
+                "جمل switch",
+                "العوامل المنطقية",
+                "الشروط المتداخلة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "if-else statements",
+            "conditional logic",
+            "switch statements",
+            "boolean operators",
+            "nested conditionals"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "loops",
+          "translations": {
+            "en": {
+              "name": "Loops",
+              "description": "Learn to repeat actions efficiently using different types of loop constructs",
+              "keyConcepts": [
+                "for loops",
+                "while loops",
+                "do-while loops",
+                "loop control",
+                "nested loops",
+                "iteration"
+              ]
+            },
+            "ru": {
+              "name": "Циклы",
+              "description": "Научитесь эффективно повторять действия с помощью различных типов циклов",
+              "keyConcepts": [
+                "циклы for",
+                "циклы while",
+                "циклы do-while",
+                "управление циклом",
+                "вложенные циклы",
+                "итерация"
+              ]
+            },
+            "zh": {
+              "name": "循环",
+              "description": "学习使用不同类型的循环结构高效地重复操作",
+              "keyConcepts": [
+                "for循环",
+                "while循环",
+                "do-while循环",
+                "循环控制",
+                "嵌套循环",
+                "迭代"
+              ]
+            },
+            "es": {
+              "name": "Bucles",
+              "description": "Aprenda a repetir acciones de forma eficiente usando diferentes tipos de estructuras de bucle",
+              "keyConcepts": [
+                "bucles for",
+                "bucles while",
+                "bucles do-while",
+                "control de bucle",
+                "bucles anidados",
+                "iteración"
+              ]
+            },
+            "de": {
+              "name": "Schleifen",
+              "description": "Lernen Sie, Aktionen mithilfe verschiedener Schleifenkonstrukte effizient zu wiederholen",
+              "keyConcepts": [
+                "For-Schleifen",
+                "While-Schleifen",
+                "Do-While-Schleifen",
+                "Schleifensteuerung",
+                "verschachtelte Schleifen",
+                "Iteration"
+              ]
+            },
+            "fr": {
+              "name": "Boucles",
+              "description": "Apprenez les boucles for et while, les itérations et les boucles imbriquées pour les traitements répétitifs",
+              "keyConcepts": [
+                "boucles for",
+                "boucles while",
+                "boucles do-while",
+                "contrôle de boucle",
+                "boucles imbriquées",
+                "itération"
+              ]
+            },
+            "ja": {
+              "name": "ループ",
+              "description": "for文、while文など繰り返し処理の仕組みを習得する",
+              "keyConcepts": [
+                "forループ",
+                "whileループ",
+                "do-whileループ",
+                "ループ制御",
+                "ネストされたループ",
+                "反復"
+              ]
+            },
+            "cs": {
+              "name": "Cykly",
+              "description": "Naučte se efektivně opakovat akce pomocí různých typů cyklických konstrukcí",
+              "keyConcepts": [
+                "cyklus for",
+                "cyklus while",
+                "cyklus do-while",
+                "řízení cyklu",
+                "vnořené cykly",
+                "iterace"
+              ]
+            },
+            "hi": {
+              "name": "नियंत्रण संरचनाएँ",
+              "description": "सशर्त कथन (if/else), लूप (for/while) और प्रवाह नियंत्रण",
+              "keyConcepts": [
+                "for लूप",
+                "while लूप",
+                "do-while लूप",
+                "लूप नियंत्रण",
+                "नेस्टेड लूप",
+                "पुनरावृत्ति"
+              ]
+            },
+            "ar": {
+              "name": "الحلقات",
+              "description": "إتقان حلقات for وwhile وتداخل البنى التكرارية",
+              "keyConcepts": [
+                "حلقات for",
+                "حلقات while",
+                "حلقات do-while",
+                "التحكم في الحلقات",
+                "الحلقات المتداخلة",
+                "التكرار"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "for loops",
+            "while loops",
+            "do-while loops",
+            "loop control",
+            "nested loops",
+            "iteration"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "functions",
+          "translations": {
+            "en": {
+              "name": "Functions",
+              "description": "Learn to write reusable, modular code by defining and calling functions",
+              "keyConcepts": [
+                "functions",
+                "parameters",
+                "return values",
+                "scope",
+                "function calls",
+                "modular programming"
+              ]
+            },
+            "ru": {
+              "name": "Функции",
+              "description": "Научитесь писать повторно используемый модульный код, определяя и вызывая функции",
+              "keyConcepts": [
+                "функции",
+                "параметры",
+                "возвращаемые значения",
+                "область видимости",
+                "вызов функций",
+                "модульное программирование"
+              ]
+            },
+            "zh": {
+              "name": "函数",
+              "description": "通过定义和调用函数来学习编写可重用的模块化代码",
+              "keyConcepts": [
+                "函数",
+                "参数",
+                "返回值",
+                "作用域",
+                "函数调用",
+                "模块化编程"
+              ]
+            },
+            "es": {
+              "name": "Funciones",
+              "description": "Aprenda a escribir código reutilizable y modular definiendo y llamando funciones",
+              "keyConcepts": [
+                "funciones",
+                "parámetros",
+                "valores de retorno",
+                "ámbito",
+                "llamadas a funciones",
+                "programación modular"
+              ]
+            },
+            "de": {
+              "name": "Funktionen",
+              "description": "Lernen Sie, wiederverwendbaren, modularen Code durch Definition und Aufruf von Funktionen zu schreiben",
+              "keyConcepts": [
+                "Funktionen",
+                "Parameter",
+                "Rückgabewerte",
+                "Gültigkeitsbereich",
+                "Funktionsaufrufe",
+                "modulare Programmierung"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions",
+              "description": "Définissez et appelez des fonctions, comprenez les paramètres, les valeurs de retour et les règles de portée",
+              "keyConcepts": [
+                "fonctions",
+                "paramètres",
+                "valeurs de retour",
+                "portée",
+                "appels de fonctions",
+                "programmation modulaire"
+              ]
+            },
+            "ja": {
+              "name": "関数",
+              "description": "関数の定義と呼び出し、パラメータ、スコープを学ぶ",
+              "keyConcepts": [
+                "関数",
+                "引数",
+                "戻り値",
+                "スコープ",
+                "関数呼び出し",
+                "モジュール型プログラミング"
+              ]
+            },
+            "cs": {
+              "name": "Funkce",
+              "description": "Naučte se psát opakovaně použitelný modulární kód definováním a voláním funkcí",
+              "keyConcepts": [
+                "funkce",
+                "parametry",
+                "návratové hodnoty",
+                "rozsah platnosti",
+                "volání funkcí",
+                "modulární programování"
+              ]
+            },
+            "hi": {
+              "name": "फ़ंक्शन और मॉड्यूल",
+              "description": "फ़ंक्शन परिभाषा, पैरामीटर, रिटर्न मान और कोड पुन: उपयोग",
+              "keyConcepts": [
+                "फ़ंक्शन",
+                "पैरामीटर",
+                "रिटर्न मान",
+                "स्कोप",
+                "फ़ंक्शन कॉल",
+                "मॉड्यूलर प्रोग्रामिंग"
+              ]
+            },
+            "ar": {
+              "name": "الدوال",
+              "description": "تعلُّم تعريف الدوال والمعاملات والقيم المُعادة ونطاق المتغيرات",
+              "keyConcepts": [
+                "الدوال",
+                "المعاملات",
+                "القيم المُعادة",
+                "النطاق",
+                "استدعاء الدوال",
+                "البرمجة الوحدوية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "functions",
+            "parameters",
+            "return values",
+            "scope",
+            "function calls",
+            "modular programming"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "debugging",
+          "translations": {
+            "en": {
+              "name": "Debugging",
+              "description": "Develop strategies for identifying, diagnosing, and fixing errors in programs",
+              "keyConcepts": [
+                "debugging",
+                "syntax errors",
+                "runtime errors",
+                "logic errors",
+                "testing",
+                "print debugging"
+              ]
+            },
+            "ru": {
+              "name": "Отладка",
+              "description": "Разработайте стратегии для выявления, диагностики и исправления ошибок в программах",
+              "keyConcepts": [
+                "отладка",
+                "синтаксические ошибки",
+                "ошибки времени выполнения",
+                "логические ошибки",
+                "тестирование",
+                "отладка через вывод"
+              ]
+            },
+            "zh": {
+              "name": "调试",
+              "description": "开发识别、诊断和修复程序错误的策略",
+              "keyConcepts": [
+                "调试",
+                "语法错误",
+                "运行时错误",
+                "逻辑错误",
+                "测试",
+                "打印调试"
+              ]
+            },
+            "es": {
+              "name": "Depuración",
+              "description": "Desarrolle estrategias para identificar, diagnosticar y corregir errores en los programas",
+              "keyConcepts": [
+                "depuración",
+                "errores de sintaxis",
+                "errores en tiempo de ejecución",
+                "errores lógicos",
+                "pruebas",
+                "depuración con print"
+              ]
+            },
+            "de": {
+              "name": "Fehlersuche",
+              "description": "Entwickeln Sie Strategien zum Erkennen, Diagnostizieren und Beheben von Fehlern in Programmen",
+              "keyConcepts": [
+                "Debugging",
+                "Syntaxfehler",
+                "Laufzeitfehler",
+                "Logikfehler",
+                "Testen",
+                "Print-Debugging"
+              ]
+            },
+            "fr": {
+              "name": "Débogage",
+              "description": "Découvrez les erreurs courantes de programmation, les techniques de débogage et la résolution systématique de problèmes",
+              "keyConcepts": [
+                "débogage",
+                "erreurs de syntaxe",
+                "erreurs d'exécution",
+                "erreurs de logique",
+                "tests",
+                "débogage par affichage"
+              ]
+            },
+            "ja": {
+              "name": "デバッグ",
+              "description": "一般的なバグの種類とデバッグの手法を理解する",
+              "keyConcepts": [
+                "デバッグ",
+                "構文エラー",
+                "実行時エラー",
+                "論理エラー",
+                "テスト",
+                "printデバッグ"
+              ]
+            },
+            "cs": {
+              "name": "Ladění",
+              "description": "Rozvíjejte strategie pro identifikaci, diagnostiku a opravu chyb v programech",
+              "keyConcepts": [
+                "ladění",
+                "syntaktické chyby",
+                "chyby za běhu",
+                "logické chyby",
+                "testování",
+                "ladění pomocí výpisu"
+              ]
+            },
+            "hi": {
+              "name": "डीबगिंग और परीक्षण",
+              "description": "त्रुटि प्रकार, डीबगिंग तकनीकें और बुनियादी परीक्षण",
+              "keyConcepts": [
+                "डिबगिंग",
+                "सिंटैक्स त्रुटियाँ",
+                "रनटाइम त्रुटियाँ",
+                "तर्क त्रुटियाँ",
+                "परीक्षण",
+                "प्रिंट डिबगिंग"
+              ]
+            },
+            "ar": {
+              "name": "تصحيح الأخطاء",
+              "description": "تعلُّم تقنيات العثور على الأخطاء وإصلاحها وأنواع الأخطاء البرمجية",
+              "keyConcepts": [
+                "تنقيح الأخطاء",
+                "أخطاء بناء الجملة",
+                "أخطاء وقت التشغيل",
+                "أخطاء منطقية",
+                "الاختبار",
+                "التنقيح بالطباعة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "debugging",
+            "syntax errors",
+            "runtime errors",
+            "logic errors",
+            "testing",
+            "print debugging"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "data-structures",
+      "translations": {
+        "en": {
+          "name": "Data Structures",
+          "description": "Learn the fundamental ways to organize and store data for efficient access and modification"
+        },
+        "ru": {
+          "name": "Структуры данных",
+          "description": "Изучите фундаментальные способы организации и хранения данных для эффективного доступа и модификации"
+        },
+        "zh": {
+          "name": "数据结构",
+          "description": "学习组织和存储数据以实现高效访问和修改的基本方法"
+        },
+        "es": {
+          "name": "Estructuras de datos",
+          "description": "Aprenda las formas fundamentales de organizar y almacenar datos para un acceso y modificación eficientes"
+        },
+        "de": {
+          "name": "Datenstrukturen",
+          "description": "Lernen Sie die grundlegenden Methoden zur Organisation und Speicherung von Daten für effizienten Zugriff und effiziente Änderung"
+        },
+        "fr": {
+          "name": "Structures de données",
+          "description": "Explorez les structures de données fondamentales : tableaux, listes chaînées, piles, files, tables de hachage et arbres"
+        },
+        "ja": {
+          "name": "データ構造",
+          "description": "配列、リスト、スタック、キュー、ハッシュテーブル、木構造を学ぶ"
+        },
+        "cs": {
+          "name": "Datové struktury",
+          "description": "Pochopte základní datové struktury: pole, seznamy, zásobníky, fronty a hashovací tabulky"
+        },
+        "hi": {
+          "name": "डेटा संरचनाएँ",
+          "description": "मूलभूत डेटा संरचनाओं — ऐरे, लिंक्ड लिस्ट, स्टैक, क्यू और ट्री — का अध्ययन करें"
+        },
+        "ar": {
+          "name": "هياكل البيانات",
+          "description": "فهم هياكل البيانات الأساسية كالمصفوفات والقوائم المتصلة والمكدسات والأشجار"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "arrays",
+          "translations": {
+            "en": {
+              "name": "Arrays",
+              "description": "Understand contiguous data storage, indexing, and common array operations and their time complexities",
+              "keyConcepts": [
+                "arrays",
+                "indexing",
+                "array operations",
+                "multidimensional arrays",
+                "dynamic arrays",
+                "time complexity of arrays"
+              ]
+            },
+            "ru": {
+              "name": "Массивы",
+              "description": "Поймите последовательное хранение данных, индексацию и основные операции с массивами и их временную сложность",
+              "keyConcepts": [
+                "массивы",
+                "индексирование",
+                "операции с массивами",
+                "многомерные массивы",
+                "динамические массивы",
+                "временная сложность массивов"
+              ]
+            },
+            "zh": {
+              "name": "数组",
+              "description": "理解连续数据存储、索引以及常见数组操作及其时间复杂度",
+              "keyConcepts": [
+                "数组",
+                "索引",
+                "数组操作",
+                "多维数组",
+                "动态数组",
+                "数组时间复杂度"
+              ]
+            },
+            "es": {
+              "name": "Arreglos",
+              "description": "Comprenda el almacenamiento contiguo de datos, la indexación y las operaciones comunes con arreglos y sus complejidades temporales",
+              "keyConcepts": [
+                "arreglos",
+                "indexación",
+                "operaciones con arreglos",
+                "arreglos multidimensionales",
+                "arreglos dinámicos",
+                "complejidad temporal de arreglos"
+              ]
+            },
+            "de": {
+              "name": "Arrays",
+              "description": "Verstehen Sie zusammenhängende Datenspeicherung, Indizierung und gängige Array-Operationen mit ihren Zeitkomplexitäten",
+              "keyConcepts": [
+                "Arrays",
+                "Indizierung",
+                "Array-Operationen",
+                "mehrdimensionale Arrays",
+                "dynamische Arrays",
+                "Zeitkomplexität von Arrays"
+              ]
+            },
+            "fr": {
+              "name": "Tableaux",
+              "description": "Comprenez les tableaux, l'indexation, les opérations courantes et les performances en temps",
+              "keyConcepts": [
+                "tableaux",
+                "indexation",
+                "opérations sur tableaux",
+                "tableaux multidimensionnels",
+                "tableaux dynamiques",
+                "complexité temporelle des tableaux"
+              ]
+            },
+            "ja": {
+              "name": "配列",
+              "description": "配列の構造、操作、性能特性を理解する",
+              "keyConcepts": [
+                "配列",
+                "インデックス",
+                "配列操作",
+                "多次元配列",
+                "動的配列",
+                "配列の時間計算量"
+              ]
+            },
+            "cs": {
+              "name": "Pole",
+              "description": "Pochopte souvislé ukládání dat, indexování a běžné operace s poli a jejich časovou složitost",
+              "keyConcepts": [
+                "pole",
+                "indexování",
+                "operace s poli",
+                "vícerozměrná pole",
+                "dynamická pole",
+                "časová složitost polí"
+              ]
+            },
+            "hi": {
+              "name": "ऐरे और स्ट्रिंग",
+              "description": "ऐरे संचालन, स्ट्रिंग मैनिपुलेशन और मेमोरी लेआउट",
+              "keyConcepts": [
+                "ऐरे",
+                "इंडेक्सिंग",
+                "ऐरे संक्रियाएँ",
+                "बहुआयामी ऐरे",
+                "डायनामिक ऐरे",
+                "ऐरे की समय जटिलता"
+              ]
+            },
+            "ar": {
+              "name": "المصفوفات",
+              "description": "إتقان المصفوفات والسلاسل النصية وعملياتها الأساسية وتعقيدها الزمني",
+              "keyConcepts": [
+                "المصفوفات",
+                "الفهرسة",
+                "عمليات المصفوفات",
+                "المصفوفات متعددة الأبعاد",
+                "المصفوفات الديناميكية",
+                "التعقيد الزمني للمصفوفات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "arrays",
+            "indexing",
+            "array operations",
+            "multidimensional arrays",
+            "dynamic arrays",
+            "time complexity of arrays"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "linked-lists",
+          "translations": {
+            "en": {
+              "name": "Linked Lists",
+              "description": "Learn pointer-based data structures where elements are connected through references",
+              "keyConcepts": [
+                "linked lists",
+                "nodes",
+                "singly linked",
+                "doubly linked",
+                "insertion",
+                "deletion",
+                "traversal"
+              ]
+            },
+            "ru": {
+              "name": "Связные списки",
+              "description": "Изучите структуры данных на основе указателей, где элементы связаны через ссылки",
+              "keyConcepts": [
+                "связные списки",
+                "узлы",
+                "односвязный",
+                "двусвязный",
+                "вставка",
+                "удаление",
+                "обход"
+              ]
+            },
+            "zh": {
+              "name": "链表",
+              "description": "学习基于指针的数据结构，其中元素通过引用连接",
+              "keyConcepts": [
+                "链表",
+                "节点",
+                "单链表",
+                "双链表",
+                "插入",
+                "删除",
+                "遍历"
+              ]
+            },
+            "es": {
+              "name": "Listas enlazadas",
+              "description": "Aprenda estructuras de datos basadas en punteros donde los elementos están conectados mediante referencias",
+              "keyConcepts": [
+                "listas enlazadas",
+                "nodos",
+                "enlace simple",
+                "enlace doble",
+                "inserción",
+                "eliminación",
+                "recorrido"
+              ]
+            },
+            "de": {
+              "name": "Verkettete Listen",
+              "description": "Lernen Sie zeigerbasierte Datenstrukturen kennen, bei denen Elemente durch Referenzen miteinander verbunden sind",
+              "keyConcepts": [
+                "verkettete Listen",
+                "Knoten",
+                "einfach verkettet",
+                "doppelt verkettet",
+                "Einfügen",
+                "Löschen",
+                "Durchlaufen"
+              ]
+            },
+            "fr": {
+              "name": "Listes chaînées",
+              "description": "Apprenez les listes chaînées simples et doubles, leurs opérations et les compromis avec les tableaux",
+              "keyConcepts": [
+                "listes chaînées",
+                "nœuds",
+                "chaînage simple",
+                "chaînage double",
+                "insertion",
+                "suppression",
+                "parcours"
+              ]
+            },
+            "ja": {
+              "name": "連結リスト",
+              "description": "連結リストの構造、挿入・削除操作を学ぶ",
+              "keyConcepts": [
+                "連結リスト",
+                "ノード",
+                "単方向連結",
+                "双方向連結",
+                "挿入",
+                "削除",
+                "走査"
+              ]
+            },
+            "cs": {
+              "name": "Spojové seznamy",
+              "description": "Naučte se datové struktury založené na ukazatelích, kde jsou prvky propojeny referencemi",
+              "keyConcepts": [
+                "spojové seznamy",
+                "uzly",
+                "jednosměrný",
+                "obousměrný",
+                "vkládání",
+                "mazání",
+                "průchod"
+              ]
+            },
+            "hi": {
+              "name": "लिंक्ड लिस्ट",
+              "description": "सिंगली और डबली लिंक्ड लिस्ट, सम्मिलन और हटाना",
+              "keyConcepts": [
+                "लिंक्ड लिस्ट",
+                "नोड",
+                "एकल लिंक्ड",
+                "दोहरी लिंक्ड",
+                "सम्मिलन",
+                "विलोपन",
+                "ट्रैवर्सल"
+              ]
+            },
+            "ar": {
+              "name": "القوائم المتصلة",
+              "description": "فهم القوائم المتصلة الأحادية والثنائية وعملياتها ومقارنتها بالمصفوفات",
+              "keyConcepts": [
+                "القوائم المتصلة",
+                "العقد",
+                "ارتباط أحادي",
+                "ارتباط مزدوج",
+                "الإدراج",
+                "الحذف",
+                "التجوال"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "linked lists",
+            "nodes",
+            "singly linked",
+            "doubly linked",
+            "insertion",
+            "deletion",
+            "traversal"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "stacks-queues",
+          "translations": {
+            "en": {
+              "name": "Stacks & Queues",
+              "description": "Explore linear data structures with restricted access patterns and their real-world applications",
+              "keyConcepts": [
+                "stacks",
+                "LIFO",
+                "queues",
+                "FIFO",
+                "push and pop",
+                "enqueue and dequeue",
+                "applications"
+              ]
+            },
+            "ru": {
+              "name": "Стеки и очереди",
+              "description": "Изучите линейные структуры данных с ограниченными шаблонами доступа и их практическое применение",
+              "keyConcepts": [
+                "стеки",
+                "LIFO",
+                "очереди",
+                "FIFO",
+                "push и pop",
+                "enqueue и dequeue",
+                "применения"
+              ]
+            },
+            "zh": {
+              "name": "栈与队列",
+              "description": "探索具有受限访问模式的线性数据结构及其实际应用",
+              "keyConcepts": [
+                "栈",
+                "后进先出",
+                "队列",
+                "先进先出",
+                "入栈与出栈",
+                "入队与出队",
+                "应用场景"
+              ]
+            },
+            "es": {
+              "name": "Pilas y colas",
+              "description": "Explore estructuras de datos lineales con patrones de acceso restringido y sus aplicaciones en el mundo real",
+              "keyConcepts": [
+                "pilas",
+                "LIFO",
+                "colas",
+                "FIFO",
+                "push y pop",
+                "enqueue y dequeue",
+                "aplicaciones"
+              ]
+            },
+            "de": {
+              "name": "Stapel und Warteschlangen",
+              "description": "Erkunden Sie lineare Datenstrukturen mit eingeschränkten Zugriffsmustern und ihre praktischen Anwendungen",
+              "keyConcepts": [
+                "Stapel",
+                "LIFO",
+                "Warteschlangen",
+                "FIFO",
+                "Push und Pop",
+                "Enqueue und Dequeue",
+                "Anwendungen"
+              ]
+            },
+            "fr": {
+              "name": "Piles et files",
+              "description": "Maîtrisez les structures LIFO (pile) et FIFO (file), leurs implémentations et applications courantes",
+              "keyConcepts": [
+                "piles",
+                "LIFO",
+                "files",
+                "FIFO",
+                "push et pop",
+                "enqueue et dequeue",
+                "applications"
+              ]
+            },
+            "ja": {
+              "name": "スタックとキュー",
+              "description": "スタック（LIFO）とキュー（FIFO）の仕組みと応用を理解する",
+              "keyConcepts": [
+                "スタック",
+                "LIFO",
+                "キュー",
+                "FIFO",
+                "プッシュとポップ",
+                "エンキューとデキュー",
+                "応用"
+              ]
+            },
+            "cs": {
+              "name": "Zásobníky a fronty",
+              "description": "Naučte se principy LIFO a FIFO, implementaci zásobníků a front a jejich praktické využití",
+              "keyConcepts": [
+                "zásobníky",
+                "LIFO",
+                "fronty",
+                "FIFO",
+                "push a pop",
+                "enqueue a dequeue",
+                "aplikace"
+              ]
+            },
+            "hi": {
+              "name": "स्टैक और क्यू",
+              "description": "LIFO और FIFO डेटा संरचनाएँ और उनके अनुप्रयोग",
+              "keyConcepts": [
+                "स्टैक",
+                "LIFO",
+                "क्यू",
+                "FIFO",
+                "पुश और पॉप",
+                "एनक्यू और डीक्यू",
+                "अनुप्रयोग"
+              ]
+            },
+            "ar": {
+              "name": "المكدسات وطوابير الانتظار",
+              "description": "تعلُّم هياكل LIFO وFIFO وتطبيقاتها في البرمجة",
+              "keyConcepts": [
+                "المكدسات",
+                "LIFO",
+                "الطوابير",
+                "FIFO",
+                "الإدخال والسحب",
+                "الإضافة والإزالة",
+                "التطبيقات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "stacks",
+            "LIFO",
+            "queues",
+            "FIFO",
+            "push and pop",
+            "enqueue and dequeue",
+            "applications"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "hash-tables",
+          "translations": {
+            "en": {
+              "name": "Hash Tables",
+              "description": "Learn how hash functions enable near-constant-time data lookup using key-value pairs",
+              "keyConcepts": [
+                "hash tables",
+                "hash function",
+                "collisions",
+                "chaining",
+                "load factor",
+                "key-value pairs"
+              ]
+            },
+            "ru": {
+              "name": "Хеш-таблицы",
+              "description": "Узнайте, как хеш-функции обеспечивают поиск данных почти за постоянное время с помощью пар ключ-значение",
+              "keyConcepts": [
+                "хеш-таблицы",
+                "хеш-функция",
+                "коллизии",
+                "цепочки",
+                "коэффициент загрузки",
+                "пары ключ-значение"
+              ]
+            },
+            "zh": {
+              "name": "哈希表",
+              "description": "学习哈希函数如何通过键值对实现近乎常数时间的数据查找",
+              "keyConcepts": [
+                "哈希表",
+                "哈希函数",
+                "冲突",
+                "链接法",
+                "负载因子",
+                "键值对"
+              ]
+            },
+            "es": {
+              "name": "Tablas hash",
+              "description": "Aprenda cómo las funciones hash permiten la búsqueda de datos en tiempo casi constante usando pares clave-valor",
+              "keyConcepts": [
+                "tablas hash",
+                "función hash",
+                "colisiones",
+                "encadenamiento",
+                "factor de carga",
+                "pares clave-valor"
+              ]
+            },
+            "de": {
+              "name": "Hashtabellen",
+              "description": "Lernen Sie, wie Hashfunktionen die Datensuche in nahezu konstanter Zeit mithilfe von Schlüssel-Wert-Paaren ermöglichen",
+              "keyConcepts": [
+                "Hashtabellen",
+                "Hashfunktion",
+                "Kollisionen",
+                "Verkettung",
+                "Lastfaktor",
+                "Schlüssel-Wert-Paare"
+              ]
+            },
+            "fr": {
+              "name": "Tables de hachage",
+              "description": "Étudiez les fonctions de hachage, la résolution de collisions et les performances en temps moyen",
+              "keyConcepts": [
+                "tables de hachage",
+                "fonction de hachage",
+                "collisions",
+                "chaînage",
+                "facteur de charge",
+                "paires clé-valeur"
+              ]
+            },
+            "ja": {
+              "name": "ハッシュテーブル",
+              "description": "ハッシュ関数によるキーと値のペアの格納方法を学ぶ",
+              "keyConcepts": [
+                "ハッシュテーブル",
+                "ハッシュ関数",
+                "衝突",
+                "チェイニング",
+                "負荷率",
+                "キーと値のペア"
+              ]
+            },
+            "cs": {
+              "name": "Hashovací tabulky",
+              "description": "Pochopte hashovací funkce, řešení kolizí a efektivní vyhledávání klíč-hodnota",
+              "keyConcepts": [
+                "hashovací tabulky",
+                "hashovací funkce",
+                "kolize",
+                "řetězení",
+                "faktor zaplnění",
+                "páry klíč-hodnota"
+              ]
+            },
+            "hi": {
+              "name": "ट्री और ग्राफ",
+              "description": "बाइनरी ट्री, BST, ग्राफ प्रतिनिधित्व और ट्रैवर्सल",
+              "keyConcepts": [
+                "हैश टेबल",
+                "हैश फ़ंक्शन",
+                "टकराव",
+                "चेनिंग",
+                "लोड फ़ैक्टर",
+                "कुंजी-मान जोड़ी"
+              ]
+            },
+            "ar": {
+              "name": "جداول التجزئة",
+              "description": "فهم جداول التجزئة ودوال التجزئة ومعالجة التصادمات والبحث في زمن ثابت",
+              "keyConcepts": [
+                "جداول التجزئة",
+                "دالة التجزئة",
+                "التصادمات",
+                "التسلسل",
+                "عامل الحمل",
+                "أزواج المفتاح والقيمة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "hash tables",
+            "hash function",
+            "collisions",
+            "chaining",
+            "load factor",
+            "key-value pairs"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "trees",
+          "translations": {
+            "en": {
+              "name": "Trees",
+              "description": "Study hierarchical data structures including binary trees and binary search trees",
+              "keyConcepts": [
+                "binary trees",
+                "binary search trees",
+                "tree traversal",
+                "root and leaves",
+                "height and depth",
+                "balanced trees"
+              ]
+            },
+            "ru": {
+              "name": "Деревья",
+              "description": "Изучите иерархические структуры данных, включая двоичные деревья и деревья двоичного поиска",
+              "keyConcepts": [
+                "двоичные деревья",
+                "деревья двоичного поиска",
+                "обход дерева",
+                "корень и листья",
+                "высота и глубина",
+                "сбалансированные деревья"
+              ]
+            },
+            "zh": {
+              "name": "树",
+              "description": "学习层次数据结构，包括二叉树和二叉搜索树",
+              "keyConcepts": [
+                "二叉树",
+                "二叉搜索树",
+                "树的遍历",
+                "根与叶",
+                "高度与深度",
+                "平衡树"
+              ]
+            },
+            "es": {
+              "name": "Árboles",
+              "description": "Estudie estructuras de datos jerárquicas, incluyendo árboles binarios y árboles binarios de búsqueda",
+              "keyConcepts": [
+                "árboles binarios",
+                "árboles binarios de búsqueda",
+                "recorrido de árboles",
+                "raíz y hojas",
+                "altura y profundidad",
+                "árboles balanceados"
+              ]
+            },
+            "de": {
+              "name": "Bäume",
+              "description": "Untersuchen Sie hierarchische Datenstrukturen wie Binärbäume und binäre Suchbäume",
+              "keyConcepts": [
+                "Binärbäume",
+                "binäre Suchbäume",
+                "Baumdurchlauf",
+                "Wurzel und Blätter",
+                "Höhe und Tiefe",
+                "ausgeglichene Bäume"
+              ]
+            },
+            "fr": {
+              "name": "Arbres",
+              "description": "Explorez les arbres, les arbres binaires de recherche, les parcours et les opérations de base sur les arbres",
+              "keyConcepts": [
+                "arbres binaires",
+                "arbres binaires de recherche",
+                "parcours d'arbres",
+                "racine et feuilles",
+                "hauteur et profondeur",
+                "arbres équilibrés"
+              ]
+            },
+            "ja": {
+              "name": "木構造",
+              "description": "二分木、二分探索木、木の走査方法を理解する",
+              "keyConcepts": [
+                "二分木",
+                "二分探索木",
+                "木の走査",
+                "根と葉",
+                "高さと深さ",
+                "平衡木"
+              ]
+            },
+            "cs": {
+              "name": "Stromy",
+              "description": "Studujte hierarchické datové struktury včetně binárních stromů a binárních vyhledávacích stromů",
+              "keyConcepts": [
+                "binární stromy",
+                "binární vyhledávací stromy",
+                "průchod stromem",
+                "kořen a listy",
+                "výška a hloubka",
+                "vyvážené stromy"
+              ]
+            },
+            "hi": {
+              "name": "हैश टेबल",
+              "description": "हैशिंग, टकराव समाधान और हैश मैप कार्यान्वयन",
+              "keyConcepts": [
+                "बाइनरी ट्री",
+                "बाइनरी सर्च ट्री",
+                "ट्री ट्रैवर्सल",
+                "रूट और लीफ",
+                "ऊँचाई और गहराई",
+                "संतुलित ट्री"
+              ]
+            },
+            "ar": {
+              "name": "الأشجار",
+              "description": "دراسة أشجار البحث الثنائية والاجتياز وعمليات الإدراج والحذف",
+              "keyConcepts": [
+                "الأشجار الثنائية",
+                "أشجار البحث الثنائية",
+                "تجوال الأشجار",
+                "الجذر والأوراق",
+                "الارتفاع والعمق",
+                "الأشجار المتوازنة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "binary trees",
+            "binary search trees",
+            "tree traversal",
+            "root and leaves",
+            "height and depth",
+            "balanced trees"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "algorithms",
+      "translations": {
+        "en": {
+          "name": "Algorithms",
+          "description": "Study classic algorithms for searching, sorting, and analyzing computational efficiency"
+        },
+        "ru": {
+          "name": "Алгоритмы",
+          "description": "Изучите классические алгоритмы поиска, сортировки и анализа вычислительной эффективности"
+        },
+        "zh": {
+          "name": "算法",
+          "description": "学习经典的搜索、排序算法以及计算效率分析"
+        },
+        "es": {
+          "name": "Algoritmos",
+          "description": "Estudie los algoritmos clásicos de búsqueda, ordenamiento y análisis de eficiencia computacional"
+        },
+        "de": {
+          "name": "Algorithmen",
+          "description": "Studieren Sie klassische Algorithmen für Suche, Sortierung und die Analyse der Berechnungseffizienz"
+        },
+        "fr": {
+          "name": "Algorithmes",
+          "description": "Étudiez les algorithmes de recherche et de tri, la complexité algorithmique, la notation Big O et la récursion"
+        },
+        "ja": {
+          "name": "アルゴリズム",
+          "description": "探索、ソート、計算量分析、再帰を学ぶ"
+        },
+        "cs": {
+          "name": "Algoritmy",
+          "description": "Prozkoumejte základní algoritmy pro řazení, vyhledávání a pochopte analýzu složitosti"
+        },
+        "hi": {
+          "name": "एल्गोरिदम",
+          "description": "खोज, सॉर्टिंग और एल्गोरिदम विश्लेषण की मूल अवधारणाएँ"
+        },
+        "ar": {
+          "name": "الخوارزميات",
+          "description": "دراسة خوارزميات الترتيب والبحث وتحليل التعقيد الزمني والتكرار الذاتي"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "searching",
+          "translations": {
+            "en": {
+              "name": "Searching Algorithms",
+              "description": "Compare linear and binary search strategies and understand when to use each approach",
+              "keyConcepts": [
+                "linear search",
+                "binary search",
+                "search complexity",
+                "sorted vs unsorted",
+                "time complexity comparison"
+              ]
+            },
+            "ru": {
+              "name": "Алгоритмы поиска",
+              "description": "Сравните стратегии линейного и двоичного поиска и поймите, когда применять каждый подход",
+              "keyConcepts": [
+                "линейный поиск",
+                "двоичный поиск",
+                "сложность поиска",
+                "отсортированные и неотсортированные",
+                "сравнение временной сложности"
+              ]
+            },
+            "zh": {
+              "name": "搜索算法",
+              "description": "比较线性搜索和二分搜索策略，理解何时使用每种方法",
+              "keyConcepts": [
+                "线性搜索",
+                "二分搜索",
+                "搜索复杂度",
+                "有序与无序",
+                "时间复杂度比较"
+              ]
+            },
+            "es": {
+              "name": "Algoritmos de búsqueda",
+              "description": "Compare las estrategias de búsqueda lineal y binaria y comprenda cuándo usar cada enfoque",
+              "keyConcepts": [
+                "búsqueda lineal",
+                "búsqueda binaria",
+                "complejidad de búsqueda",
+                "ordenado vs desordenado",
+                "comparación de complejidad temporal"
+              ]
+            },
+            "de": {
+              "name": "Suchalgorithmen",
+              "description": "Vergleichen Sie lineare und binäre Suchstrategien und verstehen Sie, wann welcher Ansatz geeignet ist",
+              "keyConcepts": [
+                "lineare Suche",
+                "binäre Suche",
+                "Suchkomplexität",
+                "sortiert vs unsortiert",
+                "Zeitkomplexitätsvergleich"
+              ]
+            },
+            "fr": {
+              "name": "Recherche",
+              "description": "Apprenez la recherche linéaire, la recherche binaire et l'analyse de leur complexité temporelle",
+              "keyConcepts": [
+                "recherche linéaire",
+                "recherche binaire",
+                "complexité de recherche",
+                "trié vs non trié",
+                "comparaison de complexité temporelle"
+              ]
+            },
+            "ja": {
+              "name": "探索アルゴリズム",
+              "description": "線形探索と二分探索の仕組みと効率を理解する",
+              "keyConcepts": [
+                "線形探索",
+                "二分探索",
+                "探索の計算量",
+                "整列済みと未整列",
+                "時間計算量の比較"
+              ]
+            },
+            "cs": {
+              "name": "Vyhledávací algoritmy",
+              "description": "Porovnejte strategie lineárního a binárního vyhledávání a pochopte, kdy použít který přístup",
+              "keyConcepts": [
+                "lineární vyhledávání",
+                "binární vyhledávání",
+                "složitost vyhledávání",
+                "seřazené vs neseřazené",
+                "porovnání časové složitosti"
+              ]
+            },
+            "hi": {
+              "name": "एल्गोरिदम विश्लेषण",
+              "description": "समय और स्थान जटिलता, बिग-O संकेतन",
+              "keyConcepts": [
+                "रैखिक खोज",
+                "बाइनरी खोज",
+                "खोज जटिलता",
+                "क्रमबद्ध बनाम अक्रमबद्ध",
+                "समय जटिलता तुलना"
+              ]
+            },
+            "ar": {
+              "name": "خوارزميات البحث",
+              "description": "تعلُّم البحث الخطي والبحث الثنائي وتحليل كفاءتهما",
+              "keyConcepts": [
+                "البحث الخطي",
+                "البحث الثنائي",
+                "تعقيد البحث",
+                "مرتب مقابل غير مرتب",
+                "مقارنة التعقيد الزمني"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "linear search",
+            "binary search",
+            "search complexity",
+            "sorted vs unsorted",
+            "time complexity comparison"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sorting",
+          "translations": {
+            "en": {
+              "name": "Sorting Algorithms",
+              "description": "Learn and compare fundamental sorting algorithms from simple to divide-and-conquer approaches",
+              "keyConcepts": [
+                "bubble sort",
+                "selection sort",
+                "merge sort",
+                "quicksort",
+                "comparison of sorting algorithms",
+                "stability"
+              ]
+            },
+            "ru": {
+              "name": "Алгоритмы сортировки",
+              "description": "Изучите и сравните фундаментальные алгоритмы сортировки от простых до подходов «разделяй и властвуй»",
+              "keyConcepts": [
+                "сортировка пузырьком",
+                "сортировка выбором",
+                "сортировка слиянием",
+                "быстрая сортировка",
+                "сравнение алгоритмов сортировки",
+                "устойчивость"
+              ]
+            },
+            "zh": {
+              "name": "排序算法",
+              "description": "学习并比较从简单到分治法的基本排序算法",
+              "keyConcepts": [
+                "冒泡排序",
+                "选择排序",
+                "归并排序",
+                "快速排序",
+                "排序算法比较",
+                "稳定性"
+              ]
+            },
+            "es": {
+              "name": "Algoritmos de ordenamiento",
+              "description": "Aprenda y compare algoritmos de ordenamiento fundamentales, desde enfoques simples hasta el de divide y vencerás",
+              "keyConcepts": [
+                "ordenamiento burbuja",
+                "ordenamiento por selección",
+                "ordenamiento por mezcla",
+                "ordenamiento rápido",
+                "comparación de algoritmos de ordenamiento",
+                "estabilidad"
+              ]
+            },
+            "de": {
+              "name": "Sortieralgorithmen",
+              "description": "Lernen und vergleichen Sie grundlegende Sortieralgorithmen von einfachen bis hin zu Teile-und-Herrsche-Verfahren",
+              "keyConcepts": [
+                "Bubblesort",
+                "Selectionsort",
+                "Mergesort",
+                "Quicksort",
+                "Vergleich von Sortieralgorithmen",
+                "Stabilität"
+              ]
+            },
+            "fr": {
+              "name": "Tri",
+              "description": "Maîtrisez les algorithmes de tri par sélection, insertion, fusion et rapide, avec l'analyse de leurs performances",
+              "keyConcepts": [
+                "tri à bulles",
+                "tri par sélection",
+                "tri fusion",
+                "tri rapide",
+                "comparaison des algorithmes de tri",
+                "stabilité"
+              ]
+            },
+            "ja": {
+              "name": "ソートアルゴリズム",
+              "description": "バブルソート、選択ソート、マージソートなどのソート手法を学ぶ",
+              "keyConcepts": [
+                "バブルソート",
+                "選択ソート",
+                "マージソート",
+                "クイックソート",
+                "ソートアルゴリズムの比較",
+                "安定性"
+              ]
+            },
+            "cs": {
+              "name": "Řadicí algoritmy",
+              "description": "Naučte se a porovnejte základní řadicí algoritmy od jednoduchých po metody rozděl a panuj",
+              "keyConcepts": [
+                "bublinové řazení",
+                "řazení výběrem",
+                "řazení slučováním",
+                "rychlé řazení",
+                "porovnání řadících algoritmů",
+                "stabilita"
+              ]
+            },
+            "hi": {
+              "name": "खोज एल्गोरिदम",
+              "description": "रैखिक खोज, बाइनरी खोज और उनकी जटिलता",
+              "keyConcepts": [
+                "बबल सॉर्ट",
+                "सिलेक्शन सॉर्ट",
+                "मर्ज सॉर्ट",
+                "क्विकसॉर्ट",
+                "सॉर्टिंग एल्गोरिथम तुलना",
+                "स्थिरता"
+              ]
+            },
+            "ar": {
+              "name": "خوارزميات الترتيب",
+              "description": "فهم ترتيب الفقاعة والاختيار والإدراج والدمج والسريع ومقارنة أدائها",
+              "keyConcepts": [
+                "ترتيب الفقاعة",
+                "ترتيب الاختيار",
+                "ترتيب الدمج",
+                "الترتيب السريع",
+                "مقارنة خوارزميات الترتيب",
+                "الاستقرار"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "bubble sort",
+            "selection sort",
+            "merge sort",
+            "quicksort",
+            "comparison of sorting algorithms",
+            "stability"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "big-o",
+          "translations": {
+            "en": {
+              "name": "Big O Notation",
+              "description": "Learn the standard framework for describing algorithm performance and scalability",
+              "keyConcepts": [
+                "Big O notation",
+                "time complexity",
+                "space complexity",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "ru": {
+              "name": "Нотация «О большое»",
+              "description": "Изучите стандартную систему описания производительности и масштабируемости алгоритмов",
+              "keyConcepts": [
+                "нотация Big O",
+                "временная сложность",
+                "пространственная сложность",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "zh": {
+              "name": "大O表示法",
+              "description": "学习描述算法性能和可扩展性的标准框架",
+              "keyConcepts": [
+                "大O表示法",
+                "时间复杂度",
+                "空间复杂度",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "es": {
+              "name": "Notación Big O",
+              "description": "Aprenda el marco estándar para describir el rendimiento y la escalabilidad de los algoritmos",
+              "keyConcepts": [
+                "notación Big O",
+                "complejidad temporal",
+                "complejidad espacial",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "de": {
+              "name": "O-Notation",
+              "description": "Lernen Sie das Standardverfahren zur Beschreibung der Leistungsfähigkeit und Skalierbarkeit von Algorithmen",
+              "keyConcepts": [
+                "Big-O-Notation",
+                "Zeitkomplexität",
+                "Platzkomplexität",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "fr": {
+              "name": "Notation Big O",
+              "description": "Comprenez la notation Big O, les complexités temporelle et spatiale, et l'analyse du meilleur et du pire cas",
+              "keyConcepts": [
+                "notation Big O",
+                "complexité temporelle",
+                "complexité spatiale",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "ja": {
+              "name": "ビッグO記法",
+              "description": "時間計算量と空間計算量のビッグO記法による分析を理解する",
+              "keyConcepts": [
+                "ビッグO記法",
+                "時間計算量",
+                "空間計算量",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "cs": {
+              "name": "Notace velké O",
+              "description": "Naučte se standardní rámec pro popis výkonu a škálovatelnosti algoritmů",
+              "keyConcepts": [
+                "notace Big O",
+                "časová složitost",
+                "prostorová složitost",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "hi": {
+              "name": "सॉर्टिंग एल्गोरिदम",
+              "description": "बबल, सिलेक्शन, इन्सर्शन, मर्ज और क्विक सॉर्ट",
+              "keyConcepts": [
+                "बिग O नोटेशन",
+                "समय जटिलता",
+                "स्थान जटिलता",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            },
+            "ar": {
+              "name": "ترميز O الكبير",
+              "description": "فهم تحليل التعقيد الزمني والمكاني باستخدام ترميز O الكبير",
+              "keyConcepts": [
+                "ترميز Big O",
+                "التعقيد الزمني",
+                "التعقيد المكاني",
+                "O(1)",
+                "O(n)",
+                "O(log n)",
+                "O(n^2)",
+                "O(n log n)"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Big O notation",
+            "time complexity",
+            "space complexity",
+            "O(1)",
+            "O(n)",
+            "O(log n)",
+            "O(n^2)",
+            "O(n log n)"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "recursion",
+          "translations": {
+            "en": {
+              "name": "Recursion",
+              "description": "Understand self-referential problem solving where functions call themselves to break down complex problems",
+              "keyConcepts": [
+                "recursion",
+                "base case",
+                "recursive case",
+                "call stack",
+                "stack overflow",
+                "recursive vs iterative"
+              ]
+            },
+            "ru": {
+              "name": "Рекурсия",
+              "description": "Поймите самореферентное решение задач, где функции вызывают сами себя для разбиения сложных проблем",
+              "keyConcepts": [
+                "рекурсия",
+                "базовый случай",
+                "рекурсивный случай",
+                "стек вызовов",
+                "переполнение стека",
+                "рекурсивный и итеративный"
+              ]
+            },
+            "zh": {
+              "name": "递归",
+              "description": "理解自引用问题求解，其中函数调用自身来分解复杂问题",
+              "keyConcepts": [
+                "递归",
+                "基本情况",
+                "递归情况",
+                "调用栈",
+                "栈溢出",
+                "递归与迭代"
+              ]
+            },
+            "es": {
+              "name": "Recursión",
+              "description": "Comprenda la resolución autorreferencial de problemas, donde las funciones se llaman a sí mismas para descomponer problemas complejos",
+              "keyConcepts": [
+                "recursión",
+                "caso base",
+                "caso recursivo",
+                "pila de llamadas",
+                "desbordamiento de pila",
+                "recursivo vs iterativo"
+              ]
+            },
+            "de": {
+              "name": "Rekursion",
+              "description": "Verstehen Sie selbstbezügliches Problemlösen, bei dem Funktionen sich selbst aufrufen, um komplexe Probleme zu zerlegen",
+              "keyConcepts": [
+                "Rekursion",
+                "Basisfall",
+                "Rekursionsfall",
+                "Aufrufstapel",
+                "Stapelüberlauf",
+                "rekursiv vs iterativ"
+              ]
+            },
+            "fr": {
+              "name": "Récursion",
+              "description": "Apprenez la pensée récursive, les cas de base, la pile d'appels et les problèmes classiques de récursion",
+              "keyConcepts": [
+                "récursion",
+                "cas de base",
+                "cas récursif",
+                "pile d'appels",
+                "débordement de pile",
+                "récursif vs itératif"
+              ]
+            },
+            "ja": {
+              "name": "再帰",
+              "description": "再帰的問題解決と基底条件・再帰ケースの概念を学ぶ",
+              "keyConcepts": [
+                "再帰",
+                "基底条件",
+                "再帰条件",
+                "コールスタック",
+                "スタックオーバーフロー",
+                "再帰と反復"
+              ]
+            },
+            "cs": {
+              "name": "Rekurze",
+              "description": "Osvojte si rekurzivní myšlení, základní případy, rekurzivní algoritmy a jejich analýzu",
+              "keyConcepts": [
+                "rekurze",
+                "základní případ",
+                "rekurzivní případ",
+                "zásobník volání",
+                "přetečení zásobníku",
+                "rekurzivní vs iterativní"
+              ]
+            },
+            "hi": {
+              "name": "रिकर्शन",
+              "description": "रिकर्सिव सोच, बेस केस और रिकर्सिव एल्गोरिदम",
+              "keyConcepts": [
+                "पुनरावर्तन",
+                "आधार स्थिति",
+                "पुनरावर्ती स्थिति",
+                "कॉल स्टैक",
+                "स्टैक ओवरफ़्लो",
+                "पुनरावर्ती बनाम पुनरावृत्तीय"
+              ]
+            },
+            "ar": {
+              "name": "التكرار الذاتي",
+              "description": "تعلُّم التفكير التكراري والحالة الأساسية والعلاقة التكرارية والمقارنة بالتكرار",
+              "keyConcepts": [
+                "التكرار الذاتي",
+                "الحالة الأساسية",
+                "الحالة التكرارية",
+                "مكدس الاستدعاءات",
+                "طفح المكدس",
+                "تكراري مقابل تكرار حلقي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "recursion",
+            "base case",
+            "recursive case",
+            "call stack",
+            "stack overflow",
+            "recursive vs iterative"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "object-oriented-programming",
+      "translations": {
+        "en": {
+          "name": "Object-Oriented Programming",
+          "description": "Learn to model real-world entities using classes, objects, and OOP principles"
+        },
+        "ru": {
+          "name": "Объектно-ориентированное программирование",
+          "description": "Научитесь моделировать объекты реального мира с помощью классов, объектов и принципов ООП"
+        },
+        "zh": {
+          "name": "面向对象编程",
+          "description": "学习使用类、对象和面向对象编程原则来建模现实世界的实体"
+        },
+        "es": {
+          "name": "Programación orientada a objetos",
+          "description": "Aprenda a modelar entidades del mundo real usando clases, objetos y principios de la POO"
+        },
+        "de": {
+          "name": "Objektorientierte Programmierung",
+          "description": "Lernen Sie, Objekte der realen Welt mithilfe von Klassen, Objekten und OOP-Prinzipien zu modellieren"
+        },
+        "fr": {
+          "name": "Programmation orientée objet",
+          "description": "Découvrez les principes de la POO : classes, objets, héritage, polymorphisme et encapsulation"
+        },
+        "ja": {
+          "name": "オブジェクト指向プログラミング",
+          "description": "クラス、継承、ポリモーフィズムなどOOPの基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Objektově orientované programování",
+          "description": "Osvojte si principy OOP: třídy, objekty, dědičnost, zapouzdření a polymorfismus"
+        },
+        "hi": {
+          "name": "ऑपरेटिंग सिस्टम और नेटवर्किंग",
+          "description": "ऑपरेटिंग सिस्टम की अवधारणाएँ और कंप्यूटर नेटवर्किंग की बुनियाद"
+        },
+        "ar": {
+          "name": "البرمجة كائنية التوجه",
+          "description": "تعلُّم مبادئ البرمجة كائنية التوجه كالتغليف والوراثة وتعدد الأشكال"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "classes-objects",
+          "translations": {
+            "en": {
+              "name": "Classes & Objects",
+              "description": "Learn to define blueprints for data and behavior and create instances from them",
+              "keyConcepts": [
+                "classes",
+                "objects",
+                "attributes",
+                "methods",
+                "constructors",
+                "instances"
+              ]
+            },
+            "ru": {
+              "name": "Классы и объекты",
+              "description": "Научитесь определять шаблоны данных и поведения и создавать экземпляры на их основе",
+              "keyConcepts": [
+                "классы",
+                "объекты",
+                "атрибуты",
+                "методы",
+                "конструкторы",
+                "экземпляры"
+              ]
+            },
+            "zh": {
+              "name": "类与对象",
+              "description": "学习定义数据和行为的蓝图并从中创建实例",
+              "keyConcepts": [
+                "类",
+                "对象",
+                "属性",
+                "方法",
+                "构造函数",
+                "实例"
+              ]
+            },
+            "es": {
+              "name": "Clases y objetos",
+              "description": "Aprenda a definir plantillas para datos y comportamiento y a crear instancias a partir de ellas",
+              "keyConcepts": [
+                "clases",
+                "objetos",
+                "atributos",
+                "métodos",
+                "constructores",
+                "instancias"
+              ]
+            },
+            "de": {
+              "name": "Klassen und Objekte",
+              "description": "Lernen Sie, Vorlagen für Daten und Verhalten zu definieren und daraus Instanzen zu erstellen",
+              "keyConcepts": [
+                "Klassen",
+                "Objekte",
+                "Attribute",
+                "Methoden",
+                "Konstruktoren",
+                "Instanzen"
+              ]
+            },
+            "fr": {
+              "name": "Classes et objets",
+              "description": "Apprenez à créer des classes, instancier des objets, définir des attributs et des méthodes",
+              "keyConcepts": [
+                "classes",
+                "objets",
+                "attributs",
+                "méthodes",
+                "constructeurs",
+                "instances"
+              ]
+            },
+            "ja": {
+              "name": "クラスとオブジェクト",
+              "description": "クラスの定義、オブジェクトのインスタンス化、属性とメソッドを理解する",
+              "keyConcepts": [
+                "クラス",
+                "オブジェクト",
+                "属性",
+                "メソッド",
+                "コンストラクタ",
+                "インスタンス"
+              ]
+            },
+            "cs": {
+              "name": "Třídy a objekty",
+              "description": "Pochopte definování tříd, vytváření objektů, atributy a metody",
+              "keyConcepts": [
+                "třídy",
+                "objekty",
+                "atributy",
+                "metody",
+                "konstruktory",
+                "instance"
+              ]
+            },
+            "hi": {
+              "name": "ऑपरेटिंग सिस्टम",
+              "description": "OS की भूमिका, प्रक्रिया प्रबंधन और मेमोरी प्रबंधन",
+              "keyConcepts": [
+                "क्लास",
+                "ऑब्जेक्ट",
+                "गुण",
+                "मेथड",
+                "कंस्ट्रक्टर",
+                "इंस्टेंस"
+              ]
+            },
+            "ar": {
+              "name": "الأصناف والكائنات",
+              "description": "فهم الأصناف والكائنات والخصائص والطرق والبنّاءات",
+              "keyConcepts": [
+                "الفئات",
+                "الكائنات",
+                "السمات",
+                "الطرق",
+                "المُنشئات",
+                "النسخ"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "classes",
+            "objects",
+            "attributes",
+            "methods",
+            "constructors",
+            "instances"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "inheritance",
+          "translations": {
+            "en": {
+              "name": "Inheritance",
+              "description": "Understand how classes can extend other classes to reuse and specialize behavior",
+              "keyConcepts": [
+                "inheritance",
+                "superclass",
+                "subclass",
+                "method overriding",
+                "is-a relationship",
+                "class hierarchy"
+              ]
+            },
+            "ru": {
+              "name": "Наследование",
+              "description": "Поймите, как классы могут расширять другие классы для повторного использования и специализации поведения",
+              "keyConcepts": [
+                "наследование",
+                "суперкласс",
+                "подкласс",
+                "переопределение методов",
+                "отношение «является»",
+                "иерархия классов"
+              ]
+            },
+            "zh": {
+              "name": "继承",
+              "description": "理解类如何扩展其他类以重用和特化行为",
+              "keyConcepts": [
+                "继承",
+                "父类",
+                "子类",
+                "方法重写",
+                "is-a关系",
+                "类层次结构"
+              ]
+            },
+            "es": {
+              "name": "Herencia",
+              "description": "Comprenda cómo las clases pueden extender a otras clases para reutilizar y especializar el comportamiento",
+              "keyConcepts": [
+                "herencia",
+                "superclase",
+                "subclase",
+                "sobreescritura de métodos",
+                "relación es-un",
+                "jerarquía de clases"
+              ]
+            },
+            "de": {
+              "name": "Vererbung",
+              "description": "Verstehen Sie, wie Klassen andere Klassen erweitern können, um Verhalten wiederzuverwenden und zu spezialisieren",
+              "keyConcepts": [
+                "Vererbung",
+                "Superklasse",
+                "Subklasse",
+                "Methodenüberschreibung",
+                "Ist-ein-Beziehung",
+                "Klassenhierarchie"
+              ]
+            },
+            "fr": {
+              "name": "Héritage",
+              "description": "Comprenez l'héritage, la redéfinition de méthodes et les hiérarchies de classes",
+              "keyConcepts": [
+                "héritage",
+                "superclasse",
+                "sous-classe",
+                "redéfinition de méthodes",
+                "relation est-un",
+                "hiérarchie de classes"
+              ]
+            },
+            "ja": {
+              "name": "継承",
+              "description": "クラスの継承とコードの再利用の仕組みを学ぶ",
+              "keyConcepts": [
+                "継承",
+                "スーパークラス",
+                "サブクラス",
+                "メソッドオーバーライド",
+                "is-a関係",
+                "クラス階層"
+              ]
+            },
+            "cs": {
+              "name": "Dědičnost",
+              "description": "Pochopte, jak třídy mohou rozšiřovat jiné třídy pro opakované použití a specializaci chování",
+              "keyConcepts": [
+                "dědičnost",
+                "nadtřída",
+                "podtřída",
+                "přepsání metody",
+                "vztah je-a",
+                "hierarchie tříd"
+              ]
+            },
+            "hi": {
+              "name": "फ़ाइल सिस्टम",
+              "description": "फ़ाइल सिस्टम संरचना, अनुमतियाँ और स्टोरेज प्रबंधन",
+              "keyConcepts": [
+                "वंशानुक्रम",
+                "सुपरक्लास",
+                "सबक्लास",
+                "मेथड ओवरराइडिंग",
+                "is-a संबंध",
+                "क्लास पदानुक्रम"
+              ]
+            },
+            "ar": {
+              "name": "الوراثة",
+              "description": "تعلُّم إنشاء الأصناف الفرعية وإعادة تعريف الطرق والتسلسل الهرمي",
+              "keyConcepts": [
+                "الوراثة",
+                "الفئة الأم",
+                "الفئة الفرعية",
+                "إعادة تعريف الطرق",
+                "علاقة هو-من-نوع",
+                "تسلسل الفئات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "inheritance",
+            "superclass",
+            "subclass",
+            "method overriding",
+            "is-a relationship",
+            "class hierarchy"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "polymorphism-encapsulation",
+          "translations": {
+            "en": {
+              "name": "Polymorphism & Encapsulation",
+              "description": "Master the principles of flexible interfaces and data protection in object-oriented design",
+              "keyConcepts": [
+                "polymorphism",
+                "encapsulation",
+                "access modifiers",
+                "abstraction",
+                "interfaces",
+                "data hiding"
+              ]
+            },
+            "ru": {
+              "name": "Полиморфизм и инкапсуляция",
+              "description": "Освойте принципы гибких интерфейсов и защиты данных в объектно-ориентированном проектировании",
+              "keyConcepts": [
+                "полиморфизм",
+                "инкапсуляция",
+                "модификаторы доступа",
+                "абстракция",
+                "интерфейсы",
+                "сокрытие данных"
+              ]
+            },
+            "zh": {
+              "name": "多态与封装",
+              "description": "掌握面向对象设计中灵活接口和数据保护的原则",
+              "keyConcepts": [
+                "多态",
+                "封装",
+                "访问修饰符",
+                "抽象",
+                "接口",
+                "数据隐藏"
+              ]
+            },
+            "es": {
+              "name": "Polimorfismo y encapsulamiento",
+              "description": "Domine los principios de interfaces flexibles y protección de datos en el diseño orientado a objetos",
+              "keyConcepts": [
+                "polimorfismo",
+                "encapsulamiento",
+                "modificadores de acceso",
+                "abstracción",
+                "interfaces",
+                "ocultamiento de datos"
+              ]
+            },
+            "de": {
+              "name": "Polymorphismus und Kapselung",
+              "description": "Beherrschen Sie die Prinzipien flexibler Schnittstellen und Datenkapselung im objektorientierten Entwurf",
+              "keyConcepts": [
+                "Polymorphismus",
+                "Kapselung",
+                "Zugriffsmodifikatoren",
+                "Abstraktion",
+                "Schnittstellen",
+                "Datenverbergung"
+              ]
+            },
+            "fr": {
+              "name": "Polymorphisme et encapsulation",
+              "description": "Maîtrisez le polymorphisme, le masquage de données, les interfaces publiques et privées et les principes de conception modulaire",
+              "keyConcepts": [
+                "polymorphisme",
+                "encapsulation",
+                "modificateurs d'accès",
+                "abstraction",
+                "interfaces",
+                "masquage de données"
+              ]
+            },
+            "ja": {
+              "name": "ポリモーフィズムとカプセル化",
+              "description": "ポリモーフィズムとカプセル化のOOP原則を理解する",
+              "keyConcepts": [
+                "ポリモーフィズム",
+                "カプセル化",
+                "アクセス修飾子",
+                "抽象化",
+                "インターフェース",
+                "データ隠蔽"
+              ]
+            },
+            "cs": {
+              "name": "Polymorfismus a zapouzdření",
+              "description": "Osvojte si principy flexibilních rozhraní a ochrany dat v objektově orientovaném návrhu",
+              "keyConcepts": [
+                "polymorfismus",
+                "zapouzdření",
+                "modifikátory přístupu",
+                "abstrakce",
+                "rozhraní",
+                "skrývání dat"
+              ]
+            },
+            "hi": {
+              "name": "नेटवर्किंग की बुनियाद",
+              "description": "TCP/IP, DNS, HTTP और नेटवर्क प्रोटोकॉल",
+              "keyConcepts": [
+                "बहुरूपता",
+                "एनकैप्सुलेशन",
+                "एक्सेस मॉडिफायर",
+                "अमूर्तन",
+                "इंटरफेस",
+                "डेटा छिपाव"
+              ]
+            },
+            "ar": {
+              "name": "تعدد الأشكال والتغليف",
+              "description": "فهم تعدد الأشكال وإخفاء البيانات ومبادئ التصميم الجيد",
+              "keyConcepts": [
+                "تعدد الأشكال",
+                "التغليف",
+                "مُعدِّلات الوصول",
+                "التجريد",
+                "الواجهات",
+                "إخفاء البيانات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "polymorphism",
+            "encapsulation",
+            "access modifiers",
+            "abstraction",
+            "interfaces",
+            "data hiding"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "web-fundamentals",
+      "translations": {
+        "en": {
+          "name": "Web Fundamentals",
+          "description": "Understand the technologies and protocols that power the World Wide Web"
+        },
+        "ru": {
+          "name": "Основы веб-технологий",
+          "description": "Поймите технологии и протоколы, на которых работает Всемирная паутина"
+        },
+        "zh": {
+          "name": "Web基础",
+          "description": "理解驱动万维网的技术和协议"
+        },
+        "es": {
+          "name": "Fundamentos web",
+          "description": "Comprenda las tecnologías y protocolos que hacen funcionar la World Wide Web"
+        },
+        "de": {
+          "name": "Web-Grundlagen",
+          "description": "Verstehen Sie die Technologien und Protokolle, die das World Wide Web antreiben"
+        },
+        "fr": {
+          "name": "Fondamentaux du Web",
+          "description": "Comprenez le fonctionnement d'Internet, le développement web de base et la sécurité"
+        },
+        "ja": {
+          "name": "ウェブの基礎",
+          "description": "HTML/CSS、クライアントサーバーモデル、API、ウェブセキュリティを学ぶ"
+        },
+        "cs": {
+          "name": "Základy webu",
+          "description": "Pochopte fungování internetu, základy HTML, CSS a JavaScript a architekturu webových aplikací"
+        },
+        "hi": {
+          "name": "डेटाबेस और सॉफ़्टवेयर इंजीनियरिंग",
+          "description": "डेटाबेस प्रबंधन प्रणालियों और सॉफ़्टवेयर विकास के सिद्धांतों का परिचय"
+        },
+        "ar": {
+          "name": "أساسيات الويب",
+          "description": "فهم كيفية عمل الإنترنت وتقنيات الويب الأساسية وتطوير تطبيقات الويب"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "html-css",
+          "translations": {
+            "en": {
+              "name": "HTML & CSS",
+              "description": "Learn the markup and styling languages used to structure and design web pages",
+              "keyConcepts": [
+                "HTML elements",
+                "CSS styling",
+                "selectors",
+                "box model",
+                "responsive design",
+                "semantic HTML"
+              ]
+            },
+            "ru": {
+              "name": "HTML и CSS",
+              "description": "Изучите языки разметки и стилизации, используемые для структурирования и оформления веб-страниц",
+              "keyConcepts": [
+                "элементы HTML",
+                "стилизация CSS",
+                "селекторы",
+                "блочная модель",
+                "адаптивный дизайн",
+                "семантический HTML"
+              ]
+            },
+            "zh": {
+              "name": "HTML与CSS",
+              "description": "学习用于构建和设计网页的标记和样式语言",
+              "keyConcepts": [
+                "HTML元素",
+                "CSS样式",
+                "选择器",
+                "盒模型",
+                "响应式设计",
+                "语义化HTML"
+              ]
+            },
+            "es": {
+              "name": "HTML y CSS",
+              "description": "Aprenda los lenguajes de marcado y estilos utilizados para estructurar y diseñar páginas web",
+              "keyConcepts": [
+                "elementos HTML",
+                "estilos CSS",
+                "selectores",
+                "modelo de caja",
+                "diseño responsivo",
+                "HTML semántico"
+              ]
+            },
+            "de": {
+              "name": "HTML und CSS",
+              "description": "Lernen Sie die Auszeichnungs- und Gestaltungssprachen, mit denen Webseiten strukturiert und gestaltet werden",
+              "keyConcepts": [
+                "HTML-Elemente",
+                "CSS-Styling",
+                "Selektoren",
+                "Box-Modell",
+                "Responsive Design",
+                "Semantisches HTML"
+              ]
+            },
+            "fr": {
+              "name": "HTML et CSS",
+              "description": "Découvrez la structure des pages web avec HTML et la mise en forme avec CSS",
+              "keyConcepts": [
+                "éléments HTML",
+                "mise en forme CSS",
+                "sélecteurs",
+                "modèle de boîte",
+                "design réactif",
+                "HTML sémantique"
+              ]
+            },
+            "ja": {
+              "name": "HTMLとCSS",
+              "description": "HTMLとCSSの基礎を学びウェブページの構造とスタイルを理解する",
+              "keyConcepts": [
+                "HTML要素",
+                "CSSスタイリング",
+                "セレクタ",
+                "ボックスモデル",
+                "レスポンシブデザイン",
+                "セマンティックHTML"
+              ]
+            },
+            "cs": {
+              "name": "HTML a CSS",
+              "description": "Naučte se značkovací a stylovací jazyky používané ke strukturování a designu webových stránek",
+              "keyConcepts": [
+                "HTML elementy",
+                "CSS stylování",
+                "selektory",
+                "box model",
+                "responzivní design",
+                "sémantické HTML"
+              ]
+            },
+            "hi": {
+              "name": "रिलेशनल डेटाबेस",
+              "description": "टेबल, SQL, प्राथमिक कुंजी और संबंध",
+              "keyConcepts": [
+                "HTML तत्व",
+                "CSS स्टाइलिंग",
+                "सेलेक्टर",
+                "बॉक्स मॉडल",
+                "रिस्पॉन्सिव डिज़ाइन",
+                "सिमेंटिक HTML"
+              ]
+            },
+            "ar": {
+              "name": "HTML وCSS",
+              "description": "تعلُّم لغة ترميز النص الفائق وأوراق الأنماط المتتالية لبناء صفحات الويب",
+              "keyConcepts": [
+                "عناصر HTML",
+                "تنسيق CSS",
+                "المحددات",
+                "نموذج الصندوق",
+                "التصميم المتجاوب",
+                "HTML الدلالي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "HTML elements",
+            "CSS styling",
+            "selectors",
+            "box model",
+            "responsive design",
+            "semantic HTML"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "client-server",
+          "translations": {
+            "en": {
+              "name": "Client-Server Model",
+              "description": "Understand how web browsers and servers communicate to deliver content over the internet",
+              "keyConcepts": [
+                "client-server architecture",
+                "HTTP protocol",
+                "request-response cycle",
+                "URLs",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "ru": {
+              "name": "Модель клиент-сервер",
+              "description": "Поймите, как веб-браузеры и серверы обмениваются данными для доставки контента через интернет",
+              "keyConcepts": [
+                "клиент-серверная архитектура",
+                "протокол HTTP",
+                "цикл запрос-ответ",
+                "URL-адреса",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "zh": {
+              "name": "客户端-服务器模型",
+              "description": "理解Web浏览器和服务器如何通信以通过互联网传递内容",
+              "keyConcepts": [
+                "客户端-服务器架构",
+                "HTTP协议",
+                "请求-响应周期",
+                "URL",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "es": {
+              "name": "Modelo cliente-servidor",
+              "description": "Comprenda cómo los navegadores web y los servidores se comunican para entregar contenido a través de internet",
+              "keyConcepts": [
+                "arquitectura cliente-servidor",
+                "protocolo HTTP",
+                "ciclo solicitud-respuesta",
+                "URLs",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "de": {
+              "name": "Client-Server-Modell",
+              "description": "Verstehen Sie, wie Webbrowser und Server kommunizieren, um Inhalte über das Internet bereitzustellen",
+              "keyConcepts": [
+                "Client-Server-Architektur",
+                "HTTP-Protokoll",
+                "Anfrage-Antwort-Zyklus",
+                "URLs",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "fr": {
+              "name": "Architecture client-serveur",
+              "description": "Apprenez les bases du réseau : TCP/IP, DNS, HTTP, le routage et l'architecture client-serveur",
+              "keyConcepts": [
+                "architecture client-serveur",
+                "protocole HTTP",
+                "cycle requête-réponse",
+                "URLs",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "ja": {
+              "name": "クライアントサーバーモデル",
+              "description": "クライアントとサーバーの関係、HTTPプロトコルを学ぶ",
+              "keyConcepts": [
+                "クライアント-サーバアーキテクチャ",
+                "HTTPプロトコル",
+                "リクエスト-レスポンスサイクル",
+                "URL",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "cs": {
+              "name": "Model klient-server",
+              "description": "Pochopte, jak webové prohlížeče a servery komunikují při doručování obsahu přes internet",
+              "keyConcepts": [
+                "architektura klient-server",
+                "protokol HTTP",
+                "cyklus požadavek-odpověď",
+                "URL adresy",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "hi": {
+              "name": "डेटाबेस डिज़ाइन",
+              "description": "सामान्यीकरण, ER आरेख और स्कीमा डिज़ाइन",
+              "keyConcepts": [
+                "क्लाइंट-सर्वर आर्किटेक्चर",
+                "HTTP प्रोटोकॉल",
+                "अनुरोध-प्रतिक्रिया चक्र",
+                "URL",
+                "DNS",
+                "TCP/IP"
+              ]
+            },
+            "ar": {
+              "name": "نموذج العميل والخادم",
+              "description": "فهم بروتوكول HTTP والطلبات والاستجابات وبنية تطبيقات الويب",
+              "keyConcepts": [
+                "بنية العميل-الخادم",
+                "بروتوكول HTTP",
+                "دورة الطلب والاستجابة",
+                "عناوين URL",
+                "DNS",
+                "TCP/IP"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "client-server architecture",
+            "HTTP protocol",
+            "request-response cycle",
+            "URLs",
+            "DNS",
+            "TCP/IP"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "apis",
+          "translations": {
+            "en": {
+              "name": "APIs & Web Services",
+              "description": "Learn how applications exchange data through standardized programming interfaces",
+              "keyConcepts": [
+                "APIs",
+                "REST",
+                "JSON",
+                "HTTP methods",
+                "endpoints",
+                "API requests"
+              ]
+            },
+            "ru": {
+              "name": "API и веб-сервисы",
+              "description": "Узнайте, как приложения обмениваются данными через стандартизированные программные интерфейсы",
+              "keyConcepts": [
+                "API",
+                "REST",
+                "JSON",
+                "HTTP-методы",
+                "конечные точки",
+                "API-запросы"
+              ]
+            },
+            "zh": {
+              "name": "API与Web服务",
+              "description": "学习应用程序如何通过标准化编程接口交换数据",
+              "keyConcepts": [
+                "API",
+                "REST",
+                "JSON",
+                "HTTP方法",
+                "端点",
+                "API请求"
+              ]
+            },
+            "es": {
+              "name": "API y servicios web",
+              "description": "Aprenda cómo las aplicaciones intercambian datos a través de interfaces de programación estandarizadas",
+              "keyConcepts": [
+                "APIs",
+                "REST",
+                "JSON",
+                "métodos HTTP",
+                "endpoints",
+                "solicitudes API"
+              ]
+            },
+            "de": {
+              "name": "APIs und Webdienste",
+              "description": "Lernen Sie, wie Anwendungen über standardisierte Programmierschnittstellen Daten austauschen",
+              "keyConcepts": [
+                "APIs",
+                "REST",
+                "JSON",
+                "HTTP-Methoden",
+                "Endpunkte",
+                "API-Anfragen"
+              ]
+            },
+            "fr": {
+              "name": "API",
+              "description": "Explorez les interfaces de programmation d'applications, les API REST et l'échange de données entre systèmes",
+              "keyConcepts": [
+                "APIs",
+                "REST",
+                "JSON",
+                "méthodes HTTP",
+                "points de terminaison",
+                "requêtes API"
+              ]
+            },
+            "ja": {
+              "name": "APIとウェブサービス",
+              "description": "REST API、データ交換形式、ウェブサービスの基礎を理解する",
+              "keyConcepts": [
+                "API",
+                "REST",
+                "JSON",
+                "HTTPメソッド",
+                "エンドポイント",
+                "APIリクエスト"
+              ]
+            },
+            "cs": {
+              "name": "API a webové služby",
+              "description": "Naučte se, jak aplikace vyměňují data prostřednictvím standardizovaných programových rozhraní",
+              "keyConcepts": [
+                "API",
+                "REST",
+                "JSON",
+                "HTTP metody",
+                "koncové body",
+                "API požadavky"
+              ]
+            },
+            "hi": {
+              "name": "सॉफ़्टवेयर विकास जीवनचक्र",
+              "description": "एजाइल, वॉटरफ़ॉल और सॉफ़्टवेयर विकास पद्धतियाँ",
+              "keyConcepts": [
+                "API",
+                "REST",
+                "JSON",
+                "HTTP मेथड",
+                "एंडपॉइंट",
+                "API अनुरोध"
+              ]
+            },
+            "ar": {
+              "name": "واجهات برمجة التطبيقات",
+              "description": "تعلُّم واجهات REST وJSON والتواصل بين التطبيقات",
+              "keyConcepts": [
+                "واجهات API",
+                "REST",
+                "JSON",
+                "طرق HTTP",
+                "نقاط النهاية",
+                "طلبات API"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "APIs",
+            "REST",
+            "JSON",
+            "HTTP methods",
+            "endpoints",
+            "API requests"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "web-security",
+          "translations": {
+            "en": {
+              "name": "Web Security Basics",
+              "description": "Understand common web vulnerabilities and fundamental security practices for web applications",
+              "keyConcepts": [
+                "authentication",
+                "authorization",
+                "HTTPS",
+                "SQL injection",
+                "XSS",
+                "password hashing"
+              ]
+            },
+            "ru": {
+              "name": "Основы веб-безопасности",
+              "description": "Поймите распространённые веб-уязвимости и основные практики безопасности для веб-приложений",
+              "keyConcepts": [
+                "аутентификация",
+                "авторизация",
+                "HTTPS",
+                "SQL-инъекция",
+                "XSS",
+                "хеширование паролей"
+              ]
+            },
+            "zh": {
+              "name": "Web安全基础",
+              "description": "了解常见的Web漏洞和Web应用程序的基本安全实践",
+              "keyConcepts": [
+                "身份认证",
+                "授权",
+                "HTTPS",
+                "SQL注入",
+                "XSS",
+                "密码哈希"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de seguridad web",
+              "description": "Comprenda las vulnerabilidades web comunes y las prácticas fundamentales de seguridad para aplicaciones web",
+              "keyConcepts": [
+                "autenticación",
+                "autorización",
+                "HTTPS",
+                "inyección SQL",
+                "XSS",
+                "hash de contraseñas"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Web-Sicherheit",
+              "description": "Verstehen Sie häufige Sicherheitslücken im Web und grundlegende Sicherheitspraktiken für Webanwendungen",
+              "keyConcepts": [
+                "Authentifizierung",
+                "Autorisierung",
+                "HTTPS",
+                "SQL-Injection",
+                "XSS",
+                "Passwort-Hashing"
+              ]
+            },
+            "fr": {
+              "name": "Sécurité web",
+              "description": "Étudiez les vulnérabilités courantes, le chiffrement, l'authentification et les bonnes pratiques de sécurité",
+              "keyConcepts": [
+                "authentification",
+                "autorisation",
+                "HTTPS",
+                "injection SQL",
+                "XSS",
+                "hachage de mots de passe"
+              ]
+            },
+            "ja": {
+              "name": "ウェブセキュリティの基本",
+              "description": "一般的なウェブセキュリティの脅威と対策を学ぶ",
+              "keyConcepts": [
+                "認証",
+                "認可",
+                "HTTPS",
+                "SQLインジェクション",
+                "XSS",
+                "パスワードハッシュ化"
+              ]
+            },
+            "cs": {
+              "name": "Základy zabezpečení webu",
+              "description": "Pochopte běžné webové zranitelnosti a základní bezpečnostní postupy pro webové aplikace",
+              "keyConcepts": [
+                "autentizace",
+                "autorizace",
+                "HTTPS",
+                "SQL injection",
+                "XSS",
+                "hashování hesel"
+              ]
+            },
+            "hi": {
+              "name": "संस्करण नियंत्रण",
+              "description": "Git, ब्रांचिंग, मर्जिंग और सहयोगी विकास",
+              "keyConcepts": [
+                "प्रमाणीकरण",
+                "प्राधिकरण",
+                "HTTPS",
+                "SQL इंजेक्शन",
+                "XSS",
+                "पासवर्ड हैशिंग"
+              ]
+            },
+            "ar": {
+              "name": "أمن الويب",
+              "description": "فهم الثغرات الأمنية الشائعة مثل XSS وSQL injection وأساليب الحماية",
+              "keyConcepts": [
+                "المصادقة",
+                "التفويض",
+                "HTTPS",
+                "حقن SQL",
+                "XSS",
+                "تجزئة كلمات المرور"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "authentication",
+            "authorization",
+            "HTTPS",
+            "SQL injection",
+            "XSS",
+            "password hashing"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "translations": {
+        "en": {
+          "name": "Databases",
+          "description": "Learn to design, query, and manage structured data using relational database systems"
+        },
+        "ru": {
+          "name": "Базы данных",
+          "description": "Научитесь проектировать, запрашивать и управлять структурированными данными с помощью реляционных систем баз данных"
+        },
+        "zh": {
+          "name": "数据库",
+          "description": "学习使用关系数据库系统设计、查询和管理结构化数据"
+        },
+        "es": {
+          "name": "Bases de datos",
+          "description": "Aprenda a diseñar, consultar y administrar datos estructurados usando sistemas de bases de datos relacionales"
+        },
+        "de": {
+          "name": "Datenbanken",
+          "description": "Lernen Sie, strukturierte Daten mithilfe relationaler Datenbanksysteme zu entwerfen, abzufragen und zu verwalten"
+        },
+        "fr": {
+          "name": "Bases de données",
+          "description": "Explorez les bases de données relationnelles, le langage SQL et les principes de conception de bases de données"
+        },
+        "ja": {
+          "name": "データベース",
+          "description": "リレーショナルデータベース、SQL、データベース設計の基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Databáze",
+          "description": "Seznamte se s relačními databázemi, SQL dotazy, návrhem databázového schématu a normalizací"
+        },
+        "hi": {
+          "name": "कृत्रिम बुद्धिमत्ता और भविष्य",
+          "description": "AI, मशीन लर्निंग, साइबर सुरक्षा और कंप्यूटर विज्ञान में उभरते क्षेत्रों का अन्वेषण"
+        },
+        "ar": {
+          "name": "قواعد البيانات",
+          "description": "فهم أساسيات قواعد البيانات العلائقية ولغة SQL وتصميم قواعد البيانات"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "relational-db",
+          "translations": {
+            "en": {
+              "name": "Relational Databases",
+              "description": "Understand the relational model for organizing data into tables with defined relationships",
+              "keyConcepts": [
+                "relational model",
+                "tables",
+                "rows and columns",
+                "primary key",
+                "foreign key",
+                "relationships"
+              ]
+            },
+            "ru": {
+              "name": "Реляционные базы данных",
+              "description": "Поймите реляционную модель организации данных в таблицы с определёнными связями",
+              "keyConcepts": [
+                "реляционная модель",
+                "таблицы",
+                "строки и столбцы",
+                "первичный ключ",
+                "внешний ключ",
+                "связи"
+              ]
+            },
+            "zh": {
+              "name": "关系数据库",
+              "description": "理解将数据组织成具有定义关系的表的关系模型",
+              "keyConcepts": [
+                "关系模型",
+                "表",
+                "行与列",
+                "主键",
+                "外键",
+                "关系"
+              ]
+            },
+            "es": {
+              "name": "Bases de datos relacionales",
+              "description": "Comprenda el modelo relacional para organizar datos en tablas con relaciones definidas",
+              "keyConcepts": [
+                "modelo relacional",
+                "tablas",
+                "filas y columnas",
+                "clave primaria",
+                "clave foránea",
+                "relaciones"
+              ]
+            },
+            "de": {
+              "name": "Relationale Datenbanken",
+              "description": "Verstehen Sie das relationale Modell zur Organisation von Daten in Tabellen mit definierten Beziehungen",
+              "keyConcepts": [
+                "relationales Modell",
+                "Tabellen",
+                "Zeilen und Spalten",
+                "Primärschlüssel",
+                "Fremdschlüssel",
+                "Beziehungen"
+              ]
+            },
+            "fr": {
+              "name": "Bases de données relationnelles",
+              "description": "Comprenez le modèle relationnel, les tables, les clés primaires et étrangères et les relations entre tables",
+              "keyConcepts": [
+                "modèle relationnel",
+                "tables",
+                "lignes et colonnes",
+                "clé primaire",
+                "clé étrangère",
+                "relations"
+              ]
+            },
+            "ja": {
+              "name": "リレーショナルデータベース",
+              "description": "リレーショナルモデル、テーブル、主キーと外部キーを理解する",
+              "keyConcepts": [
+                "リレーショナルモデル",
+                "テーブル",
+                "行と列",
+                "主キー",
+                "外部キー",
+                "リレーションシップ"
+              ]
+            },
+            "cs": {
+              "name": "Relační databáze",
+              "description": "Pochopte relační model pro organizaci dat do tabulek s definovanými vztahy",
+              "keyConcepts": [
+                "relační model",
+                "tabulky",
+                "řádky a sloupce",
+                "primární klíč",
+                "cizí klíč",
+                "vztahy"
+              ]
+            },
+            "hi": {
+              "name": "कृत्रिम बुद्धिमत्ता का परिचय",
+              "description": "AI का इतिहास, प्रकार और वर्तमान अनुप्रयोग",
+              "keyConcepts": [
+                "रिलेशनल मॉडल",
+                "टेबल",
+                "पंक्तियाँ और स्तंभ",
+                "प्राइमरी कुंजी",
+                "फॉरेन कुंजी",
+                "संबंध"
+              ]
+            },
+            "ar": {
+              "name": "قواعد البيانات العلائقية",
+              "description": "فهم الجداول والعلاقات والمفاتيح الأساسية والأجنبية ونماذج البيانات",
+              "keyConcepts": [
+                "النموذج العلائقي",
+                "الجداول",
+                "الصفوف والأعمدة",
+                "المفتاح الأساسي",
+                "المفتاح الخارجي",
+                "العلاقات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "relational model",
+            "tables",
+            "rows and columns",
+            "primary key",
+            "foreign key",
+            "relationships"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sql-fundamentals",
+          "translations": {
+            "en": {
+              "name": "SQL Fundamentals",
+              "description": "Learn the standard language for creating, reading, updating, and deleting data in relational databases",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "ru": {
+              "name": "Основы SQL",
+              "description": "Изучите стандартный язык для создания, чтения, обновления и удаления данных в реляционных базах данных",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "zh": {
+              "name": "SQL基础",
+              "description": "学习在关系数据库中创建、读取、更新和删除数据的标准语言",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de SQL",
+              "description": "Aprenda el lenguaje estándar para crear, leer, actualizar y eliminar datos en bases de datos relacionales",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "de": {
+              "name": "SQL-Grundlagen",
+              "description": "Lernen Sie die Standardsprache zum Erstellen, Lesen, Aktualisieren und Löschen von Daten in relationalen Datenbanken",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "fr": {
+              "name": "Fondamentaux de SQL",
+              "description": "Apprenez les requêtes SQL de base : SELECT, INSERT, UPDATE, DELETE, les jointures et les agrégations",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "ja": {
+              "name": "SQLの基礎",
+              "description": "SELECT、INSERT、UPDATE、DELETEなど基本的なSQL文を学ぶ",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "cs": {
+              "name": "Základy SQL",
+              "description": "Naučte se standardní jazyk pro vytváření, čtení, aktualizaci a mazání dat v relačních databázích",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "hi": {
+              "name": "मशीन लर्निंग की बुनियाद",
+              "description": "पर्यवेक्षित, अपर्यवेक्षित और सुदृढीकरण शिक्षण",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات SQL",
+              "description": "تعلُّم استعلامات SELECT وINSERT وUPDATE وDELETE والوصلات والتجميع",
+              "keyConcepts": [
+                "SELECT",
+                "WHERE",
+                "JOIN",
+                "GROUP BY",
+                "ORDER BY",
+                "INSERT",
+                "UPDATE",
+                "DELETE"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "SELECT",
+            "WHERE",
+            "JOIN",
+            "GROUP BY",
+            "ORDER BY",
+            "INSERT",
+            "UPDATE",
+            "DELETE"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "db-design",
+          "translations": {
+            "en": {
+              "name": "Database Design",
+              "description": "Learn to design efficient, normalized database schemas using entity-relationship modeling",
+              "keyConcepts": [
+                "entity-relationship diagrams",
+                "normalization",
+                "first normal form",
+                "second normal form",
+                "third normal form",
+                "denormalization"
+              ]
+            },
+            "ru": {
+              "name": "Проектирование баз данных",
+              "description": "Научитесь проектировать эффективные нормализованные схемы баз данных с использованием моделирования сущность-связь",
+              "keyConcepts": [
+                "ER-диаграммы",
+                "нормализация",
+                "первая нормальная форма",
+                "вторая нормальная форма",
+                "третья нормальная форма",
+                "денормализация"
+              ]
+            },
+            "zh": {
+              "name": "数据库设计",
+              "description": "学习使用实体关系建模设计高效的规范化数据库模式",
+              "keyConcepts": [
+                "实体关系图",
+                "规范化",
+                "第一范式",
+                "第二范式",
+                "第三范式",
+                "反规范化"
+              ]
+            },
+            "es": {
+              "name": "Diseño de bases de datos",
+              "description": "Aprenda a diseñar esquemas de bases de datos eficientes y normalizados usando modelado entidad-relación",
+              "keyConcepts": [
+                "diagramas entidad-relación",
+                "normalización",
+                "primera forma normal",
+                "segunda forma normal",
+                "tercera forma normal",
+                "desnormalización"
+              ]
+            },
+            "de": {
+              "name": "Datenbankentwurf",
+              "description": "Lernen Sie, effiziente, normalisierte Datenbankschemata mithilfe von Entity-Relationship-Modellierung zu entwerfen",
+              "keyConcepts": [
+                "Entity-Relationship-Diagramme",
+                "Normalisierung",
+                "erste Normalform",
+                "zweite Normalform",
+                "dritte Normalform",
+                "Denormalisierung"
+              ]
+            },
+            "fr": {
+              "name": "Conception de bases de données",
+              "description": "Maîtrisez la normalisation, les diagrammes entité-relation et les bonnes pratiques de conception de schémas",
+              "keyConcepts": [
+                "diagrammes entité-association",
+                "normalisation",
+                "première forme normale",
+                "deuxième forme normale",
+                "troisième forme normale",
+                "dénormalisation"
+              ]
+            },
+            "ja": {
+              "name": "データベース設計",
+              "description": "正規化、ER図、データベース設計の原則を理解する",
+              "keyConcepts": [
+                "ER図",
+                "正規化",
+                "第一正規形",
+                "第二正規形",
+                "第三正規形",
+                "非正規化"
+              ]
+            },
+            "cs": {
+              "name": "Návrh databáze",
+              "description": "Naučte se navrhovat efektivní normalizovaná databázová schémata pomocí entitně-relačního modelování",
+              "keyConcepts": [
+                "ER diagramy",
+                "normalizace",
+                "první normální forma",
+                "druhá normální forma",
+                "třetí normální forma",
+                "denormalizace"
+              ]
+            },
+            "hi": {
+              "name": "साइबर सुरक्षा",
+              "description": "सुरक्षा खतरे, एन्क्रिप्शन और सुरक्षित कोडिंग अभ्यास",
+              "keyConcepts": [
+                "ER डायग्राम",
+                "सामान्यीकरण",
+                "प्रथम सामान्य रूप",
+                "द्वितीय सामान्य रूप",
+                "तृतीय सामान्य रूप",
+                "असामान्यीकरण"
+              ]
+            },
+            "ar": {
+              "name": "تصميم قواعد البيانات",
+              "description": "فهم التطبيع ونماذج الكيان-العلاقة ومبادئ التصميم الجيد لقواعد البيانات",
+              "keyConcepts": [
+                "مخططات الكيان والعلاقة",
+                "التطبيع",
+                "الشكل العادي الأول",
+                "الشكل العادي الثاني",
+                "الشكل العادي الثالث",
+                "إلغاء التطبيع"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "entity-relationship diagrams",
+            "normalization",
+            "first normal form",
+            "second normal form",
+            "third normal form",
+            "denormalization"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}

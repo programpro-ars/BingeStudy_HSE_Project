@@ -1,0 +1,3325 @@
+{
+  "id": "cybersecurity-fundamentals",
+  "translations": {
+    "en": {
+      "name": "Cybersecurity Fundamentals",
+      "description": "Master the core principles of cybersecurity, from threat analysis and network defense to cryptography and incident response, following a standard university introductory course"
+    },
+    "ru": {
+      "name": "Основы кибербезопасности",
+      "description": "Освойте ключевые принципы кибербезопасности — от анализа угроз и сетевой защиты до криптографии и реагирования на инциденты — по стандартной университетской программе"
+    },
+    "zh": {
+      "name": "网络安全基础",
+      "description": "掌握网络安全的核心原理，从威胁分析和网络防御到密码学和事件响应，遵循标准大学入门课程体系"
+    },
+    "es": {
+      "name": "Fundamentos de Ciberseguridad",
+      "description": "Domine los principios esenciales de la ciberseguridad, desde el análisis de amenazas y la defensa de redes hasta la criptografía y la respuesta a incidentes, siguiendo un curso universitario introductorio estándar"
+    },
+    "de": {
+      "name": "Grundlagen der Cybersicherheit",
+      "description": "Beherrschen Sie die Kernprinzipien der Cybersicherheit – von Bedrohungsanalyse und Netzwerkverteidigung bis hin zu Kryptografie und Incident Response, orientiert an einem universitären Einführungskurs"
+    },
+    "fr": {
+      "name": "Fondamentaux de la cybersécurité",
+      "description": "Maîtrisez les concepts essentiels de la cybersécurité : menaces, cryptographie, sécurité des réseaux, gestion des risques et réponse aux incidents, en suivant un programme universitaire d'introduction"
+    },
+    "ja": {
+      "name": "サイバーセキュリティ基礎",
+      "description": "脅威分析とネットワーク防御から暗号技術とインシデント対応まで、標準的な大学入門コースに沿ってサイバーセキュリティの核心原則を習得する"
+    },
+    "cs": {
+      "name": "Základy kybernetické bezpečnosti",
+      "description": "Osvojte si klíčové principy kybernetické bezpečnosti, od analýzy hrozeb a obrany sítí po kryptografii a reakci na incidenty, v souladu se standardním univerzitním úvodním kurzem"
+    },
+    "hi": {
+      "name": "साइबर सुरक्षा के मूल सिद्धांत",
+      "description": "सूचना सुरक्षा की मूल अवधारणाओं में महारत हासिल करें — खतरों, एन्क्रिप्शन, नेटवर्क सुरक्षा और सुरक्षा नीतियों सहित"
+    },
+    "ar": {
+      "name": "أساسيات الأمن السيبراني",
+      "description": "أتقن المبادئ الجوهرية للأمن السيبراني، من تحليل التهديدات والدفاع عن الشبكات إلى التشفير وإدارة الهوية والاستجابة للحوادث، وفقاً لمنهج جامعي تمهيدي معياري"
+    }
+  },
+  "category": "Technology",
+  "iconEmoji": "🔒",
+  "iconImage": "assets/roadmaps/icons/cybersecurity-fundamentals.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "cybersecurity",
+    "network security",
+    "encryption",
+    "hacking",
+    "infosec",
+    "security",
+    "privacy"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-cybersecurity",
+      "translations": {
+        "en": {
+          "name": "Foundations of Cybersecurity",
+          "description": "Core principles of information security: the CIA triad, the modern threat landscape, fundamental security concepts, and the major categories of cyberattacks"
+        },
+        "ru": {
+          "name": "Основы кибербезопасности",
+          "description": "Ключевые принципы информационной безопасности: триада CIA, современный ландшафт угроз, фундаментальные концепции защиты и основные категории кибератак"
+        },
+        "zh": {
+          "name": "网络安全基础",
+          "description": "信息安全的核心原则：CIA三要素、现代威胁格局、基本安全概念以及网络攻击的主要类别"
+        },
+        "es": {
+          "name": "Fundamentos de la ciberseguridad",
+          "description": "Principios esenciales de la seguridad de la información: la tríada CIA, el panorama actual de amenazas, conceptos fundamentales de seguridad y las principales categorías de ciberataques"
+        },
+        "de": {
+          "name": "Grundlagen der Cybersicherheit",
+          "description": "Kernprinzipien der Informationssicherheit: die CIA-Triade, die aktuelle Bedrohungslandschaft, grundlegende Sicherheitskonzepte und die Hauptkategorien von Cyberangriffen"
+        },
+        "fr": {
+          "name": "Introduction à la cybersécurité",
+          "description": "Les concepts fondamentaux de la cybersécurité : la triade CIA, les types de menaces et le paysage actuel de la sécurité informatique"
+        },
+        "ja": {
+          "name": "サイバーセキュリティの基盤",
+          "description": "情報セキュリティの基本概念、CIAトライアド、脅威の分類など基礎知識を体系的に学ぶ"
+        },
+        "cs": {
+          "name": "Základy kybernetické bezpečnosti",
+          "description": "Klíčové principy informační bezpečnosti: triáda CIA, současná krajina hrozeb, základní bezpečnostní koncepty a hlavní kategorie kybernetických útoků"
+        },
+        "hi": {
+          "name": "साइबर सुरक्षा की नींव",
+          "description": "सूचना सुरक्षा के मूल सिद्धांतों, CIA त्रय और खतरे के परिदृश्य को समझें"
+        },
+        "ar": {
+          "name": "أسس الأمن السيبراني",
+          "description": "تعرّف على المبادئ الأساسية للأمن السيبراني بما في ذلك ثالوث CIA ومشهد التهديدات المعاصر وأنواع الهجمات الإلكترونية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "cia-triad",
+          "translations": {
+            "en": {
+              "name": "The CIA Triad",
+              "description": "The three foundational pillars of information security — confidentiality, integrity, and availability — and how every security decision balances these objectives",
+              "keyConcepts": [
+                "confidentiality",
+                "integrity",
+                "availability",
+                "security trade-offs",
+                "defense in depth"
+              ]
+            },
+            "ru": {
+              "name": "Триада CIA",
+              "description": "Три основополагающих столпа информационной безопасности — конфиденциальность, целостность и доступность — и как каждое решение в сфере безопасности уравновешивает эти цели",
+              "keyConcepts": [
+                "конфиденциальность",
+                "целостность",
+                "доступность",
+                "компромиссы безопасности",
+                "эшелонированная защита"
+              ]
+            },
+            "zh": {
+              "name": "CIA三要素",
+              "description": "信息安全的三大基本支柱——机密性、完整性和可用性——以及每个安全决策如何在这些目标之间取得平衡",
+              "keyConcepts": [
+                "机密性",
+                "完整性",
+                "可用性",
+                "安全权衡",
+                "纵深防御"
+              ]
+            },
+            "es": {
+              "name": "La tríada CIA",
+              "description": "Los tres pilares fundamentales de la seguridad de la información —confidencialidad, integridad y disponibilidad— y cómo cada decisión de seguridad equilibra estos objetivos",
+              "keyConcepts": [
+                "confidencialidad",
+                "integridad",
+                "disponibilidad",
+                "equilibrios de seguridad",
+                "defensa en profundidad"
+              ]
+            },
+            "de": {
+              "name": "Die CIA-Triade",
+              "description": "Die drei Grundpfeiler der Informationssicherheit – Vertraulichkeit, Integrität und Verfügbarkeit – und wie jede Sicherheitsentscheidung diese Ziele gegeneinander abwägt",
+              "keyConcepts": [
+                "Vertraulichkeit",
+                "Integrität",
+                "Verfügbarkeit",
+                "Sicherheitskompromisse",
+                "Verteidigung in der Tiefe"
+              ]
+            },
+            "fr": {
+              "name": "La triade CIA : confidentialité, intégrité, disponibilité",
+              "description": "Les trois piliers de la sécurité de l'information et la manière dont chaque principe guide les mesures de protection des systèmes et des données",
+              "keyConcepts": [
+                "confidentialité",
+                "intégrité",
+                "disponibilité",
+                "compromis de sécurité",
+                "défense en profondeur"
+              ]
+            },
+            "ja": {
+              "name": "情報セキュリティの三要素",
+              "description": "機密性・完全性・可用性（CIAトライアド）の概念とその重要性を理解する",
+              "keyConcepts": [
+                "機密性",
+                "完全性",
+                "可用性",
+                "セキュリティのトレードオフ",
+                "多層防御"
+              ]
+            },
+            "cs": {
+              "name": "Triáda CIA",
+              "description": "Tři základní pilíře informační bezpečnosti — důvěrnost, integrita a dostupnost — a jak každé bezpečnostní rozhodnutí vyvažuje tyto cíle",
+              "keyConcepts": [
+                "důvěrnost",
+                "integrita",
+                "dostupnost",
+                "bezpečnostní kompromisy",
+                "obrana do hloubky"
+              ]
+            },
+            "hi": {
+              "name": "CIA त्रय",
+              "description": "गोपनीयता, अखंडता और उपलब्धता के मूल सुरक्षा सिद्धांतों में महारत हासिल करें",
+              "keyConcepts": [
+                "गोपनीयता",
+                "अखंडता",
+                "उपलब्धता",
+                "सुरक्षा समझौते",
+                "गहन रक्षा"
+              ]
+            },
+            "ar": {
+              "name": "ثالوث CIA",
+              "description": "افهم ركائز أمن المعلومات الثلاث — السرية والتكامل والتوافر — وكيف توجّه كل السياسات والممارسات الأمنية.",
+              "keyConcepts": [
+                "السرية",
+                "التكامل",
+                "التوافر",
+                "مقايضات الأمان",
+                "الدفاع المتعدد الطبقات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "confidentiality",
+            "integrity",
+            "availability",
+            "security trade-offs",
+            "defense in depth"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "threat-landscape",
+          "translations": {
+            "en": {
+              "name": "The Modern Threat Landscape",
+              "description": "An overview of today's cyber threat actors — from script kiddies and hacktivists to nation-state adversaries — their motivations, and the evolving nature of cyber risk",
+              "keyConcepts": [
+                "threat actors",
+                "attack vectors",
+                "advanced persistent threats",
+                "hacktivism",
+                "cybercrime ecosystem"
+              ]
+            },
+            "ru": {
+              "name": "Современный ландшафт угроз",
+              "description": "Обзор современных субъектов киберугроз — от начинающих хакеров и хактивистов до государственных структур — их мотивация и эволюция киберрисков",
+              "keyConcepts": [
+                "субъекты угроз",
+                "векторы атак",
+                "продвинутые устойчивые угрозы",
+                "хактивизм",
+                "экосистема киберпреступности"
+              ]
+            },
+            "zh": {
+              "name": "现代威胁格局",
+              "description": "当今网络威胁参与者概览——从脚本小子和黑客活动人士到国家级对手——他们的动机以及网络风险的演变",
+              "keyConcepts": [
+                "威胁行为者",
+                "攻击向量",
+                "高级持续性威胁",
+                "黑客行动主义",
+                "网络犯罪生态系统"
+              ]
+            },
+            "es": {
+              "name": "El panorama actual de amenazas",
+              "description": "Un panorama de los agentes de ciberamenazas actuales —desde aficionados y hacktivistas hasta adversarios estatales—, sus motivaciones y la evolución del riesgo cibernético",
+              "keyConcepts": [
+                "actores de amenazas",
+                "vectores de ataque",
+                "amenazas persistentes avanzadas",
+                "hacktivismo",
+                "ecosistema del cibercrimen"
+              ]
+            },
+            "de": {
+              "name": "Die moderne Bedrohungslandschaft",
+              "description": "Ein Überblick über heutige Cyber-Bedrohungsakteure – von Script-Kiddies und Hacktivisten bis hin zu staatlichen Akteuren – ihre Motivationen und die Entwicklung des Cyberrisikos",
+              "keyConcepts": [
+                "Bedrohungsakteure",
+                "Angriffsvektoren",
+                "Advanced Persistent Threats",
+                "Hacktivismus",
+                "Cybercrime-Ökosystem"
+              ]
+            },
+            "fr": {
+              "name": "Types de menaces et acteurs malveillants",
+              "description": "Les principales catégories de menaces informatiques et les profils d'attaquants : hackers, États, cybercriminels organisés et menaces internes",
+              "keyConcepts": [
+                "acteurs de la menace",
+                "vecteurs d'attaque",
+                "menaces persistantes avancées",
+                "hacktivisme",
+                "écosystème de la cybercriminalité"
+              ]
+            },
+            "ja": {
+              "name": "脅威と脆弱性",
+              "description": "サイバー攻撃の脅威、システムの脆弱性、リスクの基本概念を学ぶ",
+              "keyConcepts": [
+                "脅威アクター",
+                "攻撃ベクトル",
+                "APT攻撃",
+                "ハクティビズム",
+                "サイバー犯罪エコシステム"
+              ]
+            },
+            "cs": {
+              "name": "Současná krajina hrozeb",
+              "description": "Přehled dnešních aktérů kybernetických hrozeb — od skriptových útočníků a hacktivistů po státní aktéry — jejich motivace a vyvíjející se povaha kybernetického rizika",
+              "keyConcepts": [
+                "aktéři hrozeb",
+                "vektory útoku",
+                "pokročilé přetrvávající hrozby",
+                "hacktivismus",
+                "ekosystém kyberkriminality"
+              ]
+            },
+            "hi": {
+              "name": "खतरे का परिदृश्य",
+              "description": "साइबर खतरों, हमलावरों और हमले की प्रेरणाओं के बारे में जानें",
+              "keyConcepts": [
+                "खतरा कर्ता",
+                "हमले के वेक्टर",
+                "उन्नत निरंतर खतरे",
+                "हैक्टिविज़्म",
+                "साइबर अपराध पारिस्थितिकी"
+              ]
+            },
+            "ar": {
+              "name": "مشهد التهديدات المعاصر",
+              "description": "استكشف أنواع الجهات المهاجمة الحالية من قراصنة الدول إلى مجرمي الإنترنت والتهديدات الداخلية والهجمات المتقدمة المستمرة.",
+              "keyConcepts": [
+                "الجهات الفاعلة في التهديد",
+                "نواقل الهجوم",
+                "التهديدات المستمرة المتقدمة",
+                "القرصنة الناشطة",
+                "منظومة الجرائم السيبرانية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "threat actors",
+            "attack vectors",
+            "advanced persistent threats",
+            "hacktivism",
+            "cybercrime ecosystem"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "security-principles",
+          "translations": {
+            "en": {
+              "name": "Core Security Principles",
+              "description": "Fundamental design principles that guide secure systems — least privilege, separation of duties, defense in depth, and the fail-safe defaults that underpin robust security architectures",
+              "keyConcepts": [
+                "least privilege",
+                "separation of duties",
+                "defense in depth",
+                "fail-safe defaults",
+                "open design"
+              ]
+            },
+            "ru": {
+              "name": "Ключевые принципы безопасности",
+              "description": "Фундаментальные принципы проектирования защищённых систем — минимальные привилегии, разделение обязанностей, эшелонированная защита и безопасные настройки по умолчанию",
+              "keyConcepts": [
+                "минимальные привилегии",
+                "разделение обязанностей",
+                "эшелонированная защита",
+                "безопасные значения по умолчанию",
+                "открытое проектирование"
+              ]
+            },
+            "zh": {
+              "name": "核心安全原则",
+              "description": "指导安全系统设计的基本原则——最小权限、职责分离、纵深防御以及构成稳健安全架构基础的安全默认设置",
+              "keyConcepts": [
+                "最小权限",
+                "职责分离",
+                "纵深防御",
+                "故障安全默认值",
+                "开放设计"
+              ]
+            },
+            "es": {
+              "name": "Principios fundamentales de seguridad",
+              "description": "Principios de diseño que guían los sistemas seguros: privilegio mínimo, separación de funciones, defensa en profundidad y configuraciones seguras por defecto",
+              "keyConcepts": [
+                "mínimo privilegio",
+                "separación de funciones",
+                "defensa en profundidad",
+                "valores seguros por defecto",
+                "diseño abierto"
+              ]
+            },
+            "de": {
+              "name": "Grundlegende Sicherheitsprinzipien",
+              "description": "Fundamentale Designprinzipien sicherer Systeme – Prinzip der minimalen Rechte, Aufgabentrennung, Tiefenverteidigung und sichere Standardkonfigurationen",
+              "keyConcepts": [
+                "Minimalprivilegien",
+                "Aufgabentrennung",
+                "Verteidigung in der Tiefe",
+                "sichere Standardwerte",
+                "offenes Design"
+              ]
+            },
+            "fr": {
+              "name": "Cadres de sécurité et normes",
+              "description": "Les référentiels de cybersécurité — NIST, ISO 27001, CIS Controls — qui guident les organisations dans la mise en place d'un programme de sécurité",
+              "keyConcepts": [
+                "moindre privilège",
+                "séparation des tâches",
+                "défense en profondeur",
+                "valeurs par défaut sécurisées",
+                "conception ouverte"
+              ]
+            },
+            "ja": {
+              "name": "攻撃者の種類と動機",
+              "description": "ハッカー、国家支援型攻撃者、内部脅威など攻撃者の類型と動機を分類する",
+              "keyConcepts": [
+                "最小権限の原則",
+                "職務分離",
+                "多層防御",
+                "フェイルセーフ設計",
+                "オープン設計"
+              ]
+            },
+            "cs": {
+              "name": "Klíčové bezpečnostní principy",
+              "description": "Základní návrhové principy bezpečných systémů — nejmenší oprávnění, oddělení povinností, obrana do hloubky a bezpečné výchozí nastavení tvořící základ robustních bezpečnostních architektur",
+              "keyConcepts": [
+                "minimální oprávnění",
+                "oddělení povinností",
+                "obrana do hloubky",
+                "bezpečné výchozí hodnoty",
+                "otevřený návrh"
+              ]
+            },
+            "hi": {
+              "name": "सुरक्षा सिद्धांत",
+              "description": "न्यूनतम विशेषाधिकार, गहन रक्षा और अन्य मूलभूत सुरक्षा सिद्धांतों को समझें",
+              "keyConcepts": [
+                "न्यूनतम विशेषाधिकार",
+                "कर्तव्यों का पृथक्करण",
+                "गहन रक्षा",
+                "विफल-सुरक्षित डिफ़ॉल्ट",
+                "खुला डिज़ाइन"
+              ]
+            },
+            "ar": {
+              "name": "مبادئ الأمن الجوهرية",
+              "description": "تعلّم مبادئ الأمن الأساسية مثل الدفاع في العمق والحد الأدنى من الصلاحيات وفصل المهام والأمن بالتصميم.",
+              "keyConcepts": [
+                "أقل الامتيازات",
+                "فصل المهام",
+                "الدفاع المتعدد الطبقات",
+                "الإعدادات الآمنة افتراضياً",
+                "التصميم المفتوح"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "least privilege",
+            "separation of duties",
+            "defense in depth",
+            "fail-safe defaults",
+            "open design"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "types-of-attacks",
+          "translations": {
+            "en": {
+              "name": "Types of Cyberattacks",
+              "description": "A taxonomy of common attack methods — malware, phishing, denial of service, man-in-the-middle, and social engineering — and how each exploits specific vulnerabilities",
+              "keyConcepts": [
+                "malware",
+                "phishing",
+                "denial of service",
+                "man-in-the-middle",
+                "social engineering"
+              ]
+            },
+            "ru": {
+              "name": "Типы кибератак",
+              "description": "Классификация распространённых методов атак — вредоносное ПО, фишинг, отказ в обслуживании, атака посредника и социальная инженерия — и как каждый из них использует определённые уязвимости",
+              "keyConcepts": [
+                "вредоносное ПО",
+                "фишинг",
+                "отказ в обслуживании",
+                "атака посредника",
+                "социальная инженерия"
+              ]
+            },
+            "zh": {
+              "name": "网络攻击类型",
+              "description": "常见攻击方法的分类——恶意软件、网络钓鱼、拒绝服务、中间人攻击和社会工程——以及每种攻击如何利用特定漏洞",
+              "keyConcepts": [
+                "恶意软件",
+                "网络钓鱼",
+                "拒绝服务攻击",
+                "中间人攻击",
+                "社会工程学"
+              ]
+            },
+            "es": {
+              "name": "Tipos de ciberataques",
+              "description": "Taxonomía de los métodos de ataque más comunes —malware, phishing, denegación de servicio, intermediario y ingeniería social— y cómo cada uno explota vulnerabilidades específicas",
+              "keyConcepts": [
+                "malware",
+                "phishing",
+                "denegación de servicio",
+                "ataque de intermediario",
+                "ingeniería social"
+              ]
+            },
+            "de": {
+              "name": "Arten von Cyberangriffen",
+              "description": "Eine Systematik gängiger Angriffsmethoden – Malware, Phishing, Denial-of-Service, Man-in-the-Middle und Social Engineering – und wie jede bestimmte Schwachstellen ausnutzt",
+              "keyConcepts": [
+                "Malware",
+                "Phishing",
+                "Denial-of-Service",
+                "Man-in-the-Middle-Angriff",
+                "Social Engineering"
+              ]
+            },
+            "fr": {
+              "name": "Principes de défense en profondeur",
+              "description": "La stratégie de sécurité multicouche qui superpose contrôles physiques, techniques et administratifs pour protéger les actifs numériques",
+              "keyConcepts": [
+                "logiciel malveillant",
+                "hameçonnage",
+                "déni de service",
+                "attaque de l'homme du milieu",
+                "ingénierie sociale"
+              ]
+            },
+            "ja": {
+              "name": "セキュリティフレームワーク",
+              "description": "NIST、ISO 27001など主要なセキュリティフレームワークと標準を概観する",
+              "keyConcepts": [
+                "マルウェア",
+                "フィッシング",
+                "サービス拒否攻撃",
+                "中間者攻撃",
+                "ソーシャルエンジニアリング"
+              ]
+            },
+            "cs": {
+              "name": "Typy kybernetických útoků",
+              "description": "Klasifikace běžných metod útoku — malware, phishing, odmítnutí služby, man-in-the-middle a sociální inženýrství — a jak každý zneužívá specifické zranitelnosti",
+              "keyConcepts": [
+                "malware",
+                "phishing",
+                "odepření služby",
+                "útok prostředníkem",
+                "sociální inženýrství"
+              ]
+            },
+            "hi": {
+              "name": "हमलों के प्रकार",
+              "description": "मैलवेयर, फ़िशिंग, सोशल इंजीनियरिंग और अन्य सामान्य साइबर हमलों को पहचानें",
+              "keyConcepts": [
+                "मैलवेयर",
+                "फ़िशिंग",
+                "सेवा अस्वीकार हमला",
+                "मैन-इन-द-मिडल हमला",
+                "सोशल इंजीनियरिंग"
+              ]
+            },
+            "ar": {
+              "name": "أنواع الهجمات الإلكترونية",
+              "description": "صنّف الهجمات الإلكترونية الرئيسية بما في ذلك البرمجيات الخبيثة والتصيد الاحتيالي وهجمات حجب الخدمة والهندسة الاجتماعية وبرامج الفدية.",
+              "keyConcepts": [
+                "البرمجيات الخبيثة",
+                "التصيّد الاحتيالي",
+                "هجوم حجب الخدمة",
+                "هجوم الرجل في المنتصف",
+                "الهندسة الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "malware",
+            "phishing",
+            "denial of service",
+            "man-in-the-middle",
+            "social engineering"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "network-security",
+      "translations": {
+        "en": {
+          "name": "Network Security",
+          "description": "Protecting data as it travels across networks: firewalls, secure protocols, VPNs, intrusion detection systems, and secure network architecture design"
+        },
+        "ru": {
+          "name": "Сетевая безопасность",
+          "description": "Защита данных при передаче по сетям: межсетевые экраны, безопасные протоколы, VPN, системы обнаружения вторжений и проектирование безопасной сетевой архитектуры"
+        },
+        "zh": {
+          "name": "网络安全防护",
+          "description": "保护数据在网络传输过程中的安全：防火墙、安全协议、VPN、入侵检测系统以及安全网络架构设计"
+        },
+        "es": {
+          "name": "Seguridad de redes",
+          "description": "Protección de los datos en tránsito: cortafuegos, protocolos seguros, VPN, sistemas de detección de intrusiones y diseño de arquitectura de red segura"
+        },
+        "de": {
+          "name": "Netzwerksicherheit",
+          "description": "Schutz von Daten während der Übertragung: Firewalls, sichere Protokolle, VPNs, Intrusion-Detection-Systeme und sicheres Netzwerkarchitektur-Design"
+        },
+        "fr": {
+          "name": "Cryptographie et protection des données",
+          "description": "Les principes de la cryptographie moderne : chiffrement symétrique et asymétrique, hachage, signatures numériques et infrastructure à clé publique"
+        },
+        "ja": {
+          "name": "ネットワークセキュリティ",
+          "description": "ネットワークの基礎からファイアウォール、IDS/IPS、VPNまでネットワーク防御技術を学ぶ"
+        },
+        "cs": {
+          "name": "Bezpečnost sítí",
+          "description": "Ochrana dat při přenosu přes sítě: firewally, bezpečné protokoly, VPN, systémy detekce průniku a návrh bezpečné síťové architektury"
+        },
+        "hi": {
+          "name": "नेटवर्क सुरक्षा",
+          "description": "नेटवर्क सुरक्षा प्रोटोकॉल, फ़ायरवॉल और नेटवर्क रक्षा तकनीकों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "أمن الشبكات",
+          "description": "أتقن تقنيات حماية الشبكات بما في ذلك جدران الحماية والبروتوكولات الآمنة والشبكات الخاصة الافتراضية وأنظمة كشف التسلل"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "firewalls-and-perimeter-defense",
+          "translations": {
+            "en": {
+              "name": "Firewalls & Perimeter Defense",
+              "description": "How firewalls filter network traffic using rules and policies, the differences between packet filtering, stateful inspection, and next-generation firewalls, and the concept of a security perimeter",
+              "keyConcepts": [
+                "packet filtering",
+                "stateful inspection",
+                "next-generation firewall",
+                "DMZ",
+                "access control lists"
+              ]
+            },
+            "ru": {
+              "name": "Межсетевые экраны и периметровая защита",
+              "description": "Как межсетевые экраны фильтруют сетевой трафик с помощью правил и политик, различия между пакетной фильтрацией, инспекцией с сохранением состояния и межсетевыми экранами нового поколения, а также концепция периметра безопасности",
+              "keyConcepts": [
+                "фильтрация пакетов",
+                "инспекция с отслеживанием состояния",
+                "межсетевой экран нового поколения",
+                "DMZ",
+                "списки контроля доступа"
+              ]
+            },
+            "zh": {
+              "name": "防火墙与边界防御",
+              "description": "防火墙如何使用规则和策略过滤网络流量、包过滤、状态检测和下一代防火墙之间的区别，以及安全边界的概念",
+              "keyConcepts": [
+                "包过滤",
+                "状态检测",
+                "下一代防火墙",
+                "DMZ",
+                "访问控制列表"
+              ]
+            },
+            "es": {
+              "name": "Cortafuegos y defensa perimetral",
+              "description": "Cómo los cortafuegos filtran el tráfico de red mediante reglas y políticas, las diferencias entre filtrado de paquetes, inspección con estado y cortafuegos de nueva generación, y el concepto de perímetro de seguridad",
+              "keyConcepts": [
+                "filtrado de paquetes",
+                "inspección con estado",
+                "cortafuegos de nueva generación",
+                "DMZ",
+                "listas de control de acceso"
+              ]
+            },
+            "de": {
+              "name": "Firewalls und Perimeterverteidigung",
+              "description": "Wie Firewalls Netzwerkverkehr anhand von Regeln und Richtlinien filtern, die Unterschiede zwischen Paketfilterung, zustandsbehafteter Inspektion und Next-Generation-Firewalls sowie das Konzept des Sicherheitsperimeters",
+              "keyConcepts": [
+                "Paketfilterung",
+                "Stateful Inspection",
+                "Next-Generation Firewall",
+                "DMZ",
+                "Zugriffskontrolllisten"
+              ]
+            },
+            "fr": {
+              "name": "Chiffrement symétrique",
+              "description": "Les algorithmes à clé secrète partagée — AES, DES, 3DES — leurs modes de fonctionnement et leurs applications dans la protection des données",
+              "keyConcepts": [
+                "filtrage de paquets",
+                "inspection à état",
+                "pare-feu de nouvelle génération",
+                "DMZ",
+                "listes de contrôle d'accès"
+              ]
+            },
+            "ja": {
+              "name": "ネットワークの基礎",
+              "description": "TCP/IPモデル、OSI参照モデル、主要なプロトコルの基本を理解する",
+              "keyConcepts": [
+                "パケットフィルタリング",
+                "ステートフルインスペクション",
+                "次世代ファイアウォール",
+                "DMZ",
+                "アクセス制御リスト"
+              ]
+            },
+            "cs": {
+              "name": "Firewally a perimetrová obrana",
+              "description": "Jak firewally filtrují síťový provoz pomocí pravidel a politik, rozdíly mezi paketovým filtrováním, stavovou inspekcí a firewally nové generace a koncept bezpečnostního perimetru",
+              "keyConcepts": [
+                "filtrování paketů",
+                "stavová inspekce",
+                "firewall nové generace",
+                "DMZ",
+                "seznamy řízení přístupu"
+              ]
+            },
+            "hi": {
+              "name": "फ़ायरवॉल और परिधि रक्षा",
+              "description": "फ़ायरवॉल प्रकार, कॉन्फ़िगरेशन और परिधि सुरक्षा रणनीतियों को समझें",
+              "keyConcepts": [
+                "पैकेट फ़िल्टरिंग",
+                "स्टेटफुल इंस्पेक्शन",
+                "अगली पीढ़ी का फ़ायरवॉल",
+                "DMZ",
+                "एक्सेस कंट्रोल लिस्ट"
+              ]
+            },
+            "ar": {
+              "name": "جدران الحماية والدفاع المحيطي",
+              "description": "تعلّم كيف تعمل جدران الحماية لتصفية حركة البيانات وتعرّف على أنواعها ومناطق الشبكة المنزوعة السلاح وقواعد التصفية.",
+              "keyConcepts": [
+                "تصفية الحزم",
+                "الفحص ذو الحالة",
+                "جدار الحماية من الجيل التالي",
+                "المنطقة منزوعة السلاح",
+                "قوائم التحكم بالوصول"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "packet filtering",
+            "stateful inspection",
+            "next-generation firewall",
+            "DMZ",
+            "access control lists"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "secure-network-protocols",
+          "translations": {
+            "en": {
+              "name": "Secure Network Protocols",
+              "description": "How protocols like TLS/SSL, HTTPS, SSH, and IPsec protect data in transit by providing encryption, authentication, and integrity verification at different layers of the network stack",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "certificate validation"
+              ]
+            },
+            "ru": {
+              "name": "Безопасные сетевые протоколы",
+              "description": "Как протоколы TLS/SSL, HTTPS, SSH и IPsec защищают данные при передаче, обеспечивая шифрование, аутентификацию и проверку целостности на различных уровнях сетевого стека",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "проверка сертификатов"
+              ]
+            },
+            "zh": {
+              "name": "安全网络协议",
+              "description": "TLS/SSL、HTTPS、SSH和IPsec等协议如何通过在网络栈的不同层提供加密、认证和完整性验证来保护传输中的数据",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "证书验证"
+              ]
+            },
+            "es": {
+              "name": "Protocolos de red seguros",
+              "description": "Cómo protocolos como TLS/SSL, HTTPS, SSH e IPsec protegen los datos en tránsito proporcionando cifrado, autenticación y verificación de integridad en distintas capas de la pila de red",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "validación de certificados"
+              ]
+            },
+            "de": {
+              "name": "Sichere Netzwerkprotokolle",
+              "description": "Wie Protokolle wie TLS/SSL, HTTPS, SSH und IPsec Daten bei der Übertragung schützen, indem sie Verschlüsselung, Authentifizierung und Integritätsprüfung auf verschiedenen Schichten bieten",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "Zertifikatsvalidierung"
+              ]
+            },
+            "fr": {
+              "name": "Chiffrement asymétrique et PKI",
+              "description": "La cryptographie à clé publique (RSA, ECC), les certificats numériques et l'infrastructure à clé publique qui sécurise les communications sur Internet",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "validation des certificats"
+              ]
+            },
+            "ja": {
+              "name": "ファイアウォールとアクセス制御",
+              "description": "ファイアウォールの種類と動作原理、アクセス制御リストの設定方法を学ぶ",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "証明書検証"
+              ]
+            },
+            "cs": {
+              "name": "Bezpečné síťové protokoly",
+              "description": "Jak protokoly jako TLS/SSL, HTTPS, SSH a IPsec chrání přenášená data šifrováním, autentizací a ověřováním integrity na různých vrstvách síťového modelu",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "ověřování certifikátů"
+              ]
+            },
+            "hi": {
+              "name": "सुरक्षित नेटवर्क प्रोटोकॉल",
+              "description": "TLS/SSL, HTTPS और सुरक्षित संचार प्रोटोकॉल को समझें",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "प्रमाणपत्र सत्यापन"
+              ]
+            },
+            "ar": {
+              "name": "بروتوكولات الشبكات الآمنة",
+              "description": "ادرس بروتوكولات الأمان مثل TLS/SSL وHTTPS وSSH وIPsec ودورها في حماية البيانات أثناء النقل.",
+              "keyConcepts": [
+                "TLS/SSL",
+                "HTTPS",
+                "SSH",
+                "IPsec",
+                "التحقق من الشهادات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "TLS/SSL",
+            "HTTPS",
+            "SSH",
+            "IPsec",
+            "certificate validation"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "vpns-and-tunneling",
+          "translations": {
+            "en": {
+              "name": "VPNs & Secure Tunneling",
+              "description": "How virtual private networks create encrypted tunnels over public infrastructure, the differences between site-to-site and remote-access VPNs, and common tunneling protocols",
+              "keyConcepts": [
+                "site-to-site VPN",
+                "remote access VPN",
+                "tunneling protocols",
+                "split tunneling",
+                "WireGuard"
+              ]
+            },
+            "ru": {
+              "name": "VPN и безопасное туннелирование",
+              "description": "Как виртуальные частные сети создают зашифрованные туннели через публичную инфраструктуру, различия между межсайтовыми и клиентскими VPN, а также распространённые протоколы туннелирования",
+              "keyConcepts": [
+                "VPN между сайтами",
+                "VPN удалённого доступа",
+                "протоколы туннелирования",
+                "раздельное туннелирование",
+                "WireGuard"
+              ]
+            },
+            "zh": {
+              "name": "VPN与安全隧道",
+              "description": "虚拟专用网络如何在公共基础设施上创建加密隧道、站点间VPN与远程访问VPN的区别，以及常见的隧道协议",
+              "keyConcepts": [
+                "站点到站点VPN",
+                "远程访问VPN",
+                "隧道协议",
+                "分割隧道",
+                "WireGuard"
+              ]
+            },
+            "es": {
+              "name": "VPN y túneles seguros",
+              "description": "Cómo las redes privadas virtuales crean túneles cifrados sobre infraestructura pública, las diferencias entre VPN de sitio a sitio y de acceso remoto, y los protocolos de tunelización más comunes",
+              "keyConcepts": [
+                "VPN sitio a sitio",
+                "VPN de acceso remoto",
+                "protocolos de túnel",
+                "túnel dividido",
+                "WireGuard"
+              ]
+            },
+            "de": {
+              "name": "VPNs und sicheres Tunneling",
+              "description": "Wie virtuelle private Netzwerke verschlüsselte Tunnel über öffentliche Infrastrukturen erstellen, die Unterschiede zwischen Site-to-Site- und Remote-Access-VPNs sowie gängige Tunneling-Protokolle",
+              "keyConcepts": [
+                "Site-to-Site-VPN",
+                "Fernzugriffs-VPN",
+                "Tunneling-Protokolle",
+                "Split-Tunneling",
+                "WireGuard"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions de hachage et signatures numériques",
+              "description": "Les fonctions de hachage (SHA-256, MD5) pour vérifier l'intégrité des données et les signatures numériques pour garantir l'authenticité et la non-répudiation",
+              "keyConcepts": [
+                "VPN site à site",
+                "VPN d'accès distant",
+                "protocoles de tunnelisation",
+                "tunnelisation fractionnée",
+                "WireGuard"
+              ]
+            },
+            "ja": {
+              "name": "侵入検知・防御システム",
+              "description": "IDS/IPSの仕組みと種類、シグネチャベースとアノマリベースの検知手法を理解する",
+              "keyConcepts": [
+                "サイト間VPN",
+                "リモートアクセスVPN",
+                "トンネリングプロトコル",
+                "スプリットトンネリング",
+                "WireGuard"
+              ]
+            },
+            "cs": {
+              "name": "VPN a bezpečné tunelování",
+              "description": "Jak virtuální privátní sítě vytvářejí šifrované tunely přes veřejnou infrastrukturu, rozdíly mezi site-to-site a vzdáleným přístupem VPN a běžné tunelovací protokoly",
+              "keyConcepts": [
+                "VPN mezi sítěmi",
+                "VPN pro vzdálený přístup",
+                "tunelovací protokoly",
+                "rozdělené tunelování",
+                "WireGuard"
+              ]
+            },
+            "hi": {
+              "name": "VPN और टनलिंग",
+              "description": "वर्चुअल प्राइवेट नेटवर्क और सुरक्षित टनलिंग प्रोटोकॉल को समझें",
+              "keyConcepts": [
+                "साइट-टू-साइट VPN",
+                "रिमोट एक्सेस VPN",
+                "टनलिंग प्रोटोकॉल",
+                "स्प्लिट टनलिंग",
+                "WireGuard"
+              ]
+            },
+            "ar": {
+              "name": "الشبكات الخاصة الافتراضية والأنفاق الآمنة",
+              "description": "افهم كيف توفر الشبكات الخاصة الافتراضية اتصالاً آمناً عبر الإنترنت باستخدام بروتوكولات الأنفاق والتشفير.",
+              "keyConcepts": [
+                "VPN بين المواقع",
+                "VPN للوصول عن بُعد",
+                "بروتوكولات الأنفاق",
+                "الأنفاق المقسمة",
+                "WireGuard"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "site-to-site VPN",
+            "remote access VPN",
+            "tunneling protocols",
+            "split tunneling",
+            "WireGuard"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "intrusion-detection-prevention",
+          "translations": {
+            "en": {
+              "name": "Intrusion Detection & Prevention",
+              "description": "How IDS and IPS systems monitor network traffic for malicious activity using signature-based and anomaly-based detection, and their role in a layered security architecture",
+              "keyConcepts": [
+                "IDS",
+                "IPS",
+                "signature-based detection",
+                "anomaly-based detection",
+                "network segmentation"
+              ]
+            },
+            "ru": {
+              "name": "Обнаружение и предотвращение вторжений",
+              "description": "Как системы IDS и IPS отслеживают сетевой трафик на наличие вредоносной активности с помощью сигнатурного и аномального обнаружения, и их роль в многоуровневой архитектуре безопасности",
+              "keyConcepts": [
+                "система обнаружения вторжений",
+                "система предотвращения вторжений",
+                "сигнатурное обнаружение",
+                "обнаружение аномалий",
+                "сегментация сети"
+              ]
+            },
+            "zh": {
+              "name": "入侵检测与防御",
+              "description": "IDS和IPS系统如何使用基于签名和基于异常的检测方法监控网络流量中的恶意活动，以及它们在分层安全架构中的作用",
+              "keyConcepts": [
+                "入侵检测系统",
+                "入侵防御系统",
+                "基于签名的检测",
+                "基于异常的检测",
+                "网络分段"
+              ]
+            },
+            "es": {
+              "name": "Detección y prevención de intrusiones",
+              "description": "Cómo los sistemas IDS e IPS monitorean el tráfico de red en busca de actividad maliciosa mediante detección basada en firmas y en anomalías, y su papel en una arquitectura de seguridad por capas",
+              "keyConcepts": [
+                "sistema de detección de intrusiones",
+                "sistema de prevención de intrusiones",
+                "detección basada en firmas",
+                "detección basada en anomalías",
+                "segmentación de red"
+              ]
+            },
+            "de": {
+              "name": "Intrusion Detection und Prevention",
+              "description": "Wie IDS- und IPS-Systeme Netzwerkverkehr auf bösartige Aktivitäten überwachen, signatur- und anomaliebasierte Erkennung einsetzen und ihre Rolle in einer mehrschichtigen Sicherheitsarchitektur",
+              "keyConcepts": [
+                "Intrusion Detection System",
+                "Intrusion Prevention System",
+                "signaturbasierte Erkennung",
+                "anomaliebasierte Erkennung",
+                "Netzwerksegmentierung"
+              ]
+            },
+            "fr": {
+              "name": "Protocoles cryptographiques",
+              "description": "Les protocoles qui utilisent la cryptographie pour sécuriser les communications : TLS/SSL, HTTPS, SSH et les VPN",
+              "keyConcepts": [
+                "système de détection d'intrusion",
+                "système de prévention d'intrusion",
+                "détection par signature",
+                "détection par anomalie",
+                "segmentation réseau"
+              ]
+            },
+            "ja": {
+              "name": "VPNと安全な通信",
+              "description": "仮想プライベートネットワーク（VPN）の技術と暗号化通信の仕組みを学ぶ",
+              "keyConcepts": [
+                "侵入検知システム",
+                "侵入防止システム",
+                "シグネチャベース検知",
+                "異常ベース検知",
+                "ネットワークセグメンテーション"
+              ]
+            },
+            "cs": {
+              "name": "Systémy detekce a prevence průniku",
+              "description": "Jak systémy IDS a IPS monitorují síťový provoz na škodlivou aktivitu pomocí signaturové a anomální detekce a jejich role ve vrstvené bezpečnostní architektuře",
+              "keyConcepts": [
+                "systém detekce průniku",
+                "systém prevence průniku",
+                "detekce na základě signatur",
+                "detekce na základě anomálií",
+                "segmentace sítě"
+              ]
+            },
+            "hi": {
+              "name": "घुसपैठ पहचान और रोकथाम",
+              "description": "IDS/IPS प्रणालियों और नेटवर्क निगरानी उपकरणों को समझें",
+              "keyConcepts": [
+                "घुसपैठ पहचान प्रणाली",
+                "घुसपैठ रोकथाम प्रणाली",
+                "सिग्नेचर-आधारित पहचान",
+                "विसंगति-आधारित पहचान",
+                "नेटवर्क विभाजन"
+              ]
+            },
+            "ar": {
+              "name": "كشف التسلل والوقاية منه",
+              "description": "تعرّف على أنظمة كشف التسلل ومنعه وكيف تراقب حركة الشبكة وتكشف الأنشطة المشبوهة وتستجيب للتهديدات.",
+              "keyConcepts": [
+                "نظام كشف التسلل",
+                "نظام منع التسلل",
+                "الكشف القائم على التوقيعات",
+                "الكشف القائم على الشذوذ",
+                "تجزئة الشبكة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "IDS",
+            "IPS",
+            "signature-based detection",
+            "anomaly-based detection",
+            "network segmentation"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "cryptography",
+      "translations": {
+        "en": {
+          "name": "Cryptography",
+          "description": "The mathematical foundations of data protection: symmetric and asymmetric encryption, hashing algorithms, digital signatures, and public key infrastructure"
+        },
+        "ru": {
+          "name": "Криптография",
+          "description": "Математические основы защиты данных: симметричное и асимметричное шифрование, алгоритмы хеширования, цифровые подписи и инфраструктура открытых ключей"
+        },
+        "zh": {
+          "name": "密码学",
+          "description": "数据保护的数学基础：对称加密和非对称加密、哈希算法、数字签名以及公钥基础设施"
+        },
+        "es": {
+          "name": "Criptografía",
+          "description": "Las bases matemáticas de la protección de datos: cifrado simétrico y asimétrico, algoritmos de hash, firmas digitales e infraestructura de clave pública"
+        },
+        "de": {
+          "name": "Kryptografie",
+          "description": "Die mathematischen Grundlagen des Datenschutzes: symmetrische und asymmetrische Verschlüsselung, Hash-Algorithmen, digitale Signaturen und Public-Key-Infrastruktur"
+        },
+        "fr": {
+          "name": "Sécurité des réseaux",
+          "description": "La protection des réseaux informatiques : pare-feu, détection d'intrusion, segmentation et sécurité des protocoles réseau"
+        },
+        "ja": {
+          "name": "暗号技術",
+          "description": "共通鍵暗号、公開鍵暗号、ハッシュ関数、デジタル署名など暗号技術の基礎を習得する"
+        },
+        "cs": {
+          "name": "Kryptografie",
+          "description": "Matematické základy ochrany dat: symetrické a asymetrické šifrování, hashovací algoritmy, digitální podpisy a infrastruktura veřejných klíčů"
+        },
+        "hi": {
+          "name": "क्रिप्टोग्राफी",
+          "description": "एन्क्रिप्शन, हैशिंग और डिजिटल प्रमाणपत्रों सहित क्रिप्टोग्राफी के सिद्धांत और अनुप्रयोग सीखें"
+        },
+        "ar": {
+          "name": "التشفير",
+          "description": "افهم أسس علم التشفير بما في ذلك التشفير المتماثل وغير المتماثل والتجزئة والتوقيعات الرقمية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "symmetric-encryption",
+          "translations": {
+            "en": {
+              "name": "Symmetric Encryption",
+              "description": "How symmetric-key algorithms like AES and DES use a single shared secret to encrypt and decrypt data, their modes of operation, and when to apply them",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "block ciphers",
+                "stream ciphers",
+                "key management"
+              ]
+            },
+            "ru": {
+              "name": "Симметричное шифрование",
+              "description": "Как алгоритмы с симметричным ключом, такие как AES и DES, используют единый общий секрет для шифрования и расшифрования данных, их режимы работы и области применения",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "блочные шифры",
+                "потоковые шифры",
+                "управление ключами"
+              ]
+            },
+            "zh": {
+              "name": "对称加密",
+              "description": "AES和DES等对称密钥算法如何使用单一共享密钥来加密和解密数据、它们的操作模式以及适用场景",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "分组密码",
+                "流密码",
+                "密钥管理"
+              ]
+            },
+            "es": {
+              "name": "Cifrado simétrico",
+              "description": "Cómo algoritmos de clave simétrica como AES y DES utilizan un único secreto compartido para cifrar y descifrar datos, sus modos de operación y cuándo aplicarlos",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "cifrado por bloques",
+                "cifrado de flujo",
+                "gestión de claves"
+              ]
+            },
+            "de": {
+              "name": "Symmetrische Verschlüsselung",
+              "description": "Wie symmetrische Algorithmen wie AES und DES einen gemeinsamen geheimen Schlüssel zur Ver- und Entschlüsselung verwenden, ihre Betriebsmodi und Einsatzgebiete",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "Blockchiffren",
+                "Stromchiffren",
+                "Schlüsselverwaltung"
+              ]
+            },
+            "fr": {
+              "name": "Pare-feu et filtrage du trafic",
+              "description": "Les types de pare-feu — filtrage de paquets, inspection d'état, nouvelle génération — et les stratégies de configuration des règles de filtrage",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "chiffrement par blocs",
+                "chiffrement par flux",
+                "gestion des clés"
+              ]
+            },
+            "ja": {
+              "name": "暗号の歴史と基礎概念",
+              "description": "シーザー暗号からエニグマまで暗号の歴史と基本用語を学ぶ",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "ブロック暗号",
+                "ストリーム暗号",
+                "鍵管理"
+              ]
+            },
+            "cs": {
+              "name": "Symetrické šifrování",
+              "description": "Jak algoritmy symetrického klíče jako AES a DES používají jediný sdílený tajný klíč k šifrování a dešifrování dat, jejich režimy provozu a kdy je použít",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "blokové šifry",
+                "proudové šifry",
+                "správa klíčů"
+              ]
+            },
+            "hi": {
+              "name": "सममित एन्क्रिप्शन",
+              "description": "AES, DES और सममित एन्क्रिप्शन एल्गोरिदम के सिद्धांतों को समझें",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "ब्लॉक सिफर",
+                "स्ट्रीम सिफर",
+                "कुंजी प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "التشفير المتماثل",
+              "description": "ادرس خوارزميات التشفير المتماثل مثل AES وDES حيث يُستخدم مفتاح واحد للتشفير وفك التشفير.",
+              "keyConcepts": [
+                "AES",
+                "DES",
+                "التشفير الكتلي",
+                "التشفير المتدفق",
+                "إدارة المفاتيح"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "AES",
+            "DES",
+            "block ciphers",
+            "stream ciphers",
+            "key management"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "asymmetric-encryption",
+          "translations": {
+            "en": {
+              "name": "Asymmetric Encryption",
+              "description": "How public-key cryptography uses mathematically linked key pairs to enable secure communication without prior key exchange, including RSA and elliptic curve algorithms",
+              "keyConcepts": [
+                "RSA",
+                "elliptic curve cryptography",
+                "public key",
+                "private key",
+                "key exchange"
+              ]
+            },
+            "ru": {
+              "name": "Асимметричное шифрование",
+              "description": "Как криптография с открытым ключом использует математически связанные пары ключей для обеспечения безопасной связи без предварительного обмена ключами, включая алгоритмы RSA и эллиптических кривых",
+              "keyConcepts": [
+                "RSA",
+                "криптография на эллиптических кривых",
+                "открытый ключ",
+                "закрытый ключ",
+                "обмен ключами"
+              ]
+            },
+            "zh": {
+              "name": "非对称加密",
+              "description": "公钥密码学如何使用数学关联的密钥对实现无需事先密钥交换的安全通信，包括RSA和椭圆曲线算法",
+              "keyConcepts": [
+                "RSA",
+                "椭圆曲线密码学",
+                "公钥",
+                "私钥",
+                "密钥交换"
+              ]
+            },
+            "es": {
+              "name": "Cifrado asimétrico",
+              "description": "Cómo la criptografía de clave pública utiliza pares de claves matemáticamente vinculados para permitir la comunicación segura sin intercambio previo de claves, incluyendo RSA y curvas elípticas",
+              "keyConcepts": [
+                "RSA",
+                "criptografía de curva elíptica",
+                "clave pública",
+                "clave privada",
+                "intercambio de claves"
+              ]
+            },
+            "de": {
+              "name": "Asymmetrische Verschlüsselung",
+              "description": "Wie Public-Key-Kryptografie mathematisch verknüpfte Schlüsselpaare nutzt, um sichere Kommunikation ohne vorherigen Schlüsselaustausch zu ermöglichen, einschließlich RSA und elliptischer Kurven",
+              "keyConcepts": [
+                "RSA",
+                "Elliptische-Kurven-Kryptografie",
+                "öffentlicher Schlüssel",
+                "privater Schlüssel",
+                "Schlüsselaustausch"
+              ]
+            },
+            "fr": {
+              "name": "Détection et prévention des intrusions",
+              "description": "Les systèmes IDS/IPS, leurs méthodes de détection par signature et par anomalie, et leur déploiement dans une architecture réseau",
+              "keyConcepts": [
+                "RSA",
+                "cryptographie sur courbes elliptiques",
+                "clé publique",
+                "clé privée",
+                "échange de clés"
+              ]
+            },
+            "ja": {
+              "name": "共通鍵暗号",
+              "description": "AES、DESなど共通鍵暗号方式の原理と特徴を理解する",
+              "keyConcepts": [
+                "RSA",
+                "楕円曲線暗号",
+                "公開鍵",
+                "秘密鍵",
+                "鍵交換"
+              ]
+            },
+            "cs": {
+              "name": "Asymetrické šifrování",
+              "description": "Jak kryptografie veřejného klíče používá matematicky propojené páry klíčů k bezpečné komunikaci bez předchozí výměny klíčů, včetně algoritmů RSA a eliptických křivek",
+              "keyConcepts": [
+                "RSA",
+                "kryptografie eliptických křivek",
+                "veřejný klíč",
+                "soukromý klíč",
+                "výměna klíčů"
+              ]
+            },
+            "hi": {
+              "name": "असममित एन्क्रिप्शन",
+              "description": "RSA, सार्वजनिक-निजी कुंजी जोड़ी और असममित क्रिप्टोग्राफी को समझें",
+              "keyConcepts": [
+                "RSA",
+                "दीर्घवृत्तीय वक्र क्रिप्टोग्राफी",
+                "सार्वजनिक कुंजी",
+                "निजी कुंजी",
+                "कुंजी विनिमय"
+              ]
+            },
+            "ar": {
+              "name": "التشفير غير المتماثل",
+              "description": "افهم تشفير المفتاح العام مثل RSA وECC وكيف يحل مشكلة توزيع المفاتيح باستخدام زوج من المفاتيح العامة والخاصة.",
+              "keyConcepts": [
+                "RSA",
+                "تشفير المنحنيات الإهليلجية",
+                "المفتاح العام",
+                "المفتاح الخاص",
+                "تبادل المفاتيح"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "RSA",
+            "elliptic curve cryptography",
+            "public key",
+            "private key",
+            "key exchange"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "hashing-and-integrity",
+          "translations": {
+            "en": {
+              "name": "Hashing & Data Integrity",
+              "description": "How cryptographic hash functions like SHA-256 produce fixed-length fingerprints of data, enabling integrity verification, password storage, and tamper detection",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "collision resistance",
+                "password salting",
+                "HMAC"
+              ]
+            },
+            "ru": {
+              "name": "Хеширование и целостность данных",
+              "description": "Как криптографические хеш-функции, такие как SHA-256, создают отпечатки данных фиксированной длины, обеспечивая проверку целостности, хранение паролей и обнаружение подделки",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "устойчивость к коллизиям",
+                "соление паролей",
+                "HMAC"
+              ]
+            },
+            "zh": {
+              "name": "哈希与数据完整性",
+              "description": "SHA-256等加密哈希函数如何生成固定长度的数据指纹，实现完整性验证、密码存储和篡改检测",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "抗碰撞性",
+                "密码加盐",
+                "HMAC"
+              ]
+            },
+            "es": {
+              "name": "Hash e integridad de datos",
+              "description": "Cómo funciones hash criptográficas como SHA-256 producen huellas digitales de longitud fija, permitiendo verificar la integridad, almacenar contraseñas y detectar alteraciones",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "resistencia a colisiones",
+                "salting de contraseñas",
+                "HMAC"
+              ]
+            },
+            "de": {
+              "name": "Hashing und Datenintegrität",
+              "description": "Wie kryptografische Hashfunktionen wie SHA-256 Fingerabdrücke fester Länge erzeugen und damit Integritätsprüfung, Passwortspeicherung und Manipulationserkennung ermöglichen",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "Kollisionsresistenz",
+                "Passwort-Salting",
+                "HMAC"
+              ]
+            },
+            "fr": {
+              "name": "Sécurité des réseaux sans fil",
+              "description": "Les protocoles de sécurité Wi-Fi (WPA2, WPA3), les attaques courantes sur les réseaux sans fil et les bonnes pratiques de configuration",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "résistance aux collisions",
+                "salage de mots de passe",
+                "HMAC"
+              ]
+            },
+            "ja": {
+              "name": "公開鍵暗号",
+              "description": "RSA、楕円曲線暗号など公開鍵暗号方式の数学的基礎と応用を学ぶ",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "衝突耐性",
+                "パスワードソルティング",
+                "HMAC"
+              ]
+            },
+            "cs": {
+              "name": "Hashování a integrita dat",
+              "description": "Jak kryptografické hashovací funkce jako SHA-256 vytvářejí otisky dat pevné délky, umožňující ověření integrity, ukládání hesel a detekci manipulace",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "odolnost proti kolizím",
+                "solení hesel",
+                "HMAC"
+              ]
+            },
+            "hi": {
+              "name": "हैशिंग और अखंडता",
+              "description": "हैश फ़ंक्शन, उनके गुणधर्म और डेटा अखंडता सत्यापन में उनके उपयोग को समझें",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "टकराव प्रतिरोध",
+                "पासवर्ड साल्टिंग",
+                "HMAC"
+              ]
+            },
+            "ar": {
+              "name": "التجزئة وسلامة البيانات",
+              "description": "تعلّم كيف تضمن خوارزميات التجزئة مثل SHA-256 وMD5 سلامة البيانات والتحقق من عدم التلاعب بها.",
+              "keyConcepts": [
+                "SHA-256",
+                "MD5",
+                "مقاومة التصادم",
+                "تمليح كلمات المرور",
+                "HMAC"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "SHA-256",
+            "MD5",
+            "collision resistance",
+            "password salting",
+            "HMAC"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "digital-signatures-and-pki",
+          "translations": {
+            "en": {
+              "name": "Digital Signatures & PKI",
+              "description": "How digital signatures provide authentication, non-repudiation, and integrity, and how public key infrastructure with certificate authorities builds a chain of trust",
+              "keyConcepts": [
+                "digital signatures",
+                "certificate authority",
+                "chain of trust",
+                "X.509 certificates",
+                "non-repudiation"
+              ]
+            },
+            "ru": {
+              "name": "Цифровые подписи и PKI",
+              "description": "Как цифровые подписи обеспечивают аутентификацию, неотрекаемость и целостность, и как инфраструктура открытых ключей с удостоверяющими центрами выстраивает цепочку доверия",
+              "keyConcepts": [
+                "цифровые подписи",
+                "удостоверяющий центр",
+                "цепочка доверия",
+                "сертификаты X.509",
+                "неотказуемость"
+              ]
+            },
+            "zh": {
+              "name": "数字签名与PKI",
+              "description": "数字签名如何提供认证、不可否认性和完整性，以及公钥基础设施如何通过证书颁发机构建立信任链",
+              "keyConcepts": [
+                "数字签名",
+                "证书颁发机构",
+                "信任链",
+                "X.509证书",
+                "不可否认性"
+              ]
+            },
+            "es": {
+              "name": "Firmas digitales y PKI",
+              "description": "Cómo las firmas digitales proporcionan autenticación, no repudio e integridad, y cómo la infraestructura de clave pública con autoridades certificadoras construye una cadena de confianza",
+              "keyConcepts": [
+                "firmas digitales",
+                "autoridad de certificación",
+                "cadena de confianza",
+                "certificados X.509",
+                "no repudio"
+              ]
+            },
+            "de": {
+              "name": "Digitale Signaturen und PKI",
+              "description": "Wie digitale Signaturen Authentifizierung, Nichtabstreitbarkeit und Integrität gewährleisten und wie die Public-Key-Infrastruktur mit Zertifizierungsstellen eine Vertrauenskette aufbaut",
+              "keyConcepts": [
+                "digitale Signaturen",
+                "Zertifizierungsstelle",
+                "Vertrauenskette",
+                "X.509-Zertifikate",
+                "Nichtabstreitbarkeit"
+              ]
+            },
+            "fr": {
+              "name": "Segmentation réseau et architecture sécurisée",
+              "description": "Les stratégies de segmentation — VLAN, DMZ, micro-segmentation — pour limiter les mouvements latéraux en cas de compromission",
+              "keyConcepts": [
+                "signatures numériques",
+                "autorité de certification",
+                "chaîne de confiance",
+                "certificats X.509",
+                "non-répudiation"
+              ]
+            },
+            "ja": {
+              "name": "ハッシュ関数",
+              "description": "SHA、MD5などハッシュ関数の仕組みとデータ完全性検証への応用を理解する",
+              "keyConcepts": [
+                "デジタル署名",
+                "認証局",
+                "信頼の連鎖",
+                "X.509証明書",
+                "否認防止"
+              ]
+            },
+            "cs": {
+              "name": "Digitální podpisy a PKI",
+              "description": "Jak digitální podpisy zajišťují autentizaci, nepopiratelnost a integritu a jak infrastruktura veřejných klíčů s certifikačními autoritami buduje řetězec důvěry",
+              "keyConcepts": [
+                "digitální podpisy",
+                "certifikační autorita",
+                "řetěz důvěry",
+                "certifikáty X.509",
+                "nepopiratelnost"
+              ]
+            },
+            "hi": {
+              "name": "डिजिटल हस्ताक्षर और PKI",
+              "description": "डिजिटल हस्ताक्षर, प्रमाणपत्र प्राधिकरण और सार्वजनिक कुंजी अवसंरचना को समझें",
+              "keyConcepts": [
+                "डिजिटल हस्ताक्षर",
+                "प्रमाणपत्र प्राधिकरण",
+                "विश्वास की श्रृंखला",
+                "X.509 प्रमाणपत्र",
+                "अस्वीकरण रोकथाम"
+              ]
+            },
+            "ar": {
+              "name": "التوقيعات الرقمية والبنية التحتية للمفاتيح العامة",
+              "description": "افهم كيف توفر التوقيعات الرقمية المصادقة وعدم الإنكار، وكيف تدير البنية التحتية للمفاتيح العامة الشهادات الرقمية.",
+              "keyConcepts": [
+                "التوقيعات الرقمية",
+                "سلطة إصدار الشهادات",
+                "سلسلة الثقة",
+                "شهادات X.509",
+                "عدم الإنكار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "digital signatures",
+            "certificate authority",
+            "chain of trust",
+            "X.509 certificates",
+            "non-repudiation"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "application-and-web-security",
+      "translations": {
+        "en": {
+          "name": "Application & Web Security",
+          "description": "Identifying and preventing the most common software vulnerabilities: injection attacks, cross-site scripting, broken authentication, and secure coding practices"
+        },
+        "ru": {
+          "name": "Безопасность приложений и веб-ресурсов",
+          "description": "Выявление и предотвращение наиболее распространённых уязвимостей программного обеспечения: инъекционные атаки, межсайтовый скриптинг, нарушение аутентификации и практики безопасной разработки"
+        },
+        "zh": {
+          "name": "应用与Web安全",
+          "description": "识别和预防最常见的软件漏洞：注入攻击、跨站脚本、身份认证缺陷以及安全编码实践"
+        },
+        "es": {
+          "name": "Seguridad de aplicaciones y web",
+          "description": "Identificación y prevención de las vulnerabilidades de software más comunes: ataques de inyección, scripts entre sitios, autenticación deficiente y prácticas de codificación segura"
+        },
+        "de": {
+          "name": "Anwendungs- und Websicherheit",
+          "description": "Erkennung und Vermeidung der häufigsten Software-Schwachstellen: Injection-Angriffe, Cross-Site-Scripting, fehlerhafte Authentifizierung und sichere Programmierpraktiken"
+        },
+        "fr": {
+          "name": "Menaces et attaques courantes",
+          "description": "Les principales techniques d'attaque : ingénierie sociale, logiciels malveillants, attaques web et exploitation de vulnérabilités"
+        },
+        "ja": {
+          "name": "アプリケーションセキュリティ",
+          "description": "Webアプリケーションの脆弱性、セキュアコーディング、認証技術など応用レベルのセキュリティを学ぶ"
+        },
+        "cs": {
+          "name": "Bezpečnost aplikací a webu",
+          "description": "Identifikace a prevence nejčastějších softwarových zranitelností: injekční útoky, cross-site scripting, chybná autentizace a postupy bezpečného kódování"
+        },
+        "hi": {
+          "name": "अनुप्रयोग और वेब सुरक्षा",
+          "description": "वेब अनुप्रयोगों की सुरक्षा कमज़ोरियों और उनकी रोकथाम का अध्ययन करें"
+        },
+        "ar": {
+          "name": "أمن التطبيقات والويب",
+          "description": "تعرّف على أبرز ثغرات تطبيقات الويب وأساليب الهجوم وممارسات البرمجة الآمنة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "owasp-top-ten",
+          "translations": {
+            "en": {
+              "name": "OWASP Top 10 Vulnerabilities",
+              "description": "An overview of the ten most critical web application security risks as defined by OWASP, and why understanding these categories is essential for every developer and security professional",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "broken access control",
+                "security misconfiguration",
+                "vulnerable components",
+                "security risk assessment"
+              ]
+            },
+            "ru": {
+              "name": "OWASP Top 10 уязвимостей",
+              "description": "Обзор десяти наиболее критических рисков безопасности веб-приложений по классификации OWASP, и почему понимание этих категорий необходимо каждому разработчику и специалисту по безопасности",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "нарушение контроля доступа",
+                "неправильная конфигурация безопасности",
+                "уязвимые компоненты",
+                "оценка рисков безопасности"
+              ]
+            },
+            "zh": {
+              "name": "OWASP十大漏洞",
+              "description": "OWASP定义的十大最关键的Web应用安全风险概述，以及为什么理解这些类别对每个开发人员和安全专业人员至关重要",
+              "keyConcepts": [
+                "OWASP十大漏洞",
+                "失效的访问控制",
+                "安全配置错误",
+                "易受攻击的组件",
+                "安全风险评估"
+              ]
+            },
+            "es": {
+              "name": "OWASP Top 10",
+              "description": "Panorama de los diez riesgos de seguridad más críticos en aplicaciones web según OWASP, y por qué su comprensión es esencial para todo desarrollador y profesional de seguridad",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "control de acceso roto",
+                "configuración de seguridad incorrecta",
+                "componentes vulnerables",
+                "evaluación de riesgos de seguridad"
+              ]
+            },
+            "de": {
+              "name": "OWASP Top 10 Schwachstellen",
+              "description": "Ein Überblick über die zehn kritischsten Sicherheitsrisiken für Webanwendungen laut OWASP und warum das Verständnis dieser Kategorien für jeden Entwickler und Sicherheitsexperten unverzichtbar ist",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "fehlerhafte Zugriffskontrolle",
+                "Sicherheitsfehlkonfiguration",
+                "verwundbare Komponenten",
+                "Sicherheitsrisikobewertung"
+              ]
+            },
+            "fr": {
+              "name": "Ingénierie sociale et hameçonnage",
+              "description": "Les techniques de manipulation psychologique utilisées pour tromper les utilisateurs : hameçonnage, harponnage, pretexting et attaques par téléphone",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "contrôle d'accès défaillant",
+                "mauvaise configuration de sécurité",
+                "composants vulnérables",
+                "évaluation des risques de sécurité"
+              ]
+            },
+            "ja": {
+              "name": "OWASP Top 10",
+              "description": "SQLインジェクション、XSSなどWebアプリケーションの主要な脆弱性を学ぶ",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "アクセス制御の不備",
+                "セキュリティ設定ミス",
+                "脆弱なコンポーネント",
+                "セキュリティリスク評価"
+              ]
+            },
+            "cs": {
+              "name": "OWASP Top 10 zranitelností",
+              "description": "Přehled deseti nejkritičtějších bezpečnostních rizik webových aplikací podle OWASP a proč je pochopení těchto kategorií klíčové pro každého vývojáře a bezpečnostního specialistu",
+              "keyConcepts": [
+                "OWASP Top 10",
+                "narušené řízení přístupu",
+                "chybná konfigurace zabezpečení",
+                "zranitelné komponenty",
+                "hodnocení bezpečnostních rizik"
+              ]
+            },
+            "hi": {
+              "name": "OWASP शीर्ष दस",
+              "description": "OWASP शीर्ष 10 कमज़ोरियों और उनके शमन उपायों का अध्ययन करें",
+              "keyConcepts": [
+                "OWASP शीर्ष 10",
+                "टूटा हुआ एक्सेस नियंत्रण",
+                "सुरक्षा गलत कॉन्फ़िगरेशन",
+                "कमजोर घटक",
+                "सुरक्षा जोखिम मूल्यांकन"
+              ]
+            },
+            "ar": {
+              "name": "أبرز عشر ثغرات OWASP",
+              "description": "ادرس قائمة OWASP لأخطر عشر ثغرات أمنية في تطبيقات الويب وكيفية الوقاية منها.",
+              "keyConcepts": [
+                "قائمة OWASP العشر الأوائل",
+                "خلل في التحكم بالوصول",
+                "خطأ في تكوين الأمان",
+                "مكونات معرضة للخطر",
+                "تقييم المخاطر الأمنية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "OWASP Top 10",
+            "broken access control",
+            "security misconfiguration",
+            "vulnerable components",
+            "security risk assessment"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "injection-attacks",
+          "translations": {
+            "en": {
+              "name": "SQL Injection & Injection Attacks",
+              "description": "How attackers insert malicious code into application queries to manipulate databases, execute commands, or exfiltrate data, and the defensive techniques that prevent injection",
+              "keyConcepts": [
+                "SQL injection",
+                "parameterized queries",
+                "input validation",
+                "command injection",
+                "ORM protection"
+              ]
+            },
+            "ru": {
+              "name": "SQL-инъекции и инъекционные атаки",
+              "description": "Как злоумышленники внедряют вредоносный код в запросы приложений для манипулирования базами данных, выполнения команд или похищения данных, и методы защиты от инъекций",
+              "keyConcepts": [
+                "SQL-инъекция",
+                "параметризованные запросы",
+                "валидация ввода",
+                "инъекция команд",
+                "защита через ORM"
+              ]
+            },
+            "zh": {
+              "name": "SQL注入与注入攻击",
+              "description": "攻击者如何将恶意代码插入应用程序查询以操纵数据库、执行命令或窃取数据，以及防止注入的防御技术",
+              "keyConcepts": [
+                "SQL注入",
+                "参数化查询",
+                "输入验证",
+                "命令注入",
+                "ORM防护"
+              ]
+            },
+            "es": {
+              "name": "Inyección SQL y ataques de inyección",
+              "description": "Cómo los atacantes insertan código malicioso en las consultas de las aplicaciones para manipular bases de datos, ejecutar comandos o extraer datos, y las técnicas defensivas que previenen la inyección",
+              "keyConcepts": [
+                "inyección SQL",
+                "consultas parametrizadas",
+                "validación de entrada",
+                "inyección de comandos",
+                "protección ORM"
+              ]
+            },
+            "de": {
+              "name": "SQL-Injection und Injection-Angriffe",
+              "description": "Wie Angreifer Schadcode in Anwendungsabfragen einschleusen, um Datenbanken zu manipulieren, Befehle auszuführen oder Daten zu exfiltrieren, und welche Abwehrtechniken Injection verhindern",
+              "keyConcepts": [
+                "SQL-Injection",
+                "parametrisierte Abfragen",
+                "Eingabevalidierung",
+                "Command Injection",
+                "ORM-Schutz"
+              ]
+            },
+            "fr": {
+              "name": "Logiciels malveillants",
+              "description": "Les types de maliciels — virus, vers, chevaux de Troie, rançongiciels, logiciels espions — leurs mécanismes de propagation et de persistance",
+              "keyConcepts": [
+                "injection SQL",
+                "requêtes paramétrées",
+                "validation des entrées",
+                "injection de commandes",
+                "protection ORM"
+              ]
+            },
+            "ja": {
+              "name": "認証と認可",
+              "description": "パスワード管理、多要素認証、OAuth、JWTなど認証・認可の仕組みを理解する",
+              "keyConcepts": [
+                "SQLインジェクション",
+                "パラメータ化クエリ",
+                "入力バリデーション",
+                "コマンドインジェクション",
+                "ORM保護"
+              ]
+            },
+            "cs": {
+              "name": "SQL injekce a injekční útoky",
+              "description": "Jak útočníci vkládají škodlivý kód do aplikačních dotazů k manipulaci s databázemi, spouštění příkazů nebo exfiltraci dat, a obranné techniky proti injekci",
+              "keyConcepts": [
+                "SQL injekce",
+                "parametrizované dotazy",
+                "validace vstupu",
+                "injekce příkazů",
+                "ochrana pomocí ORM"
+              ]
+            },
+            "hi": {
+              "name": "इंजेक्शन हमले",
+              "description": "SQL इंजेक्शन, कमांड इंजेक्शन और अन्य इंजेक्शन कमज़ोरियों को समझें और रोकें",
+              "keyConcepts": [
+                "SQL इंजेक्शन",
+                "पैरामीटराइज़्ड क्वेरी",
+                "इनपुट सत्यापन",
+                "कमांड इंजेक्शन",
+                "ORM सुरक्षा"
+              ]
+            },
+            "ar": {
+              "name": "حقن SQL وهجمات الحقن",
+              "description": "افهم كيف تعمل هجمات حقن SQL والحقن بأنواعه وكيفية الحماية منها بالتحقق من المدخلات والاستعلامات المعدّة مسبقاً.",
+              "keyConcepts": [
+                "حقن SQL",
+                "الاستعلامات المعلمة",
+                "التحقق من المدخلات",
+                "حقن الأوامر",
+                "حماية ORM"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "SQL injection",
+            "parameterized queries",
+            "input validation",
+            "command injection",
+            "ORM protection"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "xss-and-csrf",
+          "translations": {
+            "en": {
+              "name": "XSS & Cross-Site Attacks",
+              "description": "How cross-site scripting and cross-site request forgery exploit the trust between users and web applications, and the output encoding and token-based defenses that neutralize them",
+              "keyConcepts": [
+                "reflected XSS",
+                "stored XSS",
+                "DOM-based XSS",
+                "CSRF tokens",
+                "content security policy"
+              ]
+            },
+            "ru": {
+              "name": "XSS и межсайтовые атаки",
+              "description": "Как межсайтовый скриптинг и подделка межсайтовых запросов эксплуатируют доверие между пользователями и веб-приложениями, и защита на основе кодирования вывода и токенов",
+              "keyConcepts": [
+                "отражённый XSS",
+                "хранимый XSS",
+                "XSS на основе DOM",
+                "CSRF-токены",
+                "политика безопасности контента"
+              ]
+            },
+            "zh": {
+              "name": "XSS与跨站攻击",
+              "description": "跨站脚本和跨站请求伪造如何利用用户与Web应用之间的信任关系，以及输出编码和基于令牌的防御措施如何消除这些威胁",
+              "keyConcepts": [
+                "反射型XSS",
+                "存储型XSS",
+                "基于DOM的XSS",
+                "CSRF令牌",
+                "内容安全策略"
+              ]
+            },
+            "es": {
+              "name": "XSS y ataques entre sitios",
+              "description": "Cómo el cross-site scripting y la falsificación de solicitudes entre sitios explotan la confianza entre usuarios y aplicaciones web, y las defensas de codificación de salida y tokens que los neutralizan",
+              "keyConcepts": [
+                "XSS reflejado",
+                "XSS almacenado",
+                "XSS basado en DOM",
+                "tokens CSRF",
+                "política de seguridad de contenido"
+              ]
+            },
+            "de": {
+              "name": "XSS und Cross-Site-Angriffe",
+              "description": "Wie Cross-Site-Scripting und Cross-Site-Request-Forgery das Vertrauensverhältnis zwischen Benutzern und Webanwendungen ausnutzen, und wie Output-Encoding und Token-basierte Abwehr diese neutralisieren",
+              "keyConcepts": [
+                "Reflected XSS",
+                "Stored XSS",
+                "DOM-basiertes XSS",
+                "CSRF-Tokens",
+                "Content Security Policy"
+              ]
+            },
+            "fr": {
+              "name": "Attaques sur les applications web",
+              "description": "Les vulnérabilités du Top 10 OWASP : injection SQL, cross-site scripting (XSS), falsification de requêtes et failles d'authentification",
+              "keyConcepts": [
+                "XSS réfléchi",
+                "XSS stocké",
+                "XSS basé sur le DOM",
+                "jetons CSRF",
+                "politique de sécurité du contenu"
+              ]
+            },
+            "ja": {
+              "name": "セキュアコーディング",
+              "description": "入力検証、出力エスケープなど安全なソフトウェア開発のための原則を学ぶ",
+              "keyConcepts": [
+                "反射型XSS",
+                "格納型XSS",
+                "DOMベースXSS",
+                "CSRFトークン",
+                "コンテンツセキュリティポリシー"
+              ]
+            },
+            "cs": {
+              "name": "XSS a cross-site útoky",
+              "description": "Jak cross-site scripting a cross-site request forgery zneužívají důvěru mezi uživateli a webovými aplikacemi, a kódovací a tokenové obrany, které je neutralizují",
+              "keyConcepts": [
+                "reflektovaný XSS",
+                "uložený XSS",
+                "XSS založený na DOM",
+                "CSRF tokeny",
+                "politika zabezpečení obsahu"
+              ]
+            },
+            "hi": {
+              "name": "XSS और CSRF",
+              "description": "क्रॉस-साइट स्क्रिप्टिंग और क्रॉस-साइट अनुरोध जालसाज़ी हमलों को समझें और रोकें",
+              "keyConcepts": [
+                "प्रतिबिंबित XSS",
+                "संग्रहीत XSS",
+                "DOM-आधारित XSS",
+                "CSRF टोकन",
+                "सामग्री सुरक्षा नीति"
+              ]
+            },
+            "ar": {
+              "name": "البرمجة عبر المواقع والهجمات العابرة للمواقع",
+              "description": "ادرس هجمات XSS بأنواعها وCSRF وكيفية الحماية منها بالتعقيم والترميز ورموز مكافحة التزوير.",
+              "keyConcepts": [
+                "XSS المنعكس",
+                "XSS المخزّن",
+                "XSS القائم على DOM",
+                "رموز CSRF",
+                "سياسة أمان المحتوى"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "reflected XSS",
+            "stored XSS",
+            "DOM-based XSS",
+            "CSRF tokens",
+            "content security policy"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "secure-coding-practices",
+          "translations": {
+            "en": {
+              "name": "Secure Coding & Authentication",
+              "description": "Best practices for writing secure code — input validation, output encoding, secure session management, and proper password handling — that prevent vulnerabilities from entering the codebase",
+              "keyConcepts": [
+                "input validation",
+                "output encoding",
+                "session management",
+                "password hashing",
+                "secure SDLC"
+              ]
+            },
+            "ru": {
+              "name": "Безопасная разработка и аутентификация",
+              "description": "Лучшие практики написания безопасного кода — валидация ввода, кодирование вывода, безопасное управление сессиями и правильная обработка паролей — предотвращающие появление уязвимостей",
+              "keyConcepts": [
+                "валидация ввода",
+                "кодирование вывода",
+                "управление сессиями",
+                "хеширование паролей",
+                "безопасный SDLC"
+              ]
+            },
+            "zh": {
+              "name": "安全编码与认证",
+              "description": "编写安全代码的最佳实践——输入验证、输出编码、安全会话管理和正确的密码处理——防止漏洞进入代码库",
+              "keyConcepts": [
+                "输入验证",
+                "输出编码",
+                "会话管理",
+                "密码哈希",
+                "安全SDLC"
+              ]
+            },
+            "es": {
+              "name": "Codificación segura y autenticación",
+              "description": "Mejores prácticas para escribir código seguro —validación de entrada, codificación de salida, gestión segura de sesiones y manejo adecuado de contraseñas— que previenen la introducción de vulnerabilidades",
+              "keyConcepts": [
+                "validación de entrada",
+                "codificación de salida",
+                "gestión de sesiones",
+                "hashing de contraseñas",
+                "SDLC seguro"
+              ]
+            },
+            "de": {
+              "name": "Sichere Programmierung und Authentifizierung",
+              "description": "Best Practices für sicheren Code – Eingabevalidierung, Ausgabekodierung, sicheres Session-Management und korrekte Passwortverwaltung – die das Entstehen von Schwachstellen verhindern",
+              "keyConcepts": [
+                "Eingabevalidierung",
+                "Ausgabekodierung",
+                "Sitzungsverwaltung",
+                "Passwort-Hashing",
+                "sicherer SDLC"
+              ]
+            },
+            "fr": {
+              "name": "Attaques réseau et déni de service",
+              "description": "Les attaques de type man-in-the-middle, usurpation d'adresse, empoisonnement DNS et attaques par déni de service distribué (DDoS)",
+              "keyConcepts": [
+                "validation des entrées",
+                "encodage des sorties",
+                "gestion des sessions",
+                "hachage des mots de passe",
+                "SDLC sécurisé"
+              ]
+            },
+            "ja": {
+              "name": "マルウェアの種類と対策",
+              "description": "ウイルス、ワーム、ランサムウェアなどマルウェアの種類と防御策を理解する",
+              "keyConcepts": [
+                "入力バリデーション",
+                "出力エンコーディング",
+                "セッション管理",
+                "パスワードハッシュ化",
+                "セキュアSDLC"
+              ]
+            },
+            "cs": {
+              "name": "Bezpečné kódování a autentizace",
+              "description": "Osvědčené postupy pro psaní bezpečného kódu — validace vstupu, kódování výstupu, bezpečná správa relací a správné zacházení s hesly — prevence zranitelností v kódu",
+              "keyConcepts": [
+                "validace vstupu",
+                "kódování výstupu",
+                "správa relací",
+                "hashování hesel",
+                "bezpečný SDLC"
+              ]
+            },
+            "hi": {
+              "name": "सुरक्षित कोडिंग प्रथाएँ",
+              "description": "सुरक्षित कोडिंग के सिद्धांत, इनपुट सत्यापन और आउटपुट एन्कोडिंग सीखें",
+              "keyConcepts": [
+                "इनपुट सत्यापन",
+                "आउटपुट एन्कोडिंग",
+                "सत्र प्रबंधन",
+                "पासवर्ड हैशिंग",
+                "सुरक्षित SDLC"
+              ]
+            },
+            "ar": {
+              "name": "البرمجة الآمنة والمصادقة",
+              "description": "تعلّم ممارسات البرمجة الآمنة وآليات المصادقة القوية بما في ذلك تخزين كلمات المرور الآمن وإدارة الجلسات.",
+              "keyConcepts": [
+                "التحقق من المدخلات",
+                "ترميز المخرجات",
+                "إدارة الجلسات",
+                "تجزئة كلمات المرور",
+                "دورة تطوير آمنة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "input validation",
+            "output encoding",
+            "session management",
+            "password hashing",
+            "secure SDLC"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "identity-and-access-management",
+      "translations": {
+        "en": {
+          "name": "Identity & Access Management",
+          "description": "Controlling who can access what: authentication methods, authorization models, multi-factor authentication, single sign-on, and the zero-trust security paradigm"
+        },
+        "ru": {
+          "name": "Управление идентификацией и доступом",
+          "description": "Контроль того, кто к чему имеет доступ: методы аутентификации, модели авторизации, многофакторная аутентификация, единый вход и парадигма безопасности с нулевым доверием"
+        },
+        "zh": {
+          "name": "身份与访问管理",
+          "description": "控制谁可以访问什么：认证方法、授权模型、多因素认证、单点登录以及零信任安全范式"
+        },
+        "es": {
+          "name": "Gestión de identidad y acceso",
+          "description": "Control de quién accede a qué: métodos de autenticación, modelos de autorización, autenticación multifactor, inicio de sesión único y el paradigma de seguridad de confianza cero"
+        },
+        "de": {
+          "name": "Identitäts- und Zugriffsmanagement",
+          "description": "Kontrolle, wer worauf zugreifen darf: Authentifizierungsmethoden, Autorisierungsmodelle, Multi-Faktor-Authentifizierung, Single Sign-On und das Zero-Trust-Sicherheitsparadigma"
+        },
+        "fr": {
+          "name": "Gestion des identités et contrôle d'accès",
+          "description": "Les mécanismes d'authentification, d'autorisation et de gestion des accès qui protègent les ressources numériques"
+        },
+        "ja": {
+          "name": "アイデンティティとアクセス管理",
+          "description": "ユーザー認証、アクセス制御モデル、特権管理などIAMの体系を学ぶ"
+        },
+        "cs": {
+          "name": "Správa identit a přístupů",
+          "description": "Řízení přístupu: metody autentizace, autorizační modely, vícefaktorová autentizace, jednotné přihlášení a paradigma nulové důvěry"
+        },
+        "hi": {
+          "name": "पहचान और अभिगम प्रबंधन",
+          "description": "पहचान प्रबंधन, प्रमाणीकरण और अभिगम नियंत्रण प्रणालियों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "إدارة الهوية والوصول",
+          "description": "أتقن مبادئ المصادقة والتفويض والتحكم في الوصول ونماذج الأمان الحديثة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "authentication-methods",
+          "translations": {
+            "en": {
+              "name": "Authentication Methods",
+              "description": "The three factors of authentication — something you know, something you have, and something you are — and how passwords, tokens, and biometrics verify user identity",
+              "keyConcepts": [
+                "knowledge factor",
+                "possession factor",
+                "inherence factor",
+                "password policies",
+                "biometric authentication"
+              ]
+            },
+            "ru": {
+              "name": "Методы аутентификации",
+              "description": "Три фактора аутентификации — то, что вы знаете, то, что вы имеете, и то, что вы есть — и как пароли, токены и биометрия подтверждают личность пользователя",
+              "keyConcepts": [
+                "фактор знания",
+                "фактор владения",
+                "фактор принадлежности",
+                "политики паролей",
+                "биометрическая аутентификация"
+              ]
+            },
+            "zh": {
+              "name": "认证方法",
+              "description": "认证的三个因素——你知道的、你拥有的和你本身的——以及密码、令牌和生物识别如何验证用户身份",
+              "keyConcepts": [
+                "知识因素",
+                "持有因素",
+                "固有因素",
+                "密码策略",
+                "生物识别认证"
+              ]
+            },
+            "es": {
+              "name": "Métodos de autenticación",
+              "description": "Los tres factores de autenticación —algo que sabe, algo que tiene y algo que es— y cómo las contraseñas, los tokens y la biometría verifican la identidad del usuario",
+              "keyConcepts": [
+                "factor de conocimiento",
+                "factor de posesión",
+                "factor de inherencia",
+                "políticas de contraseñas",
+                "autenticación biométrica"
+              ]
+            },
+            "de": {
+              "name": "Authentifizierungsmethoden",
+              "description": "Die drei Faktoren der Authentifizierung – Wissen, Besitz und Inhärenz – und wie Passwörter, Token und Biometrie die Benutzeridentität verifizieren",
+              "keyConcepts": [
+                "Wissensfaktor",
+                "Besitzfaktor",
+                "Inhärenzfaktor",
+                "Passwortrichtlinien",
+                "biometrische Authentifizierung"
+              ]
+            },
+            "fr": {
+              "name": "Authentification et authentification multifacteur",
+              "description": "Les facteurs d'authentification — ce que l'on sait, ce que l'on possède, ce que l'on est — et la mise en œuvre de l'authentification multifacteur",
+              "keyConcepts": [
+                "facteur de connaissance",
+                "facteur de possession",
+                "facteur d'inhérence",
+                "politiques de mots de passe",
+                "authentification biométrique"
+              ]
+            },
+            "ja": {
+              "name": "アクセス制御モデル",
+              "description": "DAC、MAC、RBAC、ABACなど主要なアクセス制御モデルの違いと適用場面を学ぶ",
+              "keyConcepts": [
+                "知識要素",
+                "所持要素",
+                "生体要素",
+                "パスワードポリシー",
+                "生体認証"
+              ]
+            },
+            "cs": {
+              "name": "Metody autentizace",
+              "description": "Tři faktory autentizace — něco, co víte, něco, co máte, a něco, čím jste — a jak hesla, tokeny a biometrie ověřují identitu uživatele",
+              "keyConcepts": [
+                "faktor znalosti",
+                "faktor vlastnictví",
+                "faktor inherence",
+                "zásady hesel",
+                "biometrická autentizace"
+              ]
+            },
+            "hi": {
+              "name": "प्रमाणीकरण विधियाँ",
+              "description": "पासवर्ड, बायोमेट्रिक और टोकन-आधारित प्रमाणीकरण विधियों को समझें",
+              "keyConcepts": [
+                "ज्ञान कारक",
+                "अधिकार कारक",
+                "अंतर्निहित कारक",
+                "पासवर्ड नीतियाँ",
+                "बायोमेट्रिक प्रमाणीकरण"
+              ]
+            },
+            "ar": {
+              "name": "أساليب المصادقة",
+              "description": "ادرس أساليب المصادقة المختلفة بما في ذلك كلمات المرور والرموز المميزة والقياسات الحيوية والشهادات الرقمية.",
+              "keyConcepts": [
+                "عامل المعرفة",
+                "عامل الحيازة",
+                "عامل الهوية البيومترية",
+                "سياسات كلمات المرور",
+                "المصادقة البيومترية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "knowledge factor",
+            "possession factor",
+            "inherence factor",
+            "password policies",
+            "biometric authentication"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "authorization-models",
+          "translations": {
+            "en": {
+              "name": "Authorization & Access Control Models",
+              "description": "How systems determine what authenticated users are allowed to do, comparing role-based, attribute-based, and mandatory access control models",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "mandatory access control",
+                "discretionary access control",
+                "principle of least privilege"
+              ]
+            },
+            "ru": {
+              "name": "Модели авторизации и контроля доступа",
+              "description": "Как системы определяют, что разрешено аутентифицированным пользователям, сравнение ролевой, атрибутной и мандатной моделей контроля доступа",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "мандатный контроль доступа",
+                "дискреционный контроль доступа",
+                "принцип минимальных привилегий"
+              ]
+            },
+            "zh": {
+              "name": "授权与访问控制模型",
+              "description": "系统如何确定已认证用户被允许执行的操作，比较基于角色、基于属性和强制访问控制模型",
+              "keyConcepts": [
+                "基于角色的访问控制",
+                "基于属性的访问控制",
+                "强制访问控制",
+                "自主访问控制",
+                "最小权限原则"
+              ]
+            },
+            "es": {
+              "name": "Modelos de autorización y control de acceso",
+              "description": "Cómo los sistemas determinan qué pueden hacer los usuarios autenticados, comparando los modelos de control de acceso basado en roles, atributos y control obligatorio",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "control de acceso obligatorio",
+                "control de acceso discrecional",
+                "principio de mínimo privilegio"
+              ]
+            },
+            "de": {
+              "name": "Autorisierungs- und Zugriffsmodelle",
+              "description": "Wie Systeme bestimmen, was authentifizierte Benutzer tun dürfen – ein Vergleich von rollen-, attribut- und mandatbasierter Zugriffskontrolle",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "Mandatory Access Control",
+                "Discretionary Access Control",
+                "Prinzip der minimalen Rechte"
+              ]
+            },
+            "fr": {
+              "name": "Modèles de contrôle d'accès",
+              "description": "Les modèles DAC, MAC, RBAC et ABAC qui définissent les règles d'attribution et de vérification des droits d'accès aux ressources",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "contrôle d'accès obligatoire",
+                "contrôle d'accès discrétionnaire",
+                "principe du moindre privilège"
+              ]
+            },
+            "ja": {
+              "name": "認証技術",
+              "description": "生体認証、トークン認証、多要素認証など最新の認証技術を理解する",
+              "keyConcepts": [
+                "ロールベースアクセス制御",
+                "属性ベースアクセス制御",
+                "強制アクセス制御",
+                "任意アクセス制御",
+                "最小権限の原則"
+              ]
+            },
+            "cs": {
+              "name": "Autorizace a modely řízení přístupu",
+              "description": "Jak systémy určují, co smějí autentizovaní uživatelé dělat, srovnání modelů řízení přístupu založených na rolích, atributech a povinných pravidlech",
+              "keyConcepts": [
+                "RBAC",
+                "ABAC",
+                "povinné řízení přístupu",
+                "volitelné řízení přístupu",
+                "princip minimálních oprávnění"
+              ]
+            },
+            "hi": {
+              "name": "प्राधिकरण मॉडल",
+              "description": "RBAC, ABAC और अन्य अभिगम नियंत्रण मॉडलों को समझें",
+              "keyConcepts": [
+                "भूमिका-आधारित एक्सेस नियंत्रण",
+                "विशेषता-आधारित एक्सेस नियंत्रण",
+                "अनिवार्य एक्सेस नियंत्रण",
+                "विवेकाधीन एक्सेस नियंत्रण",
+                "न्यूनतम विशेषाधिकार का सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "التفويض ونماذج التحكم في الوصول",
+              "description": "قارن بين نماذج التحكم في الوصول — الإلزامي والتقديري والقائم على الأدوار والقائم على السمات.",
+              "keyConcepts": [
+                "التحكم بالوصول القائم على الأدوار",
+                "التحكم بالوصول القائم على السمات",
+                "التحكم الإلزامي بالوصول",
+                "التحكم التقديري بالوصول",
+                "مبدأ أقل الامتيازات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "RBAC",
+            "ABAC",
+            "mandatory access control",
+            "discretionary access control",
+            "principle of least privilege"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "mfa-and-passwordless",
+          "translations": {
+            "en": {
+              "name": "Multi-Factor Authentication",
+              "description": "Why combining multiple authentication factors dramatically reduces the risk of unauthorized access, and how modern MFA solutions like TOTP, FIDO2, and push notifications work",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "push notification MFA",
+                "SMS verification risks",
+                "passwordless authentication"
+              ]
+            },
+            "ru": {
+              "name": "Многофакторная аутентификация",
+              "description": "Почему сочетание нескольких факторов аутентификации значительно снижает риск несанкционированного доступа, и как работают современные решения MFA — TOTP, FIDO2 и push-уведомления",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "MFA через push-уведомления",
+                "риски SMS-верификации",
+                "беспарольная аутентификация"
+              ]
+            },
+            "zh": {
+              "name": "多因素认证",
+              "description": "为什么结合多种认证因素能显著降低未授权访问的风险，以及TOTP、FIDO2和推送通知等现代MFA解决方案的工作原理",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "推送通知多因素认证",
+                "短信验证风险",
+                "无密码认证"
+              ]
+            },
+            "es": {
+              "name": "Autenticación multifactor",
+              "description": "Por qué combinar múltiples factores de autenticación reduce drásticamente el riesgo de acceso no autorizado, y cómo funcionan las soluciones MFA modernas como TOTP, FIDO2 y notificaciones push",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "MFA por notificación push",
+                "riesgos de verificación por SMS",
+                "autenticación sin contraseña"
+              ]
+            },
+            "de": {
+              "name": "Multi-Faktor-Authentifizierung",
+              "description": "Warum die Kombination mehrerer Authentifizierungsfaktoren das Risiko unbefugten Zugriffs drastisch senkt und wie moderne MFA-Lösungen wie TOTP, FIDO2 und Push-Benachrichtigungen funktionieren",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "Push-Benachrichtigung MFA",
+                "Risiken der SMS-Verifizierung",
+                "passwortlose Authentifizierung"
+              ]
+            },
+            "fr": {
+              "name": "Gestion des identités et des accès (IAM)",
+              "description": "Les systèmes centralisés de gestion des identités, le provisioning, le SSO et la fédération d'identités dans les environnements d'entreprise",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "MFA par notification push",
+                "risques de vérification par SMS",
+                "authentification sans mot de passe"
+              ]
+            },
+            "ja": {
+              "name": "シングルサインオン",
+              "description": "SSO、SAML、OpenID Connectなど統合認証の仕組みを学ぶ",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "プッシュ通知MFA",
+                "SMS認証のリスク",
+                "パスワードレス認証"
+              ]
+            },
+            "cs": {
+              "name": "Vícefaktorová autentizace",
+              "description": "Proč kombinace více autentizačních faktorů dramaticky snižuje riziko neoprávněného přístupu a jak fungují moderní řešení MFA jako TOTP, FIDO2 a push notifikace",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "MFA přes push notifikace",
+                "rizika SMS ověření",
+                "bezpečnostní autentizace bez hesla"
+              ]
+            },
+            "hi": {
+              "name": "MFA और पासवर्डरहित",
+              "description": "बहु-कारक प्रमाणीकरण और पासवर्डरहित प्रमाणीकरण तकनीकों को समझें",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "पुश नोटिफिकेशन MFA",
+                "SMS सत्यापन जोखिम",
+                "पासवर्ड रहित प्रमाणीकरण"
+              ]
+            },
+            "ar": {
+              "name": "المصادقة متعددة العوامل",
+              "description": "افهم كيف تعزز المصادقة متعددة العوامل الأمان بالجمع بين شيء تعرفه وشيء تملكه وشيء أنت عليه.",
+              "keyConcepts": [
+                "TOTP",
+                "FIDO2",
+                "المصادقة متعددة العوامل بالإشعارات",
+                "مخاطر التحقق بالرسائل النصية",
+                "المصادقة بدون كلمة مرور"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "TOTP",
+            "FIDO2",
+            "push notification MFA",
+            "SMS verification risks",
+            "passwordless authentication"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sso-and-zero-trust",
+          "translations": {
+            "en": {
+              "name": "Single Sign-On & Zero Trust",
+              "description": "How SSO simplifies access across multiple services using protocols like SAML and OAuth, and how the zero-trust model replaces perimeter-based security with continuous verification",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "zero trust architecture",
+                "continuous verification"
+              ]
+            },
+            "ru": {
+              "name": "Единый вход и модель нулевого доверия",
+              "description": "Как единый вход упрощает доступ к различным сервисам с помощью протоколов SAML и OAuth, и как модель нулевого доверия заменяет периметровую безопасность непрерывной верификацией",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "архитектура нулевого доверия",
+                "непрерывная верификация"
+              ]
+            },
+            "zh": {
+              "name": "单点登录与零信任",
+              "description": "SSO如何使用SAML和OAuth等协议简化跨多个服务的访问，以及零信任模型如何用持续验证取代基于边界的安全",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "零信任架构",
+                "持续验证"
+              ]
+            },
+            "es": {
+              "name": "Inicio de sesión único y confianza cero",
+              "description": "Cómo el SSO simplifica el acceso a múltiples servicios mediante protocolos como SAML y OAuth, y cómo el modelo de confianza cero reemplaza la seguridad perimetral con verificación continua",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "arquitectura de confianza cero",
+                "verificación continua"
+              ]
+            },
+            "de": {
+              "name": "Single Sign-On und Zero Trust",
+              "description": "Wie SSO den Zugriff auf mehrere Dienste über Protokolle wie SAML und OAuth vereinfacht und wie das Zero-Trust-Modell perimeterbasierte Sicherheit durch kontinuierliche Verifizierung ersetzt",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "Zero-Trust-Architektur",
+                "kontinuierliche Verifizierung"
+              ]
+            },
+            "fr": {
+              "name": "Principe du moindre privilège et séparation des tâches",
+              "description": "Les principes fondamentaux qui limitent les droits d'accès au strict nécessaire et empêchent la concentration de pouvoirs dangereux",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "architecture zéro confiance",
+                "vérification continue"
+              ]
+            },
+            "ja": {
+              "name": "特権アクセス管理",
+              "description": "管理者権限の制御と最小権限の原則の実装方法を理解する",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "ゼロトラストアーキテクチャ",
+                "継続的検証"
+              ]
+            },
+            "cs": {
+              "name": "Jednotné přihlášení a nulová důvěra",
+              "description": "Jak SSO zjednodušuje přístup napříč službami pomocí protokolů SAML a OAuth a jak model nulové důvěry nahrazuje perimetrovou bezpečnost průběžným ověřováním",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "architektura nulové důvěry",
+                "kontinuální ověřování"
+              ]
+            },
+            "hi": {
+              "name": "SSO और ज़ीरो ट्रस्ट",
+              "description": "एकल साइन-ऑन और ज़ीरो ट्रस्ट वास्तुकला के सिद्धांतों को समझें",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "शून्य विश्वास वास्तुकला",
+                "निरंतर सत्यापन"
+              ]
+            },
+            "ar": {
+              "name": "تسجيل الدخول الموحد وانعدام الثقة",
+              "description": "تعرّف على نموذج تسجيل الدخول الموحد ونموذج انعدام الثقة الذي يفترض عدم الثقة بأي جهة داخل الشبكة أو خارجها.",
+              "keyConcepts": [
+                "SAML",
+                "OAuth 2.0",
+                "OpenID Connect",
+                "بنية انعدام الثقة",
+                "التحقق المستمر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "SAML",
+            "OAuth 2.0",
+            "OpenID Connect",
+            "zero trust architecture",
+            "continuous verification"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "security-operations-and-incident-response",
+      "translations": {
+        "en": {
+          "name": "Security Operations & Incident Response",
+          "description": "Running a security operation: monitoring and logging, SIEM systems, structured incident response, digital forensics fundamentals, and regulatory compliance frameworks"
+        },
+        "ru": {
+          "name": "Операции безопасности и реагирование на инциденты",
+          "description": "Управление операциями безопасности: мониторинг и журналирование, системы SIEM, структурированное реагирование на инциденты, основы цифровой криминалистики и нормативные рамки соответствия"
+        },
+        "zh": {
+          "name": "安全运营与事件响应",
+          "description": "运行安全运营：监控与日志记录、SIEM系统、结构化事件响应、数字取证基础以及合规框架"
+        },
+        "es": {
+          "name": "Operaciones de seguridad y respuesta a incidentes",
+          "description": "Gestión de operaciones de seguridad: monitoreo y registro, sistemas SIEM, respuesta estructurada a incidentes, fundamentos de análisis forense digital y marcos de cumplimiento normativo"
+        },
+        "de": {
+          "name": "Sicherheitsbetrieb und Incident Response",
+          "description": "Betrieb einer Sicherheitsorganisation: Monitoring und Protokollierung, SIEM-Systeme, strukturierte Incident Response, Grundlagen der digitalen Forensik und regulatorische Compliance-Rahmenwerke"
+        },
+        "fr": {
+          "name": "Réponse aux incidents et gestion des risques",
+          "description": "Les processus de gestion des incidents de sécurité, d'évaluation des risques et de continuité d'activité en cas de cyberattaque"
+        },
+        "ja": {
+          "name": "インシデント対応とフォレンジック",
+          "description": "セキュリティインシデントの検知・対応・復旧プロセスとデジタルフォレンジックの基礎を学ぶ"
+        },
+        "cs": {
+          "name": "Bezpečnostní provoz a reakce na incidenty",
+          "description": "Provoz bezpečnostního oddělení: monitoring a logování, SIEM systémy, strukturovaná reakce na incidenty, základy digitální forenzní analýzy a regulační rámce"
+        },
+        "hi": {
+          "name": "सुरक्षा संचालन और घटना प्रतिक्रिया",
+          "description": "सुरक्षा निगरानी, घटना प्रतिक्रिया और डिजिटल फ़ोरेंसिक्स का अध्ययन करें"
+        },
+        "ar": {
+          "name": "العمليات الأمنية والاستجابة للحوادث",
+          "description": "تعلّم كيفية مراقبة الأنظمة واكتشاف التهديدات والاستجابة للحوادث الأمنية وإجراء التحقيقات الجنائية الرقمية"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "security-monitoring-and-logging",
+          "translations": {
+            "en": {
+              "name": "Security Monitoring & Logging",
+              "description": "How continuous monitoring and centralized logging provide visibility into system activity, enabling the detection of anomalies, policy violations, and early signs of compromise",
+              "keyConcepts": [
+                "log management",
+                "audit trails",
+                "anomaly detection",
+                "security baselines",
+                "network traffic analysis"
+              ]
+            },
+            "ru": {
+              "name": "Мониторинг безопасности и журналирование",
+              "description": "Как непрерывный мониторинг и централизованное журналирование обеспечивают видимость активности в системе, позволяя обнаруживать аномалии, нарушения политик и ранние признаки компрометации",
+              "keyConcepts": [
+                "управление журналами",
+                "аудиторский след",
+                "обнаружение аномалий",
+                "базовые уровни безопасности",
+                "анализ сетевого трафика"
+              ]
+            },
+            "zh": {
+              "name": "安全监控与日志记录",
+              "description": "持续监控和集中日志记录如何提供系统活动的可见性，实现异常检测、策略违规发现和入侵早期迹象识别",
+              "keyConcepts": [
+                "日志管理",
+                "审计追踪",
+                "异常检测",
+                "安全基线",
+                "网络流量分析"
+              ]
+            },
+            "es": {
+              "name": "Monitoreo de seguridad y registros",
+              "description": "Cómo el monitoreo continuo y el registro centralizado proporcionan visibilidad de la actividad del sistema, permitiendo detectar anomalías, violaciones de políticas y señales tempranas de compromiso",
+              "keyConcepts": [
+                "gestión de registros",
+                "pistas de auditoría",
+                "detección de anomalías",
+                "líneas base de seguridad",
+                "análisis de tráfico de red"
+              ]
+            },
+            "de": {
+              "name": "Sicherheitsmonitoring und Protokollierung",
+              "description": "Wie kontinuierliches Monitoring und zentralisierte Protokollierung Transparenz über Systemaktivitäten schaffen und die Erkennung von Anomalien, Richtlinienverstößen und frühen Kompromittierungsanzeichen ermöglichen",
+              "keyConcepts": [
+                "Protokollverwaltung",
+                "Audit-Trails",
+                "Anomalieerkennung",
+                "Sicherheitsbaselines",
+                "Netzwerkverkehrsanalyse"
+              ]
+            },
+            "fr": {
+              "name": "Processus de réponse aux incidents",
+              "description": "Les phases de la réponse aux incidents selon le NIST : préparation, détection, confinement, éradication, récupération et retour d'expérience",
+              "keyConcepts": [
+                "gestion des journaux",
+                "pistes d'audit",
+                "détection d'anomalies",
+                "référentiels de sécurité",
+                "analyse du trafic réseau"
+              ]
+            },
+            "ja": {
+              "name": "インシデント対応プロセス",
+              "description": "準備・検知・封じ込め・根絶・復旧・教訓の六段階インシデント対応フレームワークを学ぶ",
+              "keyConcepts": [
+                "ログ管理",
+                "監査証跡",
+                "異常検知",
+                "セキュリティベースライン",
+                "ネットワークトラフィック分析"
+              ]
+            },
+            "cs": {
+              "name": "Bezpečnostní monitoring a logování",
+              "description": "Jak kontinuální monitoring a centralizované logování poskytují přehled o aktivitě systému, umožňující detekci anomálií, porušení politik a včasných známek kompromitace",
+              "keyConcepts": [
+                "správa protokolů",
+                "auditní stopy",
+                "detekce anomálií",
+                "bezpečnostní základní úrovně",
+                "analýza síťového provozu"
+              ]
+            },
+            "hi": {
+              "name": "सुरक्षा निगरानी और लॉगिंग",
+              "description": "सुरक्षा लॉग, निगरानी रणनीतियाँ और खतरे की पहचान तकनीकों को समझें",
+              "keyConcepts": [
+                "लॉग प्रबंधन",
+                "ऑडिट ट्रेल",
+                "विसंगति पहचान",
+                "सुरक्षा बेसलाइन",
+                "नेटवर्क ट्रैफ़िक विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "المراقبة الأمنية والسجلات",
+              "description": "تعلّم كيفية تنفيذ المراقبة الأمنية الشاملة وإدارة السجلات لاكتشاف الأنشطة المشبوهة والحوادث الأمنية.",
+              "keyConcepts": [
+                "إدارة السجلات",
+                "مسارات التدقيق",
+                "كشف الشذوذ",
+                "خطوط الأساس الأمنية",
+                "تحليل حركة الشبكة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "log management",
+            "audit trails",
+            "anomaly detection",
+            "security baselines",
+            "network traffic analysis"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "siem-systems",
+          "translations": {
+            "en": {
+              "name": "SIEM Systems",
+              "description": "How Security Information and Event Management platforms aggregate, correlate, and analyze security data from across an organization to detect threats and support investigation",
+              "keyConcepts": [
+                "SIEM",
+                "log correlation",
+                "alert triage",
+                "security orchestration",
+                "threat intelligence feeds"
+              ]
+            },
+            "ru": {
+              "name": "Системы SIEM",
+              "description": "Как платформы управления информацией о безопасности и событиями агрегируют, коррелируют и анализируют данные безопасности со всей организации для обнаружения угроз и поддержки расследований",
+              "keyConcepts": [
+                "SIEM",
+                "корреляция журналов",
+                "триаж оповещений",
+                "оркестрация безопасности",
+                "каналы разведки угроз"
+              ]
+            },
+            "zh": {
+              "name": "SIEM系统",
+              "description": "安全信息和事件管理平台如何汇集、关联和分析整个组织的安全数据，以检测威胁并支持调查",
+              "keyConcepts": [
+                "SIEM",
+                "日志关联",
+                "警报分类",
+                "安全编排",
+                "威胁情报源"
+              ]
+            },
+            "es": {
+              "name": "Sistemas SIEM",
+              "description": "Cómo las plataformas de gestión de información y eventos de seguridad agregan, correlacionan y analizan datos de seguridad de toda la organización para detectar amenazas y apoyar la investigación",
+              "keyConcepts": [
+                "SIEM",
+                "correlación de registros",
+                "triaje de alertas",
+                "orquestación de seguridad",
+                "fuentes de inteligencia de amenazas"
+              ]
+            },
+            "de": {
+              "name": "SIEM-Systeme",
+              "description": "Wie Security-Information-and-Event-Management-Plattformen Sicherheitsdaten aus der gesamten Organisation aggregieren, korrelieren und analysieren, um Bedrohungen zu erkennen und Untersuchungen zu unterstützen",
+              "keyConcepts": [
+                "SIEM",
+                "Protokollkorrelation",
+                "Alarm-Triage",
+                "Security Orchestration",
+                "Threat-Intelligence-Feeds"
+              ]
+            },
+            "fr": {
+              "name": "Évaluation et gestion des risques",
+              "description": "Les méthodologies d'identification, d'analyse et de traitement des risques informatiques : acceptation, atténuation, transfert et évitement",
+              "keyConcepts": [
+                "SIEM",
+                "corrélation des journaux",
+                "tri des alertes",
+                "orchestration de sécurité",
+                "flux de renseignement sur les menaces"
+              ]
+            },
+            "ja": {
+              "name": "ログ分析とSIEM",
+              "description": "システムログの分析手法とセキュリティ情報イベント管理（SIEM）の活用方法を理解する",
+              "keyConcepts": [
+                "SIEM",
+                "ログ相関分析",
+                "アラートトリアージ",
+                "セキュリティオーケストレーション",
+                "脅威インテリジェンスフィード"
+              ]
+            },
+            "cs": {
+              "name": "Systémy SIEM",
+              "description": "Jak platformy pro správu bezpečnostních informací a událostí agregují, korelují a analyzují bezpečnostní data z celé organizace k detekci hrozeb a podpoře vyšetřování",
+              "keyConcepts": [
+                "SIEM",
+                "korelace protokolů",
+                "třídění výstrah",
+                "orchestrace zabezpečení",
+                "zdroje informací o hrozbách"
+              ]
+            },
+            "hi": {
+              "name": "SIEM प्रणालियाँ",
+              "description": "सुरक्षा सूचना और घटना प्रबंधन प्रणालियों की कार्यप्रणाली को समझें",
+              "keyConcepts": [
+                "SIEM",
+                "लॉग सहसंबंध",
+                "अलर्ट ट्राइएज",
+                "सुरक्षा ऑर्केस्ट्रेशन",
+                "खतरा खुफिया फ़ीड"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة SIEM",
+              "description": "افهم كيف تجمع أنظمة إدارة معلومات وأحداث الأمان البيانات من مصادر متعددة لتوفير رؤية شاملة للوضع الأمني.",
+              "keyConcepts": [
+                "SIEM",
+                "ربط السجلات",
+                "فرز التنبيهات",
+                "تنسيق الأمان",
+                "موجزات استخبارات التهديد"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "SIEM",
+            "log correlation",
+            "alert triage",
+            "security orchestration",
+            "threat intelligence feeds"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "incident-response-process",
+          "translations": {
+            "en": {
+              "name": "Incident Response Process",
+              "description": "The structured phases of incident response — preparation, identification, containment, eradication, recovery, and lessons learned — and how organizations build effective IR plans",
+              "keyConcepts": [
+                "incident response lifecycle",
+                "containment strategies",
+                "eradication and recovery",
+                "post-incident review",
+                "incident response team"
+              ]
+            },
+            "ru": {
+              "name": "Процесс реагирования на инциденты",
+              "description": "Структурированные этапы реагирования на инциденты — подготовка, обнаружение, локализация, устранение, восстановление и извлечённые уроки — и как организации выстраивают эффективные планы реагирования",
+              "keyConcepts": [
+                "жизненный цикл реагирования на инциденты",
+                "стратегии сдерживания",
+                "устранение и восстановление",
+                "разбор инцидента",
+                "группа реагирования на инциденты"
+              ]
+            },
+            "zh": {
+              "name": "事件响应流程",
+              "description": "事件响应的结构化阶段——准备、识别、遏制、根除、恢复和经验总结——以及组织如何构建有效的事件响应计划",
+              "keyConcepts": [
+                "事件响应生命周期",
+                "遏制策略",
+                "根除与恢复",
+                "事后审查",
+                "事件响应团队"
+              ]
+            },
+            "es": {
+              "name": "Proceso de respuesta a incidentes",
+              "description": "Las fases estructuradas de la respuesta a incidentes —preparación, identificación, contención, erradicación, recuperación y lecciones aprendidas— y cómo las organizaciones construyen planes de respuesta eficaces",
+              "keyConcepts": [
+                "ciclo de vida de respuesta a incidentes",
+                "estrategias de contención",
+                "erradicación y recuperación",
+                "revisión post-incidente",
+                "equipo de respuesta a incidentes"
+              ]
+            },
+            "de": {
+              "name": "Incident-Response-Prozess",
+              "description": "Die strukturierten Phasen der Incident Response – Vorbereitung, Erkennung, Eindämmung, Beseitigung, Wiederherstellung und Lessons Learned – und wie Organisationen wirksame IR-Pläne aufbauen",
+              "keyConcepts": [
+                "Incident-Response-Lebenszyklus",
+                "Eindämmungsstrategien",
+                "Beseitigung und Wiederherstellung",
+                "Post-Incident-Review",
+                "Incident-Response-Team"
+              ]
+            },
+            "fr": {
+              "name": "Analyse forensique numérique",
+              "description": "Les principes de l'investigation numérique : préservation des preuves, chaîne de traçabilité et techniques d'analyse des systèmes compromis",
+              "keyConcepts": [
+                "cycle de vie de la réponse aux incidents",
+                "stratégies de confinement",
+                "éradication et récupération",
+                "revue post-incident",
+                "équipe de réponse aux incidents"
+              ]
+            },
+            "ja": {
+              "name": "デジタルフォレンジック",
+              "description": "証拠の収集・保全・分析における法的手続きと技術的手法を学ぶ",
+              "keyConcepts": [
+                "インシデント対応ライフサイクル",
+                "封じ込め戦略",
+                "根絶と復旧",
+                "事後レビュー",
+                "インシデント対応チーム"
+              ]
+            },
+            "cs": {
+              "name": "Proces reakce na incidenty",
+              "description": "Strukturované fáze reakce na incidenty — příprava, identifikace, zadržení, eradikace, obnova a poučení — a jak organizace budují efektivní plány reakce",
+              "keyConcepts": [
+                "životní cyklus reakce na incidenty",
+                "strategie zadržení",
+                "odstranění a obnova",
+                "posouzení po incidentu",
+                "tým pro reakci na incidenty"
+              ]
+            },
+            "hi": {
+              "name": "घटना प्रतिक्रिया प्रक्रिया",
+              "description": "घटना प्रतिक्रिया के चरणों — पहचान, रोकथाम, उन्मूलन और पुनर्प्राप्ति — को सीखें",
+              "keyConcepts": [
+                "घटना प्रतिक्रिया जीवनचक्र",
+                "रोकथाम रणनीतियाँ",
+                "उन्मूलन और पुनर्प्राप्ति",
+                "घटना-पश्चात समीक्षा",
+                "घटना प्रतिक्रिया दल"
+              ]
+            },
+            "ar": {
+              "name": "عملية الاستجابة للحوادث",
+              "description": "أتقن المراحل الأساسية للاستجابة للحوادث — التحضير والاكتشاف والاحتواء والاستئصال والتعافي والدروس المستفادة.",
+              "keyConcepts": [
+                "دورة حياة الاستجابة للحوادث",
+                "استراتيجيات الاحتواء",
+                "الإزالة والتعافي",
+                "مراجعة ما بعد الحادث",
+                "فريق الاستجابة للحوادث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "incident response lifecycle",
+            "containment strategies",
+            "eradication and recovery",
+            "post-incident review",
+            "incident response team"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "forensics-and-compliance",
+          "translations": {
+            "en": {
+              "name": "Digital Forensics & Compliance",
+              "description": "Fundamentals of preserving and analyzing digital evidence after a security breach, and an overview of major compliance frameworks like GDPR, HIPAA, and PCI-DSS that govern data protection",
+              "keyConcepts": [
+                "chain of custody",
+                "evidence preservation",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "ru": {
+              "name": "Цифровая криминалистика и соответствие требованиям",
+              "description": "Основы сохранения и анализа цифровых улик после нарушения безопасности, а также обзор основных нормативных рамок — GDPR, HIPAA и PCI-DSS — регулирующих защиту данных",
+              "keyConcepts": [
+                "цепочка хранения улик",
+                "сохранение доказательств",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "zh": {
+              "name": "数字取证与合规",
+              "description": "安全事件后保存和分析数字证据的基础知识，以及GDPR、HIPAA和PCI-DSS等主要合规框架的概述",
+              "keyConcepts": [
+                "证据保管链",
+                "证据保全",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "es": {
+              "name": "Análisis forense digital y cumplimiento",
+              "description": "Fundamentos de preservación y análisis de evidencia digital tras una brecha de seguridad, y panorama de los principales marcos de cumplimiento como GDPR, HIPAA y PCI-DSS",
+              "keyConcepts": [
+                "cadena de custodia",
+                "preservación de evidencia",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "de": {
+              "name": "Digitale Forensik und Compliance",
+              "description": "Grundlagen der Sicherung und Analyse digitaler Beweismittel nach einem Sicherheitsvorfall sowie ein Überblick über wichtige Compliance-Rahmenwerke wie DSGVO, HIPAA und PCI-DSS",
+              "keyConcepts": [
+                "Beweissicherungskette",
+                "Beweissicherung",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "fr": {
+              "name": "Continuité d'activité et reprise après sinistre",
+              "description": "L'élaboration de plans de continuité d'activité et de reprise après sinistre pour maintenir les opérations critiques lors d'incidents majeurs",
+              "keyConcepts": [
+                "chaîne de traçabilité",
+                "préservation des preuves",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "ja": {
+              "name": "マルウェア分析",
+              "description": "静的分析・動的分析によるマルウェアの挙動解析手法を基礎から学ぶ",
+              "keyConcepts": [
+                "証拠保全の連鎖",
+                "証拠の保全",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "cs": {
+              "name": "Digitální forenzní analýza a compliance",
+              "description": "Základy uchovávání a analýzy digitálních důkazů po bezpečnostním incidentu a přehled hlavních regulačních rámců jako GDPR, HIPAA a PCI-DSS upravujících ochranu dat",
+              "keyConcepts": [
+                "řetěz uchovávání důkazů",
+                "uchování důkazů",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "hi": {
+              "name": "फ़ोरेंसिक्स और अनुपालन",
+              "description": "डिजिटल फ़ोरेंसिक्स, साक्ष्य संग्रह और नियामक अनुपालन को समझें",
+              "keyConcepts": [
+                "हिरासत की श्रृंखला",
+                "साक्ष्य संरक्षण",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            },
+            "ar": {
+              "name": "الطب الشرعي الرقمي والامتثال",
+              "description": "تعرّف على أساسيات التحقيق الجنائي الرقمي وجمع الأدلة والأطر التنظيمية ومتطلبات الامتثال الأمني.",
+              "keyConcepts": [
+                "سلسلة حفظ الأدلة",
+                "حفظ الأدلة",
+                "GDPR",
+                "HIPAA",
+                "PCI-DSS"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "chain of custody",
+            "evidence preservation",
+            "GDPR",
+            "HIPAA",
+            "PCI-DSS"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}

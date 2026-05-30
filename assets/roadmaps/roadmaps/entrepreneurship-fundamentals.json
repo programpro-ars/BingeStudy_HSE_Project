@@ -1,0 +1,3326 @@
+{
+  "id": "entrepreneurship-fundamentals",
+  "translations": {
+    "en": {
+      "name": "Entrepreneurship Fundamentals",
+      "description": "Learn the essentials of starting and growing a business, from ideation and validation to funding and scaling, following a standard university entrepreneurship curriculum"
+    },
+    "ru": {
+      "name": "Основы предпринимательства",
+      "description": "Изучите основы создания и развития бизнеса — от генерации идей и их проверки до привлечения финансирования и масштабирования — по стандартной университетской программе предпринимательства"
+    },
+    "zh": {
+      "name": "创业基础",
+      "description": "学习创业和企业成长的核心知识，从创意构思与验证到融资与规模化发展，遵循标准大学创业课程体系"
+    },
+    "es": {
+      "name": "Fundamentos de Emprendimiento",
+      "description": "Aprenda los aspectos esenciales para crear y hacer crecer un negocio, desde la ideación y validación hasta el financiamiento y la escalabilidad, siguiendo un programa universitario estándar de emprendimiento"
+    },
+    "de": {
+      "name": "Grundlagen des Unternehmertums",
+      "description": "Erlernen Sie die wesentlichen Aspekte der Unternehmensgründung und -entwicklung – von der Ideenfindung und Validierung bis zu Finanzierung und Skalierung, orientiert an einem universitären Gründungskurs"
+    },
+    "fr": {
+      "name": "Fondamentaux de l'entrepreneuriat",
+      "description": "Maîtrisez les concepts essentiels de l'entrepreneuriat : de l'idéation au lancement, en passant par le modèle économique, le financement et la croissance, en suivant un programme universitaire d'introduction"
+    },
+    "ja": {
+      "name": "起業の基礎",
+      "description": "アイデア創出と検証から資金調達とスケーリングまで、標準的な大学起業カリキュラムに沿ってビジネス立ち上げと成長の要点を学ぶ"
+    },
+    "cs": {
+      "name": "Základy podnikání",
+      "description": "Naučte se základy zakládání a růstu podniku, od generování nápadů a jejich validace po financování a škálování, v souladu se standardním univerzitním kurzem podnikání"
+    },
+    "hi": {
+      "name": "उद्यमिता के मूल सिद्धांत",
+      "description": "व्यापार शुरू करने और बढ़ाने की मूल अवधारणाओं में महारत हासिल करें — व्यापार मॉडल, वित्तपोषण, विपणन और रणनीति सहित"
+    },
+    "ar": {
+      "name": "أساسيات ريادة الأعمال",
+      "description": "تعلّم أساسيات إنشاء المشاريع وتنميتها، من توليد الأفكار والتحقق من صلاحيتها إلى نماذج الأعمال والتمويل والتسويق والتوسع، وفقاً لمنهج جامعي معياري"
+    }
+  },
+  "category": "Business",
+  "iconEmoji": "🚀",
+  "iconImage": "assets/roadmaps/icons/entrepreneurship-fundamentals.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "entrepreneurship",
+    "startup",
+    "business",
+    "innovation",
+    "venture capital",
+    "marketing",
+    "strategy",
+    "leadership"
+  ],
+  "sections": [
+    {
+      "id": "the-entrepreneurial-mindset",
+      "translations": {
+        "en": {
+          "name": "The Entrepreneurial Mindset",
+          "description": "Explore what drives entrepreneurs, how to recognize opportunities, and the creative thinking skills that distinguish successful founders"
+        },
+        "ru": {
+          "name": "Предпринимательское мышление",
+          "description": "Узнайте, что движет предпринимателями, как распознавать возможности и какие навыки творческого мышления отличают успешных основателей"
+        },
+        "zh": {
+          "name": "创业思维",
+          "description": "探索创业者的驱动力、如何识别商机，以及区分成功创始人的创造性思维技能"
+        },
+        "es": {
+          "name": "La mentalidad emprendedora",
+          "description": "Explore qué impulsa a los emprendedores, cómo reconocer oportunidades y las habilidades de pensamiento creativo que distinguen a los fundadores exitosos"
+        },
+        "de": {
+          "name": "Das unternehmerische Denken",
+          "description": "Erkunden Sie, was Unternehmer antreibt, wie man Chancen erkennt und welche kreativen Denkfähigkeiten erfolgreiche Gründer auszeichnen"
+        },
+        "fr": {
+          "name": "L'état d'esprit entrepreneurial",
+          "description": "Les fondements de la pensée entrepreneuriale : créativité, prise de risque, résilience et identification des opportunités"
+        },
+        "ja": {
+          "name": "起業家マインドセット",
+          "description": "起業家精神の本質、イノベーションの源泉、起業に必要な思考法と姿勢を学ぶ"
+        },
+        "cs": {
+          "name": "Podnikatelské myšlení",
+          "description": "Prozkoumejte, co motivuje podnikatele, jak rozpoznat příležitosti a jaké kreativní dovednosti odlišují úspěšné zakladatele"
+        },
+        "hi": {
+          "name": "उद्यमशील मानसिकता",
+          "description": "उद्यमशील सोच, अवसर पहचान और नवाचार के मूल सिद्धांतों को समझें"
+        },
+        "ar": {
+          "name": "العقلية الريادية",
+          "description": "اكتشف جوهر ريادة الأعمال بما في ذلك التعرّف على الفرص والإبداع والابتكار والسمات والمهارات الريادية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-entrepreneurship",
+          "translations": {
+            "en": {
+              "name": "What Is Entrepreneurship",
+              "description": "An introduction to entrepreneurship as a discipline, examining how entrepreneurs create value by organizing resources to pursue opportunities under conditions of uncertainty.",
+              "keyConcepts": [
+                "definition of entrepreneurship",
+                "types of entrepreneurs",
+                "intrapreneurship",
+                "entrepreneurial ecosystem",
+                "value creation"
+              ]
+            },
+            "ru": {
+              "name": "Что такое предпринимательство",
+              "description": "Введение в предпринимательство как дисциплину: как предприниматели создают ценность, организуя ресурсы для использования возможностей в условиях неопределённости.",
+              "keyConcepts": [
+                "определение предпринимательства",
+                "типы предпринимателей",
+                "интрапренёрство",
+                "предпринимательская экосистема",
+                "создание ценности"
+              ]
+            },
+            "zh": {
+              "name": "什么是创业",
+              "description": "创业学科入门，探讨创业者如何在不确定条件下组织资源、把握机会并创造价值。",
+              "keyConcepts": [
+                "创业定义",
+                "创业者类型",
+                "内部创业",
+                "创业生态系统",
+                "价值创造"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es el emprendimiento?",
+              "description": "Introducción al emprendimiento como disciplina, examinando cómo los emprendedores crean valor organizando recursos para aprovechar oportunidades en condiciones de incertidumbre",
+              "keyConcepts": [
+                "definición de emprendimiento",
+                "tipos de emprendedores",
+                "intraemprendimiento",
+                "ecosistema emprendedor",
+                "creación de valor"
+              ]
+            },
+            "de": {
+              "name": "Was ist Unternehmertum?",
+              "description": "Eine Einführung in das Unternehmertum als Disziplin: wie Gründer Wert schaffen, indem sie Ressourcen organisieren, um Chancen unter Unsicherheit zu nutzen.",
+              "keyConcepts": [
+                "Definition von Unternehmertum",
+                "Arten von Unternehmern",
+                "Intrapreneurship",
+                "Unternehmerisches Ökosystem",
+                "Wertschöpfung"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que l'entrepreneuriat ?",
+              "description": "La définition de l'entrepreneuriat, les différents types d'entrepreneurs et le rôle de l'innovation dans la création de valeur",
+              "keyConcepts": [
+                "définition de l'entrepreneuriat",
+                "types d'entrepreneurs",
+                "intrapreneuriat",
+                "écosystème entrepreneurial",
+                "création de valeur"
+              ]
+            },
+            "ja": {
+              "name": "起業家精神とは",
+              "description": "起業家精神の定義、歴史的変遷、社会経済における起業の役割を理解する",
+              "keyConcepts": [
+                "起業家精神の定義",
+                "起業家の種類",
+                "社内起業",
+                "起業エコシステム",
+                "価値創造"
+              ]
+            },
+            "cs": {
+              "name": "Co je podnikání",
+              "description": "Úvod do podnikání jako disciplíny, zkoumající, jak podnikatelé vytvářejí hodnotu organizováním zdrojů k využití příležitostí v podmínkách nejistoty",
+              "keyConcepts": [
+                "definice podnikání",
+                "typy podnikatelů",
+                "vnitropodnikání",
+                "podnikatelský ekosystém",
+                "tvorba hodnoty"
+              ]
+            },
+            "hi": {
+              "name": "उद्यमिता क्या है",
+              "description": "उद्यमिता की परिभाषा, उद्यमी की विशेषताओं और उद्यमिता के प्रकारों को समझें",
+              "keyConcepts": [
+                "उद्यमिता की परिभाषा",
+                "उद्यमियों के प्रकार",
+                "आंतरिक उद्यमिता",
+                "उद्यमशीलता पारिस्थितिकी",
+                "मूल्य सृजन"
+              ]
+            },
+            "ar": {
+              "name": "ما هي ريادة الأعمال",
+              "description": "تعرّف على مفهوم ريادة الأعمال وأنواعها وكيف يصنع رواد الأعمال القيمة ويدفعون عجلة الابتكار والنمو الاقتصادي.",
+              "keyConcepts": [
+                "تعريف ريادة الأعمال",
+                "أنواع رواد الأعمال",
+                "ريادة الأعمال الداخلية",
+                "منظومة ريادة الأعمال",
+                "خلق القيمة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "definition of entrepreneurship",
+            "types of entrepreneurs",
+            "intrapreneurship",
+            "entrepreneurial ecosystem",
+            "value creation"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "opportunity-recognition",
+          "translations": {
+            "en": {
+              "name": "Opportunity Recognition",
+              "description": "Learn how entrepreneurs identify gaps in the market and transform unmet needs into viable business opportunities through systematic observation and analysis.",
+              "keyConcepts": [
+                "market gaps",
+                "pain points",
+                "trend analysis",
+                "problem-solution fit",
+                "opportunity evaluation"
+              ]
+            },
+            "ru": {
+              "name": "Распознавание возможностей",
+              "description": "Узнайте, как предприниматели выявляют рыночные пробелы и превращают неудовлетворённые потребности в жизнеспособные бизнес-возможности посредством систематического наблюдения и анализа.",
+              "keyConcepts": [
+                "рыночные ниши",
+                "болевые точки",
+                "анализ трендов",
+                "соответствие проблемы и решения",
+                "оценка возможностей"
+              ]
+            },
+            "zh": {
+              "name": "机会识别",
+              "description": "学习创业者如何通过系统性观察和分析发现市场缺口，并将未满足的需求转化为可行的商业机会。",
+              "keyConcepts": [
+                "市场缺口",
+                "痛点",
+                "趋势分析",
+                "问题-解决方案匹配",
+                "机会评估"
+              ]
+            },
+            "es": {
+              "name": "Reconocimiento de oportunidades",
+              "description": "Aprenda cómo los emprendedores identifican brechas en el mercado y transforman necesidades insatisfechas en oportunidades de negocio viables mediante la observación y el análisis sistemáticos",
+              "keyConcepts": [
+                "brechas de mercado",
+                "puntos de dolor",
+                "análisis de tendencias",
+                "ajuste problema-solución",
+                "evaluación de oportunidades"
+              ]
+            },
+            "de": {
+              "name": "Chancenerkennung",
+              "description": "Erfahren Sie, wie Unternehmer Marktlücken identifizieren und unerfüllte Bedürfnisse durch systematische Beobachtung und Analyse in tragfähige Geschäftsmöglichkeiten verwandeln.",
+              "keyConcepts": [
+                "Marktlücken",
+                "Schmerzpunkte",
+                "Trendanalyse",
+                "Problem-Lösungs-Fit",
+                "Chancenbewertung"
+              ]
+            },
+            "fr": {
+              "name": "Identifier les opportunités",
+              "description": "Les méthodes pour repérer les opportunités d'affaires : observation des besoins non satisfaits, tendances du marché et résolution de problèmes",
+              "keyConcepts": [
+                "lacunes du marché",
+                "points de douleur",
+                "analyse des tendances",
+                "adéquation problème-solution",
+                "évaluation des opportunités"
+              ]
+            },
+            "ja": {
+              "name": "起業家の特質と能力",
+              "description": "成功する起業家に共通する資質、スキル、行動パターンを分析する",
+              "keyConcepts": [
+                "市場ギャップ",
+                "ペインポイント",
+                "トレンド分析",
+                "問題と解決策の適合",
+                "機会評価"
+              ]
+            },
+            "cs": {
+              "name": "Rozpoznání příležitostí",
+              "description": "Naučte se, jak podnikatelé identifikují mezery na trhu a přeměňují nenaplněné potřeby na životaschopné podnikatelské příležitosti systematickým pozorováním a analýzou",
+              "keyConcepts": [
+                "mezery na trhu",
+                "bolestivé body",
+                "analýza trendů",
+                "shoda problému a řešení",
+                "hodnocení příležitostí"
+              ]
+            },
+            "hi": {
+              "name": "अवसर पहचान",
+              "description": "बाज़ार अवसरों की पहचान, मूल्यांकन और सत्यापन करना सीखें",
+              "keyConcepts": [
+                "बाज़ार अंतराल",
+                "दर्द बिंदु",
+                "प्रवृत्ति विश्लेषण",
+                "समस्या-समाधान अनुकूलता",
+                "अवसर मूल्यांकन"
+              ]
+            },
+            "ar": {
+              "name": "التعرّف على الفرص",
+              "description": "تعلّم كيفية اكتشاف الفرص التجارية من خلال تحليل الاحتياجات غير الملباة والاتجاهات السوقية والتغيرات التكنولوجية.",
+              "keyConcepts": [
+                "فجوات السوق",
+                "نقاط الألم",
+                "تحليل الاتجاهات",
+                "ملاءمة المشكلة والحل",
+                "تقييم الفرص"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "market gaps",
+            "pain points",
+            "trend analysis",
+            "problem-solution fit",
+            "opportunity evaluation"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "creativity-and-innovation",
+          "translations": {
+            "en": {
+              "name": "Creativity & Innovation",
+              "description": "Explore the role of creative thinking in entrepreneurship and learn structured frameworks for generating novel ideas and fostering a culture of innovation.",
+              "keyConcepts": [
+                "design thinking",
+                "brainstorming techniques",
+                "disruptive innovation",
+                "incremental vs radical innovation",
+                "creative problem solving"
+              ]
+            },
+            "ru": {
+              "name": "Креативность и инновации",
+              "description": "Исследуйте роль творческого мышления в предпринимательстве и изучите структурированные методы генерации новых идей и формирования культуры инноваций.",
+              "keyConcepts": [
+                "дизайн-мышление",
+                "техники мозгового штурма",
+                "подрывная инновация",
+                "инкрементальные и радикальные инновации",
+                "творческое решение проблем"
+              ]
+            },
+            "zh": {
+              "name": "创造力与创新",
+              "description": "探索创造性思维在创业中的作用，学习用于产生新颖创意和培养创新文化的结构化框架。",
+              "keyConcepts": [
+                "设计思维",
+                "头脑风暴技巧",
+                "颠覆性创新",
+                "渐进式与激进式创新",
+                "创造性问题解决"
+              ]
+            },
+            "es": {
+              "name": "Creatividad e innovación",
+              "description": "Explore el papel del pensamiento creativo en el emprendimiento y aprenda marcos estructurados para generar ideas novedosas y fomentar una cultura de innovación",
+              "keyConcepts": [
+                "pensamiento de diseño",
+                "técnicas de lluvia de ideas",
+                "innovación disruptiva",
+                "innovación incremental vs radical",
+                "resolución creativa de problemas"
+              ]
+            },
+            "de": {
+              "name": "Kreativität und Innovation",
+              "description": "Erkunden Sie die Rolle kreativen Denkens im Unternehmertum und erlernen Sie strukturierte Methoden zur Ideengenerierung und zur Förderung einer Innovationskultur.",
+              "keyConcepts": [
+                "Design Thinking",
+                "Brainstorming-Techniken",
+                "disruptive Innovation",
+                "inkrementelle vs. radikale Innovation",
+                "kreative Problemlösung"
+              ]
+            },
+            "fr": {
+              "name": "Créativité et pensée design",
+              "description": "Les techniques de créativité — brainstorming, pensée latérale, design thinking — appliquées à la génération et au raffinement d'idées d'entreprise",
+              "keyConcepts": [
+                "design thinking",
+                "techniques de brainstorming",
+                "innovation de rupture",
+                "innovation incrémentale vs radicale",
+                "résolution créative de problèmes"
+              ]
+            },
+            "ja": {
+              "name": "イノベーションの種類",
+              "description": "漸進的イノベーション、破壊的イノベーション、ビジネスモデルイノベーションの違いを学ぶ",
+              "keyConcepts": [
+                "デザイン思考",
+                "ブレインストーミング技法",
+                "破壊的イノベーション",
+                "漸進的イノベーションと急進的イノベーション",
+                "創造的問題解決"
+              ]
+            },
+            "cs": {
+              "name": "Kreativita a inovace",
+              "description": "Prozkoumejte roli kreativního myšlení v podnikání a naučte se strukturované rámce pro generování nových nápadů a podporu kultury inovací",
+              "keyConcepts": [
+                "designové myšlení",
+                "techniky brainstormingu",
+                "disruptivní inovace",
+                "inkrementální vs. radikální inovace",
+                "kreativní řešení problémů"
+              ]
+            },
+            "hi": {
+              "name": "रचनात्मकता और नवाचार",
+              "description": "रचनात्मक सोच, नवाचार प्रक्रियाओं और डिज़ाइन थिंकिंग को समझें",
+              "keyConcepts": [
+                "डिज़ाइन थिंकिंग",
+                "विचार-मंथन तकनीकें",
+                "विघटनकारी नवाचार",
+                "क्रमिक बनाम मौलिक नवाचार",
+                "रचनात्मक समस्या समाधान"
+              ]
+            },
+            "ar": {
+              "name": "الإبداع والابتكار",
+              "description": "استكشف تقنيات التفكير الإبداعي وأنواع الابتكار ودور الإبداع في تطوير حلول جديدة ونماذج أعمال مبتكرة.",
+              "keyConcepts": [
+                "التفكير التصميمي",
+                "تقنيات العصف الذهني",
+                "الابتكار التخريبي",
+                "الابتكار التدريجي مقابل الجذري",
+                "حل المشكلات الإبداعي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "design thinking",
+            "brainstorming techniques",
+            "disruptive innovation",
+            "incremental vs radical innovation",
+            "creative problem solving"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "entrepreneurial-traits",
+          "translations": {
+            "en": {
+              "name": "Entrepreneurial Traits & Skills",
+              "description": "Examine the key personal characteristics, habits, and learnable skills that research has linked to entrepreneurial success, including resilience, risk tolerance, and adaptability.",
+              "keyConcepts": [
+                "risk tolerance",
+                "resilience",
+                "growth mindset",
+                "self-efficacy",
+                "adaptability"
+              ]
+            },
+            "ru": {
+              "name": "Черты и навыки предпринимателя",
+              "description": "Изучите ключевые личностные качества, привычки и навыки, которые исследования связывают с предпринимательским успехом, включая устойчивость, терпимость к риску и адаптивность.",
+              "keyConcepts": [
+                "толерантность к риску",
+                "устойчивость",
+                "мышление роста",
+                "самоэффективность",
+                "адаптивность"
+              ]
+            },
+            "zh": {
+              "name": "创业者特质与技能",
+              "description": "研究与创业成功相关的关键个人特质、习惯和可学习技能，包括韧性、风险承受力和适应能力。",
+              "keyConcepts": [
+                "风险承受力",
+                "韧性",
+                "成长型思维",
+                "自我效能感",
+                "适应性"
+              ]
+            },
+            "es": {
+              "name": "Rasgos y habilidades del emprendedor",
+              "description": "Examine las características personales clave, los hábitos y las habilidades adquiribles que la investigación vincula con el éxito emprendedor, incluyendo la resiliencia, la tolerancia al riesgo y la adaptabilidad",
+              "keyConcepts": [
+                "tolerancia al riesgo",
+                "resiliencia",
+                "mentalidad de crecimiento",
+                "autoeficacia",
+                "adaptabilidad"
+              ]
+            },
+            "de": {
+              "name": "Unternehmerische Eigenschaften und Fähigkeiten",
+              "description": "Untersuchen Sie die persönlichen Merkmale, Gewohnheiten und erlernbaren Fähigkeiten, die die Forschung mit unternehmerischem Erfolg verbindet, darunter Resilienz, Risikobereitschaft und Anpassungsfähigkeit.",
+              "keyConcepts": [
+                "Risikobereitschaft",
+                "Resilienz",
+                "Wachstumsdenken",
+                "Selbstwirksamkeit",
+                "Anpassungsfähigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Prise de risque et résilience",
+              "description": "La gestion du risque entrepreneurial, l'apprentissage par l'échec et le développement de la résilience face aux revers inévitables",
+              "keyConcepts": [
+                "tolérance au risque",
+                "résilience",
+                "état d'esprit de croissance",
+                "auto-efficacité",
+                "adaptabilité"
+              ]
+            },
+            "ja": {
+              "name": "リスクと不確実性",
+              "description": "起業に伴うリスクの種類と不確実性に対処する方法を理解する",
+              "keyConcepts": [
+                "リスク許容度",
+                "レジリエンス",
+                "成長マインドセット",
+                "自己効力感",
+                "適応力"
+              ]
+            },
+            "cs": {
+              "name": "Podnikatelské vlastnosti a dovednosti",
+              "description": "Prozkoumejte klíčové osobnostní rysy, návyky a naučitelné dovednosti, které výzkum spojuje s podnikatelským úspěchem, včetně odolnosti, tolerance k riziku a adaptability",
+              "keyConcepts": [
+                "tolerance rizika",
+                "odolnost",
+                "růstové myšlení",
+                "sebevědomí ve vlastní schopnosti",
+                "přizpůsobivost"
+              ]
+            },
+            "hi": {
+              "name": "उद्यमशील गुण",
+              "description": "सफल उद्यमियों के प्रमुख गुणों, मानसिकता और लचीलेपन को समझें",
+              "keyConcepts": [
+                "जोखिम सहनशीलता",
+                "लचीलापन",
+                "विकास मानसिकता",
+                "आत्म-प्रभावकारिता",
+                "अनुकूलनशीलता"
+              ]
+            },
+            "ar": {
+              "name": "السمات والمهارات الريادية",
+              "description": "تعرّف على السمات الشخصية والمهارات الأساسية لرائد الأعمال الناجح بما في ذلك المرونة والمجازفة المحسوبة والقيادة.",
+              "keyConcepts": [
+                "تحمّل المخاطر",
+                "المرونة",
+                "عقلية النمو",
+                "الكفاءة الذاتية",
+                "القدرة على التكيف"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "risk tolerance",
+            "resilience",
+            "growth mindset",
+            "self-efficacy",
+            "adaptability"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "ideation-and-validation",
+      "translations": {
+        "en": {
+          "name": "Ideation & Validation",
+          "description": "Systematic methods for generating promising business ideas, testing assumptions with real customers, and building a minimum viable product"
+        },
+        "ru": {
+          "name": "Генерация идей и валидация",
+          "description": "Систематические методы генерации перспективных бизнес-идей, проверки гипотез с реальными клиентами и создания минимально жизнеспособного продукта"
+        },
+        "zh": {
+          "name": "创意构思与验证",
+          "description": "系统性地生成有前景的商业创意、通过真实客户检验假设，以及构建最小可行产品的方法"
+        },
+        "es": {
+          "name": "Ideación y validación",
+          "description": "Métodos sistemáticos para generar ideas de negocio prometedoras, validar supuestos con clientes reales y construir un producto mínimo viable"
+        },
+        "de": {
+          "name": "Ideenfindung und Validierung",
+          "description": "Systematische Methoden zur Entwicklung vielversprechender Geschäftsideen, zur Überprüfung von Annahmen mit realen Kunden und zum Aufbau eines Minimum Viable Product"
+        },
+        "fr": {
+          "name": "Du concept au modèle économique",
+          "description": "La transformation d'une idée en modèle économique viable : proposition de valeur, segments de clientèle et Business Model Canvas"
+        },
+        "ja": {
+          "name": "ビジネスアイデアの発見と検証",
+          "description": "市場機会の発見、アイデアの検証、顧客開発のプロセスを体系的に学ぶ"
+        },
+        "cs": {
+          "name": "Tvorba nápadů a validace",
+          "description": "Systematické metody generování perspektivních podnikatelských nápadů, testování předpokladů se skutečnými zákazníky a vytváření minimálního životaschopného produktu"
+        },
+        "hi": {
+          "name": "विचार और सत्यापन",
+          "description": "व्यापारिक विचार उत्पन्न करना, बाज़ार अनुसंधान करना और विचारों का सत्यापन करना सीखें"
+        },
+        "ar": {
+          "name": "توليد الأفكار والتحقق من صلاحيتها",
+          "description": "تعلّم كيفية توليد أفكار تجارية مبتكرة والتحقق من صلاحيتها من خلال بحث السوق واكتشاف العملاء والمنتج الأولي"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "generating-business-ideas",
+          "translations": {
+            "en": {
+              "name": "Generating Business Ideas",
+              "description": "Learn structured approaches to ideation, from identifying personal passions and skills to analyzing industry trends and underserved markets for viable startup concepts.",
+              "keyConcepts": [
+                "ideation frameworks",
+                "problem-first thinking",
+                "industry analysis",
+                "blue ocean strategy",
+                "idea screening"
+              ]
+            },
+            "ru": {
+              "name": "Генерация бизнес-идей",
+              "description": "Изучите структурированные подходы к генерации идей: от определения личных увлечений и навыков до анализа отраслевых тенденций и недостаточно обслуживаемых рынков для поиска жизнеспособных стартап-концепций.",
+              "keyConcepts": [
+                "фреймворки генерации идей",
+                "подход от проблемы",
+                "анализ отрасли",
+                "стратегия голубого океана",
+                "отбор идей"
+              ]
+            },
+            "zh": {
+              "name": "商业创意生成",
+              "description": "学习结构化的创意方法，从识别个人热情和技能到分析行业趋势和服务不足的市场，寻找可行的创业概念。",
+              "keyConcepts": [
+                "创意框架",
+                "问题优先思维",
+                "行业分析",
+                "蓝海战略",
+                "创意筛选"
+              ]
+            },
+            "es": {
+              "name": "Generación de ideas de negocio",
+              "description": "Conozca enfoques estructurados de ideación, desde la identificación de pasiones y habilidades personales hasta el análisis de tendencias industriales y mercados desatendidos",
+              "keyConcepts": [
+                "marcos de ideación",
+                "pensamiento centrado en el problema",
+                "análisis de la industria",
+                "estrategia del océano azul",
+                "filtrado de ideas"
+              ]
+            },
+            "de": {
+              "name": "Geschäftsideen entwickeln",
+              "description": "Erlernen Sie strukturierte Ansätze zur Ideenfindung – von persönlichen Stärken und Interessen bis hin zur Analyse von Branchentrends und unterversorgten Märkten.",
+              "keyConcepts": [
+                "Ideations-Frameworks",
+                "problemorientiertes Denken",
+                "Branchenanalyse",
+                "Blue-Ocean-Strategie",
+                "Ideenbewertung"
+              ]
+            },
+            "fr": {
+              "name": "Le Business Model Canvas",
+              "description": "L'utilisation des neuf blocs du Business Model Canvas pour concevoir, visualiser et itérer sur le modèle économique d'une entreprise",
+              "keyConcepts": [
+                "cadres d'idéation",
+                "approche centrée sur le problème",
+                "analyse sectorielle",
+                "stratégie océan bleu",
+                "sélection d'idées"
+              ]
+            },
+            "ja": {
+              "name": "ビジネス機会の発見",
+              "description": "市場のギャップや未充足ニーズからビジネスチャンスを見出す方法を学ぶ",
+              "keyConcepts": [
+                "アイデア発想フレームワーク",
+                "問題起点の思考",
+                "業界分析",
+                "ブルーオーシャン戦略",
+                "アイデアスクリーニング"
+              ]
+            },
+            "cs": {
+              "name": "Generování podnikatelských nápadů",
+              "description": "Naučte se strukturované přístupy k tvorbě nápadů, od identifikace osobních vášní a dovedností po analýzu oborových trendů a nedostatečně obsluhovaných trhů",
+              "keyConcepts": [
+                "rámce pro tvorbu nápadů",
+                "myšlení orientované na problém",
+                "analýza odvětví",
+                "strategie modrého oceánu",
+                "screening nápadů"
+              ]
+            },
+            "hi": {
+              "name": "व्यापारिक विचार उत्पन्न करना",
+              "description": "ब्रेनस्टॉर्मिंग, समस्या-समाधान और व्यापारिक विचार उत्पन्न करने की तकनीकें सीखें",
+              "keyConcepts": [
+                "विचार निर्माण ढाँचे",
+                "समस्या-प्रथम सोच",
+                "उद्योग विश्लेषण",
+                "नीला महासागर रणनीति",
+                "विचार छानबीन"
+              ]
+            },
+            "ar": {
+              "name": "توليد الأفكار التجارية",
+              "description": "تعلّم أساليب منهجية لتوليد أفكار تجارية مبتكرة مثل العصف الذهني وتحليل المشكلات والتفكير التصميمي.",
+              "keyConcepts": [
+                "أطر توليد الأفكار",
+                "التفكير من المشكلة أولاً",
+                "تحليل القطاع",
+                "استراتيجية المحيط الأزرق",
+                "فرز الأفكار"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "ideation frameworks",
+            "problem-first thinking",
+            "industry analysis",
+            "blue ocean strategy",
+            "idea screening"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "market-research",
+          "translations": {
+            "en": {
+              "name": "Market Research",
+              "description": "Understand how to gather and analyze data about your target market, including market size estimation, competitor landscape mapping, and identifying customer segments.",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "primary vs secondary research",
+                "competitive analysis",
+                "customer segmentation",
+                "market sizing"
+              ]
+            },
+            "ru": {
+              "name": "Исследование рынка",
+              "description": "Поймите, как собирать и анализировать данные о целевом рынке, включая оценку объёма рынка, картирование конкурентной среды и определение клиентских сегментов.",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "первичное и вторичное исследование",
+                "конкурентный анализ",
+                "сегментация клиентов",
+                "оценка объёма рынка"
+              ]
+            },
+            "zh": {
+              "name": "市场调研",
+              "description": "了解如何收集和分析目标市场数据，包括市场规模估算、竞争格局分析和客户细分识别。",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "一手与二手调研",
+                "竞争分析",
+                "客户细分",
+                "市场规模估算"
+              ]
+            },
+            "es": {
+              "name": "Investigación de mercado",
+              "description": "Comprenda cómo recopilar y analizar datos sobre su mercado objetivo, incluyendo la estimación del tamaño de mercado, el mapeo competitivo y la identificación de segmentos de clientes",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "investigación primaria vs secundaria",
+                "análisis competitivo",
+                "segmentación de clientes",
+                "dimensionamiento del mercado"
+              ]
+            },
+            "de": {
+              "name": "Marktforschung",
+              "description": "Verstehen Sie, wie Sie Daten über Ihren Zielmarkt sammeln und analysieren, einschließlich Marktgrößenschätzung, Wettbewerbsanalyse und Kundensegmentierung.",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "Primär- vs. Sekundärforschung",
+                "Wettbewerbsanalyse",
+                "Kundensegmentierung",
+                "Marktgrößenbestimmung"
+              ]
+            },
+            "fr": {
+              "name": "Proposition de valeur",
+              "description": "La formulation d'une proposition de valeur unique qui résout un problème client réel et se différencie de la concurrence existante",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "recherche primaire vs secondaire",
+                "analyse concurrentielle",
+                "segmentation clients",
+                "dimensionnement du marché"
+              ]
+            },
+            "ja": {
+              "name": "リーンスタートアップ手法",
+              "description": "仮説検証、MVP（最小実用製品）、ピボットなどリーン手法の核心を理解する",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "一次調査と二次調査",
+                "競合分析",
+                "顧客セグメンテーション",
+                "市場規模推定"
+              ]
+            },
+            "cs": {
+              "name": "Průzkum trhu",
+              "description": "Pochopte, jak shromažďovat a analyzovat data o cílovém trhu, včetně odhadu velikosti trhu, mapování konkurenčního prostředí a identifikace zákaznických segmentů",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "primární vs. sekundární výzkum",
+                "konkurenční analýza",
+                "segmentace zákazníků",
+                "určení velikosti trhu"
+              ]
+            },
+            "hi": {
+              "name": "बाज़ार अनुसंधान",
+              "description": "बाज़ार आकार, लक्षित दर्शक और उद्योग विश्लेषण करना सीखें",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "प्राथमिक बनाम द्वितीयक शोध",
+                "प्रतिस्पर्धी विश्लेषण",
+                "ग्राहक विभाजन",
+                "बाज़ार आकार निर्धारण"
+              ]
+            },
+            "ar": {
+              "name": "بحث السوق",
+              "description": "أجرِ بحثاً سوقياً لفهم حجم السوق والمنافسة والاتجاهات واحتياجات العملاء المستهدفين.",
+              "keyConcepts": [
+                "TAM SAM SOM",
+                "البحث الأولي مقابل الثانوي",
+                "التحليل التنافسي",
+                "تجزئة العملاء",
+                "تحديد حجم السوق"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "TAM SAM SOM",
+            "primary vs secondary research",
+            "competitive analysis",
+            "customer segmentation",
+            "market sizing"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "customer-discovery",
+          "translations": {
+            "en": {
+              "name": "Customer Discovery",
+              "description": "Master the lean startup practice of getting out of the building to interview potential customers, validate assumptions, and iterate on your understanding of the problem.",
+              "keyConcepts": [
+                "customer interviews",
+                "jobs to be done",
+                "lean startup methodology",
+                "hypothesis testing",
+                "pivot or persevere"
+              ]
+            },
+            "ru": {
+              "name": "Исследование клиентов",
+              "description": "Освойте практику бережливого стартапа: выходите к потенциальным клиентам, проводите интервью, проверяйте гипотезы и итеративно углубляйте понимание проблемы.",
+              "keyConcepts": [
+                "интервью с клиентами",
+                "задачи для выполнения",
+                "методология бережливого стартапа",
+                "проверка гипотез",
+                "разворот или настойчивость"
+              ]
+            },
+            "zh": {
+              "name": "客户发现",
+              "description": "掌握精益创业中走出办公室、访谈潜在客户、验证假设并迭代优化对问题理解的实践方法。",
+              "keyConcepts": [
+                "客户访谈",
+                "待完成任务",
+                "精益创业方法",
+                "假设验证",
+                "转型或坚持"
+              ]
+            },
+            "es": {
+              "name": "Descubrimiento de clientes",
+              "description": "Domine la práctica del lean startup de salir a entrevistar clientes potenciales, validar supuestos e iterar su comprensión del problema",
+              "keyConcepts": [
+                "entrevistas con clientes",
+                "trabajos por hacer",
+                "metodología lean startup",
+                "prueba de hipótesis",
+                "pivotar o perseverar"
+              ]
+            },
+            "de": {
+              "name": "Kundenerforschung",
+              "description": "Meistern Sie die Lean-Startup-Praxis: Gehen Sie hinaus, befragen Sie potenzielle Kunden, validieren Sie Annahmen und verfeinern Sie Ihr Problemverständnis iterativ.",
+              "keyConcepts": [
+                "Kundeninterviews",
+                "Jobs-to-be-Done",
+                "Lean-Startup-Methodik",
+                "Hypothesentest",
+                "Pivot oder Durchhalten"
+              ]
+            },
+            "fr": {
+              "name": "Segmentation de la clientèle et personas",
+              "description": "L'identification et la caractérisation des segments de clientèle cibles par la création de personas détaillés fondés sur la recherche",
+              "keyConcepts": [
+                "entretiens clients",
+                "jobs to be done",
+                "méthodologie lean startup",
+                "test d'hypothèses",
+                "pivoter ou persévérer"
+              ]
+            },
+            "ja": {
+              "name": "顧客開発",
+              "description": "顧客インタビュー、ペルソナ設計、問題・解決フィットの検証方法を学ぶ",
+              "keyConcepts": [
+                "顧客インタビュー",
+                "ジョブ理論",
+                "リーンスタートアップ方法論",
+                "仮説検証",
+                "ピボットか継続か"
+              ]
+            },
+            "cs": {
+              "name": "Objevování zákazníků",
+              "description": "Osvojte si metodu lean startupu — jít ven za zákazníky, vést rozhovory, validovat předpoklady a iterovat pochopení problému",
+              "keyConcepts": [
+                "rozhovory se zákazníky",
+                "úkoly k vyřešení",
+                "metodologie lean startup",
+                "testování hypotéz",
+                "pivot nebo vytrvat"
+              ]
+            },
+            "hi": {
+              "name": "ग्राहक खोज",
+              "description": "ग्राहक साक्षात्कार, सर्वेक्षण और ग्राहक विकास प्रक्रिया सीखें",
+              "keyConcepts": [
+                "ग्राहक साक्षात्कार",
+                "किए जाने वाले कार्य",
+                "लीन स्टार्टअप पद्धति",
+                "परिकल्पना परीक्षण",
+                "दिशा बदलें या डटे रहें"
+              ]
+            },
+            "ar": {
+              "name": "اكتشاف العملاء",
+              "description": "طبّق منهجية اكتشاف العملاء للتحقق من فرضياتك حول المشكلة والحل من خلال المقابلات والتجارب.",
+              "keyConcepts": [
+                "مقابلات العملاء",
+                "المهام المطلوب إنجازها",
+                "منهجية الشركة الناشئة الرشيقة",
+                "اختبار الفرضيات",
+                "التحول أو المثابرة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "customer interviews",
+            "jobs to be done",
+            "lean startup methodology",
+            "hypothesis testing",
+            "pivot or persevere"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "minimum-viable-product",
+          "translations": {
+            "en": {
+              "name": "Minimum Viable Product",
+              "description": "Learn how to build the simplest version of your product that delivers core value to early adopters, enabling rapid learning through the build-measure-learn feedback loop.",
+              "keyConcepts": [
+                "MVP definition",
+                "build-measure-learn loop",
+                "early adopters",
+                "rapid prototyping",
+                "validated learning"
+              ]
+            },
+            "ru": {
+              "name": "Минимально жизнеспособный продукт",
+              "description": "Узнайте, как создать простейшую версию продукта, которая приносит ключевую ценность ранним пользователям и обеспечивает быстрое обучение через цикл «создай — измерь — учись».",
+              "keyConcepts": [
+                "определение MVP",
+                "цикл создание-измерение-обучение",
+                "ранние последователи",
+                "быстрое прототипирование",
+                "подтверждённое обучение"
+              ]
+            },
+            "zh": {
+              "name": "最小可行产品",
+              "description": "学习如何构建产品的最简版本，为早期用户提供核心价值，并通过「构建—衡量—学习」反馈循环实现快速学习。",
+              "keyConcepts": [
+                "MVP定义",
+                "构建-衡量-学习循环",
+                "早期采用者",
+                "快速原型制作",
+                "经验证的学习"
+              ]
+            },
+            "es": {
+              "name": "Producto mínimo viable",
+              "description": "Aprenda a construir la versión más simple de su producto que entregue valor esencial a los primeros usuarios, permitiendo un aprendizaje rápido mediante el ciclo construir-medir-aprender",
+              "keyConcepts": [
+                "definición de MVP",
+                "ciclo construir-medir-aprender",
+                "adoptadores tempranos",
+                "prototipado rápido",
+                "aprendizaje validado"
+              ]
+            },
+            "de": {
+              "name": "Minimum Viable Product",
+              "description": "Lernen Sie, die einfachste Version Ihres Produkts zu bauen, die frühen Nutzern einen Kernwert bietet und schnelles Lernen im Build-Measure-Learn-Zyklus ermöglicht.",
+              "keyConcepts": [
+                "MVP-Definition",
+                "Build-Measure-Learn-Zyklus",
+                "Early Adopters",
+                "Rapid Prototyping",
+                "validiertes Lernen"
+              ]
+            },
+            "fr": {
+              "name": "Sources de revenus et tarification",
+              "description": "Les différents modèles de revenus — abonnement, freemium, marketplace, vente directe — et les stratégies de tarification pour les startups",
+              "keyConcepts": [
+                "définition du MVP",
+                "boucle construire-mesurer-apprendre",
+                "premiers adoptants",
+                "prototypage rapide",
+                "apprentissage validé"
+              ]
+            },
+            "ja": {
+              "name": "市場調査と分析",
+              "description": "TAM・SAM・SOMの算出、競合分析、業界動向の調査手法を習得する",
+              "keyConcepts": [
+                "MVPの定義",
+                "構築・計測・学習ループ",
+                "アーリーアダプター",
+                "ラピッドプロトタイピング",
+                "検証済み学習"
+              ]
+            },
+            "cs": {
+              "name": "Minimální životaschopný produkt",
+              "description": "Naučte se vytvořit nejjednodušší verzi produktu, která přináší základní hodnotu prvním uživatelům a umožňuje rychlé učení ve zpětnovazební smyčce vyrob-měř-uč se",
+              "keyConcepts": [
+                "definice MVP",
+                "smyčka stavět-měřit-učit se",
+                "raní osvojitelé",
+                "rychlé prototypování",
+                "validované učení"
+              ]
+            },
+            "hi": {
+              "name": "न्यूनतम व्यवहार्य उत्पाद",
+              "description": "MVP बनाना, परीक्षण करना और प्रतिक्रिया से सीखने की प्रक्रिया को समझें",
+              "keyConcepts": [
+                "MVP परिभाषा",
+                "निर्माण-माप-सीख चक्र",
+                "प्रारंभिक अपनाने वाले",
+                "तीव्र प्रोटोटाइपिंग",
+                "मान्य शिक्षण"
+              ]
+            },
+            "ar": {
+              "name": "المنتج الأولي القابل للتطبيق",
+              "description": "صمّم واختبر منتجاً أولياً بأقل الموارد لاختبار الفرضيات الأساسية وجمع ردود فعل العملاء الحقيقية.",
+              "keyConcepts": [
+                "تعريف المنتج الأدنى القابل للتطبيق",
+                "حلقة البناء-القياس-التعلم",
+                "المتبنون الأوائل",
+                "النمذجة السريعة",
+                "التعلم المُتحقق منه"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "MVP definition",
+            "build-measure-learn loop",
+            "early adopters",
+            "rapid prototyping",
+            "validated learning"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "business-models-and-strategy",
+      "translations": {
+        "en": {
+          "name": "Business Models & Strategy",
+          "description": "Design and articulate how your venture creates, delivers, and captures value using proven strategic frameworks"
+        },
+        "ru": {
+          "name": "Бизнес-модели и стратегия",
+          "description": "Разработайте и сформулируйте, как ваш проект создаёт, доставляет и извлекает ценность, используя проверенные стратегические инструменты"
+        },
+        "zh": {
+          "name": "商业模式与战略",
+          "description": "运用成熟的战略框架设计并阐述您的企业如何创造、传递和获取价值"
+        },
+        "es": {
+          "name": "Modelos de negocio y estrategia",
+          "description": "Diseñe y articule cómo su empresa crea, entrega y captura valor utilizando marcos estratégicos probados"
+        },
+        "de": {
+          "name": "Geschäftsmodelle und Strategie",
+          "description": "Gestalten und formulieren Sie, wie Ihr Unternehmen Wert schafft, liefert und sichert – mithilfe bewährter strategischer Rahmenwerke"
+        },
+        "fr": {
+          "name": "Validation et développement client",
+          "description": "Les méthodes lean pour valider les hypothèses commerciales avant d'investir massivement : MVP, tests et itérations"
+        },
+        "ja": {
+          "name": "ビジネスモデルと計画",
+          "description": "ビジネスモデルキャンバスを用いたモデル設計と事業計画書の作成方法を学ぶ"
+        },
+        "cs": {
+          "name": "Obchodní modely a strategie",
+          "description": "Navrhněte a formulujte, jak váš podnik vytváří, dodává a zachycuje hodnotu pomocí osvědčených strategických rámců"
+        },
+        "hi": {
+          "name": "व्यापार मॉडल और रणनीति",
+          "description": "व्यापार मॉडल डिज़ाइन, मूल्य प्रस्ताव और प्रतिस्पर्धी रणनीति का अध्ययन करें"
+        },
+        "ar": {
+          "name": "نماذج الأعمال والاستراتيجية",
+          "description": "صمّم نماذج أعمال مستدامة باستخدام مخطط نموذج الأعمال وعرض القيمة ونماذج الإيرادات والتحليل التنافسي"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "business-model-canvas",
+          "translations": {
+            "en": {
+              "name": "Business Model Canvas",
+              "description": "Master the nine building blocks of the Business Model Canvas, a strategic tool that lets you visualize, test, and refine the logic of how your business operates on a single page.",
+              "keyConcepts": [
+                "nine building blocks",
+                "key partners",
+                "key activities",
+                "customer relationships",
+                "channels"
+              ]
+            },
+            "ru": {
+              "name": "Канва бизнес-модели",
+              "description": "Освойте девять блоков канвы бизнес-модели — стратегического инструмента, позволяющего визуализировать, тестировать и совершенствовать логику работы вашего бизнеса на одной странице.",
+              "keyConcepts": [
+                "девять строительных блоков",
+                "ключевые партнёры",
+                "ключевые виды деятельности",
+                "взаимоотношения с клиентами",
+                "каналы"
+              ]
+            },
+            "zh": {
+              "name": "商业模式画布",
+              "description": "掌握商业模式画布的九大构建模块，这一战略工具能让您在一页纸上可视化、测试和优化企业运营逻辑。",
+              "keyConcepts": [
+                "九大构建模块",
+                "关键合作伙伴",
+                "关键活动",
+                "客户关系",
+                "渠道"
+              ]
+            },
+            "es": {
+              "name": "Lienzo de modelo de negocio",
+              "description": "Domine los nueve bloques del Business Model Canvas, una herramienta estratégica que permite visualizar, probar y refinar la lógica operativa de su negocio en una sola página",
+              "keyConcepts": [
+                "nueve bloques",
+                "socios clave",
+                "actividades clave",
+                "relaciones con clientes",
+                "canales"
+              ]
+            },
+            "de": {
+              "name": "Business Model Canvas",
+              "description": "Meistern Sie die neun Bausteine des Business Model Canvas, eines strategischen Werkzeugs zur Visualisierung, Erprobung und Verfeinerung der Geschäftslogik auf einer Seite.",
+              "keyConcepts": [
+                "neun Bausteine",
+                "Schlüsselpartner",
+                "Schlüsselaktivitäten",
+                "Kundenbeziehungen",
+                "Kanäle"
+              ]
+            },
+            "fr": {
+              "name": "La méthodologie Lean Startup",
+              "description": "Le cycle construire-mesurer-apprendre d'Eric Ries pour tester rapidement les hypothèses et pivoter en fonction des retours du marché",
+              "keyConcepts": [
+                "neuf composantes",
+                "partenaires clés",
+                "activités clés",
+                "relations clients",
+                "canaux"
+              ]
+            },
+            "ja": {
+              "name": "ビジネスモデルキャンバス",
+              "description": "9つの構成要素からなるビジネスモデルキャンバスの作成方法を学ぶ",
+              "keyConcepts": [
+                "9つの構成要素",
+                "主要パートナー",
+                "主要活動",
+                "顧客との関係",
+                "チャネル"
+              ]
+            },
+            "cs": {
+              "name": "Business Model Canvas",
+              "description": "Osvojte si devět stavebních bloků Business Model Canvas, strategického nástroje pro vizualizaci, testování a zdokonalení logiky fungování vašeho podniku na jedné stránce",
+              "keyConcepts": [
+                "devět stavebních bloků",
+                "klíčoví partneři",
+                "klíčové aktivity",
+                "vztahy se zákazníky",
+                "kanály"
+              ]
+            },
+            "hi": {
+              "name": "व्यापार मॉडल कैनवास",
+              "description": "व्यापार मॉडल कैनवास के नौ बिल्डिंग ब्लॉक्स को समझें और उपयोग करें",
+              "keyConcepts": [
+                "नौ निर्माण खंड",
+                "प्रमुख भागीदार",
+                "प्रमुख गतिविधियाँ",
+                "ग्राहक संबंध",
+                "चैनल"
+              ]
+            },
+            "ar": {
+              "name": "مخطط نموذج الأعمال",
+              "description": "استخدم مخطط نموذج الأعمال (Business Model Canvas) لتصوّر وتصميم جميع عناصر نموذج عملك التسعة.",
+              "keyConcepts": [
+                "اللبنات التسع",
+                "الشركاء الرئيسيون",
+                "الأنشطة الرئيسية",
+                "علاقات العملاء",
+                "القنوات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "nine building blocks",
+            "key partners",
+            "key activities",
+            "customer relationships",
+            "channels"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "value-proposition",
+          "translations": {
+            "en": {
+              "name": "Value Proposition Design",
+              "description": "Learn to craft a compelling value proposition that clearly communicates why customers should choose your product over alternatives by mapping customer pains, gains, and jobs.",
+              "keyConcepts": [
+                "value proposition canvas",
+                "customer pains",
+                "customer gains",
+                "pain relievers",
+                "gain creators"
+              ]
+            },
+            "ru": {
+              "name": "Разработка ценностного предложения",
+              "description": "Научитесь создавать убедительное ценностное предложение, которое ясно объясняет, почему клиенты должны выбрать ваш продукт, через анализ их болей, выгод и задач.",
+              "keyConcepts": [
+                "канва ценностного предложения",
+                "боли клиента",
+                "выгоды клиента",
+                "обезболивающие",
+                "создатели выгод"
+              ]
+            },
+            "zh": {
+              "name": "价值主张设计",
+              "description": "学习如何通过梳理客户痛点、收益和待完成任务，设计一个令人信服的价值主张，清晰传达客户为什么应该选择你的产品。",
+              "keyConcepts": [
+                "价值主张画布",
+                "客户痛点",
+                "客户收益",
+                "痛点缓解",
+                "收益创造"
+              ]
+            },
+            "es": {
+              "name": "Diseño de la propuesta de valor",
+              "description": "Aprenda a formular una propuesta de valor convincente que comunique claramente por qué los clientes deben elegir su producto, mapeando sus dolores, beneficios y tareas",
+              "keyConcepts": [
+                "lienzo de propuesta de valor",
+                "dolores del cliente",
+                "ganancias del cliente",
+                "aliviadores de dolor",
+                "creadores de ganancias"
+              ]
+            },
+            "de": {
+              "name": "Wertversprechen-Design",
+              "description": "Lernen Sie, ein überzeugendes Wertversprechen zu formulieren, das klar kommuniziert, warum Kunden Ihr Produkt wählen sollten – durch Analyse von Kundenproblemen, Gewinnen und Aufgaben.",
+              "keyConcepts": [
+                "Value Proposition Canvas",
+                "Kundenschmerzen",
+                "Kundengewinne",
+                "Schmerzlinderer",
+                "Gewinnerzeuger"
+              ]
+            },
+            "fr": {
+              "name": "Produit minimum viable (MVP)",
+              "description": "La conception et le lancement d'un MVP pour valider l'adéquation produit-marché avec un investissement minimal de temps et de ressources",
+              "keyConcepts": [
+                "canevas de proposition de valeur",
+                "douleurs du client",
+                "gains du client",
+                "soulageurs de douleurs",
+                "créateurs de gains"
+              ]
+            },
+            "ja": {
+              "name": "価値提案の設計",
+              "description": "顧客の課題を解決する魅力的なバリュープロポジションの作り方を習得する",
+              "keyConcepts": [
+                "バリュープロポジションキャンバス",
+                "顧客の痛み",
+                "顧客の利得",
+                "ペインリリーバー",
+                "ゲインクリエーター"
+              ]
+            },
+            "cs": {
+              "name": "Návrh hodnotové nabídky",
+              "description": "Naučte se vytvořit přesvědčivou hodnotovou nabídku, která jasně komunikuje, proč by zákazníci měli zvolit váš produkt před alternativami, mapováním bolestí, přínosů a úkolů zákazníka",
+              "keyConcepts": [
+                "plátno hodnotové nabídky",
+                "bolesti zákazníka",
+                "přínosy zákazníka",
+                "úlevy od bolesti",
+                "tvůrci přínosů"
+              ]
+            },
+            "hi": {
+              "name": "मूल्य प्रस्ताव",
+              "description": "आकर्षक मूल्य प्रस्ताव बनाना और ग्राहक समस्याओं को हल करना सीखें",
+              "keyConcepts": [
+                "मूल्य प्रस्ताव कैनवास",
+                "ग्राहक की पीड़ा",
+                "ग्राहक के लाभ",
+                "पीड़ा निवारक",
+                "लाभ सृजक"
+              ]
+            },
+            "ar": {
+              "name": "تصميم عرض القيمة",
+              "description": "صمّم عرض قيمة مقنعاً يوضح كيف يحل منتجك أو خدمتك مشكلة العميل بشكل فريد ومميز.",
+              "keyConcepts": [
+                "لوحة عرض القيمة",
+                "آلام العملاء",
+                "مكاسب العملاء",
+                "مسكنات الآلام",
+                "صانعو المكاسب"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "value proposition canvas",
+            "customer pains",
+            "customer gains",
+            "pain relievers",
+            "gain creators"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "revenue-models",
+          "translations": {
+            "en": {
+              "name": "Revenue Models",
+              "description": "Survey the most common ways startups generate income, from subscription and freemium models to marketplace fees, licensing, and advertising-based approaches.",
+              "keyConcepts": [
+                "subscription model",
+                "freemium",
+                "marketplace model",
+                "licensing",
+                "advertising revenue"
+              ]
+            },
+            "ru": {
+              "name": "Модели монетизации",
+              "description": "Обзор наиболее распространённых способов получения дохода стартапами: от подписок и модели freemium до комиссий маркетплейсов, лицензирования и рекламных моделей.",
+              "keyConcepts": [
+                "модель подписки",
+                "фримиум",
+                "модель маркетплейса",
+                "лицензирование",
+                "рекламный доход"
+              ]
+            },
+            "zh": {
+              "name": "收入模式",
+              "description": "概览初创企业最常见的收入方式，从订阅和免费增值模式到市场佣金、许可授权和广告收入模式。",
+              "keyConcepts": [
+                "订阅模式",
+                "免费增值模式",
+                "平台模式",
+                "许可授权",
+                "广告收入"
+              ]
+            },
+            "es": {
+              "name": "Modelos de ingresos",
+              "description": "Conozca las formas más comunes en que las startups generan ingresos: desde suscripciones y freemium hasta comisiones de marketplace, licencias y modelos publicitarios",
+              "keyConcepts": [
+                "modelo de suscripción",
+                "freemium",
+                "modelo de marketplace",
+                "licenciamiento",
+                "ingresos por publicidad"
+              ]
+            },
+            "de": {
+              "name": "Erlösmodelle",
+              "description": "Überblick über die gängigsten Einnahmemodelle von Startups: von Abonnement- und Freemium-Modellen über Marktplatzgebühren bis hin zu Lizenzierung und Werbeeinnahmen.",
+              "keyConcepts": [
+                "Abonnementmodell",
+                "Freemium",
+                "Marktplatzmodell",
+                "Lizenzierung",
+                "Werbeeinnahmen"
+              ]
+            },
+            "fr": {
+              "name": "Entretiens clients et découverte",
+              "description": "Les techniques d'entretien exploratoire pour comprendre les vrais besoins des clients, éviter les biais de confirmation et valider la demande",
+              "keyConcepts": [
+                "modèle d'abonnement",
+                "freemium",
+                "modèle de marketplace",
+                "licence",
+                "revenus publicitaires"
+              ]
+            },
+            "ja": {
+              "name": "収益モデル",
+              "description": "サブスクリプション、フリーミアム、マーケットプレイスなど主要な収益モデルを比較する",
+              "keyConcepts": [
+                "サブスクリプションモデル",
+                "フリーミアム",
+                "マーケットプレイスモデル",
+                "ライセンス",
+                "広告収入"
+              ]
+            },
+            "cs": {
+              "name": "Příjmové modely",
+              "description": "Přehled nejběžnějších způsobů, jakými startupy generují příjmy, od předplatného a freemium modelů po poplatky z tržiště, licencování a reklamní přístupy",
+              "keyConcepts": [
+                "předplatitelský model",
+                "freemium",
+                "model tržiště",
+                "licencování",
+                "příjmy z reklamy"
+              ]
+            },
+            "hi": {
+              "name": "राजस्व मॉडल",
+              "description": "विभिन्न राजस्व मॉडल, मूल्य निर्धारण रणनीतियाँ और आय स्रोतों को समझें",
+              "keyConcepts": [
+                "सदस्यता मॉडल",
+                "फ्रीमियम",
+                "मार्केटप्लेस मॉडल",
+                "लाइसेंसिंग",
+                "विज्ञापन राजस्व"
+              ]
+            },
+            "ar": {
+              "name": "نماذج الإيرادات",
+              "description": "استكشف نماذج الإيرادات المختلفة — الاشتراك والإعلانات والمعاملات والترخيص — واختر الأنسب لمشروعك.",
+              "keyConcepts": [
+                "نموذج الاشتراك",
+                "فريميوم",
+                "نموذج السوق",
+                "الترخيص",
+                "إيرادات الإعلانات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "subscription model",
+            "freemium",
+            "marketplace model",
+            "licensing",
+            "advertising revenue"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "competitive-analysis",
+          "translations": {
+            "en": {
+              "name": "Competitive Analysis",
+              "description": "Learn frameworks for systematically evaluating competitors, understanding your competitive advantages, and positioning your startup to succeed in the marketplace.",
+              "keyConcepts": [
+                "Porter's five forces",
+                "SWOT analysis",
+                "competitive moat",
+                "differentiation strategy",
+                "market positioning"
+              ]
+            },
+            "ru": {
+              "name": "Конкурентный анализ",
+              "description": "Изучите инструменты систематической оценки конкурентов, понимания ваших конкурентных преимуществ и позиционирования стартапа для успеха на рынке.",
+              "keyConcepts": [
+                "пять сил Портера",
+                "SWOT-анализ",
+                "конкурентный ров",
+                "стратегия дифференциации",
+                "позиционирование на рынке"
+              ]
+            },
+            "zh": {
+              "name": "竞争分析",
+              "description": "学习系统评估竞争对手、理解自身竞争优势，并在市场中为初创企业制定成功定位的分析框架。",
+              "keyConcepts": [
+                "波特五力模型",
+                "SWOT分析",
+                "竞争护城河",
+                "差异化战略",
+                "市场定位"
+              ]
+            },
+            "es": {
+              "name": "Análisis competitivo",
+              "description": "Aprenda marcos para evaluar sistemáticamente a los competidores, comprender sus ventajas competitivas y posicionar su startup para el éxito en el mercado",
+              "keyConcepts": [
+                "cinco fuerzas de Porter",
+                "análisis FODA",
+                "foso competitivo",
+                "estrategia de diferenciación",
+                "posicionamiento en el mercado"
+              ]
+            },
+            "de": {
+              "name": "Wettbewerbsanalyse",
+              "description": "Erlernen Sie Rahmenwerke zur systematischen Bewertung von Wettbewerbern, zum Verständnis eigener Wettbewerbsvorteile und zur erfolgreichen Positionierung Ihres Startups im Markt.",
+              "keyConcepts": [
+                "Porters fünf Kräfte",
+                "SWOT-Analyse",
+                "Wettbewerbsgraben",
+                "Differenzierungsstrategie",
+                "Marktpositionierung"
+              ]
+            },
+            "fr": {
+              "name": "Métriques et pivotement",
+              "description": "Les indicateurs clés pour mesurer la traction d'une startup, savoir quand persévérer et quand pivoter vers un nouveau modèle",
+              "keyConcepts": [
+                "cinq forces de Porter",
+                "analyse SWOT",
+                "fossé concurrentiel",
+                "stratégie de différenciation",
+                "positionnement sur le marché"
+              ]
+            },
+            "ja": {
+              "name": "事業計画書の作成",
+              "description": "投資家や銀行向けの効果的な事業計画書の構成と書き方を学ぶ",
+              "keyConcepts": [
+                "ポーターの5フォース",
+                "SWOT分析",
+                "競争優位の堀",
+                "差別化戦略",
+                "市場ポジショニング"
+              ]
+            },
+            "cs": {
+              "name": "Analýza konkurence",
+              "description": "Naučte se rámce pro systematické hodnocení konkurentů, pochopení vašich konkurenčních výhod a pozicování startupu k úspěchu na trhu",
+              "keyConcepts": [
+                "Porterových pět sil",
+                "SWOT analýza",
+                "konkurenční příkop",
+                "diferenciační strategie",
+                "tržní pozicování"
+              ]
+            },
+            "hi": {
+              "name": "प्रतिस्पर्धी विश्लेषण",
+              "description": "प्रतिस्पर्धी परिदृश्य का विश्लेषण और प्रतिस्पर्धात्मक लाभ की पहचान करना सीखें",
+              "keyConcepts": [
+                "पोर्टर के पाँच बल",
+                "SWOT विश्लेषण",
+                "प्रतिस्पर्धी खाई",
+                "विभेदीकरण रणनीति",
+                "बाज़ार स्थिति निर्धारण"
+              ]
+            },
+            "ar": {
+              "name": "التحليل التنافسي",
+              "description": "حلّل المنافسين المباشرين وغير المباشرين وحدد الميزة التنافسية والموقع الاستراتيجي لمشروعك في السوق.",
+              "keyConcepts": [
+                "القوى الخمس لبورتر",
+                "تحليل SWOT",
+                "الخندق التنافسي",
+                "استراتيجية التمايز",
+                "التموضع في السوق"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "Porter's five forces",
+            "SWOT analysis",
+            "competitive moat",
+            "differentiation strategy",
+            "market positioning"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "funding-and-financial-planning",
+      "translations": {
+        "en": {
+          "name": "Funding & Financial Planning",
+          "description": "Navigate the landscape of startup financing, from self-funding and angel investment to venture capital, while building essential financial literacy"
+        },
+        "ru": {
+          "name": "Финансирование и финансовое планирование",
+          "description": "Ориентируйтесь в ландшафте стартап-финансирования — от самофинансирования и бизнес-ангелов до венчурного капитала — одновременно формируя базовую финансовую грамотность"
+        },
+        "zh": {
+          "name": "融资与财务规划",
+          "description": "了解创业融资全景，从自筹资金和天使投资到风险投资，同时建立必要的财务素养"
+        },
+        "es": {
+          "name": "Financiamiento y planificación financiera",
+          "description": "Navegue el panorama del financiamiento de startups, desde la autofinanciación y los ángeles inversores hasta el capital de riesgo, mientras desarrolla competencias financieras esenciales"
+        },
+        "de": {
+          "name": "Finanzierung und Finanzplanung",
+          "description": "Navigieren Sie durch die Startup-Finanzierungslandschaft – von Eigenfinanzierung und Business Angels bis hin zu Venture Capital – und bauen Sie grundlegende Finanzkompetenzen auf"
+        },
+        "fr": {
+          "name": "Financement et aspects financiers",
+          "description": "Les sources de financement, la modélisation financière et la gestion de trésorerie pour les entrepreneurs en phase de démarrage"
+        },
+        "ja": {
+          "name": "マーケティングとセールス",
+          "description": "スタートアップに適したマーケティング戦略と顧客獲得・販売の手法を学ぶ"
+        },
+        "cs": {
+          "name": "Financování a finanční plánování",
+          "description": "Orientujte se v prostředí startupového financování, od samofinancování a andělských investorů po rizikový kapitál, a budujte základní finanční gramotnost"
+        },
+        "hi": {
+          "name": "वित्तपोषण और वित्तीय नियोजन",
+          "description": "स्टार्टअप वित्तपोषण विकल्प, पिचिंग और वित्तीय प्रबंधन सीखें"
+        },
+        "ar": {
+          "name": "التمويل والتخطيط المالي",
+          "description": "تعرّف على مصادر تمويل المشاريع من التمويل الذاتي إلى رأس المال المخاطر والتخطيط المالي وإدارة التدفقات النقدية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "bootstrapping-and-self-funding",
+          "translations": {
+            "en": {
+              "name": "Bootstrapping & Self-Funding",
+              "description": "Explore strategies for launching and growing a business using personal savings, revenue reinvestment, and creative resource management without external investors.",
+              "keyConcepts": [
+                "bootstrapping",
+                "sweat equity",
+                "lean operations",
+                "revenue reinvestment",
+                "crowdfunding"
+              ]
+            },
+            "ru": {
+              "name": "Бутстрэппинг и самофинансирование",
+              "description": "Изучите стратегии запуска и развития бизнеса за счёт личных сбережений, реинвестирования выручки и творческого управления ресурсами без привлечения внешних инвесторов.",
+              "keyConcepts": [
+                "бутстрэппинг",
+                "интеллектуальный капитал",
+                "бережливые операции",
+                "реинвестирование выручки",
+                "краудфандинг"
+              ]
+            },
+            "zh": {
+              "name": "自力更生与自筹资金",
+              "description": "探索利用个人储蓄、收入再投资和创造性资源管理来启动和发展业务的策略，无需外部投资者。",
+              "keyConcepts": [
+                "自力更生",
+                "汗水股权",
+                "精益运营",
+                "收入再投资",
+                "众筹"
+              ]
+            },
+            "es": {
+              "name": "Bootstrapping y autofinanciación",
+              "description": "Explore estrategias para lanzar y hacer crecer un negocio con ahorros personales, reinversión de ingresos y gestión creativa de recursos sin inversores externos",
+              "keyConcepts": [
+                "bootstrapping",
+                "capital de sudor",
+                "operaciones lean",
+                "reinversión de ingresos",
+                "crowdfunding"
+              ]
+            },
+            "de": {
+              "name": "Bootstrapping und Eigenfinanzierung",
+              "description": "Erkunden Sie Strategien, um ein Unternehmen mit persönlichen Ersparnissen, Gewinnreinvestition und kreativem Ressourcenmanagement ohne externe Investoren aufzubauen.",
+              "keyConcepts": [
+                "Bootstrapping",
+                "Schweißkapital",
+                "schlanke Geschäftsabläufe",
+                "Reinvestition von Einnahmen",
+                "Crowdfunding"
+              ]
+            },
+            "fr": {
+              "name": "Sources de financement",
+              "description": "Les options de financement selon le stade de développement : autofinancement, love money, subventions, business angels, capital-risque et financement participatif",
+              "keyConcepts": [
+                "bootstrapping",
+                "capital de sueur",
+                "opérations allégées",
+                "réinvestissement des revenus",
+                "financement participatif"
+              ]
+            },
+            "ja": {
+              "name": "マーケティングの基礎",
+              "description": "ターゲット市場の設定、ポジショニング、マーケティングミックスの基本を学ぶ",
+              "keyConcepts": [
+                "ブートストラッピング",
+                "スウェットエクイティ",
+                "リーン運営",
+                "収益の再投資",
+                "クラウドファンディング"
+              ]
+            },
+            "cs": {
+              "name": "Bootstrapping a samofinancování",
+              "description": "Prozkoumejte strategie pro zahájení a růst podniku z vlastních úspor, reinvestice příjmů a kreativního řízení zdrojů bez externích investorů",
+              "keyConcepts": [
+                "bootstrapping",
+                "vlastní kapitál z práce",
+                "štíhlé operace",
+                "reinvestice příjmů",
+                "crowdfunding"
+              ]
+            },
+            "hi": {
+              "name": "बूटस्ट्रैपिंग और स्व-वित्तपोषण",
+              "description": "आत्म-वित्तपोषण, बूटस्ट्रैपिंग रणनीतियों और लागत नियंत्रण सीखें",
+              "keyConcepts": [
+                "बूटस्ट्रैपिंग",
+                "स्वेट इक्विटी",
+                "लीन संचालन",
+                "राजस्व पुनर्निवेश",
+                "क्राउडफंडिंग"
+              ]
+            },
+            "ar": {
+              "name": "التمويل الذاتي والتدرّجي",
+              "description": "تعلّم استراتيجيات التمويل الذاتي وبدء المشروع بأقل الموارد والنمو العضوي دون تمويل خارجي.",
+              "keyConcepts": [
+                "التمويل الذاتي",
+                "حصة الجهد",
+                "العمليات الرشيقة",
+                "إعادة استثمار الإيرادات",
+                "التمويل الجماعي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "bootstrapping",
+            "sweat equity",
+            "lean operations",
+            "revenue reinvestment",
+            "crowdfunding"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "angel-investors-and-venture-capital",
+          "translations": {
+            "en": {
+              "name": "Angel Investors & Venture Capital",
+              "description": "Understand the stages of equity financing, how angel investors and venture capitalists evaluate startups, and what founders should expect during the fundraising process.",
+              "keyConcepts": [
+                "angel investing",
+                "venture capital stages",
+                "term sheets",
+                "equity dilution",
+                "due diligence"
+              ]
+            },
+            "ru": {
+              "name": "Бизнес-ангелы и венчурный капитал",
+              "description": "Поймите этапы долевого финансирования, как бизнес-ангелы и венчурные капиталисты оценивают стартапы и чего основателям ожидать в процессе привлечения инвестиций.",
+              "keyConcepts": [
+                "бизнес-ангелы",
+                "стадии венчурного капитала",
+                "условия сделки",
+                "размывание доли",
+                "комплексная проверка"
+              ]
+            },
+            "zh": {
+              "name": "天使投资人与风险投资",
+              "description": "了解股权融资的各个阶段、天使投资人和风投如何评估初创企业，以及创始人在融资过程中应有的预期。",
+              "keyConcepts": [
+                "天使投资",
+                "风险投资阶段",
+                "条款清单",
+                "股权稀释",
+                "尽职调查"
+              ]
+            },
+            "es": {
+              "name": "Ángeles inversores y capital de riesgo",
+              "description": "Comprenda las etapas del financiamiento con capital, cómo los ángeles inversores y los capitalistas de riesgo evalúan startups, y qué pueden esperar los fundadores durante el proceso de recaudación",
+              "keyConcepts": [
+                "inversión ángel",
+                "etapas de capital de riesgo",
+                "hojas de términos",
+                "dilución de capital",
+                "diligencia debida"
+              ]
+            },
+            "de": {
+              "name": "Business Angels und Wagniskapital",
+              "description": "Verstehen Sie die Stufen der Eigenkapitalfinanzierung, wie Angels und Wagniskapitalgeber Startups bewerten, und was Gründer im Fundraising-Prozess erwartet.",
+              "keyConcepts": [
+                "Angel-Investing",
+                "Venture-Capital-Phasen",
+                "Term Sheets",
+                "Eigenkapitalverwässerung",
+                "Due Diligence"
+              ]
+            },
+            "fr": {
+              "name": "Modélisation financière pour startups",
+              "description": "La construction de projections financières réalistes : prévisions de revenus, structure de coûts, point mort et scénarios de croissance",
+              "keyConcepts": [
+                "investissement providentiel",
+                "étapes du capital-risque",
+                "fiches de conditions",
+                "dilution du capital",
+                "diligence raisonnable"
+              ]
+            },
+            "ja": {
+              "name": "デジタルマーケティング",
+              "description": "SNS、コンテンツマーケティング、SEOなどスタートアップ向けデジタル施策を学ぶ",
+              "keyConcepts": [
+                "エンジェル投資",
+                "ベンチャーキャピタルの段階",
+                "タームシート",
+                "株式の希薄化",
+                "デューデリジェンス"
+              ]
+            },
+            "cs": {
+              "name": "Andělští investoři a rizikový kapitál",
+              "description": "Pochopte fáze kapitálového financování, jak andělští investoři a fondy rizikového kapitálu hodnotí startupy a co mohou zakladatelé očekávat během procesu získávání financí",
+              "keyConcepts": [
+                "andělské investování",
+                "fáze rizikového kapitálu",
+                "podmínky dohody",
+                "rozmělnění podílu",
+                "hloubková kontrola"
+              ]
+            },
+            "hi": {
+              "name": "एंजेल निवेशक और वेंचर कैपिटल",
+              "description": "एंजेल निवेश, वेंचर कैपिटल और निवेश प्रक्रिया को समझें",
+              "keyConcepts": [
+                "एंजेल निवेश",
+                "वेंचर कैपिटल चरण",
+                "टर्म शीट",
+                "इक्विटी कमजोर पड़ना",
+                "सम्यक जाँच"
+              ]
+            },
+            "ar": {
+              "name": "المستثمرون الملائكة ورأس المال المخاطر",
+              "description": "افهم آلية عمل الاستثمار الملائكي ورأس المال المخاطر ومراحل التمويل والتقييم وشروط الصفقات.",
+              "keyConcepts": [
+                "الاستثمار الملائكي",
+                "مراحل رأس المال المغامر",
+                "صحائف الشروط",
+                "تخفيف الملكية",
+                "العناية الواجبة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "angel investing",
+            "venture capital stages",
+            "term sheets",
+            "equity dilution",
+            "due diligence"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "pitching-and-fundraising",
+          "translations": {
+            "en": {
+              "name": "Pitching & Fundraising",
+              "description": "Learn how to construct a compelling pitch deck, deliver an effective elevator pitch, and navigate negotiations with potential investors to close a funding round.",
+              "keyConcepts": [
+                "pitch deck structure",
+                "elevator pitch",
+                "investor negotiation",
+                "valuation basics",
+                "cap table"
+              ]
+            },
+            "ru": {
+              "name": "Питчинг и привлечение инвестиций",
+              "description": "Научитесь создавать убедительную презентацию для инвесторов, проводить эффективный элевейтор-питч и вести переговоры с потенциальными инвесторами для закрытия раунда финансирования.",
+              "keyConcepts": [
+                "структура презентации",
+                "краткая презентация",
+                "переговоры с инвестором",
+                "основы оценки стоимости",
+                "таблица капитализации"
+              ]
+            },
+            "zh": {
+              "name": "路演与融资",
+              "description": "学习如何构建引人注目的商业计划演示、进行有效的电梯演讲，以及与潜在投资者谈判以完成融资轮次。",
+              "keyConcepts": [
+                "路演结构",
+                "电梯演讲",
+                "投资者谈判",
+                "估值基础",
+                "股权结构表"
+              ]
+            },
+            "es": {
+              "name": "Presentación y recaudación de fondos",
+              "description": "Aprenda a construir una presentación convincente para inversores, dar un elevator pitch efectivo y negociar con inversores potenciales para cerrar una ronda de financiamiento",
+              "keyConcepts": [
+                "estructura del pitch deck",
+                "elevator pitch",
+                "negociación con inversores",
+                "fundamentos de valoración",
+                "tabla de capitalización"
+              ]
+            },
+            "de": {
+              "name": "Pitching und Kapitalbeschaffung",
+              "description": "Lernen Sie, eine überzeugende Investorenpräsentation zu erstellen, einen wirkungsvollen Elevator Pitch zu halten und Verhandlungen mit potenziellen Investoren zum Abschluss zu bringen.",
+              "keyConcepts": [
+                "Pitch-Deck-Struktur",
+                "Elevator Pitch",
+                "Investorenverhandlung",
+                "Grundlagen der Bewertung",
+                "Cap Table"
+              ]
+            },
+            "fr": {
+              "name": "Pitcher devant des investisseurs",
+              "description": "La préparation d'un pitch efficace : structure du pitch deck, storytelling, présentation des métriques clés et gestion des questions des investisseurs",
+              "keyConcepts": [
+                "structure du pitch deck",
+                "elevator pitch",
+                "négociation avec les investisseurs",
+                "bases de la valorisation",
+                "table de capitalisation"
+              ]
+            },
+            "ja": {
+              "name": "グロースハック",
+              "description": "データ駆動型の成長戦略とバイラルマーケティングの手法を理解する",
+              "keyConcepts": [
+                "ピッチデックの構成",
+                "エレベーターピッチ",
+                "投資家との交渉",
+                "バリュエーションの基本",
+                "キャップテーブル"
+              ]
+            },
+            "cs": {
+              "name": "Prezentace a fundraising",
+              "description": "Naučte se sestavit přesvědčivý pitch deck, prezentovat efektivní elevator pitch a vést jednání s potenciálními investory k uzavření investičního kola",
+              "keyConcepts": [
+                "struktura prezentace",
+                "výtahová řeč",
+                "vyjednávání s investory",
+                "základy oceňování",
+                "kapitalizační tabulka"
+              ]
+            },
+            "hi": {
+              "name": "पिचिंग और धन उगाहना",
+              "description": "निवेशक पिच डेक बनाना और प्रभावी प्रस्तुतिकरण देना सीखें",
+              "keyConcepts": [
+                "पिच डेक संरचना",
+                "एलिवेटर पिच",
+                "निवेशक वार्ता",
+                "मूल्यांकन की मूल बातें",
+                "पूंजीकरण तालिका"
+              ]
+            },
+            "ar": {
+              "name": "العرض التقديمي وجمع التمويل",
+              "description": "أتقن فن إعداد العرض التقديمي للمستثمرين وتعلّم كيفية سرد قصة مشروعك وتقديم رؤيتك بشكل مقنع.",
+              "keyConcepts": [
+                "هيكل العرض التقديمي",
+                "العرض المصعدي",
+                "التفاوض مع المستثمرين",
+                "أساسيات التقييم",
+                "جدول الرسملة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "pitch deck structure",
+            "elevator pitch",
+            "investor negotiation",
+            "valuation basics",
+            "cap table"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "financial-projections-and-cash-flow",
+          "translations": {
+            "en": {
+              "name": "Financial Projections & Cash Flow",
+              "description": "Build foundational skills in creating income statements, cash flow forecasts, and break-even analyses that help you plan for profitability and manage runway effectively.",
+              "keyConcepts": [
+                "income statement",
+                "cash flow forecast",
+                "break-even analysis",
+                "burn rate",
+                "financial runway"
+              ]
+            },
+            "ru": {
+              "name": "Финансовые прогнозы и денежный поток",
+              "description": "Сформируйте базовые навыки составления отчётов о прибылях и убытках, прогнозов денежных потоков и анализа точки безубыточности для планирования прибыльности и эффективного управления запасом ресурсов.",
+              "keyConcepts": [
+                "отчёт о прибылях и убытках",
+                "прогноз денежного потока",
+                "анализ безубыточности",
+                "скорость расходования средств",
+                "финансовый запас"
+              ]
+            },
+            "zh": {
+              "name": "财务预测与现金流",
+              "description": "建立编制损益表、现金流预测和盈亏平衡分析的基础技能，帮助您规划盈利能力并有效管理资金跑道。",
+              "keyConcepts": [
+                "利润表",
+                "现金流预测",
+                "盈亏平衡分析",
+                "资金消耗率",
+                "财务跑道"
+              ]
+            },
+            "es": {
+              "name": "Proyecciones financieras y flujo de caja",
+              "description": "Desarrolle habilidades para elaborar estados de resultados, pronósticos de flujo de caja y análisis de punto de equilibrio que le ayuden a planificar la rentabilidad y gestionar la pista financiera eficazmente",
+              "keyConcepts": [
+                "estado de resultados",
+                "pronóstico de flujo de caja",
+                "análisis de punto de equilibrio",
+                "tasa de consumo",
+                "pista financiera"
+              ]
+            },
+            "de": {
+              "name": "Finanzprognosen und Cashflow",
+              "description": "Entwickeln Sie grundlegende Fähigkeiten zur Erstellung von Gewinn- und Verlustrechnungen, Cashflow-Prognosen und Break-even-Analysen für eine effektive Finanzplanung.",
+              "keyConcepts": [
+                "Gewinn- und Verlustrechnung",
+                "Cashflow-Prognose",
+                "Break-Even-Analyse",
+                "Burn Rate",
+                "finanzielle Reichweite"
+              ]
+            },
+            "fr": {
+              "name": "Gestion de trésorerie et burn rate",
+              "description": "Le suivi du flux de trésorerie, le calcul du taux de combustion et de la piste de trésorerie, et les stratégies pour prolonger la durée de vie financière",
+              "keyConcepts": [
+                "compte de résultat",
+                "prévision de trésorerie",
+                "analyse du seuil de rentabilité",
+                "taux de consommation",
+                "piste financière"
+              ]
+            },
+            "ja": {
+              "name": "セールスプロセス",
+              "description": "見込み客の発掘からクロージングまでの販売プロセスを体系的に学ぶ",
+              "keyConcepts": [
+                "損益計算書",
+                "キャッシュフロー予測",
+                "損益分岐点分析",
+                "バーンレート",
+                "財務ランウェイ"
+              ]
+            },
+            "cs": {
+              "name": "Finanční projekce a cash flow",
+              "description": "Vybudujte si základní dovednosti v tvorbě výkazů zisku a ztráty, prognóz peněžních toků a analýz bodu zvratu pro plánování ziskovosti a řízení runway",
+              "keyConcepts": [
+                "výkaz zisků a ztrát",
+                "předpověď peněžních toků",
+                "analýza bodu zvratu",
+                "rychlost spotřeby",
+                "finanční dráha"
+              ]
+            },
+            "hi": {
+              "name": "वित्तीय अनुमान और नकदी प्रवाह",
+              "description": "राजस्व पूर्वानुमान, नकदी प्रवाह प्रबंधन और वित्तीय मॉडलिंग सीखें",
+              "keyConcepts": [
+                "आय विवरण",
+                "नकदी प्रवाह पूर्वानुमान",
+                "लाभ-हानि संतुलन विश्लेषण",
+                "बर्न रेट",
+                "वित्तीय रनवे"
+              ]
+            },
+            "ar": {
+              "name": "التوقعات المالية والتدفق النقدي",
+              "description": "أعدّ توقعات مالية واقعية تشمل قائمة الدخل والميزانية وتوقعات التدفق النقدي وتحليل نقطة التعادل.",
+              "keyConcepts": [
+                "بيان الدخل",
+                "توقعات التدفق النقدي",
+                "تحليل نقطة التعادل",
+                "معدل الحرق",
+                "المدرج المالي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "income statement",
+            "cash flow forecast",
+            "break-even analysis",
+            "burn rate",
+            "financial runway"
+          ],
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "marketing-and-growth",
+      "translations": {
+        "en": {
+          "name": "Marketing & Growth",
+          "description": "Develop go-to-market strategies, build a brand identity, acquire customers through digital and traditional channels, and measure growth systematically"
+        },
+        "ru": {
+          "name": "Маркетинг и рост",
+          "description": "Разработайте стратегии выхода на рынок, создайте идентичность бренда, привлекайте клиентов через цифровые и традиционные каналы и систематически измеряйте рост"
+        },
+        "zh": {
+          "name": "市场营销与增长",
+          "description": "制定市场进入策略、建立品牌形象、通过数字和传统渠道获取客户，并系统化地衡量增长"
+        },
+        "es": {
+          "name": "Marketing y crecimiento",
+          "description": "Desarrolle estrategias de entrada al mercado, construya una identidad de marca, adquiera clientes a través de canales digitales y tradicionales, y mida el crecimiento de forma sistemática"
+        },
+        "de": {
+          "name": "Marketing und Wachstum",
+          "description": "Entwickeln Sie Go-to-Market-Strategien, bauen Sie eine Markenidentität auf, gewinnen Sie Kunden über digitale und traditionelle Kanäle und messen Sie Wachstum systematisch"
+        },
+        "fr": {
+          "name": "Aspects juridiques et opérationnels",
+          "description": "Le cadre juridique et les enjeux opérationnels du lancement d'une entreprise : structures juridiques, propriété intellectuelle et constitution d'équipe"
+        },
+        "ja": {
+          "name": "財務と資金調達",
+          "description": "スタートアップの財務管理の基本と多様な資金調達手段を理解する"
+        },
+        "cs": {
+          "name": "Marketing a růst",
+          "description": "Vytvořte strategii vstupu na trh, budujte identitu značky, získávejte zákazníky digitálními i tradičními kanály a systematicky měřte růst"
+        },
+        "hi": {
+          "name": "विपणन और विकास",
+          "description": "स्टार्टअप विपणन रणनीतियाँ, ग्राहक अधिग्रहण और विकास मीट्रिक्स सीखें"
+        },
+        "ar": {
+          "name": "التسويق والنمو",
+          "description": "طوّر استراتيجية دخول السوق وبناء العلامة التجارية واستحواذ العملاء ومقاييس النمو"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "go-to-market-strategy",
+          "translations": {
+            "en": {
+              "name": "Go-to-Market Strategy",
+              "description": "Learn how to plan and execute the launch of your product, including target audience selection, channel strategy, messaging, and timing for maximum market impact.",
+              "keyConcepts": [
+                "go-to-market plan",
+                "target audience",
+                "launch strategy",
+                "channel selection",
+                "market entry timing"
+              ]
+            },
+            "ru": {
+              "name": "Стратегия выхода на рынок",
+              "description": "Узнайте, как планировать и осуществлять запуск продукта, включая выбор целевой аудитории, стратегию каналов, формирование ключевых сообщений и определение оптимального времени для максимального рыночного эффекта.",
+              "keyConcepts": [
+                "план выхода на рынок",
+                "целевая аудитория",
+                "стратегия запуска",
+                "выбор каналов",
+                "сроки выхода на рынок"
+              ]
+            },
+            "zh": {
+              "name": "市场进入策略",
+              "description": "学习如何规划和执行产品发布，包括目标受众选择、渠道策略、信息传达和时机选择，以实现最大市场影响力。",
+              "keyConcepts": [
+                "进入市场计划",
+                "目标受众",
+                "发布策略",
+                "渠道选择",
+                "市场进入时机"
+              ]
+            },
+            "es": {
+              "name": "Estrategia de entrada al mercado",
+              "description": "Aprenda a planificar y ejecutar el lanzamiento de su producto, incluyendo la selección del público objetivo, la estrategia de canales, la comunicación y el momento óptimo para lograr el máximo impacto",
+              "keyConcepts": [
+                "plan de salida al mercado",
+                "público objetivo",
+                "estrategia de lanzamiento",
+                "selección de canales",
+                "momento de entrada al mercado"
+              ]
+            },
+            "de": {
+              "name": "Markteinführungsstrategie",
+              "description": "Lernen Sie, die Markteinführung Ihres Produkts zu planen und durchzuführen – einschließlich Zielgruppenauswahl, Kanalstrategie, Botschaften und optimalem Timing.",
+              "keyConcepts": [
+                "Go-to-Market-Plan",
+                "Zielgruppe",
+                "Einführungsstrategie",
+                "Kanalauswahl",
+                "Markteintrittstiming"
+              ]
+            },
+            "fr": {
+              "name": "Choix de la structure juridique",
+              "description": "Les différentes formes juridiques d'entreprise — auto-entrepreneur, SARL, SAS, SA — et les critères de choix selon la situation et les objectifs",
+              "keyConcepts": [
+                "plan de mise en marché",
+                "public cible",
+                "stratégie de lancement",
+                "sélection des canaux",
+                "timing d'entrée sur le marché"
+              ]
+            },
+            "ja": {
+              "name": "スタートアップ財務の基礎",
+              "description": "キャッシュフロー管理、損益分岐点、財務三表の基本を学ぶ",
+              "keyConcepts": [
+                "市場参入計画",
+                "ターゲットオーディエンス",
+                "ローンチ戦略",
+                "チャネル選定",
+                "市場参入のタイミング"
+              ]
+            },
+            "cs": {
+              "name": "Strategie vstupu na trh",
+              "description": "Naučte se plánovat a realizovat uvedení produktu na trh, včetně výběru cílového publika, strategie kanálů, sdělení a načasování pro maximální dopad",
+              "keyConcepts": [
+                "plán uvedení na trh",
+                "cílové publikum",
+                "strategie spuštění",
+                "výběr kanálů",
+                "načasování vstupu na trh"
+              ]
+            },
+            "hi": {
+              "name": "बाज़ार प्रवेश रणनीति",
+              "description": "उत्पाद लॉन्च, बाज़ार प्रवेश और वितरण रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "बाज़ार-प्रवेश योजना",
+                "लक्षित दर्शक",
+                "लॉन्च रणनीति",
+                "चैनल चयन",
+                "बाज़ार प्रवेश समय"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجية دخول السوق",
+              "description": "صمّم استراتيجية شاملة لدخول السوق تحدد الشريحة المستهدفة والقنوات والرسائل والجدول الزمني للإطلاق.",
+              "keyConcepts": [
+                "خطة الدخول إلى السوق",
+                "الجمهور المستهدف",
+                "استراتيجية الإطلاق",
+                "اختيار القنوات",
+                "توقيت دخول السوق"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "go-to-market plan",
+            "target audience",
+            "launch strategy",
+            "channel selection",
+            "market entry timing"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "branding-and-positioning",
+          "translations": {
+            "en": {
+              "name": "Branding & Positioning",
+              "description": "Understand how to create a memorable brand identity — including name, visual design, and brand voice — and position your startup distinctively in the customer's mind.",
+              "keyConcepts": [
+                "brand identity",
+                "brand positioning",
+                "brand storytelling",
+                "visual identity",
+                "brand voice"
+              ]
+            },
+            "ru": {
+              "name": "Брендинг и позиционирование",
+              "description": "Поймите, как создать запоминающуюся идентичность бренда — включая название, визуальный дизайн и голос бренда — и отличительно позиционировать ваш стартап в сознании клиента.",
+              "keyConcepts": [
+                "идентичность бренда",
+                "позиционирование бренда",
+                "сторителлинг бренда",
+                "визуальная идентичность",
+                "голос бренда"
+              ]
+            },
+            "zh": {
+              "name": "品牌建设与定位",
+              "description": "了解如何创建令人难忘的品牌形象——包括名称、视觉设计和品牌语调——并在客户心中为你的初创企业树立独特的定位。",
+              "keyConcepts": [
+                "品牌识别",
+                "品牌定位",
+                "品牌故事",
+                "视觉识别",
+                "品牌声音"
+              ]
+            },
+            "es": {
+              "name": "Branding y posicionamiento",
+              "description": "Comprenda cómo crear una identidad de marca memorable —incluyendo nombre, diseño visual y voz de marca— y posicionar su startup de forma distintiva en la mente del cliente",
+              "keyConcepts": [
+                "identidad de marca",
+                "posicionamiento de marca",
+                "storytelling de marca",
+                "identidad visual",
+                "voz de marca"
+              ]
+            },
+            "de": {
+              "name": "Markenbildung und Positionierung",
+              "description": "Verstehen Sie, wie Sie eine einprägsame Markenidentität schaffen – einschließlich Name, visuelles Design und Markenstimme – und Ihr Startup unverwechselbar im Bewusstsein der Kunden positionieren.",
+              "keyConcepts": [
+                "Markenidentität",
+                "Markenpositionierung",
+                "Marken-Storytelling",
+                "visuelle Identität",
+                "Markenstimme"
+              ]
+            },
+            "fr": {
+              "name": "Propriété intellectuelle",
+              "description": "La protection des actifs immatériels : brevets, marques, droits d'auteur et secrets commerciaux pour protéger l'innovation de la startup",
+              "keyConcepts": [
+                "identité de marque",
+                "positionnement de marque",
+                "storytelling de marque",
+                "identité visuelle",
+                "voix de marque"
+              ]
+            },
+            "ja": {
+              "name": "ブートストラッピング",
+              "description": "外部資金に頼らず自己資金で事業を成長させる手法を理解する",
+              "keyConcepts": [
+                "ブランドアイデンティティ",
+                "ブランドポジショニング",
+                "ブランドストーリーテリング",
+                "ビジュアルアイデンティティ",
+                "ブランドボイス"
+              ]
+            },
+            "cs": {
+              "name": "Budování značky a pozicování",
+              "description": "Pochopte, jak vytvořit zapamatovatelnou identitu značky — včetně názvu, vizuálního designu a hlasu značky — a odlišně pozicovat startup v mysli zákazníka",
+              "keyConcepts": [
+                "identita značky",
+                "pozicování značky",
+                "příběh značky",
+                "vizuální identita",
+                "hlas značky"
+              ]
+            },
+            "hi": {
+              "name": "ब्रांडिंग और स्थिति-निर्धारण",
+              "description": "ब्रांड पहचान बनाना, बाज़ार स्थिति-निर्धारण और ब्रांड संदेश सीखें",
+              "keyConcepts": [
+                "ब्रांड पहचान",
+                "ब्रांड स्थिति निर्धारण",
+                "ब्रांड कहानी",
+                "दृश्य पहचान",
+                "ब्रांड आवाज़"
+              ]
+            },
+            "ar": {
+              "name": "العلامة التجارية والتموضع",
+              "description": "ابنِ علامة تجارية قوية تعكس قيم مشروعك وتميّزه في السوق وتخلق ارتباطاً عاطفياً مع العملاء.",
+              "keyConcepts": [
+                "هوية العلامة التجارية",
+                "تموضع العلامة التجارية",
+                "سرد قصة العلامة التجارية",
+                "الهوية البصرية",
+                "صوت العلامة التجارية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "brand identity",
+            "brand positioning",
+            "brand storytelling",
+            "visual identity",
+            "brand voice"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "customer-acquisition",
+          "translations": {
+            "en": {
+              "name": "Customer Acquisition",
+              "description": "Explore digital and traditional channels for reaching new customers, including content marketing, social media, SEO, paid advertising, and partnership strategies.",
+              "keyConcepts": [
+                "customer acquisition cost",
+                "content marketing",
+                "SEO basics",
+                "paid advertising",
+                "referral programs"
+              ]
+            },
+            "ru": {
+              "name": "Привлечение клиентов",
+              "description": "Исследуйте цифровые и традиционные каналы привлечения новых клиентов, включая контент-маркетинг, социальные сети, SEO, платную рекламу и партнёрские стратегии.",
+              "keyConcepts": [
+                "стоимость привлечения клиента",
+                "контент-маркетинг",
+                "основы SEO",
+                "платная реклама",
+                "реферальные программы"
+              ]
+            },
+            "zh": {
+              "name": "客户获取",
+              "description": "探索获取新客户的数字和传统渠道，包括内容营销、社交媒体、搜索引擎优化、付费广告和合作伙伴策略。",
+              "keyConcepts": [
+                "获客成本",
+                "内容营销",
+                "SEO基础",
+                "付费广告",
+                "推荐计划"
+              ]
+            },
+            "es": {
+              "name": "Adquisición de clientes",
+              "description": "Explore canales digitales y tradicionales para llegar a nuevos clientes, incluyendo marketing de contenidos, redes sociales, SEO, publicidad de pago y estrategias de alianzas",
+              "keyConcepts": [
+                "costo de adquisición de clientes",
+                "marketing de contenido",
+                "conceptos básicos de SEO",
+                "publicidad pagada",
+                "programas de referidos"
+              ]
+            },
+            "de": {
+              "name": "Kundengewinnung",
+              "description": "Erkunden Sie digitale und traditionelle Kanäle zur Neukundengewinnung, darunter Content-Marketing, Social Media, SEO, bezahlte Werbung und Partnerschaftsstrategien.",
+              "keyConcepts": [
+                "Kundenakquisitionskosten",
+                "Content-Marketing",
+                "SEO-Grundlagen",
+                "bezahlte Werbung",
+                "Empfehlungsprogramme"
+              ]
+            },
+            "fr": {
+              "name": "Construire une équipe fondatrice",
+              "description": "Le recrutement des cofondateurs et premiers employés, la répartition du capital, les pactes d'associés et la culture d'entreprise naissante",
+              "keyConcepts": [
+                "coût d'acquisition client",
+                "marketing de contenu",
+                "bases du SEO",
+                "publicité payante",
+                "programmes de parrainage"
+              ]
+            },
+            "ja": {
+              "name": "エンジェル投資とベンチャーキャピタル",
+              "description": "エンジェル投資家やVCからの資金調達プロセスと条件交渉を学ぶ",
+              "keyConcepts": [
+                "顧客獲得コスト",
+                "コンテンツマーケティング",
+                "SEOの基本",
+                "有料広告",
+                "紹介プログラム"
+              ]
+            },
+            "cs": {
+              "name": "Získávání zákazníků",
+              "description": "Prozkoumejte digitální i tradiční kanály pro oslovení nových zákazníků, včetně obsahového marketingu, sociálních médií, SEO, placené reklamy a partnerských strategií",
+              "keyConcepts": [
+                "náklady na akvizici zákazníka",
+                "obsahový marketing",
+                "základy SEO",
+                "placená reklama",
+                "doporučující programy"
+              ]
+            },
+            "hi": {
+              "name": "ग्राहक अधिग्रहण",
+              "description": "ग्राहक अधिग्रहण चैनल, CAC और LTV मीट्रिक्स को समझें",
+              "keyConcepts": [
+                "ग्राहक अधिग्रहण लागत",
+                "सामग्री मार्केटिंग",
+                "SEO की मूल बातें",
+                "सशुल्क विज्ञापन",
+                "रेफ़रल कार्यक्रम"
+              ]
+            },
+            "ar": {
+              "name": "استحواذ العملاء",
+              "description": "تعلّم استراتيجيات استحواذ العملاء الفعّالة عبر القنوات المختلفة وتحسين تكلفة الاستحواذ والاحتفاظ.",
+              "keyConcepts": [
+                "تكلفة اكتساب العملاء",
+                "التسويق بالمحتوى",
+                "أساسيات تحسين محركات البحث",
+                "الإعلانات المدفوعة",
+                "برامج الإحالة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "customer acquisition cost",
+            "content marketing",
+            "SEO basics",
+            "paid advertising",
+            "referral programs"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "growth-metrics-and-analytics",
+          "translations": {
+            "en": {
+              "name": "Growth Metrics & Analytics",
+              "description": "Identify the key performance indicators that matter most for startups and learn how to use data-driven decision-making to optimize growth and retention.",
+              "keyConcepts": [
+                "key performance indicators",
+                "customer lifetime value",
+                "churn rate",
+                "conversion funnel",
+                "cohort analysis"
+              ]
+            },
+            "ru": {
+              "name": "Метрики роста и аналитика",
+              "description": "Определите ключевые показатели эффективности, наиболее важные для стартапов, и научитесь использовать принятие решений на основе данных для оптимизации роста и удержания клиентов.",
+              "keyConcepts": [
+                "ключевые показатели эффективности",
+                "пожизненная ценность клиента",
+                "коэффициент оттока",
+                "воронка конверсии",
+                "когортный анализ"
+              ]
+            },
+            "zh": {
+              "name": "增长指标与数据分析",
+              "description": "识别对初创企业最重要的关键绩效指标，学习如何运用数据驱动的决策来优化增长和用户留存。",
+              "keyConcepts": [
+                "关键绩效指标",
+                "客户终身价值",
+                "流失率",
+                "转化漏斗",
+                "队列分析"
+              ]
+            },
+            "es": {
+              "name": "Métricas de crecimiento y analítica",
+              "description": "Identifique los indicadores clave de rendimiento más importantes para las startups y aprenda a usar la toma de decisiones basada en datos para optimizar el crecimiento y la retención",
+              "keyConcepts": [
+                "indicadores clave de rendimiento",
+                "valor de vida del cliente",
+                "tasa de abandono",
+                "embudo de conversión",
+                "análisis de cohortes"
+              ]
+            },
+            "de": {
+              "name": "Wachstumskennzahlen und Analytik",
+              "description": "Identifizieren Sie die für Startups wichtigsten Leistungskennzahlen und lernen Sie, datengestützte Entscheidungen zur Optimierung von Wachstum und Kundenbindung zu treffen.",
+              "keyConcepts": [
+                "Key Performance Indicators",
+                "Customer Lifetime Value",
+                "Abwanderungsrate",
+                "Conversion-Funnel",
+                "Kohortenanalyse"
+              ]
+            },
+            "fr": {
+              "name": "Opérations et premières embauches",
+              "description": "La mise en place des processus opérationnels, le recrutement des premiers salariés et la gestion des priorités dans un environnement de ressources limitées",
+              "keyConcepts": [
+                "indicateurs clés de performance",
+                "valeur vie client",
+                "taux de désabonnement",
+                "entonnoir de conversion",
+                "analyse de cohortes"
+              ]
+            },
+            "ja": {
+              "name": "ピッチデッキの作成",
+              "description": "投資家を引きつける効果的なピッチデッキの構成と発表技法を習得する",
+              "keyConcepts": [
+                "KPI",
+                "顧客生涯価値",
+                "解約率",
+                "コンバージョンファネル",
+                "コホート分析"
+              ]
+            },
+            "cs": {
+              "name": "Růstové metriky a analytika",
+              "description": "Identifikujte klíčové ukazatele výkonnosti, které jsou pro startupy nejdůležitější, a naučte se datově orientované rozhodování k optimalizaci růstu a retence",
+              "keyConcepts": [
+                "klíčové ukazatele výkonu",
+                "celoživotní hodnota zákazníka",
+                "míra odchodu",
+                "konverzní trychtýř",
+                "kohortní analýza"
+              ]
+            },
+            "hi": {
+              "name": "विकास मीट्रिक्स और एनालिटिक्स",
+              "description": "प्रमुख विकास मीट्रिक्स, KPI और डेटा-संचालित निर्णय लेना सीखें",
+              "keyConcepts": [
+                "प्रमुख प्रदर्शन संकेतक",
+                "ग्राहक जीवनकाल मूल्य",
+                "ग्राहक हानि दर",
+                "रूपांतरण फ़नल",
+                "सहकर्मी विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "مقاييس النمو والتحليلات",
+              "description": "حدد وتتبّع مؤشرات الأداء الرئيسية لمشروعك باستخدام أطر تحليلية مثل مقاييس القراصنة AARRR.",
+              "keyConcepts": [
+                "مؤشرات الأداء الرئيسية",
+                "القيمة الدائمة للعميل",
+                "معدل التسرب",
+                "قمع التحويل",
+                "تحليل المجموعات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "key performance indicators",
+            "customer lifetime value",
+            "churn rate",
+            "conversion funnel",
+            "cohort analysis"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "operations-and-scaling",
+      "translations": {
+        "en": {
+          "name": "Operations & Scaling",
+          "description": "Build the organizational foundations needed to grow from a small team to a scalable company, including legal, operational, and leadership considerations"
+        },
+        "ru": {
+          "name": "Операционная деятельность и масштабирование",
+          "description": "Создайте организационный фундамент для роста от небольшой команды до масштабируемой компании, включая правовые, операционные и управленческие аспекты"
+        },
+        "zh": {
+          "name": "运营与规模化",
+          "description": "建立从小型团队成长为可扩展企业所需的组织基础，包括法律、运营和领导力方面的考量"
+        },
+        "es": {
+          "name": "Operaciones y escalamiento",
+          "description": "Construya los cimientos organizacionales necesarios para crecer de un equipo pequeño a una empresa escalable, incluyendo consideraciones legales, operativas y de liderazgo"
+        },
+        "de": {
+          "name": "Betrieb und Skalierung",
+          "description": "Schaffen Sie die organisatorischen Grundlagen für das Wachstum vom kleinen Team zum skalierbaren Unternehmen, einschließlich rechtlicher, operativer und führungsbezogener Aspekte"
+        },
+        "fr": {
+          "name": "Croissance et passage à l'échelle",
+          "description": "Les stratégies de croissance et de passage à l'échelle : acquisition de clients, growth hacking, internationalisation et pérennisation de l'entreprise"
+        },
+        "ja": {
+          "name": "チームと組織づくり",
+          "description": "共同創業者の選び方、チーム構築、組織文化の醸成について学ぶ"
+        },
+        "cs": {
+          "name": "Provoz a škálování",
+          "description": "Vybudujte organizační základy potřebné pro růst z malého týmu ve škálovatelnou firmu, včetně právních, provozních a vedoucích aspektů"
+        },
+        "hi": {
+          "name": "संचालन और स्केलिंग",
+          "description": "टीम निर्माण, कानूनी संरचना और व्यापार स्केलिंग रणनीतियाँ सीखें"
+        },
+        "ar": {
+          "name": "العمليات والتوسع",
+          "description": "أدر عمليات المشروع بفعالية من بناء الفريق والهيكل القانوني إلى إدارة العمليات واستراتيجيات التوسع والتخارج"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "team-building-and-culture",
+          "translations": {
+            "en": {
+              "name": "Team Building & Culture",
+              "description": "Learn how to recruit co-founders and early employees, define roles and responsibilities, and cultivate a startup culture that attracts talent and drives performance.",
+              "keyConcepts": [
+                "co-founder dynamics",
+                "hiring early employees",
+                "startup culture",
+                "equity compensation",
+                "organizational structure"
+              ]
+            },
+            "ru": {
+              "name": "Формирование команды и культура",
+              "description": "Узнайте, как привлекать сооснователей и первых сотрудников, определять роли и обязанности и формировать культуру стартапа, которая привлекает таланты и повышает эффективность.",
+              "keyConcepts": [
+                "динамика сооснователей",
+                "найм первых сотрудников",
+                "культура стартапа",
+                "компенсация долей",
+                "организационная структура"
+              ]
+            },
+            "zh": {
+              "name": "团队建设与文化",
+              "description": "学习如何招募联合创始人和早期员工、明确角色和职责，以及培养吸引人才并驱动绩效的创业文化。",
+              "keyConcepts": [
+                "联合创始人关系",
+                "早期招聘",
+                "创业文化",
+                "股权激励",
+                "组织架构"
+              ]
+            },
+            "es": {
+              "name": "Formación de equipo y cultura",
+              "description": "Aprenda a reclutar cofundadores y primeros empleados, definir roles y responsabilidades, y cultivar una cultura de startup que atraiga talento e impulse el desempeño",
+              "keyConcepts": [
+                "dinámica de cofundadores",
+                "contratación de primeros empleados",
+                "cultura startup",
+                "compensación en acciones",
+                "estructura organizacional"
+              ]
+            },
+            "de": {
+              "name": "Teamaufbau und Unternehmenskultur",
+              "description": "Erfahren Sie, wie Sie Mitgründer und erste Mitarbeiter rekrutieren, Rollen und Verantwortlichkeiten definieren und eine Startup-Kultur aufbauen, die Talente anzieht und Leistung fördert.",
+              "keyConcepts": [
+                "Mitgründer-Dynamik",
+                "Einstellung erster Mitarbeiter",
+                "Startup-Kultur",
+                "Eigenkapitalvergütung",
+                "Organisationsstruktur"
+              ]
+            },
+            "fr": {
+              "name": "Stratégies d'acquisition de clients",
+              "description": "Les canaux d'acquisition de clients pour les startups : marketing de contenu, viralité, partenariats, référencement et publicité ciblée",
+              "keyConcepts": [
+                "dynamique des cofondateurs",
+                "embauche des premiers employés",
+                "culture startup",
+                "rémunération en actions",
+                "structure organisationnelle"
+              ]
+            },
+            "ja": {
+              "name": "共同創業者の選択",
+              "description": "共同創業者の役割分担、相性、株式配分の基本的な考え方を学ぶ",
+              "keyConcepts": [
+                "共同創業者の関係性",
+                "初期採用",
+                "スタートアップ文化",
+                "株式報酬",
+                "組織構造"
+              ]
+            },
+            "cs": {
+              "name": "Budování týmu a kultury",
+              "description": "Naučte se nábor spoluzakladatelů a prvních zaměstnanců, definici rolí a odpovědností a pěstování startupové kultury, která přitahuje talenty a zvyšuje výkon",
+              "keyConcepts": [
+                "dynamika spoluzakladatelů",
+                "nábor prvních zaměstnanců",
+                "kultura startupu",
+                "kapitálová kompenzace",
+                "organizační struktura"
+              ]
+            },
+            "hi": {
+              "name": "टीम निर्माण और संस्कृति",
+              "description": "सह-संस्थापक चयन, भर्ती और स्टार्टअप संस्कृति निर्माण सीखें",
+              "keyConcepts": [
+                "सह-संस्थापक गतिशीलता",
+                "प्रारंभिक कर्मचारियों की भर्ती",
+                "स्टार्टअप संस्कृति",
+                "इक्विटी मुआवज़ा",
+                "संगठनात्मक संरचना"
+              ]
+            },
+            "ar": {
+              "name": "بناء الفريق والثقافة",
+              "description": "تعلّم كيفية بناء فريق مؤسس قوي وتوظيف المواهب المناسبة وخلق ثقافة مؤسسية تدعم الابتكار والنمو.",
+              "keyConcepts": [
+                "ديناميكيات المؤسسين المشاركين",
+                "توظيف الموظفين الأوائل",
+                "ثقافة الشركة الناشئة",
+                "التعويض بالأسهم",
+                "الهيكل التنظيمي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "co-founder dynamics",
+            "hiring early employees",
+            "startup culture",
+            "equity compensation",
+            "organizational structure"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "legal-structures-and-ip",
+          "translations": {
+            "en": {
+              "name": "Legal Structures & Intellectual Property",
+              "description": "Understand the common legal entities available to entrepreneurs, how to protect intellectual property, and the essential contracts and agreements every startup needs.",
+              "keyConcepts": [
+                "LLC vs corporation",
+                "patents and trademarks",
+                "intellectual property protection",
+                "founder agreements",
+                "non-disclosure agreements"
+              ]
+            },
+            "ru": {
+              "name": "Правовые формы и интеллектуальная собственность",
+              "description": "Разберитесь в распространённых организационно-правовых формах, доступных предпринимателям, способах защиты интеллектуальной собственности и основных договорах, необходимых каждому стартапу.",
+              "keyConcepts": [
+                "ООО и корпорация",
+                "патенты и товарные знаки",
+                "защита интеллектуальной собственности",
+                "соглашения учредителей",
+                "соглашения о неразглашении"
+              ]
+            },
+            "zh": {
+              "name": "法律架构与知识产权",
+              "description": "了解创业者可选的常见法律实体形式、如何保护知识产权，以及每个初创企业必备的基本合同和协议。",
+              "keyConcepts": [
+                "有限责任公司与股份公司",
+                "专利和商标",
+                "知识产权保护",
+                "创始人协议",
+                "保密协议"
+              ]
+            },
+            "es": {
+              "name": "Estructuras legales y propiedad intelectual",
+              "description": "Comprenda las entidades legales disponibles para los emprendedores, cómo proteger la propiedad intelectual y los contratos y acuerdos esenciales que toda startup necesita",
+              "keyConcepts": [
+                "LLC vs corporación",
+                "patentes y marcas",
+                "protección de propiedad intelectual",
+                "acuerdos de fundadores",
+                "acuerdos de confidencialidad"
+              ]
+            },
+            "de": {
+              "name": "Rechtsformen und geistiges Eigentum",
+              "description": "Verstehen Sie die gängigen Rechtsformen für Gründer, wie Sie geistiges Eigentum schützen, und welche wesentlichen Verträge und Vereinbarungen jedes Startup benötigt.",
+              "keyConcepts": [
+                "GmbH vs. AG",
+                "Patente und Marken",
+                "Schutz geistigen Eigentums",
+                "Gründervereinbarungen",
+                "Geheimhaltungsvereinbarungen"
+              ]
+            },
+            "fr": {
+              "name": "Growth hacking et croissance virale",
+              "description": "Les techniques de croissance rapide à faible coût : expérimentation systématique, boucles de viralité et optimisation des mécanismes de rétention",
+              "keyConcepts": [
+                "SARL vs société par actions",
+                "brevets et marques",
+                "protection de la propriété intellectuelle",
+                "accords de fondateurs",
+                "accords de non-divulgation"
+              ]
+            },
+            "ja": {
+              "name": "初期チームの採用",
+              "description": "スタートアップに適した人材の発見と採用戦略を理解する",
+              "keyConcepts": [
+                "合同会社と株式会社",
+                "特許と商標",
+                "知的財産の保護",
+                "創業者間契約",
+                "秘密保持契約"
+              ]
+            },
+            "cs": {
+              "name": "Právní struktury a duševní vlastnictví",
+              "description": "Pochopte běžné právní formy dostupné podnikatelům, jak chránit duševní vlastnictví a základní smlouvy a dohody, které každý startup potřebuje",
+              "keyConcepts": [
+                "s.r.o. vs. akciová společnost",
+                "patenty a ochranné známky",
+                "ochrana duševního vlastnictví",
+                "dohody zakladatelů",
+                "dohody o mlčenlivosti"
+              ]
+            },
+            "hi": {
+              "name": "कानूनी संरचनाएँ और बौद्धिक संपदा",
+              "description": "व्यापार की कानूनी संरचनाओं, पंजीकरण और बौद्धिक संपदा सुरक्षा को समझें",
+              "keyConcepts": [
+                "LLC बनाम निगम",
+                "पेटेंट और ट्रेडमार्क",
+                "बौद्धिक संपदा सुरक्षा",
+                "संस्थापक समझौते",
+                "गोपनीयता समझौते"
+              ]
+            },
+            "ar": {
+              "name": "الهياكل القانونية والملكية الفكرية",
+              "description": "اختر الهيكل القانوني المناسب لمشروعك واحمِ ملكيتك الفكرية من خلال براءات الاختراع والعلامات التجارية وحقوق النشر.",
+              "keyConcepts": [
+                "شركة ذات مسؤولية محدودة مقابل شركة مساهمة",
+                "البراءات والعلامات التجارية",
+                "حماية الملكية الفكرية",
+                "اتفاقيات المؤسسين",
+                "اتفاقيات عدم الإفصاح"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "LLC vs corporation",
+            "patents and trademarks",
+            "intellectual property protection",
+            "founder agreements",
+            "non-disclosure agreements"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "operations-management",
+          "translations": {
+            "en": {
+              "name": "Operations Management",
+              "description": "Learn to design efficient processes for product development, supply chain management, and customer support that allow your startup to deliver value consistently.",
+              "keyConcepts": [
+                "process optimization",
+                "supply chain basics",
+                "quality management",
+                "agile methodology",
+                "customer support systems"
+              ]
+            },
+            "ru": {
+              "name": "Управление операциями",
+              "description": "Научитесь проектировать эффективные процессы разработки продукта, управления цепочками поставок и клиентской поддержки, позволяющие вашему стартапу стабильно создавать ценность.",
+              "keyConcepts": [
+                "оптимизация процессов",
+                "основы цепочки поставок",
+                "управление качеством",
+                "гибкая методология",
+                "системы поддержки клиентов"
+              ]
+            },
+            "zh": {
+              "name": "运营管理",
+              "description": "学习设计高效的产品开发、供应链管理和客户支持流程，使您的初创企业能够持续交付价值。",
+              "keyConcepts": [
+                "流程优化",
+                "供应链基础",
+                "质量管理",
+                "敏捷方法论",
+                "客户支持系统"
+              ]
+            },
+            "es": {
+              "name": "Gestión de operaciones",
+              "description": "Aprenda a diseñar procesos eficientes de desarrollo de producto, gestión de la cadena de suministro y soporte al cliente que permitan a su startup entregar valor de forma consistente",
+              "keyConcepts": [
+                "optimización de procesos",
+                "fundamentos de cadena de suministro",
+                "gestión de calidad",
+                "metodología ágil",
+                "sistemas de soporte al cliente"
+              ]
+            },
+            "de": {
+              "name": "Betriebsmanagement",
+              "description": "Lernen Sie, effiziente Prozesse für Produktentwicklung, Lieferkettenmanagement und Kundensupport zu gestalten, damit Ihr Startup zuverlässig Wert liefert.",
+              "keyConcepts": [
+                "Prozessoptimierung",
+                "Lieferketten-Grundlagen",
+                "Qualitätsmanagement",
+                "agile Methodik",
+                "Kundensupportsysteme"
+              ]
+            },
+            "fr": {
+              "name": "Passer à l'échelle",
+              "description": "Les défis du passage à l'échelle : automatisation des processus, recrutement, structuration de l'organisation et gestion de la croissance rapide",
+              "keyConcepts": [
+                "optimisation des processus",
+                "bases de la chaîne d'approvisionnement",
+                "gestion de la qualité",
+                "méthodologie agile",
+                "systèmes de support client"
+              ]
+            },
+            "ja": {
+              "name": "組織文化の構築",
+              "description": "企業のミッション・ビジョン・バリューの策定と文化づくりの方法を学ぶ",
+              "keyConcepts": [
+                "プロセス最適化",
+                "サプライチェーンの基礎",
+                "品質管理",
+                "アジャイル手法",
+                "顧客サポートシステム"
+              ]
+            },
+            "cs": {
+              "name": "Řízení provozu",
+              "description": "Naučte se navrhovat efektivní procesy pro vývoj produktu, řízení dodavatelského řetězce a zákaznickou podporu, které umožní startupu konzistentně dodávat hodnotu",
+              "keyConcepts": [
+                "optimalizace procesů",
+                "základy dodavatelského řetězce",
+                "řízení kvality",
+                "agilní metodika",
+                "systémy zákaznické podpory"
+              ]
+            },
+            "hi": {
+              "name": "संचालन प्रबंधन",
+              "description": "दैनिक संचालन, आपूर्ति श्रृंखला और प्रक्रिया अनुकूलन सीखें",
+              "keyConcepts": [
+                "प्रक्रिया अनुकूलन",
+                "आपूर्ति श्रृंखला की मूल बातें",
+                "गुणवत्ता प्रबंधन",
+                "एजाइल पद्धति",
+                "ग्राहक सहायता प्रणालियाँ"
+              ]
+            },
+            "ar": {
+              "name": "إدارة العمليات",
+              "description": "أدر العمليات اليومية بكفاءة بما في ذلك سلسلة التوريد والجودة وخدمة العملاء والأنظمة والعمليات.",
+              "keyConcepts": [
+                "تحسين العمليات",
+                "أساسيات سلسلة التوريد",
+                "إدارة الجودة",
+                "المنهجية الرشيقة",
+                "أنظمة دعم العملاء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "process optimization",
+            "supply chain basics",
+            "quality management",
+            "agile methodology",
+            "customer support systems"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "scaling-and-exit-strategies",
+          "translations": {
+            "en": {
+              "name": "Scaling & Exit Strategies",
+              "description": "Examine the challenges of rapid growth, strategies for scaling operations sustainably, and the main exit paths available to founders including acquisition and IPO.",
+              "keyConcepts": [
+                "scaling challenges",
+                "growth vs profitability",
+                "acquisition",
+                "IPO",
+                "sustainable growth"
+              ]
+            },
+            "ru": {
+              "name": "Масштабирование и стратегии выхода",
+              "description": "Изучите проблемы быстрого роста, стратегии устойчивого масштабирования операций и основные пути выхода для основателей, включая поглощение и IPO.",
+              "keyConcepts": [
+                "проблемы масштабирования",
+                "рост и прибыльность",
+                "поглощение",
+                "IPO",
+                "устойчивый рост"
+              ]
+            },
+            "zh": {
+              "name": "规模化与退出策略",
+              "description": "探讨快速增长的挑战、可持续扩展运营的策略，以及创始人可选的主要退出路径，包括收购和上市。",
+              "keyConcepts": [
+                "扩展挑战",
+                "增长与盈利",
+                "收购",
+                "IPO",
+                "可持续增长"
+              ]
+            },
+            "es": {
+              "name": "Escalamiento y estrategias de salida",
+              "description": "Examine los desafíos del crecimiento rápido, las estrategias para escalar operaciones de forma sostenible y las principales vías de salida para los fundadores, incluyendo la adquisición y la OPI",
+              "keyConcepts": [
+                "desafíos de escalado",
+                "crecimiento vs rentabilidad",
+                "adquisición",
+                "OPI",
+                "crecimiento sostenible"
+              ]
+            },
+            "de": {
+              "name": "Skalierung und Exit-Strategien",
+              "description": "Untersuchen Sie die Herausforderungen schnellen Wachstums, Strategien für nachhaltige Skalierung und die wichtigsten Exit-Optionen für Gründer, einschließlich Übernahme und Börsengang.",
+              "keyConcepts": [
+                "Skalierungsherausforderungen",
+                "Wachstum vs. Profitabilität",
+                "Übernahme",
+                "Börsengang",
+                "nachhaltiges Wachstum"
+              ]
+            },
+            "fr": {
+              "name": "Stratégies de sortie et pérennité",
+              "description": "Les options de sortie pour les entrepreneurs — introduction en bourse, acquisition, rachat — et les stratégies de construction d'une entreprise durable",
+              "keyConcepts": [
+                "défis de mise à l'échelle",
+                "croissance vs rentabilité",
+                "acquisition",
+                "introduction en bourse",
+                "croissance durable"
+              ]
+            },
+            "ja": {
+              "name": "リーダーシップ",
+              "description": "スタートアップのリーダーに求められるスキルとリーダーシップスタイルを学ぶ",
+              "keyConcepts": [
+                "スケーリングの課題",
+                "成長と収益性",
+                "買収",
+                "IPO",
+                "持続可能な成長"
+              ]
+            },
+            "cs": {
+              "name": "Škálování a exit strategie",
+              "description": "Prozkoumejte výzvy rychlého růstu, strategie udržitelného škálování provozu a hlavní cesty k exitu dostupné zakladatelům, včetně akvizice a IPO",
+              "keyConcepts": [
+                "výzvy škálování",
+                "růst vs. ziskovost",
+                "akvizice",
+                "IPO",
+                "udržitelný růst"
+              ]
+            },
+            "hi": {
+              "name": "स्केलिंग और निकास रणनीतियाँ",
+              "description": "व्यापार स्केलिंग, अंतर्राष्ट्रीयकरण और IPO/अधिग्रहण निकास रणनीतियाँ सीखें",
+              "keyConcepts": [
+                "स्केलिंग चुनौतियाँ",
+                "विकास बनाम लाभप्रदता",
+                "अधिग्रहण",
+                "IPO",
+                "सतत विकास"
+              ]
+            },
+            "ar": {
+              "name": "التوسع واستراتيجيات التخارج",
+              "description": "استكشف استراتيجيات توسيع نطاق المشروع وخيارات التخارج بما في ذلك الاستحواذ والطرح العام الأولي والاندماج.",
+              "keyConcepts": [
+                "تحديات التوسع",
+                "النمو مقابل الربحية",
+                "الاستحواذ",
+                "الطرح العام الأولي",
+                "النمو المستدام"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "scaling challenges",
+            "growth vs profitability",
+            "acquisition",
+            "IPO",
+            "sustainable growth"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}

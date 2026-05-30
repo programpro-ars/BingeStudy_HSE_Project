@@ -1,0 +1,4699 @@
+{
+  "id": "world-history",
+  "translations": {
+    "en": {
+      "name": "World History",
+      "description": "Journey through human civilization from ancient origins to the modern era, covering empires, revolutions, and global transformations in a standard university freshman survey course"
+    },
+    "ru": {
+      "name": "Всемирная история",
+      "description": "Путешествие по истории человеческой цивилизации от древних истоков до современности, охватывающее империи, революции и глобальные трансформации в рамках стандартного университетского вводного курса"
+    },
+    "zh": {
+      "name": "世界历史",
+      "description": "从古代文明起源到现代世界，纵览帝国兴衰、革命浪潮与全球变革，遵循标准大学通识历史课程体系"
+    },
+    "es": {
+      "name": "Historia Universal",
+      "description": "Recorre la civilización humana desde los orígenes antiguos hasta la era moderna, abarcando imperios, revoluciones y transformaciones globales en un curso universitario introductorio estándar"
+    },
+    "de": {
+      "name": "Weltgeschichte",
+      "description": "Reisen Sie durch die menschliche Zivilisation von den antiken Ursprüngen bis zur modernen Ära — mit Imperien, Revolutionen und globalen Umwälzungen in einem universitären Einführungskurs"
+    },
+    "fr": {
+      "name": "Histoire universelle",
+      "description": "Parcourez la civilisation humaine depuis les origines antiques jusqu'à l'ère moderne, en couvrant empires, révolutions et transformations mondiales dans un cours d'introduction universitaire standard"
+    },
+    "ja": {
+      "name": "世界史",
+      "description": "古代の起源から現代まで、帝国、革命、グローバルな変革を標準的な大学の通史カリキュラムに沿って学ぶ"
+    },
+    "cs": {
+      "name": "Světové dějiny",
+      "description": "Prozkoumejte klíčové události, civilizace a proměny lidské historie od pravěku po současnost v rámci přehledového kurzu"
+    },
+    "hi": {
+      "name": "विश्व इतिहास",
+      "description": "एक मानक विश्वविद्यालय प्रथम वर्ष सर्वेक्षण पाठ्यक्रम में साम्राज्यों, क्रांतियों और वैश्विक परिवर्तनों को कवर करते हुए प्राचीन उत्पत्ति से आधुनिक युग तक मानव सभ्यता की यात्रा करें"
+    },
+    "ar": {
+      "name": "التاريخ العالمي",
+      "description": "رحلة عبر الحضارة البشرية من الأصول القديمة إلى العصر الحديث، تغطي الإمبراطوريات والثورات والتحولات العالمية في مقرر جامعي تمهيدي معياري"
+    }
+  },
+  "category": "Humanities",
+  "iconEmoji": "🌍",
+  "iconImage": "assets/roadmaps/icons/world-history.png",
+  "estimatedHours": 17,
+  "difficulty": "Beginner",
+  "tags": [
+    "history",
+    "civilization",
+    "empire",
+    "revolution",
+    "war",
+    "culture",
+    "politics",
+    "ancient world"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-civilization",
+      "translations": {
+        "en": {
+          "name": "Foundations of Civilization",
+          "description": "Explore the dawn of human societies, from prehistoric origins and the agricultural revolution to the first great civilizations of Mesopotamia and Egypt"
+        },
+        "ru": {
+          "name": "Основы цивилизации",
+          "description": "Изучите зарождение человеческих обществ — от доисторических истоков и аграрной революции до первых великих цивилизаций Месопотамии и Египта"
+        },
+        "zh": {
+          "name": "文明的基础",
+          "description": "探索人类社会的起源，从史前时期和农业革命到美索不达米亚和埃及的第一批伟大文明"
+        },
+        "es": {
+          "name": "Los cimientos de la civilización",
+          "description": "Explora el amanecer de las sociedades humanas, desde los orígenes prehistóricos y la revolución agrícola hasta las primeras grandes civilizaciones de Mesopotamia y Egipto"
+        },
+        "de": {
+          "name": "Grundlagen der Zivilisation",
+          "description": "Erkunden Sie die Anfänge menschlicher Gesellschaften, von den prähistorischen Ursprüngen über die landwirtschaftliche Revolution bis zu den ersten Hochkulturen in Mesopotamien und Ägypten"
+        },
+        "fr": {
+          "name": "Fondements de la civilisation",
+          "description": "Explorez les premières civilisations humaines, de la préhistoire aux grandes sociétés de Mésopotamie et d'Égypte"
+        },
+        "ja": {
+          "name": "文明の基礎",
+          "description": "農耕革命から初期の文明と帝国の誕生まで、人類文明の基盤を学ぶ"
+        },
+        "cs": {
+          "name": "Úsvit civilizace",
+          "description": "Sledujte vznik prvních civilizací od pravěkých lovců a sběračů po starověké říši"
+        },
+        "hi": {
+          "name": "सभ्यता की नींव",
+          "description": "प्रागैतिहासिक उत्पत्ति और कृषि क्रांति से लेकर मेसोपोटामिया और मिस्र की प्रथम महान सभ्यताओं तक मानव समाजों के उदय का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "أسس الحضارة",
+          "description": "استكشف فجر المجتمعات البشرية، من الأصول ما قبل التاريخ والثورة الزراعية إلى أولى الحضارات العظيمة في بلاد الرافدين ومصر"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "human-origins-and-prehistory",
+          "translations": {
+            "en": {
+              "name": "Human Origins & Prehistory",
+              "description": "Trace the evolution of early humans, migration patterns, and the development of hunter-gatherer societies",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Out of Africa theory",
+                "Paleolithic era",
+                "Hunter-gatherer societies",
+                "Cave paintings"
+              ]
+            },
+            "ru": {
+              "name": "Происхождение человека и доисторический период",
+              "description": "Проследите эволюцию ранних людей, миграционные маршруты и развитие обществ охотников и собирателей",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Теория выхода из Африки",
+                "Палеолит",
+                "Общества охотников-собирателей",
+                "Наскальная живопись"
+              ]
+            },
+            "zh": {
+              "name": "人类起源与史前时代",
+              "description": "追溯早期人类的演化、迁徙模式和狩猎采集社会的发展",
+              "keyConcepts": [
+                "智人",
+                "走出非洲理论",
+                "旧石器时代",
+                "狩猎采集社会",
+                "洞穴壁画"
+              ]
+            },
+            "es": {
+              "name": "Orígenes humanos y prehistoria",
+              "description": "Recorre la evolución de los primeros humanos, los patrones migratorios y el desarrollo de las sociedades de cazadores-recolectores",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Teoría fuera de África",
+                "Era paleolítica",
+                "Sociedades de cazadores-recolectores",
+                "Pinturas rupestres"
+              ]
+            },
+            "de": {
+              "name": "Menschliche Ursprünge und Vorgeschichte",
+              "description": "Verfolgen Sie die Evolution der frühen Menschen, Migrationsmuster und die Entwicklung von Jäger-und-Sammler-Gesellschaften",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Out-of-Africa-Theorie",
+                "Paläolithikum",
+                "Jäger-und-Sammler-Gesellschaften",
+                "Höhlenmalerei"
+              ]
+            },
+            "fr": {
+              "name": "Origines de l'humanité et préhistoire",
+              "description": "Étudiez l'évolution humaine, les premières migrations, les sociétés de chasseurs-cueilleurs et la révolution du Paléolithique supérieur",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Théorie de la sortie d'Afrique",
+                "Paléolithique",
+                "Sociétés de chasseurs-cueilleurs",
+                "Peintures rupestres"
+              ]
+            },
+            "ja": {
+              "name": "人類の起源と先史時代",
+              "description": "ホモ・サピエンスの出現、狩猟採集社会、農耕革命への移行を学ぶ",
+              "keyConcepts": [
+                "ホモ・サピエンス",
+                "アウト・オブ・アフリカ説",
+                "旧石器時代",
+                "狩猟採集社会",
+                "洞窟壁画"
+              ]
+            },
+            "cs": {
+              "name": "Pravěk a neolitická revoluce",
+              "description": "Prozkoumejte přechod od lovu a sběru k zemědělství a vznik prvních trvalých osídlení",
+              "keyConcepts": [
+                "Homo sapiens",
+                "Teorie vyjití z Afriky",
+                "Paleolit",
+                "Společnosti lovců a sběračů",
+                "Jeskynní malby"
+              ]
+            },
+            "hi": {
+              "name": "मानव उत्पत्ति और प्रागैतिहास",
+              "description": "प्रारंभिक मानवों के विकास, प्रवास पैटर्न और शिकारी-संग्राहक समाजों के विकास का अनुसरण करें",
+              "keyConcepts": [
+                "होमो सेपियंस",
+                "अफ्रीका से बाहर सिद्धांत",
+                "पुरापाषाण काल",
+                "शिकारी-संग्राहक समाज",
+                "गुफा चित्रकला"
+              ]
+            },
+            "ar": {
+              "name": "أصول الإنسان وعصور ما قبل التاريخ",
+              "description": "تتبّع تطور البشر من أسلاف الرئيسيات عبر ثورة العصر الحجري الحديث التي حوّلت الصيادين إلى مزارعين مستقرين",
+              "keyConcepts": [
+                "الإنسان العاقل",
+                "نظرية الخروج من أفريقيا",
+                "العصر الحجري القديم",
+                "مجتمعات الصيد والجمع",
+                "الرسوم الكهفية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Homo sapiens",
+            "Out of Africa theory",
+            "Paleolithic era",
+            "Hunter-gatherer societies",
+            "Cave paintings"
+          ]
+        },
+        {
+          "id": "agricultural-revolution",
+          "translations": {
+            "en": {
+              "name": "The Agricultural Revolution",
+              "description": "Understand how the shift from foraging to farming transformed human societies and led to permanent settlements",
+              "keyConcepts": [
+                "Neolithic Revolution",
+                "Domestication of plants and animals",
+                "Fertile Crescent",
+                "Sedentary lifestyle",
+                "Social stratification"
+              ]
+            },
+            "ru": {
+              "name": "Аграрная революция",
+              "description": "Поймите, как переход от собирательства к земледелию преобразил человеческие общества и привёл к оседлому образу жизни",
+              "keyConcepts": [
+                "Неолитическая революция",
+                "Одомашнивание растений и животных",
+                "Плодородный полумесяц",
+                "Оседлый образ жизни",
+                "Социальная стратификация"
+              ]
+            },
+            "zh": {
+              "name": "农业革命",
+              "description": "理解从采集到农耕的转变如何改变了人类社会并催生了定居聚落",
+              "keyConcepts": [
+                "新石器革命",
+                "动植物驯化",
+                "肥沃新月地带",
+                "定居生活方式",
+                "社会分层"
+              ]
+            },
+            "es": {
+              "name": "La revolución agrícola",
+              "description": "Comprende cómo el paso de la recolección a la agricultura transformó las sociedades humanas y condujo a los asentamientos permanentes",
+              "keyConcepts": [
+                "Revolución neolítica",
+                "Domesticación de plantas y animales",
+                "Creciente Fértil",
+                "Estilo de vida sedentario",
+                "Estratificación social"
+              ]
+            },
+            "de": {
+              "name": "Die Agrarrevolution",
+              "description": "Verstehen Sie, wie der Übergang vom Sammeln zum Ackerbau die menschlichen Gesellschaften transformierte und zu dauerhaften Siedlungen führte",
+              "keyConcepts": [
+                "Neolithische Revolution",
+                "Domestizierung von Pflanzen und Tieren",
+                "Fruchtbarer Halbmond",
+                "Sesshaftigkeit",
+                "Soziale Schichtung"
+              ]
+            },
+            "fr": {
+              "name": "La révolution agricole",
+              "description": "Explorez la transition vers l'agriculture, la domestication des plantes et des animaux, la sédentarisation et la naissance des premières civilisations",
+              "keyConcepts": [
+                "Révolution néolithique",
+                "Domestication des plantes et des animaux",
+                "Croissant fertile",
+                "Mode de vie sédentaire",
+                "Stratification sociale"
+              ]
+            },
+            "ja": {
+              "name": "農耕革命",
+              "description": "狩猟採集から農耕定住への移行、新石器革命の影響、初期の都市と社会の形成を理解する",
+              "keyConcepts": [
+                "新石器革命",
+                "動植物の家畜化・栽培化",
+                "肥沃な三日月地帯",
+                "定住生活",
+                "社会的階層化"
+              ]
+            },
+            "cs": {
+              "name": "Mezopotámie a Egypt",
+              "description": "Studujte první velké civilizace: sumerské městské státy, babylónskou říši a starověký Egypt",
+              "keyConcepts": [
+                "Neolitická revoluce",
+                "Domestikace rostlin a zvířat",
+                "Úrodný půlměsíc",
+                "Usedlý způsob života",
+                "Sociální stratifikace"
+              ]
+            },
+            "hi": {
+              "name": "कृषि क्रांति",
+              "description": "समझें कि संग्रहण से कृषि की ओर बदलाव ने मानव समाजों को कैसे बदला और स्थायी बस्तियों की ओर कैसे ले गया",
+              "keyConcepts": [
+                "नवपाषाण क्रांति",
+                "पौधों और पशुओं का पालतूकरण",
+                "उपजाऊ अर्धचंद्र",
+                "स्थायी जीवनशैली",
+                "सामाजिक स्तरीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الثورة الزراعية",
+              "description": "افهم كيف حوّل التحوّل من الصيد والجمع إلى الزراعة المجتمعات البشرية وأدى إلى الاستقرار الدائم",
+              "keyConcepts": [
+                "ثورة العصر الحجري الحديث",
+                "تدجين النباتات والحيوانات",
+                "الهلال الخصيب",
+                "نمط الحياة المستقرة",
+                "التراتب الاجتماعي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Neolithic Revolution",
+            "Domestication of plants and animals",
+            "Fertile Crescent",
+            "Sedentary lifestyle",
+            "Social stratification"
+          ]
+        },
+        {
+          "id": "mesopotamia",
+          "translations": {
+            "en": {
+              "name": "Mesopotamia",
+              "description": "Study the cradle of civilization between the Tigris and Euphrates rivers, including Sumer, Babylon, and Assyria",
+              "keyConcepts": [
+                "Sumerian city-states",
+                "Cuneiform writing",
+                "Code of Hammurabi",
+                "Ziggurats",
+                "Babylonian Empire",
+                "Assyrian Empire"
+              ]
+            },
+            "ru": {
+              "name": "Месопотамия",
+              "description": "Изучите колыбель цивилизации между реками Тигр и Евфрат, включая Шумер, Вавилон и Ассирию",
+              "keyConcepts": [
+                "Шумерские города-государства",
+                "Клинопись",
+                "Кодекс Хаммурапи",
+                "Зиккураты",
+                "Вавилонская империя",
+                "Ассирийская империя"
+              ]
+            },
+            "zh": {
+              "name": "美索不达米亚",
+              "description": "研究底格里斯河与幼发拉底河之间的文明摇篮，包括苏美尔、巴比伦和亚述",
+              "keyConcepts": [
+                "苏美尔城邦",
+                "楔形文字",
+                "汉谟拉比法典",
+                "塔庙",
+                "巴比伦帝国",
+                "亚述帝国"
+              ]
+            },
+            "es": {
+              "name": "Mesopotamia",
+              "description": "Estudia la cuna de la civilización entre el Tigris y el Éufrates, incluyendo Sumeria, Babilonia y Asiria",
+              "keyConcepts": [
+                "Ciudades-estado sumerias",
+                "Escritura cuneiforme",
+                "Código de Hammurabi",
+                "Zigurats",
+                "Imperio babilónico",
+                "Imperio asirio"
+              ]
+            },
+            "de": {
+              "name": "Mesopotamien",
+              "description": "Studieren Sie die Wiege der Zivilisation zwischen Tigris und Euphrat, einschließlich Sumer, Babylon und Assyrien",
+              "keyConcepts": [
+                "Sumerische Stadtstaaten",
+                "Keilschrift",
+                "Codex Hammurapi",
+                "Zikkurats",
+                "Babylonisches Reich",
+                "Assyrisches Reich"
+              ]
+            },
+            "fr": {
+              "name": "La Mésopotamie",
+              "description": "Étudiez Sumer, Babylone et l'Assyrie : l'écriture cunéiforme, les codes juridiques, l'irrigation et les premières structures étatiques",
+              "keyConcepts": [
+                "Cités-États sumériennes",
+                "Écriture cunéiforme",
+                "Code d'Hammourabi",
+                "Ziggourats",
+                "Empire babylonien",
+                "Empire assyrien"
+              ]
+            },
+            "ja": {
+              "name": "メソポタミア",
+              "description": "チグリス・ユーフラテス川流域の都市国家、楔形文字、ハンムラビ法典を学ぶ",
+              "keyConcepts": [
+                "シュメールの都市国家",
+                "楔形文字",
+                "ハンムラビ法典",
+                "ジッグラト",
+                "バビロニア帝国",
+                "アッシリア帝国"
+              ]
+            },
+            "cs": {
+              "name": "Starověká Indie a Čína",
+              "description": "Prozkoumejte civilizace údolí Indu a dynastii Šang a Čou v kontextu světových dějin",
+              "keyConcepts": [
+                "Sumerské městské státy",
+                "Klínové písmo",
+                "Chammurapiho zákoník",
+                "Zikkuraty",
+                "Babylonská říše",
+                "Asyrská říše"
+              ]
+            },
+            "hi": {
+              "name": "मेसोपोटामिया",
+              "description": "टाइग्रिस और यूफ्रेट्स नदियों के बीच सभ्यता के पालने का अध्ययन करें, जिसमें सुमेर, बेबीलोन और असीरिया शामिल हैं",
+              "keyConcepts": [
+                "सुमेरी नगर-राज्य",
+                "कीलाकार लिपि",
+                "हम्मुराबी की संहिता",
+                "जिगुरात",
+                "बेबीलोनियाई साम्राज्य",
+                "असीरियाई साम्राज्य"
+              ]
+            },
+            "ar": {
+              "name": "بلاد الرافدين",
+              "description": "ادرس مهد الحضارة بين نهري دجلة والفرات، بما في ذلك سومر وبابل وآشور",
+              "keyConcepts": [
+                "دول المدن السومرية",
+                "الكتابة المسمارية",
+                "شريعة حمورابي",
+                "الزقورات",
+                "الإمبراطورية البابلية",
+                "الإمبراطورية الآشورية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Sumerian city-states",
+            "Cuneiform writing",
+            "Code of Hammurabi",
+            "Ziggurats",
+            "Babylonian Empire",
+            "Assyrian Empire"
+          ]
+        },
+        {
+          "id": "ancient-egypt",
+          "translations": {
+            "en": {
+              "name": "Ancient Egypt",
+              "description": "Explore the rise of Egyptian civilization along the Nile, its pharaohs, monumental architecture, and religious beliefs",
+              "keyConcepts": [
+                "Pharaohs",
+                "Pyramids of Giza",
+                "Hieroglyphics",
+                "Nile River valley",
+                "Mummification",
+                "Old, Middle, and New Kingdoms"
+              ]
+            },
+            "ru": {
+              "name": "Древний Египет",
+              "description": "Изучите возникновение египетской цивилизации вдоль Нила, её фараонов, монументальную архитектуру и религиозные верования",
+              "keyConcepts": [
+                "Фараоны",
+                "Пирамиды Гизы",
+                "Иероглифы",
+                "Долина Нила",
+                "Мумификация",
+                "Древнее, Среднее и Новое царства"
+              ]
+            },
+            "zh": {
+              "name": "古埃及",
+              "description": "探索尼罗河畔埃及文明的兴起、法老统治、宏伟建筑和宗教信仰",
+              "keyConcepts": [
+                "法老",
+                "吉萨金字塔",
+                "象形文字",
+                "尼罗河谷",
+                "木乃伊制作",
+                "古王国、中王国和新王国"
+              ]
+            },
+            "es": {
+              "name": "Antiguo Egipto",
+              "description": "Explora el surgimiento de la civilización egipcia a lo largo del Nilo, sus faraones, la arquitectura monumental y las creencias religiosas",
+              "keyConcepts": [
+                "Faraones",
+                "Pirámides de Guiza",
+                "Jeroglíficos",
+                "Valle del río Nilo",
+                "Momificación",
+                "Reinos Antiguo, Medio y Nuevo"
+              ]
+            },
+            "de": {
+              "name": "Das alte Ägypten",
+              "description": "Erkunden Sie den Aufstieg der ägyptischen Zivilisation am Nil, ihre Pharaonen, Monumentalarchitektur und religiösen Vorstellungen",
+              "keyConcepts": [
+                "Pharaonen",
+                "Pyramiden von Gizeh",
+                "Hieroglyphen",
+                "Niltal",
+                "Mumifizierung",
+                "Altes, Mittleres und Neues Reich"
+              ]
+            },
+            "fr": {
+              "name": "L'Égypte ancienne",
+              "description": "Explorez les dynasties égyptiennes, les pyramides, les hiéroglyphes, la religion et les réalisations culturelles et scientifiques de l'Égypte",
+              "keyConcepts": [
+                "Pharaons",
+                "Pyramides de Gizeh",
+                "Hiéroglyphes",
+                "Vallée du Nil",
+                "Momification",
+                "Ancien, Moyen et Nouvel Empire"
+              ]
+            },
+            "ja": {
+              "name": "古代エジプト",
+              "description": "ナイル川流域の文明、ファラオの支配、ピラミッド、象形文字を理解する",
+              "keyConcepts": [
+                "ファラオ",
+                "ギザのピラミッド",
+                "ヒエログリフ",
+                "ナイル川流域",
+                "ミイラ化",
+                "古王国・中王国・新王国"
+              ]
+            },
+            "cs": {
+              "name": "Fénicie, Persie a další",
+              "description": "Analyzujte přínos fénické, perské a dalších starověkých civilizací ke světovému dědictví",
+              "keyConcepts": [
+                "Faraoni",
+                "Pyramidy v Gíze",
+                "Hieroglyfy",
+                "Údolí Nilu",
+                "Mumifikace",
+                "Stará, Střední a Nová říše"
+              ]
+            },
+            "hi": {
+              "name": "प्राचीन मिस्र",
+              "description": "नील नदी के किनारे मिस्र सभ्यता का उदय, इसके फ़ैरो, स्मारकीय वास्तुकला और धार्मिक विश्वासों का अन्वेषण करें",
+              "keyConcepts": [
+                "फ़ैरो",
+                "गीज़ा के पिरामिड",
+                "चित्रलिपि",
+                "नील नदी घाटी",
+                "ममीकरण",
+                "प्राचीन, मध्य और नवीन राज्य"
+              ]
+            },
+            "ar": {
+              "name": "مصر القديمة",
+              "description": "استكشف نشأة الحضارة المصرية على ضفاف النيل وفراعنتها وعمارتها الضخمة ومعتقداتها الدينية",
+              "keyConcepts": [
+                "الفراعنة",
+                "أهرامات الجيزة",
+                "الهيروغليفية",
+                "وادي النيل",
+                "التحنيط",
+                "المملكة القديمة والوسطى والحديثة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Pharaohs",
+            "Pyramids of Giza",
+            "Hieroglyphics",
+            "Nile River valley",
+            "Mummification",
+            "Old, Middle, and New Kingdoms"
+          ]
+        },
+        {
+          "id": "early-writing-and-trade",
+          "translations": {
+            "en": {
+              "name": "Early Writing & Trade Networks",
+              "description": "Examine the invention of writing systems and the emergence of long-distance trade that connected early civilizations",
+              "keyConcepts": [
+                "Cuneiform",
+                "Hieroglyphics",
+                "Indus Valley script",
+                "Bronze Age trade",
+                "Phoenician alphabet"
+              ]
+            },
+            "ru": {
+              "name": "Ранняя письменность и торговые сети",
+              "description": "Рассмотрите изобретение письменности и возникновение дальней торговли, связавшей ранние цивилизации",
+              "keyConcepts": [
+                "Клинопись",
+                "Иероглифы",
+                "Письменность Индской цивилизации",
+                "Торговля бронзового века",
+                "Финикийский алфавит"
+              ]
+            },
+            "zh": {
+              "name": "早期文字与贸易网络",
+              "description": "考察文字系统的发明以及连接早期文明的远距离贸易网络的形成",
+              "keyConcepts": [
+                "楔形文字",
+                "象形文字",
+                "印度河流域文字",
+                "青铜时代贸易",
+                "腓尼基字母"
+              ]
+            },
+            "es": {
+              "name": "Escritura temprana y redes comerciales",
+              "description": "Examina la invención de los sistemas de escritura y la aparición del comercio a larga distancia que conectó a las primeras civilizaciones",
+              "keyConcepts": [
+                "Cuneiforme",
+                "Jeroglíficos",
+                "Escritura del Valle del Indo",
+                "Comercio de la Edad del Bronce",
+                "Alfabeto fenicio"
+              ]
+            },
+            "de": {
+              "name": "Frühe Schrift und Handelsnetze",
+              "description": "Untersuchen Sie die Erfindung der Schriftsysteme und die Entstehung des Fernhandels, der frühe Zivilisationen verband",
+              "keyConcepts": [
+                "Keilschrift",
+                "Hieroglyphen",
+                "Indus-Schrift",
+                "Bronzezeithandel",
+                "Phönizisches Alphabet"
+              ]
+            },
+            "fr": {
+              "name": "Premières écritures et réseaux commerciaux",
+              "description": "Découvrez les origines de l'écriture, les premiers réseaux commerciaux et les échanges culturels entre les civilisations anciennes",
+              "keyConcepts": [
+                "Cunéiforme",
+                "Hiéroglyphes",
+                "Écriture de l'Indus",
+                "Commerce de l'âge du bronze",
+                "Alphabet phénicien"
+              ]
+            },
+            "ja": {
+              "name": "初期の文字と交易",
+              "description": "文字の発明と発展、初期の交易路、青銅器時代の国際関係を学ぶ",
+              "keyConcepts": [
+                "楔形文字",
+                "ヒエログリフ",
+                "インダス文字",
+                "青銅器時代の交易",
+                "フェニキア文字"
+              ]
+            },
+            "cs": {
+              "name": "Rané písmo a obchodní sítě",
+              "description": "Prozkoumejte vznik písma, prvních obchodních cest a jejich vliv na rozvoj civilizací",
+              "keyConcepts": [
+                "Klínové písmo",
+                "Hieroglyfy",
+                "Písmo údolí Indu",
+                "Obchod doby bronzové",
+                "Fénická abeceda"
+              ]
+            },
+            "hi": {
+              "name": "प्रारंभिक लेखन और व्यापार नेटवर्क",
+              "description": "लेखन प्रणालियों के आविष्कार और प्रारंभिक सभ्यताओं को जोड़ने वाले दीर्घ-दूरी व्यापार के उद्भव की जाँच करें",
+              "keyConcepts": [
+                "कीलाकार लिपि",
+                "चित्रलिपि",
+                "सिंधु घाटी लिपि",
+                "कांस्य युग व्यापार",
+                "फ़ीनिशियाई वर्णमाला"
+              ]
+            },
+            "ar": {
+              "name": "الكتابة المبكرة وشبكات التجارة",
+              "description": "افحص اختراع أنظمة الكتابة وظهور التجارة بعيدة المدى التي ربطت الحضارات المبكرة",
+              "keyConcepts": [
+                "الكتابة المسمارية",
+                "الهيروغليفية",
+                "كتابة وادي السند",
+                "تجارة العصر البرونزي",
+                "الأبجدية الفينيقية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Cuneiform",
+            "Hieroglyphics",
+            "Indus Valley script",
+            "Bronze Age trade",
+            "Phoenician alphabet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classical-civilizations",
+      "translations": {
+        "en": {
+          "name": "Classical Civilizations",
+          "description": "Study the great empires and intellectual achievements of Greece, Rome, China, and India that shaped the foundations of the modern world"
+        },
+        "ru": {
+          "name": "Классические цивилизации",
+          "description": "Изучите великие империи и интеллектуальные достижения Греции, Рима, Китая и Индии, заложившие основы современного мира"
+        },
+        "zh": {
+          "name": "古典文明",
+          "description": "研究塑造现代世界基础的希腊、罗马、中国和印度的伟大帝国及其思想成就"
+        },
+        "es": {
+          "name": "Civilizaciones clásicas",
+          "description": "Estudia los grandes imperios y logros intelectuales de Grecia, Roma, China e India que sentaron las bases del mundo moderno"
+        },
+        "de": {
+          "name": "Klassische Zivilisationen",
+          "description": "Studieren Sie die großen Reiche und Denker der Antike, von der griechischen Demokratie und der römischen Republik bis zu den klassischen Dynastien Asiens"
+        },
+        "fr": {
+          "name": "Les civilisations classiques",
+          "description": "Étudiez l'essor et le déclin des grandes civilisations classiques : Grèce, Rome, Chine des Han et Inde des Maurya et Gupta"
+        },
+        "ja": {
+          "name": "古典文明",
+          "description": "ギリシア、ローマ、漢、マウリヤ朝・グプタ朝など古典期の主要文明を学ぶ"
+        },
+        "cs": {
+          "name": "Klasický svět",
+          "description": "Studujte řeckou, římskou a další velké civilizace klasického období a jejich odkaz"
+        },
+        "hi": {
+          "name": "शास्त्रीय सभ्यताएँ",
+          "description": "ग्रीस, रोम, चीन और भारत के महान साम्राज्यों और बौद्धिक उपलब्धियों का अध्ययन करें जिन्होंने आधुनिक दुनिया की नींव रखी"
+        },
+        "ar": {
+          "name": "الحضارات الكلاسيكية",
+          "description": "ادرس الإمبراطوريات العظيمة والإنجازات الفكرية لليونان وروما والصين والهند التي شكّلت أسس العالم الحديث"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "ancient-greece",
+          "translations": {
+            "en": {
+              "name": "Ancient Greece",
+              "description": "Explore Greek city-states, the birth of democracy, philosophy, and the legacy of Athens and Sparta",
+              "keyConcepts": [
+                "Athenian democracy",
+                "Socrates, Plato, Aristotle",
+                "Persian Wars",
+                "Peloponnesian War",
+                "Alexander the Great",
+                "Hellenistic period"
+              ]
+            },
+            "ru": {
+              "name": "Древняя Греция",
+              "description": "Изучите греческие города-государства, зарождение демократии, философию и наследие Афин и Спарты",
+              "keyConcepts": [
+                "Афинская демократия",
+                "Сократ, Платон, Аристотель",
+                "Греко-персидские войны",
+                "Пелопоннесская война",
+                "Александр Македонский",
+                "Эллинистический период"
+              ]
+            },
+            "zh": {
+              "name": "古希腊",
+              "description": "探索希腊城邦、民主制度的诞生、哲学以及雅典和斯巴达的遗产",
+              "keyConcepts": [
+                "雅典民主",
+                "苏格拉底、柏拉图、亚里士多德",
+                "波斯战争",
+                "伯罗奔尼撒战争",
+                "亚历山大大帝",
+                "希腊化时期"
+              ]
+            },
+            "es": {
+              "name": "Antigua Grecia",
+              "description": "Explora las ciudades-estado griegas, el nacimiento de la democracia, la filosofía y el legado de Atenas y Esparta",
+              "keyConcepts": [
+                "Democracia ateniense",
+                "Sócrates, Platón, Aristóteles",
+                "Guerras Médicas",
+                "Guerra del Peloponeso",
+                "Alejandro Magno",
+                "Período helenístico"
+              ]
+            },
+            "de": {
+              "name": "Das antike Griechenland",
+              "description": "Erkunden Sie die griechische Demokratie, Philosophie und Kultur und die Auswirkungen der Kriege zwischen den griechischen Stadtstaaten und dem Perserreich",
+              "keyConcepts": [
+                "Athenische Demokratie",
+                "Sokrates, Platon, Aristoteles",
+                "Perserkriege",
+                "Peloponnesischer Krieg",
+                "Alexander der Große",
+                "Hellenismus"
+              ]
+            },
+            "fr": {
+              "name": "La Grèce antique",
+              "description": "Explorez les cités-États grecques, la démocratie athénienne, la philosophie, l'art, les guerres médiques et l'héritage hellénistique",
+              "keyConcepts": [
+                "Démocratie athénienne",
+                "Socrate, Platon, Aristote",
+                "Guerres médiques",
+                "Guerre du Péloponnèse",
+                "Alexandre le Grand",
+                "Période hellénistique"
+              ]
+            },
+            "ja": {
+              "name": "古代ギリシア",
+              "description": "ポリス、アテネの民主政、スパルタ、ペルシア戦争、アレクサンドロス大王を学ぶ",
+              "keyConcepts": [
+                "アテナイの民主政",
+                "ソクラテス、プラトン、アリストテレス",
+                "ペルシア戦争",
+                "ペロポネソス戦争",
+                "アレクサンドロス大王",
+                "ヘレニズム時代"
+              ]
+            },
+            "cs": {
+              "name": "Antické Řecko",
+              "description": "Prozkoumejte řeckou demokracii, filozofii, kulturu a řecko-perské války",
+              "keyConcepts": [
+                "Athénská demokracie",
+                "Sókratés, Platón, Aristotelés",
+                "Řecko-perské války",
+                "Peloponéská válka",
+                "Alexandr Veliký",
+                "Helénistické období"
+              ]
+            },
+            "hi": {
+              "name": "प्राचीन ग्रीस",
+              "description": "यूनानी नगर-राज्यों, लोकतंत्र के जन्म, दर्शन और एथेंस तथा स्पार्टा की विरासत का अन्वेषण करें",
+              "keyConcepts": [
+                "एथेनियाई लोकतंत्र",
+                "सुकरात, प्लेटो, अरस्तू",
+                "फ़ारसी युद्ध",
+                "पेलोपोनीसी युद्ध",
+                "सिकंदर महान",
+                "हेलेनिस्टिक काल"
+              ]
+            },
+            "ar": {
+              "name": "اليونان القديمة",
+              "description": "استكشف الديمقراطية الأثينية والفلسفة اليونانية والحروب الفارسية والإرث الثقافي الدائم للحضارة اليونانية الكلاسيكية",
+              "keyConcepts": [
+                "الديمقراطية الأثينية",
+                "سقراط وأفلاطون وأرسطو",
+                "الحروب الفارسية",
+                "حرب البيلوبونيز",
+                "الإسكندر الأكبر",
+                "العصر الهلنستي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Athenian democracy",
+            "Socrates, Plato, Aristotle",
+            "Persian Wars",
+            "Peloponnesian War",
+            "Alexander the Great",
+            "Hellenistic period"
+          ]
+        },
+        {
+          "id": "roman-empire",
+          "translations": {
+            "en": {
+              "name": "The Roman Empire",
+              "description": "Trace Rome's rise from republic to empire, its governance, engineering achievements, and eventual decline",
+              "keyConcepts": [
+                "Roman Republic",
+                "Julius Caesar",
+                "Pax Romana",
+                "Roman law",
+                "Roman engineering",
+                "Fall of the Western Roman Empire"
+              ]
+            },
+            "ru": {
+              "name": "Римская империя",
+              "description": "Проследите путь Рима от республики к империи, его управление, инженерные достижения и конечный упадок",
+              "keyConcepts": [
+                "Римская республика",
+                "Юлий Цезарь",
+                "Римский мир",
+                "Римское право",
+                "Римское инженерное дело",
+                "Падение Западной Римской империи"
+              ]
+            },
+            "zh": {
+              "name": "罗马帝国",
+              "description": "追溯罗马从共和国到帝国的崛起、治理体系、工程成就及最终衰落",
+              "keyConcepts": [
+                "罗马共和国",
+                "尤利乌斯·凯撒",
+                "罗马和平",
+                "罗马法",
+                "罗马工程",
+                "西罗马帝国的灭亡"
+              ]
+            },
+            "es": {
+              "name": "El Imperio romano",
+              "description": "Recorre el ascenso de Roma de república a imperio, su gobernanza, logros de ingeniería y eventual declive",
+              "keyConcepts": [
+                "República romana",
+                "Julio César",
+                "Pax Romana",
+                "Derecho romano",
+                "Ingeniería romana",
+                "Caída del Imperio romano de Occidente"
+              ]
+            },
+            "de": {
+              "name": "Das Römische Reich",
+              "description": "Verfolgen Sie Roms Aufstieg von der Republik zum Imperium, seine Regierungsform, Ingenieurleistungen und den schließlichen Niedergang",
+              "keyConcepts": [
+                "Römische Republik",
+                "Julius Cäsar",
+                "Pax Romana",
+                "Römisches Recht",
+                "Römische Ingenieurskunst",
+                "Untergang des Weströmischen Reiches"
+              ]
+            },
+            "fr": {
+              "name": "L'Empire romain",
+              "description": "Retracez l'histoire de Rome de la République à l'Empire, le droit romain, l'architecture et les causes de la chute de Rome",
+              "keyConcepts": [
+                "République romaine",
+                "Jules César",
+                "Pax Romana",
+                "Droit romain",
+                "Ingénierie romaine",
+                "Chute de l'Empire romain d'Occident"
+              ]
+            },
+            "ja": {
+              "name": "ローマ帝国",
+              "description": "ローマの共和政から帝政への移行、パクス・ロマーナ、ローマ帝国の衰退を理解する",
+              "keyConcepts": [
+                "ローマ共和政",
+                "ユリウス・カエサル",
+                "パクス・ロマーナ",
+                "ローマ法",
+                "ローマの土木技術",
+                "西ローマ帝国の滅亡"
+              ]
+            },
+            "cs": {
+              "name": "Římská říše",
+              "description": "Sledujte vzestup a pád Říma od republiky přes císařství po rozpad říše",
+              "keyConcepts": [
+                "Římská republika",
+                "Julius Caesar",
+                "Pax Romana",
+                "Římské právo",
+                "Římské inženýrství",
+                "Pád Západořímské říše"
+              ]
+            },
+            "hi": {
+              "name": "रोमन साम्राज्य",
+              "description": "गणतंत्र से साम्राज्य तक रोम के उत्थान, उसके शासन, अभियांत्रिकी उपलब्धियों और अंतिम पतन का अनुसरण करें",
+              "keyConcepts": [
+                "रोमन गणराज्य",
+                "जूलियस सीज़र",
+                "पैक्स रोमाना",
+                "रोमन कानून",
+                "रोमन इंजीनियरिंग",
+                "पश्चिमी रोमन साम्राज्य का पतन"
+              ]
+            },
+            "ar": {
+              "name": "الإمبراطورية الرومانية",
+              "description": "تتبّع صعود روما من جمهورية إلى إمبراطورية وقوانينها وبنيتها التحتية وسقوطها في نهاية المطاف",
+              "keyConcepts": [
+                "الجمهورية الرومانية",
+                "يوليوس قيصر",
+                "السلام الروماني",
+                "القانون الروماني",
+                "الهندسة الرومانية",
+                "سقوط الإمبراطورية الرومانية الغربية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Roman Republic",
+            "Julius Caesar",
+            "Pax Romana",
+            "Roman law",
+            "Roman engineering",
+            "Fall of the Western Roman Empire"
+          ]
+        },
+        {
+          "id": "han-dynasty-china",
+          "translations": {
+            "en": {
+              "name": "Han Dynasty China",
+              "description": "Study the unification of China under the Qin and the cultural golden age of the Han Dynasty",
+              "keyConcepts": [
+                "Qin Shi Huang",
+                "Great Wall of China",
+                "Confucianism",
+                "Silk Road origins",
+                "Han Dynasty innovations"
+              ]
+            },
+            "ru": {
+              "name": "Ханьский Китай",
+              "description": "Изучите объединение Китая при династии Цинь и культурный расцвет эпохи Хань",
+              "keyConcepts": [
+                "Цинь Шихуанди",
+                "Великая Китайская стена",
+                "Конфуцианство",
+                "Истоки Шёлкового пути",
+                "Нововведения династии Хань"
+              ]
+            },
+            "zh": {
+              "name": "汉朝中国",
+              "description": "研究秦朝统一中国的进程以及汉朝的文化黄金时代",
+              "keyConcepts": [
+                "秦始皇",
+                "长城",
+                "儒学",
+                "丝绸之路的起源",
+                "汉朝的创新"
+              ]
+            },
+            "es": {
+              "name": "La China de la dinastía Han",
+              "description": "Estudia la unificación de China bajo los Qin y la edad de oro cultural de la dinastía Han",
+              "keyConcepts": [
+                "Qin Shi Huang",
+                "Gran Muralla China",
+                "Confucianismo",
+                "Orígenes de la Ruta de la Seda",
+                "Innovaciones de la dinastía Han"
+              ]
+            },
+            "de": {
+              "name": "China der Han-Dynastie",
+              "description": "Studieren Sie die Einigung Chinas unter den Qin und das kulturelle Goldene Zeitalter der Han-Dynastie",
+              "keyConcepts": [
+                "Qin Shi Huang",
+                "Chinesische Mauer",
+                "Konfuzianismus",
+                "Ursprünge der Seidenstraße",
+                "Innovationen der Han-Dynastie"
+              ]
+            },
+            "fr": {
+              "name": "La Chine des Han",
+              "description": "Étudiez la dynastie Han, le confucianisme d'État, les innovations technologiques et la Route de la soie",
+              "keyConcepts": [
+                "Qin Shi Huang",
+                "Grande Muraille de Chine",
+                "Confucianisme",
+                "Origines de la route de la soie",
+                "Innovations de la dynastie Han"
+              ]
+            },
+            "ja": {
+              "name": "漢王朝の中国",
+              "description": "漢王朝の統治制度、儒教の国教化、シルクロード交易、技術的発明を学ぶ",
+              "keyConcepts": [
+                "秦の始皇帝",
+                "万里の長城",
+                "儒教",
+                "シルクロードの起源",
+                "漢王朝の革新"
+              ]
+            },
+            "cs": {
+              "name": "Východní civilizace",
+              "description": "Studujte čínské dynastie Han a Tang, maurjovskou a guptovskou Indii a hedvábnou stezku",
+              "keyConcepts": [
+                "Čchin Š'-chuang",
+                "Velká čínská zeď",
+                "Konfucianismus",
+                "Počátky Hedvábné stezky",
+                "Inovace dynastie Chan"
+              ]
+            },
+            "hi": {
+              "name": "हान राजवंश चीन",
+              "description": "चिन के तहत चीन के एकीकरण और हान राजवंश के सांस्कृतिक स्वर्ण युग का अध्ययन करें",
+              "keyConcepts": [
+                "चिन शी हुआंग",
+                "चीन की महान दीवार",
+                "कन्फ्यूशियसवाद",
+                "रेशम मार्ग की उत्पत्ति",
+                "हान राजवंश के नवाचार"
+              ]
+            },
+            "ar": {
+              "name": "الصين في عهد سلالة هان",
+              "description": "ادرس توحيد الصين في عهد تشين والعصر الذهبي الثقافي لسلالة هان",
+              "keyConcepts": [
+                "تشين شي هوانغ",
+                "سور الصين العظيم",
+                "الكونفوشيوسية",
+                "أصول طريق الحرير",
+                "ابتكارات أسرة هان"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Qin Shi Huang",
+            "Great Wall of China",
+            "Confucianism",
+            "Silk Road origins",
+            "Han Dynasty innovations"
+          ]
+        },
+        {
+          "id": "maurya-and-gupta-india",
+          "translations": {
+            "en": {
+              "name": "Maurya & Gupta India",
+              "description": "Explore the Maurya and Gupta empires, the spread of Buddhism and Hinduism, and India's classical achievements",
+              "keyConcepts": [
+                "Ashoka the Great",
+                "Spread of Buddhism",
+                "Gupta golden age",
+                "Caste system",
+                "Indian mathematics and astronomy"
+              ]
+            },
+            "ru": {
+              "name": "Империи Маурьев и Гуптов",
+              "description": "Изучите империи Маурьев и Гуптов, распространение буддизма и индуизма и классические достижения Индии",
+              "keyConcepts": [
+                "Ашока Великий",
+                "Распространение буддизма",
+                "Золотой век Гуптов",
+                "Кастовая система",
+                "Индийская математика и астрономия"
+              ]
+            },
+            "zh": {
+              "name": "孔雀王朝与笈多帝国",
+              "description": "探索孔雀帝国和笈多帝国、佛教和印度教的传播以及印度古典时期的成就",
+              "keyConcepts": [
+                "阿育王",
+                "佛教传播",
+                "笈多黄金时代",
+                "种姓制度",
+                "印度数学与天文学"
+              ]
+            },
+            "es": {
+              "name": "India Maurya y Gupta",
+              "description": "Explora los imperios Maurya y Gupta, la difusión del budismo y el hinduismo, y los logros clásicos de la India",
+              "keyConcepts": [
+                "Ashoka el Grande",
+                "Expansión del budismo",
+                "Edad de oro gupta",
+                "Sistema de castas",
+                "Matemáticas y astronomía indias"
+              ]
+            },
+            "de": {
+              "name": "Maurya- und Gupta-Indien",
+              "description": "Erkunden Sie die Maurya- und Gupta-Reiche, die Verbreitung von Buddhismus und Hinduismus und die klassischen Errungenschaften Indiens",
+              "keyConcepts": [
+                "Ashoka der Große",
+                "Verbreitung des Buddhismus",
+                "Goldenes Zeitalter der Gupta",
+                "Kastensystem",
+                "Indische Mathematik und Astronomie"
+              ]
+            },
+            "fr": {
+              "name": "L'Inde des Maurya et des Gupta",
+              "description": "Explorez les empires Maurya et Gupta, le règne d'Ashoka, l'hindouisme, le bouddhisme et l'âge d'or de la civilisation indienne",
+              "keyConcepts": [
+                "Ashoka le Grand",
+                "Diffusion du bouddhisme",
+                "Âge d'or des Gupta",
+                "Système de castes",
+                "Mathématiques et astronomie indiennes"
+              ]
+            },
+            "ja": {
+              "name": "マウリヤ朝とグプタ朝のインド",
+              "description": "マウリヤ朝のアショーカ王、グプタ朝の黄金時代、ヒンドゥー教と仏教の発展を理解する",
+              "keyConcepts": [
+                "アショーカ王",
+                "仏教の伝播",
+                "グプタ朝の黄金時代",
+                "カースト制度",
+                "インドの数学と天文学"
+              ]
+            },
+            "cs": {
+              "name": "Náboženství starověkého světa",
+              "description": "Prozkoumejte vznik a šíření judaismu, křesťanství, buddhismu a dalších velkých náboženství",
+              "keyConcepts": [
+                "Ašóka Veliký",
+                "Šíření buddhismu",
+                "Zlatý věk Guptovců",
+                "Kastovní systém",
+                "Indická matematika a astronomie"
+              ]
+            },
+            "hi": {
+              "name": "मौर्य और गुप्त भारत",
+              "description": "मौर्य और गुप्त साम्राज्यों, बौद्ध और हिंदू धर्म के प्रसार और भारत की शास्त्रीय उपलब्धियों का अन्वेषण करें",
+              "keyConcepts": [
+                "सम्राट अशोक",
+                "बौद्ध धर्म का प्रसार",
+                "गुप्त स्वर्ण युग",
+                "जाति व्यवस्था",
+                "भारतीय गणित और खगोल विज्ञान"
+              ]
+            },
+            "ar": {
+              "name": "الهند في عهد موريا وغوبتا",
+              "description": "استكشف إمبراطوريتي موريا وغوبتا وانتشار البوذية والهندوسية والإنجازات الكلاسيكية للهند",
+              "keyConcepts": [
+                "أشوكا العظيم",
+                "انتشار البوذية",
+                "العصر الذهبي لإمبراطورية غوبتا",
+                "نظام الطبقات",
+                "الرياضيات والفلك الهندي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Ashoka the Great",
+            "Spread of Buddhism",
+            "Gupta golden age",
+            "Caste system",
+            "Indian mathematics and astronomy"
+          ]
+        },
+        {
+          "id": "classical-trade-routes",
+          "translations": {
+            "en": {
+              "name": "Classical Trade Routes",
+              "description": "Examine the Silk Road, Indian Ocean trade, and trans-Saharan routes that linked classical civilizations",
+              "keyConcepts": [
+                "Silk Road",
+                "Indian Ocean trade",
+                "Trans-Saharan trade",
+                "Cultural diffusion",
+                "Spread of religions"
+              ]
+            },
+            "ru": {
+              "name": "Торговые пути классической эпохи",
+              "description": "Рассмотрите Великий шёлковый путь, торговлю в Индийском океане и транссахарские маршруты, связывавшие классические цивилизации",
+              "keyConcepts": [
+                "Шёлковый путь",
+                "Торговля в Индийском океане",
+                "Транссахарская торговля",
+                "Культурная диффузия",
+                "Распространение религий"
+              ]
+            },
+            "zh": {
+              "name": "古典贸易路线",
+              "description": "考察连接古典文明的丝绸之路、印度洋贸易和跨撒哈拉商路",
+              "keyConcepts": [
+                "丝绸之路",
+                "印度洋贸易",
+                "跨撒哈拉贸易",
+                "文化传播",
+                "宗教传播"
+              ]
+            },
+            "es": {
+              "name": "Rutas comerciales clásicas",
+              "description": "Examina la Ruta de la Seda, el comercio en el océano Índico y las rutas transaharianas que conectaron las civilizaciones clásicas",
+              "keyConcepts": [
+                "Ruta de la Seda",
+                "Comercio del Océano Índico",
+                "Comercio transahariano",
+                "Difusión cultural",
+                "Expansión de las religiones"
+              ]
+            },
+            "de": {
+              "name": "Klassische Handelsrouten",
+              "description": "Untersuchen Sie die Seidenstraße, den Indischen-Ozean-Handel und die Transsahara-Routen, die klassische Zivilisationen verbanden",
+              "keyConcepts": [
+                "Seidenstraße",
+                "Indischer Ozean-Handel",
+                "Transsaharahandel",
+                "Kulturelle Diffusion",
+                "Verbreitung der Religionen"
+              ]
+            },
+            "fr": {
+              "name": "Les routes commerciales classiques",
+              "description": "Étudiez les réseaux commerciaux antiques : la Route de la soie, les routes maritimes de l'océan Indien et les échanges culturels",
+              "keyConcepts": [
+                "Route de la soie",
+                "Commerce de l'océan Indien",
+                "Commerce transsaharien",
+                "Diffusion culturelle",
+                "Propagation des religions"
+              ]
+            },
+            "ja": {
+              "name": "古典期の交易路",
+              "description": "シルクロード、インド洋海上交易、サハラ横断交易による文化と技術の交流を学ぶ",
+              "keyConcepts": [
+                "シルクロード",
+                "インド洋貿易",
+                "サハラ横断交易",
+                "文化伝播",
+                "宗教の伝播"
+              ]
+            },
+            "cs": {
+              "name": "Klasické obchodní cesty",
+              "description": "Studujte Hedvábnou stezku a další obchodní sítě, které propojovaly antické civilizace",
+              "keyConcepts": [
+                "Hedvábná stezka",
+                "Obchod v Indickém oceánu",
+                "Transsaharský obchod",
+                "Kulturní difúze",
+                "Šíření náboženství"
+              ]
+            },
+            "hi": {
+              "name": "शास्त्रीय व्यापार मार्ग",
+              "description": "रेशम मार्ग, हिंद महासागर व्यापार और ट्रांस-सहारा मार्गों की जाँच करें जिन्होंने शास्त्रीय सभ्यताओं को जोड़ा",
+              "keyConcepts": [
+                "रेशम मार्ग",
+                "हिन्द महासागर व्यापार",
+                "ट्रांस-सहारा व्यापार",
+                "सांस्कृतिक प्रसार",
+                "धर्मों का प्रसार"
+              ]
+            },
+            "ar": {
+              "name": "طرق التجارة الكلاسيكية",
+              "description": "افحص طريق الحرير وتجارة المحيط الهندي والطرق العابرة للصحراء التي ربطت الحضارات الكلاسيكية",
+              "keyConcepts": [
+                "طريق الحرير",
+                "تجارة المحيط الهندي",
+                "التجارة عبر الصحراء",
+                "الانتشار الثقافي",
+                "انتشار الأديان"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Silk Road",
+            "Indian Ocean trade",
+            "Trans-Saharan trade",
+            "Cultural diffusion",
+            "Spread of religions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medieval-and-post-classical-world",
+      "translations": {
+        "en": {
+          "name": "Medieval & Post-Classical World",
+          "description": "Explore the post-classical era, from the Byzantine Empire and the Islamic Golden Age to feudal Europe and the Mongol conquests"
+        },
+        "ru": {
+          "name": "Средневековый и постклассический мир",
+          "description": "Изучите постклассическую эпоху — от Византийской империи и Золотого века ислама до феодальной Европы и монгольских завоеваний"
+        },
+        "zh": {
+          "name": "中世纪与后古典世界",
+          "description": "探索后古典时代，从拜占庭帝国和伊斯兰黄金时代到封建欧洲和蒙古征服"
+        },
+        "es": {
+          "name": "El mundo medieval y posclásico",
+          "description": "Explora la era posclásica, desde el Imperio bizantino y la Edad de Oro islámica hasta la Europa feudal y las conquistas mongolas"
+        },
+        "de": {
+          "name": "Mittelalter und nachklassische Welt",
+          "description": "Erkunden Sie die nachklassische Ära, vom Byzantinischen Reich und dem Goldenen Zeitalter des Islam bis zum feudalen Europa und den Mongoleneroberungen"
+        },
+        "fr": {
+          "name": "Le monde médiéval et post-classique",
+          "description": "Parcourez l'Empire byzantin, l'âge d'or islamique, l'Europe féodale et l'Empire mongol entre 500 et 1500"
+        },
+        "ja": {
+          "name": "中世とポスト古典期の世界",
+          "description": "ビザンツ帝国、イスラーム黄金期、封建制ヨーロッパ、モンゴル帝国の時代を学ぶ"
+        },
+        "cs": {
+          "name": "Středověk",
+          "description": "Prozkoumejte středověký svět: feudální Evropu, islámský zlatý věk a další civilizace"
+        },
+        "hi": {
+          "name": "मध्यकालीन और उत्तर-शास्त्रीय विश्व",
+          "description": "बाइज़ेंटाइन साम्राज्य और इस्लामी स्वर्ण युग से लेकर सामंती यूरोप और मंगोल विजय तक उत्तर-शास्त्रीय युग का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "العالم في العصور الوسطى وما بعد الكلاسيكية",
+          "description": "استكشف الحقبة ما بعد الكلاسيكية، من الإمبراطورية البيزنطية والعصر الذهبي للإسلام إلى أوروبا الإقطاعية والفتوحات المغولية"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "byzantine-empire",
+          "translations": {
+            "en": {
+              "name": "The Byzantine Empire",
+              "description": "Study the continuation of Rome in the East, Justinian's legacy, and Byzantine contributions to law, art, and religion",
+              "keyConcepts": [
+                "Justinian's Code",
+                "Hagia Sophia",
+                "Eastern Orthodox Christianity",
+                "Constantinople",
+                "Great Schism of 1054"
+              ]
+            },
+            "ru": {
+              "name": "Византийская империя",
+              "description": "Изучите продолжение Рима на Востоке, наследие Юстиниана и вклад Византии в право, искусство и религию",
+              "keyConcepts": [
+                "Кодекс Юстиниана",
+                "Собор Святой Софии",
+                "Восточное православие",
+                "Константинополь",
+                "Великая схизма 1054 года"
+              ]
+            },
+            "zh": {
+              "name": "拜占庭帝国",
+              "description": "研究东罗马帝国的延续、查士丁尼的遗产以及拜占庭在法律、艺术和宗教方面的贡献",
+              "keyConcepts": [
+                "查士丁尼法典",
+                "圣索菲亚大教堂",
+                "东正教",
+                "君士坦丁堡",
+                "1054年大分裂"
+              ]
+            },
+            "es": {
+              "name": "El Imperio bizantino",
+              "description": "Estudia la continuación de Roma en Oriente, el legado de Justiniano y las contribuciones bizantinas al derecho, el arte y la religión",
+              "keyConcepts": [
+                "Código de Justiniano",
+                "Santa Sofía",
+                "Cristianismo ortodoxo oriental",
+                "Constantinopla",
+                "Gran Cisma de 1054"
+              ]
+            },
+            "de": {
+              "name": "Das Byzantinische Reich",
+              "description": "Studieren Sie die Fortführung Roms im Osten, Justinians Erbe und die byzantinischen Beiträge zu Recht, Kunst und Religion",
+              "keyConcepts": [
+                "Codex Iustinianus",
+                "Hagia Sophia",
+                "Östlich-orthodoxes Christentum",
+                "Konstantinopel",
+                "Großes Schisma von 1054"
+              ]
+            },
+            "fr": {
+              "name": "L'Empire byzantin",
+              "description": "Explorez la continuation de l'Empire romain d'Orient, Justinien, l'art byzantin, le christianisme orthodoxe et l'héritage de Constantinople",
+              "keyConcepts": [
+                "Code de Justinien",
+                "Sainte-Sophie",
+                "Christianisme orthodoxe oriental",
+                "Constantinople",
+                "Grand Schisme de 1054"
+              ]
+            },
+            "ja": {
+              "name": "ビザンツ帝国",
+              "description": "東ローマ帝国の存続、ユスティニアヌス帝、正教会、ビザンツ文化の影響を理解する",
+              "keyConcepts": [
+                "ユスティニアヌス法典",
+                "ハギア・ソフィア",
+                "東方正教会",
+                "コンスタンティノープル",
+                "1054年の大シスマ"
+              ]
+            },
+            "cs": {
+              "name": "Byzantská říše a raný středověk",
+              "description": "Studujte Byzantskou říši, stěhování národů a formování raně středověké Evropy",
+              "keyConcepts": [
+                "Justiniánův kodex",
+                "Hagia Sofia",
+                "Východní pravoslaví",
+                "Konstantinopol",
+                "Velké schizma roku 1054"
+              ]
+            },
+            "hi": {
+              "name": "बाइज़ेंटाइन साम्राज्य",
+              "description": "पूर्व में रोम की निरंतरता, जस्टिनियन की विरासत और कानून, कला तथा धर्म में बाइज़ेंटाइन योगदान का अध्ययन करें",
+              "keyConcepts": [
+                "जस्टिनियन की संहिता",
+                "हागिया सोफिया",
+                "पूर्वी ऑर्थोडॉक्स ईसाई धर्म",
+                "कॉन्स्टेंटिनोपल",
+                "1054 का महान विभाजन"
+              ]
+            },
+            "ar": {
+              "name": "الإمبراطورية البيزنطية",
+              "description": "ادرس استمرار روما في الشرق وإرث جستنيان وإسهامات بيزنطة في القانون والفن والدين",
+              "keyConcepts": [
+                "قانون جستنيان",
+                "آيا صوفيا",
+                "المسيحية الأرثوذكسية الشرقية",
+                "القسطنطينية",
+                "الانشقاق العظيم عام 1054"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Justinian's Code",
+            "Hagia Sophia",
+            "Eastern Orthodox Christianity",
+            "Constantinople",
+            "Great Schism of 1054"
+          ]
+        },
+        {
+          "id": "islamic-golden-age",
+          "translations": {
+            "en": {
+              "name": "The Islamic Golden Age",
+              "description": "Explore the rapid expansion of Islam, the Abbasid Caliphate, and groundbreaking advances in science, medicine, and philosophy",
+              "keyConcepts": [
+                "Prophet Muhammad",
+                "Abbasid Caliphate",
+                "House of Wisdom",
+                "Islamic science and mathematics",
+                "Al-Andalus",
+                "Spread of Islam"
+              ]
+            },
+            "ru": {
+              "name": "Золотой век ислама",
+              "description": "Изучите стремительное распространение ислама, Аббасидский халифат и прорывные достижения в науке, медицине и философии",
+              "keyConcepts": [
+                "Пророк Мухаммад",
+                "Аббасидский халифат",
+                "Дом мудрости",
+                "Исламская наука и математика",
+                "Аль-Андалус",
+                "Распространение ислама"
+              ]
+            },
+            "zh": {
+              "name": "伊斯兰黄金时代",
+              "description": "探索伊斯兰教的迅速传播、阿拔斯王朝以及在科学、医学和哲学方面的突破性进展",
+              "keyConcepts": [
+                "先知穆罕默德",
+                "阿拔斯王朝",
+                "智慧宫",
+                "伊斯兰科学与数学",
+                "安达卢斯",
+                "伊斯兰教的传播"
+              ]
+            },
+            "es": {
+              "name": "La Edad de Oro islámica",
+              "description": "Explora la rápida expansión del islam, el califato abasí y los avances revolucionarios en ciencia, medicina y filosofía",
+              "keyConcepts": [
+                "Profeta Mahoma",
+                "Califato abasí",
+                "Casa de la Sabiduría",
+                "Ciencia y matemáticas islámicas",
+                "Al-Ándalus",
+                "Expansión del islam"
+              ]
+            },
+            "de": {
+              "name": "Das Goldene Zeitalter des Islam",
+              "description": "Erkunden Sie die rasche Ausbreitung des Islam, das Abbasiden-Kalifat und bahnbrechende Fortschritte in Wissenschaft, Medizin und Philosophie",
+              "keyConcepts": [
+                "Prophet Mohammed",
+                "Abbasiden-Kalifat",
+                "Haus der Weisheit",
+                "Islamische Wissenschaft und Mathematik",
+                "Al-Andalus",
+                "Ausbreitung des Islam"
+              ]
+            },
+            "fr": {
+              "name": "L'âge d'or islamique",
+              "description": "Étudiez l'expansion de l'islam, les califats, les avancées en sciences et en mathématiques et la civilisation islamique comme pont culturel",
+              "keyConcepts": [
+                "Prophète Mahomet",
+                "Califat abbasside",
+                "Maison de la sagesse",
+                "Sciences et mathématiques islamiques",
+                "Al-Andalus",
+                "Expansion de l'islam"
+              ]
+            },
+            "ja": {
+              "name": "イスラーム黄金時代",
+              "description": "イスラームの興隆と拡大、アッバース朝の学術と科学の繁栄、イスラーム文化の貢献を学ぶ",
+              "keyConcepts": [
+                "預言者ムハンマド",
+                "アッバース朝",
+                "知恵の館",
+                "イスラームの科学と数学",
+                "アル＝アンダルス",
+                "イスラームの拡大"
+              ]
+            },
+            "cs": {
+              "name": "Islámský svět",
+              "description": "Prozkoumejte vznik islámu, arabské výboje a islámský zlatý věk vědy a kultury",
+              "keyConcepts": [
+                "Prorok Muhammad",
+                "Abbásovský chalífát",
+                "Dům moudrosti",
+                "Islámská věda a matematika",
+                "Al-Andalus",
+                "Šíření islámu"
+              ]
+            },
+            "hi": {
+              "name": "इस्लामी स्वर्ण युग",
+              "description": "इस्लाम के तीव्र प्रसार, अब्बासी खिलाफ़त और विज्ञान, चिकित्सा तथा दर्शन में अभूतपूर्व प्रगति का अन्वेषण करें",
+              "keyConcepts": [
+                "पैगम्बर मुहम्मद",
+                "अब्बासी खिलाफ़त",
+                "ज्ञान का भवन",
+                "इस्लामी विज्ञान और गणित",
+                "अल-अंदलुस",
+                "इस्लाम का प्रसार"
+              ]
+            },
+            "ar": {
+              "name": "العصر الذهبي للإسلام",
+              "description": "استكشف التوسع السريع للإسلام والخلافة العباسية والتقدم الرائد في العلوم والطب والفلسفة",
+              "keyConcepts": [
+                "النبي محمد",
+                "الخلافة العباسية",
+                "بيت الحكمة",
+                "العلوم والرياضيات الإسلامية",
+                "الأندلس",
+                "انتشار الإسلام"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Prophet Muhammad",
+            "Abbasid Caliphate",
+            "House of Wisdom",
+            "Islamic science and mathematics",
+            "Al-Andalus",
+            "Spread of Islam"
+          ]
+        },
+        {
+          "id": "feudal-europe",
+          "translations": {
+            "en": {
+              "name": "Feudal Europe",
+              "description": "Understand the feudal system, the role of the Catholic Church, the Crusades, and the Black Death in medieval Europe",
+              "keyConcepts": [
+                "Feudalism",
+                "Manorialism",
+                "Catholic Church authority",
+                "Crusades",
+                "Black Death",
+                "Magna Carta"
+              ]
+            },
+            "ru": {
+              "name": "Феодальная Европа",
+              "description": "Поймите феодальную систему, роль Католической церкви, Крестовые походы и Чёрную смерть в средневековой Европе",
+              "keyConcepts": [
+                "Феодализм",
+                "Манориальная система",
+                "Власть католической церкви",
+                "Крестовые походы",
+                "Чёрная смерть",
+                "Великая хартия вольностей"
+              ]
+            },
+            "zh": {
+              "name": "封建欧洲",
+              "description": "理解封建制度、天主教会的角色、十字军东征和中世纪欧洲的黑死病",
+              "keyConcepts": [
+                "封建制度",
+                "庄园制",
+                "天主教会权威",
+                "十字军东征",
+                "黑死病",
+                "大宪章"
+              ]
+            },
+            "es": {
+              "name": "Europa feudal",
+              "description": "Comprende el sistema feudal, el papel de la Iglesia católica, las Cruzadas y la Peste Negra en la Europa medieval",
+              "keyConcepts": [
+                "Feudalismo",
+                "Sistema señorial",
+                "Autoridad de la Iglesia católica",
+                "Cruzadas",
+                "Peste negra",
+                "Carta Magna"
+              ]
+            },
+            "de": {
+              "name": "Feudales Europa",
+              "description": "Verstehen Sie das Feudalsystem, die Rolle der katholischen Kirche, die Kreuzzüge und die Pest im mittelalterlichen Europa",
+              "keyConcepts": [
+                "Feudalismus",
+                "Grundherrschaft",
+                "Autorität der katholischen Kirche",
+                "Kreuzzüge",
+                "Schwarzer Tod",
+                "Magna Carta"
+              ]
+            },
+            "fr": {
+              "name": "L'Europe féodale",
+              "description": "Analysez la féodalité, l'Église catholique, les croisades, la peste noire et la transformation de l'Europe médiévale",
+              "keyConcepts": [
+                "Féodalité",
+                "Système seigneurial",
+                "Autorité de l'Église catholique",
+                "Croisades",
+                "Peste noire",
+                "Magna Carta"
+              ]
+            },
+            "ja": {
+              "name": "封建制ヨーロッパ",
+              "description": "封建制と荘園制、カトリック教会の権威、十字軍、中世の文化と社会を理解する",
+              "keyConcepts": [
+                "封建制",
+                "荘園制",
+                "カトリック教会の権威",
+                "十字軍",
+                "黒死病",
+                "マグナ・カルタ"
+              ]
+            },
+            "cs": {
+              "name": "Feudální Evropa a křížové výpravy",
+              "description": "Analyzujte feudální systém, roli církve a dopady křížových výprav na Evropu a Blízký východ",
+              "keyConcepts": [
+                "Feudalismus",
+                "Manorialismus",
+                "Autorita katolické církve",
+                "Křížové výpravy",
+                "Černá smrt",
+                "Magna Carta"
+              ]
+            },
+            "hi": {
+              "name": "सामंती यूरोप",
+              "description": "सामंती व्यवस्था, कैथोलिक चर्च की भूमिका, धर्मयुद्ध और मध्यकालीन यूरोप में ब्लैक डेथ को समझें",
+              "keyConcepts": [
+                "सामंतवाद",
+                "जागीरदारी प्रथा",
+                "कैथोलिक चर्च का अधिकार",
+                "धर्मयुद्ध",
+                "काली मौत",
+                "मैग्ना कार्टा"
+              ]
+            },
+            "ar": {
+              "name": "أوروبا الإقطاعية",
+              "description": "افهم النظام الإقطاعي ودور الكنيسة الكاثوليكية والحروب الصليبية والطاعون الأسود في أوروبا القرون الوسطى",
+              "keyConcepts": [
+                "الإقطاع",
+                "النظام المانوري",
+                "سلطة الكنيسة الكاثوليكية",
+                "الحروب الصليبية",
+                "الموت الأسود",
+                "الماغنا كارتا"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Feudalism",
+            "Manorialism",
+            "Catholic Church authority",
+            "Crusades",
+            "Black Death",
+            "Magna Carta"
+          ]
+        },
+        {
+          "id": "mongol-empire-and-connections",
+          "translations": {
+            "en": {
+              "name": "The Mongol Empire & Global Connections",
+              "description": "Examine the rise of the Mongol Empire, its impact on Eurasian trade, and the interconnected world it created",
+              "keyConcepts": [
+                "Genghis Khan",
+                "Pax Mongolica",
+                "Mongol military tactics",
+                "Silk Road revival",
+                "Khanates"
+              ]
+            },
+            "ru": {
+              "name": "Монгольская империя и глобальные связи",
+              "description": "Рассмотрите возвышение Монгольской империи, её влияние на евразийскую торговлю и созданный ею взаимосвязанный мир",
+              "keyConcepts": [
+                "Чингисхан",
+                "Монгольский мир",
+                "Военная тактика монголов",
+                "Возрождение Шёлкового пути",
+                "Ханства"
+              ]
+            },
+            "zh": {
+              "name": "蒙古帝国与全球联系",
+              "description": "考察蒙古帝国的崛起、其对欧亚贸易的影响以及由此创建的互联互通的世界",
+              "keyConcepts": [
+                "成吉思汗",
+                "蒙古和平",
+                "蒙古军事战术",
+                "丝绸之路复兴",
+                "汗国"
+              ]
+            },
+            "es": {
+              "name": "El Imperio mongol y las conexiones globales",
+              "description": "Examina el ascenso del Imperio mongol, su impacto en el comercio euroasiático y el mundo interconectado que creó",
+              "keyConcepts": [
+                "Gengis Kan",
+                "Pax Mongolica",
+                "Tácticas militares mongolas",
+                "Resurgimiento de la Ruta de la Seda",
+                "Janatos"
+              ]
+            },
+            "de": {
+              "name": "Das Mongolenreich und globale Verbindungen",
+              "description": "Untersuchen Sie den Aufstieg des Mongolenreichs, seinen Einfluss auf den eurasischen Handel und die vernetzte Welt, die es schuf",
+              "keyConcepts": [
+                "Dschingis Khan",
+                "Pax Mongolica",
+                "Mongolische Kriegstaktiken",
+                "Wiederbelebung der Seidenstraße",
+                "Khanate"
+              ]
+            },
+            "fr": {
+              "name": "L'Empire mongol et les connexions mondiales",
+              "description": "Étudiez l'empire de Gengis Khan, la Pax Mongolica, les échanges intercontinentaux et l'impact des Mongols sur l'Eurasie",
+              "keyConcepts": [
+                "Gengis Khan",
+                "Pax Mongolica",
+                "Tactiques militaires mongoles",
+                "Renouveau de la route de la soie",
+                "Khanats"
+              ]
+            },
+            "ja": {
+              "name": "モンゴル帝国と世界のつながり",
+              "description": "チンギス・ハンの征服、パクス・モンゴリカ、ユーラシア大陸の統合を学ぶ",
+              "keyConcepts": [
+                "チンギス・ハン",
+                "パクス・モンゴリカ",
+                "モンゴルの軍事戦術",
+                "シルクロードの復興",
+                "ハン国"
+              ]
+            },
+            "cs": {
+              "name": "Mongolská říše a středověká Asie",
+              "description": "Studujte mongolské výboje, dynastii Sung a Ming v Číně a středověké japonské šógunáty",
+              "keyConcepts": [
+                "Čingischán",
+                "Pax Mongolica",
+                "Mongolská vojenská taktika",
+                "Oživení Hedvábné stezky",
+                "Chanáty"
+              ]
+            },
+            "hi": {
+              "name": "मंगोल साम्राज्य और वैश्विक संपर्क",
+              "description": "मंगोल साम्राज्य के उत्थान, यूरेशियाई व्यापार पर इसके प्रभाव और इसके द्वारा निर्मित परस्पर जुड़ी दुनिया की जाँच करें",
+              "keyConcepts": [
+                "चंगेज़ खान",
+                "पैक्स मंगोलिका",
+                "मंगोल सैन्य रणनीतियाँ",
+                "रेशम मार्ग का पुनरुत्थान",
+                "खानत"
+              ]
+            },
+            "ar": {
+              "name": "الإمبراطورية المغولية والروابط العالمية",
+              "description": "افحص صعود الإمبراطورية المغولية وأثرها على التجارة الأوراسية والعالم المترابط الذي أنشأته",
+              "keyConcepts": [
+                "جنكيز خان",
+                "السلام المغولي",
+                "التكتيكات العسكرية المغولية",
+                "إحياء طريق الحرير",
+                "الخانات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Genghis Khan",
+            "Pax Mongolica",
+            "Mongol military tactics",
+            "Silk Road revival",
+            "Khanates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance-and-early-modern-period",
+      "translations": {
+        "en": {
+          "name": "Renaissance & Early Modern Period",
+          "description": "Study the cultural rebirth of Europe, the Protestant Reformation, and the Age of Exploration that reshaped global connections"
+        },
+        "ru": {
+          "name": "Ренессанс и раннее Новое время",
+          "description": "Изучите культурное возрождение Европы, протестантскую Реформацию и эпоху Великих географических открытий, преобразивших глобальные связи"
+        },
+        "zh": {
+          "name": "文艺复兴与近代早期",
+          "description": "研究欧洲的文化复兴、宗教改革和重塑全球联系的大航海时代"
+        },
+        "es": {
+          "name": "Renacimiento y periodo moderno temprano",
+          "description": "Estudia el renacimiento cultural de Europa, la Reforma protestante y la Era de los Descubrimientos que redefinieron las conexiones globales"
+        },
+        "de": {
+          "name": "Renaissance und frühe Neuzeit",
+          "description": "Studieren Sie die kulturelle Wiedergeburt Europas, die Reformation und das Zeitalter der Entdeckungen, das die globalen Verbindungen neu gestaltete"
+        },
+        "fr": {
+          "name": "La Renaissance et les débuts de l'époque moderne",
+          "description": "Explorez la Renaissance, la Réforme, les grandes découvertes et l'échange colombien de 1400 à 1750"
+        },
+        "ja": {
+          "name": "ルネサンスと近世",
+          "description": "ルネサンスの文化的復興、宗教改革、大航海時代を学ぶ"
+        },
+        "cs": {
+          "name": "Raný novověk",
+          "description": "Sledujte renesanci, zámořské objevy a vznik moderního světa"
+        },
+        "hi": {
+          "name": "पुनर्जागरण और प्रारंभिक आधुनिक काल",
+          "description": "यूरोप के सांस्कृतिक पुनर्जन्म, प्रोटेस्टेंट सुधार और अन्वेषण के युग का अध्ययन करें जिसने वैश्विक संपर्कों को नया आकार दिया"
+        },
+        "ar": {
+          "name": "عصر النهضة والعصر الحديث المبكر",
+          "description": "ادرس النهضة الثقافية لأوروبا والإصلاح البروتستانتي وعصر الاستكشاف الذي أعاد تشكيل الروابط العالمية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "the-renaissance",
+          "translations": {
+            "en": {
+              "name": "The Renaissance",
+              "description": "Explore the revival of classical learning, humanism, and artistic innovation in Italy and across Europe",
+              "keyConcepts": [
+                "Humanism",
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Printing press",
+                "Machiavelli",
+                "Patronage system"
+              ]
+            },
+            "ru": {
+              "name": "Ренессанс",
+              "description": "Изучите возрождение классического образования, гуманизм и художественные инновации в Италии и по всей Европе",
+              "keyConcepts": [
+                "Гуманизм",
+                "Леонардо да Винчи",
+                "Микеланджело",
+                "Печатный станок",
+                "Макиавелли",
+                "Система патронажа"
+              ]
+            },
+            "zh": {
+              "name": "文艺复兴",
+              "description": "探索意大利及整个欧洲古典学术的复兴、人文主义和艺术创新",
+              "keyConcepts": [
+                "人文主义",
+                "列奥纳多·达·芬奇",
+                "米开朗基罗",
+                "印刷术",
+                "马基雅维利",
+                "赞助制度"
+              ]
+            },
+            "es": {
+              "name": "El Renacimiento",
+              "description": "Explora el resurgimiento del saber clásico, el humanismo y la innovación artística en Italia y en toda Europa",
+              "keyConcepts": [
+                "Humanismo",
+                "Leonardo da Vinci",
+                "Miguel Ángel",
+                "Imprenta",
+                "Maquiavelo",
+                "Sistema de mecenazgo"
+              ]
+            },
+            "de": {
+              "name": "Die Renaissance",
+              "description": "Erkunden Sie die Wiederentdeckung der antiken Gelehrsamkeit, den Humanismus und die künstlerische Innovation in Italien und ganz Europa",
+              "keyConcepts": [
+                "Humanismus",
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Buchdruck",
+                "Machiavelli",
+                "Mäzenatentum"
+              ]
+            },
+            "fr": {
+              "name": "La Renaissance",
+              "description": "Explorez la Renaissance italienne et européenne, l'humanisme, les arts, les sciences et la transformation intellectuelle de l'Europe",
+              "keyConcepts": [
+                "Humanisme",
+                "Léonard de Vinci",
+                "Michel-Ange",
+                "Imprimerie",
+                "Machiavel",
+                "Système de mécénat"
+              ]
+            },
+            "ja": {
+              "name": "ルネサンス",
+              "description": "イタリア・ルネサンスの芸術・科学・思想、ヒューマニズム、北方ルネサンスを理解する",
+              "keyConcepts": [
+                "人文主義",
+                "レオナルド・ダ・ヴィンチ",
+                "ミケランジェロ",
+                "活版印刷",
+                "マキャヴェッリ",
+                "パトロネージ制度"
+              ]
+            },
+            "cs": {
+              "name": "Renesance a reformace",
+              "description": "Prozkoumejte kulturní obrodu renesance a náboženskou reformaci a jejich dopad na Evropu",
+              "keyConcepts": [
+                "Humanismus",
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Knihtisk",
+                "Machiavelli",
+                "Systém mecenášství"
+              ]
+            },
+            "hi": {
+              "name": "पुनर्जागरण",
+              "description": "इटली और पूरे यूरोप में शास्त्रीय शिक्षा, मानवतावाद और कलात्मक नवाचार के पुनरुत्थान का अन्वेषण करें",
+              "keyConcepts": [
+                "मानवतावाद",
+                "लिओनार्दो दा विंची",
+                "माइकलएंजेलो",
+                "मुद्रण यंत्र",
+                "मैकियावेली",
+                "संरक्षण प्रणाली"
+              ]
+            },
+            "ar": {
+              "name": "عصر النهضة",
+              "description": "استكشف إحياء التعلّم الكلاسيكي والإنسانوية والابتكار الفني في إيطاليا وعبر أوروبا",
+              "keyConcepts": [
+                "الإنسانية",
+                "ليوناردو دا فينشي",
+                "مايكل أنجلو",
+                "الطباعة",
+                "ماكيافيلي",
+                "نظام الرعاية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Humanism",
+            "Leonardo da Vinci",
+            "Michelangelo",
+            "Printing press",
+            "Machiavelli",
+            "Patronage system"
+          ]
+        },
+        {
+          "id": "protestant-reformation",
+          "translations": {
+            "en": {
+              "name": "The Protestant Reformation",
+              "description": "Understand the causes and consequences of the Reformation, from Martin Luther to the Counter-Reformation",
+              "keyConcepts": [
+                "Martin Luther",
+                "95 Theses",
+                "John Calvin",
+                "Henry VIII",
+                "Counter-Reformation",
+                "Council of Trent"
+              ]
+            },
+            "ru": {
+              "name": "Протестантская Реформация",
+              "description": "Поймите причины и последствия Реформации — от Мартина Лютера до Контрреформации",
+              "keyConcepts": [
+                "Мартин Лютер",
+                "95 тезисов",
+                "Жан Кальвин",
+                "Генрих VIII",
+                "Контрреформация",
+                "Тридентский собор"
+              ]
+            },
+            "zh": {
+              "name": "宗教改革",
+              "description": "理解宗教改革的起因和后果，从马丁·路德到反宗教改革",
+              "keyConcepts": [
+                "马丁·路德",
+                "九十五条论纲",
+                "约翰·加尔文",
+                "亨利八世",
+                "反宗教改革",
+                "特伦托公会议"
+              ]
+            },
+            "es": {
+              "name": "La Reforma protestante",
+              "description": "Comprende las causas y consecuencias de la Reforma, desde Martín Lutero hasta la Contrarreforma",
+              "keyConcepts": [
+                "Martín Lutero",
+                "95 tesis",
+                "Juan Calvino",
+                "Enrique VIII",
+                "Contrarreforma",
+                "Concilio de Trento"
+              ]
+            },
+            "de": {
+              "name": "Die Reformation",
+              "description": "Verstehen Sie die Ursachen und Folgen der Reformation, von Martin Luther bis zur Gegenreformation",
+              "keyConcepts": [
+                "Martin Luther",
+                "95 Thesen",
+                "Johannes Calvin",
+                "Heinrich VIII.",
+                "Gegenreformation",
+                "Konzil von Trient"
+              ]
+            },
+            "fr": {
+              "name": "La Réforme protestante",
+              "description": "Étudiez Martin Luther, la Réforme protestante, la Contre-Réforme catholique et les guerres de Religion en Europe",
+              "keyConcepts": [
+                "Martin Luther",
+                "95 thèses",
+                "Jean Calvin",
+                "Henri VIII",
+                "Contre-Réforme",
+                "Concile de Trente"
+              ]
+            },
+            "ja": {
+              "name": "宗教改革",
+              "description": "マルティン・ルターの九十五ヶ条の論題、プロテスタント諸派の成立、対抗宗教改革を学ぶ",
+              "keyConcepts": [
+                "マルティン・ルター",
+                "九十五ヶ条の論題",
+                "ジャン・カルヴァン",
+                "ヘンリー8世",
+                "対抗宗教改革",
+                "トリエント公会議"
+              ]
+            },
+            "cs": {
+              "name": "Zámořské objevy a kolonialismus",
+              "description": "Studujte epochu zámořských plaveb, koloniální expanzi a její důsledky pro původní obyvatelstvo",
+              "keyConcepts": [
+                "Martin Luther",
+                "95 tezí",
+                "Jan Kalvín",
+                "Jindřich VIII.",
+                "Protireformace",
+                "Tridentský koncil"
+              ]
+            },
+            "hi": {
+              "name": "प्रोटेस्टेंट सुधार",
+              "description": "मार्टिन लूथर से लेकर प्रति-सुधार तक, सुधार के कारणों और परिणामों को समझें",
+              "keyConcepts": [
+                "मार्टिन लूथर",
+                "95 थीसिस",
+                "जॉन कैल्विन",
+                "हेनरी अष्टम",
+                "प्रति-सुधार",
+                "ट्रेंट की परिषद"
+              ]
+            },
+            "ar": {
+              "name": "الإصلاح البروتستانتي",
+              "description": "افهم أسباب الإصلاح ونتائجه، من مارتن لوثر إلى الإصلاح المضاد",
+              "keyConcepts": [
+                "مارتن لوثر",
+                "الأطروحات الخمس والتسعون",
+                "جون كالفن",
+                "هنري الثامن",
+                "الإصلاح المضاد",
+                "مجمع ترنت"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Martin Luther",
+            "95 Theses",
+            "John Calvin",
+            "Henry VIII",
+            "Counter-Reformation",
+            "Council of Trent"
+          ]
+        },
+        {
+          "id": "age-of-exploration",
+          "translations": {
+            "en": {
+              "name": "The Age of Exploration",
+              "description": "Trace European maritime expansion, the discovery of sea routes, and the encounters between Old and New Worlds",
+              "keyConcepts": [
+                "Christopher Columbus",
+                "Vasco da Gama",
+                "Ferdinand Magellan",
+                "Spanish conquistadors",
+                "Portuguese trading empire"
+              ]
+            },
+            "ru": {
+              "name": "Эпоха Великих географических открытий",
+              "description": "Проследите морскую экспансию Европы, открытие морских путей и встречу Старого и Нового Света",
+              "keyConcepts": [
+                "Христофор Колумб",
+                "Васко да Гама",
+                "Фернан Магеллан",
+                "Испанские конкистадоры",
+                "Португальская торговая империя"
+              ]
+            },
+            "zh": {
+              "name": "大航海时代",
+              "description": "追溯欧洲海上扩张、海上航路的发现以及新旧大陆之间的相遇",
+              "keyConcepts": [
+                "克里斯托弗·哥伦布",
+                "瓦斯科·达·伽马",
+                "费迪南德·麦哲伦",
+                "西班牙征服者",
+                "葡萄牙贸易帝国"
+              ]
+            },
+            "es": {
+              "name": "La Era de los Descubrimientos",
+              "description": "Recorre la expansión marítima europea, el descubrimiento de rutas oceánicas y los encuentros entre el Viejo y el Nuevo Mundo",
+              "keyConcepts": [
+                "Cristóbal Colón",
+                "Vasco da Gama",
+                "Fernando de Magallanes",
+                "Conquistadores españoles",
+                "Imperio comercial portugués"
+              ]
+            },
+            "de": {
+              "name": "Das Zeitalter der Entdeckungen",
+              "description": "Verfolgen Sie die europäische Seeexpansion, die Entdeckung von Seerouten und die Begegnungen zwischen Alter und Neuer Welt",
+              "keyConcepts": [
+                "Christoph Kolumbus",
+                "Vasco da Gama",
+                "Ferdinand Magellan",
+                "Spanische Konquistadoren",
+                "Portugiesisches Handelsimperium"
+              ]
+            },
+            "fr": {
+              "name": "L'âge des grandes découvertes",
+              "description": "Explorez les explorations maritimes portugaises et espagnoles, les motivations, les routes et les conséquences de l'expansion européenne",
+              "keyConcepts": [
+                "Christophe Colomb",
+                "Vasco de Gama",
+                "Fernand de Magellan",
+                "Conquistadors espagnols",
+                "Empire commercial portugais"
+              ]
+            },
+            "ja": {
+              "name": "大航海時代",
+              "description": "ポルトガルとスペインの海外進出、コロンブスの航海、コロンブス交換の影響を学ぶ",
+              "keyConcepts": [
+                "クリストファー・コロンブス",
+                "ヴァスコ・ダ・ガマ",
+                "フェルディナンド・マゼラン",
+                "スペインのコンキスタドール",
+                "ポルトガル交易帝国"
+              ]
+            },
+            "cs": {
+              "name": "Osvícenství a vědecká revoluce",
+              "description": "Analyzujte osvícenské myšlenky, vědecké objevy a jejich vliv na moderní společnost",
+              "keyConcepts": [
+                "Kryštof Kolumbus",
+                "Vasco da Gama",
+                "Ferdinand Magellan",
+                "Španělští conquistadoři",
+                "Portugalské obchodní impérium"
+              ]
+            },
+            "hi": {
+              "name": "अन्वेषण का युग",
+              "description": "यूरोपीय समुद्री विस्तार, समुद्री मार्गों की खोज और पुरानी और नई दुनिया के बीच मुठभेड़ों का अनुसरण करें",
+              "keyConcepts": [
+                "क्रिस्टोफर कोलंबस",
+                "वास्को डा गामा",
+                "फर्डिनेंड मैगेलन",
+                "स्पेनी विजेता",
+                "पुर्तगाली व्यापारिक साम्राज्य"
+              ]
+            },
+            "ar": {
+              "name": "عصر الاستكشاف",
+              "description": "تتبّع التوسع البحري الأوروبي واكتشاف الطرق البحرية واللقاءات بين العالم القديم والجديد",
+              "keyConcepts": [
+                "كريستوفر كولومبوس",
+                "فاسكو دا غاما",
+                "فرديناند ماجلان",
+                "الغزاة الإسبان",
+                "الإمبراطورية التجارية البرتغالية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Christopher Columbus",
+            "Vasco da Gama",
+            "Ferdinand Magellan",
+            "Spanish conquistadors",
+            "Portuguese trading empire"
+          ]
+        },
+        {
+          "id": "columbian-exchange",
+          "translations": {
+            "en": {
+              "name": "The Columbian Exchange",
+              "description": "Analyze the massive transfer of plants, animals, diseases, and cultures between the Americas, Europe, and Africa",
+              "keyConcepts": [
+                "Columbian Exchange",
+                "Transatlantic slave trade",
+                "Smallpox and epidemic diseases",
+                "New World crops",
+                "Demographic collapse"
+              ]
+            },
+            "ru": {
+              "name": "Колумбов обмен",
+              "description": "Проанализируйте масштабный обмен растениями, животными, болезнями и культурами между Америкой, Европой и Африкой",
+              "keyConcepts": [
+                "Колумбов обмен",
+                "Трансатлантическая работорговля",
+                "Оспа и эпидемии",
+                "Культуры Нового Света",
+                "Демографический коллапс"
+              ]
+            },
+            "zh": {
+              "name": "哥伦布大交换",
+              "description": "分析美洲、欧洲和非洲之间大规模的动植物、疾病和文化交流",
+              "keyConcepts": [
+                "哥伦布大交换",
+                "跨大西洋奴隶贸易",
+                "天花与流行病",
+                "新大陆作物",
+                "人口崩溃"
+              ]
+            },
+            "es": {
+              "name": "El intercambio colombino",
+              "description": "Analiza la enorme transferencia de plantas, animales, enfermedades y culturas entre las Américas, Europa y África",
+              "keyConcepts": [
+                "Intercambio colombino",
+                "Trata de esclavos transatlántica",
+                "Viruela y epidemias",
+                "Cultivos del Nuevo Mundo",
+                "Colapso demográfico"
+              ]
+            },
+            "de": {
+              "name": "Der Kolumbianische Austausch",
+              "description": "Analysieren Sie den massiven Transfer von Pflanzen, Tieren, Krankheiten und Kulturen zwischen Amerika, Europa und Afrika",
+              "keyConcepts": [
+                "Kolumbianischer Austausch",
+                "Transatlantischer Sklavenhandel",
+                "Pocken und Epidemien",
+                "Nutzpflanzen der Neuen Welt",
+                "Demografischer Zusammenbruch"
+              ]
+            },
+            "fr": {
+              "name": "L'échange colombien",
+              "description": "Analysez les échanges de plantes, d'animaux et de maladies entre l'Ancien et le Nouveau Monde et leurs conséquences démographiques et écologiques",
+              "keyConcepts": [
+                "Échange colombien",
+                "Traite transatlantique",
+                "Variole et épidémies",
+                "Cultures du Nouveau Monde",
+                "Effondrement démographique"
+              ]
+            },
+            "ja": {
+              "name": "コロンブス交換",
+              "description": "新大陸と旧大陸間の動植物・疾病・文化の交換、先住民への影響を理解する",
+              "keyConcepts": [
+                "コロンブス交換",
+                "大西洋奴隷貿易",
+                "天然痘と疫病",
+                "新大陸の農作物",
+                "人口崩壊"
+              ]
+            },
+            "cs": {
+              "name": "Revoluce 18. století",
+              "description": "Prozkoumejte americkou a francouzskou revoluci a jejich vliv na politický vývoj světa",
+              "keyConcepts": [
+                "Kolumbovská výměna",
+                "Transatlantický obchod s otroky",
+                "Neštovice a epidemie",
+                "Plodiny Nového světa",
+                "Demografický kolaps"
+              ]
+            },
+            "hi": {
+              "name": "कोलंबियन विनिमय",
+              "description": "अमेरिका, यूरोप और अफ्रीका के बीच पौधों, पशुओं, रोगों और संस्कृतियों के विशाल हस्तांतरण का विश्लेषण करें",
+              "keyConcepts": [
+                "कोलंबियाई विनिमय",
+                "ट्रांस-अटलांटिक दास व्यापार",
+                "चेचक और महामारी",
+                "नई दुनिया की फसलें",
+                "जनसांख्यिकीय पतन"
+              ]
+            },
+            "ar": {
+              "name": "التبادل الكولومبي",
+              "description": "حلّل النقل الهائل للنباتات والحيوانات والأمراض والثقافات بين الأمريكتين وأوروبا وأفريقيا",
+              "keyConcepts": [
+                "التبادل الكولومبي",
+                "تجارة الرقيق عبر الأطلسي",
+                "الجدري والأوبئة",
+                "محاصيل العالم الجديد",
+                "الانهيار الديموغرافي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Columbian Exchange",
+            "Transatlantic slave trade",
+            "Smallpox and epidemic diseases",
+            "New World crops",
+            "Demographic collapse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revolutions-and-enlightenment",
+      "translations": {
+        "en": {
+          "name": "Revolutions & Enlightenment",
+          "description": "Study the intellectual and political upheavals that transformed governance, science, and society from the 17th to 19th centuries"
+        },
+        "ru": {
+          "name": "Революции и Просвещение",
+          "description": "Изучите интеллектуальные и политические потрясения, преобразившие управление, науку и общество с XVII по XIX век"
+        },
+        "zh": {
+          "name": "革命与启蒙运动",
+          "description": "研究17至19世纪改变治理、科学和社会的知识与政治变革"
+        },
+        "es": {
+          "name": "Revoluciones e Ilustración",
+          "description": "Estudia las transformaciones intelectuales y políticas que renovaron la gobernanza, la ciencia y la sociedad desde el siglo XVII hasta el XIX"
+        },
+        "de": {
+          "name": "Revolutionen und Aufklärung",
+          "description": "Studieren Sie die geistigen und politischen Umwälzungen, die Regierungsführung, Wissenschaft und Gesellschaft vom 17. bis 19. Jahrhundert transformierten"
+        },
+        "fr": {
+          "name": "Révolutions et Lumières",
+          "description": "Analysez les révolutions scientifique, politique et industrielle qui ont transformé le monde entre 1600 et 1900"
+        },
+        "ja": {
+          "name": "革命と啓蒙思想",
+          "description": "啓蒙思想、政治革命、産業革命の時代を学ぶ"
+        },
+        "cs": {
+          "name": "Dlouhé 19. století",
+          "description": "Analyzujte průmyslovou revoluci, nacionalismus, imperialismus a jejich globální dopady"
+        },
+        "hi": {
+          "name": "क्रांतियाँ और प्रबोधन",
+          "description": "17वीं से 19वीं शताब्दी तक शासन, विज्ञान और समाज को बदलने वाली बौद्धिक और राजनीतिक उथल-पुथल का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الثورات والتنوير",
+          "description": "ادرس الاضطرابات الفكرية والسياسية التي حوّلت الحكم والعلم والمجتمع من القرن السابع عشر إلى التاسع عشر"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "scientific-revolution",
+          "translations": {
+            "en": {
+              "name": "The Scientific Revolution",
+              "description": "Explore how thinkers like Copernicus, Galileo, and Newton transformed the understanding of the natural world",
+              "keyConcepts": [
+                "Copernicus",
+                "Galileo Galilei",
+                "Isaac Newton",
+                "Heliocentric model",
+                "Scientific method",
+                "Empiricism"
+              ]
+            },
+            "ru": {
+              "name": "Научная революция",
+              "description": "Изучите, как мыслители — Коперник, Галилей и Ньютон — преобразили понимание природы",
+              "keyConcepts": [
+                "Коперник",
+                "Галилео Галилей",
+                "Исаак Ньютон",
+                "Гелиоцентрическая модель",
+                "Научный метод",
+                "Эмпиризм"
+              ]
+            },
+            "zh": {
+              "name": "科学革命",
+              "description": "探索哥白尼、伽利略和牛顿等思想家如何改变了人类对自然世界的认识",
+              "keyConcepts": [
+                "哥白尼",
+                "伽利略",
+                "艾萨克·牛顿",
+                "日心说",
+                "科学方法",
+                "经验主义"
+              ]
+            },
+            "es": {
+              "name": "La Revolución Científica",
+              "description": "Explora cómo pensadores como Copérnico, Galileo y Newton transformaron la comprensión del mundo natural",
+              "keyConcepts": [
+                "Copérnico",
+                "Galileo Galilei",
+                "Isaac Newton",
+                "Modelo heliocéntrico",
+                "Método científico",
+                "Empirismo"
+              ]
+            },
+            "de": {
+              "name": "Die wissenschaftliche Revolution",
+              "description": "Erkunden Sie, wie Denker wie Kopernikus, Galilei und Newton das Verständnis der natürlichen Welt revolutionierten",
+              "keyConcepts": [
+                "Kopernikus",
+                "Galileo Galilei",
+                "Isaac Newton",
+                "Heliozentrisches Modell",
+                "Wissenschaftliche Methode",
+                "Empirismus"
+              ]
+            },
+            "fr": {
+              "name": "La Révolution scientifique",
+              "description": "Retracez la révolution scientifique de Copernic à Newton et ses implications pour la pensée moderne et la méthode scientifique",
+              "keyConcepts": [
+                "Copernic",
+                "Galilée",
+                "Isaac Newton",
+                "Modèle héliocentrique",
+                "Méthode scientifique",
+                "Empirisme"
+              ]
+            },
+            "ja": {
+              "name": "科学革命",
+              "description": "コペルニクス、ガリレオ、ニュートンの科学的発見と、啓蒙思想への影響を学ぶ",
+              "keyConcepts": [
+                "コペルニクス",
+                "ガリレオ・ガリレイ",
+                "アイザック・ニュートン",
+                "地動説",
+                "科学的方法",
+                "経験主義"
+              ]
+            },
+            "cs": {
+              "name": "Průmyslová revoluce",
+              "description": "Pochopte ekonomické, technologické a sociální proměny průmyslové revoluce",
+              "keyConcepts": [
+                "Koperník",
+                "Galileo Galilei",
+                "Isaac Newton",
+                "Heliocentrický model",
+                "Vědecká metoda",
+                "Empirismus"
+              ]
+            },
+            "hi": {
+              "name": "वैज्ञानिक क्रांति",
+              "description": "जानें कि कोपरनिकस, गैलीलियो और न्यूटन जैसे विचारकों ने प्राकृतिक दुनिया की समझ को कैसे बदला",
+              "keyConcepts": [
+                "कोपरनिकस",
+                "गैलीलियो गैलीली",
+                "आइज़ैक न्यूटन",
+                "सूर्यकेंद्रित मॉडल",
+                "वैज्ञानिक विधि",
+                "अनुभववाद"
+              ]
+            },
+            "ar": {
+              "name": "الثورة العلمية",
+              "description": "استكشف كيف حوّل مفكرون مثل كوبرنيكوس وغاليليو ونيوتن فهم العالم الطبيعي",
+              "keyConcepts": [
+                "كوبرنيكوس",
+                "غاليليو غاليلي",
+                "إسحاق نيوتن",
+                "النموذج مركزي الشمس",
+                "المنهج العلمي",
+                "التجريبية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Copernicus",
+            "Galileo Galilei",
+            "Isaac Newton",
+            "Heliocentric model",
+            "Scientific method",
+            "Empiricism"
+          ]
+        },
+        {
+          "id": "the-enlightenment",
+          "translations": {
+            "en": {
+              "name": "The Enlightenment",
+              "description": "Understand the Age of Reason and how philosophers like Locke, Voltaire, and Rousseau reshaped ideas about governance and rights",
+              "keyConcepts": [
+                "John Locke",
+                "Voltaire",
+                "Jean-Jacques Rousseau",
+                "Social contract",
+                "Natural rights",
+                "Separation of powers"
+              ]
+            },
+            "ru": {
+              "name": "Эпоха Просвещения",
+              "description": "Поймите эпоху Разума и как философы — Локк, Вольтер и Руссо — переосмыслили идеи о правлении и правах",
+              "keyConcepts": [
+                "Джон Локк",
+                "Вольтер",
+                "Жан-Жак Руссо",
+                "Общественный договор",
+                "Естественные права",
+                "Разделение властей"
+              ]
+            },
+            "zh": {
+              "name": "启蒙运动",
+              "description": "理解理性时代以及洛克、伏尔泰和卢梭等哲学家如何重塑了关于治理和权利的思想",
+              "keyConcepts": [
+                "约翰·洛克",
+                "伏尔泰",
+                "让-雅克·卢梭",
+                "社会契约",
+                "天赋人权",
+                "三权分立"
+              ]
+            },
+            "es": {
+              "name": "La Ilustración",
+              "description": "Comprende la Edad de la Razón y cómo filósofos como Locke, Voltaire y Rousseau reformularon las ideas sobre gobernanza y derechos",
+              "keyConcepts": [
+                "John Locke",
+                "Voltaire",
+                "Jean-Jacques Rousseau",
+                "Contrato social",
+                "Derechos naturales",
+                "Separación de poderes"
+              ]
+            },
+            "de": {
+              "name": "Die Aufklärung",
+              "description": "Verstehen Sie das Zeitalter der Vernunft und wie Philosophen wie Locke, Voltaire und Rousseau die Vorstellungen von Regierung und Rechten umgestalteten",
+              "keyConcepts": [
+                "John Locke",
+                "Voltaire",
+                "Jean-Jacques Rousseau",
+                "Gesellschaftsvertrag",
+                "Naturrechte",
+                "Gewaltenteilung"
+              ]
+            },
+            "fr": {
+              "name": "Les Lumières",
+              "description": "Étudiez les philosophes des Lumières, les idées de raison, de liberté et de progrès et leur influence sur les révolutions politiques",
+              "keyConcepts": [
+                "John Locke",
+                "Voltaire",
+                "Jean-Jacques Rousseau",
+                "Contrat social",
+                "Droits naturels",
+                "Séparation des pouvoirs"
+              ]
+            },
+            "ja": {
+              "name": "啓蒙思想",
+              "description": "理性と科学を重視する啓蒙思想家たち、社会契約論、人権思想の発展を学ぶ",
+              "keyConcepts": [
+                "ジョン・ロック",
+                "ヴォルテール",
+                "ジャン＝ジャック・ルソー",
+                "社会契約",
+                "自然権",
+                "権力分立"
+              ]
+            },
+            "cs": {
+              "name": "Nacionalismus a sjednocování",
+              "description": "Studujte vzestup nacionalismu, sjednocení Itálie a Německa a národní hnutí po celém světě",
+              "keyConcepts": [
+                "John Locke",
+                "Voltaire",
+                "Jean-Jacques Rousseau",
+                "Společenská smlouva",
+                "Přirozená práva",
+                "Dělba moci"
+              ]
+            },
+            "hi": {
+              "name": "प्रबोधन",
+              "description": "विवेक के युग को समझें और लॉक, वॉल्टेयर और रूसो जैसे दार्शनिकों ने शासन और अधिकारों के बारे में विचारों को कैसे नया आकार दिया",
+              "keyConcepts": [
+                "जॉन लॉक",
+                "वोल्तेयर",
+                "ज़ाँ-ज़ाक रूसो",
+                "सामाजिक अनुबंध",
+                "प्राकृतिक अधिकार",
+                "शक्तियों का पृथक्करण"
+              ]
+            },
+            "ar": {
+              "name": "عصر التنوير",
+              "description": "افهم عصر العقل وكيف أعاد فلاسفة مثل لوك وفولتير وروسو تشكيل أفكار الحكم والحقوق",
+              "keyConcepts": [
+                "جون لوك",
+                "فولتير",
+                "جان جاك روسو",
+                "العقد الاجتماعي",
+                "الحقوق الطبيعية",
+                "فصل السلطات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "John Locke",
+            "Voltaire",
+            "Jean-Jacques Rousseau",
+            "Social contract",
+            "Natural rights",
+            "Separation of powers"
+          ]
+        },
+        {
+          "id": "american-and-french-revolutions",
+          "translations": {
+            "en": {
+              "name": "American & French Revolutions",
+              "description": "Compare the causes, events, and outcomes of the American and French Revolutions and their global impact",
+              "keyConcepts": [
+                "Declaration of Independence",
+                "Declaration of the Rights of Man",
+                "Reign of Terror",
+                "Napoleon Bonaparte",
+                "Constitutional government",
+                "Popular sovereignty"
+              ]
+            },
+            "ru": {
+              "name": "Американская и Французская революции",
+              "description": "Сравните причины, ход и итоги Американской и Французской революций и их глобальное влияние",
+              "keyConcepts": [
+                "Декларация независимости",
+                "Декларация прав человека и гражданина",
+                "Эпоха террора",
+                "Наполеон Бонапарт",
+                "Конституционное правление",
+                "Народный суверенитет"
+              ]
+            },
+            "zh": {
+              "name": "美国革命与法国大革命",
+              "description": "比较美国革命和法国大革命的起因、过程、结果及其全球影响",
+              "keyConcepts": [
+                "独立宣言",
+                "人权宣言",
+                "恐怖统治",
+                "拿破仑·波拿巴",
+                "立宪政府",
+                "人民主权"
+              ]
+            },
+            "es": {
+              "name": "Las revoluciones americana y francesa",
+              "description": "Compara las causas, los eventos y los resultados de las revoluciones americana y francesa y su impacto global",
+              "keyConcepts": [
+                "Declaración de Independencia",
+                "Declaración de los Derechos del Hombre",
+                "Reinado del Terror",
+                "Napoleón Bonaparte",
+                "Gobierno constitucional",
+                "Soberanía popular"
+              ]
+            },
+            "de": {
+              "name": "Amerikanische und Französische Revolution",
+              "description": "Vergleichen Sie Ursachen, Verlauf und Ergebnisse der Amerikanischen und Französischen Revolution und ihre globalen Auswirkungen",
+              "keyConcepts": [
+                "Unabhängigkeitserklärung",
+                "Erklärung der Menschen- und Bürgerrechte",
+                "Schreckensherrschaft",
+                "Napoleon Bonaparte",
+                "Konstitutionelle Regierung",
+                "Volkssouveränität"
+              ]
+            },
+            "fr": {
+              "name": "Révolutions américaine et française",
+              "description": "Comparez les causes, le déroulement et les conséquences des révolutions américaine et française et leur impact mondial",
+              "keyConcepts": [
+                "Déclaration d'indépendance",
+                "Déclaration des droits de l'homme et du citoyen",
+                "Terreur",
+                "Napoléon Bonaparte",
+                "Gouvernement constitutionnel",
+                "Souveraineté populaire"
+              ]
+            },
+            "ja": {
+              "name": "アメリカ独立革命とフランス革命",
+              "description": "アメリカ独立宣言、フランス革命の展開、ナポレオンの台頭と影響を理解する",
+              "keyConcepts": [
+                "独立宣言",
+                "人権宣言",
+                "恐怖政治",
+                "ナポレオン・ボナパルト",
+                "立憲政治",
+                "人民主権"
+              ]
+            },
+            "cs": {
+              "name": "Imperialismus a kolonialismus 19. století",
+              "description": "Analyzujte evropský imperialismus v Africe, Asii a jeho důsledky pro kolonizované národy",
+              "keyConcepts": [
+                "Deklarace nezávislosti",
+                "Deklarace práv člověka a občana",
+                "Vláda teroru",
+                "Napoleon Bonaparte",
+                "Ústavní vláda",
+                "Lidová suverenita"
+              ]
+            },
+            "hi": {
+              "name": "अमेरिकी और फ़्रांसीसी क्रांतियाँ",
+              "description": "अमेरिकी और फ़्रांसीसी क्रांतियों के कारणों, घटनाओं और परिणामों तथा उनके वैश्विक प्रभाव की तुलना करें",
+              "keyConcepts": [
+                "स्वतंत्रता की घोषणा",
+                "मानव अधिकारों की घोषणा",
+                "आतंक का शासन",
+                "नेपोलियन बोनापार्ट",
+                "संवैधानिक सरकार",
+                "जन संप्रभुता"
+              ]
+            },
+            "ar": {
+              "name": "الثورتان الأمريكية والفرنسية",
+              "description": "قارن أسباب وأحداث ونتائج الثورتين الأمريكية والفرنسية وتأثيرهما العالمي",
+              "keyConcepts": [
+                "إعلان الاستقلال",
+                "إعلان حقوق الإنسان والمواطن",
+                "عهد الإرهاب",
+                "نابليون بونابرت",
+                "الحكومة الدستورية",
+                "السيادة الشعبية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Declaration of Independence",
+            "Declaration of the Rights of Man",
+            "Reign of Terror",
+            "Napoleon Bonaparte",
+            "Constitutional government",
+            "Popular sovereignty"
+          ]
+        },
+        {
+          "id": "haitian-and-latin-american-revolutions",
+          "translations": {
+            "en": {
+              "name": "Haitian & Latin American Revolutions",
+              "description": "Study the revolutionary movements in Haiti and Latin America that challenged colonial rule and slavery",
+              "keyConcepts": [
+                "Toussaint Louverture",
+                "Haitian Revolution",
+                "Simón Bolívar",
+                "Latin American independence",
+                "Abolition of slavery"
+              ]
+            },
+            "ru": {
+              "name": "Гаитянская и латиноамериканские революции",
+              "description": "Изучите революционные движения на Гаити и в Латинской Америке, бросившие вызов колониальному правлению и рабству",
+              "keyConcepts": [
+                "Туссен-Лувертюр",
+                "Гаитянская революция",
+                "Симон Боливар",
+                "Независимость Латинской Америки",
+                "Отмена рабства"
+              ]
+            },
+            "zh": {
+              "name": "海地与拉丁美洲革命",
+              "description": "研究海地和拉丁美洲挑战殖民统治和奴隶制的革命运动",
+              "keyConcepts": [
+                "杜桑·卢维杜尔",
+                "海地革命",
+                "西蒙·玻利瓦尔",
+                "拉丁美洲独立",
+                "废除奴隶制"
+              ]
+            },
+            "es": {
+              "name": "Las revoluciones haitiana y latinoamericanas",
+              "description": "Estudia los movimientos revolucionarios en Haití y América Latina que desafiaron el dominio colonial y la esclavitud",
+              "keyConcepts": [
+                "Toussaint Louverture",
+                "Revolución haitiana",
+                "Simón Bolívar",
+                "Independencia latinoamericana",
+                "Abolición de la esclavitud"
+              ]
+            },
+            "de": {
+              "name": "Haitianische und lateinamerikanische Revolutionen",
+              "description": "Studieren Sie die Unabhängigkeitsbewegungen in Haiti und Lateinamerika, die Kolonialherrschaft und Sklaverei in Frage stellten",
+              "keyConcepts": [
+                "Toussaint Louverture",
+                "Haitianische Revolution",
+                "Simón Bolívar",
+                "Lateinamerikanische Unabhängigkeit",
+                "Abschaffung der Sklaverei"
+              ]
+            },
+            "fr": {
+              "name": "Révolutions haïtienne et latino-américaines",
+              "description": "Explorez la révolution haïtienne et les mouvements d'indépendance en Amérique latine : Bolívar, San Martín et la construction des nations",
+              "keyConcepts": [
+                "Toussaint Louverture",
+                "Révolution haïtienne",
+                "Simón Bolívar",
+                "Indépendance de l'Amérique latine",
+                "Abolition de l'esclavage"
+              ]
+            },
+            "ja": {
+              "name": "ハイチ革命とラテンアメリカの独立",
+              "description": "ハイチ革命の歴史的意義、ボリバルとサン・マルティンの独立運動を学ぶ",
+              "keyConcepts": [
+                "トゥサン・ルヴェルチュール",
+                "ハイチ革命",
+                "シモン・ボリバル",
+                "ラテンアメリカの独立",
+                "奴隷制の廃止"
+              ]
+            },
+            "cs": {
+              "name": "Sociální hnutí a reformy",
+              "description": "Prozkoumejte dělnické hnutí, boj za ženská práva a další reformní snahy 19. století",
+              "keyConcepts": [
+                "Toussaint Louverture",
+                "Haitská revoluce",
+                "Simón Bolívar",
+                "Nezávislost Latinské Ameriky",
+                "Zrušení otroctví"
+              ]
+            },
+            "hi": {
+              "name": "हैती और लातिन अमेरिकी क्रांतियाँ",
+              "description": "हैती और लातिन अमेरिका में औपनिवेशिक शासन और दासता को चुनौती देने वाले क्रांतिकारी आंदोलनों का अध्ययन करें",
+              "keyConcepts": [
+                "तूसां लूवर्चर",
+                "हैती क्रांति",
+                "सिमोन बोलिवार",
+                "लैटिन अमेरिकी स्वतंत्रता",
+                "दासता का उन्मूलन"
+              ]
+            },
+            "ar": {
+              "name": "ثورات هايتي وأمريكا اللاتينية",
+              "description": "ادرس الحركات الثورية في هايتي وأمريكا اللاتينية التي تحدّت الحكم الاستعماري والعبودية",
+              "keyConcepts": [
+                "توسان لوفرتور",
+                "الثورة الهايتية",
+                "سيمون بوليفار",
+                "استقلال أمريكا اللاتينية",
+                "إلغاء العبودية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Toussaint Louverture",
+            "Haitian Revolution",
+            "Simón Bolívar",
+            "Latin American independence",
+            "Abolition of slavery"
+          ]
+        },
+        {
+          "id": "industrial-revolution",
+          "translations": {
+            "en": {
+              "name": "The Industrial Revolution",
+              "description": "Analyze the technological, economic, and social transformations brought by industrialization in Britain and beyond",
+              "keyConcepts": [
+                "Steam engine",
+                "Factory system",
+                "Urbanization",
+                "Labor movements",
+                "Capitalism",
+                "Karl Marx and socialism"
+              ]
+            },
+            "ru": {
+              "name": "Промышленная революция",
+              "description": "Проанализируйте технологические, экономические и социальные преобразования, вызванные индустриализацией в Британии и за её пределами",
+              "keyConcepts": [
+                "Паровой двигатель",
+                "Фабричная система",
+                "Урбанизация",
+                "Рабочие движения",
+                "Капитализм",
+                "Карл Маркс и социализм"
+              ]
+            },
+            "zh": {
+              "name": "工业革命",
+              "description": "分析英国及其他地区工业化带来的技术、经济和社会变革",
+              "keyConcepts": [
+                "蒸汽机",
+                "工厂制度",
+                "城市化",
+                "劳工运动",
+                "资本主义",
+                "卡尔·马克思与社会主义"
+              ]
+            },
+            "es": {
+              "name": "La Revolución Industrial",
+              "description": "Analiza las transformaciones tecnológicas, económicas y sociales provocadas por la industrialización en Gran Bretaña y más allá",
+              "keyConcepts": [
+                "Máquina de vapor",
+                "Sistema fabril",
+                "Urbanización",
+                "Movimientos obreros",
+                "Capitalismo",
+                "Karl Marx y el socialismo"
+              ]
+            },
+            "de": {
+              "name": "Die Industrielle Revolution",
+              "description": "Analysieren Sie die technologischen, wirtschaftlichen und sozialen Umwälzungen durch die Industrialisierung in Großbritannien und darüber hinaus",
+              "keyConcepts": [
+                "Dampfmaschine",
+                "Fabriksystem",
+                "Urbanisierung",
+                "Arbeiterbewegungen",
+                "Kapitalismus",
+                "Karl Marx und der Sozialismus"
+              ]
+            },
+            "fr": {
+              "name": "La Révolution industrielle",
+              "description": "Étudiez l'industrialisation, les transformations sociales, l'urbanisation, le mouvement ouvrier et la diffusion mondiale de l'industrie",
+              "keyConcepts": [
+                "Machine à vapeur",
+                "Système manufacturier",
+                "Urbanisation",
+                "Mouvements ouvriers",
+                "Capitalisme",
+                "Karl Marx et le socialisme"
+              ]
+            },
+            "ja": {
+              "name": "産業革命",
+              "description": "イギリスの産業革命、工場制度、都市化、労働者の生活、社会運動の展開を理解する",
+              "keyConcepts": [
+                "蒸気機関",
+                "工場制度",
+                "都市化",
+                "労働運動",
+                "資本主義",
+                "カール・マルクスと社会主義"
+              ]
+            },
+            "cs": {
+              "name": "Průmyslová revoluce",
+              "description": "Pochopte ekonomické, technologické a sociální proměny průmyslové revoluce a její globální dopad",
+              "keyConcepts": [
+                "Parní stroj",
+                "Tovární systém",
+                "Urbanizace",
+                "Dělnická hnutí",
+                "Kapitalismus",
+                "Karl Marx a socialismus"
+              ]
+            },
+            "hi": {
+              "name": "औद्योगिक क्रांति",
+              "description": "ब्रिटेन और उससे आगे औद्योगीकरण द्वारा लाए गए तकनीकी, आर्थिक और सामाजिक परिवर्तनों का विश्लेषण करें",
+              "keyConcepts": [
+                "भाप इंजन",
+                "कारखाना प्रणाली",
+                "शहरीकरण",
+                "श्रमिक आंदोलन",
+                "पूँजीवाद",
+                "कार्ल मार्क्स और समाजवाद"
+              ]
+            },
+            "ar": {
+              "name": "الثورة الصناعية",
+              "description": "ادرس التحولات التكنولوجية والاقتصادية والاجتماعية للتصنيع وأثرها على العمل والمدن والبيئة",
+              "keyConcepts": [
+                "المحرك البخاري",
+                "نظام المصانع",
+                "التحضر",
+                "الحركات العمالية",
+                "الرأسمالية",
+                "كارل ماركس والاشتراكية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Steam engine",
+            "Factory system",
+            "Urbanization",
+            "Labor movements",
+            "Capitalism",
+            "Karl Marx and socialism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperialism-and-world-wars",
+      "translations": {
+        "en": {
+          "name": "Imperialism & World Wars",
+          "description": "Examine European imperialism, the devastating global conflicts of the 20th century, and the political upheavals that reshaped the world order"
+        },
+        "ru": {
+          "name": "Империализм и мировые войны",
+          "description": "Рассмотрите европейский империализм, разрушительные глобальные конфликты XX века и политические потрясения, изменившие мировой порядок"
+        },
+        "zh": {
+          "name": "帝国主义与世界大战",
+          "description": "考察欧洲帝国主义、20世纪毁灭性的全球冲突以及重塑世界秩序的政治剧变"
+        },
+        "es": {
+          "name": "Imperialismo y guerras mundiales",
+          "description": "Examina el imperialismo europeo, los devastadores conflictos globales del siglo XX y las convulsiones políticas que reconfiguraron el orden mundial"
+        },
+        "de": {
+          "name": "Imperialismus und Weltkriege",
+          "description": "Untersuchen Sie den europäischen Imperialismus, die verheerenden globalen Konflikte des 20. Jahrhunderts und die politischen Umwälzungen, die die Weltordnung neu formten"
+        },
+        "fr": {
+          "name": "Impérialisme et guerres mondiales",
+          "description": "Étudiez l'impérialisme européen, les deux guerres mondiales, les génocides et les droits humains au XXe siècle"
+        },
+        "ja": {
+          "name": "帝国主義と世界大戦",
+          "description": "ヨーロッパの帝国主義的拡大、第一次・第二次世界大戦の原因と結果を学ぶ"
+        },
+        "cs": {
+          "name": "Světové války a studená válka",
+          "description": "Prozkoumejte dvě světové války, studenou válku a jejich formativní vliv na současný svět"
+        },
+        "hi": {
+          "name": "साम्राज्यवाद और विश्व युद्ध",
+          "description": "यूरोपीय साम्राज्यवाद, 20वीं सदी के विनाशकारी वैश्विक संघर्षों और विश्व व्यवस्था को नया आकार देने वाली राजनीतिक उथल-पुथल की जाँच करें"
+        },
+        "ar": {
+          "name": "الإمبريالية والحروب العالمية",
+          "description": "افحص الإمبريالية الأوروبية والنزاعات العالمية المدمّرة في القرن العشرين والاضطرابات السياسية التي أعادت تشكيل النظام العالمي"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "european-imperialism",
+          "translations": {
+            "en": {
+              "name": "European Imperialism",
+              "description": "Analyze the motives, methods, and consequences of European colonial expansion in Africa, Asia, and the Pacific",
+              "keyConcepts": [
+                "Scramble for Africa",
+                "Berlin Conference",
+                "White Man's Burden",
+                "British Raj",
+                "Opium Wars",
+                "Social Darwinism"
+              ]
+            },
+            "ru": {
+              "name": "Европейский империализм",
+              "description": "Проанализируйте мотивы, методы и последствия европейской колониальной экспансии в Африке, Азии и Тихоокеанском регионе",
+              "keyConcepts": [
+                "Раздел Африки",
+                "Берлинская конференция",
+                "Бремя белого человека",
+                "Британская Индия",
+                "Опиумные войны",
+                "Социальный дарвинизм"
+              ]
+            },
+            "zh": {
+              "name": "欧洲帝国主义",
+              "description": "分析欧洲在非洲、亚洲和太平洋地区殖民扩张的动机、手段和后果",
+              "keyConcepts": [
+                "瓜分非洲",
+                "柏林会议",
+                "白人的负担",
+                "英属印度",
+                "鸦片战争",
+                "社会达尔文主义"
+              ]
+            },
+            "es": {
+              "name": "El imperialismo europeo",
+              "description": "Analiza los motivos, los métodos y las consecuencias de la expansión colonial europea en África, Asia y el Pacífico",
+              "keyConcepts": [
+                "Reparto de África",
+                "Conferencia de Berlín",
+                "La carga del hombre blanco",
+                "Raj británico",
+                "Guerras del Opio",
+                "Darwinismo social"
+              ]
+            },
+            "de": {
+              "name": "Europäischer Imperialismus",
+              "description": "Analysieren Sie die Motive, Methoden und Folgen der europäischen Kolonialexpansion in Afrika, Asien und im Pazifik",
+              "keyConcepts": [
+                "Wettlauf um Afrika",
+                "Berliner Konferenz",
+                "Bürde des weißen Mannes",
+                "Britisch-Indien",
+                "Opiumkriege",
+                "Sozialdarwinismus"
+              ]
+            },
+            "fr": {
+              "name": "L'impérialisme européen",
+              "description": "Analysez le nouvel impérialisme, le partage de l'Afrique, la colonisation de l'Asie, les motivations économiques et idéologiques et la résistance anticoloniale",
+              "keyConcepts": [
+                "Partage de l'Afrique",
+                "Conférence de Berlin",
+                "Fardeau de l'homme blanc",
+                "Raj britannique",
+                "Guerres de l'opium",
+                "Darwinisme social"
+              ]
+            },
+            "ja": {
+              "name": "ヨーロッパ帝国主義",
+              "description": "アフリカの分割、アジアの植民地化、帝国主義の動機と影響を理解する",
+              "keyConcepts": [
+                "アフリカ分割",
+                "ベルリン会議",
+                "白人の責務",
+                "イギリス領インド",
+                "アヘン戦争",
+                "社会ダーウィニズム"
+              ]
+            },
+            "cs": {
+              "name": "První světová válka",
+              "description": "Analyzujte příčiny, průběh a důsledky první světové války a její dopad na světový řád",
+              "keyConcepts": [
+                "Boj o Afriku",
+                "Berlínská konference",
+                "Břímě bílého muže",
+                "Britská Indie",
+                "Opiové války",
+                "Sociální darwinismus"
+              ]
+            },
+            "hi": {
+              "name": "यूरोपीय साम्राज्यवाद",
+              "description": "अफ्रीका, एशिया और प्रशांत में यूरोपीय औपनिवेशिक विस्तार की प्रेरणाओं, विधियों और परिणामों का विश्लेषण करें",
+              "keyConcepts": [
+                "अफ्रीका की होड़",
+                "बर्लिन सम्मेलन",
+                "श्वेत व्यक्ति का बोझ",
+                "ब्रिटिश राज",
+                "अफ़ीम युद्ध",
+                "सामाजिक डार्विनवाद"
+              ]
+            },
+            "ar": {
+              "name": "الإمبريالية الأوروبية",
+              "description": "حلّل دوافع وأساليب وعواقب التوسع الاستعماري الأوروبي في أفريقيا وآسيا والمحيط الهادئ",
+              "keyConcepts": [
+                "التدافع على أفريقيا",
+                "مؤتمر برلين",
+                "عبء الرجل الأبيض",
+                "الراج البريطاني",
+                "حروب الأفيون",
+                "الداروينية الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Scramble for Africa",
+            "Berlin Conference",
+            "White Man's Burden",
+            "British Raj",
+            "Opium Wars",
+            "Social Darwinism"
+          ]
+        },
+        {
+          "id": "world-war-i",
+          "translations": {
+            "en": {
+              "name": "World War I",
+              "description": "Study the causes, major battles, and consequences of the Great War that reshaped Europe and the Middle East",
+              "keyConcepts": [
+                "Alliance system",
+                "Assassination of Archduke Franz Ferdinand",
+                "Trench warfare",
+                "Treaty of Versailles",
+                "League of Nations",
+                "Ottoman Empire collapse"
+              ]
+            },
+            "ru": {
+              "name": "Первая мировая война",
+              "description": "Изучите причины, основные сражения и последствия Великой войны, перекроившей Европу и Ближний Восток",
+              "keyConcepts": [
+                "Система союзов",
+                "Убийство эрцгерцога Франца Фердинанда",
+                "Окопная война",
+                "Версальский договор",
+                "Лига Наций",
+                "Распад Османской империи"
+              ]
+            },
+            "zh": {
+              "name": "第一次世界大战",
+              "description": "研究重塑欧洲和中东的第一次世界大战的起因、主要战役和后果",
+              "keyConcepts": [
+                "联盟体系",
+                "弗朗茨·费迪南大公遇刺",
+                "堑壕战",
+                "凡尔赛条约",
+                "国际联盟",
+                "奥斯曼帝国崩溃"
+              ]
+            },
+            "es": {
+              "name": "Primera Guerra Mundial",
+              "description": "Estudia las causas, las principales batallas y las consecuencias de la Gran Guerra que reconfiguró Europa y el Medio Oriente",
+              "keyConcepts": [
+                "Sistema de alianzas",
+                "Asesinato del archiduque Francisco Fernando",
+                "Guerra de trincheras",
+                "Tratado de Versalles",
+                "Sociedad de Naciones",
+                "Colapso del Imperio otomano"
+              ]
+            },
+            "de": {
+              "name": "Der Erste Weltkrieg",
+              "description": "Untersuchen Sie die Ursachen, den Verlauf und die weitreichenden Folgen des Ersten Weltkriegs, der die globale Ordnung umgestaltete",
+              "keyConcepts": [
+                "Bündnissystem",
+                "Ermordung von Erzherzog Franz Ferdinand",
+                "Stellungskrieg",
+                "Versailler Vertrag",
+                "Völkerbund",
+                "Zerfall des Osmanischen Reiches"
+              ]
+            },
+            "fr": {
+              "name": "La Première Guerre mondiale",
+              "description": "Étudiez les causes, les alliances, la guerre des tranchées, les nouvelles technologies et les traités de paix qui ont redessiné l'Europe",
+              "keyConcepts": [
+                "Système d'alliances",
+                "Assassinat de l'archiduc François-Ferdinand",
+                "Guerre de tranchées",
+                "Traité de Versailles",
+                "Société des Nations",
+                "Effondrement de l'Empire ottoman"
+              ]
+            },
+            "ja": {
+              "name": "第一次世界大戦",
+              "description": "大戦の原因（同盟体制、帝国主義、ナショナリズム）、塹壕戦、ヴェルサイユ条約を学ぶ",
+              "keyConcepts": [
+                "同盟体制",
+                "フランツ・フェルディナント大公暗殺",
+                "塹壕戦",
+                "ヴェルサイユ条約",
+                "国際連盟",
+                "オスマン帝国の崩壊"
+              ]
+            },
+            "cs": {
+              "name": "Meziválečné období a totalitarismus",
+              "description": "Studujte vzestup fašismu, nacismu a stalinismu v kontextu meziválečné krize",
+              "keyConcepts": [
+                "Alianční systém",
+                "Atentát na arcivévodu Františka Ferdinanda",
+                "Zákopová válka",
+                "Versaillská smlouva",
+                "Společnost národů",
+                "Rozpad Osmanské říše"
+              ]
+            },
+            "hi": {
+              "name": "प्रथम विश्व युद्ध",
+              "description": "यूरोप और मध्य पूर्व को नया आकार देने वाले महायुद्ध के कारणों, प्रमुख लड़ाइयों और परिणामों का अध्ययन करें",
+              "keyConcepts": [
+                "गठबंधन प्रणाली",
+                "आर्कड्यूक फ्रांज़ फर्डिनेंड की हत्या",
+                "खाई युद्ध",
+                "वर्साय की संधि",
+                "राष्ट्र संघ",
+                "ऑटोमन साम्राज्य का पतन"
+              ]
+            },
+            "ar": {
+              "name": "الحرب العالمية الأولى",
+              "description": "ادرس أسباب الحرب العظمى ومعاركها الرئيسية وعواقبها التي أعادت تشكيل أوروبا والشرق الأوسط",
+              "keyConcepts": [
+                "نظام التحالفات",
+                "اغتيال الأرشيدوق فرانز فرديناند",
+                "حرب الخنادق",
+                "معاهدة فرساي",
+                "عصبة الأمم",
+                "انهيار الدولة العثمانية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Alliance system",
+            "Assassination of Archduke Franz Ferdinand",
+            "Trench warfare",
+            "Treaty of Versailles",
+            "League of Nations",
+            "Ottoman Empire collapse"
+          ]
+        },
+        {
+          "id": "russian-revolution-and-interwar-period",
+          "translations": {
+            "en": {
+              "name": "Russian Revolution & Interwar Period",
+              "description": "Explore the Bolshevik Revolution, the rise of totalitarian regimes, and the global instability of the 1920s-1930s",
+              "keyConcepts": [
+                "Bolshevik Revolution",
+                "Vladimir Lenin",
+                "Joseph Stalin",
+                "Rise of fascism",
+                "Great Depression",
+                "Weimar Republic"
+              ]
+            },
+            "ru": {
+              "name": "Русская революция и межвоенный период",
+              "description": "Изучите Октябрьскую революцию, приход тоталитарных режимов и глобальную нестабильность 1920-х–1930-х годов",
+              "keyConcepts": [
+                "Большевистская революция",
+                "Владимир Ленин",
+                "Иосиф Сталин",
+                "Подъём фашизма",
+                "Великая депрессия",
+                "Веймарская республика"
+              ]
+            },
+            "zh": {
+              "name": "俄国革命与两次大战间期",
+              "description": "探索布尔什维克革命、极权政权的崛起以及20世纪20至30年代的全球动荡",
+              "keyConcepts": [
+                "布尔什维克革命",
+                "弗拉基米尔·列宁",
+                "约瑟夫·斯大林",
+                "法西斯主义兴起",
+                "大萧条",
+                "魏玛共和国"
+              ]
+            },
+            "es": {
+              "name": "La Revolución rusa y el periodo de entreguerras",
+              "description": "Explora la Revolución bolchevique, el auge de los regímenes totalitarios y la inestabilidad global de las décadas de 1920 y 1930",
+              "keyConcepts": [
+                "Revolución bolchevique",
+                "Vladimir Lenin",
+                "Iósif Stalin",
+                "Ascenso del fascismo",
+                "Gran Depresión",
+                "República de Weimar"
+              ]
+            },
+            "de": {
+              "name": "Russische Revolution und Zwischenkriegszeit",
+              "description": "Erkunden Sie die Bolschewistische Revolution, den Aufstieg totalitärer Regime und die globale Instabilität der 1920er und 1930er Jahre",
+              "keyConcepts": [
+                "Bolschewistische Revolution",
+                "Wladimir Lenin",
+                "Josef Stalin",
+                "Aufstieg des Faschismus",
+                "Weltwirtschaftskrise",
+                "Weimarer Republik"
+              ]
+            },
+            "fr": {
+              "name": "Révolution russe et entre-deux-guerres",
+              "description": "Analysez la révolution russe, la montée du fascisme et du nazisme, la Grande Dépression et l'effondrement de l'ordre international",
+              "keyConcepts": [
+                "Révolution bolchevique",
+                "Vladimir Lénine",
+                "Joseph Staline",
+                "Montée du fascisme",
+                "Grande Dépression",
+                "République de Weimar"
+              ]
+            },
+            "ja": {
+              "name": "ロシア革命と戦間期",
+              "description": "ロシア革命、ソ連の成立、戦間期のファシズムの台頭、大恐慌を理解する",
+              "keyConcepts": [
+                "ボリシェヴィキ革命",
+                "ウラジーミル・レーニン",
+                "ヨシフ・スターリン",
+                "ファシズムの台頭",
+                "世界恐慌",
+                "ヴァイマル共和国"
+              ]
+            },
+            "cs": {
+              "name": "Druhá světová válka a holokaust",
+              "description": "Prozkoumejte druhou světovou válku, holokaust a utváření poválečného světového řádu",
+              "keyConcepts": [
+                "Bolševická revoluce",
+                "Vladimír Lenin",
+                "Josif Stalin",
+                "Vzestup fašismu",
+                "Velká hospodářská krize",
+                "Výmarská republika"
+              ]
+            },
+            "hi": {
+              "name": "रूसी क्रांति और अंतर-युद्ध काल",
+              "description": "बोल्शेविक क्रांति, अधिनायकवादी शासनों के उदय और 1920-1930 के दशकों की वैश्विक अस्थिरता का अन्वेषण करें",
+              "keyConcepts": [
+                "बोल्शेविक क्रांति",
+                "व्लादिमीर लेनिन",
+                "जोसेफ स्टालिन",
+                "फासीवाद का उदय",
+                "महामंदी",
+                "वाइमर गणराज्य"
+              ]
+            },
+            "ar": {
+              "name": "الثورة الروسية وفترة ما بين الحربين",
+              "description": "استكشف الثورة البلشفية وصعود الأنظمة الشمولية وعدم الاستقرار العالمي في عشرينيات وثلاثينيات القرن العشرين",
+              "keyConcepts": [
+                "الثورة البلشفية",
+                "فلاديمير لينين",
+                "جوزيف ستالين",
+                "صعود الفاشية",
+                "الكساد العظيم",
+                "جمهورية فايمار"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Bolshevik Revolution",
+            "Vladimir Lenin",
+            "Joseph Stalin",
+            "Rise of fascism",
+            "Great Depression",
+            "Weimar Republic"
+          ]
+        },
+        {
+          "id": "world-war-ii",
+          "translations": {
+            "en": {
+              "name": "World War II",
+              "description": "Analyze the causes, global scope, key turning points, and devastating consequences of the Second World War",
+              "keyConcepts": [
+                "Adolf Hitler",
+                "Nazi Germany",
+                "Holocaust",
+                "D-Day",
+                "Atomic bombings",
+                "United Nations founding"
+              ]
+            },
+            "ru": {
+              "name": "Вторая мировая война",
+              "description": "Проанализируйте причины, глобальный масштаб, ключевые переломные моменты и разрушительные последствия Второй мировой войны",
+              "keyConcepts": [
+                "Адольф Гитлер",
+                "Нацистская Германия",
+                "Холокост",
+                "День Д",
+                "Атомные бомбардировки",
+                "Создание ООН"
+              ]
+            },
+            "zh": {
+              "name": "第二次世界大战",
+              "description": "分析第二次世界大战的起因、全球范围、关键转折点和毁灭性后果",
+              "keyConcepts": [
+                "阿道夫·希特勒",
+                "纳粹德国",
+                "大屠杀",
+                "诺曼底登陆",
+                "原子弹轰炸",
+                "联合国成立"
+              ]
+            },
+            "es": {
+              "name": "Segunda Guerra Mundial",
+              "description": "Analiza las causas, el alcance global, los puntos de inflexión clave y las devastadoras consecuencias de la Segunda Guerra Mundial",
+              "keyConcepts": [
+                "Adolf Hitler",
+                "Alemania nazi",
+                "Holocausto",
+                "Día D",
+                "Bombardeos atómicos",
+                "Fundación de las Naciones Unidas"
+              ]
+            },
+            "de": {
+              "name": "Der Zweite Weltkrieg",
+              "description": "Analysieren Sie die Ursachen, den globalen Umfang, die entscheidenden Wendepunkte und die verheerenden Folgen des Zweiten Weltkriegs",
+              "keyConcepts": [
+                "Adolf Hitler",
+                "Nationalsozialismus",
+                "Holocaust",
+                "D-Day",
+                "Atombombenabwürfe",
+                "Gründung der Vereinten Nationen"
+              ]
+            },
+            "fr": {
+              "name": "La Seconde Guerre mondiale",
+              "description": "Explorez le conflit mondial : campagnes militaires, l'Holocauste, le front du Pacifique, la bombe atomique et les conséquences géopolitiques",
+              "keyConcepts": [
+                "Adolf Hitler",
+                "Allemagne nazie",
+                "Holocauste",
+                "Jour J",
+                "Bombardements atomiques",
+                "Fondation des Nations unies"
+              ]
+            },
+            "ja": {
+              "name": "第二次世界大戦",
+              "description": "第二次世界大戦の展開、主要な戦場と転換点、原爆投下と終戦を学ぶ",
+              "keyConcepts": [
+                "アドルフ・ヒトラー",
+                "ナチス・ドイツ",
+                "ホロコースト",
+                "ノルマンディー上陸作戦",
+                "原爆投下",
+                "国際連合の設立"
+              ]
+            },
+            "cs": {
+              "name": "Studená válka",
+              "description": "Analyzujte soupeření supervelmocí, zástupné konflikty a dekolonizaci v éře studené války",
+              "keyConcepts": [
+                "Adolf Hitler",
+                "Nacistické Německo",
+                "Holokaust",
+                "Den D",
+                "Atomové bombardování",
+                "Založení OSN"
+              ]
+            },
+            "hi": {
+              "name": "द्वितीय विश्व युद्ध",
+              "description": "द्वितीय विश्व युद्ध के कारणों, वैश्विक विस्तार, प्रमुख निर्णायक मोड़ों और विनाशकारी परिणामों का विश्लेषण करें",
+              "keyConcepts": [
+                "एडॉल्फ हिटलर",
+                "नाज़ी जर्मनी",
+                "प्रलय",
+                "डी-डे",
+                "परमाणु बमबारी",
+                "संयुक्त राष्ट्र की स्थापना"
+              ]
+            },
+            "ar": {
+              "name": "الحرب العالمية الثانية",
+              "description": "حلّل أسباب الحرب العالمية الثانية ونطاقها العالمي ونقاط التحوّل الرئيسية وعواقبها المدمّرة",
+              "keyConcepts": [
+                "أدولف هتلر",
+                "ألمانيا النازية",
+                "الهولوكوست",
+                "يوم النورماندي",
+                "القصف النووي",
+                "تأسيس الأمم المتحدة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Adolf Hitler",
+            "Nazi Germany",
+            "Holocaust",
+            "D-Day",
+            "Atomic bombings",
+            "United Nations founding"
+          ]
+        },
+        {
+          "id": "genocide-and-human-rights",
+          "translations": {
+            "en": {
+              "name": "Genocide & Human Rights",
+              "description": "Examine the Holocaust, other 20th-century genocides, and the emergence of international human rights frameworks",
+              "keyConcepts": [
+                "Holocaust",
+                "Armenian Genocide",
+                "Nuremberg Trials",
+                "Universal Declaration of Human Rights",
+                "Geneva Conventions"
+              ]
+            },
+            "ru": {
+              "name": "Геноцид и права человека",
+              "description": "Рассмотрите Холокост, другие геноциды XX века и становление международных рамок защиты прав человека",
+              "keyConcepts": [
+                "Холокост",
+                "Геноцид армян",
+                "Нюрнбергский процесс",
+                "Всеобщая декларация прав человека",
+                "Женевские конвенции"
+              ]
+            },
+            "zh": {
+              "name": "种族灭绝与人权",
+              "description": "考察大屠杀、其他20世纪种族灭绝事件以及国际人权框架的形成",
+              "keyConcepts": [
+                "大屠杀",
+                "亚美尼亚种族灭绝",
+                "纽伦堡审判",
+                "世界人权宣言",
+                "日内瓦公约"
+              ]
+            },
+            "es": {
+              "name": "Genocidio y derechos humanos",
+              "description": "Examina el Holocausto, otros genocidios del siglo XX y el surgimiento de los marcos internacionales de derechos humanos",
+              "keyConcepts": [
+                "Holocausto",
+                "Genocidio armenio",
+                "Juicios de Núremberg",
+                "Declaración Universal de los Derechos Humanos",
+                "Convenios de Ginebra"
+              ]
+            },
+            "de": {
+              "name": "Völkermord und Menschenrechte",
+              "description": "Untersuchen Sie den Holocaust, andere Völkermorde des 20. Jahrhunderts und die Entstehung internationaler Menschenrechtsrahmenwerke",
+              "keyConcepts": [
+                "Holocaust",
+                "Völkermord an den Armeniern",
+                "Nürnberger Prozesse",
+                "Allgemeine Erklärung der Menschenrechte",
+                "Genfer Konventionen"
+              ]
+            },
+            "fr": {
+              "name": "Génocide et droits humains",
+              "description": "Étudiez l'Holocauste, les génocides du XXe siècle, la Déclaration universelle des droits de l'homme et la justice transitionnelle",
+              "keyConcepts": [
+                "Holocauste",
+                "Génocide arménien",
+                "Procès de Nuremberg",
+                "Déclaration universelle des droits de l'homme",
+                "Conventions de Genève"
+              ]
+            },
+            "ja": {
+              "name": "ジェノサイドと人権",
+              "description": "ホロコースト、ジェノサイドの歴史、国連の成立と世界人権宣言を理解する",
+              "keyConcepts": [
+                "ホロコースト",
+                "アルメニア人虐殺",
+                "ニュルンベルク裁判",
+                "世界人権宣言",
+                "ジュネーヴ条約"
+              ]
+            },
+            "cs": {
+              "name": "Genocida a lidská práva",
+              "description": "Analyzujte genocidy 20. století a vznik mezinárodního systému ochrany lidských práv",
+              "keyConcepts": [
+                "Holokaust",
+                "Arménská genocida",
+                "Norimberské procesy",
+                "Všeobecná deklarace lidských práv",
+                "Ženevské úmluvy"
+              ]
+            },
+            "hi": {
+              "name": "नरसंहार और मानवाधिकार",
+              "description": "होलोकॉस्ट, अन्य 20वीं सदी के नरसंहारों और अंतरराष्ट्रीय मानवाधिकार ढाँचों के उद्भव की जाँच करें",
+              "keyConcepts": [
+                "प्रलय",
+                "आर्मेनियाई नरसंहार",
+                "नूर्नबर्ग परीक्षण",
+                "मानव अधिकारों की सार्वभौमिक घोषणा",
+                "जिनेवा कन्वेंशन"
+              ]
+            },
+            "ar": {
+              "name": "الإبادة الجماعية وحقوق الإنسان",
+              "description": "افحص المحرقة وعمليات الإبادة الأخرى في القرن العشرين وظهور أُطُر حقوق الإنسان الدولية",
+              "keyConcepts": [
+                "الهولوكوست",
+                "الإبادة الأرمنية",
+                "محاكمات نورمبرغ",
+                "الإعلان العالمي لحقوق الإنسان",
+                "اتفاقيات جنيف"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Holocaust",
+            "Armenian Genocide",
+            "Nuremberg Trials",
+            "Universal Declaration of Human Rights",
+            "Geneva Conventions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-war-and-modern-world",
+      "translations": {
+        "en": {
+          "name": "Cold War & Modern World",
+          "description": "Explore the bipolar superpower rivalry, decolonization movements, globalization, and the challenges shaping the contemporary world"
+        },
+        "ru": {
+          "name": "Холодная война и современный мир",
+          "description": "Изучите биполярное противостояние сверхдержав, движения деколонизации, глобализацию и вызовы, формирующие современный мир"
+        },
+        "zh": {
+          "name": "冷战与现代世界",
+          "description": "探索两极超级大国对抗、非殖民化运动、全球化以及塑造当代世界的挑战"
+        },
+        "es": {
+          "name": "Guerra Fría y mundo contemporáneo",
+          "description": "Explora la rivalidad bipolar entre superpotencias, los movimientos de descolonización, la globalización y los desafíos que configuran el mundo actual"
+        },
+        "de": {
+          "name": "Kalter Krieg und moderne Welt",
+          "description": "Erkunden Sie die bipolare Supermachtrivalität, Dekolonisierungsbewegungen, Globalisierung und die Herausforderungen der Gegenwart"
+        },
+        "fr": {
+          "name": "Guerre froide et monde moderne",
+          "description": "Explorez la Guerre froide, la décolonisation, la mondialisation et les défis du monde contemporain"
+        },
+        "ja": {
+          "name": "冷戦と現代世界",
+          "description": "米ソ冷戦、脱植民地化、グローバリゼーション、現代の課題を学ぶ"
+        },
+        "cs": {
+          "name": "Současný svět",
+          "description": "Prozkoumejte klíčové události a trendy od konce studené války po současnost"
+        },
+        "hi": {
+          "name": "शीत युद्ध और आधुनिक विश्व",
+          "description": "द्विध्रुवीय महाशक्ति प्रतिद्वंद्विता, उपनिवेशवाद से मुक्ति के आंदोलन, वैश्वीकरण और समकालीन दुनिया को आकार देने वाली चुनौतियों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الحرب الباردة والعالم الحديث",
+          "description": "استكشف التنافس بين القوتين العظميين وحركات إنهاء الاستعمار والعولمة والتحديات التي تشكّل العالم المعاصر"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "the-cold-war",
+          "translations": {
+            "en": {
+              "name": "The Cold War",
+              "description": "Study the ideological and geopolitical struggle between the United States and Soviet Union from 1947 to 1991",
+              "keyConcepts": [
+                "Iron Curtain",
+                "NATO and Warsaw Pact",
+                "Cuban Missile Crisis",
+                "Korean and Vietnam Wars",
+                "Nuclear arms race",
+                "Space Race"
+              ]
+            },
+            "ru": {
+              "name": "Холодная война",
+              "description": "Изучите идеологическое и геополитическое противостояние между Соединёнными Штатами и Советским Союзом с 1947 по 1991 год",
+              "keyConcepts": [
+                "Железный занавес",
+                "НАТО и Варшавский договор",
+                "Карибский кризис",
+                "Корейская и Вьетнамская войны",
+                "Ядерная гонка вооружений",
+                "Космическая гонка"
+              ]
+            },
+            "zh": {
+              "name": "冷战",
+              "description": "研究1947年至1991年间美国与苏联之间的意识形态和地缘政治斗争",
+              "keyConcepts": [
+                "铁幕",
+                "北约与华约",
+                "古巴导弹危机",
+                "朝鲜战争和越南战争",
+                "核军备竞赛",
+                "太空竞赛"
+              ]
+            },
+            "es": {
+              "name": "La Guerra Fría",
+              "description": "Estudia la lucha ideológica y geopolítica entre Estados Unidos y la Unión Soviética de 1947 a 1991",
+              "keyConcepts": [
+                "Telón de Acero",
+                "OTAN y Pacto de Varsovia",
+                "Crisis de los misiles de Cuba",
+                "Guerras de Corea y Vietnam",
+                "Carrera armamentista nuclear",
+                "Carrera espacial"
+              ]
+            },
+            "de": {
+              "name": "Der Kalte Krieg",
+              "description": "Erforschen Sie den ideologischen, politischen und militärischen Wettstreit zwischen den USA und der Sowjetunion und seine globalen Auswirkungen",
+              "keyConcepts": [
+                "Eiserner Vorhang",
+                "NATO und Warschauer Pakt",
+                "Kubakrise",
+                "Korea- und Vietnamkrieg",
+                "Nukleares Wettrüsten",
+                "Wettlauf ins All"
+              ]
+            },
+            "fr": {
+              "name": "La Guerre froide",
+              "description": "Analysez la rivalité États-Unis/URSS, les guerres par procuration, la course aux armements, la course à l'espace et les crises internationales",
+              "keyConcepts": [
+                "Rideau de fer",
+                "OTAN et Pacte de Varsovie",
+                "Crise des missiles de Cuba",
+                "Guerres de Corée et du Vietnam",
+                "Course aux armements nucléaires",
+                "Course à l'espace"
+              ]
+            },
+            "ja": {
+              "name": "冷戦",
+              "description": "米ソ対立の構造、核軍拡競争、代理戦争、冷戦の終結を理解する",
+              "keyConcepts": [
+                "鉄のカーテン",
+                "NATOとワルシャワ条約機構",
+                "キューバ危機",
+                "朝鮮戦争とベトナム戦争",
+                "核軍拡競争",
+                "宇宙開発競争"
+              ]
+            },
+            "cs": {
+              "name": "Pád komunismu a nový světový řád",
+              "description": "Studujte pád berlínské zdi, rozpad SSSR a proměny mezinárodního systému po roce 1989",
+              "keyConcepts": [
+                "Železná opona",
+                "NATO a Varšavská smlouva",
+                "Kubánská raketová krize",
+                "Korejská a vietnamská válka",
+                "Jaderné závody ve zbrojení",
+                "Závod do vesmíru"
+              ]
+            },
+            "hi": {
+              "name": "शीत युद्ध",
+              "description": "1947 से 1991 तक संयुक्त राज्य और सोवियत संघ के बीच वैचारिक और भूराजनीतिक संघर्ष का अध्ययन करें",
+              "keyConcepts": [
+                "लौह पर्दा",
+                "नाटो और वारसॉ संधि",
+                "क्यूबा मिसाइल संकट",
+                "कोरियाई और वियतनाम युद्ध",
+                "परमाणु हथियारों की दौड़",
+                "अंतरिक्ष दौड़"
+              ]
+            },
+            "ar": {
+              "name": "الحرب الباردة",
+              "description": "استكشف المواجهة بين الولايات المتحدة والاتحاد السوفيتي والسباق النووي وحروب الوكالة والصراع الأيديولوجي",
+              "keyConcepts": [
+                "الستار الحديدي",
+                "الناتو وحلف وارسو",
+                "أزمة الصواريخ الكوبية",
+                "حربا كوريا وفيتنام",
+                "سباق التسلح النووي",
+                "سباق الفضاء"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Iron Curtain",
+            "NATO and Warsaw Pact",
+            "Cuban Missile Crisis",
+            "Korean and Vietnam Wars",
+            "Nuclear arms race",
+            "Space Race"
+          ]
+        },
+        {
+          "id": "decolonization",
+          "translations": {
+            "en": {
+              "name": "Decolonization",
+              "description": "Explore the dismantling of colonial empires in Africa, Asia, and the Middle East and the birth of new nation-states",
+              "keyConcepts": [
+                "Indian independence",
+                "Mahatma Gandhi",
+                "African independence movements",
+                "Pan-Africanism",
+                "Bandung Conference",
+                "Non-Aligned Movement"
+              ]
+            },
+            "ru": {
+              "name": "Деколонизация",
+              "description": "Изучите демонтаж колониальных империй в Африке, Азии и на Ближнем Востоке и рождение новых национальных государств",
+              "keyConcepts": [
+                "Независимость Индии",
+                "Махатма Ганди",
+                "Африканские движения за независимость",
+                "Панафриканизм",
+                "Бандунгская конференция",
+                "Движение неприсоединения"
+              ]
+            },
+            "zh": {
+              "name": "非殖民化",
+              "description": "探索非洲、亚洲和中东殖民帝国的瓦解以及新民族国家的诞生",
+              "keyConcepts": [
+                "印度独立",
+                "圣雄甘地",
+                "非洲独立运动",
+                "泛非主义",
+                "万隆会议",
+                "不结盟运动"
+              ]
+            },
+            "es": {
+              "name": "Descolonización",
+              "description": "Explora el desmantelamiento de los imperios coloniales en África, Asia y Medio Oriente y el nacimiento de nuevos Estados-nación",
+              "keyConcepts": [
+                "Independencia de la India",
+                "Mahatma Gandhi",
+                "Movimientos de independencia africanos",
+                "Panafricanismo",
+                "Conferencia de Bandung",
+                "Movimiento de los No Alineados"
+              ]
+            },
+            "de": {
+              "name": "Dekolonisierung",
+              "description": "Erkunden Sie die Auflösung der Kolonialreiche in Afrika, Asien und dem Nahen Osten und die Geburt neuer Nationalstaaten",
+              "keyConcepts": [
+                "Unabhängigkeit Indiens",
+                "Mahatma Gandhi",
+                "Afrikanische Unabhängigkeitsbewegungen",
+                "Panafrikanismus",
+                "Bandung-Konferenz",
+                "Bewegung der Blockfreien Staaten"
+              ]
+            },
+            "fr": {
+              "name": "La décolonisation",
+              "description": "Explorez les mouvements d'indépendance en Asie et en Afrique, les leaders anticoloniaux et les défis de la construction nationale postcoloniale",
+              "keyConcepts": [
+                "Indépendance de l'Inde",
+                "Mahatma Gandhi",
+                "Mouvements d'indépendance africains",
+                "Panafricanisme",
+                "Conférence de Bandung",
+                "Mouvement des non-alignés"
+              ]
+            },
+            "ja": {
+              "name": "脱植民地化",
+              "description": "アジア・アフリカの独立運動、新興国家の課題、ネオ植民地主義を学ぶ",
+              "keyConcepts": [
+                "インド独立",
+                "マハトマ・ガンディー",
+                "アフリカ独立運動",
+                "汎アフリカ主義",
+                "バンドン会議",
+                "非同盟運動"
+              ]
+            },
+            "cs": {
+              "name": "Globalizace a technologická revoluce",
+              "description": "Analyzujte globalizaci, digitální revoluci a jejich dopady na ekonomiku, kulturu a společnost",
+              "keyConcepts": [
+                "Nezávislost Indie",
+                "Mahátma Gándhí",
+                "Africká hnutí za nezávislost",
+                "Panafrikanismus",
+                "Bandungská konference",
+                "Hnutí nezúčastněných"
+              ]
+            },
+            "hi": {
+              "name": "उपनिवेशवाद से मुक्ति",
+              "description": "अफ्रीका, एशिया और मध्य पूर्व में औपनिवेशिक साम्राज्यों के विघटन और नए राष्ट्र-राज्यों के जन्म का अन्वेषण करें",
+              "keyConcepts": [
+                "भारतीय स्वतंत्रता",
+                "महात्मा गांधी",
+                "अफ्रीकी स्वतंत्रता आंदोलन",
+                "अखिल अफ्रीकावाद",
+                "बांडुंग सम्मेलन",
+                "गुटनिरपेक्ष आंदोलन"
+              ]
+            },
+            "ar": {
+              "name": "إنهاء الاستعمار",
+              "description": "استكشف تفكيك الإمبراطوريات الاستعمارية في أفريقيا وآسيا والشرق الأوسط وولادة دول قومية جديدة",
+              "keyConcepts": [
+                "استقلال الهند",
+                "المهاتما غاندي",
+                "حركات الاستقلال الأفريقية",
+                "الوحدة الأفريقية",
+                "مؤتمر باندونغ",
+                "حركة عدم الانحياز"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Indian independence",
+            "Mahatma Gandhi",
+            "African independence movements",
+            "Pan-Africanism",
+            "Bandung Conference",
+            "Non-Aligned Movement"
+          ]
+        },
+        {
+          "id": "globalization",
+          "translations": {
+            "en": {
+              "name": "Globalization",
+              "description": "Analyze the acceleration of global economic integration, technological change, and cultural exchange in the late 20th century",
+              "keyConcepts": [
+                "World Trade Organization",
+                "International Monetary Fund",
+                "Multinational corporations",
+                "Digital revolution",
+                "Cultural globalization"
+              ]
+            },
+            "ru": {
+              "name": "Глобализация",
+              "description": "Проанализируйте ускорение глобальной экономической интеграции, технологических изменений и культурного обмена во второй половине XX века",
+              "keyConcepts": [
+                "Всемирная торговая организация",
+                "Международный валютный фонд",
+                "Транснациональные корпорации",
+                "Цифровая революция",
+                "Культурная глобализация"
+              ]
+            },
+            "zh": {
+              "name": "全球化",
+              "description": "分析20世纪后期全球经济一体化加速、技术变革和文化交流",
+              "keyConcepts": [
+                "世界贸易组织",
+                "国际货币基金组织",
+                "跨国公司",
+                "数字革命",
+                "文化全球化"
+              ]
+            },
+            "es": {
+              "name": "Globalización",
+              "description": "Analiza la aceleración de la integración económica global, el cambio tecnológico y el intercambio cultural a finales del siglo XX",
+              "keyConcepts": [
+                "Organización Mundial del Comercio",
+                "Fondo Monetario Internacional",
+                "Corporaciones multinacionales",
+                "Revolución digital",
+                "Globalización cultural"
+              ]
+            },
+            "de": {
+              "name": "Globalisierung",
+              "description": "Analysieren Sie die Beschleunigung der globalen wirtschaftlichen Integration, des technologischen Wandels und des kulturellen Austauschs im späten 20. Jahrhundert",
+              "keyConcepts": [
+                "Welthandelsorganisation",
+                "Internationaler Währungsfonds",
+                "Multinationale Konzerne",
+                "Digitale Revolution",
+                "Kulturelle Globalisierung"
+              ]
+            },
+            "fr": {
+              "name": "La mondialisation",
+              "description": "Étudiez l'accélération de la mondialisation, l'intégration économique, la diffusion culturelle, Internet et les réactions altermondialistes",
+              "keyConcepts": [
+                "Organisation mondiale du commerce",
+                "Fonds monétaire international",
+                "Sociétés multinationales",
+                "Révolution numérique",
+                "Mondialisation culturelle"
+              ]
+            },
+            "ja": {
+              "name": "グローバリゼーション",
+              "description": "経済のグローバル化、文化の交流と衝突、国際機関の役割を理解する",
+              "keyConcepts": [
+                "世界貿易機関",
+                "国際通貨基金",
+                "多国籍企業",
+                "デジタル革命",
+                "文化のグローバル化"
+              ]
+            },
+            "cs": {
+              "name": "Konflikty a výzvy 21. století",
+              "description": "Prozkoumejte terorismus, regionální konflikty, klimatickou krizi a další výzvy současného světa",
+              "keyConcepts": [
+                "Světová obchodní organizace",
+                "Mezinárodní měnový fond",
+                "Nadnárodní korporace",
+                "Digitální revoluce",
+                "Kulturní globalizace"
+              ]
+            },
+            "hi": {
+              "name": "वैश्वीकरण",
+              "description": "20वीं सदी के अंत में वैश्विक आर्थिक एकीकरण, तकनीकी परिवर्तन और सांस्कृतिक आदान-प्रदान के त्वरण का विश्लेषण करें",
+              "keyConcepts": [
+                "विश्व व्यापार संगठन",
+                "अंतर्राष्ट्रीय मुद्रा कोष",
+                "बहुराष्ट्रीय निगम",
+                "डिजिटल क्रांति",
+                "सांस्कृतिक वैश्वीकरण"
+              ]
+            },
+            "ar": {
+              "name": "العولمة",
+              "description": "استكشف الأبعاد الاقتصادية والثقافية والسياسية للعولمة وقيّم آثارها على عدم المساواة والثقافة والسيادة الوطنية",
+              "keyConcepts": [
+                "منظمة التجارة العالمية",
+                "صندوق النقد الدولي",
+                "الشركات متعددة الجنسيات",
+                "الثورة الرقمية",
+                "العولمة الثقافية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "World Trade Organization",
+            "International Monetary Fund",
+            "Multinational corporations",
+            "Digital revolution",
+            "Cultural globalization"
+          ]
+        },
+        {
+          "id": "post-cold-war-world",
+          "translations": {
+            "en": {
+              "name": "The Post-Cold War World",
+              "description": "Examine the fall of the Soviet Union, the rise of unipolarity, and the ethnic conflicts and democratic transitions of the 1990s",
+              "keyConcepts": [
+                "Fall of the Berlin Wall",
+                "Dissolution of the Soviet Union",
+                "Yugoslav Wars",
+                "Rwandan Genocide",
+                "European Union expansion"
+              ]
+            },
+            "ru": {
+              "name": "Мир после холодной войны",
+              "description": "Рассмотрите распад Советского Союза, установление однополярности, этнические конфликты и демократические переходы 1990-х годов",
+              "keyConcepts": [
+                "Падение Берлинской стены",
+                "Распад Советского Союза",
+                "Югославские войны",
+                "Геноцид в Руанде",
+                "Расширение Европейского союза"
+              ]
+            },
+            "zh": {
+              "name": "后冷战世界",
+              "description": "考察苏联解体、单极格局的形成以及1990年代的民族冲突和民主转型",
+              "keyConcepts": [
+                "柏林墙倒塌",
+                "苏联解体",
+                "南斯拉夫战争",
+                "卢旺达种族灭绝",
+                "欧盟扩大"
+              ]
+            },
+            "es": {
+              "name": "El mundo tras la Guerra Fría",
+              "description": "Examina la caída de la Unión Soviética, el ascenso de la unipolaridad y los conflictos étnicos y transiciones democráticas de la década de 1990",
+              "keyConcepts": [
+                "Caída del Muro de Berlín",
+                "Disolución de la Unión Soviética",
+                "Guerras yugoslavas",
+                "Genocidio de Ruanda",
+                "Expansión de la Unión Europea"
+              ]
+            },
+            "de": {
+              "name": "Die Welt nach dem Kalten Krieg",
+              "description": "Untersuchen Sie den Zerfall der Sowjetunion, den Aufstieg der Unipolarität und die ethnischen Konflikte und demokratischen Übergänge der 1990er Jahre",
+              "keyConcepts": [
+                "Fall der Berliner Mauer",
+                "Auflösung der Sowjetunion",
+                "Jugoslawienkriege",
+                "Völkermord in Ruanda",
+                "Erweiterung der Europäischen Union"
+              ]
+            },
+            "fr": {
+              "name": "Le monde de l'après-Guerre froide",
+              "description": "Analysez la chute du Mur de Berlin, l'effondrement de l'URSS, les conflits régionaux et la reconfiguration de l'ordre mondial",
+              "keyConcepts": [
+                "Chute du mur de Berlin",
+                "Dissolution de l'Union soviétique",
+                "Guerres de Yougoslavie",
+                "Génocide au Rwanda",
+                "Élargissement de l'Union européenne"
+              ]
+            },
+            "ja": {
+              "name": "冷戦後の世界",
+              "description": "冷戦後の国際秩序、テロリズム、地域紛争、21世紀の課題を学ぶ",
+              "keyConcepts": [
+                "ベルリンの壁崩壊",
+                "ソ連の解体",
+                "ユーゴスラビア紛争",
+                "ルワンダ虐殺",
+                "欧州連合の拡大"
+              ]
+            },
+            "cs": {
+              "name": "Perspektivy budoucnosti",
+              "description": "Zamyslete se nad historickými trendy a jejich důsledky pro budoucnost lidské civilizace",
+              "keyConcepts": [
+                "Pád Berlínské zdi",
+                "Rozpad Sovětského svazu",
+                "Jugoslávské války",
+                "Rwandská genocida",
+                "Rozšíření Evropské unie"
+              ]
+            },
+            "hi": {
+              "name": "शीत युद्ध के बाद का विश्व",
+              "description": "सोवियत संघ के पतन, एकध्रुवीयता के उदय और 1990 के दशक के जातीय संघर्षों तथा लोकतांत्रिक संक्रमणों की जाँच करें",
+              "keyConcepts": [
+                "बर्लिन दीवार का गिरना",
+                "सोवियत संघ का विघटन",
+                "यूगोस्लाव युद्ध",
+                "रवांडा नरसंहार",
+                "यूरोपीय संघ का विस्तार"
+              ]
+            },
+            "ar": {
+              "name": "عالم ما بعد الحرب الباردة",
+              "description": "افحص سقوط الاتحاد السوفيتي وصعود الأحادية القطبية والنزاعات العرقية والتحولات الديمقراطية في التسعينيات",
+              "keyConcepts": [
+                "سقوط جدار برلين",
+                "تفكك الاتحاد السوفيتي",
+                "حروب يوغسلافيا",
+                "الإبادة الرواندية",
+                "توسع الاتحاد الأوروبي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Fall of the Berlin Wall",
+            "Dissolution of the Soviet Union",
+            "Yugoslav Wars",
+            "Rwandan Genocide",
+            "European Union expansion"
+          ]
+        },
+        {
+          "id": "contemporary-challenges",
+          "translations": {
+            "en": {
+              "name": "Contemporary Global Challenges",
+              "description": "Survey the major issues defining the 21st century, including terrorism, climate change, migration, and shifting power dynamics",
+              "keyConcepts": [
+                "September 11 attacks",
+                "War on Terror",
+                "Climate change",
+                "Rise of China",
+                "Global migration",
+                "Digital age geopolitics"
+              ]
+            },
+            "ru": {
+              "name": "Современные глобальные вызовы",
+              "description": "Обзор ключевых проблем XXI века, включая терроризм, изменение климата, миграцию и смещение центров силы",
+              "keyConcepts": [
+                "Теракты 11 сентября",
+                "Война с терроризмом",
+                "Изменение климата",
+                "Возвышение Китая",
+                "Глобальная миграция",
+                "Геополитика цифровой эпохи"
+              ]
+            },
+            "zh": {
+              "name": "当代全球挑战",
+              "description": "概览定义21世纪的主要议题，包括恐怖主义、气候变化、移民和权力格局变迁",
+              "keyConcepts": [
+                "九一一事件",
+                "反恐战争",
+                "气候变化",
+                "中国崛起",
+                "全球移民",
+                "数字时代地缘政治"
+              ]
+            },
+            "es": {
+              "name": "Desafíos globales contemporáneos",
+              "description": "Panorama de los grandes temas que definen el siglo XXI, incluyendo el terrorismo, el cambio climático, la migración y el desplazamiento de las dinámicas de poder",
+              "keyConcepts": [
+                "Ataques del 11 de septiembre",
+                "Guerra contra el terrorismo",
+                "Cambio climático",
+                "Ascenso de China",
+                "Migración global",
+                "Geopolítica de la era digital"
+              ]
+            },
+            "de": {
+              "name": "Zeitgenössische globale Herausforderungen",
+              "description": "Überblick über die zentralen Themen des 21. Jahrhunderts, einschließlich Terrorismus, Klimawandel, Migration und sich verändernder Machtdynamiken",
+              "keyConcepts": [
+                "Anschläge vom 11. September",
+                "Krieg gegen den Terror",
+                "Klimawandel",
+                "Aufstieg Chinas",
+                "Globale Migration",
+                "Geopolitik des digitalen Zeitalters"
+              ]
+            },
+            "fr": {
+              "name": "Les défis mondiaux contemporains",
+              "description": "Réfléchissez aux grands enjeux actuels : changement climatique, terrorisme, crises migratoires, pandémies et l'avenir de l'ordre mondial",
+              "keyConcepts": [
+                "Attentats du 11 septembre",
+                "Guerre contre le terrorisme",
+                "Changement climatique",
+                "Montée en puissance de la Chine",
+                "Migration mondiale",
+                "Géopolitique de l'ère numérique"
+              ]
+            },
+            "ja": {
+              "name": "現代の課題",
+              "description": "気候変動、パンデミック、デジタル革命、移民問題など現代のグローバルな課題を探究する",
+              "keyConcepts": [
+                "9.11テロ事件",
+                "対テロ戦争",
+                "気候変動",
+                "中国の台頭",
+                "グローバルな移民",
+                "デジタル時代の地政学"
+              ]
+            },
+            "cs": {
+              "name": "Současné globální výzvy",
+              "description": "Prozkoumejte klíčové výzvy současného světa: klimatická změna, nerovnost a technologické proměny",
+              "keyConcepts": [
+                "Útoky z 11. září",
+                "Válka proti terorismu",
+                "Změna klimatu",
+                "Vzestup Číny",
+                "Globální migrace",
+                "Geopolitika digitálního věku"
+              ]
+            },
+            "hi": {
+              "name": "समकालीन वैश्विक चुनौतियाँ",
+              "description": "आतंकवाद, जलवायु परिवर्तन, प्रवास और बदलती शक्ति गतिशीलता सहित 21वीं सदी को परिभाषित करने वाले प्रमुख मुद्दों का सर्वेक्षण करें",
+              "keyConcepts": [
+                "11 सितम्बर के हमले",
+                "आतंकवाद के विरुद्ध युद्ध",
+                "जलवायु परिवर्तन",
+                "चीन का उदय",
+                "वैश्विक प्रवासन",
+                "डिजिटल युग का भू-राजनीति"
+              ]
+            },
+            "ar": {
+              "name": "التحديات العالمية المعاصرة",
+              "description": "استعرض القضايا الرئيسية التي تُحدّد القرن الحادي والعشرين، بما في ذلك الإرهاب وتغيّر المناخ والهجرة وتحوّل موازين القوى",
+              "keyConcepts": [
+                "هجمات 11 سبتمبر",
+                "الحرب على الإرهاب",
+                "تغيّر المناخ",
+                "صعود الصين",
+                "الهجرة العالمية",
+                "الجيوسياسة في العصر الرقمي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "September 11 attacks",
+            "War on Terror",
+            "Climate change",
+            "Rise of China",
+            "Global migration",
+            "Digital age geopolitics"
+          ]
+        }
+      ]
+    }
+  ]
+}

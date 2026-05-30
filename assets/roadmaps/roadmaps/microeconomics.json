@@ -1,0 +1,3154 @@
+{
+  "id": "microeconomics",
+  "translations": {
+    "en": {
+      "name": "Microeconomics",
+      "description": "Understand how markets work, from supply and demand to market structures, following a standard university economics curriculum"
+    },
+    "ru": {
+      "name": "Микроэкономика",
+      "description": "Поймите, как работают рынки, от спроса и предложения до рыночных структур, по стандартной университетской программе экономики"
+    },
+    "zh": {
+      "name": "微观经济学",
+      "description": "了解市场运作方式，从供需到市场结构，遵循标准大学经济学课程"
+    },
+    "es": {
+      "name": "Microeconomía",
+      "description": "Comprenda cómo funcionan los mercados, desde la oferta y la demanda hasta las estructuras de mercado, siguiendo un currículo universitario estándar de economía"
+    },
+    "de": {
+      "name": "Mikroökonomie",
+      "description": "Verstehen Sie die Funktionsweise von Märkten, von Angebot und Nachfrage bis zu Marktstrukturen, angelehnt an ein universitäres Grundcurriculum der Volkswirtschaftslehre"
+    },
+    "fr": {
+      "name": "Microéconomie",
+      "description": "Étudiez les principes fondamentaux de la microéconomie : offre et demande, structures de marché, comportement des consommateurs et des entreprises"
+    },
+    "ja": {
+      "name": "ミクロ経済学",
+      "description": "需要と供給から市場構造まで、市場がどのように機能するかを大学の標準的な経済学カリキュラムに沿って学ぶ"
+    },
+    "cs": {
+      "name": "Mikroekonomie",
+      "description": "Studujte základní mikroekonomické principy: nabídku a poptávku, tržní struktury, selhání trhu a roli státu v hospodářství"
+    },
+    "hi": {
+      "name": "सूक्ष्म अर्थशास्त्र",
+      "description": "एक मानक विश्वविद्यालय अर्थशास्त्र पाठ्यक्रम के अनुसार, आपूर्ति और माँग से लेकर बाज़ार संरचनाओं तक, बाज़ार कैसे काम करते हैं यह समझें"
+    },
+    "ar": {
+      "name": "الاقتصاد الجزئي",
+      "description": "افهم كيف تعمل الأسواق، من العرض والطلب إلى هياكل السوق، وفق منهج جامعي معياري في الاقتصاد"
+    }
+  },
+  "category": "Business",
+  "iconEmoji": "📊",
+  "iconImage": "assets/roadmaps/icons/microeconomics.png",
+  "estimatedHours": 40,
+  "difficulty": "Beginner",
+  "tags": [
+    "economics",
+    "microeconomics",
+    "supply and demand",
+    "markets",
+    "business",
+    "finance",
+    "trade"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-economics",
+      "translations": {
+        "en": {
+          "name": "Foundations of Economics",
+          "description": "Core principles of economic thinking: scarcity, trade-offs, and the gains from specialization and trade"
+        },
+        "ru": {
+          "name": "Основы экономики",
+          "description": "Основные принципы экономического мышления: дефицит, компромиссы и выгоды от специализации и торговли"
+        },
+        "zh": {
+          "name": "经济学基础",
+          "description": "经济学思维的核心原理：稀缺性、权衡取舍以及专业化与贸易的收益"
+        },
+        "es": {
+          "name": "Fundamentos de la economía",
+          "description": "Principios básicos del pensamiento económico: escasez, disyuntivas y los beneficios de la especialización y el comercio"
+        },
+        "de": {
+          "name": "Grundlagen der Volkswirtschaftslehre",
+          "description": "Grundprinzipien ökonomischen Denkens: Knappheit, Zielkonflikte und die Vorteile von Spezialisierung und Handel"
+        },
+        "fr": {
+          "name": "Fondements de l'économie",
+          "description": "Découvrez les concepts économiques de base : rareté, coût d'opportunité et avantage comparatif"
+        },
+        "ja": {
+          "name": "経済学の基礎",
+          "description": "希少性、トレードオフ、専門化と貿易の利益といった経済的思考の基本原則を学ぶ"
+        },
+        "cs": {
+          "name": "Základy ekonomie",
+          "description": "Pochopte fundamentální ekonomické koncepty včetně vzácnosti, alternativních nákladů a komparativní výhody"
+        },
+        "hi": {
+          "name": "अर्थशास्त्र की नींव",
+          "description": "आर्थिक सोच के मूल सिद्धांत: दुर्लभता, समझौते, और विशेषज्ञता तथा व्यापार से होने वाले लाभ"
+        },
+        "ar": {
+          "name": "أسس علم الاقتصاد",
+          "description": "المبادئ الجوهرية للتفكير الاقتصادي: الندرة والمفاضلات ومكاسب التخصص والتجارة"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "scarcity-opportunity-cost",
+          "translations": {
+            "en": {
+              "name": "Scarcity & Opportunity Cost",
+              "description": "How unlimited wants and limited resources force every individual and society to make choices, and why every choice has an implicit cost",
+              "keyConcepts": [
+                "scarcity",
+                "opportunity cost",
+                "trade-offs",
+                "rational decision-making",
+                "marginal analysis"
+              ]
+            },
+            "ru": {
+              "name": "Дефицит и альтернативные издержки",
+              "description": "Как неограниченные потребности и ограниченные ресурсы заставляют каждого человека и общество делать выбор, и почему каждый выбор имеет неявную стоимость",
+              "keyConcepts": [
+                "дефицит ресурсов",
+                "альтернативная стоимость",
+                "компромиссы",
+                "рациональное принятие решений",
+                "маржинальный анализ"
+              ]
+            },
+            "zh": {
+              "name": "稀缺性与机会成本",
+              "description": "无限的需求和有限的资源如何迫使每个人和社会做出选择，以及为什么每个选择都有隐含成本",
+              "keyConcepts": [
+                "稀缺性",
+                "机会成本",
+                "权衡取舍",
+                "理性决策",
+                "边际分析"
+              ]
+            },
+            "es": {
+              "name": "Escasez y costo de oportunidad",
+              "description": "Cómo las necesidades ilimitadas y los recursos limitados obligan a cada individuo y sociedad a tomar decisiones, y por qué toda elección tiene un costo implícito",
+              "keyConcepts": [
+                "escasez",
+                "costo de oportunidad",
+                "disyuntivas",
+                "toma de decisiones racional",
+                "análisis marginal"
+              ]
+            },
+            "de": {
+              "name": "Knappheit und Opportunitätskosten",
+              "description": "Wie unbegrenzte Bedürfnisse und begrenzte Ressourcen jeden Menschen und jede Gesellschaft zu Entscheidungen zwingen und warum jede Wahl implizite Kosten hat",
+              "keyConcepts": [
+                "Knappheit",
+                "Opportunitätskosten",
+                "Zielkonflikte",
+                "rationale Entscheidungsfindung",
+                "Marginalanalyse"
+              ]
+            },
+            "fr": {
+              "name": "Rareté et coût d'opportunité",
+              "description": "Comprenez le problème fondamental de la rareté et le concept de coût d'opportunité dans la prise de décision",
+              "keyConcepts": [
+                "rareté",
+                "coût d'opportunité",
+                "arbitrages",
+                "prise de décision rationnelle",
+                "analyse marginale"
+              ]
+            },
+            "ja": {
+              "name": "希少性と機会費用",
+              "description": "希少性の概念、機会費用、経済的意思決定の基本原則を理解する",
+              "keyConcepts": [
+                "希少性",
+                "機会費用",
+                "トレードオフ",
+                "合理的意思決定",
+                "限界分析"
+              ]
+            },
+            "cs": {
+              "name": "Vzácnost a alternativní náklady",
+              "description": "Prozkoumejte základní ekonomický problém vzácnosti a koncept alternativních nákladů při rozhodování",
+              "keyConcepts": [
+                "vzácnost",
+                "náklady příležitosti",
+                "kompromisy",
+                "racionální rozhodování",
+                "marginální analýza"
+              ]
+            },
+            "hi": {
+              "name": "दुर्लभता और अवसर लागत",
+              "description": "असीमित इच्छाएँ और सीमित संसाधन प्रत्येक व्यक्ति और समाज को कैसे चयन करने पर बाध्य करते हैं, और क्यों हर चयन की एक अंतर्निहित लागत होती है",
+              "keyConcepts": [
+                "दुर्लभता",
+                "अवसर लागत",
+                "समझौते",
+                "तर्कसंगत निर्णय",
+                "सीमांत विश्लेषण"
+              ]
+            },
+            "ar": {
+              "name": "الندرة وتكلفة الفرصة البديلة",
+              "description": "كيف تُجبر الرغبات غير المحدودة والموارد المحدودة كل فرد ومجتمع على اتخاذ خيارات، ولماذا لكل خيار تكلفة ضمنية",
+              "keyConcepts": [
+                "الندرة",
+                "تكلفة الفرصة البديلة",
+                "المقايضات",
+                "اتخاذ القرار الرشيد",
+                "التحليل الهامشي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "scarcity",
+            "opportunity cost",
+            "trade-offs",
+            "rational decision-making",
+            "marginal analysis"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "ppf",
+          "translations": {
+            "en": {
+              "name": "Production Possibilities Frontier",
+              "description": "A graphical model showing the maximum combinations of goods an economy can produce given its resources, illustrating efficiency and trade-offs",
+              "keyConcepts": [
+                "production possibilities frontier",
+                "efficiency",
+                "economic growth",
+                "opportunity cost on PPF",
+                "increasing opportunity cost"
+              ]
+            },
+            "ru": {
+              "name": "Кривая производственных возможностей",
+              "description": "Графическая модель, показывающая максимальные комбинации товаров, которые экономика может произвести при данных ресурсах, иллюстрирующая эффективность и компромиссы",
+              "keyConcepts": [
+                "кривая производственных возможностей",
+                "эффективность",
+                "экономический рост",
+                "альтернативная стоимость на КПВ",
+                "возрастающая альтернативная стоимость"
+              ]
+            },
+            "zh": {
+              "name": "生产可能性边界",
+              "description": "一种图形模型，展示在给定资源条件下经济体能生产的最大商品组合，说明效率与权衡取舍",
+              "keyConcepts": [
+                "生产可能性边界",
+                "效率",
+                "经济增长",
+                "PPF上的机会成本",
+                "递增的机会成本"
+              ]
+            },
+            "es": {
+              "name": "Frontera de posibilidades de producción",
+              "description": "Un modelo gráfico que muestra las combinaciones máximas de bienes que una economía puede producir dados sus recursos, ilustrando eficiencia y disyuntivas",
+              "keyConcepts": [
+                "frontera de posibilidades de producción",
+                "eficiencia",
+                "crecimiento económico",
+                "costo de oportunidad en la FPP",
+                "costo de oportunidad creciente"
+              ]
+            },
+            "de": {
+              "name": "Produktionsmöglichkeitenkurve",
+              "description": "Ein grafisches Modell, das die maximalen Güterkombinationen zeigt, die eine Volkswirtschaft bei gegebenen Ressourcen produzieren kann, und dabei Effizienz und Zielkonflikte veranschaulicht",
+              "keyConcepts": [
+                "Produktionsmöglichkeitenkurve",
+                "Effizienz",
+                "Wirtschaftswachstum",
+                "Opportunitätskosten auf der PMK",
+                "steigende Opportunitätskosten"
+              ]
+            },
+            "fr": {
+              "name": "Frontière des possibilités de production",
+              "description": "Analysez la frontière des possibilités de production et ses implications pour l'efficacité et les arbitrages",
+              "keyConcepts": [
+                "frontière des possibilités de production",
+                "efficience",
+                "croissance économique",
+                "coût d'opportunité sur la FPP",
+                "coût d'opportunité croissant"
+              ]
+            },
+            "ja": {
+              "name": "生産可能性フロンティア",
+              "description": "生産可能性フロンティアの概念と効率的な資源配分を理解する",
+              "keyConcepts": [
+                "生産可能性フロンティア",
+                "効率性",
+                "経済成長",
+                "PPF上の機会費用",
+                "逓増する機会費用"
+              ]
+            },
+            "cs": {
+              "name": "Hranice produkčních možností",
+              "description": "Analyzujte hranici produkčních možností jako model kompromisů, efektivity a ekonomického růstu",
+              "keyConcepts": [
+                "hranice produkčních možností",
+                "efektivita",
+                "ekonomický růst",
+                "náklady příležitosti na HPM",
+                "rostoucí náklady příležitosti"
+              ]
+            },
+            "hi": {
+              "name": "उत्पादन संभावना सीमांत",
+              "description": "एक ग्राफ़ीय प्रतिरूप जो अपने संसाधनों को देखते हुए एक अर्थव्यवस्था जो वस्तुओं के अधिकतम संयोजन उत्पादित कर सकती है, उसे दर्शाता है, दक्षता और समझौतों को स्पष्ट करता है",
+              "keyConcepts": [
+                "उत्पादन संभावना सीमांत",
+                "दक्षता",
+                "आर्थिक विकास",
+                "PPF पर अवसर लागत",
+                "बढ़ती अवसर लागत"
+              ]
+            },
+            "ar": {
+              "name": "حد إمكانيات الإنتاج",
+              "description": "نموذج بياني يوضح أقصى تركيبات السلع التي يمكن لاقتصاد إنتاجها بموارده، موضحًا الكفاءة والمفاضلات",
+              "keyConcepts": [
+                "حدود إمكانيات الإنتاج",
+                "الكفاءة",
+                "النمو الاقتصادي",
+                "تكلفة الفرصة على منحنى الإنتاج",
+                "تكلفة الفرصة المتزايدة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "production possibilities frontier",
+            "efficiency",
+            "economic growth",
+            "opportunity cost on PPF",
+            "increasing opportunity cost"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "comparative-advantage",
+          "translations": {
+            "en": {
+              "name": "Comparative Advantage & Trade",
+              "description": "Why countries and individuals benefit from specializing in what they produce at the lowest opportunity cost, and how voluntary trade creates mutual gains",
+              "keyConcepts": [
+                "absolute advantage",
+                "comparative advantage",
+                "gains from trade",
+                "specialization",
+                "terms of trade"
+              ]
+            },
+            "ru": {
+              "name": "Сравнительное преимущество и торговля",
+              "description": "Почему страны и люди выигрывают от специализации на том, что они производят с наименьшими альтернативными издержками, и как добровольная торговля создаёт взаимную выгоду",
+              "keyConcepts": [
+                "абсолютное преимущество",
+                "сравнительное преимущество",
+                "выгоды от торговли",
+                "специализация",
+                "условия торговли"
+              ]
+            },
+            "zh": {
+              "name": "比较优势与贸易",
+              "description": "为什么国家和个人通过专注于机会成本最低的生产活动而获益，以及自愿贸易如何创造互利",
+              "keyConcepts": [
+                "绝对优势",
+                "比较优势",
+                "贸易收益",
+                "专业化分工",
+                "贸易条件"
+              ]
+            },
+            "es": {
+              "name": "Ventaja comparativa y comercio",
+              "description": "Por qué los países e individuos se benefician al especializarse en lo que producen con el menor costo de oportunidad, y cómo el comercio voluntario genera ganancias mutuas",
+              "keyConcepts": [
+                "ventaja absoluta",
+                "ventaja comparativa",
+                "ganancias del comercio",
+                "especialización",
+                "términos de intercambio"
+              ]
+            },
+            "de": {
+              "name": "Komparativer Vorteil und Handel",
+              "description": "Warum Länder und Individuen von der Spezialisierung auf das profitieren, was sie zu den geringsten Opportunitätskosten produzieren, und wie freiwilliger Handel gegenseitige Vorteile schafft",
+              "keyConcepts": [
+                "absoluter Vorteil",
+                "komparativer Vorteil",
+                "Handelsgewinne",
+                "Spezialisierung",
+                "Terms of Trade"
+              ]
+            },
+            "fr": {
+              "name": "Avantage comparatif et commerce",
+              "description": "Étudiez le principe de l'avantage comparatif et les gains mutuels du commerce",
+              "keyConcepts": [
+                "avantage absolu",
+                "avantage comparatif",
+                "gains à l'échange",
+                "spécialisation",
+                "termes de l'échange"
+              ]
+            },
+            "ja": {
+              "name": "比較優位と貿易",
+              "description": "比較優位の原理と自由貿易による相互利益を学ぶ",
+              "keyConcepts": [
+                "絶対優位",
+                "比較優位",
+                "貿易の利益",
+                "特化",
+                "交易条件"
+              ]
+            },
+            "cs": {
+              "name": "Komparativní výhoda a obchod",
+              "description": "Pochopte princip komparativní výhody a jak specializace a obchod prospívají zúčastněným stranám",
+              "keyConcepts": [
+                "absolutní výhoda",
+                "komparativní výhoda",
+                "zisky z obchodu",
+                "specializace",
+                "směnné poměry"
+              ]
+            },
+            "hi": {
+              "name": "तुलनात्मक लाभ और व्यापार",
+              "description": "देश और व्यक्ति जिसे सबसे कम अवसर लागत पर उत्पादित करते हैं उसमें विशेषज्ञता से क्यों लाभान्वित होते हैं, और स्वैच्छिक व्यापार कैसे पारस्परिक लाभ सृजित करता है",
+              "keyConcepts": [
+                "पूर्ण लाभ",
+                "तुलनात्मक लाभ",
+                "व्यापार से लाभ",
+                "विशेषज्ञता",
+                "व्यापार की शर्तें"
+              ]
+            },
+            "ar": {
+              "name": "الميزة النسبية والتجارة",
+              "description": "لماذا تستفيد الدول والأفراد من التخصص فيما ينتجونه بأقل تكلفة فرصة بديلة، وكيف تحقق التجارة الطوعية مكاسب متبادلة",
+              "keyConcepts": [
+                "الميزة المطلقة",
+                "الميزة النسبية",
+                "مكاسب التجارة",
+                "التخصص",
+                "شروط التبادل التجاري"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "absolute advantage",
+            "comparative advantage",
+            "gains from trade",
+            "specialization",
+            "terms of trade"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "supply-and-demand",
+      "translations": {
+        "en": {
+          "name": "Supply & Demand",
+          "description": "The fundamental model of how prices and quantities are determined in competitive markets, including government interventions"
+        },
+        "ru": {
+          "name": "Спрос и предложение",
+          "description": "Фундаментальная модель того, как определяются цены и количество на конкурентных рынках, включая государственное вмешательство"
+        },
+        "zh": {
+          "name": "供给与需求",
+          "description": "竞争市场中价格和数量如何决定的基本模型，包括政府干预"
+        },
+        "es": {
+          "name": "Oferta y demanda",
+          "description": "El modelo fundamental de cómo se determinan los precios y las cantidades en los mercados competitivos, incluyendo las intervenciones gubernamentales"
+        },
+        "de": {
+          "name": "Angebot und Nachfrage",
+          "description": "Das Grundmodell der Preis- und Mengenbestimmung auf wettbewerblichen Märkten, einschließlich staatlicher Eingriffe"
+        },
+        "fr": {
+          "name": "Offre et demande",
+          "description": "Maîtrisez le modèle fondamental de l'offre et de la demande et la détermination des prix de marché"
+        },
+        "ja": {
+          "name": "需要と供給",
+          "description": "需要・供給の法則、市場均衡の決定、価格規制の効果を学ぶ"
+        },
+        "cs": {
+          "name": "Nabídka a poptávka",
+          "description": "Osvojte si zákon nabídky a poptávky, tržní rovnováhu a důsledky cenových regulací"
+        },
+        "hi": {
+          "name": "आपूर्ति और माँग",
+          "description": "प्रतिस्पर्धी बाज़ारों में कीमतें और मात्राएँ कैसे निर्धारित होती हैं, इसका मूलभूत प्रतिरूप, सरकारी हस्तक्षेपों सहित"
+        },
+        "ar": {
+          "name": "العرض والطلب",
+          "description": "النموذج الأساسي لكيفية تحديد الأسعار والكميات في الأسواق التنافسية، بما في ذلك التدخلات الحكومية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "demand",
+          "translations": {
+            "en": {
+              "name": "Demand",
+              "description": "The relationship between a good's price and the quantity consumers are willing and able to buy, and the factors that shift demand",
+              "keyConcepts": [
+                "law of demand",
+                "demand curve",
+                "demand schedule",
+                "determinants of demand",
+                "normal vs inferior goods",
+                "substitutes and complements"
+              ]
+            },
+            "ru": {
+              "name": "Спрос",
+              "description": "Взаимосвязь между ценой товара и количеством, которое потребители готовы и способны купить, а также факторы, смещающие спрос",
+              "keyConcepts": [
+                "закон спроса",
+                "кривая спроса",
+                "шкала спроса",
+                "детерминанты спроса",
+                "нормальные и низкокачественные товары",
+                "товары-заменители и дополняющие товары"
+              ]
+            },
+            "zh": {
+              "name": "需求",
+              "description": "商品价格与消费者愿意且能够购买的数量之间的关系，以及导致需求变动的因素",
+              "keyConcepts": [
+                "需求定律",
+                "需求曲线",
+                "需求表",
+                "需求决定因素",
+                "正常品与劣等品",
+                "替代品与互补品"
+              ]
+            },
+            "es": {
+              "name": "Demanda",
+              "description": "La relación entre el precio de un bien y la cantidad que los consumidores están dispuestos y pueden comprar, y los factores que desplazan la demanda",
+              "keyConcepts": [
+                "ley de la demanda",
+                "curva de demanda",
+                "tabla de demanda",
+                "determinantes de la demanda",
+                "bienes normales e inferiores",
+                "sustitutos y complementarios"
+              ]
+            },
+            "de": {
+              "name": "Nachfrage",
+              "description": "Der Zusammenhang zwischen dem Preis eines Gutes und der Menge, die Konsumenten zu kaufen bereit und in der Lage sind, sowie die Faktoren, die die Nachfrage verschieben",
+              "keyConcepts": [
+                "Gesetz der Nachfrage",
+                "Nachfragekurve",
+                "Nachfragetabelle",
+                "Bestimmungsfaktoren der Nachfrage",
+                "normale und inferiore Güter",
+                "Substitute und Komplementärgüter"
+              ]
+            },
+            "fr": {
+              "name": "Demande",
+              "description": "Analysez la loi de la demande, les déterminants de la demande et les déplacements de la courbe de demande",
+              "keyConcepts": [
+                "loi de la demande",
+                "courbe de demande",
+                "barème de demande",
+                "déterminants de la demande",
+                "biens normaux et inférieurs",
+                "substituts et compléments"
+              ]
+            },
+            "ja": {
+              "name": "需要",
+              "description": "需要の法則、需要曲線、需要の変動要因を学ぶ",
+              "keyConcepts": [
+                "需要の法則",
+                "需要曲線",
+                "需要表",
+                "需要の決定要因",
+                "正常財と劣等財",
+                "代替財と補完財"
+              ]
+            },
+            "cs": {
+              "name": "Poptávka",
+              "description": "Studujte zákon poptávky, determinanty poptávky a pohyb po křivce versus posuny křivky poptávky",
+              "keyConcepts": [
+                "zákon poptávky",
+                "křivka poptávky",
+                "tabulka poptávky",
+                "determinanty poptávky",
+                "normální a méněcenné statky",
+                "substituty a komplementy"
+              ]
+            },
+            "hi": {
+              "name": "माँग",
+              "description": "किसी वस्तु की कीमत और उपभोक्ताओं द्वारा खरीदने की इच्छा और क्षमता के बीच का संबंध, और माँग को स्थानांतरित करने वाले कारक",
+              "keyConcepts": [
+                "माँग का नियम",
+                "माँग वक्र",
+                "माँग अनुसूची",
+                "माँग के निर्धारक",
+                "सामान्य व निकृष्ट वस्तुएँ",
+                "प्रतिस्थापक और पूरक"
+              ]
+            },
+            "ar": {
+              "name": "الطلب",
+              "description": "العلاقة بين سعر السلعة والكمية التي يرغب المستهلكون في شرائها ويقدرون عليها، والعوامل المؤثرة في الطلب",
+              "keyConcepts": [
+                "قانون الطلب",
+                "منحنى الطلب",
+                "جدول الطلب",
+                "محددات الطلب",
+                "السلع العادية والدنيا",
+                "السلع البديلة والمكملة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "law of demand",
+            "demand curve",
+            "demand schedule",
+            "determinants of demand",
+            "normal vs inferior goods",
+            "substitutes and complements"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "supply",
+          "translations": {
+            "en": {
+              "name": "Supply",
+              "description": "The relationship between a good's price and the quantity producers are willing and able to sell, and the factors that shift supply",
+              "keyConcepts": [
+                "law of supply",
+                "supply curve",
+                "supply schedule",
+                "determinants of supply",
+                "input prices",
+                "technology"
+              ]
+            },
+            "ru": {
+              "name": "Предложение",
+              "description": "Взаимосвязь между ценой товара и количеством, которое производители готовы и способны продать, а также факторы, смещающие предложение",
+              "keyConcepts": [
+                "закон предложения",
+                "кривая предложения",
+                "шкала предложения",
+                "детерминанты предложения",
+                "цены ресурсов",
+                "технология"
+              ]
+            },
+            "zh": {
+              "name": "供给",
+              "description": "商品价格与生产者愿意且能够出售的数量之间的关系，以及导致供给变动的因素",
+              "keyConcepts": [
+                "供给定律",
+                "供给曲线",
+                "供给表",
+                "供给决定因素",
+                "投入品价格",
+                "技术"
+              ]
+            },
+            "es": {
+              "name": "Oferta",
+              "description": "La relación entre el precio de un bien y la cantidad que los productores están dispuestos y pueden vender, y los factores que desplazan la oferta",
+              "keyConcepts": [
+                "ley de la oferta",
+                "curva de oferta",
+                "tabla de oferta",
+                "determinantes de la oferta",
+                "precios de insumos",
+                "tecnología"
+              ]
+            },
+            "de": {
+              "name": "Angebot",
+              "description": "Der Zusammenhang zwischen dem Preis eines Gutes und der Menge, die Produzenten zu verkaufen bereit und in der Lage sind, sowie die Faktoren, die das Angebot verschieben",
+              "keyConcepts": [
+                "Gesetz des Angebots",
+                "Angebotskurve",
+                "Angebotstabelle",
+                "Bestimmungsfaktoren des Angebots",
+                "Inputpreise",
+                "Technologie"
+              ]
+            },
+            "fr": {
+              "name": "Offre",
+              "description": "Étudiez la loi de l'offre, les déterminants de l'offre et les déplacements de la courbe d'offre",
+              "keyConcepts": [
+                "loi de l'offre",
+                "courbe d'offre",
+                "barème d'offre",
+                "déterminants de l'offre",
+                "prix des intrants",
+                "technologie"
+              ]
+            },
+            "ja": {
+              "name": "供給",
+              "description": "供給の法則、供給曲線、供給の変動要因を学ぶ",
+              "keyConcepts": [
+                "供給の法則",
+                "供給曲線",
+                "供給表",
+                "供給の決定要因",
+                "投入価格",
+                "技術"
+              ]
+            },
+            "cs": {
+              "name": "Nabídka",
+              "description": "Pochopte zákon nabídky, determinanty nabídky a rozdíl mezi pohybem po křivce a posunem křivky nabídky",
+              "keyConcepts": [
+                "zákon nabídky",
+                "křivka nabídky",
+                "tabulka nabídky",
+                "determinanty nabídky",
+                "ceny vstupů",
+                "technologie"
+              ]
+            },
+            "hi": {
+              "name": "आपूर्ति",
+              "description": "किसी वस्तु की कीमत और उत्पादकों द्वारा बेचने की इच्छा और क्षमता के बीच का संबंध, और आपूर्ति को स्थानांतरित करने वाले कारक",
+              "keyConcepts": [
+                "पूर्ति का नियम",
+                "पूर्ति वक्र",
+                "पूर्ति अनुसूची",
+                "पूर्ति के निर्धारक",
+                "आगत मूल्य",
+                "प्रौद्योगिकी"
+              ]
+            },
+            "ar": {
+              "name": "العرض",
+              "description": "العلاقة بين سعر السلعة والكمية التي يرغب المنتجون في بيعها ويقدرون عليها، والعوامل المؤثرة في العرض",
+              "keyConcepts": [
+                "قانون العرض",
+                "منحنى العرض",
+                "جدول العرض",
+                "محددات العرض",
+                "أسعار المدخلات",
+                "التكنولوجيا"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "law of supply",
+            "supply curve",
+            "supply schedule",
+            "determinants of supply",
+            "input prices",
+            "technology"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "market-equilibrium",
+          "translations": {
+            "en": {
+              "name": "Market Equilibrium",
+              "description": "How supply and demand interact to determine the equilibrium price and quantity, and what happens when the market is out of equilibrium",
+              "keyConcepts": [
+                "equilibrium price",
+                "equilibrium quantity",
+                "surplus",
+                "shortage",
+                "shifts vs movements along curve"
+              ]
+            },
+            "ru": {
+              "name": "Рыночное равновесие",
+              "description": "Как спрос и предложение взаимодействуют для определения равновесной цены и количества, и что происходит при нарушении равновесия",
+              "keyConcepts": [
+                "равновесная цена",
+                "равновесное количество",
+                "избыток",
+                "дефицит",
+                "сдвиги и движение вдоль кривой"
+              ]
+            },
+            "zh": {
+              "name": "市场均衡",
+              "description": "供给和需求如何相互作用以确定均衡价格和数量，以及市场失衡时会发生什么",
+              "keyConcepts": [
+                "均衡价格",
+                "均衡数量",
+                "过剩",
+                "短缺",
+                "曲线移动与沿曲线移动"
+              ]
+            },
+            "es": {
+              "name": "Equilibrio de mercado",
+              "description": "Cómo la oferta y la demanda interactúan para determinar el precio y la cantidad de equilibrio, y qué ocurre cuando el mercado está en desequilibrio",
+              "keyConcepts": [
+                "precio de equilibrio",
+                "cantidad de equilibrio",
+                "excedente",
+                "escasez",
+                "desplazamientos vs movimientos a lo largo de la curva"
+              ]
+            },
+            "de": {
+              "name": "Marktgleichgewicht",
+              "description": "Wie Angebot und Nachfrage zusammenwirken, um Gleichgewichtspreis und -menge zu bestimmen, und was geschieht, wenn der Markt nicht im Gleichgewicht ist",
+              "keyConcepts": [
+                "Gleichgewichtspreis",
+                "Gleichgewichtsmenge",
+                "Überschuss",
+                "Mangel",
+                "Kurvenverschiebung vs. Bewegung entlang der Kurve"
+              ]
+            },
+            "fr": {
+              "name": "Équilibre du marché",
+              "description": "Comprenez comment l'offre et la demande déterminent le prix et la quantité d'équilibre",
+              "keyConcepts": [
+                "prix d'équilibre",
+                "quantité d'équilibre",
+                "excédent",
+                "pénurie",
+                "déplacements vs mouvements le long de la courbe"
+              ]
+            },
+            "ja": {
+              "name": "市場均衡",
+              "description": "均衡価格と均衡取引量の決定メカニズムを理解する",
+              "keyConcepts": [
+                "均衡価格",
+                "均衡数量",
+                "余剰",
+                "不足",
+                "曲線のシフトと曲線上の移動"
+              ]
+            },
+            "cs": {
+              "name": "Tržní rovnováha",
+              "description": "Analyzujte, jak interakce nabídky a poptávky určuje rovnovážnou cenu a množství na trhu",
+              "keyConcepts": [
+                "rovnovážná cena",
+                "rovnovážné množství",
+                "přebytek",
+                "nedostatek",
+                "posuny vs. pohyby podél křivky"
+              ]
+            },
+            "hi": {
+              "name": "बाज़ार साम्यावस्था",
+              "description": "आपूर्ति और माँग साम्यावस्था कीमत और मात्रा निर्धारित करने के लिए कैसे अन्योन्यक्रिया करते हैं, और बाज़ार असंतुलन में होने पर क्या होता है",
+              "keyConcepts": [
+                "संतुलन मूल्य",
+                "संतुलन मात्रा",
+                "आधिक्य",
+                "कमी",
+                "वक्र का विस्थापन बनाम वक्र पर गति"
+              ]
+            },
+            "ar": {
+              "name": "توازن السوق",
+              "description": "كيف يتفاعل العرض والطلب لتحديد سعر وكمية التوازن، وماذا يحدث عندما يخرج السوق عن التوازن",
+              "keyConcepts": [
+                "سعر التوازن",
+                "كمية التوازن",
+                "الفائض",
+                "العجز",
+                "انتقال المنحنى مقابل الحركة عليه"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "equilibrium price",
+            "equilibrium quantity",
+            "surplus",
+            "shortage",
+            "shifts vs movements along curve"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "price-controls",
+          "translations": {
+            "en": {
+              "name": "Price Controls",
+              "description": "How government-imposed price ceilings and floors prevent markets from reaching equilibrium, creating shortages, surpluses, and inefficiency",
+              "keyConcepts": [
+                "price ceiling",
+                "price floor",
+                "minimum wage",
+                "rent control",
+                "deadweight loss from controls"
+              ]
+            },
+            "ru": {
+              "name": "Ценовое регулирование",
+              "description": "Как установленные государством ценовые потолки и полы препятствуют достижению рыночного равновесия, создавая дефицит, избыток и неэффективность",
+              "keyConcepts": [
+                "потолок цен",
+                "минимальная цена",
+                "минимальная заработная плата",
+                "контроль арендной платы",
+                "безвозвратные потери от регулирования"
+              ]
+            },
+            "zh": {
+              "name": "价格管制",
+              "description": "政府实施的价格上限和下限如何阻止市场达到均衡，导致短缺、过剩和低效率",
+              "keyConcepts": [
+                "价格上限",
+                "价格下限",
+                "最低工资",
+                "租金管制",
+                "管制造成的无谓损失"
+              ]
+            },
+            "es": {
+              "name": "Controles de precios",
+              "description": "Cómo los techos y pisos de precios impuestos por el gobierno impiden que los mercados alcancen el equilibrio, creando escasez, excedentes e ineficiencia",
+              "keyConcepts": [
+                "precio máximo",
+                "precio mínimo",
+                "salario mínimo",
+                "control de alquileres",
+                "pérdida irrecuperable por controles"
+              ]
+            },
+            "de": {
+              "name": "Preisregulierung",
+              "description": "Wie staatlich festgelegte Höchst- und Mindestpreise das Erreichen des Marktgleichgewichts verhindern und Engpässe, Überschüsse und Ineffizienzen erzeugen",
+              "keyConcepts": [
+                "Preisobergrenze",
+                "Preisuntergrenze",
+                "Mindestlohn",
+                "Mietpreisbremse",
+                "Wohlfahrtsverlust durch Preiskontrollen"
+              ]
+            },
+            "fr": {
+              "name": "Contrôle des prix",
+              "description": "Analysez les effets des prix plafonds et des prix planchers sur les marchés",
+              "keyConcepts": [
+                "prix plafond",
+                "prix plancher",
+                "salaire minimum",
+                "encadrement des loyers",
+                "perte sèche due aux contrôles"
+              ]
+            },
+            "ja": {
+              "name": "価格規制",
+              "description": "価格上限と価格下限が市場に与える影響を分析する",
+              "keyConcepts": [
+                "価格の上限規制",
+                "価格の下限規制",
+                "最低賃金",
+                "家賃規制",
+                "規制による死荷重損失"
+              ]
+            },
+            "cs": {
+              "name": "Cenové regulace",
+              "description": "Studujte cenové stropy a cenová dna a jejich dopady na tržní efektivitu a blahobyt",
+              "keyConcepts": [
+                "cenový strop",
+                "cenové dno",
+                "minimální mzda",
+                "regulace nájemného",
+                "ztráta mrtvé váhy z regulace"
+              ]
+            },
+            "hi": {
+              "name": "मूल्य नियंत्रण",
+              "description": "सरकार द्वारा लगाई गई मूल्य सीमाएँ और मूल्य तल बाज़ारों को साम्यावस्था तक पहुँचने से कैसे रोकते हैं, कमी, अधिशेष और अक्षमता पैदा करते हैं",
+              "keyConcepts": [
+                "मूल्य सीमा",
+                "न्यूनतम मूल्य",
+                "न्यूनतम वेतन",
+                "किराया नियंत्रण",
+                "नियंत्रणों से भारहानि"
+              ]
+            },
+            "ar": {
+              "name": "الضوابط السعرية",
+              "description": "كيف تمنع الحدود القصوى والدنيا للأسعار المفروضة حكوميًا الأسواق من بلوغ التوازن، مسببةً نقصًا وفائضًا وعدم كفاءة",
+              "keyConcepts": [
+                "سقف السعر",
+                "أرضية السعر",
+                "الحد الأدنى للأجور",
+                "التحكم في الإيجار",
+                "خسارة الكفاءة من التحكم بالأسعار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "price ceiling",
+            "price floor",
+            "minimum wage",
+            "rent control",
+            "deadweight loss from controls"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "elasticity-and-welfare",
+      "translations": {
+        "en": {
+          "name": "Elasticity & Welfare",
+          "description": "Measuring how responsive buyers and sellers are to price changes, and evaluating market outcomes using surplus analysis"
+        },
+        "ru": {
+          "name": "Эластичность и благосостояние",
+          "description": "Измерение того, насколько покупатели и продавцы реагируют на изменения цен, и оценка рыночных результатов с помощью анализа излишков"
+        },
+        "zh": {
+          "name": "弹性与福利",
+          "description": "衡量买方和卖方对价格变化的敏感程度，以及利用剩余分析评估市场结果"
+        },
+        "es": {
+          "name": "Elasticidad y bienestar",
+          "description": "Medición de la sensibilidad de compradores y vendedores a los cambios de precios, y evaluación de los resultados del mercado mediante el análisis de excedentes"
+        },
+        "de": {
+          "name": "Elastizität und Wohlfahrt",
+          "description": "Messung der Reaktion von Käufern und Verkäufern auf Preisänderungen und Bewertung von Marktergebnissen mithilfe der Wohlfahrtsanalyse"
+        },
+        "fr": {
+          "name": "Élasticité et bien-être",
+          "description": "Étudiez l'élasticité de l'offre et de la demande et les mesures du bien-être économique"
+        },
+        "ja": {
+          "name": "弾力性と厚生",
+          "description": "価格弾力性、消費者余剰・生産者余剰、厚生損失と課税を学ぶ"
+        },
+        "cs": {
+          "name": "Elasticita a blahobyt",
+          "description": "Naučte se měřit citlivost nabídky a poptávky na cenové změny a analyzovat přebytek spotřebitele a výrobce"
+        },
+        "hi": {
+          "name": "लोच और कल्याण",
+          "description": "मूल्य परिवर्तनों के प्रति क्रेताओं और विक्रेताओं की प्रतिक्रिया को मापना, और अधिशेष विश्लेषण का उपयोग करके बाज़ार परिणामों का मूल्यांकन करना"
+        },
+        "ar": {
+          "name": "المرونة والرفاهية",
+          "description": "قياس مدى استجابة المشترين والبائعين لتغيرات الأسعار، وتقييم نتائج السوق باستخدام تحليل الفائض"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "price-elasticity",
+          "translations": {
+            "en": {
+              "name": "Price Elasticity of Demand",
+              "description": "A measure of how much the quantity demanded responds to changes in price, and how elasticity determines the impact of price changes on total revenue",
+              "keyConcepts": [
+                "price elasticity of demand",
+                "elastic vs inelastic",
+                "total revenue test",
+                "midpoint method",
+                "determinants of elasticity"
+              ]
+            },
+            "ru": {
+              "name": "Ценовая эластичность спроса",
+              "description": "Мера того, насколько величина спроса реагирует на изменение цены, и как эластичность определяет влияние изменения цены на общую выручку",
+              "keyConcepts": [
+                "ценовая эластичность спроса",
+                "эластичный и неэластичный спрос",
+                "тест общей выручки",
+                "метод средней точки",
+                "детерминанты эластичности"
+              ]
+            },
+            "zh": {
+              "name": "需求的价格弹性",
+              "description": "衡量需求量对价格变化的响应程度，以及弹性如何决定价格变化对总收入的影响",
+              "keyConcepts": [
+                "需求的价格弹性",
+                "弹性与非弹性",
+                "总收益检验法",
+                "中点法",
+                "弹性的决定因素"
+              ]
+            },
+            "es": {
+              "name": "Elasticidad precio de la demanda",
+              "description": "Una medida de cuánto responde la cantidad demandada a cambios en el precio, y cómo la elasticidad determina el impacto de los cambios de precio en el ingreso total",
+              "keyConcepts": [
+                "elasticidad precio de la demanda",
+                "elástica vs inelástica",
+                "prueba de ingreso total",
+                "método del punto medio",
+                "determinantes de la elasticidad"
+              ]
+            },
+            "de": {
+              "name": "Preiselastizität der Nachfrage",
+              "description": "Ein Maß dafür, wie stark die nachgefragte Menge auf Preisänderungen reagiert und wie die Elastizität die Auswirkung von Preisänderungen auf den Gesamterlös bestimmt",
+              "keyConcepts": [
+                "Preiselastizität der Nachfrage",
+                "elastisch vs. unelastisch",
+                "Gesamterlöstest",
+                "Mittelpunktmethode",
+                "Bestimmungsfaktoren der Elastizität"
+              ]
+            },
+            "fr": {
+              "name": "Élasticité-prix de la demande",
+              "description": "Calculez et interprétez l'élasticité-prix de la demande et ses déterminants",
+              "keyConcepts": [
+                "élasticité-prix de la demande",
+                "élastique vs inélastique",
+                "test du revenu total",
+                "méthode du point milieu",
+                "déterminants de l'élasticité"
+              ]
+            },
+            "ja": {
+              "name": "需要の価格弾力性",
+              "description": "需要の価格弾力性の定義、計算方法、決定要因を学ぶ",
+              "keyConcepts": [
+                "需要の価格弾力性",
+                "弾力的と非弾力的",
+                "総収入テスト",
+                "中点法",
+                "弾力性の決定要因"
+              ]
+            },
+            "cs": {
+              "name": "Cenová elasticita poptávky",
+              "description": "Vypočtěte a interpretujte cenovou elasticitu poptávky a pochopte faktory, které ji ovlivňují",
+              "keyConcepts": [
+                "cenová elasticita poptávky",
+                "elastická vs. neelastická",
+                "test celkového příjmu",
+                "metoda středového bodu",
+                "determinanty elasticity"
+              ]
+            },
+            "hi": {
+              "name": "माँग की मूल्य लोच",
+              "description": "मूल्य परिवर्तनों पर माँगी गई मात्रा कितनी प्रतिक्रिया करती है इसका माप, और लोच कुल राजस्व पर मूल्य परिवर्तनों के प्रभाव को कैसे निर्धारित करती है",
+              "keyConcepts": [
+                "माँग की मूल्य लोच",
+                "लोचदार बनाम अलोचदार",
+                "कुल राजस्व परीक्षण",
+                "मध्यबिंदु विधि",
+                "लोच के निर्धारक"
+              ]
+            },
+            "ar": {
+              "name": "مرونة الطلب السعرية",
+              "description": "مقياس لمدى استجابة الكمية المطلوبة لتغيرات السعر، وكيف تحدد المرونة أثر تغيرات السعر على الإيراد الكلي",
+              "keyConcepts": [
+                "مرونة الطلب السعرية",
+                "مرن مقابل غير مرن",
+                "اختبار الإيراد الكلي",
+                "طريقة نقطة المنتصف",
+                "محددات المرونة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "price elasticity of demand",
+            "elastic vs inelastic",
+            "total revenue test",
+            "midpoint method",
+            "determinants of elasticity"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "other-elasticities",
+          "translations": {
+            "en": {
+              "name": "Other Elasticities",
+              "description": "Cross-price elasticity, income elasticity, and price elasticity of supply — extending elasticity analysis beyond basic demand responsiveness",
+              "keyConcepts": [
+                "cross-price elasticity",
+                "income elasticity",
+                "price elasticity of supply",
+                "elastic supply factors",
+                "normal vs inferior goods classification"
+              ]
+            },
+            "ru": {
+              "name": "Другие виды эластичности",
+              "description": "Перекрёстная эластичность, эластичность по доходу и эластичность предложения по цене — расширение анализа эластичности за пределы базовой реакции спроса",
+              "keyConcepts": [
+                "перекрёстная эластичность",
+                "эластичность по доходу",
+                "ценовая эластичность предложения",
+                "факторы эластичного предложения",
+                "классификация нормальных и низкокачественных товаров"
+              ]
+            },
+            "zh": {
+              "name": "其他弹性",
+              "description": "交叉价格弹性、收入弹性和供给的价格弹性——将弹性分析扩展到基本需求响应之外",
+              "keyConcepts": [
+                "交叉价格弹性",
+                "收入弹性",
+                "供给的价格弹性",
+                "弹性供给因素",
+                "正常品与劣等品分类"
+              ]
+            },
+            "es": {
+              "name": "Otras elasticidades",
+              "description": "Elasticidad cruzada, elasticidad ingreso y elasticidad precio de la oferta: extensiones del análisis de elasticidad más allá de la respuesta básica de la demanda",
+              "keyConcepts": [
+                "elasticidad cruzada",
+                "elasticidad ingreso",
+                "elasticidad precio de la oferta",
+                "factores de oferta elástica",
+                "clasificación de bienes normales e inferiores"
+              ]
+            },
+            "de": {
+              "name": "Weitere Elastizitäten",
+              "description": "Kreuzpreiselastizität, Einkommenselastizität und Preiselastizität des Angebots — Erweiterung der Elastizitätsanalyse über die grundlegende Nachfragereagibilität hinaus",
+              "keyConcepts": [
+                "Kreuzpreiselastizität",
+                "Einkommenselastizität",
+                "Preiselastizität des Angebots",
+                "Faktoren elastischen Angebots",
+                "Klassifikation normaler und inferiorer Güter"
+              ]
+            },
+            "fr": {
+              "name": "Autres élasticités",
+              "description": "Explorez l'élasticité-revenu, l'élasticité croisée et l'élasticité-prix de l'offre",
+              "keyConcepts": [
+                "élasticité croisée",
+                "élasticité-revenu",
+                "élasticité-prix de l'offre",
+                "facteurs d'offre élastique",
+                "classification des biens normaux et inférieurs"
+              ]
+            },
+            "ja": {
+              "name": "その他の弾力性",
+              "description": "所得弾力性、交差弾力性、供給の弾力性を学ぶ",
+              "keyConcepts": [
+                "交差価格弾力性",
+                "所得弾力性",
+                "供給の価格弾力性",
+                "供給弾力性の要因",
+                "正常財と劣等財の分類"
+              ]
+            },
+            "cs": {
+              "name": "Další elasticity",
+              "description": "Studujte důchodovou elasticitu, kříženou elasticitu a elasticitu nabídky a jejich ekonomický význam",
+              "keyConcepts": [
+                "křížová cenová elasticita",
+                "důchodová elasticita",
+                "cenová elasticita nabídky",
+                "faktory elastické nabídky",
+                "klasifikace normálních a méněcenných statků"
+              ]
+            },
+            "hi": {
+              "name": "अन्य लोचें",
+              "description": "प्रतिच्छेद मूल्य लोच, आय लोच और आपूर्ति की मूल्य लोच — मूल माँग प्रतिक्रिया से परे लोच विश्लेषण का विस्तार",
+              "keyConcepts": [
+                "प्रतिच्छेदी मूल्य लोच",
+                "आय लोच",
+                "पूर्ति की मूल्य लोच",
+                "लोचदार पूर्ति कारक",
+                "सामान्य व निकृष्ट वस्तुओं का वर्गीकरण"
+              ]
+            },
+            "ar": {
+              "name": "أنواع المرونة الأخرى",
+              "description": "المرونة التقاطعية ومرونة الدخل ومرونة العرض السعرية — توسيع تحليل المرونة إلى ما وراء استجابة الطلب الأساسية",
+              "keyConcepts": [
+                "المرونة السعرية التقاطعية",
+                "مرونة الدخل",
+                "مرونة العرض السعرية",
+                "عوامل العرض المرن",
+                "تصنيف السلع العادية والدنيا"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "cross-price elasticity",
+            "income elasticity",
+            "price elasticity of supply",
+            "elastic supply factors",
+            "normal vs inferior goods classification"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "surplus",
+          "translations": {
+            "en": {
+              "name": "Consumer & Producer Surplus",
+              "description": "How to measure the welfare of market participants using the areas between supply/demand curves and the market price",
+              "keyConcepts": [
+                "consumer surplus",
+                "producer surplus",
+                "total surplus",
+                "willingness to pay",
+                "market efficiency"
+              ]
+            },
+            "ru": {
+              "name": "Потребительский и производительный излишек",
+              "description": "Как измерить благосостояние участников рынка с помощью площадей между кривыми спроса/предложения и рыночной ценой",
+              "keyConcepts": [
+                "потребительский излишек",
+                "излишек производителя",
+                "общий излишек",
+                "готовность платить",
+                "рыночная эффективность"
+              ]
+            },
+            "zh": {
+              "name": "消费者剩余与生产者剩余",
+              "description": "如何通过供给/需求曲线与市场价格之间的面积来衡量市场参与者的福利",
+              "keyConcepts": [
+                "消费者剩余",
+                "生产者剩余",
+                "总剩余",
+                "支付意愿",
+                "市场效率"
+              ]
+            },
+            "es": {
+              "name": "Excedente del consumidor y del productor",
+              "description": "Cómo medir el bienestar de los participantes del mercado usando las áreas entre las curvas de oferta/demanda y el precio de mercado",
+              "keyConcepts": [
+                "excedente del consumidor",
+                "excedente del productor",
+                "excedente total",
+                "disposición a pagar",
+                "eficiencia del mercado"
+              ]
+            },
+            "de": {
+              "name": "Konsumenten- und Produzentenrente",
+              "description": "Wie man die Wohlfahrt der Marktteilnehmer anhand der Flächen zwischen Angebots-/Nachfragekurven und dem Marktpreis misst",
+              "keyConcepts": [
+                "Konsumentenrente",
+                "Produzentenrente",
+                "Gesamtrente",
+                "Zahlungsbereitschaft",
+                "Markteffizienz"
+              ]
+            },
+            "fr": {
+              "name": "Surplus du consommateur et du producteur",
+              "description": "Mesurez le bien-être économique à travers les concepts de surplus du consommateur et du producteur",
+              "keyConcepts": [
+                "surplus du consommateur",
+                "surplus du producteur",
+                "surplus total",
+                "consentement à payer",
+                "efficience du marché"
+              ]
+            },
+            "ja": {
+              "name": "消費者余剰と生産者余剰",
+              "description": "消費者余剰と生産者余剰の概念、総余剰と市場効率を理解する",
+              "keyConcepts": [
+                "消費者余剰",
+                "生産者余剰",
+                "総余剰",
+                "支払意思額",
+                "市場の効率性"
+              ]
+            },
+            "cs": {
+              "name": "Přebytek spotřebitele a výrobce",
+              "description": "Pochopte a vypočtěte přebytek spotřebitele a výrobce jako míru ekonomického blahobytu",
+              "keyConcepts": [
+                "přebytek spotřebitele",
+                "přebytek výrobce",
+                "celkový přebytek",
+                "ochota platit",
+                "tržní efektivita"
+              ]
+            },
+            "hi": {
+              "name": "उपभोक्ता और उत्पादक अधिशेष",
+              "description": "आपूर्ति/माँग वक्रों और बाज़ार मूल्य के बीच के क्षेत्रों का उपयोग करके बाज़ार प्रतिभागियों के कल्याण को कैसे मापें",
+              "keyConcepts": [
+                "उपभोक्ता अधिशेष",
+                "उत्पादक अधिशेष",
+                "कुल अधिशेष",
+                "भुगतान इच्छा",
+                "बाजार दक्षता"
+              ]
+            },
+            "ar": {
+              "name": "فائض المستهلك والمنتج",
+              "description": "كيفية قياس رفاهية المشاركين في السوق باستخدام المساحات بين منحنيي العرض/الطلب وسعر السوق",
+              "keyConcepts": [
+                "فائض المستهلك",
+                "فائض المنتج",
+                "الفائض الكلي",
+                "الاستعداد للدفع",
+                "كفاءة السوق"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "consumer surplus",
+            "producer surplus",
+            "total surplus",
+            "willingness to pay",
+            "market efficiency"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "deadweight-loss",
+          "translations": {
+            "en": {
+              "name": "Deadweight Loss & Taxation",
+              "description": "How taxes create a wedge between what buyers pay and sellers receive, reducing total surplus and generating deadweight loss",
+              "keyConcepts": [
+                "deadweight loss",
+                "tax incidence",
+                "tax burden",
+                "efficiency of taxation",
+                "Laffer curve"
+              ]
+            },
+            "ru": {
+              "name": "Безвозвратные потери и налогообложение",
+              "description": "Как налоги создают разрыв между тем, что платят покупатели и получают продавцы, снижая общий излишек и порождая безвозвратные потери",
+              "keyConcepts": [
+                "безвозвратные потери",
+                "налоговое бремя на стороне спроса и предложения",
+                "распределение налогового бремени",
+                "эффективность налогообложения",
+                "кривая Лаффера"
+              ]
+            },
+            "zh": {
+              "name": "无谓损失与税收",
+              "description": "税收如何在买方支付价格和卖方收到价格之间形成楔子，减少总剩余并产生无谓损失",
+              "keyConcepts": [
+                "无谓损失",
+                "税收归宿",
+                "税收负担",
+                "税收效率",
+                "拉弗曲线"
+              ]
+            },
+            "es": {
+              "name": "Pérdida irrecuperable e impuestos",
+              "description": "Cómo los impuestos crean una brecha entre lo que pagan los compradores y lo que reciben los vendedores, reduciendo el excedente total y generando pérdida irrecuperable",
+              "keyConcepts": [
+                "pérdida irrecuperable",
+                "incidencia fiscal",
+                "carga tributaria",
+                "eficiencia impositiva",
+                "curva de Laffer"
+              ]
+            },
+            "de": {
+              "name": "Wohlfahrtsverlust und Besteuerung",
+              "description": "Wie Steuern einen Keil zwischen den von Käufern gezahlten und von Verkäufern erhaltenen Preis treiben, die Gesamtrente verringern und einen Wohlfahrtsverlust erzeugen",
+              "keyConcepts": [
+                "Wohlfahrtsverlust",
+                "Steuerinzidenz",
+                "Steuerlast",
+                "Effizienz der Besteuerung",
+                "Laffer-Kurve"
+              ]
+            },
+            "fr": {
+              "name": "Perte sèche et fiscalité",
+              "description": "Analysez les effets des taxes sur l'efficacité du marché et le concept de perte sèche",
+              "keyConcepts": [
+                "perte sèche",
+                "incidence fiscale",
+                "charge fiscale",
+                "efficience de la fiscalité",
+                "courbe de Laffer"
+              ]
+            },
+            "ja": {
+              "name": "厚生損失と課税",
+              "description": "課税・価格規制による厚生損失の発生メカニズムを分析する",
+              "keyConcepts": [
+                "死荷重損失",
+                "租税の帰着",
+                "税負担",
+                "課税の効率性",
+                "ラッファー曲線"
+              ]
+            },
+            "cs": {
+              "name": "Ztráta mrtvé váhy a zdanění",
+              "description": "Analyzujte, jak daně a jiné tržní distorze vytvářejí ztráty mrtvé váhy a snižují ekonomický blahobyt",
+              "keyConcepts": [
+                "ztráta mrtvé váhy",
+                "daňová incidence",
+                "daňové břemeno",
+                "efektivita zdanění",
+                "Lafferova křivka"
+              ]
+            },
+            "hi": {
+              "name": "भारमृत हानि और कराधान",
+              "description": "कर क्रेताओं द्वारा भुगतान और विक्रेताओं को प्राप्ति के बीच कैसे अंतर पैदा करते हैं, कुल अधिशेष को कम करते हैं और भारमृत हानि उत्पन्न करते हैं",
+              "keyConcepts": [
+                "भारहानि",
+                "कर आपतन",
+                "कर भार",
+                "कराधान की दक्षता",
+                "लैफर वक्र"
+              ]
+            },
+            "ar": {
+              "name": "الخسارة الفادحة والضرائب",
+              "description": "كيف تخلق الضرائب فجوة بين ما يدفعه المشترون وما يتلقاه البائعون، مقلّصةً الفائض الكلي ومولّدةً خسارة فادحة",
+              "keyConcepts": [
+                "خسارة الكفاءة",
+                "وقوع الضريبة",
+                "العبء الضريبي",
+                "كفاءة الضرائب",
+                "منحنى لافر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "deadweight loss",
+            "tax incidence",
+            "tax burden",
+            "efficiency of taxation",
+            "Laffer curve"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "producer-theory",
+      "translations": {
+        "en": {
+          "name": "Producer Theory",
+          "description": "How firms make production decisions, the structure of costs in the short and long run, and the role of economies of scale"
+        },
+        "ru": {
+          "name": "Теория производства",
+          "description": "Как фирмы принимают производственные решения, структура издержек в краткосрочном и долгосрочном периодах, и роль экономии от масштаба"
+        },
+        "zh": {
+          "name": "生产者理论",
+          "description": "企业如何做出生产决策、短期和长期的成本结构，以及规模经济的作用"
+        },
+        "es": {
+          "name": "Teoría del productor",
+          "description": "Cómo las empresas toman decisiones de producción, la estructura de costos a corto y largo plazo, y el papel de las economías de escala"
+        },
+        "de": {
+          "name": "Produktionstheorie",
+          "description": "Wie Unternehmen Produktionsentscheidungen treffen, die Kostenstruktur kurz- und langfristig und die Rolle von Skaleneffekten"
+        },
+        "fr": {
+          "name": "Théorie du producteur",
+          "description": "Étudiez les décisions de production des entreprises, leurs coûts et leur comportement d'optimisation"
+        },
+        "ja": {
+          "name": "生産者理論",
+          "description": "生産関数、生産費用、規模の経済を学ぶ"
+        },
+        "cs": {
+          "name": "Teorie výrobce",
+          "description": "Studujte produkční funkce, náklady výroby a úspory z rozsahu jako základ teorie firmy"
+        },
+        "hi": {
+          "name": "उत्पादक सिद्धांत",
+          "description": "फ़र्में उत्पादन निर्णय कैसे लेती हैं, अल्पकाल और दीर्घकाल में लागतों की संरचना, और पैमाने की मितव्ययिताओं की भूमिका"
+        },
+        "ar": {
+          "name": "نظرية المنتج",
+          "description": "كيف تتخذ الشركات قرارات الإنتاج، وهيكل التكاليف في المدى القصير والطويل، ودور وفورات الحجم"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "production-function",
+          "translations": {
+            "en": {
+              "name": "Production Function",
+              "description": "The technological relationship between inputs and output, showing how additional units of an input yield diminishing marginal returns",
+              "keyConcepts": [
+                "production function",
+                "marginal product",
+                "diminishing marginal returns",
+                "short run vs long run",
+                "total product"
+              ]
+            },
+            "ru": {
+              "name": "Производственная функция",
+              "description": "Технологическая взаимосвязь между затратами и выпуском, показывающая, как дополнительные единицы фактора производства дают убывающую предельную отдачу",
+              "keyConcepts": [
+                "производственная функция",
+                "предельный продукт",
+                "убывающая предельная отдача",
+                "краткосрочный и долгосрочный период",
+                "общий продукт"
+              ]
+            },
+            "zh": {
+              "name": "生产函数",
+              "description": "投入与产出之间的技术关系，展示额外投入单位如何产生递减的边际回报",
+              "keyConcepts": [
+                "生产函数",
+                "边际产量",
+                "边际报酬递减",
+                "短期与长期",
+                "总产量"
+              ]
+            },
+            "es": {
+              "name": "Función de producción",
+              "description": "La relación tecnológica entre insumos y producto, mostrando cómo unidades adicionales de un insumo generan rendimientos marginales decrecientes",
+              "keyConcepts": [
+                "función de producción",
+                "producto marginal",
+                "rendimientos marginales decrecientes",
+                "corto plazo vs largo plazo",
+                "producto total"
+              ]
+            },
+            "de": {
+              "name": "Produktionsfunktion",
+              "description": "Der technologische Zusammenhang zwischen Einsatzfaktoren und Produktionsmenge, der zeigt, wie zusätzliche Einheiten eines Faktors abnehmende Grenzerträge liefern",
+              "keyConcepts": [
+                "Produktionsfunktion",
+                "Grenzprodukt",
+                "abnehmender Grenzertrag",
+                "kurze vs. lange Frist",
+                "Gesamtprodukt"
+              ]
+            },
+            "fr": {
+              "name": "Fonction de production",
+              "description": "Analysez la relation entre les facteurs de production et la quantité produite",
+              "keyConcepts": [
+                "fonction de production",
+                "produit marginal",
+                "rendements marginaux décroissants",
+                "court terme vs long terme",
+                "produit total"
+              ]
+            },
+            "ja": {
+              "name": "生産関数",
+              "description": "短期と長期の生産関数、限界生産物逓減の法則を理解する",
+              "keyConcepts": [
+                "生産関数",
+                "限界生産物",
+                "限界収穫逓減",
+                "短期と長期",
+                "総生産物"
+              ]
+            },
+            "cs": {
+              "name": "Produkční funkce",
+              "description": "Pochopte vztah mezi vstupy a výstupy výroby a pojmy celkového, průměrného a mezního produktu",
+              "keyConcepts": [
+                "produkční funkce",
+                "mezní produkt",
+                "klesající mezní výnosy",
+                "krátké vs. dlouhé období",
+                "celkový produkt"
+              ]
+            },
+            "hi": {
+              "name": "उत्पादन फलन",
+              "description": "आगतों और उत्पादन के बीच तकनीकी संबंध, जो दर्शाता है कि किसी आगत की अतिरिक्त इकाइयाँ ह्रासमान सीमांत प्रतिफल कैसे देती हैं",
+              "keyConcepts": [
+                "उत्पादन फलन",
+                "सीमांत उत्पाद",
+                "ह्रासमान सीमांत प्रतिफल",
+                "अल्पकाल बनाम दीर्घकाल",
+                "कुल उत्पाद"
+              ]
+            },
+            "ar": {
+              "name": "دالة الإنتاج",
+              "description": "العلاقة التقنية بين المدخلات والمخرجات، وكيف تُعطي الوحدات الإضافية من عنصر إنتاج عوائد حدية متناقصة",
+              "keyConcepts": [
+                "دالة الإنتاج",
+                "الناتج الحدي",
+                "تناقص الغلة الحدية",
+                "المدى القصير مقابل الطويل",
+                "الناتج الكلي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "production function",
+            "marginal product",
+            "diminishing marginal returns",
+            "short run vs long run",
+            "total product"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "costs-production",
+          "translations": {
+            "en": {
+              "name": "Costs of Production",
+              "description": "Fixed, variable, total, average, and marginal costs — the complete cost structure that governs firm behavior and supply decisions",
+              "keyConcepts": [
+                "fixed costs",
+                "variable costs",
+                "total cost",
+                "marginal cost",
+                "average total cost",
+                "average variable cost"
+              ]
+            },
+            "ru": {
+              "name": "Издержки производства",
+              "description": "Постоянные, переменные, общие, средние и предельные издержки — полная структура затрат, определяющая поведение фирмы и решения о предложении",
+              "keyConcepts": [
+                "постоянные издержки",
+                "переменные издержки",
+                "общие издержки",
+                "предельные издержки",
+                "средние общие издержки",
+                "средние переменные издержки"
+              ]
+            },
+            "zh": {
+              "name": "生产成本",
+              "description": "固定成本、可变成本、总成本、平均成本和边际成本——决定企业行为和供给决策的完整成本结构",
+              "keyConcepts": [
+                "固定成本",
+                "可变成本",
+                "总成本",
+                "边际成本",
+                "平均总成本",
+                "平均可变成本"
+              ]
+            },
+            "es": {
+              "name": "Costos de producción",
+              "description": "Costos fijos, variables, totales, medios y marginales: la estructura completa de costos que gobierna el comportamiento de la empresa y las decisiones de oferta",
+              "keyConcepts": [
+                "costos fijos",
+                "costos variables",
+                "costo total",
+                "costo marginal",
+                "costo total medio",
+                "costo variable medio"
+              ]
+            },
+            "de": {
+              "name": "Produktionskosten",
+              "description": "Fixe, variable, Gesamt-, Durchschnitts- und Grenzkosten — die vollständige Kostenstruktur, die das Unternehmensverhalten und Angebotsentscheidungen bestimmt",
+              "keyConcepts": [
+                "Fixkosten",
+                "variable Kosten",
+                "Gesamtkosten",
+                "Grenzkosten",
+                "durchschnittliche Gesamtkosten",
+                "durchschnittliche variable Kosten"
+              ]
+            },
+            "fr": {
+              "name": "Coûts de production",
+              "description": "Distinguez les coûts fixes, variables, marginaux et moyens et leur évolution",
+              "keyConcepts": [
+                "coûts fixes",
+                "coûts variables",
+                "coût total",
+                "coût marginal",
+                "coût total moyen",
+                "coût variable moyen"
+              ]
+            },
+            "ja": {
+              "name": "生産費用",
+              "description": "固定費用・可変費用、平均費用・限界費用の関係を学ぶ",
+              "keyConcepts": [
+                "固定費用",
+                "可変費用",
+                "総費用",
+                "限界費用",
+                "平均総費用",
+                "平均可変費用"
+              ]
+            },
+            "cs": {
+              "name": "Náklady výroby",
+              "description": "Analyzujte fixní, variabilní, celkové, průměrné a mezní náklady a jejich chování v krátkém a dlouhém období",
+              "keyConcepts": [
+                "fixní náklady",
+                "variabilní náklady",
+                "celkové náklady",
+                "mezní náklady",
+                "průměrné celkové náklady",
+                "průměrné variabilní náklady"
+              ]
+            },
+            "hi": {
+              "name": "उत्पादन की लागतें",
+              "description": "स्थिर, परिवर्तनीय, कुल, औसत और सीमांत लागतें — पूर्ण लागत संरचना जो फ़र्म व्यवहार और आपूर्ति निर्णयों को नियंत्रित करती है",
+              "keyConcepts": [
+                "स्थिर लागत",
+                "परिवर्तनशील लागत",
+                "कुल लागत",
+                "सीमांत लागत",
+                "औसत कुल लागत",
+                "औसत परिवर्तनशील लागत"
+              ]
+            },
+            "ar": {
+              "name": "تكاليف الإنتاج",
+              "description": "التكاليف الثابتة والمتغيرة والكلية والمتوسطة والحدية — هيكل التكلفة الكامل الذي يحكم سلوك الشركة وقرارات العرض",
+              "keyConcepts": [
+                "التكاليف الثابتة",
+                "التكاليف المتغيرة",
+                "التكلفة الكلية",
+                "التكلفة الحدية",
+                "متوسط التكلفة الكلية",
+                "متوسط التكلفة المتغيرة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "fixed costs",
+            "variable costs",
+            "total cost",
+            "marginal cost",
+            "average total cost",
+            "average variable cost"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "economies-scale",
+          "translations": {
+            "en": {
+              "name": "Economies of Scale",
+              "description": "How average costs change as a firm expands production in the long run, and why some industries are dominated by large firms",
+              "keyConcepts": [
+                "economies of scale",
+                "diseconomies of scale",
+                "constant returns to scale",
+                "long-run average total cost",
+                "minimum efficient scale"
+              ]
+            },
+            "ru": {
+              "name": "Экономия от масштаба",
+              "description": "Как средние издержки изменяются при расширении производства фирмой в долгосрочном периоде, и почему некоторые отрасли доминируются крупными фирмами",
+              "keyConcepts": [
+                "экономия от масштаба",
+                "отрицательный эффект масштаба",
+                "постоянная отдача от масштаба",
+                "долгосрочные средние общие издержки",
+                "минимальный эффективный масштаб"
+              ]
+            },
+            "zh": {
+              "name": "规模经济",
+              "description": "长期内企业扩大生产时平均成本如何变化，以及为什么某些行业由大型企业主导",
+              "keyConcepts": [
+                "规模经济",
+                "规模不经济",
+                "规模报酬不变",
+                "长期平均总成本",
+                "最小有效规模"
+              ]
+            },
+            "es": {
+              "name": "Economías de escala",
+              "description": "Cómo los costos medios cambian cuando una empresa expande la producción a largo plazo, y por qué algunas industrias están dominadas por grandes empresas",
+              "keyConcepts": [
+                "economías de escala",
+                "deseconomías de escala",
+                "rendimientos constantes a escala",
+                "costo total medio a largo plazo",
+                "escala mínima eficiente"
+              ]
+            },
+            "de": {
+              "name": "Skaleneffekte",
+              "description": "Wie sich die Durchschnittskosten bei einer langfristigen Produktionsausweitung verändern und warum manche Branchen von Großunternehmen dominiert werden",
+              "keyConcepts": [
+                "Skaleneffekte",
+                "negative Skaleneffekte",
+                "konstante Skalenerträge",
+                "langfristige durchschnittliche Gesamtkosten",
+                "Mindestbetriebsgröße"
+              ]
+            },
+            "fr": {
+              "name": "Économies d'échelle",
+              "description": "Comprenez les économies et déséconomies d'échelle et leur impact sur la structure des marchés",
+              "keyConcepts": [
+                "économies d'échelle",
+                "déséconomies d'échelle",
+                "rendements d'échelle constants",
+                "coût total moyen de long terme",
+                "taille minimale efficace"
+              ]
+            },
+            "ja": {
+              "name": "規模の経済",
+              "description": "規模の経済と規模の不経済の概念を理解する",
+              "keyConcepts": [
+                "規模の経済",
+                "規模の不経済",
+                "規模に関する収穫一定",
+                "長期平均総費用",
+                "最小効率規模"
+              ]
+            },
+            "cs": {
+              "name": "Úspory z rozsahu",
+              "description": "Prozkoumejte úspory a neúspory z rozsahu a jejich vliv na strukturu trhu a velikost firem",
+              "keyConcepts": [
+                "úspory z rozsahu",
+                "neúspory z rozsahu",
+                "konstantní výnosy z rozsahu",
+                "dlouhodobé průměrné celkové náklady",
+                "minimální efektivní rozsah"
+              ]
+            },
+            "hi": {
+              "name": "पैमाने की मितव्ययिताएँ",
+              "description": "दीर्घकाल में जब कोई फ़र्म उत्पादन का विस्तार करती है तो औसत लागतें कैसे बदलती हैं, और कुछ उद्योगों पर बड़ी फ़र्मों का प्रभुत्व क्यों होता है",
+              "keyConcepts": [
+                "पैमाने की मितव्ययिता",
+                "पैमाने की अमितव्ययिता",
+                "पैमाने का स्थिर प्रतिफल",
+                "दीर्घकालिक औसत कुल लागत",
+                "न्यूनतम दक्ष पैमाना"
+              ]
+            },
+            "ar": {
+              "name": "وفورات الحجم",
+              "description": "كيف تتغير التكاليف المتوسطة عند توسع الشركة في الإنتاج على المدى الطويل، ولماذا تهيمن شركات كبرى على بعض الصناعات",
+              "keyConcepts": [
+                "وفورات الحجم",
+                "عدم وفورات الحجم",
+                "عوائد ثابتة للحجم",
+                "متوسط التكلفة الكلية طويلة الأجل",
+                "الحجم الأدنى الكفء"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "economies of scale",
+            "diseconomies of scale",
+            "constant returns to scale",
+            "long-run average total cost",
+            "minimum efficient scale"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "market-structures",
+      "translations": {
+        "en": {
+          "name": "Market Structures",
+          "description": "How firms behave under different competitive conditions, from perfectly competitive markets to monopoly, monopolistic competition, and oligopoly"
+        },
+        "ru": {
+          "name": "Рыночные структуры",
+          "description": "Как фирмы ведут себя в различных конкурентных условиях, от совершенно конкурентных рынков до монополии, монополистической конкуренции и олигополии"
+        },
+        "zh": {
+          "name": "市场结构",
+          "description": "企业在不同竞争条件下的行为方式，从完全竞争市场到垄断、垄断竞争和寡头垄断"
+        },
+        "es": {
+          "name": "Estructuras de mercado",
+          "description": "Cómo se comportan las empresas bajo distintas condiciones competitivas, desde la competencia perfecta hasta el monopolio, la competencia monopolística y el oligopolio"
+        },
+        "de": {
+          "name": "Marktstrukturen",
+          "description": "Wie sich Unternehmen unter verschiedenen Wettbewerbsbedingungen verhalten, vom vollkommenen Wettbewerb über Monopol und monopolistischen Wettbewerb bis zum Oligopol"
+        },
+        "fr": {
+          "name": "Structures de marché",
+          "description": "Comparez les différentes structures de marché : concurrence parfaite, monopole, concurrence monopolistique et oligopole"
+        },
+        "ja": {
+          "name": "市場構造",
+          "description": "完全競争、独占、独占的競争、寡占の特徴と企業行動を学ぶ"
+        },
+        "cs": {
+          "name": "Tržní struktury",
+          "description": "Porovnejte a analyzujte různé tržní struktury od dokonalé konkurence po monopol a oligopol"
+        },
+        "hi": {
+          "name": "बाज़ार संरचनाएँ",
+          "description": "विभिन्न प्रतिस्पर्धी परिस्थितियों में फ़र्में कैसे व्यवहार करती हैं, पूर्ण प्रतिस्पर्धी बाज़ारों से लेकर एकाधिकार, एकाधिकारिक प्रतिस्पर्धा और अल्पाधिकार तक"
+        },
+        "ar": {
+          "name": "هياكل السوق",
+          "description": "كيف تتصرف الشركات في ظروف تنافسية مختلفة، من المنافسة الكاملة إلى الاحتكار والمنافسة الاحتكارية واحتكار القلة"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "perfect-competition",
+          "translations": {
+            "en": {
+              "name": "Perfect Competition",
+              "description": "Markets with many small firms selling identical products where no single firm can influence the market price, and how profit maximization leads to zero economic profit in the long run",
+              "keyConcepts": [
+                "price taker",
+                "profit maximization",
+                "MR = MC rule",
+                "short-run supply",
+                "long-run equilibrium",
+                "zero economic profit"
+              ]
+            },
+            "ru": {
+              "name": "Совершенная конкуренция",
+              "description": "Рынки с множеством мелких фирм, продающих идентичные товары, где ни одна фирма не может влиять на рыночную цену, и как максимизация прибыли приводит к нулевой экономической прибыли в долгосрочном периоде",
+              "keyConcepts": [
+                "ценополучатель",
+                "максимизация прибыли",
+                "правило MR = MC",
+                "краткосрочное предложение",
+                "долгосрочное равновесие",
+                "нулевая экономическая прибыль"
+              ]
+            },
+            "zh": {
+              "name": "完全竞争",
+              "description": "许多小企业销售相同产品的市场，没有单一企业能影响市场价格，以及利润最大化如何在长期导致零经济利润",
+              "keyConcepts": [
+                "价格接受者",
+                "利润最大化",
+                "MR = MC规则",
+                "短期供给",
+                "长期均衡",
+                "零经济利润"
+              ]
+            },
+            "es": {
+              "name": "Competencia perfecta",
+              "description": "Mercados con muchas empresas pequeñas que venden productos idénticos donde ninguna puede influir en el precio, y cómo la maximización de beneficios conduce a beneficio económico cero a largo plazo",
+              "keyConcepts": [
+                "precio aceptante",
+                "maximización del beneficio",
+                "regla IM = CM",
+                "oferta a corto plazo",
+                "equilibrio a largo plazo",
+                "beneficio económico nulo"
+              ]
+            },
+            "de": {
+              "name": "Vollkommener Wettbewerb",
+              "description": "Märkte mit vielen kleinen Unternehmen, die identische Produkte verkaufen, wobei kein Unternehmen den Marktpreis beeinflussen kann, und wie Gewinnmaximierung langfristig zu null ökonomischem Gewinn führt",
+              "keyConcepts": [
+                "Preisnehmer",
+                "Gewinnmaximierung",
+                "GE = GK-Regel",
+                "kurzfristiges Angebot",
+                "langfristiges Gleichgewicht",
+                "Null ökonomischer Gewinn"
+              ]
+            },
+            "fr": {
+              "name": "Concurrence parfaite",
+              "description": "Étudiez le modèle de concurrence parfaite et les décisions de production des entreprises concurrentielles",
+              "keyConcepts": [
+                "preneur de prix",
+                "maximisation du profit",
+                "règle RM = CM",
+                "offre de court terme",
+                "équilibre de long terme",
+                "profit économique nul"
+              ]
+            },
+            "ja": {
+              "name": "完全競争",
+              "description": "完全競争市場の特徴、短期と長期の均衡、企業の参入・退出を学ぶ",
+              "keyConcepts": [
+                "プライステイカー",
+                "利潤最大化",
+                "MR = MC ルール",
+                "短期供給",
+                "長期均衡",
+                "経済的利潤ゼロ"
+              ]
+            },
+            "cs": {
+              "name": "Dokonalá konkurence",
+              "description": "Studujte podmínky dokonalé konkurence a jak firmy maximalizují zisk v krátkém a dlouhém období",
+              "keyConcepts": [
+                "příjemce ceny",
+                "maximalizace zisku",
+                "pravidlo MR = MC",
+                "krátkodobá nabídka",
+                "dlouhodobá rovnováha",
+                "nulový ekonomický zisk"
+              ]
+            },
+            "hi": {
+              "name": "पूर्ण प्रतिस्पर्धा",
+              "description": "कई छोटी फ़र्मों वाले बाज़ार जो समान उत्पाद बेचती हैं जहाँ कोई भी फ़र्म बाज़ार मूल्य को प्रभावित नहीं कर सकती, और कैसे लाभ अधिकतमीकरण दीर्घकाल में शून्य आर्थिक लाभ की ओर ले जाता है",
+              "keyConcepts": [
+                "मूल्य ग्रहणकर्ता",
+                "लाभ अधिकतमीकरण",
+                "MR = MC नियम",
+                "अल्पकालिक पूर्ति",
+                "दीर्घकालिक संतुलन",
+                "शून्य आर्थिक लाभ"
+              ]
+            },
+            "ar": {
+              "name": "المنافسة الكاملة",
+              "description": "أسواق بها شركات صغيرة كثيرة تبيع منتجات متماثلة حيث لا تستطيع أي شركة التأثير في سعر السوق، وكيف يؤدي تعظيم الربح إلى ربح اقتصادي صفري على المدى الطويل",
+              "keyConcepts": [
+                "متلقي السعر",
+                "تعظيم الربح",
+                "قاعدة MR = MC",
+                "العرض قصير الأجل",
+                "التوازن طويل الأجل",
+                "ربح اقتصادي صفري"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "price taker",
+            "profit maximization",
+            "MR = MC rule",
+            "short-run supply",
+            "long-run equilibrium",
+            "zero economic profit"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "monopoly",
+          "translations": {
+            "en": {
+              "name": "Monopoly",
+              "description": "A market with a single seller that faces no close competition, how it restricts output to charge above-competitive prices, and strategies like price discrimination",
+              "keyConcepts": [
+                "monopoly power",
+                "barriers to entry",
+                "monopoly pricing",
+                "deadweight loss of monopoly",
+                "price discrimination",
+                "natural monopoly"
+              ]
+            },
+            "ru": {
+              "name": "Монополия",
+              "description": "Рынок с единственным продавцом, не имеющим близких конкурентов, как он ограничивает выпуск для установления цены выше конкурентной, и стратегии вроде ценовой дискриминации",
+              "keyConcepts": [
+                "монопольная власть",
+                "барьеры входа",
+                "монопольное ценообразование",
+                "безвозвратные потери монополии",
+                "ценовая дискриминация",
+                "естественная монополия"
+              ]
+            },
+            "zh": {
+              "name": "垄断",
+              "description": "只有一个卖方且没有近似竞争者的市场，垄断者如何限制产量以收取高于竞争水平的价格，以及价格歧视等策略",
+              "keyConcepts": [
+                "垄断力量",
+                "进入壁垒",
+                "垄断定价",
+                "垄断的无谓损失",
+                "价格歧视",
+                "自然垄断"
+              ]
+            },
+            "es": {
+              "name": "Monopolio",
+              "description": "Un mercado con un único vendedor sin competencia cercana, cómo restringe la producción para cobrar precios superiores a los competitivos, y estrategias como la discriminación de precios",
+              "keyConcepts": [
+                "poder de monopolio",
+                "barreras de entrada",
+                "fijación de precios monopolística",
+                "pérdida irrecuperable del monopolio",
+                "discriminación de precios",
+                "monopolio natural"
+              ]
+            },
+            "de": {
+              "name": "Monopol",
+              "description": "Ein Markt mit einem einzigen Anbieter ohne nahe Konkurrenz, der die Produktion einschränkt, um überhöhte Preise zu verlangen, und Strategien wie Preisdiskriminierung einsetzt",
+              "keyConcepts": [
+                "Monopolmacht",
+                "Markteintrittsbarrieren",
+                "Monopolpreisbildung",
+                "Wohlfahrtsverlust des Monopols",
+                "Preisdiskriminierung",
+                "natürliches Monopol"
+              ]
+            },
+            "fr": {
+              "name": "Monopole",
+              "description": "Analysez le comportement du monopoleur, la fixation des prix et les effets sur le bien-être social",
+              "keyConcepts": [
+                "pouvoir de monopole",
+                "barrières à l'entrée",
+                "tarification monopolistique",
+                "perte sèche du monopole",
+                "discrimination par les prix",
+                "monopole naturel"
+              ]
+            },
+            "ja": {
+              "name": "独占",
+              "description": "独占の成因、独占企業の価格設定と生産量決定、厚生損失を分析する",
+              "keyConcepts": [
+                "独占力",
+                "参入障壁",
+                "独占価格設定",
+                "独占の死荷重損失",
+                "価格差別",
+                "自然独占"
+              ]
+            },
+            "cs": {
+              "name": "Monopol",
+              "description": "Analyzujte chování monopolisty, cenovou tvorbu, neefektivitu a regulační přístupy k monopolům",
+              "keyConcepts": [
+                "monopolní síla",
+                "bariéry vstupu",
+                "monopolní cenová tvorba",
+                "ztráta mrtvé váhy monopolu",
+                "cenová diskriminace",
+                "přirozený monopol"
+              ]
+            },
+            "hi": {
+              "name": "एकाधिकार",
+              "description": "एक ही विक्रेता वाला बाज़ार जिसे कोई निकट प्रतिस्पर्धा नहीं है, यह उत्पादन को कैसे सीमित करता है ताकि प्रतिस्पर्धी मूल्यों से ऊपर शुल्क ले सके, और मूल्य विभेदन जैसी रणनीतियाँ",
+              "keyConcepts": [
+                "एकाधिकार शक्ति",
+                "प्रवेश बाधाएँ",
+                "एकाधिकार मूल्य निर्धारण",
+                "एकाधिकार की भारहानि",
+                "मूल्य विभेदन",
+                "प्राकृतिक एकाधिकार"
+              ]
+            },
+            "ar": {
+              "name": "الاحتكار",
+              "description": "سوق بائع واحد لا يواجه منافسة قريبة، وكيف يقيّد الإنتاج ليفرض أسعارًا أعلى من المستوى التنافسي، واستراتيجيات كالتمييز السعري",
+              "keyConcepts": [
+                "القوة الاحتكارية",
+                "حواجز الدخول",
+                "تسعير الاحتكار",
+                "خسارة كفاءة الاحتكار",
+                "التمييز السعري",
+                "الاحتكار الطبيعي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "monopoly power",
+            "barriers to entry",
+            "monopoly pricing",
+            "deadweight loss of monopoly",
+            "price discrimination",
+            "natural monopoly"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "monopolistic-competition",
+          "translations": {
+            "en": {
+              "name": "Monopolistic Competition",
+              "description": "Markets with many firms selling differentiated products, each with some market power, leading to excess capacity and markup pricing in the long run",
+              "keyConcepts": [
+                "product differentiation",
+                "monopolistic competition",
+                "excess capacity",
+                "markup over marginal cost",
+                "advertising"
+              ]
+            },
+            "ru": {
+              "name": "Монополистическая конкуренция",
+              "description": "Рынки с множеством фирм, продающих дифференцированные товары, каждая с некоторой рыночной властью, что ведёт к избыточным мощностям и наценке в долгосрочном периоде",
+              "keyConcepts": [
+                "дифференциация продукта",
+                "монополистическая конкуренция",
+                "избыточные мощности",
+                "надбавка к предельным издержкам",
+                "реклама"
+              ]
+            },
+            "zh": {
+              "name": "垄断竞争",
+              "description": "许多企业销售差异化产品的市场，每家都有一定市场力量，长期导致产能过剩和加价定价",
+              "keyConcepts": [
+                "产品差异化",
+                "垄断竞争",
+                "过剩产能",
+                "边际成本加价",
+                "广告"
+              ]
+            },
+            "es": {
+              "name": "Competencia monopolística",
+              "description": "Mercados con muchas empresas que venden productos diferenciados, cada una con cierto poder de mercado, lo que lleva a exceso de capacidad y sobreprecios a largo plazo",
+              "keyConcepts": [
+                "diferenciación de producto",
+                "competencia monopolística",
+                "exceso de capacidad",
+                "margen sobre costo marginal",
+                "publicidad"
+              ]
+            },
+            "de": {
+              "name": "Monopolistischer Wettbewerb",
+              "description": "Märkte mit vielen Unternehmen, die differenzierte Produkte anbieten, jeweils mit gewisser Marktmacht, was langfristig zu Überkapazitäten und Preisaufschlägen führt",
+              "keyConcepts": [
+                "Produktdifferenzierung",
+                "monopolistische Konkurrenz",
+                "Überkapazitäten",
+                "Preisaufschlag über Grenzkosten",
+                "Werbung"
+              ]
+            },
+            "fr": {
+              "name": "Concurrence monopolistique",
+              "description": "Étudiez les marchés de concurrence monopolistique avec différenciation des produits",
+              "keyConcepts": [
+                "différenciation des produits",
+                "concurrence monopolistique",
+                "capacité excédentaire",
+                "marge sur le coût marginal",
+                "publicité"
+              ]
+            },
+            "ja": {
+              "name": "独占的競争",
+              "description": "製品差別化、短期の超過利潤と長期の正常利潤への調整を学ぶ",
+              "keyConcepts": [
+                "製品差別化",
+                "独占的競争",
+                "過剰生産能力",
+                "限界費用に対するマークアップ",
+                "広告"
+              ]
+            },
+            "cs": {
+              "name": "Monopolistická konkurence",
+              "description": "Pochopte monopolistickou konkurenci s diferenciací produktů a její vliv na ceny a efektivitu",
+              "keyConcepts": [
+                "diferenciace produktu",
+                "monopolistická konkurence",
+                "přebytečná kapacita",
+                "přirážka nad mezní náklady",
+                "reklama"
+              ]
+            },
+            "hi": {
+              "name": "एकाधिकारिक प्रतिस्पर्धा",
+              "description": "विभेदित उत्पाद बेचने वाली कई फ़र्मों वाले बाज़ार, जिनमें प्रत्येक के पास कुछ बाज़ार शक्ति होती है, जो दीर्घकाल में अतिरिक्त क्षमता और अधिभार मूल्य निर्धारण की ओर ले जाती है",
+              "keyConcepts": [
+                "उत्पाद विभेदीकरण",
+                "एकाधिकारी प्रतिस्पर्धा",
+                "अतिरिक्त क्षमता",
+                "सीमांत लागत पर अधिभार",
+                "विज्ञापन"
+              ]
+            },
+            "ar": {
+              "name": "المنافسة الاحتكارية",
+              "description": "أسواق بها شركات كثيرة تبيع منتجات متمايزة، لكل منها بعض القوة السوقية، مما يؤدي إلى طاقة فائضة وتسعير بهامش ربح على المدى الطويل",
+              "keyConcepts": [
+                "تمايز المنتج",
+                "المنافسة الاحتكارية",
+                "الطاقة الفائضة",
+                "هامش الربح فوق التكلفة الحدية",
+                "الإعلان"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "product differentiation",
+            "monopolistic competition",
+            "excess capacity",
+            "markup over marginal cost",
+            "advertising"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "oligopoly",
+          "translations": {
+            "en": {
+              "name": "Oligopoly & Game Theory",
+              "description": "Markets dominated by a few large firms whose strategic interactions are analyzed using game theory, including the tension between collusion and competition",
+              "keyConcepts": [
+                "oligopoly",
+                "game theory",
+                "prisoner's dilemma",
+                "Nash equilibrium",
+                "collusion",
+                "cartels"
+              ]
+            },
+            "ru": {
+              "name": "Олигополия и теория игр",
+              "description": "Рынки, на которых доминируют несколько крупных фирм, чьё стратегическое взаимодействие анализируется с помощью теории игр, включая противоречие между сговором и конкуренцией",
+              "keyConcepts": [
+                "олигополия",
+                "теория игр",
+                "дилемма заключённого",
+                "равновесие Нэша",
+                "сговор",
+                "картели"
+              ]
+            },
+            "zh": {
+              "name": "寡头垄断与博弈论",
+              "description": "由少数大型企业主导的市场，其战略互动通过博弈论进行分析，包括合谋与竞争之间的张力",
+              "keyConcepts": [
+                "寡头垄断",
+                "博弈论",
+                "囚徒困境",
+                "纳什均衡",
+                "合谋",
+                "卡特尔"
+              ]
+            },
+            "es": {
+              "name": "Oligopolio y teoría de juegos",
+              "description": "Mercados dominados por pocas empresas grandes cuyas interacciones estratégicas se analizan mediante la teoría de juegos, incluyendo la tensión entre colusión y competencia",
+              "keyConcepts": [
+                "oligopolio",
+                "teoría de juegos",
+                "dilema del prisionero",
+                "equilibrio de Nash",
+                "colusión",
+                "cárteles"
+              ]
+            },
+            "de": {
+              "name": "Oligopol und Spieltheorie",
+              "description": "Märkte, die von wenigen Großunternehmen dominiert werden, deren strategische Interaktionen mithilfe der Spieltheorie analysiert werden, einschließlich der Spannung zwischen Absprache und Wettbewerb",
+              "keyConcepts": [
+                "Oligopol",
+                "Spieltheorie",
+                "Gefangenendilemma",
+                "Nash-Gleichgewicht",
+                "Absprache",
+                "Kartelle"
+              ]
+            },
+            "fr": {
+              "name": "Oligopole et théorie des jeux",
+              "description": "Analysez les interactions stratégiques entre entreprises en oligopole à l'aide de la théorie des jeux",
+              "keyConcepts": [
+                "oligopole",
+                "théorie des jeux",
+                "dilemme du prisonnier",
+                "équilibre de Nash",
+                "collusion",
+                "cartels"
+              ]
+            },
+            "ja": {
+              "name": "寡占とゲーム理論",
+              "description": "寡占市場の特徴、囚人のジレンマ、ナッシュ均衡の基礎を学ぶ",
+              "keyConcepts": [
+                "寡占",
+                "ゲーム理論",
+                "囚人のジレンマ",
+                "ナッシュ均衡",
+                "共謀",
+                "カルテル"
+              ]
+            },
+            "cs": {
+              "name": "Oligopol a teorie her",
+              "description": "Studujte oligopolní trhy, strategickou interakci firem a základy teorie her v ekonomickém kontextu",
+              "keyConcepts": [
+                "oligopol",
+                "teorie her",
+                "vězňovo dilema",
+                "Nashova rovnováha",
+                "tajná dohoda",
+                "kartely"
+              ]
+            },
+            "hi": {
+              "name": "अल्पाधिकार और खेल सिद्धांत",
+              "description": "कुछ बड़ी फ़र्मों के प्रभुत्व वाले बाज़ार जिनकी रणनीतिक अन्योन्यक्रियाओं का खेल सिद्धांत से विश्लेषण किया जाता है, जिसमें मिलीभगत और प्रतिस्पर्धा के बीच तनाव शामिल है",
+              "keyConcepts": [
+                "अल्पाधिकार",
+                "खेल सिद्धांत",
+                "बंदी की दुविधा",
+                "नैश संतुलन",
+                "मिलीभगत",
+                "कार्टेल"
+              ]
+            },
+            "ar": {
+              "name": "احتكار القلة ونظرية الألعاب",
+              "description": "أسواق تهيمن عليها شركات كبيرة قليلة تُحلَّل تفاعلاتها الاستراتيجية بنظرية الألعاب، بما في ذلك التوتر بين التواطؤ والمنافسة",
+              "keyConcepts": [
+                "احتكار القلة",
+                "نظرية الألعاب",
+                "معضلة السجين",
+                "توازن ناش",
+                "التواطؤ",
+                "الكارتلات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "oligopoly",
+            "game theory",
+            "prisoner's dilemma",
+            "Nash equilibrium",
+            "collusion",
+            "cartels"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "market-failures-and-government",
+      "translations": {
+        "en": {
+          "name": "Market Failures & Government",
+          "description": "When and why markets fail to allocate resources efficiently, and how government policies and institutions can improve — or worsen — outcomes"
+        },
+        "ru": {
+          "name": "Провалы рынка и государство",
+          "description": "Когда и почему рынки не могут эффективно распределять ресурсы, и как государственная политика и институты могут улучшить — или ухудшить — результаты"
+        },
+        "zh": {
+          "name": "市场失灵与政府",
+          "description": "市场何时以及为何无法有效配置资源，以及政府政策和制度如何改善或恶化结果"
+        },
+        "es": {
+          "name": "Fallas de mercado y gobierno",
+          "description": "Cuándo y por qué los mercados no asignan recursos eficientemente, y cómo las políticas e instituciones gubernamentales pueden mejorar —o empeorar— los resultados"
+        },
+        "de": {
+          "name": "Marktversagen und Staat",
+          "description": "Wann und warum Märkte Ressourcen nicht effizient zuteilen und wie staatliche Politik und Institutionen die Ergebnisse verbessern oder verschlechtern können"
+        },
+        "fr": {
+          "name": "Défaillances de marché et intervention publique",
+          "description": "Étudiez les situations où les marchés échouent à allouer efficacement les ressources et le rôle de l'État"
+        },
+        "ja": {
+          "name": "市場の失敗と政府",
+          "description": "外部性、公共財、情報の非対称性、所得不平等と政府の役割を学ぶ"
+        },
+        "cs": {
+          "name": "Selhání trhu a role státu",
+          "description": "Prozkoumejte situace, kdy trhy selhávají, a ekonomické zdůvodnění státních zásahů"
+        },
+        "hi": {
+          "name": "बाज़ार विफलताएँ और सरकार",
+          "description": "बाज़ार कब और क्यों संसाधनों का कुशल आवंटन करने में विफल होते हैं, और सरकारी नीतियाँ तथा संस्थान परिणामों को कैसे सुधार — या बिगाड़ — सकते हैं"
+        },
+        "ar": {
+          "name": "إخفاقات السوق والحكومة",
+          "description": "متى ولماذا تفشل الأسواق في تخصيص الموارد بكفاءة، وكيف يمكن للسياسات الحكومية تحسين النتائج أو تفاقمها"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "externalities",
+          "translations": {
+            "en": {
+              "name": "Externalities",
+              "description": "Side effects of market transactions that affect bystanders, and policy tools like Pigouvian taxes and the Coase theorem for correcting them",
+              "keyConcepts": [
+                "positive externalities",
+                "negative externalities",
+                "Pigouvian tax",
+                "Coase theorem",
+                "internalizing externalities"
+              ]
+            },
+            "ru": {
+              "name": "Внешние эффекты",
+              "description": "Побочные эффекты рыночных сделок, затрагивающие третьих лиц, и инструменты политики, такие как налоги Пигу и теорема Коуза для их коррекции",
+              "keyConcepts": [
+                "положительные внешние эффекты",
+                "отрицательные внешние эффекты",
+                "налог Пигу",
+                "теорема Коуза",
+                "интернализация внешних эффектов"
+              ]
+            },
+            "zh": {
+              "name": "外部性",
+              "description": "市场交易影响旁观者的副作用，以及庇古税和科斯定理等纠正外部性的政策工具",
+              "keyConcepts": [
+                "正外部性",
+                "负外部性",
+                "庇古税",
+                "科斯定理",
+                "外部性内部化"
+              ]
+            },
+            "es": {
+              "name": "Externalidades",
+              "description": "Efectos secundarios de las transacciones de mercado que afectan a terceros, y herramientas de política como los impuestos pigouvianos y el teorema de Coase para corregirlos",
+              "keyConcepts": [
+                "externalidades positivas",
+                "externalidades negativas",
+                "impuesto pigouviano",
+                "teorema de Coase",
+                "internalización de externalidades"
+              ]
+            },
+            "de": {
+              "name": "Externalitäten",
+              "description": "Nebeneffekte von Markttransaktionen, die unbeteiligte Dritte betreffen, und politische Instrumente wie die Pigou-Steuer und das Coase-Theorem zu deren Korrektur",
+              "keyConcepts": [
+                "positive Externalitäten",
+                "negative Externalitäten",
+                "Pigou-Steuer",
+                "Coase-Theorem",
+                "Internalisierung externer Effekte"
+              ]
+            },
+            "fr": {
+              "name": "Externalités",
+              "description": "Analysez les externalités positives et négatives et les politiques correctives",
+              "keyConcepts": [
+                "externalités positives",
+                "externalités négatives",
+                "taxe pigouvienne",
+                "théorème de Coase",
+                "internalisation des externalités"
+              ]
+            },
+            "ja": {
+              "name": "外部性",
+              "description": "正の外部性と負の外部性の概念と是正策を学ぶ",
+              "keyConcepts": [
+                "正の外部性",
+                "負の外部性",
+                "ピグー税",
+                "コースの定理",
+                "外部性の内部化"
+              ]
+            },
+            "cs": {
+              "name": "Externality",
+              "description": "Pochopte pozitivní a negativní externality a přístupy k jejich řešení včetně Pigouvových daní a obchodovatelných povolenek",
+              "keyConcepts": [
+                "pozitivní externality",
+                "negativní externality",
+                "Pigouviánská daň",
+                "Coaseho teorém",
+                "internalizace externalit"
+              ]
+            },
+            "hi": {
+              "name": "बाह्यताएँ",
+              "description": "बाज़ार लेनदेन के दुष्प्रभाव जो बाहरी लोगों को प्रभावित करते हैं, और उन्हें सुधारने के लिए पिगूवियन कर और कोज़ प्रमेय जैसे नीतिगत उपकरण",
+              "keyConcepts": [
+                "सकारात्मक बाह्यताएँ",
+                "नकारात्मक बाह्यताएँ",
+                "पिगूवियन कर",
+                "कोज़ प्रमेय",
+                "बाह्यताओं का आंतरिकीकरण"
+              ]
+            },
+            "ar": {
+              "name": "العوامل الخارجية",
+              "description": "الآثار الجانبية للمعاملات السوقية التي تؤثر على الغير، وأدوات السياسة كضريبة بيغو ونظرية كوز لتصحيحها",
+              "keyConcepts": [
+                "العوامل الخارجية الإيجابية",
+                "العوامل الخارجية السلبية",
+                "ضريبة بيغو",
+                "نظرية كوز",
+                "تداخل العوامل الخارجية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "positive externalities",
+            "negative externalities",
+            "Pigouvian tax",
+            "Coase theorem",
+            "internalizing externalities"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "public-goods",
+          "translations": {
+            "en": {
+              "name": "Public Goods & Common Resources",
+              "description": "Goods that are non-excludable and non-rivalrous, the free-rider problem, and the tragedy of the commons when shared resources are overused",
+              "keyConcepts": [
+                "public goods",
+                "free-rider problem",
+                "common resources",
+                "tragedy of the commons",
+                "excludability",
+                "rivalry"
+              ]
+            },
+            "ru": {
+              "name": "Общественные блага и общие ресурсы",
+              "description": "Блага, которые неисключаемы и неконкурентны, проблема безбилетника и трагедия общин при чрезмерном использовании общих ресурсов",
+              "keyConcepts": [
+                "общественные блага",
+                "проблема безбилетника",
+                "общие ресурсы",
+                "трагедия общин",
+                "исключаемость",
+                "конкурентность"
+              ]
+            },
+            "zh": {
+              "name": "公共产品与公共资源",
+              "description": "非排他性和非竞争性的商品、搭便车问题，以及共享资源被过度使用时的公地悲剧",
+              "keyConcepts": [
+                "公共物品",
+                "搭便车问题",
+                "公共资源",
+                "公地悲剧",
+                "排他性",
+                "竞争性"
+              ]
+            },
+            "es": {
+              "name": "Bienes públicos y recursos comunes",
+              "description": "Bienes no excluyentes y no rivales, el problema del polizón, y la tragedia de los comunes cuando los recursos compartidos se sobreexplotan",
+              "keyConcepts": [
+                "bienes públicos",
+                "problema del polizón",
+                "recursos comunes",
+                "tragedia de los comunes",
+                "exclusividad",
+                "rivalidad"
+              ]
+            },
+            "de": {
+              "name": "Öffentliche Güter und Allmendegüter",
+              "description": "Güter, die nicht-ausschließbar und nicht-rivalisierend sind, das Trittbrettfahrerproblem und die Tragik der Allmende bei übermäßiger Nutzung gemeinsamer Ressourcen",
+              "keyConcepts": [
+                "öffentliche Güter",
+                "Trittbrettfahrerproblem",
+                "Allmendegüter",
+                "Tragödie der Allmende",
+                "Ausschließbarkeit",
+                "Rivalität"
+              ]
+            },
+            "fr": {
+              "name": "Biens publics et ressources communes",
+              "description": "Étudiez les caractéristiques des biens publics et des ressources communes et le problème du passager clandestin",
+              "keyConcepts": [
+                "biens publics",
+                "problème du passager clandestin",
+                "ressources communes",
+                "tragédie des biens communs",
+                "exclusivité",
+                "rivalité"
+              ]
+            },
+            "ja": {
+              "name": "公共財と共有資源",
+              "description": "公共財の特徴、ただ乗り問題、共有地の悲劇を理解する",
+              "keyConcepts": [
+                "公共財",
+                "フリーライダー問題",
+                "共有資源",
+                "共有地の悲劇",
+                "排除性",
+                "競合性"
+              ]
+            },
+            "cs": {
+              "name": "Veřejné statky a společné zdroje",
+              "description": "Studujte vlastnosti veřejných statků, problém černého pasažéra a tragédii společné pastviny",
+              "keyConcepts": [
+                "veřejné statky",
+                "problém černého pasažéra",
+                "společné zdroje",
+                "tragédie obecní pastviny",
+                "vylučitelnost",
+                "rivalita"
+              ]
+            },
+            "hi": {
+              "name": "सार्वजनिक वस्तुएँ और सामान्य संसाधन",
+              "description": "ऐसी वस्तुएँ जो अबहिष्करणीय और अप्रतिद्वंद्वी हैं, मुफ़्तखोरी की समस्या, और जब साझा संसाधनों का अत्यधिक उपयोग किया जाता है तब साझा संपत्ति की त्रासदी",
+              "keyConcepts": [
+                "सार्वजनिक वस्तुएँ",
+                "मुफ्तखोरी की समस्या",
+                "सामान्य संसाधन",
+                "साझा संपदा की त्रासदी",
+                "अपवर्जनीयता",
+                "प्रतिद्वंद्विता"
+              ]
+            },
+            "ar": {
+              "name": "السلع العامة والموارد المشتركة",
+              "description": "السلع غير القابلة للإقصاء وغير التنافسية، ومشكلة الراكب المجاني، ومأساة المشاعات عند الإفراط في استخدام الموارد المشتركة",
+              "keyConcepts": [
+                "السلع العامة",
+                "مشكلة الراكب المجاني",
+                "الموارد المشتركة",
+                "مأساة المشاعات",
+                "قابلية الاستبعاد",
+                "التنافسية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "public goods",
+            "free-rider problem",
+            "common resources",
+            "tragedy of the commons",
+            "excludability",
+            "rivalry"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "asymmetric-info",
+          "translations": {
+            "en": {
+              "name": "Asymmetric Information",
+              "description": "How unequal information between parties in a transaction leads to adverse selection and moral hazard, and mechanisms like signaling and screening that mitigate them",
+              "keyConcepts": [
+                "moral hazard",
+                "adverse selection",
+                "principal-agent problem",
+                "signaling",
+                "screening"
+              ]
+            },
+            "ru": {
+              "name": "Асимметрия информации",
+              "description": "Как неравномерность информации между сторонами сделки ведёт к неблагоприятному отбору и моральному риску, и механизмы сигнализации и скрининга для их смягчения",
+              "keyConcepts": [
+                "моральный риск",
+                "неблагоприятный отбор",
+                "проблема принципала-агента",
+                "сигнализирование",
+                "скрининг"
+              ]
+            },
+            "zh": {
+              "name": "信息不对称",
+              "description": "交易双方之间信息不平等如何导致逆向选择和道德风险，以及信号传递和筛选等缓解机制",
+              "keyConcepts": [
+                "道德风险",
+                "逆向选择",
+                "委托-代理问题",
+                "信号传递",
+                "筛选"
+              ]
+            },
+            "es": {
+              "name": "Información asimétrica",
+              "description": "Cómo la información desigual entre las partes de una transacción conduce a la selección adversa y el riesgo moral, y mecanismos como la señalización y el filtrado para mitigarlos",
+              "keyConcepts": [
+                "riesgo moral",
+                "selección adversa",
+                "problema principal-agente",
+                "señalización",
+                "filtrado"
+              ]
+            },
+            "de": {
+              "name": "Asymmetrische Information",
+              "description": "Wie ungleiche Information zwischen Transaktionspartnern zu adverser Selektion und Moral Hazard führt und wie Signaling und Screening diese Probleme abmildern",
+              "keyConcepts": [
+                "moralisches Risiko",
+                "adverse Selektion",
+                "Prinzipal-Agenten-Problem",
+                "Signaling",
+                "Screening"
+              ]
+            },
+            "fr": {
+              "name": "Asymétrie d'information",
+              "description": "Découvrez les problèmes de sélection adverse et d'aléa moral liés à l'asymétrie d'information",
+              "keyConcepts": [
+                "aléa moral",
+                "sélection adverse",
+                "problème principal-agent",
+                "signalisation",
+                "filtrage"
+              ]
+            },
+            "ja": {
+              "name": "情報の非対称性",
+              "description": "逆選択とモラルハザードの概念と市場への影響を学ぶ",
+              "keyConcepts": [
+                "モラルハザード",
+                "逆選択",
+                "プリンシパル・エージェント問題",
+                "シグナリング",
+                "スクリーニング"
+              ]
+            },
+            "cs": {
+              "name": "Asymetrie informací",
+              "description": "Prozkoumejte problémy nepříznivého výběru a morálního hazardu a mechanismy pro jejich zmírnění",
+              "keyConcepts": [
+                "morální hazard",
+                "nepříznivý výběr",
+                "problém pána a správce",
+                "signalizace",
+                "prověřování"
+              ]
+            },
+            "hi": {
+              "name": "असममित सूचना",
+              "description": "लेनदेन के पक्षकारों के बीच असमान सूचना कैसे प्रतिकूल चयन और नैतिक जोखिम पैदा करती है, और संकेतन तथा छानबीन जैसी तंत्र जो इन्हें कम करती हैं",
+              "keyConcepts": [
+                "नैतिक जोखिम",
+                "प्रतिकूल चयन",
+                "प्रधान-अभिकर्ता समस्या",
+                "संकेतन",
+                "छानबीन"
+              ]
+            },
+            "ar": {
+              "name": "عدم تماثل المعلومات",
+              "description": "كيف يؤدي تفاوت المعلومات بين أطراف المعاملة إلى الاختيار العكسي والخطر الأخلاقي، وآليات الإشارة والغربلة للتخفيف منهما",
+              "keyConcepts": [
+                "الخطر الأخلاقي",
+                "الاختيار العكسي",
+                "مشكلة الوكيل والموكل",
+                "الإشارة",
+                "الفحص والغربلة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "moral hazard",
+            "adverse selection",
+            "principal-agent problem",
+            "signaling",
+            "screening"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "income-inequality",
+          "translations": {
+            "en": {
+              "name": "Income Inequality",
+              "description": "Measuring the distribution of income in a society using tools like the Lorenz curve and Gini coefficient, and evaluating redistribution policies",
+              "keyConcepts": [
+                "Lorenz curve",
+                "Gini coefficient",
+                "poverty line",
+                "income redistribution",
+                "progressive taxation"
+              ]
+            },
+            "ru": {
+              "name": "Неравенство доходов",
+              "description": "Измерение распределения доходов в обществе с помощью таких инструментов, как кривая Лоренца и коэффициент Джини, и оценка политики перераспределения",
+              "keyConcepts": [
+                "кривая Лоренца",
+                "коэффициент Джини",
+                "черта бедности",
+                "перераспределение доходов",
+                "прогрессивное налогообложение"
+              ]
+            },
+            "zh": {
+              "name": "收入不平等",
+              "description": "使用洛伦兹曲线和基尼系数等工具衡量社会中的收入分配，以及评估再分配政策",
+              "keyConcepts": [
+                "洛伦兹曲线",
+                "基尼系数",
+                "贫困线",
+                "收入再分配",
+                "累进税制"
+              ]
+            },
+            "es": {
+              "name": "Desigualdad de ingresos",
+              "description": "Medición de la distribución del ingreso en una sociedad usando herramientas como la curva de Lorenz y el coeficiente de Gini, y evaluación de las políticas de redistribución",
+              "keyConcepts": [
+                "curva de Lorenz",
+                "coeficiente de Gini",
+                "línea de pobreza",
+                "redistribución del ingreso",
+                "tributación progresiva"
+              ]
+            },
+            "de": {
+              "name": "Einkommensungleichheit",
+              "description": "Messung der Einkommensverteilung in einer Gesellschaft mit Instrumenten wie der Lorenzkurve und dem Gini-Koeffizienten sowie Bewertung von Umverteilungspolitik",
+              "keyConcepts": [
+                "Lorenz-Kurve",
+                "Gini-Koeffizient",
+                "Armutsgrenze",
+                "Einkommensumverteilung",
+                "progressive Besteuerung"
+              ]
+            },
+            "fr": {
+              "name": "Inégalités de revenus",
+              "description": "Mesurez et analysez les inégalités de revenus à l'aide de la courbe de Lorenz et du coefficient de Gini",
+              "keyConcepts": [
+                "courbe de Lorenz",
+                "coefficient de Gini",
+                "seuil de pauvreté",
+                "redistribution des revenus",
+                "imposition progressive"
+              ]
+            },
+            "ja": {
+              "name": "所得不平等",
+              "description": "ローレンツ曲線、ジニ係数、所得分配と再分配政策を学ぶ",
+              "keyConcepts": [
+                "ローレンツ曲線",
+                "ジニ係数",
+                "貧困線",
+                "所得再分配",
+                "累進課税"
+              ]
+            },
+            "cs": {
+              "name": "Příjmová nerovnost",
+              "description": "Analyzujte měření příjmové nerovnosti, její příčiny a přístupy státní politiky k jejímu řešení",
+              "keyConcepts": [
+                "Lorenzova křivka",
+                "Giniho koeficient",
+                "hranice chudoby",
+                "přerozdělování příjmů",
+                "progresivní zdanění"
+              ]
+            },
+            "hi": {
+              "name": "आय असमानता",
+              "description": "लॉरेन्ज़ वक्र और जिनी गुणांक जैसे उपकरणों का उपयोग करके समाज में आय के वितरण को मापना, और पुनर्वितरण नीतियों का मूल्यांकन करना",
+              "keyConcepts": [
+                "लोरेंज वक्र",
+                "जिनी गुणांक",
+                "गरीबी रेखा",
+                "आय पुनर्वितरण",
+                "प्रगतिशील कराधान"
+              ]
+            },
+            "ar": {
+              "name": "عدم المساواة في الدخل",
+              "description": "قياس توزيع الدخل في المجتمع باستخدام أدوات كمنحنى لورنز ومعامل جيني، وتقييم سياسات إعادة التوزيع",
+              "keyConcepts": [
+                "منحنى لورنز",
+                "معامل جيني",
+                "خط الفقر",
+                "إعادة توزيع الدخل",
+                "الضرائب التصاعدية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "Lorenz curve",
+            "Gini coefficient",
+            "poverty line",
+            "income redistribution",
+            "progressive taxation"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

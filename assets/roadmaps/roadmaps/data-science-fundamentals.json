@@ -1,0 +1,4143 @@
+{
+  "id": "data-science-fundamentals",
+  "translations": {
+    "en": {
+      "name": "Data Science Fundamentals",
+      "description": "Build a solid foundation in data science, from Python programming and data wrangling to visualization, statistics, and introductory machine learning"
+    },
+    "ru": {
+      "name": "Основы науки о данных",
+      "description": "Создайте прочную основу в науке о данных — от программирования на Python и подготовки данных до визуализации, статистики и введения в машинное обучение"
+    },
+    "zh": {
+      "name": "数据科学基础",
+      "description": "构建扎实的数据科学基础，从Python编程和数据整理到可视化、统计学和机器学习入门"
+    },
+    "es": {
+      "name": "Fundamentos de Ciencia de Datos",
+      "description": "Construya una base sólida en ciencia de datos, desde la programación en Python y la preparación de datos hasta la visualización, la estadística y la introducción al aprendizaje automático"
+    },
+    "de": {
+      "name": "Grundlagen der Datenwissenschaft",
+      "description": "Schaffen Sie ein solides Fundament in Data Science – von Python-Programmierung und Datenaufbereitung bis hin zu Visualisierung, Statistik und Einführung in maschinelles Lernen"
+    },
+    "fr": {
+      "name": "Fondamentaux de la science des données",
+      "description": "Maîtrisez les concepts essentiels de la science des données : collecte, nettoyage, analyse exploratoire, visualisation, statistiques et apprentissage automatique, en suivant un programme universitaire d'introduction"
+    },
+    "ja": {
+      "name": "データサイエンス基礎",
+      "description": "Pythonプログラミングとデータ整備から可視化、統計学、機械学習入門まで、データサイエンスの確固たる基盤を構築する"
+    },
+    "cs": {
+      "name": "Základy datové vědy",
+      "description": "Vybudujte si pevné základy v datové vědě, od programování v Pythonu a zpracování dat po vizualizaci, statistiku a úvod do strojového učení"
+    },
+    "hi": {
+      "name": "डेटा विज्ञान के मूल सिद्धांत",
+      "description": "डेटा विज्ञान की आधारभूत अवधारणाओं में महारत हासिल करें — सांख्यिकी, डेटा विश्लेषण, मशीन लर्निंग और डेटा विज़ुअलाइज़ेशन सहित"
+    },
+    "ar": {
+      "name": "أساسيات علم البيانات",
+      "description": "ابنِ أساساً متيناً في علم البيانات، من برمجة بايثون ومعالجة البيانات إلى التحليل الاستكشافي والنمذجة الإحصائية وتعلم الآلة، وفقاً لمنهج جامعي تمهيدي معياري"
+    }
+  },
+  "category": "Technology",
+  "iconEmoji": "📈",
+  "iconImage": "assets/roadmaps/icons/data-science-fundamentals.png",
+  "estimatedHours": 14,
+  "difficulty": "Beginner",
+  "tags": [
+    "data science",
+    "Python",
+    "machine learning",
+    "data analysis",
+    "visualization",
+    "pandas",
+    "statistics",
+    "AI"
+  ],
+  "sections": [
+    {
+      "id": "intro-data-science-python",
+      "translations": {
+        "en": {
+          "name": "Introduction to Data Science & Python",
+          "description": "Discover what data science is and set up your Python environment for data analysis"
+        },
+        "ru": {
+          "name": "Введение в науку о данных и Python",
+          "description": "Узнайте, что такое наука о данных, и настройте среду Python для анализа данных"
+        },
+        "zh": {
+          "name": "数据科学与Python入门",
+          "description": "了解什么是数据科学，并搭建用于数据分析的Python环境"
+        },
+        "es": {
+          "name": "Introducción a la Ciencia de Datos y Python",
+          "description": "Descubra qué es la ciencia de datos y configure su entorno Python para el análisis de datos"
+        },
+        "de": {
+          "name": "Einführung in Data Science und Python",
+          "description": "Entdecken Sie, was Data Science ist, und richten Sie Ihre Python-Umgebung für die Datenanalyse ein"
+        },
+        "fr": {
+          "name": "Introduction à la science des données et Python",
+          "description": "Les fondements de la science des données et les bases de Python nécessaires pour manipuler, analyser et visualiser les données"
+        },
+        "ja": {
+          "name": "データサイエンスとPython入門",
+          "description": "データサイエンスの概要を知り、データ分析のためのPython環境をセットアップする"
+        },
+        "cs": {
+          "name": "Úvod do datové vědy a Pythonu",
+          "description": "Zjistěte, co je datová věda, a nastavte si prostředí Pythonu pro datovou analýzu"
+        },
+        "hi": {
+          "name": "डेटा विज्ञान और Python का परिचय",
+          "description": "डेटा विज्ञान के क्षेत्र और Python प्रोग्रामिंग की मूल बातें समझें"
+        },
+        "ar": {
+          "name": "مقدمة في علم البيانات وبايثون",
+          "description": "تعرّف على مجال علم البيانات وأساسيات برمجة بايثون ودورة حياة مشاريع علم البيانات"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-data-science",
+          "translations": {
+            "en": {
+              "name": "What is Data Science",
+              "description": "Explore the interdisciplinary field that combines statistics, programming, and domain expertise to extract insights from data",
+              "keyConcepts": [
+                "data science workflow",
+                "data-driven decisions",
+                "roles in data science",
+                "interdisciplinary approach"
+              ]
+            },
+            "ru": {
+              "name": "Что такое наука о данных",
+              "description": "Изучите междисциплинарную область, объединяющую статистику, программирование и экспертные знания для извлечения инсайтов из данных",
+              "keyConcepts": [
+                "рабочий процесс науки о данных",
+                "решения на основе данных",
+                "роли в науке о данных",
+                "междисциплинарный подход"
+              ]
+            },
+            "zh": {
+              "name": "什么是数据科学",
+              "description": "探索这一结合统计学、编程和领域专业知识从数据中提取洞察的跨学科领域",
+              "keyConcepts": [
+                "数据科学工作流程",
+                "数据驱动决策",
+                "数据科学角色",
+                "跨学科方法"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es la ciencia de datos?",
+              "description": "Explore el campo interdisciplinario que combina estadística, programación y conocimiento del dominio para extraer información valiosa de los datos",
+              "keyConcepts": [
+                "flujo de trabajo en ciencia de datos",
+                "decisiones basadas en datos",
+                "roles en ciencia de datos",
+                "enfoque interdisciplinario"
+              ]
+            },
+            "de": {
+              "name": "Was ist Data Science?",
+              "description": "Verstehen Sie die interdisziplinäre Natur der Datenwissenschaft, ihre zentrale Rolle in Wirtschaft und Forschung sowie den typischen Arbeitsablauf eines Data-Science-Projekts",
+              "keyConcepts": [
+                "Data-Science-Workflow",
+                "datengestützte Entscheidungen",
+                "Rollen in der Datenwissenschaft",
+                "interdisziplinärer Ansatz"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que la science des données ?",
+              "description": "La définition de la science des données comme discipline interdisciplinaire combinant statistiques, informatique et expertise métier pour extraire de la valeur des données",
+              "keyConcepts": [
+                "flux de travail en science des données",
+                "décisions fondées sur les données",
+                "rôles en science des données",
+                "approche interdisciplinaire"
+              ]
+            },
+            "ja": {
+              "name": "データサイエンスとは何か",
+              "description": "統計学、プログラミング、ドメイン知識を融合した学際的分野としてのデータサイエンスを概観する",
+              "keyConcepts": [
+                "データサイエンスのワークフロー",
+                "データ駆動型意思決定",
+                "データサイエンスの役割",
+                "学際的アプローチ"
+              ]
+            },
+            "cs": {
+              "name": "Co je datová věda",
+              "description": "Prozkoumejte interdisciplinární obor kombinující statistiku, programování a oborovou expertízu k získávání poznatků z dat",
+              "keyConcepts": [
+                "pracovní postup datové vědy",
+                "rozhodování na základě dat",
+                "role v datové vědě",
+                "interdisciplinární přístup"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विज्ञान क्या है",
+              "description": "डेटा विज्ञान की परिभाषा, इसकी अंतःविषय प्रकृति और उद्योग में इसकी भूमिका को समझें",
+              "keyConcepts": [
+                "डेटा साइंस कार्यप्रवाह",
+                "डेटा-संचालित निर्णय",
+                "डेटा साइंस में भूमिकाएँ",
+                "अंतःविषय दृष्टिकोण"
+              ]
+            },
+            "ar": {
+              "name": "ما هو علم البيانات",
+              "description": "تعرّف على مجال علم البيانات متعدد التخصصات الذي يجمع بين الإحصاء وعلوم الحاسوب والخبرة المجالية لاستخلاص رؤى من البيانات.",
+              "keyConcepts": [
+                "سير عمل علم البيانات",
+                "القرارات المبنية على البيانات",
+                "الأدوار في علم البيانات",
+                "المنهج متعدد التخصصات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "data science workflow",
+            "data-driven decisions",
+            "roles in data science",
+            "interdisciplinary approach"
+          ]
+        },
+        {
+          "id": "python-setup-basics",
+          "translations": {
+            "en": {
+              "name": "Python Setup & Basics",
+              "description": "Install Python, set up Jupyter Notebooks, and learn fundamental Python syntax for data work",
+              "keyConcepts": [
+                "Python installation",
+                "Jupyter Notebooks",
+                "variables",
+                "data types"
+              ]
+            },
+            "ru": {
+              "name": "Установка Python и основы",
+              "description": "Установите Python, настройте Jupyter Notebooks и изучите базовый синтаксис Python для работы с данными",
+              "keyConcepts": [
+                "установка Python",
+                "Jupyter Notebooks",
+                "переменные",
+                "типы данных"
+              ]
+            },
+            "zh": {
+              "name": "Python环境搭建与基础",
+              "description": "安装Python，设置Jupyter Notebook，学习用于数据工作的基本Python语法",
+              "keyConcepts": [
+                "Python安装",
+                "Jupyter Notebooks",
+                "变量",
+                "数据类型"
+              ]
+            },
+            "es": {
+              "name": "Configuración y fundamentos de Python",
+              "description": "Instale Python, configure Jupyter Notebooks y aprenda la sintaxis fundamental de Python para el trabajo con datos",
+              "keyConcepts": [
+                "instalación de Python",
+                "Jupyter Notebooks",
+                "variables",
+                "tipos de datos"
+              ]
+            },
+            "de": {
+              "name": "Python-Einrichtung und Grundlagen",
+              "description": "Installieren Sie Python und lernen Sie die grundlegende Syntax für Data Science",
+              "keyConcepts": [
+                "Python-Installation",
+                "Jupyter Notebooks",
+                "Variablen",
+                "Datentypen"
+              ]
+            },
+            "fr": {
+              "name": "Installation et bases de Python",
+              "description": "La mise en place de l'environnement Python, la syntaxe fondamentale, les types de données, les variables et les opérateurs pour démarrer en programmation",
+              "keyConcepts": [
+                "installation de Python",
+                "Jupyter Notebooks",
+                "variables",
+                "types de données"
+              ]
+            },
+            "ja": {
+              "name": "Pythonのセットアップと基礎",
+              "description": "Pythonのインストール、Jupyter Notebookの設定、データ分析に必要な基本構文を学ぶ",
+              "keyConcepts": [
+                "Pythonのインストール",
+                "Jupyter Notebooks",
+                "変数",
+                "データ型"
+              ]
+            },
+            "cs": {
+              "name": "Nastavení a základy Pythonu",
+              "description": "Nainstalujte Python, nastavte Jupyter Notebooky a naučte se základní syntaxi Pythonu pro práci s daty",
+              "keyConcepts": [
+                "instalace Pythonu",
+                "Jupyter Notebooks",
+                "proměnné",
+                "datové typy"
+              ]
+            },
+            "hi": {
+              "name": "Python सेटअप और मूल बातें",
+              "description": "डेटा विज्ञान के लिए Python वातावरण स्थापित करें और बुनियादी सिंटैक्स सीखें",
+              "keyConcepts": [
+                "Python स्थापना",
+                "Jupyter Notebooks",
+                "चर",
+                "डेटा प्रकार"
+              ]
+            },
+            "ar": {
+              "name": "إعداد بيئة بايثون وأساسياتها",
+              "description": "قم بإعداد بيئة بايثون وتعلّم أساسيات اللغة بما في ذلك المتغيرات وأنواع البيانات والعمليات والتحكم في التدفق.",
+              "keyConcepts": [
+                "تثبيت Python",
+                "Jupyter Notebooks",
+                "المتغيرات",
+                "أنواع البيانات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Python installation",
+            "Jupyter Notebooks",
+            "variables",
+            "data types"
+          ]
+        },
+        {
+          "id": "python-data-structures",
+          "translations": {
+            "en": {
+              "name": "Python Data Structures",
+              "description": "Master lists, dictionaries, tuples, and sets — the essential containers for organizing data in Python",
+              "keyConcepts": [
+                "lists",
+                "dictionaries",
+                "tuples",
+                "sets",
+                "list comprehensions"
+              ]
+            },
+            "ru": {
+              "name": "Структуры данных Python",
+              "description": "Освойте списки, словари, кортежи и множества — основные контейнеры для организации данных в Python",
+              "keyConcepts": [
+                "списки",
+                "словари",
+                "кортежи",
+                "множества",
+                "генераторы списков"
+              ]
+            },
+            "zh": {
+              "name": "Python数据结构",
+              "description": "掌握列表、字典、元组和集合——Python中组织数据的基本容器",
+              "keyConcepts": [
+                "列表",
+                "字典",
+                "元组",
+                "集合",
+                "列表推导式"
+              ]
+            },
+            "es": {
+              "name": "Estructuras de datos en Python",
+              "description": "Domine listas, diccionarios, tuplas y conjuntos, los contenedores esenciales para organizar datos en Python",
+              "keyConcepts": [
+                "listas",
+                "diccionarios",
+                "tuplas",
+                "conjuntos",
+                "comprensión de listas"
+              ]
+            },
+            "de": {
+              "name": "Python-Datenstrukturen",
+              "description": "Arbeiten Sie mit Listen, Dictionaries, Tuples und Sets in Python",
+              "keyConcepts": [
+                "Listen",
+                "Dictionaries",
+                "Tupel",
+                "Mengen",
+                "List Comprehensions"
+              ]
+            },
+            "fr": {
+              "name": "Structures de données en Python",
+              "description": "Les listes, dictionnaires, tuples et ensembles en Python, et leur utilisation pour organiser et manipuler les données efficacement",
+              "keyConcepts": [
+                "listes",
+                "dictionnaires",
+                "tuples",
+                "ensembles",
+                "compréhension de listes"
+              ]
+            },
+            "ja": {
+              "name": "Pythonのデータ構造",
+              "description": "リスト、辞書、タプル、集合などデータ整理に不可欠な基本的なデータ構造を習得する",
+              "keyConcepts": [
+                "リスト",
+                "辞書",
+                "タプル",
+                "セット",
+                "リスト内包表記"
+              ]
+            },
+            "cs": {
+              "name": "Datové struktury Pythonu",
+              "description": "Osvojte si seznamy, slovníky, n-tice a množiny — základní kontejnery pro organizaci dat v Pythonu",
+              "keyConcepts": [
+                "seznamy",
+                "slovníky",
+                "n-tice",
+                "množiny",
+                "generátory seznamů"
+              ]
+            },
+            "hi": {
+              "name": "Python डेटा संरचनाएँ",
+              "description": "सूचियाँ, शब्दकोश, टपल और सेट जैसी Python डेटा संरचनाओं में महारत हासिल करें",
+              "keyConcepts": [
+                "सूचियाँ",
+                "शब्दकोश",
+                "टपल",
+                "सेट",
+                "सूची समावेशन"
+              ]
+            },
+            "ar": {
+              "name": "هياكل البيانات في بايثون",
+              "description": "أتقن هياكل البيانات الأساسية — القوائم والقواميس والمجموعات والصفوف — وعمليات التلاعب بها.",
+              "keyConcepts": [
+                "القوائم",
+                "القواميس",
+                "الصفوف",
+                "المجموعات",
+                "استيعاب القوائم"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "lists",
+            "dictionaries",
+            "tuples",
+            "sets",
+            "list comprehensions"
+          ]
+        },
+        {
+          "id": "python-functions-libraries",
+          "translations": {
+            "en": {
+              "name": "Functions & Libraries",
+              "description": "Write reusable functions and import key libraries like NumPy that form the backbone of data science in Python",
+              "keyConcepts": [
+                "function definition",
+                "parameters",
+                "return values",
+                "NumPy",
+                "importing libraries"
+              ]
+            },
+            "ru": {
+              "name": "Функции и библиотеки",
+              "description": "Пишите повторно используемые функции и импортируйте ключевые библиотеки, такие как NumPy, составляющие основу науки о данных в Python",
+              "keyConcepts": [
+                "определение функций",
+                "параметры",
+                "возвращаемые значения",
+                "NumPy",
+                "импорт библиотек"
+              ]
+            },
+            "zh": {
+              "name": "函数与库",
+              "description": "编写可重用的函数并导入NumPy等关键库，这些是Python数据科学的支柱",
+              "keyConcepts": [
+                "函数定义",
+                "参数",
+                "返回值",
+                "NumPy",
+                "导入库"
+              ]
+            },
+            "es": {
+              "name": "Funciones y bibliotecas",
+              "description": "Escriba funciones reutilizables e importe bibliotecas clave como NumPy, que son la columna vertebral de la ciencia de datos en Python",
+              "keyConcepts": [
+                "definición de funciones",
+                "parámetros",
+                "valores de retorno",
+                "NumPy",
+                "importación de bibliotecas"
+              ]
+            },
+            "de": {
+              "name": "Funktionen und Bibliotheken",
+              "description": "Schreiben Sie eigene Funktionen und nutzen Sie externe Bibliotheken wie NumPy",
+              "keyConcepts": [
+                "Funktionsdefinition",
+                "Parameter",
+                "Rückgabewerte",
+                "NumPy",
+                "Bibliotheken importieren"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions et bibliothèques",
+              "description": "La création de fonctions réutilisables et l'importation de bibliothèques essentielles comme NumPy et pandas pour la science des données",
+              "keyConcepts": [
+                "définition de fonctions",
+                "paramètres",
+                "valeurs de retour",
+                "NumPy",
+                "importation de bibliothèques"
+              ]
+            },
+            "ja": {
+              "name": "関数とライブラリ",
+              "description": "再利用可能な関数の作成方法とNumPyなどデータサイエンスの基盤となるライブラリのインポートを学ぶ",
+              "keyConcepts": [
+                "関数定義",
+                "パラメータ",
+                "戻り値",
+                "NumPy",
+                "ライブラリのインポート"
+              ]
+            },
+            "cs": {
+              "name": "Funkce a knihovny",
+              "description": "Pište znovupoužitelné funkce a importujte klíčové knihovny jako NumPy, které tvoří páteř datové vědy v Pythonu",
+              "keyConcepts": [
+                "definice funkcí",
+                "parametry",
+                "návratové hodnoty",
+                "NumPy",
+                "importování knihoven"
+              ]
+            },
+            "hi": {
+              "name": "Python फ़ंक्शन और लाइब्रेरी",
+              "description": "फ़ंक्शन लिखना और NumPy, Pandas जैसी डेटा विज्ञान लाइब्रेरी का परिचय प्राप्त करें",
+              "keyConcepts": [
+                "फ़ंक्शन परिभाषा",
+                "पैरामीटर",
+                "वापसी मान",
+                "NumPy",
+                "लाइब्रेरी आयात"
+              ]
+            },
+            "ar": {
+              "name": "الدوال والمكتبات",
+              "description": "تعلّم كتابة الدوال واستخدام المكتبات الأساسية في علم البيانات مثل NumPy وPandas وMatplotlib.",
+              "keyConcepts": [
+                "تعريف الدوال",
+                "المعاملات",
+                "القيم المُرجعة",
+                "NumPy",
+                "استيراد المكتبات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "function definition",
+            "parameters",
+            "return values",
+            "NumPy",
+            "importing libraries"
+          ]
+        },
+        {
+          "id": "data-science-lifecycle",
+          "translations": {
+            "en": {
+              "name": "The Data Science Lifecycle",
+              "description": "Understand the end-to-end workflow from problem formulation to data collection, analysis, modeling, and communication",
+              "keyConcepts": [
+                "problem definition",
+                "data collection",
+                "analysis",
+                "modeling",
+                "communication"
+              ]
+            },
+            "ru": {
+              "name": "Жизненный цикл проекта в науке о данных",
+              "description": "Поймите полный рабочий процесс от постановки задачи до сбора данных, анализа, моделирования и представления результатов",
+              "keyConcepts": [
+                "определение проблемы",
+                "сбор данных",
+                "анализ",
+                "моделирование",
+                "коммуникация результатов"
+              ]
+            },
+            "zh": {
+              "name": "数据科学生命周期",
+              "description": "理解从问题定义到数据收集、分析、建模和结果沟通的端到端工作流程",
+              "keyConcepts": [
+                "问题定义",
+                "数据收集",
+                "分析",
+                "建模",
+                "结果传达"
+              ]
+            },
+            "es": {
+              "name": "El ciclo de vida de la ciencia de datos",
+              "description": "Comprenda el flujo de trabajo completo, desde la formulación del problema hasta la recolección de datos, el análisis, el modelado y la comunicación de resultados",
+              "keyConcepts": [
+                "definición del problema",
+                "recopilación de datos",
+                "análisis",
+                "modelado",
+                "comunicación"
+              ]
+            },
+            "de": {
+              "name": "Der Data-Science-Lebenszyklus",
+              "description": "Verstehen Sie den gesamten Ablauf eines Data-Science-Projekts von der Fragestellung bis zur Umsetzung",
+              "keyConcepts": [
+                "Problemdefinition",
+                "Datenerhebung",
+                "Analyse",
+                "Modellierung",
+                "Kommunikation"
+              ]
+            },
+            "fr": {
+              "name": "Le cycle de vie de la data science",
+              "description": "Les étapes d'un projet de science des données : formulation du problème, collecte, nettoyage, exploration, modélisation, évaluation et communication des résultats",
+              "keyConcepts": [
+                "définition du problème",
+                "collecte de données",
+                "analyse",
+                "modélisation",
+                "communication"
+              ]
+            },
+            "ja": {
+              "name": "データサイエンスのライフサイクル",
+              "description": "問題の定式化からデータ収集、分析、モデリング、成果伝達までの一連のワークフローを理解する",
+              "keyConcepts": [
+                "問題定義",
+                "データ収集",
+                "分析",
+                "モデリング",
+                "結果の伝達"
+              ]
+            },
+            "cs": {
+              "name": "Životní cyklus datové vědy",
+              "description": "Pochopte kompletní pracovní postup od formulace problému přes sběr dat, analýzu, modelování až po komunikaci výsledků",
+              "keyConcepts": [
+                "definice problému",
+                "sběr dat",
+                "analýza",
+                "modelování",
+                "komunikace"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विज्ञान जीवनचक्र",
+              "description": "डेटा संग्रह से लेकर अंतर्दृष्टि तक, डेटा विज्ञान परियोजना के चरणों को समझें",
+              "keyConcepts": [
+                "समस्या परिभाषा",
+                "डेटा संग्रह",
+                "विश्लेषण",
+                "मॉडलिंग",
+                "संचार"
+              ]
+            },
+            "ar": {
+              "name": "دورة حياة علم البيانات",
+              "description": "افهم المراحل المتتالية لمشروع علم البيانات من تحديد المشكلة إلى جمع البيانات والتحليل والنمذجة والنشر.",
+              "keyConcepts": [
+                "تحديد المشكلة",
+                "جمع البيانات",
+                "التحليل",
+                "النمذجة",
+                "توصيل النتائج"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "problem definition",
+            "data collection",
+            "analysis",
+            "modeling",
+            "communication"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-collection-cleaning",
+      "translations": {
+        "en": {
+          "name": "Data Collection & Cleaning",
+          "description": "Acquire data from various sources and prepare it for analysis by handling missing values, duplicates, and inconsistencies"
+        },
+        "ru": {
+          "name": "Сбор и очистка данных",
+          "description": "Получайте данные из различных источников и подготавливайте их к анализу, обрабатывая пропущенные значения, дубликаты и несоответствия"
+        },
+        "zh": {
+          "name": "数据收集与清洗",
+          "description": "从各种来源获取数据，通过处理缺失值、重复项和不一致性为分析做准备"
+        },
+        "es": {
+          "name": "Recolección y limpieza de datos",
+          "description": "Obtenga datos de diversas fuentes y prepárelos para el análisis gestionando valores faltantes, duplicados e inconsistencias"
+        },
+        "de": {
+          "name": "Datenerhebung und -bereinigung",
+          "description": "Lernen Sie, Daten aus verschiedenen Quellen zu beschaffen, aufzubereiten und zu bereinigen"
+        },
+        "fr": {
+          "name": "Collecte et nettoyage des données",
+          "description": "Les techniques de collecte de données à partir de diverses sources et les méthodes de nettoyage pour obtenir des jeux de données exploitables"
+        },
+        "ja": {
+          "name": "データの収集とクリーニング",
+          "description": "多様なデータソースからデータを取得し、欠損値や不整合の処理により分析に適した状態に整備する"
+        },
+        "cs": {
+          "name": "Sběr a čištění dat",
+          "description": "Získejte data z různých zdrojů a připravte je k analýze ošetřením chybějících hodnot, duplicit a nekonzistencí"
+        },
+        "hi": {
+          "name": "डेटा संग्रह और सफ़ाई",
+          "description": "डेटा स्रोत, संग्रह विधियाँ और डेटा सफ़ाई तकनीकें सीखें"
+        },
+        "ar": {
+          "name": "جمع البيانات وتنظيفها",
+          "description": "تعلّم كيفية الحصول على البيانات من مصادر متنوعة ومعالجتها وتنظيفها وتحويلها باستخدام مكتبة Pandas"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "data-sources-formats",
+          "translations": {
+            "en": {
+              "name": "Data Sources & File Formats",
+              "description": "Work with CSV, Excel, JSON, and database sources to load data into Python using pandas",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "pandas read functions",
+                "DataFrames"
+              ]
+            },
+            "ru": {
+              "name": "Источники данных и форматы файлов",
+              "description": "Работайте с CSV, Excel, JSON и базами данных для загрузки данных в Python с помощью pandas",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "функции чтения pandas",
+                "DataFrame"
+              ]
+            },
+            "zh": {
+              "name": "数据来源与文件格式",
+              "description": "使用pandas处理CSV、Excel、JSON和数据库来源，将数据加载到Python中",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "pandas读取函数",
+                "DataFrame"
+              ]
+            },
+            "es": {
+              "name": "Fuentes de datos y formatos de archivo",
+              "description": "Trabaje con fuentes CSV, Excel, JSON y bases de datos para cargar datos en Python usando pandas",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "funciones de lectura de pandas",
+                "DataFrames"
+              ]
+            },
+            "de": {
+              "name": "Datenquellen und Dateiformate",
+              "description": "Arbeiten Sie mit CSV, JSON, SQL und APIs als Datenquellen",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "pandas-Lesefunktionen",
+                "DataFrames"
+              ]
+            },
+            "fr": {
+              "name": "Sources de données et formats de fichiers",
+              "description": "Les principales sources de données — CSV, JSON, bases de données, API — et les bonnes pratiques de chargement et d'importation dans Python",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "fonctions de lecture pandas",
+                "DataFrames"
+              ]
+            },
+            "ja": {
+              "name": "データソースとファイル形式",
+              "description": "CSV、Excel、JSON、データベースなど多様なソースからPandasを用いてデータを読み込む方法を学ぶ",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "pandasの読み込み関数",
+                "DataFrame"
+              ]
+            },
+            "cs": {
+              "name": "Datové zdroje a formáty souborů",
+              "description": "Pracujte se soubory CSV, Excel, JSON a databázovými zdroji pro načtení dat do Pythonu pomocí knihovny pandas",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "čtecí funkce pandas",
+                "DataFrames"
+              ]
+            },
+            "hi": {
+              "name": "डेटा स्रोत और प्रारूप",
+              "description": "CSV, JSON, API और डेटाबेस जैसे विभिन्न डेटा स्रोतों और प्रारूपों को समझें",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "pandas रीड फ़ंक्शन",
+                "DataFrames"
+              ]
+            },
+            "ar": {
+              "name": "مصادر البيانات وتنسيقات الملفات",
+              "description": "تعرّف على مصادر البيانات المختلفة — ملفات CSV وJSON وقواعد البيانات وواجهات API — وكيفية تحميلها في بايثون.",
+              "keyConcepts": [
+                "CSV",
+                "Excel",
+                "JSON",
+                "دوال القراءة في pandas",
+                "DataFrames"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "CSV",
+            "Excel",
+            "JSON",
+            "pandas read functions",
+            "DataFrames"
+          ]
+        },
+        {
+          "id": "pandas-dataframes",
+          "translations": {
+            "en": {
+              "name": "Pandas DataFrames",
+              "description": "Master the primary data structure in pandas for storing, selecting, filtering, and transforming tabular data",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "indexing",
+                "loc and iloc",
+                "filtering rows"
+              ]
+            },
+            "ru": {
+              "name": "DataFrame в pandas",
+              "description": "Освойте основную структуру данных pandas для хранения, выбора, фильтрации и преобразования табличных данных",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "индексация",
+                "loc и iloc",
+                "фильтрация строк"
+              ]
+            },
+            "zh": {
+              "name": "Pandas DataFrame",
+              "description": "掌握pandas中用于存储、选择、过滤和转换表格数据的主要数据结构",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "索引",
+                "loc和iloc",
+                "行过滤"
+              ]
+            },
+            "es": {
+              "name": "DataFrames de Pandas",
+              "description": "Domine la estructura de datos principal de pandas para almacenar, seleccionar, filtrar y transformar datos tabulares",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "indexación",
+                "loc e iloc",
+                "filtrado de filas"
+              ]
+            },
+            "de": {
+              "name": "Pandas DataFrames",
+              "description": "Nutzen Sie Pandas DataFrames als zentrale Datenstruktur für die Analyse",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "Indexierung",
+                "loc und iloc",
+                "Zeilenfilterung"
+              ]
+            },
+            "fr": {
+              "name": "Les DataFrames pandas",
+              "description": "Les opérations fondamentales avec les DataFrames pandas : sélection, filtrage, indexation et manipulation des données tabulaires",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "indexation",
+                "loc et iloc",
+                "filtrage des lignes"
+              ]
+            },
+            "ja": {
+              "name": "PandasのDataFrame",
+              "description": "Pandasの主要データ構造であるDataFrameの格納・選択・フィルタリング・操作方法を習得する",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "インデックス操作",
+                "locとiloc",
+                "行のフィルタリング"
+              ]
+            },
+            "cs": {
+              "name": "Pandas DataFrames",
+              "description": "Osvojte si hlavní datovou strukturu v pandas pro ukládání, výběr, filtrování a transformaci tabulkových dat",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "indexování",
+                "loc a iloc",
+                "filtrování řádků"
+              ]
+            },
+            "hi": {
+              "name": "Pandas डेटाफ़्रेम",
+              "description": "Pandas DataFrames का उपयोग करके डेटा लोड करना, निरीक्षण करना और हेरफेर करना सीखें",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "इंडेक्सिंग",
+                "loc और iloc",
+                "पंक्ति फ़िल्टरिंग"
+              ]
+            },
+            "ar": {
+              "name": "إطارات بيانات Pandas",
+              "description": "أتقن التعامل مع إطارات بيانات Pandas بما في ذلك الاختيار والتصفية والفرز والدمج والتحويل.",
+              "keyConcepts": [
+                "DataFrame",
+                "Series",
+                "الفهرسة",
+                "loc وiloc",
+                "تصفية الصفوف"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "DataFrame",
+            "Series",
+            "indexing",
+            "loc and iloc",
+            "filtering rows"
+          ]
+        },
+        {
+          "id": "handling-missing-data",
+          "translations": {
+            "en": {
+              "name": "Handling Missing Data",
+              "description": "Detect, analyze, and address missing values using deletion, imputation, and interpolation techniques",
+              "keyConcepts": [
+                "NaN values",
+                "dropna",
+                "fillna",
+                "imputation",
+                "isnull"
+              ]
+            },
+            "ru": {
+              "name": "Обработка пропущенных данных",
+              "description": "Обнаруживайте, анализируйте и обрабатывайте пропущенные значения с помощью удаления, импутации и интерполяции",
+              "keyConcepts": [
+                "значения NaN",
+                "dropna",
+                "fillna",
+                "импутация",
+                "isnull"
+              ]
+            },
+            "zh": {
+              "name": "处理缺失数据",
+              "description": "使用删除、插补和插值技术检测、分析和处理缺失值",
+              "keyConcepts": [
+                "NaN值",
+                "dropna",
+                "fillna",
+                "缺失值填补",
+                "isnull"
+              ]
+            },
+            "es": {
+              "name": "Manejo de datos faltantes",
+              "description": "Detecte, analice y aborde valores faltantes utilizando técnicas de eliminación, imputación e interpolación",
+              "keyConcepts": [
+                "valores NaN",
+                "dropna",
+                "fillna",
+                "imputación",
+                "isnull"
+              ]
+            },
+            "de": {
+              "name": "Umgang mit fehlenden Daten",
+              "description": "Erkennen und behandeln Sie fehlende Werte durch Imputation oder Ausschluss",
+              "keyConcepts": [
+                "NaN-Werte",
+                "dropna",
+                "fillna",
+                "Imputation",
+                "isnull"
+              ]
+            },
+            "fr": {
+              "name": "Gestion des données manquantes",
+              "description": "Les stratégies de détection et de traitement des valeurs manquantes : suppression, imputation par la moyenne, la médiane ou des méthodes avancées",
+              "keyConcepts": [
+                "valeurs NaN",
+                "dropna",
+                "fillna",
+                "imputation",
+                "isnull"
+              ]
+            },
+            "ja": {
+              "name": "欠損データの処理",
+              "description": "欠損値の検出・分析・対処法として削除、補完、補間などの手法を学ぶ",
+              "keyConcepts": [
+                "NaN値",
+                "dropna",
+                "fillna",
+                "欠損値補完",
+                "isnull"
+              ]
+            },
+            "cs": {
+              "name": "Zacházení s chybějícími daty",
+              "description": "Detekujte, analyzujte a řešte chybějící hodnoty pomocí technik mazání, imputace a interpolace",
+              "keyConcepts": [
+                "hodnoty NaN",
+                "dropna",
+                "fillna",
+                "imputace",
+                "isnull"
+              ]
+            },
+            "hi": {
+              "name": "लापता डेटा का प्रबंधन",
+              "description": "लापता मानों की पहचान, विश्लेषण और उपचार की तकनीकें सीखें",
+              "keyConcepts": [
+                "NaN मान",
+                "dropna",
+                "fillna",
+                "प्रतिस्थापन",
+                "isnull"
+              ]
+            },
+            "ar": {
+              "name": "معالجة البيانات المفقودة",
+              "description": "تعلّم استراتيجيات التعامل مع البيانات المفقودة بما في ذلك الكشف والحذف والاستكمال باستخدام تقنيات مختلفة.",
+              "keyConcepts": [
+                "قيم NaN",
+                "dropna",
+                "fillna",
+                "التعويض",
+                "isnull"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "NaN values",
+            "dropna",
+            "fillna",
+            "imputation",
+            "isnull"
+          ]
+        },
+        {
+          "id": "data-cleaning-transformation",
+          "translations": {
+            "en": {
+              "name": "Data Cleaning & Transformation",
+              "description": "Rename columns, fix data types, remove duplicates, and reshape data to prepare it for analysis",
+              "keyConcepts": [
+                "rename columns",
+                "astype",
+                "drop_duplicates",
+                "string methods",
+                "merge and concat"
+              ]
+            },
+            "ru": {
+              "name": "Очистка и преобразование данных",
+              "description": "Переименовывайте столбцы, исправляйте типы данных, удаляйте дубликаты и преобразовывайте данные для подготовки к анализу",
+              "keyConcepts": [
+                "переименование столбцов",
+                "astype",
+                "drop_duplicates",
+                "строковые методы",
+                "merge и concat"
+              ]
+            },
+            "zh": {
+              "name": "数据清洗与转换",
+              "description": "重命名列、修正数据类型、删除重复项并重塑数据以准备分析",
+              "keyConcepts": [
+                "重命名列",
+                "astype",
+                "drop_duplicates",
+                "字符串方法",
+                "merge和concat"
+              ]
+            },
+            "es": {
+              "name": "Limpieza y transformación de datos",
+              "description": "Renombre columnas, corrija tipos de datos, elimine duplicados y reestructure los datos para prepararlos para el análisis",
+              "keyConcepts": [
+                "renombrar columnas",
+                "astype",
+                "drop_duplicates",
+                "métodos de cadena",
+                "merge y concat"
+              ]
+            },
+            "de": {
+              "name": "Datenbereinigung und -transformation",
+              "description": "Bereinigen, transformieren und standardisieren Sie Rohdaten für die Analyse",
+              "keyConcepts": [
+                "Spalten umbenennen",
+                "astype",
+                "drop_duplicates",
+                "String-Methoden",
+                "merge und concat"
+              ]
+            },
+            "fr": {
+              "name": "Nettoyage et transformation des données",
+              "description": "Les techniques de nettoyage : correction des types, suppression des doublons, standardisation des formats et transformation des variables",
+              "keyConcepts": [
+                "renommer les colonnes",
+                "astype",
+                "drop_duplicates",
+                "méthodes de chaîne",
+                "merge et concat"
+              ]
+            },
+            "ja": {
+              "name": "データのクリーニングと変換",
+              "description": "列名の変更、データ型の修正、重複の削除、データの整形など前処理技法を学ぶ",
+              "keyConcepts": [
+                "列名の変更",
+                "astype",
+                "drop_duplicates",
+                "文字列メソッド",
+                "mergeとconcat"
+              ]
+            },
+            "cs": {
+              "name": "Čištění a transformace dat",
+              "description": "Přejmenujte sloupce, opravte datové typy, odstraňte duplicity a přestrukturujte data k přípravě na analýzu",
+              "keyConcepts": [
+                "přejmenování sloupců",
+                "astype",
+                "drop_duplicates",
+                "řetězcové metody",
+                "merge a concat"
+              ]
+            },
+            "hi": {
+              "name": "डेटा सफ़ाई और रूपांतरण",
+              "description": "डेटा प्रकार रूपांतरण, डुप्लिकेट हटाना और डेटा सामान्यीकरण सीखें",
+              "keyConcepts": [
+                "कॉलम का नाम बदलना",
+                "astype",
+                "drop_duplicates",
+                "स्ट्रिंग विधियाँ",
+                "merge और concat"
+              ]
+            },
+            "ar": {
+              "name": "تنظيف البيانات وتحويلها",
+              "description": "طبّق تقنيات تنظيف البيانات مثل معالجة القيم الشاذة وتوحيد التنسيقات وهندسة المتغيرات الجديدة.",
+              "keyConcepts": [
+                "إعادة تسمية الأعمدة",
+                "astype",
+                "drop_duplicates",
+                "طرق النصوص",
+                "merge وconcat"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "rename columns",
+            "astype",
+            "drop_duplicates",
+            "string methods",
+            "merge and concat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exploratory-data-analysis",
+      "translations": {
+        "en": {
+          "name": "Exploratory Data Analysis",
+          "description": "Investigate datasets through summary statistics, distributions, and relationships to uncover patterns and anomalies"
+        },
+        "ru": {
+          "name": "Разведочный анализ данных",
+          "description": "Исследуйте наборы данных с помощью описательной статистики, распределений и взаимосвязей для выявления закономерностей и аномалий"
+        },
+        "zh": {
+          "name": "探索性数据分析",
+          "description": "通过汇总统计、分布和关系研究数据集，发现模式和异常"
+        },
+        "es": {
+          "name": "Análisis exploratorio de datos",
+          "description": "Investigue conjuntos de datos mediante estadísticas descriptivas, distribuciones y relaciones para descubrir patrones y anomalías"
+        },
+        "de": {
+          "name": "Explorative Datenanalyse",
+          "description": "Erlernen Sie einen systematischen Ansatz, um Datensätze zu untersuchen, Muster zu erkennen und Hypothesen zu formulieren, bevor formale Modelle erstellt werden"
+        },
+        "fr": {
+          "name": "Analyse exploratoire des données",
+          "description": "Les techniques d'exploration des données pour comprendre leurs distributions, leurs relations et identifier les tendances avant la modélisation"
+        },
+        "ja": {
+          "name": "探索的データ分析",
+          "description": "要約統計量、分布、変数間の関係性を通じてデータセットを調査し、パターンや異常値を発見する"
+        },
+        "cs": {
+          "name": "Průzkumová analýza dat",
+          "description": "Zkoumejte datové sady pomocí souhrnných statistik, distribucí a vztahů k odhalení vzorců a anomálií"
+        },
+        "hi": {
+          "name": "अन्वेषणात्मक डेटा विश्लेषण",
+          "description": "सांख्यिकीय सारांश और विज़ुअलाइज़ेशन के माध्यम से डेटा पैटर्न खोजें"
+        },
+        "ar": {
+          "name": "التحليل الاستكشافي للبيانات",
+          "description": "استخدم الإحصاء الوصفي والتمثيلات البيانية لفهم البيانات واكتشاف الأنماط والعلاقات"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "descriptive-statistics",
+          "translations": {
+            "en": {
+              "name": "Descriptive Statistics",
+              "description": "Summarize datasets using measures of central tendency, spread, and shape such as mean, median, and standard deviation",
+              "keyConcepts": [
+                "mean",
+                "median",
+                "mode",
+                "standard deviation",
+                "variance",
+                "percentiles"
+              ]
+            },
+            "ru": {
+              "name": "Описательная статистика",
+              "description": "Обобщите наборы данных с помощью мер центральной тенденции, разброса и формы, таких как среднее, медиана и стандартное отклонение",
+              "keyConcepts": [
+                "среднее арифметическое",
+                "медиана",
+                "мода",
+                "стандартное отклонение",
+                "дисперсия",
+                "перцентили"
+              ]
+            },
+            "zh": {
+              "name": "描述性统计",
+              "description": "使用集中趋势、离散度和分布形态的度量（如均值、中位数和标准差）来汇总数据集",
+              "keyConcepts": [
+                "均值",
+                "中位数",
+                "众数",
+                "标准差",
+                "方差",
+                "百分位数"
+              ]
+            },
+            "es": {
+              "name": "Estadística descriptiva",
+              "description": "Resuma conjuntos de datos usando medidas de tendencia central, dispersión y forma, como la media, la mediana y la desviación estándar",
+              "keyConcepts": [
+                "media",
+                "mediana",
+                "moda",
+                "desviación estándar",
+                "varianza",
+                "percentiles"
+              ]
+            },
+            "de": {
+              "name": "Deskriptive Statistik",
+              "description": "Berechnen Sie Lagemaße, Streuungsmaße und Zusammenfassungsstatistiken",
+              "keyConcepts": [
+                "Mittelwert",
+                "Median",
+                "Modus",
+                "Standardabweichung",
+                "Varianz",
+                "Perzentile"
+              ]
+            },
+            "fr": {
+              "name": "Statistiques descriptives",
+              "description": "Les mesures de tendance centrale (moyenne, médiane, mode), de dispersion (écart-type, variance) et de forme pour résumer les caractéristiques des données",
+              "keyConcepts": [
+                "moyenne",
+                "médiane",
+                "mode",
+                "écart-type",
+                "variance",
+                "percentiles"
+              ]
+            },
+            "ja": {
+              "name": "記述統計",
+              "description": "平均、中央値、標準偏差、歪度などの代表値と散布度を用いてデータセットを要約する",
+              "keyConcepts": [
+                "平均値",
+                "中央値",
+                "最頻値",
+                "標準偏差",
+                "分散",
+                "百分位数"
+              ]
+            },
+            "cs": {
+              "name": "Deskriptivní statistika",
+              "description": "Shrňte datové sady pomocí měr polohy, variability a tvaru jako průměr, medián a směrodatná odchylka",
+              "keyConcepts": [
+                "průměr",
+                "medián",
+                "modus",
+                "směrodatná odchylka",
+                "rozptyl",
+                "percentily"
+              ]
+            },
+            "hi": {
+              "name": "वर्णनात्मक सांख्यिकी",
+              "description": "केंद्रीय प्रवृत्ति, विचरण और डेटा वितरण के माप सीखें",
+              "keyConcepts": [
+                "माध्य",
+                "मध्यिका",
+                "बहुलक",
+                "मानक विचलन",
+                "प्रसरण",
+                "शतमक"
+              ]
+            },
+            "ar": {
+              "name": "الإحصاء الوصفي",
+              "description": "احسب وفسّر مقاييس النزعة المركزية والتشتت بما في ذلك المتوسط والوسيط والانحراف المعياري والمئينات.",
+              "keyConcepts": [
+                "المتوسط الحسابي",
+                "الوسيط",
+                "المنوال",
+                "الانحراف المعياري",
+                "التباين",
+                "المئويات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "mean",
+            "median",
+            "mode",
+            "standard deviation",
+            "variance",
+            "percentiles"
+          ]
+        },
+        {
+          "id": "distributions-histograms",
+          "translations": {
+            "en": {
+              "name": "Distributions & Histograms",
+              "description": "Analyze how data values are spread using frequency distributions, histograms, and density plots",
+              "keyConcepts": [
+                "frequency distribution",
+                "histogram",
+                "normal distribution",
+                "skewness",
+                "kurtosis"
+              ]
+            },
+            "ru": {
+              "name": "Распределения и гистограммы",
+              "description": "Анализируйте распределение значений данных с помощью частотных распределений, гистограмм и графиков плотности",
+              "keyConcepts": [
+                "частотное распределение",
+                "гистограмма",
+                "нормальное распределение",
+                "асимметрия",
+                "эксцесс"
+              ]
+            },
+            "zh": {
+              "name": "分布与直方图",
+              "description": "使用频率分布、直方图和密度图分析数据值的分布情况",
+              "keyConcepts": [
+                "频率分布",
+                "直方图",
+                "正态分布",
+                "偏度",
+                "峰度"
+              ]
+            },
+            "es": {
+              "name": "Distribuciones e histogramas",
+              "description": "Analice cómo se distribuyen los valores de los datos mediante distribuciones de frecuencia, histogramas y gráficos de densidad",
+              "keyConcepts": [
+                "distribución de frecuencias",
+                "histograma",
+                "distribución normal",
+                "asimetría",
+                "curtosis"
+              ]
+            },
+            "de": {
+              "name": "Verteilungen und Histogramme",
+              "description": "Visualisieren und verstehen Sie statistische Verteilungen Ihrer Daten",
+              "keyConcepts": [
+                "Häufigkeitsverteilung",
+                "Histogramm",
+                "Normalverteilung",
+                "Schiefe",
+                "Kurtosis"
+              ]
+            },
+            "fr": {
+              "name": "Distributions et histogrammes",
+              "description": "La compréhension des distributions de données par les histogrammes, la distribution normale et l'identification des asymétries et des valeurs aberrantes",
+              "keyConcepts": [
+                "distribution de fréquences",
+                "histogramme",
+                "distribution normale",
+                "asymétrie",
+                "kurtosis"
+              ]
+            },
+            "ja": {
+              "name": "分布とヒストグラム",
+              "description": "度数分布、ヒストグラム、密度プロットを用いてデータ値の分布状況を分析する",
+              "keyConcepts": [
+                "度数分布",
+                "ヒストグラム",
+                "正規分布",
+                "歪度",
+                "尖度"
+              ]
+            },
+            "cs": {
+              "name": "Distribuce a histogramy",
+              "description": "Analyzujte rozložení hodnot dat pomocí frekvenčních distribucí, histogramů a hustotních grafů",
+              "keyConcepts": [
+                "frekvenční rozdělení",
+                "histogram",
+                "normální rozdělení",
+                "šikmost",
+                "špičatost"
+              ]
+            },
+            "hi": {
+              "name": "वितरण और हिस्टोग्राम",
+              "description": "डेटा वितरण, हिस्टोग्राम और सामान्य वितरण को समझें",
+              "keyConcepts": [
+                "आवृत्ति वितरण",
+                "हिस्टोग्राम",
+                "सामान्य वितरण",
+                "विषमता",
+                "कुर्टोसिस"
+              ]
+            },
+            "ar": {
+              "name": "التوزيعات والمدرجات التكرارية",
+              "description": "استكشف أشكال توزيعات البيانات وتحقق من التماثل والالتواء والتفرطح باستخدام المدرجات التكرارية.",
+              "keyConcepts": [
+                "التوزيع التكراري",
+                "المدرج التكراري",
+                "التوزيع الطبيعي",
+                "الالتواء",
+                "التفرطح"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "frequency distribution",
+            "histogram",
+            "normal distribution",
+            "skewness",
+            "kurtosis"
+          ]
+        },
+        {
+          "id": "correlation-relationships",
+          "translations": {
+            "en": {
+              "name": "Correlation & Relationships",
+              "description": "Measure the strength and direction of relationships between variables using correlation coefficients and scatter plots",
+              "keyConcepts": [
+                "Pearson correlation",
+                "scatter plots",
+                "positive correlation",
+                "negative correlation",
+                "correlation matrix"
+              ]
+            },
+            "ru": {
+              "name": "Корреляция и взаимосвязи",
+              "description": "Измеряйте силу и направление взаимосвязей между переменными с помощью коэффициентов корреляции и диаграмм рассеяния",
+              "keyConcepts": [
+                "корреляция Пирсона",
+                "диаграммы рассеяния",
+                "положительная корреляция",
+                "отрицательная корреляция",
+                "корреляционная матрица"
+              ]
+            },
+            "zh": {
+              "name": "相关性与关系",
+              "description": "使用相关系数和散点图衡量变量之间关系的强度和方向",
+              "keyConcepts": [
+                "皮尔逊相关系数",
+                "散点图",
+                "正相关",
+                "负相关",
+                "相关矩阵"
+              ]
+            },
+            "es": {
+              "name": "Correlación y relaciones",
+              "description": "Mida la fuerza y dirección de las relaciones entre variables mediante coeficientes de correlación y diagramas de dispersión",
+              "keyConcepts": [
+                "correlación de Pearson",
+                "gráficos de dispersión",
+                "correlación positiva",
+                "correlación negativa",
+                "matriz de correlación"
+              ]
+            },
+            "de": {
+              "name": "Korrelation und Zusammenhänge",
+              "description": "Erkennen und quantifizieren Sie Beziehungen zwischen Variablen",
+              "keyConcepts": [
+                "Pearson-Korrelation",
+                "Streudiagramme",
+                "positive Korrelation",
+                "negative Korrelation",
+                "Korrelationsmatrix"
+              ]
+            },
+            "fr": {
+              "name": "Corrélation et relations",
+              "description": "L'analyse des relations entre variables par les coefficients de corrélation, les nuages de points et les matrices de corrélation",
+              "keyConcepts": [
+                "corrélation de Pearson",
+                "nuages de points",
+                "corrélation positive",
+                "corrélation négative",
+                "matrice de corrélation"
+              ]
+            },
+            "ja": {
+              "name": "相関と変数間の関係",
+              "description": "相関係数、散布図、ヒートマップを用いて変数間の関係の強さと方向を測定する",
+              "keyConcepts": [
+                "ピアソン相関係数",
+                "散布図",
+                "正の相関",
+                "負の相関",
+                "相関行列"
+              ]
+            },
+            "cs": {
+              "name": "Korelace a vztahy",
+              "description": "Měřte sílu a směr vztahů mezi proměnnými pomocí korelačních koeficientů a bodových grafů",
+              "keyConcepts": [
+                "Pearsonova korelace",
+                "bodové grafy",
+                "pozitivní korelace",
+                "negativní korelace",
+                "korelační matice"
+              ]
+            },
+            "hi": {
+              "name": "सहसंबंध और संबंध",
+              "description": "चरों के बीच सहसंबंध की गणना और व्याख्या करना सीखें",
+              "keyConcepts": [
+                "पियर्सन सहसंबंध",
+                "प्रकीर्ण आरेख",
+                "धनात्मक सहसंबंध",
+                "ऋणात्मक सहसंबंध",
+                "सहसंबंध मैट्रिक्स"
+              ]
+            },
+            "ar": {
+              "name": "الارتباط والعلاقات",
+              "description": "احسب معاملات الارتباط واستكشف العلاقات بين المتغيرات باستخدام مخططات التشتت ومصفوفات الارتباط.",
+              "keyConcepts": [
+                "ارتباط بيرسون",
+                "مخططات التشتت",
+                "الارتباط الموجب",
+                "الارتباط السالب",
+                "مصفوفة الارتباط"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Pearson correlation",
+            "scatter plots",
+            "positive correlation",
+            "negative correlation",
+            "correlation matrix"
+          ]
+        },
+        {
+          "id": "grouping-aggregation",
+          "translations": {
+            "en": {
+              "name": "Grouping & Aggregation",
+              "description": "Segment data into groups and compute aggregate metrics using pandas groupby operations and pivot tables",
+              "keyConcepts": [
+                "groupby",
+                "aggregate functions",
+                "pivot tables",
+                "crosstab",
+                "multi-index"
+              ]
+            },
+            "ru": {
+              "name": "Группировка и агрегация",
+              "description": "Сегментируйте данные на группы и вычисляйте агрегатные метрики с помощью операций groupby и сводных таблиц pandas",
+              "keyConcepts": [
+                "groupby",
+                "агрегатные функции",
+                "сводные таблицы",
+                "crosstab",
+                "мультииндекс"
+              ]
+            },
+            "zh": {
+              "name": "分组与聚合",
+              "description": "使用pandas的groupby操作和透视表将数据分组并计算聚合指标",
+              "keyConcepts": [
+                "groupby",
+                "聚合函数",
+                "数据透视表",
+                "交叉表",
+                "多级索引"
+              ]
+            },
+            "es": {
+              "name": "Agrupación y agregación",
+              "description": "Segmente datos en grupos y calcule métricas agregadas usando operaciones groupby y tablas dinámicas de pandas",
+              "keyConcepts": [
+                "groupby",
+                "funciones de agregación",
+                "tablas dinámicas",
+                "tabla cruzada",
+                "multi-índice"
+              ]
+            },
+            "de": {
+              "name": "Gruppierung und Aggregation",
+              "description": "Fassen Sie Daten mit GroupBy-Operationen und Aggregatfunktionen zusammen",
+              "keyConcepts": [
+                "groupby",
+                "Aggregatfunktionen",
+                "Pivot-Tabellen",
+                "Kreuztabelle",
+                "Multi-Index"
+              ]
+            },
+            "fr": {
+              "name": "Regroupement et agrégation",
+              "description": "L'utilisation de groupby et des opérations d'agrégation pour synthétiser les données et découvrir des tendances par catégories",
+              "keyConcepts": [
+                "groupby",
+                "fonctions d'agrégation",
+                "tableaux croisés dynamiques",
+                "tableau croisé",
+                "multi-index"
+              ]
+            },
+            "ja": {
+              "name": "グループ化と集計",
+              "description": "Pandasのgroupby操作を用いてデータをセグメント化し、集計指標を計算する方法を学ぶ",
+              "keyConcepts": [
+                "groupby",
+                "集約関数",
+                "ピボットテーブル",
+                "クロス集計",
+                "マルチインデックス"
+              ]
+            },
+            "cs": {
+              "name": "Seskupování a agregace",
+              "description": "Segmentujte data do skupin a počítejte agregované metriky pomocí operací groupby a kontingenčních tabulek v pandas",
+              "keyConcepts": [
+                "groupby",
+                "agregační funkce",
+                "kontingenční tabulky",
+                "křížová tabulka",
+                "víceúrovňový index"
+              ]
+            },
+            "hi": {
+              "name": "समूहन और एकत्रीकरण",
+              "description": "डेटा को समूहित करने और सारांश सांख्यिकी की गणना करने की तकनीकें सीखें",
+              "keyConcepts": [
+                "groupby",
+                "एकत्रीकरण फ़ंक्शन",
+                "पिवट टेबल",
+                "क्रॉसटैब",
+                "मल्टी-इंडेक्स"
+              ]
+            },
+            "ar": {
+              "name": "التجميع والتلخيص",
+              "description": "طبّق عمليات التجميع والتلخيص على البيانات باستخدام groupby والجداول المحورية لاستخلاص رؤى مفيدة.",
+              "keyConcepts": [
+                "groupby",
+                "دوال التجميع",
+                "الجداول المحورية",
+                "الجدول التقاطعي",
+                "الفهرس المتعدد"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "groupby",
+            "aggregate functions",
+            "pivot tables",
+            "crosstab",
+            "multi-index"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "translations": {
+        "en": {
+          "name": "Data Visualization",
+          "description": "Transform raw data into compelling visual stories using charts, plots, and interactive dashboards"
+        },
+        "ru": {
+          "name": "Визуализация данных",
+          "description": "Превращайте необработанные данные в убедительные визуальные истории с помощью диаграмм, графиков и интерактивных панелей"
+        },
+        "zh": {
+          "name": "数据可视化",
+          "description": "使用图表、绘图和交互式仪表板将原始数据转化为引人入胜的视觉故事"
+        },
+        "es": {
+          "name": "Visualización de datos",
+          "description": "Transforme datos brutos en relatos visuales persuasivos mediante gráficos, diagramas y paneles interactivos"
+        },
+        "de": {
+          "name": "Datenvisualisierung",
+          "description": "Erstellen Sie aussagekräftige Visualisierungen mit Matplotlib und Seaborn, um Muster aufzudecken und Erkenntnisse effektiv zu kommunizieren"
+        },
+        "fr": {
+          "name": "Visualisation des données",
+          "description": "La création de graphiques efficaces pour communiquer les résultats d'analyse, des fondamentaux de matplotlib aux visualisations interactives"
+        },
+        "ja": {
+          "name": "データ可視化",
+          "description": "チャート、プロット、インタラクティブな可視化を用いて、生データを説得力のある視覚的ストーリーに変換する"
+        },
+        "cs": {
+          "name": "Vizualizace dat",
+          "description": "Proměňte surová data v přesvědčivé vizuální příběhy pomocí grafů, diagramů a interaktivních dashboardů"
+        },
+        "hi": {
+          "name": "डेटा विज़ुअलाइज़ेशन",
+          "description": "प्रभावी डेटा विज़ुअलाइज़ेशन के सिद्धांत और Python उपकरण सीखें"
+        },
+        "ar": {
+          "name": "تمثيل البيانات بيانياً",
+          "description": "أتقن إنشاء تمثيلات بيانية فعّالة وجذابة باستخدام Matplotlib وSeaborn مع اتباع أفضل الممارسات"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "matplotlib-basics",
+          "translations": {
+            "en": {
+              "name": "Matplotlib Fundamentals",
+              "description": "Create basic charts and plots using Matplotlib, Python's foundational plotting library",
+              "keyConcepts": [
+                "figure and axes",
+                "plot types",
+                "labels and titles",
+                "plt.show"
+              ]
+            },
+            "ru": {
+              "name": "Основы Matplotlib",
+              "description": "Создавайте базовые диаграммы и графики с помощью Matplotlib — основной библиотеки визуализации Python",
+              "keyConcepts": [
+                "figure и axes",
+                "типы графиков",
+                "подписи и заголовки",
+                "plt.show"
+              ]
+            },
+            "zh": {
+              "name": "Matplotlib基础",
+              "description": "使用Python的基础绘图库Matplotlib创建基本图表和绘图",
+              "keyConcepts": [
+                "figure和axes",
+                "图表类型",
+                "标签和标题",
+                "plt.show"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de Matplotlib",
+              "description": "Cree gráficos y diagramas básicos con Matplotlib, la biblioteca de visualización fundamental de Python",
+              "keyConcepts": [
+                "figure y axes",
+                "tipos de gráficos",
+                "etiquetas y títulos",
+                "plt.show"
+              ]
+            },
+            "de": {
+              "name": "Matplotlib-Grundlagen",
+              "description": "Erlernen Sie die Kernkonzepte von Matplotlib – Abbildungen, Achsen und Diagrammtypen – für die Erstellung vollständig anpassbarer statistischer Grafiken",
+              "keyConcepts": [
+                "Figure und Axes",
+                "Diagrammtypen",
+                "Beschriftungen und Titel",
+                "plt.show"
+              ]
+            },
+            "fr": {
+              "name": "Fondamentaux de matplotlib",
+              "description": "Les bases de la bibliothèque matplotlib : création de graphiques, personnalisation des axes, titres, légendes et sauvegarde des figures",
+              "keyConcepts": [
+                "figure et axes",
+                "types de graphiques",
+                "étiquettes et titres",
+                "plt.show"
+              ]
+            },
+            "ja": {
+              "name": "Matplotlibの基礎",
+              "description": "Pythonの基盤的なプロットライブラリであるMatplotlibを用いた基本的なチャートの作成方法を学ぶ",
+              "keyConcepts": [
+                "figureとaxes",
+                "プロットの種類",
+                "ラベルとタイトル",
+                "plt.show"
+              ]
+            },
+            "cs": {
+              "name": "Základy Matplotlib",
+              "description": "Vytvářejte základní grafy a diagramy pomocí Matplotlib, základní vykreslovací knihovny Pythonu",
+              "keyConcepts": [
+                "figure a axes",
+                "typy grafů",
+                "popisky a titulky",
+                "plt.show"
+              ]
+            },
+            "hi": {
+              "name": "Matplotlib की मूल बातें",
+              "description": "Matplotlib का उपयोग करके बुनियादी चार्ट और ग्राफ़ बनाना सीखें",
+              "keyConcepts": [
+                "figure और axes",
+                "प्लॉट प्रकार",
+                "लेबल और शीर्षक",
+                "plt.show"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات Matplotlib",
+              "description": "تعلّم أساسيات مكتبة Matplotlib لإنشاء الرسوم البيانية والتحكم في عناصرها من محاور وعناوين وألوان.",
+              "keyConcepts": [
+                "figure وaxes",
+                "أنواع الرسوم البيانية",
+                "التسميات والعناوين",
+                "plt.show"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "figure and axes",
+            "plot types",
+            "labels and titles",
+            "plt.show"
+          ]
+        },
+        {
+          "id": "chart-types",
+          "translations": {
+            "en": {
+              "name": "Chart Types & When to Use Them",
+              "description": "Choose the right visualization for your data, from bar charts and line plots to box plots and heatmaps",
+              "keyConcepts": [
+                "bar charts",
+                "line plots",
+                "pie charts",
+                "box plots",
+                "heatmaps"
+              ]
+            },
+            "ru": {
+              "name": "Типы диаграмм и их применение",
+              "description": "Выбирайте правильную визуализацию для ваших данных — от столбчатых и линейных графиков до ящиков с усами и тепловых карт",
+              "keyConcepts": [
+                "столбчатые диаграммы",
+                "линейные графики",
+                "круговые диаграммы",
+                "ящичковые диаграммы",
+                "тепловые карты"
+              ]
+            },
+            "zh": {
+              "name": "图表类型及其适用场景",
+              "description": "为您的数据选择合适的可视化方式，从柱状图和折线图到箱线图和热力图",
+              "keyConcepts": [
+                "柱状图",
+                "折线图",
+                "饼图",
+                "箱线图",
+                "热力图"
+              ]
+            },
+            "es": {
+              "name": "Tipos de gráficos y cuándo usarlos",
+              "description": "Elija la visualización adecuada para sus datos, desde gráficos de barras y líneas hasta diagramas de caja y mapas de calor",
+              "keyConcepts": [
+                "gráficos de barras",
+                "gráficos de líneas",
+                "gráficos circulares",
+                "diagramas de caja",
+                "mapas de calor"
+              ]
+            },
+            "de": {
+              "name": "Diagrammtypen und ihre Verwendung",
+              "description": "Wählen Sie das passende Diagramm für verschiedene Datenarten und Fragestellungen",
+              "keyConcepts": [
+                "Balkendiagramme",
+                "Liniendiagramme",
+                "Kreisdiagramme",
+                "Boxplots",
+                "Heatmaps"
+              ]
+            },
+            "fr": {
+              "name": "Types de graphiques et leurs usages",
+              "description": "Le choix du type de graphique adapté aux données : barres, lignes, secteurs, boîtes à moustaches et nuages de points selon l'objectif analytique",
+              "keyConcepts": [
+                "diagrammes en barres",
+                "courbes",
+                "diagrammes circulaires",
+                "boîtes à moustaches",
+                "cartes de chaleur"
+              ]
+            },
+            "ja": {
+              "name": "グラフの種類と使い分け",
+              "description": "棒グラフ、折れ線グラフ、散布図、ヒートマップなど目的に応じた適切な可視化手法を選択する",
+              "keyConcepts": [
+                "棒グラフ",
+                "折れ線グラフ",
+                "円グラフ",
+                "箱ひげ図",
+                "ヒートマップ"
+              ]
+            },
+            "cs": {
+              "name": "Typy grafů a jejich použití",
+              "description": "Vyberte správnou vizualizaci pro vaše data, od sloupcových a čárových grafů po krabicové grafy a teplotní mapy",
+              "keyConcepts": [
+                "sloupcové grafy",
+                "čárové grafy",
+                "koláčové grafy",
+                "krabicové grafy",
+                "teplotní mapy"
+              ]
+            },
+            "hi": {
+              "name": "चार्ट के प्रकार",
+              "description": "विभिन्न डेटा प्रकारों के लिए उपयुक्त चार्ट प्रकार का चयन करना सीखें",
+              "keyConcepts": [
+                "बार चार्ट",
+                "लाइन प्लॉट",
+                "पाई चार्ट",
+                "बॉक्स प्लॉट",
+                "हीटमैप"
+              ]
+            },
+            "ar": {
+              "name": "أنواع الرسوم البيانية ومتى تستخدمها",
+              "description": "تعرّف على أنواع الرسوم البيانية المختلفة — الأعمدة والخطوط والدائرية والمساحية — وكيفية اختيار النوع المناسب لكل نوع من البيانات.",
+              "keyConcepts": [
+                "المخططات الشريطية",
+                "المخططات الخطية",
+                "المخططات الدائرية",
+                "مخططات الصندوق",
+                "الخرائط الحرارية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "bar charts",
+            "line plots",
+            "pie charts",
+            "box plots",
+            "heatmaps"
+          ]
+        },
+        {
+          "id": "seaborn-visualization",
+          "translations": {
+            "en": {
+              "name": "Seaborn for Statistical Plots",
+              "description": "Create publication-quality statistical visualizations with Seaborn's high-level interface built on Matplotlib",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "themes"
+              ]
+            },
+            "ru": {
+              "name": "Seaborn для статистических графиков",
+              "description": "Создавайте статистические визуализации публикационного качества с помощью высокоуровневого интерфейса Seaborn, построенного на Matplotlib",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "темы оформления"
+              ]
+            },
+            "zh": {
+              "name": "Seaborn统计绘图",
+              "description": "使用基于Matplotlib构建的Seaborn高级接口创建出版级质量的统计可视化",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "主题"
+              ]
+            },
+            "es": {
+              "name": "Seaborn para gráficos estadísticos",
+              "description": "Cree visualizaciones estadísticas de calidad profesional con la interfaz de alto nivel de Seaborn construida sobre Matplotlib",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "temas"
+              ]
+            },
+            "de": {
+              "name": "Seaborn für statistische Grafiken",
+              "description": "Erstellen Sie elegante statistische Visualisierungen mit der Seaborn-Bibliothek",
+              "keyConcepts": [
+                "Seaborn",
+                "Pairplot",
+                "Countplot",
+                "Violinplot",
+                "Themes"
+              ]
+            },
+            "fr": {
+              "name": "Seaborn pour les graphiques statistiques",
+              "description": "L'utilisation de seaborn pour créer des visualisations statistiques élégantes : cartes de chaleur, diagrammes en violon et graphiques de régression",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "thèmes"
+              ]
+            },
+            "ja": {
+              "name": "Seabornによる統計グラフ",
+              "description": "Seabornの高レベルインターフェースを用いた出版品質の統計的可視化の作成方法を学ぶ",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "テーマ"
+              ]
+            },
+            "cs": {
+              "name": "Seaborn pro statistické grafy",
+              "description": "Vytvářejte publikačně kvalitní statistické vizualizace pomocí vysokoúrovňového rozhraní Seaborn postaveného na Matplotlib",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "motivy"
+              ]
+            },
+            "hi": {
+              "name": "Seaborn विज़ुअलाइज़ेशन",
+              "description": "Seaborn लाइब्रेरी का उपयोग करके सांख्यिकीय विज़ुअलाइज़ेशन बनाना सीखें",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "थीम"
+              ]
+            },
+            "ar": {
+              "name": "Seaborn للرسوم الإحصائية",
+              "description": "استخدم مكتبة Seaborn لإنشاء رسوم إحصائية متقدمة مثل مخططات التوزيع والحرارة والأزواج.",
+              "keyConcepts": [
+                "Seaborn",
+                "pairplot",
+                "countplot",
+                "violinplot",
+                "السمات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Seaborn",
+            "pairplot",
+            "countplot",
+            "violinplot",
+            "themes"
+          ]
+        },
+        {
+          "id": "visualization-best-practices",
+          "translations": {
+            "en": {
+              "name": "Visualization Best Practices",
+              "description": "Apply principles of effective data communication, including clarity, honesty, and appropriate design choices",
+              "keyConcepts": [
+                "chart junk",
+                "data-ink ratio",
+                "color accessibility",
+                "misleading charts"
+              ]
+            },
+            "ru": {
+              "name": "Лучшие практики визуализации",
+              "description": "Применяйте принципы эффективной передачи данных, включая ясность, честность и уместные дизайнерские решения",
+              "keyConcepts": [
+                "визуальный мусор",
+                "соотношение данных и чернил",
+                "доступность цветов",
+                "вводящие в заблуждение графики"
+              ]
+            },
+            "zh": {
+              "name": "可视化最佳实践",
+              "description": "应用有效数据传达的原则，包括清晰性、诚实性和适当的设计选择",
+              "keyConcepts": [
+                "图表垃圾",
+                "数据墨水比",
+                "色彩无障碍",
+                "误导性图表"
+              ]
+            },
+            "es": {
+              "name": "Mejores prácticas de visualización",
+              "description": "Aplique principios de comunicación efectiva de datos, incluyendo claridad, honestidad y decisiones de diseño apropiadas",
+              "keyConcepts": [
+                "elementos decorativos innecesarios",
+                "relación datos-tinta",
+                "accesibilidad de colores",
+                "gráficos engañosos"
+              ]
+            },
+            "de": {
+              "name": "Best Practices der Datenvisualisierung",
+              "description": "Gestalten Sie klare, aussagekräftige und nicht irreführende Grafiken",
+              "keyConcepts": [
+                "Chartjunk",
+                "Daten-Tinten-Verhältnis",
+                "Farbzugänglichkeit",
+                "irreführende Diagramme"
+              ]
+            },
+            "fr": {
+              "name": "Bonnes pratiques de visualisation",
+              "description": "Les principes de conception de graphiques efficaces : clarté, honnêteté, choix des couleurs, rapport données/encre et accessibilité",
+              "keyConcepts": [
+                "surcharge graphique",
+                "ratio données-encre",
+                "accessibilité des couleurs",
+                "graphiques trompeurs"
+              ]
+            },
+            "ja": {
+              "name": "可視化のベストプラクティス",
+              "description": "明瞭さ、正確性、適切な配色選択など効果的なデータコミュニケーションの原則を適用する",
+              "keyConcepts": [
+                "チャートジャンク",
+                "データインク比",
+                "色のアクセシビリティ",
+                "誤解を招くグラフ"
+              ]
+            },
+            "cs": {
+              "name": "Osvědčené postupy vizualizace",
+              "description": "Aplikujte principy efektivní datové komunikace, včetně srozumitelnosti, poctivosti a vhodných designových rozhodnutí",
+              "keyConcepts": [
+                "vizuální šum",
+                "poměr dat a inkoustu",
+                "přístupnost barev",
+                "zavádějící grafy"
+              ]
+            },
+            "hi": {
+              "name": "विज़ुअलाइज़ेशन सर्वोत्तम प्रथाएँ",
+              "description": "प्रभावी, स्पष्ट और भ्रामक न होने वाले विज़ुअलाइज़ेशन बनाने के सिद्धांत सीखें",
+              "keyConcepts": [
+                "चार्ट जंक",
+                "डेटा-इंक अनुपात",
+                "रंग सुगम्यता",
+                "भ्रामक चार्ट"
+              ]
+            },
+            "ar": {
+              "name": "أفضل ممارسات التمثيل البياني",
+              "description": "طبّق مبادئ التصميم الفعّال للبيانات بما في ذلك البساطة والوضوح واختيار الألوان المناسبة وتجنب التشويه.",
+              "keyConcepts": [
+                "الزخرفة الزائدة في المخططات",
+                "نسبة البيانات إلى الحبر",
+                "إمكانية الوصول اللوني",
+                "المخططات المضللة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "chart junk",
+            "data-ink ratio",
+            "color accessibility",
+            "misleading charts"
+          ]
+        },
+        {
+          "id": "interactive-visualization",
+          "translations": {
+            "en": {
+              "name": "Interactive Visualizations",
+              "description": "Build interactive charts and dashboards using Plotly that allow users to explore data dynamically",
+              "keyConcepts": [
+                "Plotly",
+                "interactive plots",
+                "hover tooltips",
+                "zoom and pan"
+              ]
+            },
+            "ru": {
+              "name": "Интерактивные визуализации",
+              "description": "Создавайте интерактивные диаграммы и панели с помощью Plotly, позволяющие пользователям динамически исследовать данные",
+              "keyConcepts": [
+                "Plotly",
+                "интерактивные графики",
+                "всплывающие подсказки",
+                "масштабирование и панорамирование"
+              ]
+            },
+            "zh": {
+              "name": "交互式可视化",
+              "description": "使用Plotly构建交互式图表和仪表板，让用户能够动态探索数据",
+              "keyConcepts": [
+                "Plotly",
+                "交互式图表",
+                "悬停提示",
+                "缩放和平移"
+              ]
+            },
+            "es": {
+              "name": "Visualizaciones interactivas",
+              "description": "Construya gráficos y paneles interactivos con Plotly que permitan a los usuarios explorar datos de forma dinámica",
+              "keyConcepts": [
+                "Plotly",
+                "gráficos interactivos",
+                "información emergente al pasar",
+                "zoom y desplazamiento"
+              ]
+            },
+            "de": {
+              "name": "Interaktive Visualisierungen",
+              "description": "Erstellen Sie interaktive Dashboards und Grafiken mit Plotly und ähnlichen Tools",
+              "keyConcepts": [
+                "Plotly",
+                "interaktive Diagramme",
+                "Hover-Tooltips",
+                "Zoom und Schwenken"
+              ]
+            },
+            "fr": {
+              "name": "Visualisations interactives",
+              "description": "La création de graphiques interactifs avec Plotly et d'autres bibliothèques pour explorer les données dynamiquement et les partager en ligne",
+              "keyConcepts": [
+                "Plotly",
+                "graphiques interactifs",
+                "info-bulles au survol",
+                "zoom et panoramique"
+              ]
+            },
+            "ja": {
+              "name": "インタラクティブ可視化",
+              "description": "Plotlyを用いてユーザーがデータを自在に探索できるインタラクティブなグラフとダッシュボードを構築する",
+              "keyConcepts": [
+                "Plotly",
+                "インタラクティブプロット",
+                "ホバーツールチップ",
+                "ズームとパン"
+              ]
+            },
+            "cs": {
+              "name": "Interaktivní vizualizace",
+              "description": "Sestavujte interaktivní grafy a dashboardy pomocí Plotly, které uživatelům umožní dynamicky zkoumat data",
+              "keyConcepts": [
+                "Plotly",
+                "interaktivní grafy",
+                "popisky při najetí",
+                "přiblížení a posouvání"
+              ]
+            },
+            "hi": {
+              "name": "इंटरैक्टिव विज़ुअलाइज़ेशन",
+              "description": "Plotly और अन्य उपकरणों से इंटरैक्टिव विज़ुअलाइज़ेशन बनाना सीखें",
+              "keyConcepts": [
+                "Plotly",
+                "इंटरैक्टिव प्लॉट",
+                "होवर टूलटिप",
+                "ज़ूम और पैन"
+              ]
+            },
+            "ar": {
+              "name": "التمثيلات البيانية التفاعلية",
+              "description": "أنشئ رسوماً بيانية تفاعلية باستخدام مكتبات مثل Plotly وBokeh لاستكشاف البيانات بشكل ديناميكي.",
+              "keyConcepts": [
+                "Plotly",
+                "الرسوم البيانية التفاعلية",
+                "تلميحات التمرير",
+                "التكبير والتحريك"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Plotly",
+            "interactive plots",
+            "hover tooltips",
+            "zoom and pan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistical-modeling-regression",
+      "translations": {
+        "en": {
+          "name": "Statistical Modeling & Regression",
+          "description": "Apply statistical methods and regression analysis to model relationships in data and make predictions"
+        },
+        "ru": {
+          "name": "Статистическое моделирование и регрессия",
+          "description": "Применяйте статистические методы и регрессионный анализ для моделирования взаимосвязей в данных и прогнозирования"
+        },
+        "zh": {
+          "name": "统计建模与回归",
+          "description": "应用统计方法和回归分析来建模数据中的关系并进行预测"
+        },
+        "es": {
+          "name": "Modelado estadístico y regresión",
+          "description": "Aplique métodos estadísticos y análisis de regresión para modelar relaciones en los datos y realizar predicciones"
+        },
+        "de": {
+          "name": "Statistische Modellierung und Regression",
+          "description": "Lernen Sie statistische Grundlagen und Regressionsverfahren für prädiktive Analysen"
+        },
+        "fr": {
+          "name": "Modélisation statistique et régression",
+          "description": "Les fondements statistiques de la modélisation prédictive : probabilités, tests d'hypothèses, régression linéaire et évaluation des modèles"
+        },
+        "ja": {
+          "name": "統計モデリングと回帰分析",
+          "description": "統計的手法と回帰分析を用いてデータ内の関係をモデル化し、予測を行う"
+        },
+        "cs": {
+          "name": "Statistické modelování a regrese",
+          "description": "Aplikujte statistické metody a regresní analýzu k modelování vztahů v datech a vytváření predikcí"
+        },
+        "hi": {
+          "name": "सांख्यिकीय मॉडलिंग और प्रतिगमन",
+          "description": "प्रायिकता, परिकल्पना परीक्षण और प्रतिगमन विश्लेषण के सिद्धांत सीखें"
+        },
+        "ar": {
+          "name": "النمذجة الإحصائية والانحدار",
+          "description": "تعلّم أسس الاحتمالات واختبار الفرضيات والانحدار الخطي ومقاييس تقييم النماذج"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "probability-foundations",
+          "translations": {
+            "en": {
+              "name": "Probability Foundations",
+              "description": "Review essential probability concepts including distributions, expected values, and the central limit theorem",
+              "keyConcepts": [
+                "probability distributions",
+                "expected value",
+                "central limit theorem",
+                "normal distribution"
+              ]
+            },
+            "ru": {
+              "name": "Основы теории вероятностей",
+              "description": "Повторите основные концепции теории вероятностей, включая распределения, математическое ожидание и центральную предельную теорему",
+              "keyConcepts": [
+                "распределения вероятностей",
+                "математическое ожидание",
+                "центральная предельная теорема",
+                "нормальное распределение"
+              ]
+            },
+            "zh": {
+              "name": "概率基础",
+              "description": "回顾基本概率概念，包括分布、期望值和中心极限定理",
+              "keyConcepts": [
+                "概率分布",
+                "期望值",
+                "中心极限定理",
+                "正态分布"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de probabilidad",
+              "description": "Repase conceptos esenciales de probabilidad, incluyendo distribuciones, valor esperado y el teorema del límite central",
+              "keyConcepts": [
+                "distribuciones de probabilidad",
+                "valor esperado",
+                "teorema del límite central",
+                "distribución normal"
+              ]
+            },
+            "de": {
+              "name": "Wahrscheinlichkeitsrechnung",
+              "description": "Verstehen Sie die Grundlagen der Wahrscheinlichkeitstheorie für Data Science",
+              "keyConcepts": [
+                "Wahrscheinlichkeitsverteilungen",
+                "Erwartungswert",
+                "zentraler Grenzwertsatz",
+                "Normalverteilung"
+              ]
+            },
+            "fr": {
+              "name": "Fondements des probabilités",
+              "description": "Les bases du calcul des probabilités, les distributions discrètes et continues, et le théorème central limite comme fondement de l'inférence statistique",
+              "keyConcepts": [
+                "distributions de probabilité",
+                "espérance mathématique",
+                "théorème central limite",
+                "distribution normale"
+              ]
+            },
+            "ja": {
+              "name": "確率の基礎",
+              "description": "分布、期待値、独立性と条件付き確率など確率の基本概念を復習する",
+              "keyConcepts": [
+                "確率分布",
+                "期待値",
+                "中心極限定理",
+                "正規分布"
+              ]
+            },
+            "cs": {
+              "name": "Základy pravděpodobnosti",
+              "description": "Zopakujte si klíčové pojmy pravděpodobnosti včetně distribucí, očekávaných hodnot a centrální limitní věty",
+              "keyConcepts": [
+                "pravděpodobnostní rozdělení",
+                "střední hodnota",
+                "centrální limitní věta",
+                "normální rozdělení"
+              ]
+            },
+            "hi": {
+              "name": "प्रायिकता की नींव",
+              "description": "प्रायिकता सिद्धांत, प्रायिकता वितरण और बेज़ प्रमेय के मूल सिद्धांत सीखें",
+              "keyConcepts": [
+                "प्रायिकता वितरण",
+                "अपेक्षित मान",
+                "केंद्रीय सीमा प्रमेय",
+                "सामान्य वितरण"
+              ]
+            },
+            "ar": {
+              "name": "أسس الاحتمالات",
+              "description": "أتقن المفاهيم الأساسية في الاحتمالات بما في ذلك الاحتمال الشرطي ونظرية بايز والتوزيعات الاحتمالية الشائعة.",
+              "keyConcepts": [
+                "التوزيعات الاحتمالية",
+                "القيمة المتوقعة",
+                "نظرية النهاية المركزية",
+                "التوزيع الطبيعي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "probability distributions",
+            "expected value",
+            "central limit theorem",
+            "normal distribution"
+          ]
+        },
+        {
+          "id": "hypothesis-testing",
+          "translations": {
+            "en": {
+              "name": "Hypothesis Testing",
+              "description": "Formulate and test statistical hypotheses using p-values, significance levels, and confidence intervals",
+              "keyConcepts": [
+                "null hypothesis",
+                "alternative hypothesis",
+                "p-value",
+                "significance level",
+                "confidence interval"
+              ]
+            },
+            "ru": {
+              "name": "Проверка гипотез",
+              "description": "Формулируйте и проверяйте статистические гипотезы с помощью p-значений, уровней значимости и доверительных интервалов",
+              "keyConcepts": [
+                "нулевая гипотеза",
+                "альтернативная гипотеза",
+                "p-значение",
+                "уровень значимости",
+                "доверительный интервал"
+              ]
+            },
+            "zh": {
+              "name": "假设检验",
+              "description": "使用p值、显著性水平和置信区间来制定和检验统计假设",
+              "keyConcepts": [
+                "零假设",
+                "备择假设",
+                "p值",
+                "显著性水平",
+                "置信区间"
+              ]
+            },
+            "es": {
+              "name": "Prueba de hipótesis",
+              "description": "Formule y contraste hipótesis estadísticas usando valores p, niveles de significancia e intervalos de confianza",
+              "keyConcepts": [
+                "hipótesis nula",
+                "hipótesis alternativa",
+                "valor p",
+                "nivel de significancia",
+                "intervalo de confianza"
+              ]
+            },
+            "de": {
+              "name": "Hypothesentests",
+              "description": "Führen Sie statistische Tests durch, um Hypothesen über Ihre Daten zu überprüfen",
+              "keyConcepts": [
+                "Nullhypothese",
+                "Alternativhypothese",
+                "p-Wert",
+                "Signifikanzniveau",
+                "Konfidenzintervall"
+              ]
+            },
+            "fr": {
+              "name": "Tests d'hypothèses",
+              "description": "Le cadre formel des tests statistiques : hypothèse nulle et alternative, p-valeur, seuil de significativité et erreurs de type I et II",
+              "keyConcepts": [
+                "hypothèse nulle",
+                "hypothèse alternative",
+                "valeur p",
+                "seuil de signification",
+                "intervalle de confiance"
+              ]
+            },
+            "ja": {
+              "name": "仮説検定",
+              "description": "p値、有意水準、信頼区間を用いた統計的仮説の立て方と検定方法を学ぶ",
+              "keyConcepts": [
+                "帰無仮説",
+                "対立仮説",
+                "p値",
+                "有意水準",
+                "信頼区間"
+              ]
+            },
+            "cs": {
+              "name": "Testování hypotéz",
+              "description": "Formulujte a testujte statistické hypotézy pomocí p-hodnot, hladin významnosti a intervalů spolehlivosti",
+              "keyConcepts": [
+                "nulová hypotéza",
+                "alternativní hypotéza",
+                "p-hodnota",
+                "hladina významnosti",
+                "interval spolehlivosti"
+              ]
+            },
+            "hi": {
+              "name": "परिकल्पना परीक्षण",
+              "description": "परिकल्पना परीक्षण, p-मान और सांख्यिकीय सार्थकता को समझें",
+              "keyConcepts": [
+                "शून्य परिकल्पना",
+                "वैकल्पिक परिकल्पना",
+                "p-मान",
+                "सार्थकता स्तर",
+                "विश्वास अंतराल"
+              ]
+            },
+            "ar": {
+              "name": "اختبار الفرضيات",
+              "description": "تعلّم منهجية اختبار الفرضيات بما في ذلك فرضية العدم والفرضية البديلة ومستوى الدلالة والخطأ من النوعين الأول والثاني.",
+              "keyConcepts": [
+                "الفرضية الصفرية",
+                "الفرضية البديلة",
+                "قيمة p",
+                "مستوى الدلالة",
+                "فترة الثقة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "null hypothesis",
+            "alternative hypothesis",
+            "p-value",
+            "significance level",
+            "confidence interval"
+          ]
+        },
+        {
+          "id": "linear-regression",
+          "translations": {
+            "en": {
+              "name": "Linear Regression",
+              "description": "Fit a line to data to model the relationship between a dependent variable and one or more predictors",
+              "keyConcepts": [
+                "slope and intercept",
+                "least squares",
+                "R-squared",
+                "residuals",
+                "scikit-learn"
+              ]
+            },
+            "ru": {
+              "name": "Линейная регрессия",
+              "description": "Проведите линию через данные для моделирования зависимости между зависимой переменной и одним или несколькими предикторами",
+              "keyConcepts": [
+                "наклон и пересечение",
+                "метод наименьших квадратов",
+                "коэффициент детерминации",
+                "остатки",
+                "scikit-learn"
+              ]
+            },
+            "zh": {
+              "name": "线性回归",
+              "description": "拟合数据线以建模因变量与一个或多个预测变量之间的关系",
+              "keyConcepts": [
+                "斜率和截距",
+                "最小二乘法",
+                "决定系数",
+                "残差",
+                "scikit-learn"
+              ]
+            },
+            "es": {
+              "name": "Regresión lineal",
+              "description": "Ajuste una recta a los datos para modelar la relación entre una variable dependiente y uno o más predictores",
+              "keyConcepts": [
+                "pendiente e intercepto",
+                "mínimos cuadrados",
+                "R-cuadrado",
+                "residuos",
+                "scikit-learn"
+              ]
+            },
+            "de": {
+              "name": "Lineare Regression",
+              "description": "Modellieren Sie lineare Zusammenhänge und interpretieren Sie Regressionskoeffizienten",
+              "keyConcepts": [
+                "Steigung und Achsenabschnitt",
+                "Methode der kleinsten Quadrate",
+                "Bestimmtheitsmaß",
+                "Residuen",
+                "scikit-learn"
+              ]
+            },
+            "fr": {
+              "name": "Régression linéaire",
+              "description": "La modélisation de la relation entre variables par la droite des moindres carrés, l'interprétation des coefficients et les hypothèses du modèle",
+              "keyConcepts": [
+                "pente et ordonnée à l'origine",
+                "moindres carrés",
+                "coefficient de détermination",
+                "résidus",
+                "scikit-learn"
+              ]
+            },
+            "ja": {
+              "name": "線形回帰",
+              "description": "従属変数と独立変数の関係をモデル化する直線の当てはめ方法を学ぶ",
+              "keyConcepts": [
+                "傾きと切片",
+                "最小二乗法",
+                "決定係数",
+                "残差",
+                "scikit-learn"
+              ]
+            },
+            "cs": {
+              "name": "Lineární regrese",
+              "description": "Proložte data přímkou k modelování vztahu mezi závislou proměnnou a jedním nebo více prediktory",
+              "keyConcepts": [
+                "sklon a průsečík",
+                "metoda nejmenších čtverců",
+                "koeficient determinace",
+                "rezidua",
+                "scikit-learn"
+              ]
+            },
+            "hi": {
+              "name": "रैखिक प्रतिगमन",
+              "description": "सरल और बहु रैखिक प्रतिगमन मॉडल बनाना और व्याख्या करना सीखें",
+              "keyConcepts": [
+                "ढलान और अंतःखंड",
+                "न्यूनतम वर्ग विधि",
+                "निर्धारण गुणांक",
+                "अवशेष",
+                "scikit-learn"
+              ]
+            },
+            "ar": {
+              "name": "الانحدار الخطي",
+              "description": "ابنِ نماذج انحدار خطي بسيط ومتعدد وفسّر المعاملات وقيّم جودة المطابقة باستخدام R² والخطأ المعياري.",
+              "keyConcepts": [
+                "الميل والتقاطع",
+                "المربعات الصغرى",
+                "معامل التحديد",
+                "البواقي",
+                "scikit-learn"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "slope and intercept",
+            "least squares",
+            "R-squared",
+            "residuals",
+            "scikit-learn"
+          ]
+        },
+        {
+          "id": "model-evaluation",
+          "translations": {
+            "en": {
+              "name": "Model Evaluation Metrics",
+              "description": "Assess model quality using metrics like R-squared, mean squared error, and train-test split validation",
+              "keyConcepts": [
+                "R-squared",
+                "MSE",
+                "RMSE",
+                "train-test split",
+                "overfitting"
+              ]
+            },
+            "ru": {
+              "name": "Метрики оценки моделей",
+              "description": "Оценивайте качество моделей с помощью метрик, таких как R-квадрат, среднеквадратичная ошибка и валидация с разделением на обучающую и тестовую выборки",
+              "keyConcepts": [
+                "коэффициент детерминации",
+                "среднеквадратичная ошибка",
+                "RMSE",
+                "разделение на обучение и тест",
+                "переобучение"
+              ]
+            },
+            "zh": {
+              "name": "模型评估指标",
+              "description": "使用R平方、均方误差和训练-测试拆分验证等指标评估模型质量",
+              "keyConcepts": [
+                "决定系数",
+                "均方误差",
+                "均方根误差",
+                "训练测试集划分",
+                "过拟合"
+              ]
+            },
+            "es": {
+              "name": "Métricas de evaluación de modelos",
+              "description": "Evalúe la calidad de los modelos con métricas como R cuadrado, error cuadrático medio y validación mediante partición entrenamiento-prueba",
+              "keyConcepts": [
+                "R-cuadrado",
+                "error cuadrático medio",
+                "RMSE",
+                "división entrenamiento-prueba",
+                "sobreajuste"
+              ]
+            },
+            "de": {
+              "name": "Modellbewertungsmetriken",
+              "description": "Bewerten Sie die Güte Ihrer Modelle mit RMSE, R-Quadrat und weiteren Metriken",
+              "keyConcepts": [
+                "Bestimmtheitsmaß",
+                "mittlerer quadratischer Fehler",
+                "RMSE",
+                "Training-Test-Aufteilung",
+                "Überanpassung"
+              ]
+            },
+            "fr": {
+              "name": "Métriques d'évaluation des modèles",
+              "description": "Les indicateurs de qualité des modèles de régression : R², erreur quadratique moyenne, résidus et validation croisée pour éviter le surapprentissage",
+              "keyConcepts": [
+                "coefficient de détermination",
+                "erreur quadratique moyenne",
+                "RMSE",
+                "séparation entraînement-test",
+                "surapprentissage"
+              ]
+            },
+            "ja": {
+              "name": "モデル評価指標",
+              "description": "決定係数、平均二乗誤差、訓練・テスト分割によるモデルの品質評価方法を理解する",
+              "keyConcepts": [
+                "決定係数",
+                "平均二乗誤差",
+                "RMSE",
+                "訓練テスト分割",
+                "過学習"
+              ]
+            },
+            "cs": {
+              "name": "Metriky hodnocení modelů",
+              "description": "Posuzujte kvalitu modelů pomocí metrik jako R-squared, střední kvadratická chyba a validace rozdělením na trénovací a testovací množinu",
+              "keyConcepts": [
+                "koeficient determinace",
+                "střední kvadratická chyba",
+                "RMSE",
+                "rozdělení na trénink a test",
+                "přeučení"
+              ]
+            },
+            "hi": {
+              "name": "मॉडल मूल्यांकन",
+              "description": "R², RMSE और मॉडल प्रदर्शन मूल्यांकन तकनीकें सीखें",
+              "keyConcepts": [
+                "निर्धारण गुणांक",
+                "माध्य वर्ग त्रुटि",
+                "RMSE",
+                "प्रशिक्षण-परीक्षण विभाजन",
+                "ओवरफ़िटिंग"
+              ]
+            },
+            "ar": {
+              "name": "مقاييس تقييم النماذج",
+              "description": "استخدم مقاييس مثل MAE وMSE وRMSE وR² لتقييم أداء نماذج الانحدار ومقارنتها.",
+              "keyConcepts": [
+                "معامل التحديد",
+                "متوسط مربع الخطأ",
+                "RMSE",
+                "تقسيم التدريب والاختبار",
+                "الإفراط في التخصيص"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "R-squared",
+            "MSE",
+            "RMSE",
+            "train-test split",
+            "overfitting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intro-machine-learning",
+      "translations": {
+        "en": {
+          "name": "Introduction to Machine Learning",
+          "description": "Explore the core concepts of machine learning, from supervised and unsupervised learning to building your first models"
+        },
+        "ru": {
+          "name": "Введение в машинное обучение",
+          "description": "Изучите основные концепции машинного обучения — от обучения с учителем и без учителя до построения первых моделей"
+        },
+        "zh": {
+          "name": "机器学习入门",
+          "description": "探索机器学习的核心概念，从监督学习和无监督学习到构建您的第一个模型"
+        },
+        "es": {
+          "name": "Introducción al aprendizaje automático",
+          "description": "Explore los conceptos fundamentales del aprendizaje automático, desde el aprendizaje supervisado y no supervisado hasta la construcción de sus primeros modelos"
+        },
+        "de": {
+          "name": "Einführung in maschinelles Lernen",
+          "description": "Erkunden Sie die Kernkonzepte des maschinellen Lernens, von überwachtem und unüberwachtem Lernen bis hin zur Modellbewertung und praktischen Anwendung mit Scikit-learn"
+        },
+        "fr": {
+          "name": "Introduction à l'apprentissage automatique",
+          "description": "Les concepts fondamentaux du machine learning : types d'apprentissage, algorithmes de classification, arbres de décision et clustering"
+        },
+        "ja": {
+          "name": "機械学習入門",
+          "description": "教師あり学習から教師なし学習まで、機械学習の中核概念と実装方法を探究する"
+        },
+        "cs": {
+          "name": "Úvod do strojového učení",
+          "description": "Prozkoumejte klíčové koncepty strojového učení, od učení s učitelem a bez učitele po sestavení prvních modelů"
+        },
+        "hi": {
+          "name": "मशीन लर्निंग का परिचय",
+          "description": "मशीन लर्निंग की मूल अवधारणाओं, एल्गोरिदम और मॉडल निर्माण प्रक्रिया को समझें"
+        },
+        "ar": {
+          "name": "مقدمة في تعلم الآلة",
+          "description": "تعرّف على مفاهيم تعلم الآلة الأساسية بما في ذلك خوارزميات التصنيف والتجميع وسير عمل التعلم الآلي"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "ml-overview",
+          "translations": {
+            "en": {
+              "name": "What is Machine Learning",
+              "description": "Understand how machines learn from data, the difference between AI, ML, and deep learning, and types of learning",
+              "keyConcepts": [
+                "artificial intelligence",
+                "machine learning",
+                "deep learning",
+                "supervised learning",
+                "unsupervised learning"
+              ]
+            },
+            "ru": {
+              "name": "Что такое машинное обучение",
+              "description": "Поймите, как машины обучаются на данных, различия между ИИ, МО и глубоким обучением, а также типы обучения",
+              "keyConcepts": [
+                "искусственный интеллект",
+                "машинное обучение",
+                "глубокое обучение",
+                "обучение с учителем",
+                "обучение без учителя"
+              ]
+            },
+            "zh": {
+              "name": "什么是机器学习",
+              "description": "理解机器如何从数据中学习、AI/ML/深度学习之间的区别以及学习类型",
+              "keyConcepts": [
+                "人工智能",
+                "机器学习",
+                "深度学习",
+                "监督学习",
+                "无监督学习"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es el aprendizaje automático?",
+              "description": "Comprenda cómo las máquinas aprenden de los datos, la diferencia entre IA, ML y aprendizaje profundo, y los tipos de aprendizaje",
+              "keyConcepts": [
+                "inteligencia artificial",
+                "aprendizaje automático",
+                "aprendizaje profundo",
+                "aprendizaje supervisado",
+                "aprendizaje no supervisado"
+              ]
+            },
+            "de": {
+              "name": "Was ist maschinelles Lernen",
+              "description": "Erhalten Sie einen Überblick über überwachtes, unüberwachtes und verstärkendes Lernen",
+              "keyConcepts": [
+                "künstliche Intelligenz",
+                "maschinelles Lernen",
+                "Deep Learning",
+                "überwachtes Lernen",
+                "unüberwachtes Lernen"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que l'apprentissage automatique ?",
+              "description": "La définition du machine learning, la distinction entre apprentissage supervisé et non supervisé, et les applications concrètes dans divers domaines",
+              "keyConcepts": [
+                "intelligence artificielle",
+                "apprentissage automatique",
+                "apprentissage profond",
+                "apprentissage supervisé",
+                "apprentissage non supervisé"
+              ]
+            },
+            "ja": {
+              "name": "機械学習とは何か",
+              "description": "機械がデータから学習する仕組み、AI・ML・ディープラーニングの違いを理解する",
+              "keyConcepts": [
+                "人工知能",
+                "機械学習",
+                "深層学習",
+                "教師あり学習",
+                "教師なし学習"
+              ]
+            },
+            "cs": {
+              "name": "Co je strojové učení",
+              "description": "Pochopte, jak se stroje učí z dat, rozdíl mezi AI, ML a hlubokým učením a typy učení",
+              "keyConcepts": [
+                "umělá inteligence",
+                "strojové učení",
+                "hluboké učení",
+                "učení s učitelem",
+                "učení bez učitele"
+              ]
+            },
+            "hi": {
+              "name": "मशीन लर्निंग अवलोकन",
+              "description": "पर्यवेक्षित, अपर्यवेक्षित और प्रबलन अधिगम के बीच अंतर समझें",
+              "keyConcepts": [
+                "कृत्रिम बुद्धिमत्ता",
+                "मशीन लर्निंग",
+                "डीप लर्निंग",
+                "पर्यवेक्षित शिक्षण",
+                "अपर्यवेक्षित शिक्षण"
+              ]
+            },
+            "ar": {
+              "name": "ما هو تعلم الآلة",
+              "description": "افهم مفهوم تعلم الآلة وأنواعه — التعلم الخاضع للإشراف وغير الخاضع للإشراف وتعلم التعزيز — وتطبيقاته في العالم الحقيقي.",
+              "keyConcepts": [
+                "الذكاء الاصطناعي",
+                "التعلم الآلي",
+                "التعلم العميق",
+                "التعلم المُشرف عليه",
+                "التعلم غير المُشرف عليه"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "supervised learning",
+            "unsupervised learning"
+          ]
+        },
+        {
+          "id": "classification",
+          "translations": {
+            "en": {
+              "name": "Classification Algorithms",
+              "description": "Build models that categorize data into discrete classes using algorithms like logistic regression and k-nearest neighbors",
+              "keyConcepts": [
+                "logistic regression",
+                "k-nearest neighbors",
+                "decision boundaries",
+                "accuracy"
+              ]
+            },
+            "ru": {
+              "name": "Алгоритмы классификации",
+              "description": "Создавайте модели, классифицирующие данные по дискретным категориям, с помощью алгоритмов логистической регрессии и k ближайших соседей",
+              "keyConcepts": [
+                "логистическая регрессия",
+                "метод k ближайших соседей",
+                "границы решений",
+                "точность"
+              ]
+            },
+            "zh": {
+              "name": "分类算法",
+              "description": "使用逻辑回归和k近邻等算法构建将数据分类为离散类别的模型",
+              "keyConcepts": [
+                "逻辑回归",
+                "k近邻算法",
+                "决策边界",
+                "准确率"
+              ]
+            },
+            "es": {
+              "name": "Algoritmos de clasificación",
+              "description": "Construya modelos que categoricen datos en clases discretas usando algoritmos como regresión logística y k vecinos más cercanos",
+              "keyConcepts": [
+                "regresión logística",
+                "k vecinos más cercanos",
+                "fronteras de decisión",
+                "exactitud"
+              ]
+            },
+            "de": {
+              "name": "Klassifikationsalgorithmen",
+              "description": "Lernen Sie logistische Regression, k-NN und andere Klassifikationsverfahren kennen",
+              "keyConcepts": [
+                "logistische Regression",
+                "k-nächste Nachbarn",
+                "Entscheidungsgrenzen",
+                "Genauigkeit"
+              ]
+            },
+            "fr": {
+              "name": "Algorithmes de classification",
+              "description": "Les algorithmes de classification supervisée : régression logistique, K plus proches voisins et machines à vecteurs de support, avec leurs cas d'usage",
+              "keyConcepts": [
+                "régression logistique",
+                "k plus proches voisins",
+                "frontières de décision",
+                "exactitude"
+              ]
+            },
+            "ja": {
+              "name": "分類アルゴリズム",
+              "description": "ロジスティック回帰やk近傍法などのアルゴリズムを用いてデータを離散クラスに分類するモデルを構築する",
+              "keyConcepts": [
+                "ロジスティック回帰",
+                "k近傍法",
+                "決定境界",
+                "正解率"
+              ]
+            },
+            "cs": {
+              "name": "Klasifikační algoritmy",
+              "description": "Sestavujte modely, které kategorizují data do diskrétních tříd pomocí algoritmů jako logistická regrese a k-nejbližších sousedů",
+              "keyConcepts": [
+                "logistická regrese",
+                "k nejbližších sousedů",
+                "rozhodovací hranice",
+                "přesnost"
+              ]
+            },
+            "hi": {
+              "name": "वर्गीकरण",
+              "description": "लॉजिस्टिक प्रतिगमन और वर्गीकरण मूल्यांकन मीट्रिक्स सीखें",
+              "keyConcepts": [
+                "लॉजिस्टिक रिग्रेशन",
+                "k-निकटतम पड़ोसी",
+                "निर्णय सीमाएँ",
+                "सटीकता"
+              ]
+            },
+            "ar": {
+              "name": "خوارزميات التصنيف",
+              "description": "تعلّم خوارزميات التصنيف الأساسية مثل الانحدار اللوجستي وK أقرب جيران وآلات الدعم المتجهي ومقاييس الأداء.",
+              "keyConcepts": [
+                "الانحدار اللوجستي",
+                "خوارزمية k أقرب جيران",
+                "حدود القرار",
+                "الدقة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "logistic regression",
+            "k-nearest neighbors",
+            "decision boundaries",
+            "accuracy"
+          ]
+        },
+        {
+          "id": "decision-trees",
+          "translations": {
+            "en": {
+              "name": "Decision Trees & Random Forests",
+              "description": "Learn tree-based models that make predictions through a series of learned decision rules",
+              "keyConcepts": [
+                "decision trees",
+                "random forests",
+                "feature importance",
+                "pruning",
+                "ensemble methods"
+              ]
+            },
+            "ru": {
+              "name": "Деревья решений и случайные леса",
+              "description": "Изучите модели на основе деревьев, которые делают прогнозы через серию выученных правил принятия решений",
+              "keyConcepts": [
+                "деревья решений",
+                "случайный лес",
+                "важность признаков",
+                "обрезка дерева",
+                "ансамблевые методы"
+              ]
+            },
+            "zh": {
+              "name": "决策树与随机森林",
+              "description": "学习通过一系列学习到的决策规则进行预测的基于树的模型",
+              "keyConcepts": [
+                "决策树",
+                "随机森林",
+                "特征重要性",
+                "剪枝",
+                "集成方法"
+              ]
+            },
+            "es": {
+              "name": "Árboles de decisión y bosques aleatorios",
+              "description": "Aprenda modelos basados en árboles que realizan predicciones mediante una serie de reglas de decisión aprendidas",
+              "keyConcepts": [
+                "árboles de decisión",
+                "bosques aleatorios",
+                "importancia de variables",
+                "poda",
+                "métodos de ensamble"
+              ]
+            },
+            "de": {
+              "name": "Entscheidungsbäume und Random Forests",
+              "description": "Verstehen Sie baumbasierte Modelle und Ensemble-Methoden",
+              "keyConcepts": [
+                "Entscheidungsbäume",
+                "Random Forests",
+                "Feature Importance",
+                "Pruning",
+                "Ensemble-Methoden"
+              ]
+            },
+            "fr": {
+              "name": "Arbres de décision et forêts aléatoires",
+              "description": "Les modèles arborescents pour la classification et la régression, le concept d'ensemble learning et la réduction du surapprentissage par le bagging",
+              "keyConcepts": [
+                "arbres de décision",
+                "forêts aléatoires",
+                "importance des variables",
+                "élagage",
+                "méthodes d'ensemble"
+              ]
+            },
+            "ja": {
+              "name": "決定木とランダムフォレスト",
+              "description": "学習した一連の判断規則を通じて予測を行う木ベースのモデルを学ぶ",
+              "keyConcepts": [
+                "決定木",
+                "ランダムフォレスト",
+                "特徴量の重要度",
+                "剪定",
+                "アンサンブル手法"
+              ]
+            },
+            "cs": {
+              "name": "Rozhodovací stromy a náhodné lesy",
+              "description": "Naučte se stromové modely, které provádějí predikce prostřednictvím řady naučených rozhodovacích pravidel",
+              "keyConcepts": [
+                "rozhodovací stromy",
+                "náhodné lesy",
+                "důležitost příznaků",
+                "prořezávání",
+                "ansámblové metody"
+              ]
+            },
+            "hi": {
+              "name": "निर्णय वृक्ष",
+              "description": "निर्णय वृक्ष और रैंडम फ़ॉरेस्ट एल्गोरिदम को समझें",
+              "keyConcepts": [
+                "निर्णय वृक्ष",
+                "रैंडम फ़ॉरेस्ट",
+                "विशेषता महत्व",
+                "प्रूनिंग",
+                "समूह विधियाँ"
+              ]
+            },
+            "ar": {
+              "name": "أشجار القرار والغابات العشوائية",
+              "description": "افهم كيف تعمل أشجار القرار والغابات العشوائية وتقنيات التجميع لتحسين دقة التنبؤ.",
+              "keyConcepts": [
+                "أشجار القرار",
+                "الغابات العشوائية",
+                "أهمية المتغيرات",
+                "التقليم",
+                "طرق التجميع"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "decision trees",
+            "random forests",
+            "feature importance",
+            "pruning",
+            "ensemble methods"
+          ]
+        },
+        {
+          "id": "clustering",
+          "translations": {
+            "en": {
+              "name": "Clustering & Unsupervised Learning",
+              "description": "Discover natural groupings in data without labels using k-means clustering and other unsupervised techniques",
+              "keyConcepts": [
+                "k-means",
+                "elbow method",
+                "centroids",
+                "unsupervised learning",
+                "silhouette score"
+              ]
+            },
+            "ru": {
+              "name": "Кластеризация и обучение без учителя",
+              "description": "Обнаружьте естественные группировки в данных без меток с помощью кластеризации k-средних и других методов обучения без учителя",
+              "keyConcepts": [
+                "k-средних",
+                "метод локтя",
+                "центроиды",
+                "обучение без учителя",
+                "коэффициент силуэта"
+              ]
+            },
+            "zh": {
+              "name": "聚类与无监督学习",
+              "description": "使用k-means聚类和其他无监督技术在没有标签的数据中发现自然分组",
+              "keyConcepts": [
+                "k均值聚类",
+                "肘部法则",
+                "质心",
+                "无监督学习",
+                "轮廓系数"
+              ]
+            },
+            "es": {
+              "name": "Agrupamiento y aprendizaje no supervisado",
+              "description": "Descubra agrupaciones naturales en datos sin etiquetas usando k-means y otras técnicas no supervisadas",
+              "keyConcepts": [
+                "k-medias",
+                "método del codo",
+                "centroides",
+                "aprendizaje no supervisado",
+                "coeficiente de silueta"
+              ]
+            },
+            "de": {
+              "name": "Clustering und unüberwachtes Lernen",
+              "description": "Entdecken Sie Strukturen in Daten mit k-Means und hierarchischem Clustering",
+              "keyConcepts": [
+                "k-Means",
+                "Ellbogenmethode",
+                "Zentroiden",
+                "unüberwachtes Lernen",
+                "Silhouettenkoeffizient"
+              ]
+            },
+            "fr": {
+              "name": "Clustering et apprentissage non supervisé",
+              "description": "Les algorithmes de clustering — K-means, clustering hiérarchique — pour la segmentation et la découverte de structures dans les données non étiquetées",
+              "keyConcepts": [
+                "k-moyennes",
+                "méthode du coude",
+                "centroïdes",
+                "apprentissage non supervisé",
+                "score silhouette"
+              ]
+            },
+            "ja": {
+              "name": "クラスタリングと教師なし学習",
+              "description": "k-meansクラスタリングなどを用いてラベルなしデータから自然なグループを発見する",
+              "keyConcepts": [
+                "k平均法",
+                "エルボー法",
+                "重心",
+                "教師なし学習",
+                "シルエットスコア"
+              ]
+            },
+            "cs": {
+              "name": "Shlukování a učení bez učitele",
+              "description": "Objevte přirozená seskupení v datech bez štítků pomocí algoritmu k-means a dalších technik učení bez učitele",
+              "keyConcepts": [
+                "k-průměry",
+                "metoda lokte",
+                "centroidy",
+                "učení bez učitele",
+                "skóre siluety"
+              ]
+            },
+            "hi": {
+              "name": "संकुलन",
+              "description": "K-मीन्स और पदानुक्रमिक संकुलन जैसे अपर्यवेक्षित अधिगम एल्गोरिदम सीखें",
+              "keyConcepts": [
+                "k-मीन्स",
+                "एल्बो विधि",
+                "केन्द्रक",
+                "अपर्यवेक्षित शिक्षण",
+                "सिल्हूट स्कोर"
+              ]
+            },
+            "ar": {
+              "name": "التجميع والتعلم غير الخاضع للإشراف",
+              "description": "استكشف خوارزميات التجميع مثل K-means والتجميع الهرمي لاكتشاف الأنماط في البيانات غير المصنّفة.",
+              "keyConcepts": [
+                "خوارزمية k-means",
+                "طريقة الكوع",
+                "النقاط المركزية",
+                "التعلم غير المُشرف عليه",
+                "درجة الصورة الظلية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "k-means",
+            "elbow method",
+            "centroids",
+            "unsupervised learning",
+            "silhouette score"
+          ]
+        },
+        {
+          "id": "ml-workflow-scikit",
+          "translations": {
+            "en": {
+              "name": "The ML Workflow with Scikit-learn",
+              "description": "Follow the complete machine learning pipeline: data splitting, model training, prediction, and evaluation using scikit-learn",
+              "keyConcepts": [
+                "scikit-learn API",
+                "fit and predict",
+                "cross-validation",
+                "pipeline",
+                "model selection"
+              ]
+            },
+            "ru": {
+              "name": "Рабочий процесс МО с scikit-learn",
+              "description": "Пройдите полный конвейер машинного обучения: разделение данных, обучение модели, прогнозирование и оценка с помощью scikit-learn",
+              "keyConcepts": [
+                "API scikit-learn",
+                "fit и predict",
+                "кросс-валидация",
+                "конвейер",
+                "выбор модели"
+              ]
+            },
+            "zh": {
+              "name": "使用Scikit-learn的ML工作流程",
+              "description": "遵循完整的机器学习流程：使用scikit-learn进行数据拆分、模型训练、预测和评估",
+              "keyConcepts": [
+                "scikit-learn API",
+                "fit和predict",
+                "交叉验证",
+                "流水线",
+                "模型选择"
+              ]
+            },
+            "es": {
+              "name": "Flujo de trabajo de ML con Scikit-learn",
+              "description": "Siga el pipeline completo de aprendizaje automático: partición de datos, entrenamiento, predicción y evaluación con scikit-learn",
+              "keyConcepts": [
+                "API de scikit-learn",
+                "fit y predict",
+                "validación cruzada",
+                "pipeline",
+                "selección de modelo"
+              ]
+            },
+            "de": {
+              "name": "ML-Workflow mit Scikit-learn",
+              "description": "Durchlaufen Sie den kompletten Machine-Learning-Prozess mit Scikit-learn",
+              "keyConcepts": [
+                "scikit-learn-API",
+                "fit und predict",
+                "Kreuzvalidierung",
+                "Pipeline",
+                "Modellauswahl"
+              ]
+            },
+            "fr": {
+              "name": "Le flux de travail ML avec scikit-learn",
+              "description": "Le processus complet d'apprentissage automatique avec scikit-learn : préparation des données, entraînement, évaluation et sélection du modèle",
+              "keyConcepts": [
+                "API scikit-learn",
+                "fit et predict",
+                "validation croisée",
+                "pipeline",
+                "sélection de modèle"
+              ]
+            },
+            "ja": {
+              "name": "scikit-learnによるML実践",
+              "description": "データ分割、モデル訓練、予測、評価まで機械学習パイプラインの全工程を実践する",
+              "keyConcepts": [
+                "scikit-learn API",
+                "fitとpredict",
+                "交差検証",
+                "パイプライン",
+                "モデル選択"
+              ]
+            },
+            "cs": {
+              "name": "Pracovní postup ML se scikit-learn",
+              "description": "Projděte kompletní pipeline strojového učení: rozdělení dat, trénování modelu, predikce a vyhodnocení pomocí scikit-learn",
+              "keyConcepts": [
+                "API scikit-learn",
+                "fit a predict",
+                "křížová validace",
+                "pipeline",
+                "výběr modelu"
+              ]
+            },
+            "hi": {
+              "name": "ML कार्यप्रवाह और Scikit-learn",
+              "description": "Scikit-learn का उपयोग करके मशीन लर्निंग कार्यप्रवाह और पाइपलाइन बनाना सीखें",
+              "keyConcepts": [
+                "scikit-learn API",
+                "fit और predict",
+                "क्रॉस-वैलिडेशन",
+                "पाइपलाइन",
+                "मॉडल चयन"
+              ]
+            },
+            "ar": {
+              "name": "سير عمل تعلم الآلة مع Scikit-learn",
+              "description": "أتقن سير العمل الكامل لتعلم الآلة باستخدام Scikit-learn من إعداد البيانات إلى التدريب والتقييم وضبط المعاملات.",
+              "keyConcepts": [
+                "واجهة scikit-learn",
+                "fit وpredict",
+                "التحقق المتقاطع",
+                "خط الأنابيب",
+                "اختيار النموذج"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "scikit-learn API",
+            "fit and predict",
+            "cross-validation",
+            "pipeline",
+            "model selection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real-world-applications-ethics",
+      "translations": {
+        "en": {
+          "name": "Real-World Applications & Ethics",
+          "description": "Apply data science to practical problems and understand the ethical responsibilities of working with data"
+        },
+        "ru": {
+          "name": "Практические применения и этика",
+          "description": "Применяйте науку о данных к практическим задачам и осознайте этическую ответственность при работе с данными"
+        },
+        "zh": {
+          "name": "实际应用与伦理",
+          "description": "将数据科学应用于实际问题，理解处理数据时的伦理责任"
+        },
+        "es": {
+          "name": "Aplicaciones reales y ética",
+          "description": "Aplique la ciencia de datos a problemas prácticos y comprenda las responsabilidades éticas del trabajo con datos"
+        },
+        "de": {
+          "name": "Praxisanwendungen und Ethik",
+          "description": "Wenden Sie Data Science auf reale Probleme an und reflektieren Sie ethische Aspekte"
+        },
+        "fr": {
+          "name": "Applications concrètes et éthique",
+          "description": "Les applications réelles de la science des données, les enjeux éthiques de biais et de confidentialité, et les perspectives de carrière"
+        },
+        "ja": {
+          "name": "実世界の応用と倫理",
+          "description": "データサイエンスを実践的な問題に適用し、データ分析者の倫理的責任を理解する"
+        },
+        "cs": {
+          "name": "Aplikace v praxi a etika",
+          "description": "Aplikujte datovou vědu na praktické problémy a pochopte etickou odpovědnost při práci s daty"
+        },
+        "hi": {
+          "name": "वास्तविक अनुप्रयोग और नैतिकता",
+          "description": "डेटा विज्ञान के व्यावहारिक अनुप्रयोग, नैतिकता और करियर पथ का अध्ययन करें"
+        },
+        "ar": {
+          "name": "التطبيقات الواقعية والأخلاقيات",
+          "description": "استكشف تطبيقات علم البيانات في العالم الحقيقي والتحديات الأخلاقية المتعلقة بالتحيز والخصوصية والمسؤولية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "ds-case-studies",
+          "translations": {
+            "en": {
+              "name": "Data Science Case Studies",
+              "description": "Examine real-world examples of data science in healthcare, finance, marketing, and social impact",
+              "keyConcepts": [
+                "healthcare analytics",
+                "financial modeling",
+                "recommendation systems",
+                "social good"
+              ]
+            },
+            "ru": {
+              "name": "Кейсы науки о данных",
+              "description": "Изучите реальные примеры применения науки о данных в здравоохранении, финансах, маркетинге и социальной сфере",
+              "keyConcepts": [
+                "аналитика здравоохранения",
+                "финансовое моделирование",
+                "рекомендательные системы",
+                "социальное благо"
+              ]
+            },
+            "zh": {
+              "name": "数据科学案例研究",
+              "description": "研究数据科学在医疗保健、金融、营销和社会影响方面的真实案例",
+              "keyConcepts": [
+                "医疗分析",
+                "金融建模",
+                "推荐系统",
+                "社会公益"
+              ]
+            },
+            "es": {
+              "name": "Casos de estudio en ciencia de datos",
+              "description": "Examine ejemplos reales de ciencia de datos en salud, finanzas, marketing e impacto social",
+              "keyConcepts": [
+                "analítica de salud",
+                "modelado financiero",
+                "sistemas de recomendación",
+                "impacto social"
+              ]
+            },
+            "de": {
+              "name": "Data-Science-Fallstudien",
+              "description": "Analysieren Sie reale Anwendungsbeispiele aus Wirtschaft, Gesundheit und Gesellschaft",
+              "keyConcepts": [
+                "Gesundheitsanalytik",
+                "Finanzmodellierung",
+                "Empfehlungssysteme",
+                "gesellschaftlicher Nutzen"
+              ]
+            },
+            "fr": {
+              "name": "Études de cas en science des données",
+              "description": "Des exemples concrets d'application de la science des données dans la santé, la finance, le commerce et les politiques publiques",
+              "keyConcepts": [
+                "analytique de santé",
+                "modélisation financière",
+                "systèmes de recommandation",
+                "bien commun"
+              ]
+            },
+            "ja": {
+              "name": "データサイエンスの事例研究",
+              "description": "医療、金融、マーケティングなど分野におけるデータサイエンスの実例を検討する",
+              "keyConcepts": [
+                "医療アナリティクス",
+                "金融モデリング",
+                "推薦システム",
+                "社会貢献"
+              ]
+            },
+            "cs": {
+              "name": "Případové studie datové vědy",
+              "description": "Prozkoumejte reálné příklady datové vědy ve zdravotnictví, financích, marketingu a společenském dopadu",
+              "keyConcepts": [
+                "zdravotnická analytika",
+                "finanční modelování",
+                "doporučovací systémy",
+                "společenský přínos"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विज्ञान केस अध्ययन",
+              "description": "विभिन्न उद्योगों में डेटा विज्ञान के सफल अनुप्रयोगों के केस अध्ययन देखें",
+              "keyConcepts": [
+                "स्वास्थ्य विश्लेषण",
+                "वित्तीय मॉडलिंग",
+                "अनुशंसा प्रणालियाँ",
+                "सामाजिक भलाई"
+              ]
+            },
+            "ar": {
+              "name": "دراسات حالة في علم البيانات",
+              "description": "حلّل دراسات حالة واقعية توضح كيف يُطبّق علم البيانات في مجالات مثل الرعاية الصحية والتمويل والتسويق والنقل.",
+              "keyConcepts": [
+                "تحليلات الرعاية الصحية",
+                "النمذجة المالية",
+                "أنظمة التوصية",
+                "النفع الاجتماعي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "healthcare analytics",
+            "financial modeling",
+            "recommendation systems",
+            "social good"
+          ]
+        },
+        {
+          "id": "bias-fairness",
+          "translations": {
+            "en": {
+              "name": "Bias & Fairness in Data",
+              "description": "Identify sources of bias in data collection and algorithms, and learn strategies to promote fairness",
+              "keyConcepts": [
+                "sampling bias",
+                "algorithmic bias",
+                "fairness metrics",
+                "representativeness"
+              ]
+            },
+            "ru": {
+              "name": "Предвзятость и справедливость в данных",
+              "description": "Определите источники предвзятости в сборе данных и алгоритмах и изучите стратегии обеспечения справедливости",
+              "keyConcepts": [
+                "систематическая ошибка выборки",
+                "алгоритмическая предвзятость",
+                "метрики справедливости",
+                "репрезентативность"
+              ]
+            },
+            "zh": {
+              "name": "数据中的偏见与公平",
+              "description": "识别数据收集和算法中的偏见来源，学习促进公平性的策略",
+              "keyConcepts": [
+                "抽样偏差",
+                "算法偏见",
+                "公平性指标",
+                "代表性"
+              ]
+            },
+            "es": {
+              "name": "Sesgo y equidad en los datos",
+              "description": "Identifique fuentes de sesgo en la recolección de datos y los algoritmos, y aprenda estrategias para promover la equidad",
+              "keyConcepts": [
+                "sesgo de muestreo",
+                "sesgo algorítmico",
+                "métricas de equidad",
+                "representatividad"
+              ]
+            },
+            "de": {
+              "name": "Bias und Fairness in Daten",
+              "description": "Erkennen und adressieren Sie Verzerrungen und Diskriminierung in Daten und Modellen",
+              "keyConcepts": [
+                "Stichprobenverzerrung",
+                "algorithmische Voreingenommenheit",
+                "Fairness-Metriken",
+                "Repräsentativität"
+              ]
+            },
+            "fr": {
+              "name": "Biais et équité dans les données",
+              "description": "Les sources de biais dans les jeux de données et les algorithmes, et les approches pour détecter et atténuer les discriminations algorithmiques",
+              "keyConcepts": [
+                "biais d'échantillonnage",
+                "biais algorithmique",
+                "métriques d'équité",
+                "représentativité"
+              ]
+            },
+            "ja": {
+              "name": "データのバイアスと公平性",
+              "description": "データ収集とアルゴリズムに潜むバイアスの発生源を特定し、公正さを確保する戦略を学ぶ",
+              "keyConcepts": [
+                "サンプリングバイアス",
+                "アルゴリズムバイアス",
+                "公平性指標",
+                "代表性"
+              ]
+            },
+            "cs": {
+              "name": "Zaujatost a férovost v datech",
+              "description": "Identifikujte zdroje zaujatosti ve sběru dat a algoritmech a naučte se strategie pro podporu férovosti",
+              "keyConcepts": [
+                "výběrové zkreslení",
+                "algoritmická zaujatost",
+                "metriky spravedlnosti",
+                "reprezentativnost"
+              ]
+            },
+            "hi": {
+              "name": "पूर्वाग्रह और निष्पक्षता",
+              "description": "एल्गोरिदमिक पूर्वाग्रह, निष्पक्षता और ज़िम्मेदार AI के सिद्धांतों को समझें",
+              "keyConcepts": [
+                "प्रतिचयन पूर्वाग्रह",
+                "एल्गोरिथम पूर्वाग्रह",
+                "निष्पक्षता मापदंड",
+                "प्रतिनिधित्व"
+              ]
+            },
+            "ar": {
+              "name": "التحيز والعدالة في البيانات",
+              "description": "افهم كيف ينشأ التحيز في البيانات والخوارزميات وكيف يمكن تحديده والتخفيف منه لضمان العدالة.",
+              "keyConcepts": [
+                "تحيز العينة",
+                "التحيز الخوارزمي",
+                "مقاييس العدالة",
+                "التمثيلية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "sampling bias",
+            "algorithmic bias",
+            "fairness metrics",
+            "representativeness"
+          ]
+        },
+        {
+          "id": "privacy-responsible-ds",
+          "translations": {
+            "en": {
+              "name": "Privacy & Responsible Data Science",
+              "description": "Understand data privacy regulations, informed consent, and responsible practices for handling sensitive information",
+              "keyConcepts": [
+                "GDPR",
+                "data anonymization",
+                "informed consent",
+                "data governance"
+              ]
+            },
+            "ru": {
+              "name": "Конфиденциальность и ответственная наука о данных",
+              "description": "Поймите правила защиты данных, информированное согласие и ответственные практики обработки конфиденциальной информации",
+              "keyConcepts": [
+                "GDPR",
+                "анонимизация данных",
+                "информированное согласие",
+                "управление данными"
+              ]
+            },
+            "zh": {
+              "name": "隐私与负责任的数据科学",
+              "description": "了解数据隐私法规、知情同意以及处理敏感信息的负责任实践",
+              "keyConcepts": [
+                "GDPR",
+                "数据匿名化",
+                "知情同意",
+                "数据治理"
+              ]
+            },
+            "es": {
+              "name": "Privacidad y ciencia de datos responsable",
+              "description": "Comprenda las regulaciones de privacidad de datos, el consentimiento informado y las prácticas responsables para manejar información sensible",
+              "keyConcepts": [
+                "GDPR",
+                "anonimización de datos",
+                "consentimiento informado",
+                "gobernanza de datos"
+              ]
+            },
+            "de": {
+              "name": "Datenschutz und verantwortungsvolle Data Science",
+              "description": "Beachten Sie Datenschutzrichtlinien und ethische Prinzipien bei der Datenarbeit",
+              "keyConcepts": [
+                "GDPR",
+                "Datenanonymisierung",
+                "informierte Einwilligung",
+                "Data Governance"
+              ]
+            },
+            "fr": {
+              "name": "Confidentialité et science des données responsable",
+              "description": "Les enjeux de protection de la vie privée, le RGPD, l'anonymisation des données et les principes d'une pratique responsable de la science des données",
+              "keyConcepts": [
+                "RGPD",
+                "anonymisation des données",
+                "consentement éclairé",
+                "gouvernance des données"
+              ]
+            },
+            "ja": {
+              "name": "プライバシーと責任あるデータサイエンス",
+              "description": "データプライバシー規制、インフォームド・コンセント、責任ある実践について理解する",
+              "keyConcepts": [
+                "GDPR",
+                "データ匿名化",
+                "インフォームドコンセント",
+                "データガバナンス"
+              ]
+            },
+            "cs": {
+              "name": "Soukromí a odpovědná datová věda",
+              "description": "Pochopte předpisy o ochraně osobních údajů, informovaný souhlas a odpovědné postupy při práci s citlivými informacemi",
+              "keyConcepts": [
+                "GDPR",
+                "anonymizace dat",
+                "informovaný souhlas",
+                "správa dat"
+              ]
+            },
+            "hi": {
+              "name": "गोपनीयता और ज़िम्मेदार डेटा विज्ञान",
+              "description": "डेटा गोपनीयता, नैतिक डेटा उपयोग और ज़िम्मेदार डेटा विज्ञान प्रथाओं को समझें",
+              "keyConcepts": [
+                "GDPR",
+                "डेटा गुमनामीकरण",
+                "सूचित सहमति",
+                "डेटा शासन"
+              ]
+            },
+            "ar": {
+              "name": "الخصوصية وعلم البيانات المسؤول",
+              "description": "تعرّف على قضايا خصوصية البيانات واللوائح مثل GDPR ومبادئ علم البيانات المسؤول والأخلاقي.",
+              "keyConcepts": [
+                "GDPR",
+                "إخفاء هوية البيانات",
+                "الموافقة المستنيرة",
+                "حوكمة البيانات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "GDPR",
+            "data anonymization",
+            "informed consent",
+            "data governance"
+          ]
+        },
+        {
+          "id": "ds-career-next-steps",
+          "translations": {
+            "en": {
+              "name": "Career Paths & Next Steps",
+              "description": "Explore data science career options, portfolio building, and advanced topics for continued learning",
+              "keyConcepts": [
+                "data analyst",
+                "data engineer",
+                "ML engineer",
+                "portfolio projects",
+                "Kaggle"
+              ]
+            },
+            "ru": {
+              "name": "Карьерные пути и дальнейшие шаги",
+              "description": "Изучите варианты карьеры в науке о данных, создание портфолио и продвинутые темы для дальнейшего обучения",
+              "keyConcepts": [
+                "аналитик данных",
+                "инженер данных",
+                "инженер машинного обучения",
+                "портфолио проектов",
+                "Kaggle"
+              ]
+            },
+            "zh": {
+              "name": "职业路径与后续步骤",
+              "description": "探索数据科学职业选择、作品集建设以及持续学习的进阶主题",
+              "keyConcepts": [
+                "数据分析师",
+                "数据工程师",
+                "机器学习工程师",
+                "作品集项目",
+                "Kaggle"
+              ]
+            },
+            "es": {
+              "name": "Trayectorias profesionales y próximos pasos",
+              "description": "Explore opciones de carrera en ciencia de datos, construcción de portafolio y temas avanzados para continuar aprendiendo",
+              "keyConcepts": [
+                "analista de datos",
+                "ingeniero de datos",
+                "ingeniero de ML",
+                "proyectos de portafolio",
+                "Kaggle"
+              ]
+            },
+            "de": {
+              "name": "Karrierewege und nächste Schritte",
+              "description": "Erkunden Sie Berufsprofile und Weiterbildungsmöglichkeiten in der Datenwissenschaft",
+              "keyConcepts": [
+                "Datenanalyst",
+                "Dateningenieur",
+                "ML-Ingenieur",
+                "Portfolio-Projekte",
+                "Kaggle"
+              ]
+            },
+            "fr": {
+              "name": "Parcours professionnels et prochaines étapes",
+              "description": "Les différents rôles en science des données, les compétences recherchées, la construction d'un portfolio et les ressources pour approfondir l'apprentissage",
+              "keyConcepts": [
+                "analyste de données",
+                "ingénieur de données",
+                "ingénieur ML",
+                "projets de portfolio",
+                "Kaggle"
+              ]
+            },
+            "ja": {
+              "name": "キャリアパスと次のステップ",
+              "description": "データサイエンス分野のキャリアオプション、ポートフォリオ構築、発展的学習テーマを概観する",
+              "keyConcepts": [
+                "データアナリスト",
+                "データエンジニア",
+                "MLエンジニア",
+                "ポートフォリオプロジェクト",
+                "Kaggle"
+              ]
+            },
+            "cs": {
+              "name": "Kariérní cesty a další kroky",
+              "description": "Prozkoumejte kariérní možnosti v datové vědě, budování portfolia a pokročilá témata pro další vzdělávání",
+              "keyConcepts": [
+                "datový analytik",
+                "datový inženýr",
+                "ML inženýr",
+                "portfoliové projekty",
+                "Kaggle"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विज्ञान करियर और अगले कदम",
+              "description": "डेटा विज्ञान करियर पथ, पोर्टफोलियो निर्माण और निरंतर सीखने की रणनीतियाँ जानें",
+              "keyConcepts": [
+                "डेटा विश्लेषक",
+                "डेटा इंजीनियर",
+                "ML इंजीनियर",
+                "पोर्टफोलियो प्रोजेक्ट",
+                "Kaggle"
+              ]
+            },
+            "ar": {
+              "name": "المسارات المهنية والخطوات التالية",
+              "description": "استكشف المسارات المهنية في علم البيانات والمهارات المطلوبة وموارد التعلم المستمر والتطوير المهني.",
+              "keyConcepts": [
+                "محلل بيانات",
+                "مهندس بيانات",
+                "مهندس تعلم آلي",
+                "مشاريع المحفظة",
+                "Kaggle"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "data analyst",
+            "data engineer",
+            "ML engineer",
+            "portfolio projects",
+            "Kaggle"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2294 @@
+{
+  "id": "sat-prep",
+  "translations": {
+    "en": {
+      "name": "SAT Prep",
+      "description": "Comprehensive preparation for the Digital SAT covering reading and writing, and math sections with proven strategies"
+    },
+    "ru": {
+      "name": "Подготовка к SAT",
+      "description": "Комплексная подготовка к цифровому SAT: чтение, письмо и математика с проверенными стратегиями"
+    },
+    "zh": {
+      "name": "SAT备考",
+      "description": "全面准备数字SAT考试，涵盖阅读与写作、数学部分及实用策略"
+    },
+    "es": {
+      "name": "Preparación para el SAT",
+      "description": "Preparación integral para el SAT Digital que abarca las secciones de lectura, escritura y matemáticas con estrategias comprobadas"
+    },
+    "de": {
+      "name": "SAT-Vorbereitung",
+      "description": "Umfassende Vorbereitung auf den digitalen SAT mit den Bereichen Lesen, Schreiben und Mathematik sowie bewährten Strategien"
+    },
+    "fr": {
+      "name": "Préparation au SAT",
+      "description": "Préparation complète au SAT numérique couvrant les sections lecture, écriture et mathématiques avec des stratégies éprouvées"
+    },
+    "ja": {
+      "name": "SAT対策",
+      "description": "デジタルSATの読解・作文セクションと数学セクションを実証済みの戦略で総合的に対策する"
+    },
+    "cs": {
+      "name": "Příprava na SAT",
+      "description": "Systematická příprava na test SAT zahrnující čtení, psaní a matematiku s testovými strategiemi pro dosažení vysokého skóre"
+    },
+    "hi": {
+      "name": "SAT तैयारी",
+      "description": "सिद्ध रणनीतियों के साथ पठन और लेखन तथा गणित अनुभागों को कवर करते हुए डिजिटल SAT की व्यापक तैयारी"
+    },
+    "ar": {
+      "name": "التحضير لاختبار SAT",
+      "description": "تحضير شامل لاختبار SAT الرقمي يشمل أقسام القراءة والكتابة والرياضيات باستراتيجيات مثبتة الفعالية"
+    }
+  },
+  "category": "Exams",
+  "iconEmoji": "📝",
+  "iconImage": "assets/roadmaps/icons/sat-prep.png",
+  "estimatedHours": 65,
+  "difficulty": "Intermediate",
+  "tags": [
+    "SAT",
+    "college admissions",
+    "math",
+    "reading",
+    "writing",
+    "College Board",
+    "test prep",
+    "standardized test"
+  ],
+  "sections": [
+    {
+      "id": "sat-overview",
+      "translations": {
+        "en": {
+          "name": "Test Overview & Format",
+          "description": "Understand the Digital SAT structure, adaptive testing, scoring, and key strategies"
+        },
+        "ru": {
+          "name": "Обзор и формат теста",
+          "description": "Разберитесь в структуре цифрового SAT, адаптивном тестировании и стратегиях"
+        },
+        "zh": {
+          "name": "考试概览与格式",
+          "description": "了解数字SAT结构、自适应测试、评分和关键策略"
+        },
+        "es": {
+          "name": "Panorama y formato del examen",
+          "description": "Comprende la estructura del SAT Digital, las pruebas adaptativas, la puntuación y las estrategias clave"
+        },
+        "de": {
+          "name": "Testübersicht und Format",
+          "description": "Verstehen Sie die Struktur des digitalen SAT, das adaptive Testverfahren, die Bewertung und wichtige Strategien"
+        },
+        "fr": {
+          "name": "Présentation et format de l'examen",
+          "description": "Comprenez la structure du SAT numérique, le fonctionnement des tests adaptatifs, le système de notation et les stratégies essentielles"
+        },
+        "ja": {
+          "name": "試験の概要と形式",
+          "description": "デジタルSATの構成、適応型テスト方式、採点システム、重要な戦略を理解する"
+        },
+        "cs": {
+          "name": "Přehled SAT a testové strategie",
+          "description": "Pochopte strukturu testu SAT, bodování a efektivní strategie pro úspěšné složení zkoušky"
+        },
+        "hi": {
+          "name": "परीक्षा अवलोकन और प्रारूप",
+          "description": "डिजिटल SAT की संरचना, अनुकूली परीक्षण, स्कोरिंग और प्रमुख रणनीतियों को समझें"
+        },
+        "ar": {
+          "name": "نظرة عامة على الاختبار وشكله",
+          "description": "افهم بنية اختبار SAT الرقمي والاختبار التكيّفي والتسجيل والاستراتيجيات الأساسية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "sat-format-scoring",
+          "translations": {
+            "en": {
+              "name": "Digital SAT Format & Scoring",
+              "description": "Learn the two-section adaptive format, 400-1600 scoring scale, module structure, and how the adaptive algorithm works",
+              "keyConcepts": [
+                "two-section structure",
+                "adaptive module system",
+                "400-1600 scoring scale",
+                "Reading and Writing section",
+                "Math section",
+                "Desmos calculator access"
+              ]
+            },
+            "ru": {
+              "name": "Формат и оценка Digital SAT",
+              "description": "Изучите двухсекционный адаптивный формат, шкалу 400-1600 и работу адаптивного алгоритма",
+              "keyConcepts": [
+                "двухсекционная структура",
+                "адаптивная модульная система",
+                "шкала баллов 400–1600",
+                "секция чтения и письма",
+                "секция математики",
+                "доступ к калькулятору Desmos"
+              ]
+            },
+            "zh": {
+              "name": "数字SAT格式与评分",
+              "description": "了解两部分自适应格式、400-1600评分、模块结构和自适应算法工作原理",
+              "keyConcepts": [
+                "两部分结构",
+                "自适应模块系统",
+                "400–1600评分量表",
+                "阅读与写作部分",
+                "数学部分",
+                "Desmos计算器使用"
+              ]
+            },
+            "es": {
+              "name": "Formato y puntuación del SAT Digital",
+              "description": "Conoce el formato adaptativo de dos secciones, la escala de puntuación 400-1600, la estructura de módulos y cómo funciona el algoritmo adaptativo",
+              "keyConcepts": [
+                "estructura de dos secciones",
+                "sistema de módulos adaptativos",
+                "escala de puntuación 400–1600",
+                "sección de Lectura y Escritura",
+                "sección de Matemáticas",
+                "acceso a calculadora Desmos"
+              ]
+            },
+            "de": {
+              "name": "Digitales SAT-Format und Bewertung",
+              "description": "Lernen Sie das adaptive Zweiteilungsformat, die Bewertungsskala 400-1600, die Modulstruktur und die Funktionsweise des adaptiven Algorithmus kennen",
+              "keyConcepts": [
+                "Zwei-Abschnitt-Struktur",
+                "adaptives Modulsystem",
+                "Bewertungsskala 400–1600",
+                "Lese- und Schreibteil",
+                "Mathematikteil",
+                "Zugang zum Desmos-Taschenrechner"
+              ]
+            },
+            "fr": {
+              "name": "Format et notation du SAT numérique",
+              "description": "Découvrez le format adaptatif en deux sections, l'échelle de notation 400-1600, la structure des modules et le fonctionnement de l'algorithme adaptatif",
+              "keyConcepts": [
+                "structure en deux sections",
+                "système de modules adaptatifs",
+                "échelle de notation 400–1600",
+                "section Lecture et Écriture",
+                "section Mathématiques",
+                "accès à la calculatrice Desmos"
+              ]
+            },
+            "ja": {
+              "name": "デジタルSATの形式と採点",
+              "description": "二部構成の適応型形式、400〜1600の採点スケール、モジュール構造、適応型アルゴリズムの仕組みを学ぶ",
+              "keyConcepts": [
+                "二部構成",
+                "適応型モジュールシステム",
+                "400～1600点スケール",
+                "読解・作文セクション",
+                "数学セクション",
+                "Desmos電卓の利用"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění testu SAT",
+              "description": "Seznamte se se strukturou, formátem a bodovacím systémem testu SAT",
+              "keyConcepts": [
+                "dvoudílná struktura",
+                "adaptivní modulový systém",
+                "bodová škála 400–1600",
+                "sekce čtení a psaní",
+                "sekce matematiky",
+                "přístup ke kalkulačce Desmos"
+              ]
+            },
+            "hi": {
+              "name": "डिजिटल SAT प्रारूप और स्कोरिंग",
+              "description": "दो-अनुभाग अनुकूली प्रारूप, 400-1600 स्कोरिंग पैमाना, मॉड्यूल संरचना और अनुकूली एल्गोरिदम कैसे काम करता है, यह जानें",
+              "keyConcepts": [
+                "दो-खंड संरचना",
+                "अनुकूली मॉड्यूल प्रणाली",
+                "400–1600 अंक पैमाना",
+                "पठन और लेखन खंड",
+                "गणित खंड",
+                "Desmos कैलकुलेटर का उपयोग"
+              ]
+            },
+            "ar": {
+              "name": "شكل اختبار SAT الرقمي ونظام التسجيل",
+              "description": "تعرّف على الشكل التكيّفي ذي القسمين ومقياس التسجيل 400-1600 وبنية الوحدات وآلية عمل الخوارزمية التكيّفية",
+              "keyConcepts": [
+                "هيكل من قسمين",
+                "نظام وحدات تكيّفي",
+                "مقياس درجات 400–1600",
+                "قسم القراءة والكتابة",
+                "قسم الرياضيات",
+                "الوصول إلى آلة حاسبة Desmos"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "two-section structure",
+            "adaptive module system",
+            "400-1600 scoring scale",
+            "Reading and Writing section",
+            "Math section",
+            "Desmos calculator access"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "sat-reading-writing",
+      "translations": {
+        "en": {
+          "name": "Reading & Writing: Comprehension",
+          "description": "Master the reading comprehension skills tested in the SAT Reading and Writing section"
+        },
+        "ru": {
+          "name": "Чтение и письмо: понимание текста",
+          "description": "Освойте навыки понимания текста, проверяемые в секции чтения и письма SAT"
+        },
+        "zh": {
+          "name": "阅读与写作：理解能力",
+          "description": "掌握SAT阅读与写作部分测试的阅读理解技能"
+        },
+        "es": {
+          "name": "Lectura y escritura: comprensión",
+          "description": "Domina las habilidades de comprensión lectora evaluadas en la sección de Lectura y Escritura del SAT"
+        },
+        "de": {
+          "name": "Lesen und Schreiben: Textverständnis",
+          "description": "Beherrschen Sie die Lesekompetenz, die im Bereich Lesen und Schreiben des SAT geprüft wird"
+        },
+        "fr": {
+          "name": "Lecture et écriture : compréhension",
+          "description": "Maîtrisez les compétences de compréhension de lecture évaluées dans la section Lecture et Écriture du SAT"
+        },
+        "ja": {
+          "name": "読解と作文：理解力",
+          "description": "SATの読解・作文セクションで問われる読解力スキルを習得する"
+        },
+        "cs": {
+          "name": "SAT čtení",
+          "description": "Zdokonalte porozumění čtenému textu a analytické dovednosti potřebné pro sekci čtení"
+        },
+        "hi": {
+          "name": "पठन और लेखन: बोध",
+          "description": "SAT पठन और लेखन अनुभाग में परीक्षित पठन बोध कौशलों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "القراءة والكتابة: الفهم",
+          "description": "أتقن مهارات الفهم القرائي المُختبَرة في قسم القراءة والكتابة في SAT"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "sat-central-ideas",
+          "translations": {
+            "en": {
+              "name": "Central Ideas & Details",
+              "description": "Identify the main idea, purpose, and key details of short literary and informational passages",
+              "keyConcepts": [
+                "main idea identification",
+                "author's purpose",
+                "supporting details",
+                "textual evidence",
+                "summarizing passages"
+              ]
+            },
+            "ru": {
+              "name": "Центральные идеи и детали",
+              "description": "Определяйте главную идею, цель и ключевые детали коротких текстов",
+              "keyConcepts": [
+                "определение основной мысли",
+                "цель автора",
+                "подтверждающие детали",
+                "текстовые доказательства",
+                "краткое изложение отрывков"
+              ]
+            },
+            "zh": {
+              "name": "中心思想与细节",
+              "description": "识别短篇文学和信息性文章的主旨、目的和关键细节",
+              "keyConcepts": [
+                "主旨识别",
+                "作者目的",
+                "支持细节",
+                "文本证据",
+                "段落概括"
+              ]
+            },
+            "es": {
+              "name": "Ideas centrales y detalles",
+              "description": "Identifica la idea principal, el propósito y los detalles clave de pasajes literarios e informativos breves",
+              "keyConcepts": [
+                "identificación de la idea principal",
+                "propósito del autor",
+                "detalles de apoyo",
+                "evidencia textual",
+                "resumen de pasajes"
+              ]
+            },
+            "de": {
+              "name": "Zentrale Ideen und Details",
+              "description": "Identifizieren Sie Hauptidee, Zweck und Schlüsseldetails in kurzen literarischen und informativen Texten",
+              "keyConcepts": [
+                "Erkennung der Hauptidee",
+                "Absicht des Autors",
+                "stützende Details",
+                "textliche Belege",
+                "Zusammenfassung von Textpassagen"
+              ]
+            },
+            "fr": {
+              "name": "Idées centrales et détails",
+              "description": "Identifiez l'idée principale, l'objectif et les détails clés de passages littéraires et informatifs courts",
+              "keyConcepts": [
+                "identification de l'idée principale",
+                "intention de l'auteur",
+                "détails à l'appui",
+                "preuves textuelles",
+                "résumé de passages"
+              ]
+            },
+            "ja": {
+              "name": "中心的な考えと詳細",
+              "description": "短い文学的・情報的文章の主旨、目的、重要な詳細を特定する",
+              "keyConcepts": [
+                "主旨の特定",
+                "著者の意図",
+                "裏付けとなる詳細",
+                "テキスト上の根拠",
+                "文章の要約"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění textu",
+              "description": "Naučte se efektivně číst a analyzovat literární a informační texty",
+              "keyConcepts": [
+                "určení hlavní myšlenky",
+                "záměr autora",
+                "podpůrné detaily",
+                "textové důkazy",
+                "shrnutí pasáží"
+              ]
+            },
+            "hi": {
+              "name": "केंद्रीय विचार और विवरण",
+              "description": "लघु साहित्यिक और सूचनात्मक गद्यांशों के मुख्य विचार, उद्देश्य और प्रमुख विवरणों की पहचान करें",
+              "keyConcepts": [
+                "मुख्य विचार की पहचान",
+                "लेखक का उद्देश्य",
+                "सहायक विवरण",
+                "पाठ्य साक्ष्य",
+                "अनुच्छेदों का सारांश"
+              ]
+            },
+            "ar": {
+              "name": "الأفكار المحورية والتفاصيل",
+              "description": "حدّد الفكرة الرئيسية والغرض والتفاصيل الجوهرية في النصوص الأدبية والمعلوماتية القصيرة",
+              "keyConcepts": [
+                "تحديد الفكرة الرئيسية",
+                "غرض المؤلف",
+                "التفاصيل الداعمة",
+                "الأدلة النصية",
+                "تلخيص الفقرات"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "main idea identification",
+            "author's purpose",
+            "supporting details",
+            "textual evidence",
+            "summarizing passages"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-inferences-evidence",
+          "translations": {
+            "en": {
+              "name": "Inferences & Textual Evidence",
+              "description": "Draw logical inferences from text, evaluate claims with evidence, and analyze how evidence supports conclusions",
+              "keyConcepts": [
+                "making inferences",
+                "command of evidence",
+                "evaluating arguments",
+                "claim-evidence relationship",
+                "strengthening and weakening arguments"
+              ]
+            },
+            "ru": {
+              "name": "Выводы и текстовые доказательства",
+              "description": "Делайте логические выводы, оценивайте утверждения и анализируйте доказательства",
+              "keyConcepts": [
+                "формулирование выводов",
+                "владение доказательствами",
+                "оценка аргументов",
+                "связь утверждения и доказательства",
+                "усиление и ослабление аргументов"
+              ]
+            },
+            "zh": {
+              "name": "推断与文本证据",
+              "description": "从文本中进行逻辑推断，用证据评估主张，分析证据如何支持结论",
+              "keyConcepts": [
+                "作出推断",
+                "证据运用",
+                "评估论点",
+                "主张与证据关系",
+                "加强与削弱论证"
+              ]
+            },
+            "es": {
+              "name": "Inferencias y evidencia textual",
+              "description": "Realiza inferencias lógicas a partir del texto, evalúa afirmaciones con evidencia y analiza cómo la evidencia sustenta las conclusiones",
+              "keyConcepts": [
+                "realizar inferencias",
+                "dominio de la evidencia",
+                "evaluación de argumentos",
+                "relación entre afirmación y evidencia",
+                "fortalecer y debilitar argumentos"
+              ]
+            },
+            "de": {
+              "name": "Schlussfolgerungen und Textbelege",
+              "description": "Ziehen Sie logische Schlüsse, bewerten Sie Behauptungen anhand von Belegen und analysieren Sie, wie Belege Schlussfolgerungen stützen",
+              "keyConcepts": [
+                "Schlussfolgerungen ziehen",
+                "Umgang mit Belegen",
+                "Bewertung von Argumenten",
+                "Behauptung-Beleg-Beziehung",
+                "Argumente stärken und schwächen"
+              ]
+            },
+            "fr": {
+              "name": "Inférences et preuves textuelles",
+              "description": "Tirez des inférences logiques du texte, évaluez les affirmations à l'aide de preuves et analysez comment les preuves soutiennent les conclusions",
+              "keyConcepts": [
+                "faire des inférences",
+                "maîtrise des preuves",
+                "évaluation d'arguments",
+                "relation entre affirmation et preuve",
+                "renforcer et affaiblir des arguments"
+              ]
+            },
+            "ja": {
+              "name": "推論とテキストの根拠",
+              "description": "テキストから論理的推論を行い、根拠で主張を評価し、根拠が結論をどう支えるか分析する",
+              "keyConcepts": [
+                "推論の作成",
+                "根拠の活用",
+                "議論の評価",
+                "主張と根拠の関係",
+                "議論の強化と弱体化"
+              ]
+            },
+            "cs": {
+              "name": "Analýza důkazů a argumentů",
+              "description": "Osvojte si práci s textovými důkazy a hodnocení autorových argumentů",
+              "keyConcepts": [
+                "vyvozování závěrů",
+                "práce s důkazy",
+                "hodnocení argumentů",
+                "vztah tvrzení a důkazů",
+                "posilování a oslabování argumentů"
+              ]
+            },
+            "hi": {
+              "name": "अनुमान और पाठ्य साक्ष्य",
+              "description": "पाठ से तार्किक अनुमान निकालें, साक्ष्य के साथ दावों का मूल्यांकन करें, और विश्लेषण करें कि साक्ष्य निष्कर्षों का समर्थन कैसे करता है",
+              "keyConcepts": [
+                "अनुमान लगाना",
+                "साक्ष्य पर अधिकार",
+                "तर्कों का मूल्यांकन",
+                "दावा-साक्ष्य संबंध",
+                "तर्कों को मजबूत और कमजोर करना"
+              ]
+            },
+            "ar": {
+              "name": "الاستنتاجات والأدلة النصية",
+              "description": "استخلص استنتاجات منطقية من النص وقيّم الادعاءات بالأدلة وحلّل كيف تدعم الأدلة الاستنتاجات",
+              "keyConcepts": [
+                "استخلاص الاستنتاجات",
+                "التحكم بالأدلة",
+                "تقييم الحجج",
+                "العلاقة بين الادعاء والدليل",
+                "تقوية الحجج وإضعافها"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "making inferences",
+            "command of evidence",
+            "evaluating arguments",
+            "claim-evidence relationship",
+            "strengthening and weakening arguments"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-vocabulary-context",
+          "translations": {
+            "en": {
+              "name": "Words in Context",
+              "description": "Determine the meaning of words and phrases as they are used in context, including figurative and connotative meanings",
+              "keyConcepts": [
+                "context clue strategies",
+                "multiple meaning words",
+                "figurative language",
+                "tone and connotation",
+                "domain-specific vocabulary"
+              ]
+            },
+            "ru": {
+              "name": "Слова в контексте",
+              "description": "Определяйте значение слов и выражений в контексте, включая переносные и коннотативные значения",
+              "keyConcepts": [
+                "стратегии контекстных подсказок",
+                "многозначные слова",
+                "образный язык",
+                "тон и коннотация",
+                "предметная лексика"
+              ]
+            },
+            "zh": {
+              "name": "语境中的词汇",
+              "description": "在语境中确定词语的含义，包括比喻义和内涵义",
+              "keyConcepts": [
+                "上下文线索策略",
+                "多义词",
+                "修辞语言",
+                "语气与内涵",
+                "领域专用词汇"
+              ]
+            },
+            "es": {
+              "name": "Palabras en contexto",
+              "description": "Determina el significado de palabras y expresiones según su uso en contexto, incluyendo significados figurados y connotativos",
+              "keyConcepts": [
+                "estrategias de pistas contextuales",
+                "palabras con múltiples significados",
+                "lenguaje figurado",
+                "tono y connotación",
+                "vocabulario específico del campo"
+              ]
+            },
+            "de": {
+              "name": "Wörter im Kontext",
+              "description": "Bestimmen Sie die Bedeutung von Wörtern und Wendungen im Kontext, einschließlich übertragener und konnotativer Bedeutungen",
+              "keyConcepts": [
+                "Kontexthinweis-Strategien",
+                "mehrdeutige Wörter",
+                "bildliche Sprache",
+                "Ton und Konnotation",
+                "fachspezifischer Wortschatz"
+              ]
+            },
+            "fr": {
+              "name": "Les mots en contexte",
+              "description": "Déterminez le sens des mots et expressions selon leur contexte, y compris les sens figurés et connotatifs",
+              "keyConcepts": [
+                "stratégies d'indices contextuels",
+                "mots à sens multiples",
+                "langage figuré",
+                "ton et connotation",
+                "vocabulaire spécialisé"
+              ]
+            },
+            "ja": {
+              "name": "文脈の中の語彙",
+              "description": "比喩的意味や含意的意味を含め、文脈の中での語句の意味を判断する",
+              "keyConcepts": [
+                "文脈手がかり戦略",
+                "多義語",
+                "比喩的表現",
+                "語調と含意",
+                "専門用語"
+              ]
+            },
+            "cs": {
+              "name": "Slovní zásoba v kontextu",
+              "description": "Zdokonalte schopnost určovat význam slov a frází z kontextu",
+              "keyConcepts": [
+                "strategie kontextových vodítek",
+                "víceznačná slova",
+                "obrazný jazyk",
+                "tón a konotace",
+                "oborová slovní zásoba"
+              ]
+            },
+            "hi": {
+              "name": "संदर्भ में शब्द",
+              "description": "आलंकारिक और अर्थसूचक अर्थों सहित, शब्दों और वाक्यांशों का अर्थ संदर्भ में कैसे प्रयुक्त हैं, निर्धारित करें",
+              "keyConcepts": [
+                "संदर्भ सुराग रणनीतियाँ",
+                "बहुअर्थी शब्द",
+                "अलंकारिक भाषा",
+                "स्वर और अर्थ-छाया",
+                "विषय-विशिष्ट शब्दावली"
+              ]
+            },
+            "ar": {
+              "name": "الكلمات في سياقها",
+              "description": "حدّد معاني الكلمات والعبارات كما تُستخدم في السياق، بما في ذلك المعاني المجازية والإيحائية",
+              "keyConcepts": [
+                "استراتيجيات القرائن السياقية",
+                "كلمات متعددة المعاني",
+                "اللغة المجازية",
+                "النبرة والدلالة",
+                "مفردات متخصصة بالمجال"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "context clue strategies",
+            "multiple meaning words",
+            "figurative language",
+            "tone and connotation",
+            "domain-specific vocabulary"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-rhetoric-synthesis",
+          "translations": {
+            "en": {
+              "name": "Rhetoric & Synthesis",
+              "description": "Analyze how authors use structure, point of view, and rhetorical techniques; synthesize information from multiple texts",
+              "keyConcepts": [
+                "text structure analysis",
+                "point of view",
+                "purpose and audience",
+                "rhetorical strategies",
+                "synthesizing paired passages",
+                "quantitative evidence in text"
+              ]
+            },
+            "ru": {
+              "name": "Риторика и синтез",
+              "description": "Анализируйте структуру, точку зрения и риторические приёмы; синтезируйте информацию из разных текстов",
+              "keyConcepts": [
+                "анализ структуры текста",
+                "точка зрения",
+                "цель и аудитория",
+                "риторические приёмы",
+                "синтез парных отрывков",
+                "количественные данные в тексте"
+              ]
+            },
+            "zh": {
+              "name": "修辞与综合",
+              "description": "分析作者如何使用结构、观点和修辞技巧；综合多文本信息",
+              "keyConcepts": [
+                "文本结构分析",
+                "观点立场",
+                "目的与受众",
+                "修辞策略",
+                "配对文章综合分析",
+                "文本中的定量证据"
+              ]
+            },
+            "es": {
+              "name": "Retórica y síntesis",
+              "description": "Analiza cómo los autores utilizan la estructura, el punto de vista y las técnicas retóricas; sintetiza información de múltiples textos",
+              "keyConcepts": [
+                "análisis de la estructura del texto",
+                "punto de vista",
+                "propósito y audiencia",
+                "estrategias retóricas",
+                "síntesis de pasajes emparejados",
+                "evidencia cuantitativa en el texto"
+              ]
+            },
+            "de": {
+              "name": "Rhetorik und Synthese",
+              "description": "Analysieren Sie, wie Autoren Struktur, Perspektive und rhetorische Mittel einsetzen; synthetisieren Sie Informationen aus verschiedenen Texten",
+              "keyConcepts": [
+                "Textstrukturanalyse",
+                "Standpunkt",
+                "Zweck und Zielgruppe",
+                "rhetorische Strategien",
+                "Synthese gepaarter Texte",
+                "quantitative Belege im Text"
+              ]
+            },
+            "fr": {
+              "name": "Rhétorique et synthèse",
+              "description": "Analysez comment les auteurs utilisent la structure, le point de vue et les techniques rhétoriques ; synthétisez l'information de textes multiples",
+              "keyConcepts": [
+                "analyse de la structure du texte",
+                "point de vue",
+                "objectif et public",
+                "stratégies rhétoriques",
+                "synthèse de passages appariés",
+                "preuves quantitatives dans le texte"
+              ]
+            },
+            "ja": {
+              "name": "修辞と統合",
+              "description": "著者の構成、視点、修辞技法の使い方を分析し、複数のテキストから情報を統合する",
+              "keyConcepts": [
+                "テキスト構造分析",
+                "視点",
+                "目的と対象読者",
+                "修辞戦略",
+                "対比文章の統合",
+                "テキスト中の定量的根拠"
+              ]
+            },
+            "cs": {
+              "name": "Rétorika a syntéza",
+              "description": "Naučte se hodnotit a zlepšovat organizaci, účinnost a rétorické prostředky textu",
+              "keyConcepts": [
+                "analýza struktury textu",
+                "úhel pohledu",
+                "účel a publikum",
+                "rétorické strategie",
+                "syntéza dvojice pasáží",
+                "kvantitativní důkazy v textu"
+              ]
+            },
+            "hi": {
+              "name": "अलंकारशास्त्र और संश्लेषण",
+              "description": "विश्लेषण करें कि लेखक संरचना, दृष्टिकोण और अलंकारिक तकनीकों का कैसे उपयोग करते हैं; अनेक पाठों से जानकारी का संश्लेषण करें",
+              "keyConcepts": [
+                "पाठ संरचना विश्लेषण",
+                "दृष्टिकोण",
+                "उद्देश्य और श्रोता",
+                "वक्तृत्व रणनीतियाँ",
+                "युग्मित अनुच्छेदों का संश्लेषण",
+                "पाठ में मात्रात्मक साक्ष्य"
+              ]
+            },
+            "ar": {
+              "name": "البلاغة والتركيب",
+              "description": "حلّل كيف يستخدم الكتّاب البنية ووجهة النظر والتقنيات البلاغية؛ واجمع المعلومات من نصوص متعددة",
+              "keyConcepts": [
+                "تحليل بنية النص",
+                "وجهة النظر",
+                "الغرض والجمهور",
+                "الاستراتيجيات البلاغية",
+                "تركيب الفقرات المزدوجة",
+                "الأدلة الكمية في النص"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "text structure analysis",
+            "point of view",
+            "purpose and audience",
+            "rhetorical strategies",
+            "synthesizing paired passages",
+            "quantitative evidence in text"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "sat-standard-english",
+      "translations": {
+        "en": {
+          "name": "Reading & Writing: Standard English",
+          "description": "Master the grammar, punctuation, and expression rules tested on the SAT's Standard English Conventions questions"
+        },
+        "ru": {
+          "name": "Чтение и письмо: нормы английского",
+          "description": "Освойте грамматику, пунктуацию и правила выражения для вопросов SAT"
+        },
+        "zh": {
+          "name": "阅读与写作：标准英语",
+          "description": "掌握SAT标准英语规范题目测试的语法、标点和表达规则"
+        },
+        "es": {
+          "name": "Lectura y escritura: inglés estándar",
+          "description": "Domina las reglas de gramática, puntuación y expresión evaluadas en las preguntas de Convenciones del Inglés Estándar del SAT"
+        },
+        "de": {
+          "name": "Lesen und Schreiben: Standardenglisch",
+          "description": "Beherrschen Sie die Grammatik-, Zeichensetzungs- und Ausdrucksregeln der SAT-Aufgaben zu den Konventionen des Standardenglischen"
+        },
+        "fr": {
+          "name": "Lecture et écriture : anglais standard",
+          "description": "Maîtrisez les règles de grammaire, de ponctuation et d'expression évaluées dans les questions de conventions de l'anglais standard du SAT"
+        },
+        "ja": {
+          "name": "読解と作文：標準英語",
+          "description": "SATの標準英語規則の問題で出題される文法、句読法、表現のルールを習得する"
+        },
+        "cs": {
+          "name": "SAT psaní a jazyk",
+          "description": "Zvládněte gramatiku, strukturu vět a efektivní vyjadřování pro sekci psaní"
+        },
+        "hi": {
+          "name": "पठन और लेखन: मानक अंग्रेज़ी",
+          "description": "SAT के मानक अंग्रेज़ी परंपरा प्रश्नों में परीक्षित व्याकरण, विराम चिह्न और अभिव्यक्ति नियमों में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "القراءة والكتابة: قواعد اللغة الإنجليزية المعيارية",
+          "description": "أتقن قواعد النحو والترقيم والتعبير المُختبَرة في أسئلة قواعد اللغة الإنجليزية المعيارية في SAT"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "sat-grammar-conventions",
+          "translations": {
+            "en": {
+              "name": "Grammar & Sentence Structure",
+              "description": "Master subject-verb agreement, pronoun usage, verb tense consistency, parallel structure, and modifier placement",
+              "keyConcepts": [
+                "subject-verb agreement",
+                "pronoun-antecedent agreement",
+                "verb tense consistency",
+                "parallel structure",
+                "dangling and misplaced modifiers",
+                "sentence fragments and run-ons"
+              ]
+            },
+            "ru": {
+              "name": "Грамматика и структура предложений",
+              "description": "Освойте согласование, местоимения, последовательность времён, параллелизм и модификаторы",
+              "keyConcepts": [
+                "согласование подлежащего и сказуемого",
+                "согласование местоимения и антецедента",
+                "последовательность глагольных времён",
+                "параллельные конструкции",
+                "висячие и неверно расположенные определения",
+                "неполные предложения и слитные предложения"
+              ]
+            },
+            "zh": {
+              "name": "语法与句子结构",
+              "description": "掌握主谓一致、代词用法、时态一致性、平行结构和修饰语位置",
+              "keyConcepts": [
+                "主谓一致",
+                "代词与先行词一致",
+                "动词时态一致性",
+                "平行结构",
+                "悬垂修饰语和错位修饰语",
+                "句子片段和连写句"
+              ]
+            },
+            "es": {
+              "name": "Gramática y estructura oracional",
+              "description": "Domina la concordancia sujeto-verbo, el uso de pronombres, la consistencia temporal, la estructura paralela y la colocación de modificadores",
+              "keyConcepts": [
+                "concordancia sujeto-verbo",
+                "concordancia pronombre-antecedente",
+                "consistencia de tiempos verbales",
+                "estructura paralela",
+                "modificadores colgantes y mal colocados",
+                "fragmentos de oración y oraciones corridas"
+              ]
+            },
+            "de": {
+              "name": "Grammatik und Satzbau",
+              "description": "Beherrschen Sie Subjekt-Verb-Kongruenz, Pronomengebrauch, Tempuskonsistenz, Parallelstruktur und Modifikatorstellung",
+              "keyConcepts": [
+                "Subjekt-Verb-Kongruenz",
+                "Pronomen-Bezugswort-Kongruenz",
+                "Konsistenz der Zeitform",
+                "Parallelstruktur",
+                "fehlbezogene und falsch platzierte Modifikatoren",
+                "Satzfragmente und Satzreihen"
+              ]
+            },
+            "fr": {
+              "name": "Grammaire et structure de la phrase",
+              "description": "Maîtrisez l'accord sujet-verbe, l'emploi des pronoms, la cohérence des temps, la structure parallèle et le placement des modificateurs",
+              "keyConcepts": [
+                "accord sujet-verbe",
+                "accord pronom-antécédent",
+                "cohérence des temps verbaux",
+                "structure parallèle",
+                "modificateurs mal rattachés",
+                "phrases fragmentaires et phrases-fleuves"
+              ]
+            },
+            "ja": {
+              "name": "文法と文構造",
+              "description": "主語と動詞の一致、代名詞の用法、時制の一貫性、並列構造、修飾語の配置を習得する",
+              "keyConcepts": [
+                "主語と動詞の一致",
+                "代名詞と先行詞の一致",
+                "動詞時制の一貫性",
+                "並列構造",
+                "懸垂修飾語と誤配置修飾語",
+                "文の断片とランオン文"
+              ]
+            },
+            "cs": {
+              "name": "Standardní anglická gramatika",
+              "description": "Opakujte pravidla shody, slovesných časů, zájmen a interpunkce",
+              "keyConcepts": [
+                "shoda podmětu a přísudku",
+                "shoda zájmena a antecedentu",
+                "konzistence slovesných časů",
+                "paralelní struktura",
+                "chybně připojené a špatně umístěné přívlastky",
+                "větné fragmenty a souvětí bez interpunkce"
+              ]
+            },
+            "hi": {
+              "name": "व्याकरण और वाक्य संरचना",
+              "description": "कर्ता-क्रिया सहमति, सर्वनाम प्रयोग, क्रिया काल की संगति, समानांतर संरचना और विशेषण स्थापन में महारत हासिल करें",
+              "keyConcepts": [
+                "कर्ता-क्रिया अनुरूपता",
+                "सर्वनाम-पूर्ववर्ती अनुरूपता",
+                "क्रिया काल की संगति",
+                "समानांतर संरचना",
+                "लटकते और गलत रखे संशोधक",
+                "अपूर्ण वाक्य और दीर्घ वाक्य"
+              ]
+            },
+            "ar": {
+              "name": "النحو وبنية الجملة",
+              "description": "أتقن التوافق بين الفاعل والفعل واستخدام الضمائر واتساق الأزمنة والبنية المتوازية وموقع المحدّدات",
+              "keyConcepts": [
+                "التوافق بين الفاعل والفعل",
+                "التوافق بين الضمير والمرجع",
+                "اتساق الأزمنة",
+                "البنية المتوازية",
+                "الصفات المعلّقة والمُزاحة",
+                "الجمل الناقصة والجمل المتصلة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "subject-verb agreement",
+            "pronoun-antecedent agreement",
+            "verb tense consistency",
+            "parallel structure",
+            "dangling and misplaced modifiers",
+            "sentence fragments and run-ons"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "sat-punctuation",
+          "translations": {
+            "en": {
+              "name": "Punctuation Rules",
+              "description": "Learn SAT-tested punctuation rules: commas, semicolons, colons, dashes, apostrophes, and sentence boundaries",
+              "keyConcepts": [
+                "comma rules and comma splices",
+                "semicolon usage",
+                "colon usage",
+                "dash usage",
+                "apostrophe rules",
+                "restrictive vs nonrestrictive clauses"
+              ]
+            },
+            "ru": {
+              "name": "Правила пунктуации",
+              "description": "Изучите правила пунктуации SAT: запятые, точки с запятой, двоеточия, тире и апострофы",
+              "keyConcepts": [
+                "правила запятой и запятая-сращение",
+                "использование точки с запятой",
+                "использование двоеточия",
+                "использование тире",
+                "правила апострофа",
+                "ограничительные и неограничительные придаточные"
+              ]
+            },
+            "zh": {
+              "name": "标点规则",
+              "description": "学习SAT考试标点规则：逗号、分号、冒号、破折号、撇号和句子边界",
+              "keyConcepts": [
+                "逗号规则与逗号拼接",
+                "分号用法",
+                "冒号用法",
+                "破折号用法",
+                "撇号规则",
+                "限制性与非限制性从句"
+              ]
+            },
+            "es": {
+              "name": "Reglas de puntuación",
+              "description": "Aprende las reglas de puntuación del SAT: comas, punto y coma, dos puntos, guiones, apóstrofos y límites oracionales",
+              "keyConcepts": [
+                "reglas de la coma y empalmes con coma",
+                "uso del punto y coma",
+                "uso de los dos puntos",
+                "uso del guión largo",
+                "reglas del apóstrofo",
+                "cláusulas restrictivas y no restrictivas"
+              ]
+            },
+            "de": {
+              "name": "Zeichensetzungsregeln",
+              "description": "Lernen Sie die im SAT geprüften Zeichensetzungsregeln: Kommas, Semikolons, Doppelpunkte, Gedankenstriche, Apostrophe und Satzgrenzen",
+              "keyConcepts": [
+                "Kommaregeln und Kommaspleiß",
+                "Semikolonverwendung",
+                "Doppelpunktverwendung",
+                "Gedankenstrichverwendung",
+                "Apostrophregeln",
+                "restriktive und nicht-restriktive Nebensätze"
+              ]
+            },
+            "fr": {
+              "name": "Règles de ponctuation",
+              "description": "Apprenez les règles de ponctuation du SAT : virgules, points-virgules, deux-points, tirets, apostrophes et délimitation des phrases",
+              "keyConcepts": [
+                "règles de la virgule et virgules abusives",
+                "emploi du point-virgule",
+                "emploi des deux-points",
+                "emploi du tiret",
+                "règles de l'apostrophe",
+                "propositions restrictives et non restrictives"
+              ]
+            },
+            "ja": {
+              "name": "句読法のルール",
+              "description": "SATで出題される句読法ルール（コンマ、セミコロン、コロン、ダッシュ、アポストロフィ、文の区切り）を学ぶ",
+              "keyConcepts": [
+                "コンマ規則とコンマスプライス",
+                "セミコロンの用法",
+                "コロンの用法",
+                "ダッシュの用法",
+                "アポストロフィの規則",
+                "制限節と非制限節"
+              ]
+            },
+            "cs": {
+              "name": "Efektivní vyjadřování",
+              "description": "Zdokonalte strukturu vět, přechody a jasnost vyjadřování",
+              "keyConcepts": [
+                "pravidla čárek a čárkový splajz",
+                "použití středníku",
+                "použití dvojtečky",
+                "použití pomlčky",
+                "pravidla apostrofu",
+                "restriktivní a nerestriktivní vedlejší věty"
+              ]
+            },
+            "hi": {
+              "name": "विराम चिह्न नियम",
+              "description": "SAT में परीक्षित विराम चिह्न नियम सीखें: अल्पविराम, अर्धविराम, अपूर्णविराम, डैश, ऊर्ध्व अल्पविराम और वाक्य सीमाएँ",
+              "keyConcepts": [
+                "अल्पविराम नियम और अल्पविराम जोड़",
+                "अर्धविराम का उपयोग",
+                "उपविराम का उपयोग",
+                "डैश का उपयोग",
+                "ऊर्ध्व-विराम नियम",
+                "प्रतिबंधात्मक बनाम अप्रतिबंधात्मक उपवाक्य"
+              ]
+            },
+            "ar": {
+              "name": "قواعد الترقيم",
+              "description": "تعلّم قواعد الترقيم المُختبَرة في SAT: الفاصلة والفاصلة المنقوطة والنقطتان والشرطة والفاصلة العلوية وحدود الجملة",
+              "keyConcepts": [
+                "قواعد الفاصلة ولصق الفاصلة",
+                "استخدام الفاصلة المنقوطة",
+                "استخدام النقطتين",
+                "استخدام الشرطة",
+                "قواعد الفاصلة العليا",
+                "الجمل التقييدية وغير التقييدية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "comma rules and comma splices",
+            "semicolon usage",
+            "colon usage",
+            "dash usage",
+            "apostrophe rules",
+            "restrictive vs nonrestrictive clauses"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-effective-expression",
+          "translations": {
+            "en": {
+              "name": "Effective Expression & Transitions",
+              "description": "Choose the most effective wording, maintain style and tone consistency, and use transitions to improve text flow",
+              "keyConcepts": [
+                "conciseness and precision",
+                "style and tone consistency",
+                "logical transitions",
+                "combining sentences",
+                "eliminating redundancy",
+                "maintaining formal register"
+              ]
+            },
+            "ru": {
+              "name": "Эффективное выражение и переходы",
+              "description": "Выбирайте эффективные формулировки, поддерживайте стиль и используйте переходы",
+              "keyConcepts": [
+                "краткость и точность",
+                "единство стиля и тона",
+                "логические переходы",
+                "объединение предложений",
+                "устранение избыточности",
+                "соблюдение формального регистра"
+              ]
+            },
+            "zh": {
+              "name": "有效表达与过渡",
+              "description": "选择最有效的措辞，保持风格一致性，使用过渡改善文本衔接",
+              "keyConcepts": [
+                "简洁与精确",
+                "风格和语气一致性",
+                "逻辑过渡",
+                "句子合并",
+                "消除冗余",
+                "保持正式语体"
+              ]
+            },
+            "es": {
+              "name": "Expresión efectiva y transiciones",
+              "description": "Elige la redacción más efectiva, mantén la coherencia de estilo y tono, y usa transiciones para mejorar la fluidez del texto",
+              "keyConcepts": [
+                "concisión y precisión",
+                "consistencia de estilo y tono",
+                "transiciones lógicas",
+                "combinación de oraciones",
+                "eliminación de redundancias",
+                "mantener el registro formal"
+              ]
+            },
+            "de": {
+              "name": "Effektiver Ausdruck und Übergänge",
+              "description": "Wählen Sie die wirksamste Formulierung, achten Sie auf Stil- und Tonkonsistenz und verwenden Sie Übergänge zur Verbesserung des Textflusses",
+              "keyConcepts": [
+                "Prägnanz und Präzision",
+                "Stil- und Tonkonsistenz",
+                "logische Übergänge",
+                "Satzkombination",
+                "Redundanz vermeiden",
+                "formelles Sprachregister beibehalten"
+              ]
+            },
+            "fr": {
+              "name": "Expression efficace et transitions",
+              "description": "Choisissez la formulation la plus efficace, maintenez la cohérence du style et du ton et utilisez les transitions pour améliorer la fluidité du texte",
+              "keyConcepts": [
+                "concision et précision",
+                "cohérence de style et de ton",
+                "transitions logiques",
+                "combinaison de phrases",
+                "élimination des redondances",
+                "maintien du registre soutenu"
+              ]
+            },
+            "ja": {
+              "name": "効果的な表現とつなぎ",
+              "description": "最も効果的な表現を選び、文体と語調の一貫性を保ち、接続語でテキストの流れを改善する",
+              "keyConcepts": [
+                "簡潔さと正確さ",
+                "文体と語調の一貫性",
+                "論理的な接続",
+                "文の結合",
+                "冗長表現の排除",
+                "フォーマルな文体の維持"
+              ]
+            },
+            "cs": {
+              "name": "Rétorika a syntéza",
+              "description": "Naučte se hodnotit a zlepšovat organizaci a účinnost textu",
+              "keyConcepts": [
+                "stručnost a přesnost",
+                "konzistence stylu a tónu",
+                "logické přechody",
+                "kombinování vět",
+                "odstranění nadbytečnosti",
+                "udržení formálního rejstříku"
+              ]
+            },
+            "hi": {
+              "name": "प्रभावी अभिव्यक्ति और संक्रमण",
+              "description": "सबसे प्रभावी शब्दावली चुनें, शैली और लहज़े की संगति बनाए रखें, और पाठ प्रवाह सुधारने के लिए संक्रमणों का उपयोग करें",
+              "keyConcepts": [
+                "संक्षिप्तता और सटीकता",
+                "शैली और स्वर की संगति",
+                "तार्किक संक्रमण",
+                "वाक्यों का संयोजन",
+                "अतिरेक का उन्मूलन",
+                "औपचारिक भाषा-शैली बनाए रखना"
+              ]
+            },
+            "ar": {
+              "name": "التعبير الفعّال والانتقالات",
+              "description": "اختر الصياغة الأكثر فعالية وحافظ على اتساق الأسلوب واستخدم الانتقالات لتحسين تدفق النص",
+              "keyConcepts": [
+                "الإيجاز والدقة",
+                "اتساق الأسلوب والنبرة",
+                "الانتقالات المنطقية",
+                "دمج الجمل",
+                "حذف التكرار",
+                "الحفاظ على السجل الرسمي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "conciseness and precision",
+            "style and tone consistency",
+            "logical transitions",
+            "combining sentences",
+            "eliminating redundancy",
+            "maintaining formal register"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "sat-math-algebra",
+      "translations": {
+        "en": {
+          "name": "Math: Algebra",
+          "description": "Master linear equations, systems of equations, and functions — the largest category on the SAT Math section"
+        },
+        "ru": {
+          "name": "Математика: алгебра",
+          "description": "Освойте линейные уравнения, системы уравнений и функции — крупнейшая категория SAT Math"
+        },
+        "zh": {
+          "name": "数学：代数",
+          "description": "掌握线性方程、方程组和函数——SAT数学最大类别"
+        },
+        "es": {
+          "name": "Matemáticas: álgebra",
+          "description": "Domina ecuaciones lineales, sistemas de ecuaciones y funciones, la categoría más amplia de la sección de Matemáticas del SAT"
+        },
+        "de": {
+          "name": "Mathematik: Algebra",
+          "description": "Beherrschen Sie lineare Gleichungen, Gleichungssysteme und Funktionen — die größte Kategorie im SAT-Mathematikteil"
+        },
+        "fr": {
+          "name": "Mathématiques : algèbre",
+          "description": "Maîtrisez les équations linéaires, les systèmes d'équations et les fonctions — la catégorie la plus importante de la section Mathématiques du SAT"
+        },
+        "ja": {
+          "name": "数学：代数",
+          "description": "一次方程式、連立方程式、関数を習得する（SAT数学セクション最大のカテゴリ）"
+        },
+        "cs": {
+          "name": "SAT matematika: základ",
+          "description": "Zvládněte základní matematické koncepty testované v SAT bez kalkulačky i s kalkulačkou"
+        },
+        "hi": {
+          "name": "गणित: बीजगणित",
+          "description": "रैखिक समीकरणों, समीकरण निकायों और फलनों में महारत हासिल करें — SAT गणित अनुभाग की सबसे बड़ी श्रेणी"
+        },
+        "ar": {
+          "name": "الرياضيات: الجبر",
+          "description": "أتقن المعادلات الخطية وأنظمة المعادلات والدوال — أكبر فئة في قسم رياضيات SAT"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "sat-linear-equations",
+          "translations": {
+            "en": {
+              "name": "Linear Equations & Inequalities",
+              "description": "Solve linear equations in one variable, linear inequalities, and word problems that translate to linear equations",
+              "keyConcepts": [
+                "solving linear equations",
+                "solving linear inequalities",
+                "absolute value equations",
+                "word problem translation",
+                "interpreting solutions",
+                "no solution and infinite solutions"
+              ]
+            },
+            "ru": {
+              "name": "Линейные уравнения и неравенства",
+              "description": "Решайте линейные уравнения, неравенства и текстовые задачи",
+              "keyConcepts": [
+                "решение линейных уравнений",
+                "решение линейных неравенств",
+                "уравнения с абсолютным значением",
+                "перевод текстовых задач",
+                "интерпретация решений",
+                "отсутствие решения и бесконечность решений"
+              ]
+            },
+            "zh": {
+              "name": "线性方程与不等式",
+              "description": "求解一元线性方程、线性不等式和转化为线性方程的应用题",
+              "keyConcepts": [
+                "解一元一次方程",
+                "解一元一次不等式",
+                "绝对值方程",
+                "文字题转化",
+                "解的解释",
+                "无解与无穷多解"
+              ]
+            },
+            "es": {
+              "name": "Ecuaciones e inecuaciones lineales",
+              "description": "Resuelve ecuaciones lineales con una incógnita, inecuaciones lineales y problemas verbales que se traducen en ecuaciones lineales",
+              "keyConcepts": [
+                "resolución de ecuaciones lineales",
+                "resolución de inecuaciones lineales",
+                "ecuaciones con valor absoluto",
+                "traducción de problemas verbales",
+                "interpretación de soluciones",
+                "sin solución y soluciones infinitas"
+              ]
+            },
+            "de": {
+              "name": "Lineare Gleichungen und Ungleichungen",
+              "description": "Lösen Sie lineare Gleichungen mit einer Variablen, lineare Ungleichungen und Textaufgaben, die zu linearen Gleichungen führen",
+              "keyConcepts": [
+                "Lösen linearer Gleichungen",
+                "Lösen linearer Ungleichungen",
+                "Gleichungen mit Absolutbetrag",
+                "Textaufgaben übersetzen",
+                "Lösungen interpretieren",
+                "keine Lösung und unendlich viele Lösungen"
+              ]
+            },
+            "fr": {
+              "name": "Équations et inéquations linéaires",
+              "description": "Résolvez des équations linéaires à une inconnue, des inéquations linéaires et des problèmes concrets se traduisant en équations linéaires",
+              "keyConcepts": [
+                "résolution d'équations linéaires",
+                "résolution d'inéquations linéaires",
+                "équations avec valeur absolue",
+                "traduction de problèmes verbaux",
+                "interprétation des solutions",
+                "absence de solution et infinité de solutions"
+              ]
+            },
+            "ja": {
+              "name": "一次方程式と不等式",
+              "description": "一変数の一次方程式、一次不等式、一次方程式に変換される文章題を解く",
+              "keyConcepts": [
+                "一次方程式の解法",
+                "一次不等式の解法",
+                "絶対値方程式",
+                "文章題の立式",
+                "解の解釈",
+                "解なしと無限解"
+              ]
+            },
+            "cs": {
+              "name": "Algebra a lineární rovnice",
+              "description": "Procvičte lineární rovnice, nerovnice, soustavy a jejich grafickou interpretaci",
+              "keyConcepts": [
+                "řešení lineárních rovnic",
+                "řešení lineárních nerovnic",
+                "rovnice s absolutní hodnotou",
+                "převod slovních úloh",
+                "interpretace řešení",
+                "žádné řešení a nekonečně mnoho řešení"
+              ]
+            },
+            "hi": {
+              "name": "रैखिक समीकरण और असमिकाएँ",
+              "description": "एक चर में रैखिक समीकरण, रैखिक असमिकाएँ और रैखिक समीकरणों में परिवर्तित होने वाली शब्द समस्याएँ हल करें",
+              "keyConcepts": [
+                "रैखिक समीकरणों का हल",
+                "रैखिक असमिकाओं का हल",
+                "निरपेक्ष मान समीकरण",
+                "शब्द समस्या रूपांतरण",
+                "हल की व्याख्या",
+                "कोई हल नहीं और अनंत हल"
+              ]
+            },
+            "ar": {
+              "name": "المعادلات والمتباينات الخطية",
+              "description": "حلّ المعادلات الخطية بمتغير واحد والمتباينات الخطية والمسائل الكلامية التي تُترجم إلى معادلات خطية",
+              "keyConcepts": [
+                "حل المعادلات الخطية",
+                "حل المتباينات الخطية",
+                "معادلات القيمة المطلقة",
+                "ترجمة المسائل اللفظية",
+                "تفسير الحلول",
+                "لا حل وحلول لانهائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "solving linear equations",
+            "solving linear inequalities",
+            "absolute value equations",
+            "word problem translation",
+            "interpreting solutions",
+            "no solution and infinite solutions"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-systems-equations",
+          "translations": {
+            "en": {
+              "name": "Systems of Equations",
+              "description": "Solve systems of linear equations using substitution, elimination, and graphical methods; interpret solutions",
+              "keyConcepts": [
+                "substitution method",
+                "elimination method",
+                "graphical interpretation",
+                "systems with no or infinite solutions",
+                "systems word problems",
+                "linear-quadratic systems"
+              ]
+            },
+            "ru": {
+              "name": "Системы уравнений",
+              "description": "Решайте системы линейных уравнений подстановкой, исключением и графически",
+              "keyConcepts": [
+                "метод подстановки",
+                "метод исключения",
+                "графическая интерпретация",
+                "системы без решения или с бесконечными решениями",
+                "текстовые задачи на системы",
+                "линейно-квадратичные системы"
+              ]
+            },
+            "zh": {
+              "name": "方程组",
+              "description": "用代入法、消元法和图形法解线性方程组；解释解的含义",
+              "keyConcepts": [
+                "代入法",
+                "消元法",
+                "图形解释",
+                "无解或无穷解的方程组",
+                "方程组应用题",
+                "线性-二次方程组"
+              ]
+            },
+            "es": {
+              "name": "Sistemas de ecuaciones",
+              "description": "Resuelve sistemas de ecuaciones lineales usando sustitución, eliminación y métodos gráficos; interpreta las soluciones",
+              "keyConcepts": [
+                "método de sustitución",
+                "método de eliminación",
+                "interpretación gráfica",
+                "sistemas sin solución o con infinitas soluciones",
+                "problemas verbales de sistemas",
+                "sistemas lineales-cuadráticos"
+              ]
+            },
+            "de": {
+              "name": "Gleichungssysteme",
+              "description": "Lösen Sie lineare Gleichungssysteme durch Einsetzungs-, Additions- und grafische Verfahren; interpretieren Sie die Lösungen",
+              "keyConcepts": [
+                "Einsetzungsverfahren",
+                "Eliminationsverfahren",
+                "grafische Interpretation",
+                "Systeme ohne oder mit unendlich vielen Lösungen",
+                "Textaufgaben zu Gleichungssystemen",
+                "linear-quadratische Systeme"
+              ]
+            },
+            "fr": {
+              "name": "Systèmes d'équations",
+              "description": "Résolvez des systèmes d'équations linéaires par substitution, élimination et méthodes graphiques ; interprétez les solutions",
+              "keyConcepts": [
+                "méthode de substitution",
+                "méthode d'élimination",
+                "interprétation graphique",
+                "systèmes sans solution ou à infinité de solutions",
+                "problèmes verbaux de systèmes",
+                "systèmes linéaires-quadratiques"
+              ]
+            },
+            "ja": {
+              "name": "連立方程式",
+              "description": "代入法、消去法、グラフによる方法で一次連立方程式を解き、解を解釈する",
+              "keyConcepts": [
+                "代入法",
+                "消去法",
+                "グラフによる解釈",
+                "解なしまたは無限解の連立方程式",
+                "連立方程式の文章題",
+                "一次・二次連立方程式"
+              ]
+            },
+            "cs": {
+              "name": "Poměry, procenta a proporce",
+              "description": "Řešte úlohy s poměry, procenty, jednotkovými sazbami a proporcemi",
+              "keyConcepts": [
+                "substituční metoda",
+                "eliminační metoda",
+                "grafická interpretace",
+                "soustavy bez řešení nebo s nekonečně mnoha řešeními",
+                "slovní úlohy na soustavy",
+                "lineárně-kvadratické soustavy"
+              ]
+            },
+            "hi": {
+              "name": "समीकरण निकाय",
+              "description": "प्रतिस्थापन, विलोपन और आलेखीय विधियों का उपयोग करके रैखिक समीकरण निकाय हल करें; हलों की व्याख्या करें",
+              "keyConcepts": [
+                "प्रतिस्थापन विधि",
+                "विलोपन विधि",
+                "ग्राफीय व्याख्या",
+                "बिना हल या अनंत हल वाले निकाय",
+                "निकायों की शब्द समस्याएँ",
+                "रैखिक-द्विघात निकाय"
+              ]
+            },
+            "ar": {
+              "name": "أنظمة المعادلات",
+              "description": "حلّ أنظمة المعادلات الخطية بالتعويض والحذف والطرق البيانية؛ فسّر الحلول",
+              "keyConcepts": [
+                "طريقة التعويض",
+                "طريقة الحذف",
+                "التفسير البياني",
+                "أنظمة بلا حل أو بحلول لانهائية",
+                "مسائل لفظية على الأنظمة",
+                "أنظمة خطية-تربيعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "substitution method",
+            "elimination method",
+            "graphical interpretation",
+            "systems with no or infinite solutions",
+            "systems word problems",
+            "linear-quadratic systems"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-functions",
+          "translations": {
+            "en": {
+              "name": "Functions & Graphs",
+              "description": "Understand function notation, linear and nonlinear functions, function transformations, and interpreting graphs",
+              "keyConcepts": [
+                "function notation",
+                "domain and range",
+                "slope and y-intercept",
+                "function transformations",
+                "interpreting graphs",
+                "rate of change"
+              ]
+            },
+            "ru": {
+              "name": "Функции и графики",
+              "description": "Разберитесь в записи функций, линейных и нелинейных функциях, преобразованиях и графиках",
+              "keyConcepts": [
+                "запись функций",
+                "область определения и область значений",
+                "наклон и точка пересечения с осью y",
+                "преобразования функций",
+                "интерпретация графиков",
+                "скорость изменения"
+              ]
+            },
+            "zh": {
+              "name": "函数与图形",
+              "description": "理解函数记号、线性和非线性函数、函数变换和图形解读",
+              "keyConcepts": [
+                "函数记法",
+                "定义域与值域",
+                "斜率与y轴截距",
+                "函数变换",
+                "图形解读",
+                "变化率"
+              ]
+            },
+            "es": {
+              "name": "Funciones y gráficas",
+              "description": "Comprende la notación de funciones, funciones lineales y no lineales, transformaciones de funciones e interpretación de gráficas",
+              "keyConcepts": [
+                "notación de funciones",
+                "dominio y rango",
+                "pendiente e intersección con el eje y",
+                "transformaciones de funciones",
+                "interpretación de gráficas",
+                "tasa de cambio"
+              ]
+            },
+            "de": {
+              "name": "Funktionen und Graphen",
+              "description": "Verstehen Sie Funktionsnotation, lineare und nichtlineare Funktionen, Funktionstransformationen und das Interpretieren von Graphen",
+              "keyConcepts": [
+                "Funktionsschreibweise",
+                "Definitionsbereich und Wertebereich",
+                "Steigung und y-Achsenabschnitt",
+                "Funktionstransformationen",
+                "Grafiken interpretieren",
+                "Änderungsrate"
+              ]
+            },
+            "fr": {
+              "name": "Fonctions et graphiques",
+              "description": "Comprenez la notation fonctionnelle, les fonctions linéaires et non linéaires, les transformations de fonctions et l'interprétation des graphiques",
+              "keyConcepts": [
+                "notation fonctionnelle",
+                "domaine et image",
+                "pente et ordonnée à l'origine",
+                "transformations de fonctions",
+                "interprétation de graphiques",
+                "taux de variation"
+              ]
+            },
+            "ja": {
+              "name": "関数とグラフ",
+              "description": "関数の表記法、線形・非線形関数、関数の変換、グラフの解釈を理解する",
+              "keyConcepts": [
+                "関数の表記",
+                "定義域と値域",
+                "傾きとy切片",
+                "関数の変換",
+                "グラフの解釈",
+                "変化率"
+              ]
+            },
+            "cs": {
+              "name": "Práce s daty a statistika",
+              "description": "Interpretujte grafy, tabulky a základní statistické míry",
+              "keyConcepts": [
+                "zápis funkcí",
+                "definiční obor a obor hodnot",
+                "sklon a průsečík s osou y",
+                "transformace funkcí",
+                "interpretace grafů",
+                "rychlost změny"
+              ]
+            },
+            "hi": {
+              "name": "फलन और आलेख",
+              "description": "फलन संकेतन, रैखिक और अरैखिक फलन, फलन रूपांतरण और आलेखों की व्याख्या को समझें",
+              "keyConcepts": [
+                "फलन संकेतन",
+                "प्रांत और परिसर",
+                "ढाल और y-अंतःखंड",
+                "फलन रूपांतरण",
+                "ग्राफ की व्याख्या",
+                "परिवर्तन दर"
+              ]
+            },
+            "ar": {
+              "name": "الدوال والرسوم البيانية",
+              "description": "افهم ترميز الدوال والدوال الخطية وغير الخطية وتحويلات الدوال وتفسير الرسوم البيانية",
+              "keyConcepts": [
+                "ترميز الدوال",
+                "المجال والمدى",
+                "الميل ونقطة تقاطع المحور y",
+                "تحويلات الدوال",
+                "تفسير الرسوم البيانية",
+                "معدل التغير"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "function notation",
+            "domain and range",
+            "slope and y-intercept",
+            "function transformations",
+            "interpreting graphs",
+            "rate of change"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "sat-math-advanced",
+      "translations": {
+        "en": {
+          "name": "Math: Advanced Topics",
+          "description": "Master quadratics, polynomials, exponentials, geometry, and trigonometry as tested on the SAT"
+        },
+        "ru": {
+          "name": "Математика: продвинутые темы",
+          "description": "Освойте квадратичные функции, полиномы, экспоненты, геометрию и тригонометрию SAT"
+        },
+        "zh": {
+          "name": "数学：高级主题",
+          "description": "掌握SAT中测试的二次方程、多项式、指数函数、几何和三角学"
+        },
+        "es": {
+          "name": "Matemáticas: temas avanzados",
+          "description": "Domina ecuaciones cuadráticas, polinomios, exponenciales, geometría y trigonometría según se evalúan en el SAT"
+        },
+        "de": {
+          "name": "Mathematik: Fortgeschrittene Themen",
+          "description": "Beherrschen Sie quadratische Gleichungen, Polynome, Exponentialfunktionen, Geometrie und Trigonometrie für den SAT"
+        },
+        "fr": {
+          "name": "Mathématiques : sujets avancés",
+          "description": "Maîtrisez les fonctions quadratiques, les polynômes, les exponentielles, la géométrie et la trigonométrie tels qu'évalués au SAT"
+        },
+        "ja": {
+          "name": "数学：発展トピック",
+          "description": "SATで出題される二次方程式、多項式、指数関数、幾何学、三角法を習得する"
+        },
+        "cs": {
+          "name": "SAT matematika: pokročilé",
+          "description": "Zvládněte pokročilejší matematické oblasti testované v SAT"
+        },
+        "hi": {
+          "name": "गणित: उन्नत विषय",
+          "description": "SAT में परीक्षित द्विघात, बहुपद, घातांकी, ज्यामिति और त्रिकोणमिति में महारत हासिल करें"
+        },
+        "ar": {
+          "name": "الرياضيات: موضوعات متقدمة",
+          "description": "أتقن المعادلات التربيعية وكثيرات الحدود والدوال الأسية والهندسة وحساب المثلثات كما تُختبَر في SAT"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "sat-quadratics",
+          "translations": {
+            "en": {
+              "name": "Quadratic Equations & Parabolas",
+              "description": "Factor, complete the square, and use the quadratic formula; analyze parabolas in vertex, standard, and factored forms",
+              "keyConcepts": [
+                "factoring quadratics",
+                "completing the square",
+                "quadratic formula",
+                "discriminant analysis",
+                "vertex form",
+                "parabola properties"
+              ]
+            },
+            "ru": {
+              "name": "Квадратные уравнения и параболы",
+              "description": "Разложение, выделение квадрата и формула; анализ парабол в разных формах",
+              "keyConcepts": [
+                "разложение квадратных уравнений",
+                "выделение полного квадрата",
+                "формула корней квадратного уравнения",
+                "анализ дискриминанта",
+                "вершинная форма",
+                "свойства параболы"
+              ]
+            },
+            "zh": {
+              "name": "二次方程与抛物线",
+              "description": "因式分解、配方和二次公式；分析顶点式、标准式和因式形式的抛物线",
+              "keyConcepts": [
+                "二次式因式分解",
+                "配方法",
+                "求根公式",
+                "判别式分析",
+                "顶点式",
+                "抛物线性质"
+              ]
+            },
+            "es": {
+              "name": "Ecuaciones cuadráticas y parábolas",
+              "description": "Factoriza, completa el cuadrado y usa la fórmula cuadrática; analiza parábolas en forma de vértice, estándar y factorizada",
+              "keyConcepts": [
+                "factorización de cuadráticas",
+                "completar el cuadrado",
+                "fórmula cuadrática",
+                "análisis del discriminante",
+                "forma de vértice",
+                "propiedades de la parábola"
+              ]
+            },
+            "de": {
+              "name": "Quadratische Gleichungen und Parabeln",
+              "description": "Faktorisieren, quadratische Ergänzung und die Lösungsformel anwenden; Parabeln in Scheitel-, Standard- und faktorisierter Form analysieren",
+              "keyConcepts": [
+                "Faktorisierung quadratischer Ausdrücke",
+                "quadratische Ergänzung",
+                "quadratische Formel",
+                "Diskriminantenanalyse",
+                "Scheitelform",
+                "Parabeleigenschaften"
+              ]
+            },
+            "fr": {
+              "name": "Équations quadratiques et paraboles",
+              "description": "Factorisez, complétez le carré et utilisez la formule quadratique ; analysez les paraboles sous forme canonique, standard et factorisée",
+              "keyConcepts": [
+                "factorisation de polynômes du second degré",
+                "complétion du carré",
+                "formule quadratique",
+                "analyse du discriminant",
+                "forme canonique",
+                "propriétés de la parabole"
+              ]
+            },
+            "ja": {
+              "name": "二次方程式と放物線",
+              "description": "因数分解、平方完成、二次方程式の公式を使い、頂点形式・標準形式・因数分解形式の放物線を分析する",
+              "keyConcepts": [
+                "二次式の因数分解",
+                "平方完成",
+                "二次方程式の解の公式",
+                "判別式分析",
+                "頂点形式",
+                "放物線の性質"
+              ]
+            },
+            "cs": {
+              "name": "Kvadratické a polynomiální funkce",
+              "description": "Řešte kvadratické rovnice, analyzujte polynomy a pracujte s jejich grafy",
+              "keyConcepts": [
+                "faktorizace kvadratických výrazů",
+                "doplnění na čtverec",
+                "kvadratický vzorec",
+                "analýza diskriminantu",
+                "vrcholový tvar",
+                "vlastnosti paraboly"
+              ]
+            },
+            "hi": {
+              "name": "द्विघात समीकरण और परवलय",
+              "description": "गुणनखंडन, वर्ग पूर्ण करना और द्विघात सूत्र का उपयोग करें; शीर्ष, मानक और गुणनखंडित रूपों में परवलयों का विश्लेषण करें",
+              "keyConcepts": [
+                "द्विघात व्यंजकों का गुणनखंडन",
+                "वर्ग पूर्ण करना",
+                "द्विघात सूत्र",
+                "विविक्तकर विश्लेषण",
+                "शीर्ष रूप",
+                "परवलय के गुणधर्म"
+              ]
+            },
+            "ar": {
+              "name": "المعادلات التربيعية والقطوع المكافئة",
+              "description": "حلّل بالتحليل وأكمل المربع واستخدم الصيغة التربيعية؛ حلّل القطوع المكافئة بأشكالها المختلفة",
+              "keyConcepts": [
+                "تحليل المعادلات التربيعية",
+                "إكمال المربع",
+                "الصيغة التربيعية",
+                "تحليل المميز",
+                "صيغة الرأس",
+                "خصائص القطع المكافئ"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "factoring quadratics",
+            "completing the square",
+            "quadratic formula",
+            "discriminant analysis",
+            "vertex form",
+            "parabola properties"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "sat-exponents-radicals",
+          "translations": {
+            "en": {
+              "name": "Exponents, Radicals & Polynomials",
+              "description": "Work with exponent rules, radical expressions, polynomial operations, and exponential growth and decay",
+              "keyConcepts": [
+                "exponent rules",
+                "radical simplification",
+                "polynomial addition and multiplication",
+                "exponential growth and decay",
+                "rational exponents",
+                "polynomial division"
+              ]
+            },
+            "ru": {
+              "name": "Степени, корни и полиномы",
+              "description": "Работайте с правилами степеней, радикалами, полиномами и экспоненциальным ростом",
+              "keyConcepts": [
+                "правила степеней",
+                "упрощение радикалов",
+                "сложение и умножение многочленов",
+                "экспоненциальный рост и убывание",
+                "рациональные показатели",
+                "деление многочленов"
+              ]
+            },
+            "zh": {
+              "name": "指数、根式与多项式",
+              "description": "掌握指数规则、根式表达、多项式运算和指数增长与衰减",
+              "keyConcepts": [
+                "指数法则",
+                "根式化简",
+                "多项式加法与乘法",
+                "指数增长与衰减",
+                "有理指数",
+                "多项式除法"
+              ]
+            },
+            "es": {
+              "name": "Exponentes, radicales y polinomios",
+              "description": "Trabaja con reglas de exponentes, expresiones radicales, operaciones con polinomios y crecimiento y decrecimiento exponencial",
+              "keyConcepts": [
+                "reglas de exponentes",
+                "simplificación de radicales",
+                "suma y multiplicación de polinomios",
+                "crecimiento y decrecimiento exponencial",
+                "exponentes racionales",
+                "división de polinomios"
+              ]
+            },
+            "de": {
+              "name": "Exponenten, Wurzeln und Polynome",
+              "description": "Arbeiten Sie mit Potenzgesetzen, Wurzelausdrücken, Polynomoperationen und exponentiellem Wachstum und Zerfall",
+              "keyConcepts": [
+                "Potenzregeln",
+                "Radikalvereinfachung",
+                "Addition und Multiplikation von Polynomen",
+                "exponentielles Wachstum und Zerfall",
+                "rationale Exponenten",
+                "Polynomdivision"
+              ]
+            },
+            "fr": {
+              "name": "Exposants, radicaux et polynômes",
+              "description": "Travaillez avec les règles des exposants, les expressions radicales, les opérations sur les polynômes et la croissance et décroissance exponentielles",
+              "keyConcepts": [
+                "règles des exposants",
+                "simplification de radicaux",
+                "addition et multiplication de polynômes",
+                "croissance et décroissance exponentielle",
+                "exposants rationnels",
+                "division de polynômes"
+              ]
+            },
+            "ja": {
+              "name": "指数・根号・多項式",
+              "description": "指数法則、根号式、多項式の演算、指数関数的増加と減少を扱う",
+              "keyConcepts": [
+                "指数法則",
+                "根号の簡約",
+                "多項式の加法と乗法",
+                "指数関数的増加と減衰",
+                "有理指数",
+                "多項式の除法"
+              ]
+            },
+            "cs": {
+              "name": "Geometrie a trigonometrie",
+              "description": "Aplikujte geometrické vzorce, souřadnicovou geometrii a základy trigonometrie",
+              "keyConcepts": [
+                "pravidla exponentů",
+                "zjednodušení odmocnin",
+                "sčítání a násobení polynomů",
+                "exponenciální růst a pokles",
+                "racionální exponenty",
+                "dělení polynomů"
+              ]
+            },
+            "hi": {
+              "name": "घातांक, करणी और बहुपद",
+              "description": "घातांक नियमों, करणी व्यंजकों, बहुपद संक्रियाओं और घातांकी वृद्धि तथा ह्रास के साथ काम करें",
+              "keyConcepts": [
+                "घातांक नियम",
+                "करणी का सरलीकरण",
+                "बहुपद का योग और गुणन",
+                "चरघातांकी वृद्धि और क्षय",
+                "परिमेय घातांक",
+                "बहुपद विभाजन"
+              ]
+            },
+            "ar": {
+              "name": "الأسس والجذور وكثيرات الحدود",
+              "description": "تعامل مع قوانين الأسس والتعابير الجذرية وعمليات كثيرات الحدود والنمو والتناقص الأسي",
+              "keyConcepts": [
+                "قواعد الأسس",
+                "تبسيط الجذور",
+                "جمع وضرب كثيرات الحدود",
+                "النمو والتناقص الأسي",
+                "الأسس النسبية",
+                "قسمة كثيرات الحدود"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "exponent rules",
+            "radical simplification",
+            "polynomial addition and multiplication",
+            "exponential growth and decay",
+            "rational exponents",
+            "polynomial division"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "sat-geometry-trig",
+          "translations": {
+            "en": {
+              "name": "Geometry & Trigonometry",
+              "description": "Apply geometry concepts including area, volume, circles, triangles, and right-triangle trigonometry",
+              "keyConcepts": [
+                "area and perimeter formulas",
+                "volume of 3D shapes",
+                "circle equations and properties",
+                "triangle properties and similarity",
+                "sine cosine tangent",
+                "Pythagorean theorem"
+              ]
+            },
+            "ru": {
+              "name": "Геометрия и тригонометрия",
+              "description": "Применяйте площади, объёмы, окружности, треугольники и тригонометрию прямоугольного треугольника",
+              "keyConcepts": [
+                "формулы площади и периметра",
+                "объём трёхмерных фигур",
+                "уравнения и свойства окружности",
+                "свойства треугольников и подобие",
+                "синус, косинус, тангенс",
+                "теорема Пифагора"
+              ]
+            },
+            "zh": {
+              "name": "几何与三角学",
+              "description": "应用面积、体积、圆、三角形和直角三角形三角学概念",
+              "keyConcepts": [
+                "面积和周长公式",
+                "三维图形的体积",
+                "圆的方程与性质",
+                "三角形性质与相似",
+                "正弦、余弦、正切",
+                "勾股定理"
+              ]
+            },
+            "es": {
+              "name": "Geometría y trigonometría",
+              "description": "Aplica conceptos de geometría incluyendo área, volumen, circunferencias, triángulos y trigonometría del triángulo rectángulo",
+              "keyConcepts": [
+                "fórmulas de área y perímetro",
+                "volumen de figuras 3D",
+                "ecuaciones y propiedades del círculo",
+                "propiedades de triángulos y semejanza",
+                "seno, coseno, tangente",
+                "teorema de Pitágoras"
+              ]
+            },
+            "de": {
+              "name": "Geometrie und Trigonometrie",
+              "description": "Wenden Sie Geometriekonzepte an: Flächen, Volumina, Kreise, Dreiecke und rechtwinklige Trigonometrie",
+              "keyConcepts": [
+                "Flächen- und Umfangsformeln",
+                "Volumen von 3D-Körpern",
+                "Kreisgleichungen und -eigenschaften",
+                "Dreieckseigenschaften und Ähnlichkeit",
+                "Sinus, Kosinus, Tangens",
+                "Satz des Pythagoras"
+              ]
+            },
+            "fr": {
+              "name": "Géométrie et trigonométrie",
+              "description": "Appliquez les concepts géométriques : aire, volume, cercles, triangles et trigonométrie du triangle rectangle",
+              "keyConcepts": [
+                "formules d'aire et de périmètre",
+                "volume de solides",
+                "équations et propriétés du cercle",
+                "propriétés des triangles et similitude",
+                "sinus, cosinus, tangente",
+                "théorème de Pythagore"
+              ]
+            },
+            "ja": {
+              "name": "幾何学と三角法",
+              "description": "面積、体積、円、三角形、直角三角形の三角法を含む幾何学の概念を適用する",
+              "keyConcepts": [
+                "面積と周長の公式",
+                "立体の体積",
+                "円の方程式と性質",
+                "三角形の性質と相似",
+                "正弦・余弦・正接",
+                "ピタゴラスの定理"
+              ]
+            },
+            "cs": {
+              "name": "Pokročilé úlohy a slovní úlohy",
+              "description": "Řešte složitější matematické problémy a převádějte slovní úlohy do rovnic",
+              "keyConcepts": [
+                "vzorce pro obsah a obvod",
+                "objem 3D těles",
+                "rovnice a vlastnosti kružnice",
+                "vlastnosti trojúhelníků a podobnost",
+                "sinus, kosinus, tangens",
+                "Pythagorova věta"
+              ]
+            },
+            "hi": {
+              "name": "ज्यामिति और त्रिकोणमिति",
+              "description": "क्षेत्रफल, आयतन, वृत्त, त्रिभुज और समकोण-त्रिभुज त्रिकोणमिति सहित ज्यामिति अवधारणाएँ लागू करें",
+              "keyConcepts": [
+                "क्षेत्रफल और परिमाप सूत्र",
+                "त्रिविमीय आकृतियों का आयतन",
+                "वृत्त के समीकरण और गुणधर्म",
+                "त्रिभुज के गुणधर्म और समरूपता",
+                "ज्या, कोज्या, स्पर्शज्या",
+                "पाइथागोरस प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "الهندسة وحساب المثلثات",
+              "description": "طبّق مفاهيم هندسية تشمل المساحة والحجم والدوائر والمثلثات وحساب مثلثات الزاوية القائمة",
+              "keyConcepts": [
+                "صيغ المساحة والمحيط",
+                "حجم الأشكال ثلاثية الأبعاد",
+                "معادلات وخصائص الدائرة",
+                "خصائص المثلثات والتشابه",
+                "الجيب وجيب التمام والظل",
+                "نظرية فيثاغورس"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "area and perimeter formulas",
+            "volume of 3D shapes",
+            "circle equations and properties",
+            "triangle properties and similarity",
+            "sine cosine tangent",
+            "Pythagorean theorem"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "sat-statistics-probability",
+          "translations": {
+            "en": {
+              "name": "Statistics & Data Analysis",
+              "description": "Interpret data from tables, graphs, and scatter plots; understand mean, median, standard deviation, and probability",
+              "keyConcepts": [
+                "mean median mode",
+                "standard deviation interpretation",
+                "scatter plots and line of best fit",
+                "probability basics",
+                "two-way tables",
+                "margin of error and sampling"
+              ]
+            },
+            "ru": {
+              "name": "Статистика и анализ данных",
+              "description": "Интерпретируйте данные из таблиц и графиков; среднее, медиана, отклонение и вероятность",
+              "keyConcepts": [
+                "среднее, медиана, мода",
+                "интерпретация стандартного отклонения",
+                "диаграммы рассеяния и линия наилучшего приближения",
+                "основы вероятности",
+                "таблицы сопряжённости",
+                "предел погрешности и выборка"
+              ]
+            },
+            "zh": {
+              "name": "统计与数据分析",
+              "description": "解读表格、图形和散点图数据；理解均值、中位数、标准差和概率",
+              "keyConcepts": [
+                "均值、中位数、众数",
+                "标准差的解读",
+                "散点图与最佳拟合线",
+                "概率基础",
+                "双向表",
+                "误差范围与抽样"
+              ]
+            },
+            "es": {
+              "name": "Estadística y análisis de datos",
+              "description": "Interpreta datos de tablas, gráficos y diagramas de dispersión; comprende media, mediana, desviación estándar y probabilidad",
+              "keyConcepts": [
+                "media, mediana, moda",
+                "interpretación de la desviación estándar",
+                "diagramas de dispersión y línea de mejor ajuste",
+                "fundamentos de probabilidad",
+                "tablas de doble entrada",
+                "margen de error y muestreo"
+              ]
+            },
+            "de": {
+              "name": "Statistik und Datenanalyse",
+              "description": "Interpretieren Sie Daten aus Tabellen, Diagrammen und Streudiagrammen; verstehen Sie Mittelwert, Median, Standardabweichung und Wahrscheinlichkeit",
+              "keyConcepts": [
+                "Mittelwert, Median, Modus",
+                "Interpretation der Standardabweichung",
+                "Streudiagramme und Regressionsgerade",
+                "Grundlagen der Wahrscheinlichkeit",
+                "Kreuztabellen",
+                "Fehlermarge und Stichprobenziehung"
+              ]
+            },
+            "fr": {
+              "name": "Statistiques et analyse des données",
+              "description": "Interprétez les données de tableaux, graphiques et nuages de points ; comprenez la moyenne, la médiane, l'écart-type et les probabilités",
+              "keyConcepts": [
+                "moyenne, médiane, mode",
+                "interprétation de l'écart-type",
+                "nuages de points et droite d'ajustement",
+                "bases de probabilité",
+                "tableaux croisés",
+                "marge d'erreur et échantillonnage"
+              ]
+            },
+            "ja": {
+              "name": "統計とデータ分析",
+              "description": "表、グラフ、散布図のデータを解釈し、平均、中央値、標準偏差、確率を理解する",
+              "keyConcepts": [
+                "平均・中央値・最頻値",
+                "標準偏差の解釈",
+                "散布図と回帰直線",
+                "確率の基礎",
+                "二元表",
+                "誤差の範囲と標本抽出"
+              ]
+            },
+            "cs": {
+              "name": "Statistika a analýza dat",
+              "description": "Interpretujte statistické údaje, grafy a tabulky a řešte úlohy s daty",
+              "keyConcepts": [
+                "průměr, medián, modus",
+                "interpretace směrodatné odchylky",
+                "bodové grafy a regresní přímka",
+                "základy pravděpodobnosti",
+                "kontingenční tabulky",
+                "chyba odhadu a výběr vzorků"
+              ]
+            },
+            "hi": {
+              "name": "सांख्यिकी और आँकड़ा विश्लेषण",
+              "description": "तालिकाओं, आलेखों और प्रकीर्ण आरेखों से आँकड़ों की व्याख्या करें; माध्य, मध्यिका, मानक विचलन और प्रायिकता को समझें",
+              "keyConcepts": [
+                "माध्य, मध्यिका, बहुलक",
+                "मानक विचलन की व्याख्या",
+                "प्रकीर्ण आरेख और सर्वोत्तम फिट रेखा",
+                "प्रायिकता की मूल बातें",
+                "द्विमार्गी सारणियाँ",
+                "त्रुटि सीमा और प्रतिचयन"
+              ]
+            },
+            "ar": {
+              "name": "الإحصاء وتحليل البيانات",
+              "description": "فسّر البيانات من الجداول والرسوم البيانية ومخططات التشتت؛ افهم الوسط الحسابي والوسيط والانحراف المعياري والاحتمال",
+              "keyConcepts": [
+                "المتوسط والوسيط والمنوال",
+                "تفسير الانحراف المعياري",
+                "مخططات التشتت وخط الانحدار",
+                "أساسيات الاحتمال",
+                "جداول ثنائية الاتجاه",
+                "هامش الخطأ والعينات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "mean median mode",
+            "standard deviation interpretation",
+            "scatter plots and line of best fit",
+            "probability basics",
+            "two-way tables",
+            "margin of error and sampling"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    }
+  ]
+}

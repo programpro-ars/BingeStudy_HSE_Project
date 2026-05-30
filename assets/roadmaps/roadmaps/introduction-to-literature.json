@@ -1,0 +1,4870 @@
+{
+  "id": "introduction-to-literature",
+  "translations": {
+    "en": {
+      "name": "Introduction to Literature",
+      "description": "Explore the art of storytelling across fiction, poetry, and drama, developing critical reading skills and literary analysis techniques in a standard university literature survey course"
+    },
+    "ru": {
+      "name": "Введение в литературу",
+      "description": "Исследуйте искусство повествования в прозе, поэзии и драме, развивая навыки критического чтения и литературного анализа в рамках стандартного университетского обзорного курса литературы"
+    },
+    "zh": {
+      "name": "文学导论",
+      "description": "探索小说、诗歌和戏剧中的叙事艺术，在标准大学文学概论课程中培养批判性阅读能力和文学分析技巧"
+    },
+    "es": {
+      "name": "Introducción a la literatura",
+      "description": "Explore el arte de la narrativa en la ficción, la poesía y el drama, desarrollando habilidades de lectura crítica y técnicas de análisis literario en un curso universitario introductorio de literatura"
+    },
+    "de": {
+      "name": "Einführung in die Literaturwissenschaft",
+      "description": "Erkunden Sie die Kunst des Erzählens in Prosa, Lyrik und Drama und entwickeln Sie Fähigkeiten im kritischen Lesen und in der literarischen Analyse im Rahmen eines literaturwissenschaftlichen Grundkurses"
+    },
+    "fr": {
+      "name": "Introduction à la littérature",
+      "description": "Explorez l'art du récit à travers la fiction, la poésie et le théâtre, en développant des compétences de lecture critique et des techniques d'analyse littéraire dans un cours d'introduction universitaire à la littérature"
+    },
+    "ja": {
+      "name": "文学入門",
+      "description": "小説、詩、戯曲にわたる物語の技法を探求し、大学の文学概論に準じた批判的読解力と文学分析の技術を身につける"
+    },
+    "cs": {
+      "name": "Úvod do literatury",
+      "description": "Prozkoumejte základní literární žánry, analytické přístupy a hlavní literární směry od antiky po současnost v tomto komplexním úvodním kurzu literární vědy"
+    },
+    "hi": {
+      "name": "साहित्य का परिचय",
+      "description": "इस मानक विश्वविद्यालय साहित्य सर्वेक्षण पाठ्यक्रम में कथा साहित्य, कविता और नाटक के माध्यम से कहानी कहने की कला का अन्वेषण करें, आलोचनात्मक पठन कौशल और साहित्यिक विश्लेषण तकनीकों का विकास करें"
+    },
+    "ar": {
+      "name": "مقدمة في الأدب",
+      "description": "استكشف فن السرد القصصي عبر الرواية والشعر والمسرح، مع تطوير مهارات القراءة النقدية وتقنيات التحليل الأدبي في مقرر جامعي تمهيدي معياري في الأدب"
+    }
+  },
+  "category": "Humanities",
+  "iconEmoji": "📚",
+  "iconImage": "assets/roadmaps/icons/introduction-to-literature.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "literature",
+    "fiction",
+    "poetry",
+    "drama",
+    "literary analysis",
+    "novels",
+    "writing",
+    "humanities"
+  ],
+  "sections": [
+    {
+      "id": "foundations-of-literary-analysis",
+      "translations": {
+        "en": {
+          "name": "Foundations of Literary Analysis",
+          "description": "Build the essential tools for reading literature critically, from understanding genres and narrative voice to identifying themes and performing close reading"
+        },
+        "ru": {
+          "name": "Основы литературного анализа",
+          "description": "Освойте основные инструменты критического чтения литературы — от понимания жанров и повествовательного голоса до выявления тем и навыков внимательного чтения"
+        },
+        "zh": {
+          "name": "文学分析基础",
+          "description": "建立批判性阅读文学的基本工具，从理解文类和叙事声音到识别主题和进行细读"
+        },
+        "es": {
+          "name": "Fundamentos del análisis literario",
+          "description": "Adquiera las herramientas esenciales para la lectura crítica de textos literarios, desde la comprensión de géneros y la voz narrativa hasta la identificación de temas y la práctica de la lectura atenta"
+        },
+        "de": {
+          "name": "Grundlagen der Literaturanalyse",
+          "description": "Erwerben Sie die wesentlichen Werkzeuge für die kritische Lektüre von Literatur, vom Verständnis von Gattungen und Erzählperspektive bis hin zur Themenidentifikation und zum Close Reading"
+        },
+        "fr": {
+          "name": "Fondements de l'analyse littéraire",
+          "description": "Découvrez les outils et concepts essentiels pour lire, interpréter et analyser les textes littéraires avec un regard critique"
+        },
+        "ja": {
+          "name": "文学分析の基礎",
+          "description": "文学のジャンルや用語、文学的手法を理解し、テキストの批判的分析に必要な基本的ツールを学ぶ"
+        },
+        "cs": {
+          "name": "Základy literární analýzy",
+          "description": "Osvojte si základní nástroje pro čtení a interpretaci literárních textů, včetně žánrového rozlišení, perspektivy vypravěče a identifikace témat"
+        },
+        "hi": {
+          "name": "साहित्यिक विश्लेषण की नींव",
+          "description": "विधाओं और कथा-स्वर की समझ से लेकर विषयों की पहचान और सूक्ष्म पठन तक, साहित्य को आलोचनात्मक दृष्टि से पढ़ने के आवश्यक उपकरण विकसित करें"
+        },
+        "ar": {
+          "name": "أسس التحليل الأدبي",
+          "description": "اكتسب الأدوات الأساسية لقراءة الأدب نقديًا، من فهم الأجناس الأدبية والصوت السردي إلى تحديد المواضيع وممارسة القراءة المتأنية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "what-is-literature",
+          "translations": {
+            "en": {
+              "name": "What Is Literature?",
+              "description": "Define literature as a concept, explore its purposes across cultures, and understand why certain texts endure as part of the literary canon",
+              "keyConcepts": [
+                "Literary canon",
+                "Aesthetic value",
+                "Cultural function of literature",
+                "Oral vs. written tradition"
+              ]
+            },
+            "ru": {
+              "name": "Что такое литература?",
+              "description": "Определите понятие литературы, исследуйте её назначение в различных культурах и поймите, почему определённые тексты сохраняются как часть литературного канона",
+              "keyConcepts": [
+                "Литературный канон",
+                "Эстетическая ценность",
+                "Культурная функция литературы",
+                "Устная и письменная традиция"
+              ]
+            },
+            "zh": {
+              "name": "什么是文学？",
+              "description": "定义文学的概念，探索其在各文化中的功能，并理解为何某些文本作为文学经典得以流传",
+              "keyConcepts": [
+                "文学经典",
+                "审美价值",
+                "文学的文化功能",
+                "口头与书面传统"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es la literatura?",
+              "description": "Defina la literatura como concepto, explore sus funciones en distintas culturas y comprenda por qué ciertos textos perduran como parte del canon literario",
+              "keyConcepts": [
+                "Canon literario",
+                "Valor estético",
+                "Función cultural de la literatura",
+                "Tradición oral vs. escrita"
+              ]
+            },
+            "de": {
+              "name": "Was ist Literatur?",
+              "description": "Definieren Sie Literatur als Konzept, erkunden Sie ihre Funktionen in verschiedenen Kulturen und verstehen Sie, warum bestimmte Texte als Teil des literarischen Kanons überdauern",
+              "keyConcepts": [
+                "Literarischer Kanon",
+                "Ästhetischer Wert",
+                "Kulturelle Funktion der Literatur",
+                "Mündliche vs. schriftliche Tradition"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que la littérature ?",
+              "description": "Explorez les définitions, frontières et fonctions de la littérature en tant que forme d'art et d'expression culturelle",
+              "keyConcepts": [
+                "Canon littéraire",
+                "Valeur esthétique",
+                "Fonction culturelle de la littérature",
+                "Tradition orale vs. écrite"
+              ]
+            },
+            "ja": {
+              "name": "文学とは何か",
+              "description": "文学の定義、カノン（正典）の問題、フィクション・ノンフィクション・詩・戯曲の主要ジャンルとその特徴を探る",
+              "keyConcepts": [
+                "文学正典",
+                "美的価値",
+                "文学の文化的機能",
+                "口承と書記の伝統"
+              ]
+            },
+            "cs": {
+              "name": "Co je literatura?",
+              "description": "Prozkoumejte definice literatury, rozdíly mezi literárními a neliterárními texty a hodnotu literárního studia",
+              "keyConcepts": [
+                "Literární kánon",
+                "Estetická hodnota",
+                "Kulturní funkce literatury",
+                "Ústní vs. písemná tradice"
+              ]
+            },
+            "hi": {
+              "name": "साहित्य क्या है?",
+              "description": "एक अवधारणा के रूप में साहित्य को परिभाषित करें, विभिन्न संस्कृतियों में इसके उद्देश्यों का अन्वेषण करें, और समझें कि कुछ ग्रंथ साहित्यिक विरासत के भाग के रूप में क्यों टिके रहते हैं",
+              "keyConcepts": [
+                "साहित्यिक विधान",
+                "सौंदर्यात्मक मूल्य",
+                "साहित्य का सांस्कृतिक कार्य",
+                "मौखिक बनाम लिखित परंपरा"
+              ]
+            },
+            "ar": {
+              "name": "ما هو الأدب؟",
+              "description": "استكشف تعريفات الأدب وأغراضه، وافهم كيف تعكس النصوص الأدبية التجربة الإنسانية وتشكّلها عبر الزمن والثقافات",
+              "keyConcepts": [
+                "الكانون الأدبي",
+                "القيمة الجمالية",
+                "الوظيفة الثقافية للأدب",
+                "التقليد الشفهي مقابل الكتابي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Literary canon",
+            "Aesthetic value",
+            "Cultural function of literature",
+            "Oral vs. written tradition"
+          ]
+        },
+        {
+          "id": "literary-genres",
+          "translations": {
+            "en": {
+              "name": "Literary Genres",
+              "description": "Survey the three major literary genres — fiction, poetry, and drama — and understand how genre conventions shape reader expectations",
+              "keyConcepts": [
+                "Fiction",
+                "Poetry",
+                "Drama",
+                "Genre conventions",
+                "Subgenres"
+              ]
+            },
+            "ru": {
+              "name": "Литературные жанры",
+              "description": "Рассмотрите три основных литературных рода — прозу, поэзию и драму — и поймите, как жанровые условности формируют ожидания читателя",
+              "keyConcepts": [
+                "Проза",
+                "Поэзия",
+                "Драма",
+                "Жанровые условности",
+                "Поджанры"
+              ]
+            },
+            "zh": {
+              "name": "文学体裁",
+              "description": "概览三大文学体裁——小说、诗歌和戏剧，并理解体裁惯例如何塑造读者期待",
+              "keyConcepts": [
+                "小说",
+                "诗歌",
+                "戏剧",
+                "体裁惯例",
+                "子类型"
+              ]
+            },
+            "es": {
+              "name": "Géneros literarios",
+              "description": "Recorra los tres grandes géneros literarios —ficción, poesía y drama— y comprenda cómo las convenciones genéricas configuran las expectativas del lector",
+              "keyConcepts": [
+                "Ficción",
+                "Poesía",
+                "Drama",
+                "Convenciones de género",
+                "Subgéneros"
+              ]
+            },
+            "de": {
+              "name": "Literarische Gattungen",
+              "description": "Verschaffen Sie sich einen Überblick über die drei großen literarischen Gattungen — Prosa, Lyrik und Drama — und verstehen Sie, wie Gattungskonventionen die Erwartungen der Leser prägen",
+              "keyConcepts": [
+                "Prosa",
+                "Lyrik",
+                "Drama",
+                "Gattungskonventionen",
+                "Untergattungen"
+              ]
+            },
+            "fr": {
+              "name": "Les genres littéraires",
+              "description": "Apprenez à distinguer les principaux genres littéraires et à comprendre leurs conventions et caractéristiques",
+              "keyConcepts": [
+                "Fiction",
+                "Poésie",
+                "Théâtre",
+                "Conventions de genre",
+                "Sous-genres"
+              ]
+            },
+            "ja": {
+              "name": "文学のジャンル",
+              "description": "小説、短編、詩、戯曲、エッセイなど、文学の主要ジャンルとその特徴を概観する",
+              "keyConcepts": [
+                "小説",
+                "詩",
+                "戯曲",
+                "ジャンルの慣習",
+                "サブジャンル"
+              ]
+            },
+            "cs": {
+              "name": "Literární žánry",
+              "description": "Rozlišujte hlavní literární žánry — prózu, poezii a drama — a pochopte jejich charakteristické rysy a konvence",
+              "keyConcepts": [
+                "Próza",
+                "Poezie",
+                "Drama",
+                "Žánrové konvence",
+                "Podžánry"
+              ]
+            },
+            "hi": {
+              "name": "साहित्यिक विधाएँ",
+              "description": "तीन प्रमुख साहित्यिक विधाओं — कथा साहित्य, कविता और नाटक — का सर्वेक्षण करें और समझें कि विधा की परंपराएँ पाठक की अपेक्षाओं को कैसे आकार देती हैं",
+              "keyConcepts": [
+                "गद्य साहित्य",
+                "कविता",
+                "नाटक",
+                "विधागत परंपराएँ",
+                "उप-विधाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأجناس الأدبية",
+              "description": "استعراض الأجناس الأدبية الثلاثة الرئيسية — القصة والشعر والمسرح — وفهم كيف تُشكِّل تقاليد كل جنس توقعات القارئ",
+              "keyConcepts": [
+                "الرواية",
+                "الشعر",
+                "المسرح",
+                "تقاليد الأنواع الأدبية",
+                "الأنواع الفرعية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Fiction",
+            "Poetry",
+            "Drama",
+            "Genre conventions",
+            "Subgenres"
+          ]
+        },
+        {
+          "id": "close-reading",
+          "translations": {
+            "en": {
+              "name": "Close Reading",
+              "description": "Learn the method of close reading: how to analyze diction, syntax, imagery, and tone to uncover layers of meaning in a literary text",
+              "keyConcepts": [
+                "Diction",
+                "Syntax",
+                "Imagery",
+                "Tone",
+                "Close reading method"
+              ]
+            },
+            "ru": {
+              "name": "Внимательное чтение",
+              "description": "Освойте метод пристального чтения: как анализировать лексику, синтаксис, образность и тон для раскрытия скрытых смысловых пластов литературного текста",
+              "keyConcepts": [
+                "Лексика",
+                "Синтаксис",
+                "Образность",
+                "Тон",
+                "Метод пристального чтения"
+              ]
+            },
+            "zh": {
+              "name": "细读法",
+              "description": "学习细读方法：如何分析措辞、句法、意象和语调，以揭示文学文本中的多层含义",
+              "keyConcepts": [
+                "措辞",
+                "句法",
+                "意象",
+                "语调",
+                "细读方法"
+              ]
+            },
+            "es": {
+              "name": "Lectura atenta",
+              "description": "Aprenda el método de lectura atenta: cómo analizar la dicción, la sintaxis, las imágenes y el tono para descubrir capas de significado en un texto literario",
+              "keyConcepts": [
+                "Dicción",
+                "Sintaxis",
+                "Imaginería",
+                "Tono",
+                "Método de lectura atenta"
+              ]
+            },
+            "de": {
+              "name": "Close Reading",
+              "description": "Erlernen Sie die Methode des Close Reading: die Analyse von Wortwahl, Satzbau, Bildsprache und Ton, um verborgene Bedeutungsebenen in literarischen Texten aufzudecken",
+              "keyConcepts": [
+                "Diktion",
+                "Syntax",
+                "Bildsprache",
+                "Tonfall",
+                "Close-Reading-Methode"
+              ]
+            },
+            "fr": {
+              "name": "Lecture rapprochée",
+              "description": "Maîtrisez les techniques de lecture attentive pour analyser le langage, la structure et le sens des textes littéraires",
+              "keyConcepts": [
+                "Diction",
+                "Syntaxe",
+                "Imagerie",
+                "Ton",
+                "Méthode de lecture attentive"
+              ]
+            },
+            "ja": {
+              "name": "精読",
+              "description": "テキストの詳細な分析法を身につけ、言葉遣い、構造、パターンに注目して解釈を構築する",
+              "keyConcepts": [
+                "措辞",
+                "構文",
+                "イメージ",
+                "語調",
+                "精読の方法"
+              ]
+            },
+            "cs": {
+              "name": "Pečlivé čtení",
+              "description": "Naučte se techniku podrobného čtení textu s důrazem na jazyk, strukturu, obraznost a význam",
+              "keyConcepts": [
+                "Dikce",
+                "Syntax",
+                "Obraznost",
+                "Tón",
+                "Metoda pečlivého čtení"
+              ]
+            },
+            "hi": {
+              "name": "सूक्ष्म पठन",
+              "description": "सूक्ष्म पठन की विधि सीखें: किसी साहित्यिक पाठ में अर्थ की परतें उजागर करने के लिए शब्द चयन, वाक्य रचना, बिम्ब विधान और स्वर का विश्लेषण कैसे करें",
+              "keyConcepts": [
+                "शब्द-चयन",
+                "वाक्य-विन्यास",
+                "बिम्ब",
+                "स्वर",
+                "सूक्ष्म पठन विधि"
+              ]
+            },
+            "ar": {
+              "name": "القراءة المتأنية",
+              "description": "تعلّم منهج القراءة المتأنية: كيفية تحليل المفردات والتركيب والصور البلاغية والنبرة للكشف عن طبقات المعنى في النص الأدبي",
+              "keyConcepts": [
+                "الألفاظ",
+                "التركيب النحوي",
+                "الصور البلاغية",
+                "النبرة",
+                "منهج القراءة المتأنية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Diction",
+            "Syntax",
+            "Imagery",
+            "Tone",
+            "Close reading method"
+          ]
+        },
+        {
+          "id": "narrative-voice-and-perspective",
+          "translations": {
+            "en": {
+              "name": "Narrative Voice & Perspective",
+              "description": "Distinguish among types of narrators — first-person, third-person limited, omniscient, and unreliable — and their effects on storytelling",
+              "keyConcepts": [
+                "First-person narrator",
+                "Third-person omniscient",
+                "Unreliable narrator",
+                "Free indirect discourse",
+                "Focalization"
+              ]
+            },
+            "ru": {
+              "name": "Повествовательный голос и перспектива",
+              "description": "Разграничьте типы повествователей — от первого лица, ограниченного третьего лица, всеведущего и ненадёжного — и их влияние на повествование",
+              "keyConcepts": [
+                "Рассказчик от первого лица",
+                "Всеведущий рассказчик",
+                "Ненадёжный рассказчик",
+                "Несобственно-прямая речь",
+                "Фокализация"
+              ]
+            },
+            "zh": {
+              "name": "叙事声音与视角",
+              "description": "区分不同类型的叙述者——第一人称、有限第三人称、全知和不可靠叙述者——及其对叙事的影响",
+              "keyConcepts": [
+                "第一人称叙述者",
+                "第三人称全知视角",
+                "不可靠叙述者",
+                "自由间接话语",
+                "聚焦"
+              ]
+            },
+            "es": {
+              "name": "Voz narrativa y perspectiva",
+              "description": "Distinga entre los tipos de narradores —primera persona, tercera persona limitada, omnisciente y no confiable— y sus efectos en la narración",
+              "keyConcepts": [
+                "Narrador en primera persona",
+                "Narrador omnisciente",
+                "Narrador no fiable",
+                "Discurso indirecto libre",
+                "Focalización"
+              ]
+            },
+            "de": {
+              "name": "Erzählstimme und Perspektive",
+              "description": "Unterscheiden Sie verschiedene Erzählertypen — Ich-Erzähler, personaler Erzähler, allwissender Erzähler und unzuverlässiger Erzähler — und ihre Wirkung auf die Erzählung",
+              "keyConcepts": [
+                "Ich-Erzähler",
+                "Auktorialer Erzähler",
+                "Unzuverlässiger Erzähler",
+                "Erlebte Rede",
+                "Fokalisierung"
+              ]
+            },
+            "fr": {
+              "name": "Voix narrative et perspective",
+              "description": "Étudiez comment le choix du narrateur et du point de vue façonne la signification et l'expérience du lecteur",
+              "keyConcepts": [
+                "Narrateur à la première personne",
+                "Narrateur omniscient",
+                "Narrateur non fiable",
+                "Discours indirect libre",
+                "Focalisation"
+              ]
+            },
+            "ja": {
+              "name": "語りの声と視点",
+              "description": "一人称・三人称・全知の視点が、物語の意味と読者体験にどう影響するかを分析する",
+              "keyConcepts": [
+                "一人称の語り手",
+                "三人称全知視点",
+                "信頼できない語り手",
+                "自由間接話法",
+                "焦点化"
+              ]
+            },
+            "cs": {
+              "name": "Vyprávěcí hlas a perspektiva",
+              "description": "Pochopte různé typy vypravěčů a jejich vliv na vnímání příběhu čtenářem",
+              "keyConcepts": [
+                "Ich-vypravěč",
+                "Vševědoucí vypravěč",
+                "Nespolehlivý vypravěč",
+                "Polopřímá řeč",
+                "Fokalizace"
+              ]
+            },
+            "hi": {
+              "name": "कथा-स्वर और दृष्टिकोण",
+              "description": "विभिन्न प्रकार के कथावाचकों — प्रथम पुरुष, तृतीय पुरुष सीमित, सर्वज्ञ और अविश्वसनीय — में अंतर करें और कहानी कहने पर उनके प्रभावों को समझें",
+              "keyConcepts": [
+                "प्रथम-पुरुष कथावाचक",
+                "सर्वज्ञ कथावाचक",
+                "अविश्वसनीय कथावाचक",
+                "मुक्त अप्रत्यक्ष कथन",
+                "केन्द्रीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الصوت السردي ووجهة النظر",
+              "description": "التمييز بين أنواع الرواة — ضمير المتكلم، الغائب المحدود، العليم، وغير الموثوق — وتأثيراتها على السرد",
+              "keyConcepts": [
+                "الراوي بضمير المتكلم",
+                "الراوي العليم",
+                "الراوي غير الموثوق",
+                "الخطاب غير المباشر الحر",
+                "التبئير"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "First-person narrator",
+            "Third-person omniscient",
+            "Unreliable narrator",
+            "Free indirect discourse",
+            "Focalization"
+          ]
+        },
+        {
+          "id": "theme-versus-subject",
+          "translations": {
+            "en": {
+              "name": "Theme vs. Subject",
+              "description": "Learn the critical distinction between a work's subject matter and its deeper themes, and practice identifying thematic statements in literature",
+              "keyConcepts": [
+                "Theme",
+                "Subject matter",
+                "Motif",
+                "Thematic statement",
+                "Recurring ideas"
+              ]
+            },
+            "ru": {
+              "name": "Тема и предмет произведения",
+              "description": "Освойте важное различие между предметом произведения и его глубинными темами и потренируйтесь определять тематические высказывания в литературе",
+              "keyConcepts": [
+                "Тема",
+                "Предмет изображения",
+                "Мотив",
+                "Тематическое утверждение",
+                "Повторяющиеся идеи"
+              ]
+            },
+            "zh": {
+              "name": "主题与题材",
+              "description": "学习区分作品的题材与其深层主题这一关键差异，并练习在文学作品中辨识主题陈述",
+              "keyConcepts": [
+                "主题",
+                "题材",
+                "母题",
+                "主题陈述",
+                "反复出现的思想"
+              ]
+            },
+            "es": {
+              "name": "Tema vs. asunto",
+              "description": "Aprenda la distinción clave entre el asunto de una obra y sus temas profundos, y practique la identificación de enunciados temáticos en la literatura",
+              "keyConcepts": [
+                "Tema",
+                "Asunto",
+                "Motivo",
+                "Enunciado temático",
+                "Ideas recurrentes"
+              ]
+            },
+            "de": {
+              "name": "Thema vs. Gegenstand",
+              "description": "Erlernen Sie den wichtigen Unterschied zwischen dem Gegenstand eines Werks und seinen tieferliegenden Themen und üben Sie das Identifizieren thematischer Aussagen in der Literatur",
+              "keyConcepts": [
+                "Thema",
+                "Stoff",
+                "Motiv",
+                "Thematische Aussage",
+                "Wiederkehrende Ideen"
+              ]
+            },
+            "fr": {
+              "name": "Thème et sujet",
+              "description": "Apprenez à distinguer le sujet d'une œuvre de ses thèmes sous-jacents et de son message plus profond",
+              "keyConcepts": [
+                "Thème",
+                "Sujet",
+                "Motif",
+                "Énoncé thématique",
+                "Idées récurrentes"
+              ]
+            },
+            "ja": {
+              "name": "テーマと主題の違い",
+              "description": "作品の表面的な題材と、そこから導かれる深層的なテーマの区別と分析法を学ぶ",
+              "keyConcepts": [
+                "テーマ",
+                "題材",
+                "モチーフ",
+                "テーマの主張",
+                "反復する思想"
+              ]
+            },
+            "cs": {
+              "name": "Téma versus námět",
+              "description": "Rozlišujte mezi námětem díla a jeho tématem a naučte se identifikovat hluboká témata v literárních textech",
+              "keyConcepts": [
+                "Téma",
+                "Námět",
+                "Motiv",
+                "Tematické tvrzení",
+                "Opakující se myšlenky"
+              ]
+            },
+            "hi": {
+              "name": "विषयवस्तु बनाम कथ्य",
+              "description": "किसी रचना के कथ्य और उसकी गहरी विषयवस्तु के बीच के महत्वपूर्ण अंतर को सीखें, और साहित्य में विषयगत कथनों की पहचान का अभ्यास करें",
+              "keyConcepts": [
+                "विषयवस्तु",
+                "कथ्य",
+                "रूपांकन",
+                "विषयगत कथन",
+                "आवर्ती विचार"
+              ]
+            },
+            "ar": {
+              "name": "الموضوع مقابل الفكرة المحورية",
+              "description": "تعلّم الفرق الجوهري بين موضوع العمل الأدبي وأفكاره المحورية العميقة، والتدرّب على تحديد العبارات الموضوعية في الأدب",
+              "keyConcepts": [
+                "الموضوع",
+                "المادة الموضوعية",
+                "الحافز الأدبي",
+                "البيان الموضوعي",
+                "الأفكار المتكررة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Theme",
+            "Subject matter",
+            "Motif",
+            "Thematic statement",
+            "Recurring ideas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiction-and-the-novel",
+      "translations": {
+        "en": {
+          "name": "Fiction & the Novel",
+          "description": "Examine the building blocks of prose fiction, from character and plot to point of view and setting, tracing the evolution of the novel as a literary form"
+        },
+        "ru": {
+          "name": "Художественная проза и роман",
+          "description": "Изучите составные элементы художественной прозы — от персонажа и сюжета до точки зрения и обстановки — прослеживая эволюцию романа как литературной формы"
+        },
+        "zh": {
+          "name": "小说与长篇小说",
+          "description": "考察散文小说的构成要素，从人物和情节到视角和背景，追溯长篇小说作为一种文学形式的演变"
+        },
+        "es": {
+          "name": "Ficción y novela",
+          "description": "Examine los elementos constitutivos de la ficción en prosa, desde el personaje y la trama hasta el punto de vista y el escenario, rastreando la evolución de la novela como forma literaria"
+        },
+        "de": {
+          "name": "Erzählprosa und der Roman",
+          "description": "Tauchen Sie in die Welt der Erzählprosa ein und untersuchen Sie Kurzgeschichten und Romane mit Fokus auf Handlungsstruktur, Figurenentwicklung, Setting und erzählerische Komplexität"
+        },
+        "fr": {
+          "name": "Fiction et roman",
+          "description": "Explorez les éléments fondamentaux de la fiction narrative et l'évolution du roman comme forme littéraire majeure"
+        },
+        "ja": {
+          "name": "小説の世界",
+          "description": "小説のジャンルを掘り下げ、物語技法、人物造形、プロット構造、視点と世界構築を分析する"
+        },
+        "cs": {
+          "name": "Próza a román",
+          "description": "Studujte klíčové prvky fikce včetně stavby postav, struktury děje, vypravěčské perspektivy a světotvorby"
+        },
+        "hi": {
+          "name": "कथा साहित्य और उपन्यास",
+          "description": "गद्य कथा साहित्य के निर्माण खंडों की जाँच करें — चरित्र और कथानक से लेकर दृष्टिकोण और परिवेश तक — एक साहित्यिक विधा के रूप में उपन्यास के विकास का अनुसरण करें"
+        },
+        "ar": {
+          "name": "القصة والرواية",
+          "description": "دراسة اللبنات الأساسية للنثر القصصي، من الشخصية والحبكة إلى وجهة النظر والمكان، مع تتبّع تطور الرواية كشكل أدبي"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "elements-of-fiction",
+          "translations": {
+            "en": {
+              "name": "Elements of Fiction",
+              "description": "Survey the essential components of fiction — plot, character, setting, conflict, and theme — and how they interact to create meaning",
+              "keyConcepts": [
+                "Plot",
+                "Character",
+                "Setting",
+                "Conflict",
+                "Theme"
+              ]
+            },
+            "ru": {
+              "name": "Элементы художественной прозы",
+              "description": "Рассмотрите основные компоненты художественной прозы — сюжет, персонаж, обстановку, конфликт и тему — и их взаимодействие в создании смысла",
+              "keyConcepts": [
+                "Сюжет",
+                "Персонаж",
+                "Место действия",
+                "Конфликт",
+                "Тема"
+              ]
+            },
+            "zh": {
+              "name": "小说的要素",
+              "description": "概览小说的基本组成部分——情节、人物、背景、冲突和主题——以及它们如何互动以产生意义",
+              "keyConcepts": [
+                "情节",
+                "人物",
+                "背景",
+                "冲突",
+                "主题"
+              ]
+            },
+            "es": {
+              "name": "Elementos de la ficción",
+              "description": "Explore los componentes esenciales de la ficción —trama, personaje, escenario, conflicto y tema— y cómo interactúan para crear significado",
+              "keyConcepts": [
+                "Trama",
+                "Personaje",
+                "Ambientación",
+                "Conflicto",
+                "Tema"
+              ]
+            },
+            "de": {
+              "name": "Elemente der Erzählliteratur",
+              "description": "Verschaffen Sie sich einen Überblick über die wesentlichen Bestandteile der Erzählliteratur — Handlung, Figur, Schauplatz, Konflikt und Thema — und wie sie zusammenwirken, um Bedeutung zu erzeugen",
+              "keyConcepts": [
+                "Handlung",
+                "Figur",
+                "Schauplatz",
+                "Konflikt",
+                "Thema"
+              ]
+            },
+            "fr": {
+              "name": "Éléments de la fiction",
+              "description": "Analysez les composantes essentielles de la fiction : intrigue, personnages, cadre, ton et style",
+              "keyConcepts": [
+                "Intrigue",
+                "Personnage",
+                "Cadre",
+                "Conflit",
+                "Thème"
+              ]
+            },
+            "ja": {
+              "name": "フィクションの要素",
+              "description": "場面設定、雰囲気、語調、葛藤など、フィクション作品を構成する基本要素を学ぶ",
+              "keyConcepts": [
+                "プロット",
+                "登場人物",
+                "舞台設定",
+                "葛藤",
+                "テーマ"
+              ]
+            },
+            "cs": {
+              "name": "Prvky fikce",
+              "description": "Prozkoumejte základní stavební bloky prózy: zápletku, postavy, prostředí, téma a styl",
+              "keyConcepts": [
+                "Zápletka",
+                "Postava",
+                "Prostředí",
+                "Konflikt",
+                "Téma"
+              ]
+            },
+            "hi": {
+              "name": "कथा साहित्य के तत्व",
+              "description": "कथा साहित्य के आवश्यक घटकों — कथानक, चरित्र, परिवेश, संघर्ष और विषयवस्तु — का सर्वेक्षण करें और जानें कि वे अर्थ निर्माण के लिए कैसे परस्पर क्रिया करते हैं",
+              "keyConcepts": [
+                "कथानक",
+                "पात्र",
+                "परिवेश",
+                "संघर्ष",
+                "विषयवस्तु"
+              ]
+            },
+            "ar": {
+              "name": "عناصر القصة",
+              "description": "استعراض المكونات الأساسية للقصة — الحبكة والشخصية والمكان والصراع والفكرة المحورية — وكيفية تفاعلها لخلق المعنى",
+              "keyConcepts": [
+                "الحبكة",
+                "الشخصية",
+                "المكان والزمان",
+                "الصراع",
+                "الموضوع"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Plot",
+            "Character",
+            "Setting",
+            "Conflict",
+            "Theme"
+          ]
+        },
+        {
+          "id": "character-development",
+          "translations": {
+            "en": {
+              "name": "Character Development",
+              "description": "Analyze how authors create complex characters through direct and indirect characterization, distinguishing flat from round and static from dynamic characters",
+              "keyConcepts": [
+                "Round character",
+                "Flat character",
+                "Static vs. dynamic",
+                "Direct characterization",
+                "Indirect characterization",
+                "Protagonist and antagonist"
+              ]
+            },
+            "ru": {
+              "name": "Развитие персонажа",
+              "description": "Проанализируйте, как авторы создают сложных персонажей через прямую и косвенную характеристику, различая плоских и объёмных, статичных и динамичных персонажей",
+              "keyConcepts": [
+                "Объёмный персонаж",
+                "Плоский персонаж",
+                "Статичный и динамичный персонаж",
+                "Прямая характеристика",
+                "Косвенная характеристика",
+                "Протагонист и антагонист"
+              ]
+            },
+            "zh": {
+              "name": "人物塑造",
+              "description": "分析作者如何通过直接和间接塑造手法创造复杂的人物，区分扁平与圆形人物、静态与动态人物",
+              "keyConcepts": [
+                "圆形人物",
+                "扁平人物",
+                "静态与动态人物",
+                "直接刻画",
+                "间接刻画",
+                "主人公与对手"
+              ]
+            },
+            "es": {
+              "name": "Desarrollo de personajes",
+              "description": "Analice cómo los autores crean personajes complejos mediante la caracterización directa e indirecta, distinguiendo personajes planos de redondos y estáticos de dinámicos",
+              "keyConcepts": [
+                "Personaje redondo",
+                "Personaje plano",
+                "Estático vs. dinámico",
+                "Caracterización directa",
+                "Caracterización indirecta",
+                "Protagonista y antagonista"
+              ]
+            },
+            "de": {
+              "name": "Figurenentwicklung",
+              "description": "Untersuchen Sie, wie Autoren komplexe Figuren durch direkte und indirekte Charakterisierung erschaffen und wie sich Figuren im Verlauf einer Erzählung entwickeln",
+              "keyConcepts": [
+                "Runder Charakter",
+                "Flacher Charakter",
+                "Statisch vs. dynamisch",
+                "Direkte Charakterisierung",
+                "Indirekte Charakterisierung",
+                "Protagonist und Antagonist"
+              ]
+            },
+            "fr": {
+              "name": "Développement des personnages",
+              "description": "Étudiez comment les auteurs construisent des personnages complexes et réalistes à travers le dialogue, l'action et la description",
+              "keyConcepts": [
+                "Personnage rond",
+                "Personnage plat",
+                "Statique vs. dynamique",
+                "Caractérisation directe",
+                "Caractérisation indirecte",
+                "Protagoniste et antagoniste"
+              ]
+            },
+            "ja": {
+              "name": "人物造形",
+              "description": "円形人物と平板人物、人物弧、動機付け、直接的・間接的な人物描写を分析する",
+              "keyConcepts": [
+                "丸い人物",
+                "平板な人物",
+                "静的人物と動的人物",
+                "直接的人物描写",
+                "間接的人物描写",
+                "主人公と敵役"
+              ]
+            },
+            "cs": {
+              "name": "Vývoj postav",
+              "description": "Analyzujte, jak autoři vytvářejí a rozvíjejí literární postavy pomocí dialogu, jednání a vnitřního monologu",
+              "keyConcepts": [
+                "Plastická postava",
+                "Plochá postava",
+                "Statická vs. dynamická postava",
+                "Přímá charakteristika",
+                "Nepřímá charakteristika",
+                "Protagonista a antagonista"
+              ]
+            },
+            "hi": {
+              "name": "चरित्र विकास",
+              "description": "विश्लेषण करें कि लेखक प्रत्यक्ष और अप्रत्यक्ष चरित्र-चित्रण के माध्यम से जटिल पात्रों का निर्माण कैसे करते हैं, सपाट और गोल तथा स्थिर और गतिशील पात्रों में अंतर करें",
+              "keyConcepts": [
+                "बहुआयामी पात्र",
+                "सपाट पात्र",
+                "स्थिर बनाम गतिशील पात्र",
+                "प्रत्यक्ष चरित्र-चित्रण",
+                "अप्रत्यक्ष चरित्र-चित्रण",
+                "नायक और प्रतिनायक"
+              ]
+            },
+            "ar": {
+              "name": "تطوير الشخصية",
+              "description": "تحليل كيفية بناء المؤلفين لشخصيات معقدة من خلال التوصيف المباشر وغير المباشر، والتمييز بين الشخصيات المسطحة والمستديرة والثابتة والمتحولة",
+              "keyConcepts": [
+                "شخصية مدوّرة",
+                "شخصية مسطّحة",
+                "ثابتة مقابل متطورة",
+                "التوصيف المباشر",
+                "التوصيف غير المباشر",
+                "البطل والخصم"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Round character",
+            "Flat character",
+            "Static vs. dynamic",
+            "Direct characterization",
+            "Indirect characterization",
+            "Protagonist and antagonist"
+          ]
+        },
+        {
+          "id": "plot-structure",
+          "translations": {
+            "en": {
+              "name": "Plot Structure",
+              "description": "Study Freytag's Pyramid, narrative arc, and alternative plot structures including episodic, frame, and nonlinear narratives",
+              "keyConcepts": [
+                "Freytag's Pyramid",
+                "Exposition",
+                "Rising action",
+                "Climax",
+                "Denouement",
+                "In medias res"
+              ]
+            },
+            "ru": {
+              "name": "Структура сюжета",
+              "description": "Изучите пирамиду Фрейтага, повествовательную арку и альтернативные сюжетные структуры, включая эпизодическое, рамочное и нелинейное повествование",
+              "keyConcepts": [
+                "Пирамида Фрейтага",
+                "Экспозиция",
+                "Восходящее действие",
+                "Кульминация",
+                "Развязка",
+                "In medias res"
+              ]
+            },
+            "zh": {
+              "name": "情节结构",
+              "description": "研究弗莱塔格金字塔、叙事弧线以及包括插曲式、框架式和非线性叙事在内的替代情节结构",
+              "keyConcepts": [
+                "弗莱塔格金字塔",
+                "开端",
+                "上升动作",
+                "高潮",
+                "结局",
+                "倒叙开头"
+              ]
+            },
+            "es": {
+              "name": "Estructura de la trama",
+              "description": "Estudie la pirámide de Freytag, el arco narrativo y estructuras alternativas de trama, incluyendo las narrativas episódicas, enmarcadas y no lineales",
+              "keyConcepts": [
+                "Pirámide de Freytag",
+                "Exposición",
+                "Acción ascendente",
+                "Clímax",
+                "Desenlace",
+                "In medias res"
+              ]
+            },
+            "de": {
+              "name": "Handlungsstruktur und Erzählbögen",
+              "description": "Analysieren Sie die klassische Handlungsstruktur — Exposition, Steigerung, Höhepunkt, fallende Handlung und Auflösung — und ihre Varianten in der modernen Erzählliteratur",
+              "keyConcepts": [
+                "Freytags Pyramide",
+                "Exposition",
+                "Steigende Handlung",
+                "Höhepunkt",
+                "Auflösung",
+                "In medias res"
+              ]
+            },
+            "fr": {
+              "name": "Structure de l'intrigue",
+              "description": "Analysez les schémas narratifs classiques, de l'exposition au dénouement, et les variations contemporaines",
+              "keyConcepts": [
+                "Pyramide de Freytag",
+                "Exposition",
+                "Action montante",
+                "Climax",
+                "Dénouement",
+                "In medias res"
+              ]
+            },
+            "ja": {
+              "name": "プロット構造",
+              "description": "導入・展開・クライマックス・結末のプロット構造と語りの時間配列を分析する",
+              "keyConcepts": [
+                "フライタークのピラミッド",
+                "導入部",
+                "上昇展開",
+                "クライマックス",
+                "結末",
+                "イン・メディアス・レス"
+              ]
+            },
+            "cs": {
+              "name": "Struktura děje",
+              "description": "Studujte klasické modely stavby děje, včetně expozice, stoupající akce, vyvrcholení a rozuzlení",
+              "keyConcepts": [
+                "Freytagova pyramida",
+                "Expozice",
+                "Vzestupné jednání",
+                "Vyvrcholení",
+                "Rozuzlení",
+                "In medias res"
+              ]
+            },
+            "hi": {
+              "name": "कथानक संरचना",
+              "description": "फ्रायटाग के पिरामिड, कथा-चाप और वैकल्पिक कथानक संरचनाओं का अध्ययन करें, जिसमें प्रासंगिक, फ्रेम और अरेखीय कथाएँ शामिल हैं",
+              "keyConcepts": [
+                "फ्रायटाग का पिरामिड",
+                "प्रस्तावना",
+                "आरोही क्रिया",
+                "चरमोत्कर्ष",
+                "उपसंहार",
+                "इन मीडियास रेस"
+              ]
+            },
+            "ar": {
+              "name": "بنية الحبكة",
+              "description": "دراسة هرم فرايتاغ والقوس السردي وبنى الحبكة البديلة بما في ذلك السرد العرضي والإطاري وغير الخطي",
+              "keyConcepts": [
+                "هرم فرايتاغ",
+                "التمهيد",
+                "الحدث الصاعد",
+                "الذروة",
+                "الحل",
+                "البداية من وسط الأحداث"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Freytag's Pyramid",
+            "Exposition",
+            "Rising action",
+            "Climax",
+            "Denouement",
+            "In medias res"
+          ]
+        },
+        {
+          "id": "point-of-view-in-fiction",
+          "translations": {
+            "en": {
+              "name": "Point of View in Fiction",
+              "description": "Explore how the choice of point of view — from first-person intimacy to third-person distance — shapes a reader's experience of a story",
+              "keyConcepts": [
+                "First person",
+                "Second person",
+                "Third-person limited",
+                "Third-person omniscient",
+                "Stream of consciousness"
+              ]
+            },
+            "ru": {
+              "name": "Точка зрения в прозе",
+              "description": "Исследуйте, как выбор точки зрения — от интимности первого лица до дистанции третьего — формирует читательское восприятие рассказа",
+              "keyConcepts": [
+                "Первое лицо",
+                "Второе лицо",
+                "Третье лицо ограниченное",
+                "Третье лицо всеведущее",
+                "Поток сознания"
+              ]
+            },
+            "zh": {
+              "name": "小说中的叙事视角",
+              "description": "探索叙事视角的选择——从第一人称的亲近感到第三人称的距离感——如何塑造读者的阅读体验",
+              "keyConcepts": [
+                "第一人称",
+                "第二人称",
+                "第三人称有限视角",
+                "第三人称全知视角",
+                "意识流"
+              ]
+            },
+            "es": {
+              "name": "Punto de vista en la ficción",
+              "description": "Explore cómo la elección del punto de vista —desde la intimidad de la primera persona hasta la distancia de la tercera— configura la experiencia del lector",
+              "keyConcepts": [
+                "Primera persona",
+                "Segunda persona",
+                "Tercera persona limitada",
+                "Tercera persona omnisciente",
+                "Flujo de conciencia"
+              ]
+            },
+            "de": {
+              "name": "Erzählperspektive in der Prosa",
+              "description": "Erforschen Sie, wie die Wahl der Erzählperspektive — von der Ich-Perspektive bis zur distanzierten Dritte-Person-Erzählung — das Leseerlebnis formt",
+              "keyConcepts": [
+                "Erste Person",
+                "Zweite Person",
+                "Dritte Person beschränkt",
+                "Dritte Person allwissend",
+                "Bewusstseinsstrom"
+              ]
+            },
+            "fr": {
+              "name": "Point de vue dans la fiction",
+              "description": "Explorez les différentes perspectives narratives et leur impact sur la manière dont l'histoire est racontée et perçue",
+              "keyConcepts": [
+                "Première personne",
+                "Deuxième personne",
+                "Troisième personne limitée",
+                "Troisième personne omnisciente",
+                "Flux de conscience"
+              ]
+            },
+            "ja": {
+              "name": "小説における視点",
+              "description": "語り手の類型と視点の選択がフィクションの意味形成にどう寄与するかを探る",
+              "keyConcepts": [
+                "一人称視点",
+                "二人称視点",
+                "三人称限定視点",
+                "三人称全知視点",
+                "意識の流れ"
+              ]
+            },
+            "cs": {
+              "name": "Úhel pohledu v próze",
+              "description": "Pochopte rozdíly mezi ich-formou, er-formou a dalšími typy vyprávění a jejich vliv na čtenářský zážitek",
+              "keyConcepts": [
+                "První osoba",
+                "Druhá osoba",
+                "Třetí osoba omezená",
+                "Třetí osoba vševědoucí",
+                "Proud vědomí"
+              ]
+            },
+            "hi": {
+              "name": "कथा साहित्य में दृष्टिकोण",
+              "description": "जानें कि दृष्टिकोण का चयन — प्रथम पुरुष की अंतरंगता से लेकर तृतीय पुरुष की दूरी तक — एक कहानी के पाठक अनुभव को कैसे आकार देता है",
+              "keyConcepts": [
+                "प्रथम पुरुष",
+                "द्वितीय पुरुष",
+                "सीमित तृतीय पुरुष",
+                "सर्वज्ञ तृतीय पुरुष",
+                "चेतना प्रवाह"
+              ]
+            },
+            "ar": {
+              "name": "وجهة النظر في القصة",
+              "description": "استكشاف كيف يُشكِّل اختيار وجهة النظر — من حميمية ضمير المتكلم إلى بُعد ضمير الغائب — تجربة القارئ مع القصة",
+              "keyConcepts": [
+                "ضمير المتكلم",
+                "ضمير المخاطب",
+                "ضمير الغائب المحدود",
+                "ضمير الغائب العليم",
+                "تيار الوعي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "First person",
+            "Second person",
+            "Third-person limited",
+            "Third-person omniscient",
+            "Stream of consciousness"
+          ]
+        },
+        {
+          "id": "setting-and-world-building",
+          "translations": {
+            "en": {
+              "name": "Setting & World-Building",
+              "description": "Examine how setting functions beyond mere backdrop to shape mood, symbolize themes, and reflect characters' inner lives",
+              "keyConcepts": [
+                "Setting",
+                "Atmosphere",
+                "Pathetic fallacy",
+                "Symbolic landscape",
+                "World-building"
+              ]
+            },
+            "ru": {
+              "name": "Обстановка и построение мира",
+              "description": "Изучите, как обстановка выходит за рамки простого фона, формируя настроение, символизируя темы и отражая внутренний мир персонажей",
+              "keyConcepts": [
+                "Место действия",
+                "Атмосфера",
+                "Патетическая ошибка",
+                "Символический пейзаж",
+                "Построение мира"
+              ]
+            },
+            "zh": {
+              "name": "背景与世界构建",
+              "description": "考察背景如何超越单纯的舞台布景，发挥塑造氛围、象征主题和反映人物内心世界的功能",
+              "keyConcepts": [
+                "背景设定",
+                "氛围",
+                "感情谬误",
+                "象征性景观",
+                "世界构建"
+              ]
+            },
+            "es": {
+              "name": "Escenario y construcción de mundo",
+              "description": "Examine cómo el escenario funciona más allá de un simple telón de fondo para moldear la atmósfera, simbolizar temas y reflejar la vida interior de los personajes",
+              "keyConcepts": [
+                "Ambientación",
+                "Atmósfera",
+                "Falacia patética",
+                "Paisaje simbólico",
+                "Construcción de mundos"
+              ]
+            },
+            "de": {
+              "name": "Schauplatz und Weltenbau",
+              "description": "Untersuchen Sie, wie der Schauplatz über eine bloße Kulisse hinaus Stimmung erzeugt, Themen symbolisiert und das Innenleben der Figuren widerspiegelt",
+              "keyConcepts": [
+                "Schauplatz",
+                "Atmosphäre",
+                "Pathetic Fallacy",
+                "Symbolische Landschaft",
+                "Weltenbau"
+              ]
+            },
+            "fr": {
+              "name": "Cadre et construction de l'univers",
+              "description": "Découvrez comment les auteurs créent des univers fictifs convaincants et comment le cadre influence le récit",
+              "keyConcepts": [
+                "Cadre",
+                "Atmosphère",
+                "Sophisme pathétique",
+                "Paysage symbolique",
+                "Construction de monde"
+              ]
+            },
+            "ja": {
+              "name": "場面設定と世界構築",
+              "description": "物語の舞台が雰囲気やテーマにどう影響するか、世界構築の技法を理解する",
+              "keyConcepts": [
+                "舞台設定",
+                "雰囲気",
+                "感情的誤謬",
+                "象徴的風景",
+                "世界構築"
+              ]
+            },
+            "cs": {
+              "name": "Prostředí a světotvorba",
+              "description": "Analyzujte roli prostředí v literárním díle a způsoby, jakými autoři vytvářejí přesvědčivé fiktivní světy",
+              "keyConcepts": [
+                "Prostředí",
+                "Atmosféra",
+                "Patetický klam",
+                "Symbolická krajina",
+                "Budování světa"
+              ]
+            },
+            "hi": {
+              "name": "परिवेश और विश्व-निर्माण",
+              "description": "जाँच करें कि परिवेश केवल पृष्ठभूमि से परे कैसे कार्य करता है — वातावरण को आकार देने, विषयों का प्रतीक बनने और पात्रों के आंतरिक जीवन को प्रतिबिंबित करने में",
+              "keyConcepts": [
+                "परिवेश",
+                "वातावरण",
+                "भावात्मक भ्रांति",
+                "प्रतीकात्मक परिदृश्य",
+                "विश्व-निर्माण"
+              ]
+            },
+            "ar": {
+              "name": "المكان وبناء العالم",
+              "description": "دراسة كيف يتجاوز المكان كونه مجرد خلفية ليُشكِّل الأجواء ويرمز إلى الأفكار ويعكس الحياة الداخلية للشخصيات",
+              "keyConcepts": [
+                "المكان",
+                "الأجواء",
+                "المغالطة العاطفية",
+                "المشهد الرمزي",
+                "بناء العالم"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Setting",
+            "Atmosphere",
+            "Pathetic fallacy",
+            "Symbolic landscape",
+            "World-building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poetry-and-poetic-forms",
+      "translations": {
+        "en": {
+          "name": "Poetry & Poetic Forms",
+          "description": "Develop an ear for the music of language through the study of meter, figurative language, fixed forms, and the craft of reading poems closely"
+        },
+        "ru": {
+          "name": "Поэзия и поэтические формы",
+          "description": "Развивайте чувство музыкальности языка через изучение метра, образного языка, фиксированных форм и мастерства пристального чтения стихов"
+        },
+        "zh": {
+          "name": "诗歌与诗歌形式",
+          "description": "通过学习格律、修辞手法、固定诗体以及细读诗歌的技巧，培养对语言音乐性的感知力"
+        },
+        "es": {
+          "name": "Poesía y formas poéticas",
+          "description": "Desarrolle la sensibilidad hacia la musicalidad del lenguaje mediante el estudio del metro, el lenguaje figurado, las formas fijas y el arte de la lectura atenta de poemas"
+        },
+        "de": {
+          "name": "Lyrik und poetische Formen",
+          "description": "Entdecken Sie die Sprache der Lyrik, von Metrum und Reimschema über bildliche Sprache bis zu festen Gedichtformen, und entwickeln Sie Fähigkeiten in der Gedichtinterpretation"
+        },
+        "fr": {
+          "name": "Poésie et formes poétiques",
+          "description": "Plongez dans les techniques, les formes et les traditions de la poésie, du classique au contemporain"
+        },
+        "ja": {
+          "name": "詩と詩的形式",
+          "description": "韻律、修辞技法、ソネットから自由詩まで多様な詩型を学び、詩の精読を実践する"
+        },
+        "cs": {
+          "name": "Poezie a básnické formy",
+          "description": "Prozkoumejte metrum, obrazný jazyk, klasické básnické formy a přístupy k interpretaci básní"
+        },
+        "hi": {
+          "name": "कविता और काव्य रूप",
+          "description": "छंद, अलंकार, निश्चित काव्य रूपों और कविताओं के सूक्ष्म पठन के अध्ययन के माध्यम से भाषा के संगीत के लिए श्रवण क्षमता विकसित करें"
+        },
+        "ar": {
+          "name": "الشعر والأشكال الشعرية",
+          "description": "تنمية الأذن لموسيقى اللغة من خلال دراسة الوزن واللغة المجازية والأشكال الثابتة وفن قراءة القصائد بتمعّن"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "meter-and-rhythm",
+          "translations": {
+            "en": {
+              "name": "Meter & Rhythm",
+              "description": "Understand the basic units of poetic meter — feet, stressed and unstressed syllables — and scan lines of iambic pentameter and other common meters",
+              "keyConcepts": [
+                "Iamb",
+                "Trochee",
+                "Iambic pentameter",
+                "Scansion",
+                "Stressed and unstressed syllables"
+              ]
+            },
+            "ru": {
+              "name": "Метр и ритм",
+              "description": "Освойте основные единицы стихотворного метра — стопы, ударные и безударные слоги — и научитесь определять ямбический пентаметр и другие распространённые размеры",
+              "keyConcepts": [
+                "Ямб",
+                "Хорей",
+                "Пятистопный ямб",
+                "Скандирование",
+                "Ударные и безударные слоги"
+              ]
+            },
+            "zh": {
+              "name": "格律与节奏",
+              "description": "理解诗歌格律的基本单位——音步、重读与非重读音节——并学会标注抑扬格五音步及其他常见格律",
+              "keyConcepts": [
+                "抑扬格",
+                "扬抑格",
+                "抑扬格五音步",
+                "韵律分析",
+                "重读与非重读音节"
+              ]
+            },
+            "es": {
+              "name": "Metro y ritmo",
+              "description": "Comprenda las unidades básicas del metro poético —pies, sílabas acentuadas y átonas— y escanee versos en pentámetro yámbico y otros metros comunes",
+              "keyConcepts": [
+                "Yambo",
+                "Troqueo",
+                "Pentámetro yámbico",
+                "Escansión",
+                "Sílabas tónicas y átonas"
+              ]
+            },
+            "de": {
+              "name": "Metrum und Rhythmus",
+              "description": "Erlernen Sie die Grundlagen des poetischen Metrums, identifizieren Sie Versfüße und erfahren Sie, wie Rhythmus Bedeutung und emotionale Wirkung in der Lyrik erzeugt",
+              "keyConcepts": [
+                "Jambus",
+                "Trochäus",
+                "Jambischer Pentameter",
+                "Skansion",
+                "Betonte und unbetonte Silben"
+              ]
+            },
+            "fr": {
+              "name": "Métrique et rythme",
+              "description": "Apprenez à identifier et analyser les schémas rythmiques et métriques dans la poésie",
+              "keyConcepts": [
+                "Ïambe",
+                "Trochée",
+                "Pentamètre iambique",
+                "Scansion",
+                "Syllabes accentuées et inaccentuées"
+              ]
+            },
+            "ja": {
+              "name": "韻律とリズム",
+              "description": "弱強五歩格をはじめとする韻律パターンとリズムの分析法を学ぶ",
+              "keyConcepts": [
+                "弱強格",
+                "強弱格",
+                "弱強五歩格",
+                "韻律分析",
+                "強勢音節と弱勢音節"
+              ]
+            },
+            "cs": {
+              "name": "Metrum a rytmus",
+              "description": "Naučte se rozpoznávat a analyzovat metrické vzorce a rytmus v básnických textech",
+              "keyConcepts": [
+                "Jamb",
+                "Trochej",
+                "Jambický pentametr",
+                "Skandování",
+                "Přízvučné a nepřízvučné slabiky"
+              ]
+            },
+            "hi": {
+              "name": "छंद और लय",
+              "description": "काव्य छंद की मूल इकाइयों — पाद, बलाघात और अबलाघात अक्षरों — को समझें और आइएम्बिक पेंटामीटर तथा अन्य सामान्य छंदों की पंक्तियों का विश्लेषण करें",
+              "keyConcepts": [
+                "आइएम्ब",
+                "ट्रोकी",
+                "आइएम्बिक पेंटामीटर",
+                "छंद-विश्लेषण",
+                "बलाघाती और अबलाघाती स्वर"
+              ]
+            },
+            "ar": {
+              "name": "الوزن والإيقاع",
+              "description": "فهم الوحدات الأساسية للوزن الشعري — التفاعيل والمقاطع المشددة وغير المشددة — وتقطيع أبيات الخماسي التفعيلي وغيره من الأوزان الشائعة",
+              "keyConcepts": [
+                "التفعيلة الخببية",
+                "التفعيلة الرجزية",
+                "البحر الخماسي",
+                "التقطيع العروضي",
+                "المقاطع المشددة وغير المشددة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Iamb",
+            "Trochee",
+            "Iambic pentameter",
+            "Scansion",
+            "Stressed and unstressed syllables"
+          ]
+        },
+        {
+          "id": "figurative-language",
+          "translations": {
+            "en": {
+              "name": "Figurative Language",
+              "description": "Master the major figures of speech — metaphor, simile, personification, metonymy, and synecdoche — and their role in creating poetic meaning",
+              "keyConcepts": [
+                "Metaphor",
+                "Simile",
+                "Personification",
+                "Metonymy",
+                "Synecdoche",
+                "Symbol"
+              ]
+            },
+            "ru": {
+              "name": "Образный язык",
+              "description": "Освойте основные средства выразительности — метафору, сравнение, олицетворение, метонимию и синекдоху — и их роль в создании поэтического смысла",
+              "keyConcepts": [
+                "Метафора",
+                "Сравнение",
+                "Олицетворение",
+                "Метонимия",
+                "Синекдоха",
+                "Символ"
+              ]
+            },
+            "zh": {
+              "name": "修辞手法",
+              "description": "掌握主要的修辞格——隐喻、明喻、拟人、转喻和提喻——及其在创造诗歌意义中的作用",
+              "keyConcepts": [
+                "隐喻",
+                "明喻",
+                "拟人",
+                "转喻",
+                "提喻",
+                "象征"
+              ]
+            },
+            "es": {
+              "name": "Lenguaje figurado",
+              "description": "Domine las principales figuras retóricas —metáfora, símil, personificación, metonimia y sinécdoque— y su papel en la creación de significado poético",
+              "keyConcepts": [
+                "Metáfora",
+                "Símil",
+                "Personificación",
+                "Metonimia",
+                "Sinécdoque",
+                "Símbolo"
+              ]
+            },
+            "de": {
+              "name": "Bildliche Sprache",
+              "description": "Beherrschen Sie die wichtigsten Formen figurativer Sprache — Metapher, Gleichnis, Personifikation und Symbolik — und ihre Rolle beim Erzeugen von Bedeutung in der Lyrik",
+              "keyConcepts": [
+                "Metapher",
+                "Vergleich",
+                "Personifikation",
+                "Metonymie",
+                "Synekdoche",
+                "Symbol"
+              ]
+            },
+            "fr": {
+              "name": "Langage figuré",
+              "description": "Explorez les figures de style — métaphore, comparaison, personnification — et leur rôle dans la création poétique",
+              "keyConcepts": [
+                "Métaphore",
+                "Comparaison",
+                "Personnification",
+                "Métonymie",
+                "Synecdoque",
+                "Symbole"
+              ]
+            },
+            "ja": {
+              "name": "比喩表現",
+              "description": "直喩、隠喩、擬人法、誇張法などの修辞技法とその効果を理解する",
+              "keyConcepts": [
+                "隠喩",
+                "直喩",
+                "擬人法",
+                "換喩",
+                "提喩",
+                "象徴"
+              ]
+            },
+            "cs": {
+              "name": "Obrazný jazyk",
+              "description": "Studujte metafory, přirovnání, personifikaci a další básnické tropy a jejich funkce v poetických textech",
+              "keyConcepts": [
+                "Metafora",
+                "Přirovnání",
+                "Personifikace",
+                "Metonymie",
+                "Synekdocha",
+                "Symbol"
+              ]
+            },
+            "hi": {
+              "name": "अलंकारिक भाषा",
+              "description": "प्रमुख अलंकारों — रूपक, उपमा, मानवीकरण, लक्षणा और उपलक्षण — में निपुणता प्राप्त करें और काव्य अर्थ निर्माण में उनकी भूमिका को समझें",
+              "keyConcepts": [
+                "रूपक",
+                "उपमा",
+                "मानवीकरण",
+                "लक्षणा",
+                "उपलक्षण",
+                "प्रतीक"
+              ]
+            },
+            "ar": {
+              "name": "اللغة المجازية",
+              "description": "إتقان أبرز الأساليب البلاغية — الاستعارة والتشبيه والتشخيص والمجاز المرسل والكناية — ودورها في خلق المعنى الشعري",
+              "keyConcepts": [
+                "الاستعارة",
+                "التشبيه",
+                "التشخيص",
+                "الكناية",
+                "المجاز المرسل",
+                "الرمز"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Metaphor",
+            "Simile",
+            "Personification",
+            "Metonymy",
+            "Synecdoche",
+            "Symbol"
+          ]
+        },
+        {
+          "id": "the-sonnet",
+          "translations": {
+            "en": {
+              "name": "The Sonnet",
+              "description": "Study the Petrarchan and Shakespearean sonnet forms, examining their rhyme schemes, volta, and enduring appeal from the Renaissance to the present",
+              "keyConcepts": [
+                "Petrarchan sonnet",
+                "Shakespearean sonnet",
+                "Volta",
+                "Rhyme scheme",
+                "Couplet"
+              ]
+            },
+            "ru": {
+              "name": "Сонет",
+              "description": "Изучите петраркистскую и шекспировскую формы сонета, их рифменные схемы, вольту и неугасающую привлекательность от Ренессанса до наших дней",
+              "keyConcepts": [
+                "Петрарковский сонет",
+                "Шекспировский сонет",
+                "Вольта",
+                "Схема рифмовки",
+                "Двустишие"
+              ]
+            },
+            "zh": {
+              "name": "十四行诗",
+              "description": "研究彼特拉克体和莎士比亚体十四行诗的形式，考察其韵式、转折及从文艺复兴至今的持久魅力",
+              "keyConcepts": [
+                "彼特拉克体十四行诗",
+                "莎士比亚体十四行诗",
+                "转折",
+                "韵式",
+                "对句"
+              ]
+            },
+            "es": {
+              "name": "El soneto",
+              "description": "Estudie las formas del soneto petrarquista y shakespeariano, examinando sus esquemas de rima, la volta y su atractivo perdurable desde el Renacimiento hasta la actualidad",
+              "keyConcepts": [
+                "Soneto petrarquista",
+                "Soneto shakespeariano",
+                "Volta",
+                "Esquema de rima",
+                "Pareado"
+              ]
+            },
+            "de": {
+              "name": "Das Sonett",
+              "description": "Analysieren Sie die Sonettform in ihren beiden Hauptausprägungen — das italienische (Petrarca) und das englische (Shakespeare) Sonett — und ihre strukturellen und thematischen Besonderheiten",
+              "keyConcepts": [
+                "Petrarca-Sonett",
+                "Shakespeare-Sonett",
+                "Volta",
+                "Reimschema",
+                "Couplet"
+              ]
+            },
+            "fr": {
+              "name": "Le sonnet",
+              "description": "Étudiez la forme du sonnet, ses variantes historiques et son évolution à travers les traditions littéraires",
+              "keyConcepts": [
+                "Sonnet pétrarquiste",
+                "Sonnet shakespearien",
+                "Volta",
+                "Schéma de rimes",
+                "Distique"
+              ]
+            },
+            "ja": {
+              "name": "ソネット",
+              "description": "シェイクスピア型とペトラルカ型のソネットの構造と特徴を学ぶ",
+              "keyConcepts": [
+                "ペトラルカ式ソネット",
+                "シェイクスピア式ソネット",
+                "ヴォルタ",
+                "押韻構成",
+                "二行連句"
+              ]
+            },
+            "cs": {
+              "name": "Sonet",
+              "description": "Prozkoumejte historii, strukturu a variace sonetu včetně italského a anglického typu",
+              "keyConcepts": [
+                "Petrarcovský sonet",
+                "Shakespearovský sonet",
+                "Volta",
+                "Rýmové schéma",
+                "Kuplet"
+              ]
+            },
+            "hi": {
+              "name": "सॉनेट",
+              "description": "पेट्रार्कन और शेक्सपियरियन सॉनेट रूपों का अध्ययन करें, उनकी तुकांत योजनाओं, वोल्टा और पुनर्जागरण से वर्तमान तक की स्थायी अपील की जाँच करें",
+              "keyConcepts": [
+                "पेट्रार्कन सॉनेट",
+                "शेक्सपियरन सॉनेट",
+                "वोल्टा",
+                "तुकांत योजना",
+                "युग्मक"
+              ]
+            },
+            "ar": {
+              "name": "السونيتة",
+              "description": "دراسة شكلي السونيتة البتراركية والشكسبيرية، مع تحليل أنماط القافية والتحول الشعري وجاذبيتها الدائمة من عصر النهضة إلى الحاضر",
+              "keyConcepts": [
+                "السوناتة البتراركية",
+                "السوناتة الشكسبيرية",
+                "الفولتا",
+                "نظام القافية",
+                "البيت المزدوج"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Petrarchan sonnet",
+            "Shakespearean sonnet",
+            "Volta",
+            "Rhyme scheme",
+            "Couplet"
+          ]
+        },
+        {
+          "id": "free-verse-and-modern-poetry",
+          "translations": {
+            "en": {
+              "name": "Free Verse & Modern Poetry",
+              "description": "Explore how free verse broke from traditional meter, examining the innovations of Whitman, the Imagists, and contemporary open-form poets",
+              "keyConcepts": [
+                "Free verse",
+                "Walt Whitman",
+                "Imagism",
+                "Enjambment",
+                "Line break"
+              ]
+            },
+            "ru": {
+              "name": "Свободный стих и современная поэзия",
+              "description": "Исследуйте, как свободный стих отошёл от традиционного метра, рассматривая новаторство Уитмена, имажистов и современных поэтов открытой формы",
+              "keyConcepts": [
+                "Свободный стих",
+                "Уолт Уитмен",
+                "Имажизм",
+                "Анжамбман",
+                "Перенос строки"
+              ]
+            },
+            "zh": {
+              "name": "自由诗与现代诗歌",
+              "description": "探索自由诗如何打破传统格律，考察惠特曼、意象派诗人和当代开放形式诗人的创新",
+              "keyConcepts": [
+                "自由诗",
+                "沃尔特·惠特曼",
+                "意象主义",
+                "跨行",
+                "断行"
+              ]
+            },
+            "es": {
+              "name": "Verso libre y poesía moderna",
+              "description": "Explore cómo el verso libre rompió con el metro tradicional, examinando las innovaciones de Whitman, los imaginistas y los poetas contemporáneos de forma abierta",
+              "keyConcepts": [
+                "Verso libre",
+                "Walt Whitman",
+                "Imagismo",
+                "Encabalgamiento",
+                "Corte de verso"
+              ]
+            },
+            "de": {
+              "name": "Freie Verse und moderne Lyrik",
+              "description": "Erforschen Sie, wie die moderne Lyrik traditionelle Formen aufbrach und wie freie Verse Rhythmus und Bedeutung jenseits fester metrischer Schemata einsetzen",
+              "keyConcepts": [
+                "Freier Vers",
+                "Walt Whitman",
+                "Imagismus",
+                "Enjambement",
+                "Zeilenbruch"
+              ]
+            },
+            "fr": {
+              "name": "Vers libre et poésie moderne",
+              "description": "Découvrez comment la poésie moderne s'est affranchie des formes traditionnelles et a exploré de nouvelles voies d'expression",
+              "keyConcepts": [
+                "Vers libre",
+                "Walt Whitman",
+                "Imagisme",
+                "Enjambement",
+                "Césure de vers"
+              ]
+            },
+            "ja": {
+              "name": "自由詩と現代詩",
+              "description": "伝統的韻律から解放された自由詩の特徴と現代詩の潮流を探る",
+              "keyConcepts": [
+                "自由詩",
+                "ウォルト・ホイットマン",
+                "イマジズム",
+                "アンジャンブマン",
+                "行の区切り"
+              ]
+            },
+            "cs": {
+              "name": "Volný verš a moderní poezie",
+              "description": "Pochopte vznik a principy volného verše a jeho roli v moderní a současné poezii",
+              "keyConcepts": [
+                "Volný verš",
+                "Walt Whitman",
+                "Imagismus",
+                "Enjambement",
+                "Zlom verše"
+              ]
+            },
+            "hi": {
+              "name": "मुक्त छंद और आधुनिक कविता",
+              "description": "जानें कि मुक्त छंद ने पारंपरिक छंद से कैसे विद्रोह किया, व्हिटमैन, इमेजिस्ट और समकालीन मुक्त-रूप कवियों के नवाचारों की जाँच करें",
+              "keyConcepts": [
+                "मुक्त छंद",
+                "वॉल्ट व्हिटमैन",
+                "इमेजिज़्म",
+                "पदान्त-भंग",
+                "पंक्ति-विराम"
+              ]
+            },
+            "ar": {
+              "name": "الشعر الحر والشعر الحديث",
+              "description": "استكشاف كيف تحرّر الشعر الحر من الوزن التقليدي، ودراسة ابتكارات ويتمان والتصويريين والشعراء المعاصرين ذوي الشكل المفتوح",
+              "keyConcepts": [
+                "الشعر الحر",
+                "والت ويتمان",
+                "المذهب التصويري",
+                "التدوير",
+                "كسر السطر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Free verse",
+            "Walt Whitman",
+            "Imagism",
+            "Enjambment",
+            "Line break"
+          ]
+        },
+        {
+          "id": "close-reading-of-poems",
+          "translations": {
+            "en": {
+              "name": "Close Reading of Poems",
+              "description": "Apply close-reading techniques to complete poems, integrating analysis of sound, structure, imagery, and meaning into a unified interpretation",
+              "keyConcepts": [
+                "Poetic analysis",
+                "Sound devices",
+                "Alliteration",
+                "Assonance",
+                "Unified interpretation"
+              ]
+            },
+            "ru": {
+              "name": "Внимательное чтение стихотворений",
+              "description": "Примените техники пристального чтения к целым стихотворениям, объединяя анализ звучания, структуры, образности и смысла в цельную интерпретацию",
+              "keyConcepts": [
+                "Поэтический анализ",
+                "Звуковые приёмы",
+                "Аллитерация",
+                "Ассонанс",
+                "Целостная интерпретация"
+              ]
+            },
+            "zh": {
+              "name": "诗歌细读",
+              "description": "将细读技巧应用于完整的诗歌，将声音、结构、意象和意义的分析整合为统一的阐释",
+              "keyConcepts": [
+                "诗歌分析",
+                "语音手法",
+                "头韵",
+                "元音谐音",
+                "统一解读"
+              ]
+            },
+            "es": {
+              "name": "Lectura atenta de poemas",
+              "description": "Aplique técnicas de lectura atenta a poemas completos, integrando el análisis de sonido, estructura, imágenes y significado en una interpretación unificada",
+              "keyConcepts": [
+                "Análisis poético",
+                "Recursos sonoros",
+                "Aliteración",
+                "Asonancia",
+                "Interpretación unificada"
+              ]
+            },
+            "de": {
+              "name": "Close Reading von Gedichten",
+              "description": "Wenden Sie die Methode des Close Reading auf Gedichte an und analysieren Sie, wie Form, Klang und Bildsprache zusammenwirken, um vielschichtige Bedeutung zu erzeugen",
+              "keyConcepts": [
+                "Gedichtanalyse",
+                "Klangfiguren",
+                "Alliteration",
+                "Assonanz",
+                "Einheitliche Interpretation"
+              ]
+            },
+            "fr": {
+              "name": "Lecture rapprochée de poèmes",
+              "description": "Appliquez les techniques de lecture analytique pour interpréter en profondeur des poèmes de différentes époques",
+              "keyConcepts": [
+                "Analyse poétique",
+                "Procédés sonores",
+                "Allitération",
+                "Assonance",
+                "Interprétation unifiée"
+              ]
+            },
+            "ja": {
+              "name": "詩の精読",
+              "description": "さまざまな時代の詩を取り上げ、形式・内容・文脈の統合的分析を実践する",
+              "keyConcepts": [
+                "詩の分析",
+                "音響技法",
+                "頭韻",
+                "母音反復",
+                "統一的解釈"
+              ]
+            },
+            "cs": {
+              "name": "Podrobný rozbor básní",
+              "description": "Aplikujte techniky pečlivého čtení na básnické texty a naučte se systematicky interpretovat poezii",
+              "keyConcepts": [
+                "Poetická analýza",
+                "Zvukové prostředky",
+                "Aliterace",
+                "Asonance",
+                "Ucelená interpretace"
+              ]
+            },
+            "hi": {
+              "name": "कविताओं का सूक्ष्म पठन",
+              "description": "पूर्ण कविताओं पर सूक्ष्म-पठन तकनीकों को लागू करें, ध्वनि, संरचना, बिम्ब और अर्थ के विश्लेषण को एक एकीकृत व्याख्या में समन्वित करें",
+              "keyConcepts": [
+                "काव्य विश्लेषण",
+                "ध्वनि अलंकार",
+                "अनुप्रास",
+                "स्वर-साम्य",
+                "समग्र व्याख्या"
+              ]
+            },
+            "ar": {
+              "name": "القراءة المتأنية للقصائد",
+              "description": "تطبيق تقنيات القراءة المتأنية على قصائد كاملة، ودمج تحليل الصوت والبنية والصور والمعنى في تفسير موحّد",
+              "keyConcepts": [
+                "التحليل الشعري",
+                "الأساليب الصوتية",
+                "الجناس",
+                "التوافق الصوتي",
+                "التفسير الموحد"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Poetic analysis",
+            "Sound devices",
+            "Alliteration",
+            "Assonance",
+            "Unified interpretation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drama-and-theater",
+      "translations": {
+        "en": {
+          "name": "Drama & Theater",
+          "description": "Study the literary and performative dimensions of drama from ancient Greek tragedy through Shakespeare to modern and contemporary theater"
+        },
+        "ru": {
+          "name": "Драма и театр",
+          "description": "Изучите литературные и сценические аспекты драмы — от древнегреческой трагедии через Шекспира до современного театра"
+        },
+        "zh": {
+          "name": "戏剧与剧场",
+          "description": "从古希腊悲剧到莎士比亚再到现当代戏剧，研究戏剧的文学性和表演性维度"
+        },
+        "es": {
+          "name": "Drama y teatro",
+          "description": "Estudie las dimensiones literarias y escénicas del drama, desde la tragedia griega antigua pasando por Shakespeare hasta el teatro moderno y contemporáneo"
+        },
+        "de": {
+          "name": "Drama und Theater",
+          "description": "Untersuchen Sie das Drama als literarische und darstellende Gattung, von den Grundelementen des Bühnentexts bis zu Aufführungspraxis und Inszenierung"
+        },
+        "fr": {
+          "name": "Théâtre et art dramatique",
+          "description": "Explorez les conventions, l'histoire et les formes du théâtre en tant que genre littéraire et art de la scène"
+        },
+        "ja": {
+          "name": "戯曲と演劇",
+          "description": "演劇テキストの要素、悲劇と喜劇の伝統、シェイクスピアから現代劇までを分析する"
+        },
+        "cs": {
+          "name": "Drama a divadlo",
+          "description": "Studujte základní prvky dramatu, tragédii a komedii, Shakespearovo dílo a moderní dramatické formy"
+        },
+        "hi": {
+          "name": "नाटक और रंगमंच",
+          "description": "प्राचीन यूनानी त्रासदी से शेक्सपियर तक और आधुनिक एवं समकालीन रंगमंच तक, नाटक के साहित्यिक और प्रदर्शनकारी आयामों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الدراما والمسرح",
+          "description": "دراسة الأبعاد الأدبية والأدائية للدراما من المأساة الإغريقية القديمة عبر شكسبير إلى المسرح الحديث والمعاصر"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "elements-of-drama",
+          "translations": {
+            "en": {
+              "name": "Elements of Drama",
+              "description": "Identify the core elements of dramatic literature — dialogue, stage directions, acts and scenes, dramatic irony — and how plays differ from prose fiction",
+              "keyConcepts": [
+                "Dialogue",
+                "Stage directions",
+                "Dramatic irony",
+                "Soliloquy",
+                "Acts and scenes"
+              ]
+            },
+            "ru": {
+              "name": "Элементы драмы",
+              "description": "Определите основные элементы драматургии — диалог, ремарки, акты и сцены, драматическую иронию — и чем пьесы отличаются от прозы",
+              "keyConcepts": [
+                "Диалог",
+                "Ремарки",
+                "Драматическая ирония",
+                "Монолог",
+                "Акты и сцены"
+              ]
+            },
+            "zh": {
+              "name": "戏剧的要素",
+              "description": "辨识戏剧文学的核心要素——对白、舞台提示、幕与场、戏剧反讽——以及戏剧与散文小说的区别",
+              "keyConcepts": [
+                "对话",
+                "舞台提示",
+                "戏剧反讽",
+                "独白",
+                "幕与场"
+              ]
+            },
+            "es": {
+              "name": "Elementos del drama",
+              "description": "Identifique los elementos centrales de la literatura dramática —diálogo, acotaciones, actos y escenas, ironía dramática— y en qué se diferencian las obras teatrales de la prosa",
+              "keyConcepts": [
+                "Diálogo",
+                "Acotaciones",
+                "Ironía dramática",
+                "Soliloquio",
+                "Actos y escenas"
+              ]
+            },
+            "de": {
+              "name": "Elemente des Dramas",
+              "description": "Lernen Sie die wesentlichen Bausteine des Dramas kennen — Dialog, Monolog, Beiseitesprechen und Regieanweisung — und wie sie den dramatischen Text vom Erzähltext unterscheiden",
+              "keyConcepts": [
+                "Dialog",
+                "Regieanweisungen",
+                "Dramatische Ironie",
+                "Monolog",
+                "Akte und Szenen"
+              ]
+            },
+            "fr": {
+              "name": "Éléments du drame",
+              "description": "Analysez les composantes fondamentales du texte dramatique : dialogue, didascalies, conflit et structure",
+              "keyConcepts": [
+                "Dialogue",
+                "Didascalies",
+                "Ironie dramatique",
+                "Soliloque",
+                "Actes et scènes"
+              ]
+            },
+            "ja": {
+              "name": "戯曲の要素",
+              "description": "対話、独白、傍白、舞台指示など、戯曲に固有のテキスト要素を学ぶ",
+              "keyConcepts": [
+                "台詞",
+                "ト書き",
+                "劇的アイロニー",
+                "独白",
+                "幕と場"
+              ]
+            },
+            "cs": {
+              "name": "Prvky dramatu",
+              "description": "Prozkoumejte základní stavební kameny dramatického textu včetně dialogu, monologu, konfliktů a dramatické struktury",
+              "keyConcepts": [
+                "Dialog",
+                "Scénické poznámky",
+                "Dramatická ironie",
+                "Monolog",
+                "Dějství a výstupy"
+              ]
+            },
+            "hi": {
+              "name": "नाटक के तत्व",
+              "description": "नाटकीय साहित्य के मूल तत्वों — संवाद, मंच निर्देश, अंक और दृश्य, नाटकीय विडंबना — की पहचान करें और जानें कि नाटक गद्य कथा से कैसे भिन्न होते हैं",
+              "keyConcepts": [
+                "संवाद",
+                "मंच-निर्देश",
+                "नाटकीय विडंबना",
+                "स्वगत भाषण",
+                "अंक और दृश्य"
+              ]
+            },
+            "ar": {
+              "name": "عناصر الدراما",
+              "description": "تحديد العناصر الجوهرية للأدب الدرامي — الحوار والإرشادات المسرحية والفصول والمشاهد والسخرية الدرامية — وكيف تختلف المسرحيات عن النثر القصصي",
+              "keyConcepts": [
+                "الحوار",
+                "الإرشادات المسرحية",
+                "السخرية الدرامية",
+                "المناجاة",
+                "الفصول والمشاهد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Dialogue",
+            "Stage directions",
+            "Dramatic irony",
+            "Soliloquy",
+            "Acts and scenes"
+          ]
+        },
+        {
+          "id": "tragedy-and-comedy",
+          "translations": {
+            "en": {
+              "name": "Tragedy & Comedy",
+              "description": "Trace the origins of tragedy and comedy in ancient Greece, study Aristotle's Poetics, and understand the conventions of each dramatic mode",
+              "keyConcepts": [
+                "Aristotle's Poetics",
+                "Catharsis",
+                "Hamartia",
+                "Tragic hero",
+                "Comic conventions",
+                "Chorus"
+              ]
+            },
+            "ru": {
+              "name": "Трагедия и комедия",
+              "description": "Проследите истоки трагедии и комедии в Древней Греции, изучите «Поэтику» Аристотеля и поймите условности каждого драматического рода",
+              "keyConcepts": [
+                "«Поэтика» Аристотеля",
+                "Катарсис",
+                "Гамартия",
+                "Трагический герой",
+                "Комические условности",
+                "Хор"
+              ]
+            },
+            "zh": {
+              "name": "悲剧与喜剧",
+              "description": "追溯悲剧和喜剧在古希腊的起源，研究亚里士多德的《诗学》，理解每种戏剧样式的惯例",
+              "keyConcepts": [
+                "亚里士多德《诗学》",
+                "净化",
+                "悲剧性错误",
+                "悲剧英雄",
+                "喜剧惯例",
+                "合唱队"
+              ]
+            },
+            "es": {
+              "name": "Tragedia y comedia",
+              "description": "Trace los orígenes de la tragedia y la comedia en la Grecia antigua, estudie la Poética de Aristóteles y comprenda las convenciones de cada modo dramático",
+              "keyConcepts": [
+                "Poética de Aristóteles",
+                "Catarsis",
+                "Hamartía",
+                "Héroe trágico",
+                "Convenciones cómicas",
+                "Coro"
+              ]
+            },
+            "de": {
+              "name": "Tragödie und Komödie",
+              "description": "Vergleichen Sie die beiden grundlegenden dramatischen Formen, erkunden Sie ihre Ursprünge in der griechischen Antike und ihren Einfluss auf die westliche Theatertradition",
+              "keyConcepts": [
+                "Aristoteles' Poetik",
+                "Katharsis",
+                "Hamartia",
+                "Tragischer Held",
+                "Komische Konventionen",
+                "Chor"
+              ]
+            },
+            "fr": {
+              "name": "Tragédie et comédie",
+              "description": "Étudiez les deux grands genres dramatiques, leurs origines et leurs conventions à travers les siècles",
+              "keyConcepts": [
+                "Poétique d'Aristote",
+                "Catharsis",
+                "Hamartia",
+                "Héros tragique",
+                "Conventions comiques",
+                "Chœur"
+              ]
+            },
+            "ja": {
+              "name": "悲劇と喜劇",
+              "description": "古典的な悲劇と喜劇の伝統、その構造的特徴と歴史的変遷を理解する",
+              "keyConcepts": [
+                "アリストテレス『詩学』",
+                "カタルシス",
+                "ハマルティア",
+                "悲劇の主人公",
+                "喜劇の慣習",
+                "コロス"
+              ]
+            },
+            "cs": {
+              "name": "Tragédie a komedie",
+              "description": "Studujte charakteristické rysy tragédie a komedie od antiky po současnost",
+              "keyConcepts": [
+                "Aristotelova Poetika",
+                "Katarze",
+                "Hamartie",
+                "Tragický hrdina",
+                "Komické konvence",
+                "Chór"
+              ]
+            },
+            "hi": {
+              "name": "त्रासदी और हास्य",
+              "description": "प्राचीन ग्रीस में त्रासदी और हास्य की उत्पत्ति का अनुसरण करें, अरस्तू के काव्यशास्त्र का अध्ययन करें, और प्रत्येक नाटकीय विधा की परंपराओं को समझें",
+              "keyConcepts": [
+                "अरस्तू का काव्यशास्त्र",
+                "विरेचन",
+                "हमार्टिया",
+                "दुखांत नायक",
+                "हास्य परंपराएँ",
+                "वृन्दगान"
+              ]
+            },
+            "ar": {
+              "name": "المأساة والملهاة",
+              "description": "تتبّع أصول المأساة والملهاة في اليونان القديمة، ودراسة كتاب فن الشعر لأرسطو، وفهم تقاليد كل نمط درامي",
+              "keyConcepts": [
+                "فن الشعر لأرسطو",
+                "التطهير",
+                "الخطيئة المأساوية",
+                "البطل التراجيدي",
+                "أعراف الملهاة",
+                "الجوقة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Aristotle's Poetics",
+            "Catharsis",
+            "Hamartia",
+            "Tragic hero",
+            "Comic conventions",
+            "Chorus"
+          ]
+        },
+        {
+          "id": "shakespeare-on-stage-and-page",
+          "translations": {
+            "en": {
+              "name": "Shakespeare on Stage & Page",
+              "description": "Engage with Shakespeare's plays as both literary texts and theatrical scripts, analyzing his language, dramatic structures, and enduring themes",
+              "keyConcepts": [
+                "Blank verse",
+                "Soliloquy",
+                "Hamlet",
+                "Dramatic structure",
+                "Elizabethan theater"
+              ]
+            },
+            "ru": {
+              "name": "Шекспир на сцене и на странице",
+              "description": "Познакомьтесь с пьесами Шекспира как литературными текстами и театральными сценариями, анализируя его язык, драматические структуры и вечные темы",
+              "keyConcepts": [
+                "Белый стих",
+                "Монолог",
+                "Гамлет",
+                "Драматическая структура",
+                "Елизаветинский театр"
+              ]
+            },
+            "zh": {
+              "name": "舞台与书页上的莎士比亚",
+              "description": "从文学文本和戏剧剧本两个维度解读莎士比亚的戏剧，分析其语言、戏剧结构和永恒主题",
+              "keyConcepts": [
+                "无韵诗",
+                "独白",
+                "哈姆雷特",
+                "戏剧结构",
+                "伊丽莎白时代戏剧"
+              ]
+            },
+            "es": {
+              "name": "Shakespeare en el escenario y en la página",
+              "description": "Aborde las obras de Shakespeare como textos literarios y guiones teatrales, analizando su lenguaje, estructuras dramáticas y temas perdurables",
+              "keyConcepts": [
+                "Verso blanco",
+                "Soliloquio",
+                "Hamlet",
+                "Estructura dramática",
+                "Teatro isabelino"
+              ]
+            },
+            "de": {
+              "name": "Shakespeare auf der Bühne und im Text",
+              "description": "Analysieren Sie Shakespeares dramatische Techniken, seinen Einsatz von Blankvers und Prosa sowie die Doppelnatur seiner Stücke als Lesetext und Aufführungsvorlage",
+              "keyConcepts": [
+                "Blankvers",
+                "Monolog",
+                "Hamlet",
+                "Dramatische Struktur",
+                "Elisabethanisches Theater"
+              ]
+            },
+            "fr": {
+              "name": "Shakespeare sur scène et sur la page",
+              "description": "Explorez l'œuvre de Shakespeare en tant que texte littéraire et performance théâtrale",
+              "keyConcepts": [
+                "Vers blanc",
+                "Soliloque",
+                "Hamlet",
+                "Structure dramatique",
+                "Théâtre élisabéthain"
+              ]
+            },
+            "ja": {
+              "name": "シェイクスピアの舞台と紙上",
+              "description": "シェイクスピア劇の言語、テーマ、劇的技法を主要作品を通じて学ぶ",
+              "keyConcepts": [
+                "無韻詩",
+                "独白",
+                "ハムレット",
+                "劇の構成",
+                "エリザベス朝演劇"
+              ]
+            },
+            "cs": {
+              "name": "Shakespeare na jevišti i na papíře",
+              "description": "Analyzujte Shakespearovo dílo z hlediska dramatické struktury, jazyka a historického kontextu",
+              "keyConcepts": [
+                "Blankvers",
+                "Monolog",
+                "Hamlet",
+                "Dramatická struktura",
+                "Alžbětinské divadlo"
+              ]
+            },
+            "hi": {
+              "name": "मंच और पृष्ठ पर शेक्सपियर",
+              "description": "शेक्सपियर के नाटकों से साहित्यिक पाठ और रंगमंचीय पटकथा दोनों के रूप में जुड़ें, उनकी भाषा, नाटकीय संरचनाओं और कालजयी विषयों का विश्लेषण करें",
+              "keyConcepts": [
+                "अतुकांत छंद",
+                "स्वगत भाषण",
+                "हैमलेट",
+                "नाटकीय संरचना",
+                "एलिज़ाबेथन रंगमंच"
+              ]
+            },
+            "ar": {
+              "name": "شكسبير على الخشبة والصفحة",
+              "description": "التعامل مع مسرحيات شكسبير كنصوص أدبية ونصوص مسرحية، وتحليل لغته وبناه الدرامية وموضوعاته الخالدة",
+              "keyConcepts": [
+                "الشعر المرسل",
+                "المناجاة",
+                "هاملت",
+                "البنية الدرامية",
+                "المسرح الإليزابيثي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Blank verse",
+            "Soliloquy",
+            "Hamlet",
+            "Dramatic structure",
+            "Elizabethan theater"
+          ]
+        },
+        {
+          "id": "modern-drama",
+          "translations": {
+            "en": {
+              "name": "Modern Drama",
+              "description": "Examine the revolution in modern drama from Ibsen's realism through Chekhov's subtlety to the experiments of Brecht, Beckett, and the Theater of the Absurd",
+              "keyConcepts": [
+                "Henrik Ibsen",
+                "Anton Chekhov",
+                "Bertolt Brecht",
+                "Samuel Beckett",
+                "Theater of the Absurd",
+                "Epic theater"
+              ]
+            },
+            "ru": {
+              "name": "Современная драма",
+              "description": "Изучите революцию в современной драме — от реализма Ибсена через тонкости Чехова к экспериментам Брехта, Беккета и театра абсурда",
+              "keyConcepts": [
+                "Генрик Ибсен",
+                "Антон Чехов",
+                "Бертольт Брехт",
+                "Сэмюэл Беккет",
+                "Театр абсурда",
+                "Эпический театр"
+              ]
+            },
+            "zh": {
+              "name": "现代戏剧",
+              "description": "考察现代戏剧的变革——从易卜生的现实主义到契诃夫的细腻，再到布莱希特、贝克特和荒诞派戏剧的实验",
+              "keyConcepts": [
+                "亨利克·易卜生",
+                "安东·契诃夫",
+                "贝托尔特·布莱希特",
+                "萨缪尔·贝克特",
+                "荒诞派戏剧",
+                "史诗剧场"
+              ]
+            },
+            "es": {
+              "name": "Drama moderno",
+              "description": "Examine la revolución del drama moderno, desde el realismo de Ibsen pasando por la sutileza de Chéjov hasta los experimentos de Brecht, Beckett y el teatro del absurdo",
+              "keyConcepts": [
+                "Henrik Ibsen",
+                "Antón Chéjov",
+                "Bertolt Brecht",
+                "Samuel Beckett",
+                "Teatro del absurdo",
+                "Teatro épico"
+              ]
+            },
+            "de": {
+              "name": "Modernes Drama",
+              "description": "Verfolgen Sie die Entwicklung des Dramas vom Realismus Ibsens über den Expressionismus bis zum absurden Theater Becketts und Ionescos",
+              "keyConcepts": [
+                "Henrik Ibsen",
+                "Anton Tschechow",
+                "Bertolt Brecht",
+                "Samuel Beckett",
+                "Absurdes Theater",
+                "Episches Theater"
+              ]
+            },
+            "fr": {
+              "name": "Théâtre moderne",
+              "description": "Découvrez les mouvements et les dramaturges qui ont transformé le théâtre aux XIXe et XXe siècles",
+              "keyConcepts": [
+                "Henrik Ibsen",
+                "Anton Tchekhov",
+                "Bertolt Brecht",
+                "Samuel Beckett",
+                "Théâtre de l'absurde",
+                "Théâtre épique"
+              ]
+            },
+            "ja": {
+              "name": "近現代の戯曲",
+              "description": "イプセン以降の近現代劇の革新と多様な劇作法を探る",
+              "keyConcepts": [
+                "ヘンリック・イプセン",
+                "アントン・チェーホフ",
+                "ベルトルト・ブレヒト",
+                "サミュエル・ベケット",
+                "不条理演劇",
+                "叙事的演劇"
+              ]
+            },
+            "cs": {
+              "name": "Moderní drama",
+              "description": "Prozkoumejte vývoj dramatu od realismu po absurdní divadlo a současné experimentální formy",
+              "keyConcepts": [
+                "Henrik Ibsen",
+                "Anton Čechov",
+                "Bertolt Brecht",
+                "Samuel Beckett",
+                "Absurdní divadlo",
+                "Epické divadlo"
+              ]
+            },
+            "hi": {
+              "name": "आधुनिक नाटक",
+              "description": "इब्सन के यथार्थवाद से चेखव की सूक्ष्मता तक और ब्रेख्त, बेकेट और एब्सर्ड रंगमंच के प्रयोगों तक, आधुनिक नाटक की क्रांति की जाँच करें",
+              "keyConcepts": [
+                "हेनरिक इब्सन",
+                "एंटन चेखव",
+                "बेर्टोल्ट ब्रेष्ट",
+                "सैमुअल बेकेट",
+                "ऐब्सर्ड रंगमंच",
+                "महाकाव्यात्मक रंगमंच"
+              ]
+            },
+            "ar": {
+              "name": "الدراما الحديثة",
+              "description": "دراسة تطور الدراما الحديثة من الواقعية إلى المسرح العبثي، مع تحليل أعمال إبسن وتشيخوف وبريخت وبيكيت",
+              "keyConcepts": [
+                "هنريك إبسن",
+                "أنطون تشيخوف",
+                "بيرتولت بريشت",
+                "صموئيل بيكيت",
+                "مسرح العبث",
+                "المسرح الملحمي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Henrik Ibsen",
+            "Anton Chekhov",
+            "Bertolt Brecht",
+            "Samuel Beckett",
+            "Theater of the Absurd",
+            "Epic theater"
+          ]
+        },
+        {
+          "id": "staging-and-performance",
+          "translations": {
+            "en": {
+              "name": "Staging & Performance",
+              "description": "Consider how staging choices — set design, lighting, casting, and directorial interpretation — transform a written play into a live performance",
+              "keyConcepts": [
+                "Set design",
+                "Directorial interpretation",
+                "Fourth wall",
+                "Mise-en-scène",
+                "Audience reception"
+              ]
+            },
+            "ru": {
+              "name": "Постановка и исполнение",
+              "description": "Рассмотрите, как постановочные решения — сценография, освещение, подбор актёров и режиссёрская интерпретация — превращают пьесу в живое представление",
+              "keyConcepts": [
+                "Сценография",
+                "Режиссёрская интерпретация",
+                "Четвёртая стена",
+                "Мизансцена",
+                "Зрительское восприятие"
+              ]
+            },
+            "zh": {
+              "name": "舞台呈现与表演",
+              "description": "思考舞台选择——布景设计、灯光、选角和导演诠释——如何将书面剧本转化为现场演出",
+              "keyConcepts": [
+                "舞台设计",
+                "导演阐释",
+                "第四面墙",
+                "场面调度",
+                "观众接受"
+              ]
+            },
+            "es": {
+              "name": "Puesta en escena y representación",
+              "description": "Considere cómo las decisiones de puesta en escena —escenografía, iluminación, elenco e interpretación del director— transforman un texto dramático en una representación en vivo",
+              "keyConcepts": [
+                "Escenografía",
+                "Interpretación del director",
+                "Cuarta pared",
+                "Puesta en escena",
+                "Recepción del público"
+              ]
+            },
+            "de": {
+              "name": "Inszenierung und Aufführung",
+              "description": "Verstehen Sie, wie Regieentscheidungen, Bühnenbild, Beleuchtung und Schauspiel die Interpretation eines dramatischen Textes beeinflussen",
+              "keyConcepts": [
+                "Bühnenbild",
+                "Regieinterpretation",
+                "Vierte Wand",
+                "Mise en scène",
+                "Publikumsrezeption"
+              ]
+            },
+            "fr": {
+              "name": "Mise en scène et représentation",
+              "description": "Étudiez comment les choix de mise en scène influencent l'interprétation et la réception d'une pièce de théâtre",
+              "keyConcepts": [
+                "Scénographie",
+                "Interprétation du metteur en scène",
+                "Quatrième mur",
+                "Mise en scène",
+                "Réception du public"
+              ]
+            },
+            "ja": {
+              "name": "演出と上演",
+              "description": "テキストと舞台上演の関係を理解し、演出的想像力を養う",
+              "keyConcepts": [
+                "舞台美術",
+                "演出家の解釈",
+                "第四の壁",
+                "ミザンセーヌ",
+                "観客の受容"
+              ]
+            },
+            "cs": {
+              "name": "Inscenace a představení",
+              "description": "Pochopte vztah mezi dramatickým textem a jeho scénickým provedením včetně režie, scénografie a hereckého projevu",
+              "keyConcepts": [
+                "Scénografie",
+                "Režijní interpretace",
+                "Čtvrtá stěna",
+                "Mizanscéna",
+                "Divácká recepce"
+              ]
+            },
+            "hi": {
+              "name": "मंचन और प्रदर्शन",
+              "description": "विचार करें कि मंचन के विकल्प — सेट डिज़ाइन, प्रकाश व्यवस्था, कास्टिंग और निर्देशकीय व्याख्या — एक लिखित नाटक को जीवंत प्रदर्शन में कैसे रूपांतरित करते हैं",
+              "keyConcepts": [
+                "मंच-सज्जा",
+                "निर्देशकीय व्याख्या",
+                "चौथी दीवार",
+                "मिज़-आन-सीन",
+                "दर्शक प्रतिक्रिया"
+              ]
+            },
+            "ar": {
+              "name": "الإخراج والأداء",
+              "description": "فهم كيف يُترجَم النص المكتوب إلى عرض حي على المسرح، ودراسة عناصر الإخراج والتمثيل والتصميم المسرحي",
+              "keyConcepts": [
+                "تصميم المسرح",
+                "التفسير الإخراجي",
+                "الجدار الرابع",
+                "الإخراج المسرحي",
+                "استقبال الجمهور"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Set design",
+            "Directorial interpretation",
+            "Fourth wall",
+            "Mise-en-scène",
+            "Audience reception"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "literary-movements-and-periods",
+      "translations": {
+        "en": {
+          "name": "Literary Movements & Periods",
+          "description": "Survey the major literary movements from Classicism to Postmodernism, understanding how historical context shapes literary style and purpose"
+        },
+        "ru": {
+          "name": "Литературные направления и эпохи",
+          "description": "Рассмотрите основные литературные направления от классицизма до постмодернизма, понимая, как исторический контекст формирует литературный стиль и назначение"
+        },
+        "zh": {
+          "name": "文学运动与时期",
+          "description": "概览从古典主义到后现代主义的主要文学运动，理解历史语境如何塑造文学风格和目的"
+        },
+        "es": {
+          "name": "Movimientos y períodos literarios",
+          "description": "Recorra los principales movimientos literarios desde el clasicismo hasta el posmodernismo, comprendiendo cómo el contexto histórico configura el estilo y el propósito literarios"
+        },
+        "de": {
+          "name": "Literarische Epochen und Strömungen",
+          "description": "Verfolgen Sie die großen literarischen Epochen und Strömungen, von der Klassik über die Romantik und den Realismus bis zur Moderne und Postmoderne"
+        },
+        "fr": {
+          "name": "Mouvements et périodes littéraires",
+          "description": "Parcourez les grands courants littéraires et leur contexte historique, du classicisme au postmodernisme"
+        },
+        "ja": {
+          "name": "文学運動と時代区分",
+          "description": "古典主義からポストモダニズムまで、西洋文学の主要な運動と時代を概観する"
+        },
+        "cs": {
+          "name": "Literární směry a období",
+          "description": "Sledujte vývoj hlavních literárních směrů od klasicismu po postmodernismus a jejich kulturní kontext"
+        },
+        "hi": {
+          "name": "साहित्यिक आंदोलन और युग",
+          "description": "शास्त्रवाद से उत्तर-आधुनिकतावाद तक प्रमुख साहित्यिक आंदोलनों का सर्वेक्षण करें, यह समझते हुए कि ऐतिहासिक संदर्भ साहित्यिक शैली और उद्देश्य को कैसे आकार देता है"
+        },
+        "ar": {
+          "name": "الحركات والعصور الأدبية",
+          "description": "تتبع تطور الأدب عبر الحركات الكبرى من الكلاسيكية والرومانسية إلى الحداثة وما بعدها"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "classicism-and-neoclassicism",
+          "translations": {
+            "en": {
+              "name": "Classicism & Neoclassicism",
+              "description": "Explore the ideals of order, reason, and decorum in classical literature from Homer and Virgil to the Neoclassical writers of the Enlightenment",
+              "keyConcepts": [
+                "Homer",
+                "Virgil",
+                "Classical unities",
+                "Decorum",
+                "Neoclassicism",
+                "Alexander Pope"
+              ]
+            },
+            "ru": {
+              "name": "Классицизм и неоклассицизм",
+              "description": "Исследуйте идеалы порядка, разума и приличия в классической литературе от Гомера и Вергилия до неоклассицистов эпохи Просвещения",
+              "keyConcepts": [
+                "Гомер",
+                "Вергилий",
+                "Классические единства",
+                "Декорум",
+                "Неоклассицизм",
+                "Александр Поуп"
+              ]
+            },
+            "zh": {
+              "name": "古典主义与新古典主义",
+              "description": "探索从荷马和维吉尔到启蒙时代新古典主义作家的古典文学中秩序、理性和得体的理想",
+              "keyConcepts": [
+                "荷马",
+                "维吉尔",
+                "三一律",
+                "文雅",
+                "新古典主义",
+                "亚历山大·蒲柏"
+              ]
+            },
+            "es": {
+              "name": "Clasicismo y neoclasicismo",
+              "description": "Explore los ideales de orden, razón y decoro en la literatura clásica, desde Homero y Virgilio hasta los escritores neoclásicos de la Ilustración",
+              "keyConcepts": [
+                "Homero",
+                "Virgilio",
+                "Unidades clásicas",
+                "Decoro",
+                "Neoclasicismo",
+                "Alexander Pope"
+              ]
+            },
+            "de": {
+              "name": "Klassik und Neoklassizismus",
+              "description": "Erkunden Sie die klassischen Ideale von Ordnung, Klarheit und Vernunft und ihren Einfluss auf die Literatur von der Antike bis ins 18. Jahrhundert",
+              "keyConcepts": [
+                "Homer",
+                "Vergil",
+                "Klassische Einheiten",
+                "Dekorum",
+                "Neoklassizismus",
+                "Alexander Pope"
+              ]
+            },
+            "fr": {
+              "name": "Classicisme et néoclassicisme",
+              "description": "Explorez les principes esthétiques du classicisme et leur résurgence dans le néoclassicisme",
+              "keyConcepts": [
+                "Homère",
+                "Virgile",
+                "Unités classiques",
+                "Bienséance",
+                "Néoclassicisme",
+                "Alexander Pope"
+              ]
+            },
+            "ja": {
+              "name": "古典主義と新古典主義",
+              "description": "古代ギリシャ・ローマの文学的理想と18世紀の新古典主義の特徴を学ぶ",
+              "keyConcepts": [
+                "ホメロス",
+                "ウェルギリウス",
+                "三一致の法則",
+                "礼節",
+                "新古典主義",
+                "アレキサンダー・ポープ"
+              ]
+            },
+            "cs": {
+              "name": "Klasicismus a neoklasicismus",
+              "description": "Studujte antické literární ideály a jejich oživení v neoklasicistní literatuře 17. a 18. století",
+              "keyConcepts": [
+                "Homér",
+                "Vergilius",
+                "Klasické jednoty",
+                "Dekórum",
+                "Neoklasicismus",
+                "Alexander Pope"
+              ]
+            },
+            "hi": {
+              "name": "शास्त्रवाद और नव-शास्त्रवाद",
+              "description": "होमर और वर्जिल से लेकर प्रबोधन काल के नव-शास्त्रीय लेखकों तक, शास्त्रीय साहित्य में व्यवस्था, तर्क और शिष्टाचार के आदर्शों का अन्वेषण करें",
+              "keyConcepts": [
+                "होमर",
+                "वर्जिल",
+                "शास्त्रीय एकत्व",
+                "शिष्टाचार",
+                "नवशास्त्रवाद",
+                "अलेक्ज़ैंडर पोप"
+              ]
+            },
+            "ar": {
+              "name": "الكلاسيكية والكلاسيكية الجديدة",
+              "description": "دراسة المُثُل الأدبية الكلاسيكية المستوحاة من اليونان وروما القديمتين، وإحيائها في الكلاسيكية الجديدة مع التركيز على النظام والعقل والوضوح",
+              "keyConcepts": [
+                "هوميروس",
+                "فيرجيل",
+                "الوحدات الكلاسيكية",
+                "اللياقة الأدبية",
+                "الكلاسيكية الجديدة",
+                "ألكسندر بوب"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Homer",
+            "Virgil",
+            "Classical unities",
+            "Decorum",
+            "Neoclassicism",
+            "Alexander Pope"
+          ]
+        },
+        {
+          "id": "romanticism",
+          "translations": {
+            "en": {
+              "name": "Romanticism",
+              "description": "Study the Romantic revolt against rationalism, emphasizing imagination, emotion, nature, and the individual in writers like Wordsworth, Shelley, and Goethe",
+              "keyConcepts": [
+                "Imagination",
+                "The sublime",
+                "William Wordsworth",
+                "Percy Bysshe Shelley",
+                "Nature poetry",
+                "Gothic literature"
+              ]
+            },
+            "ru": {
+              "name": "Романтизм",
+              "description": "Изучите романтический бунт против рационализма с акцентом на воображение, эмоции, природу и личность у таких писателей, как Вордсворт, Шелли и Гёте",
+              "keyConcepts": [
+                "Воображение",
+                "Возвышенное",
+                "Уильям Вордсворт",
+                "Перси Биши Шелли",
+                "Поэзия природы",
+                "Готическая литература"
+              ]
+            },
+            "zh": {
+              "name": "浪漫主义",
+              "description": "研究浪漫主义对理性主义的反叛，关注华兹华斯、雪莱和歌德等作家作品中的想象力、情感、自然和个性",
+              "keyConcepts": [
+                "想象力",
+                "崇高",
+                "威廉·华兹华斯",
+                "珀西·比希·雪莱",
+                "自然诗",
+                "哥特文学"
+              ]
+            },
+            "es": {
+              "name": "Romanticismo",
+              "description": "Estudie la revuelta romántica contra el racionalismo, con énfasis en la imaginación, la emoción, la naturaleza y el individuo en autores como Wordsworth, Shelley y Goethe",
+              "keyConcepts": [
+                "Imaginación",
+                "Lo sublime",
+                "William Wordsworth",
+                "Percy Bysshe Shelley",
+                "Poesía de la naturaleza",
+                "Literatura gótica"
+              ]
+            },
+            "de": {
+              "name": "Romantik",
+              "description": "Untersuchen Sie die romantische Bewegung mit ihrer Betonung von Gefühl, Individualität, Natur und Fantasie als Gegenbewegung zur Aufklärung",
+              "keyConcepts": [
+                "Einbildungskraft",
+                "Das Erhabene",
+                "William Wordsworth",
+                "Percy Bysshe Shelley",
+                "Naturlyrik",
+                "Schauerliteratur"
+              ]
+            },
+            "fr": {
+              "name": "Romantisme",
+              "description": "Étudiez le mouvement romantique, son exaltation de l'émotion, de la nature et de l'individualité",
+              "keyConcepts": [
+                "Imagination",
+                "Le sublime",
+                "William Wordsworth",
+                "Percy Bysshe Shelley",
+                "Poésie de la nature",
+                "Littérature gothique"
+              ]
+            },
+            "ja": {
+              "name": "ロマン主義",
+              "description": "感情、自然、個人の想像力を重視したロマン主義文学の特徴と主要作家を学ぶ",
+              "keyConcepts": [
+                "想像力",
+                "崇高",
+                "ウィリアム・ワーズワース",
+                "パーシー・ビッシュ・シェリー",
+                "自然詩",
+                "ゴシック文学"
+              ]
+            },
+            "cs": {
+              "name": "Romantismus",
+              "description": "Prozkoumejte romantické hnutí s důrazem na individualitu, přírodu, imaginaci a emoce",
+              "keyConcepts": [
+                "Imaginace",
+                "Vznešenost",
+                "William Wordsworth",
+                "Percy Bysshe Shelley",
+                "Přírodní poezie",
+                "Gotická literatura"
+              ]
+            },
+            "hi": {
+              "name": "स्वच्छंदतावाद",
+              "description": "वर्ड्सवर्थ, शेली और गोएथे जैसे लेखकों में कल्पना, भावना, प्रकृति और व्यक्तित्व पर बल देते हुए, तर्कवाद के विरुद्ध स्वच्छंदतावादी विद्रोह का अध्ययन करें",
+              "keyConcepts": [
+                "कल्पना",
+                "उदात्त",
+                "विलियम वर्ड्सवर्थ",
+                "पर्सी बिशे शेली",
+                "प्रकृति काव्य",
+                "गॉथिक साहित्य"
+              ]
+            },
+            "ar": {
+              "name": "الرومانسية",
+              "description": "استكشاف الحركة الرومانسية وتأكيدها على العاطفة والخيال والطبيعة والفرد كردّ فعل على العقلانية التنويرية",
+              "keyConcepts": [
+                "الخيال",
+                "الجليل",
+                "وليام وردزورث",
+                "بيرسي بيش شيلي",
+                "شعر الطبيعة",
+                "الأدب القوطي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Imagination",
+            "The sublime",
+            "William Wordsworth",
+            "Percy Bysshe Shelley",
+            "Nature poetry",
+            "Gothic literature"
+          ]
+        },
+        {
+          "id": "realism-and-naturalism",
+          "translations": {
+            "en": {
+              "name": "Realism & Naturalism",
+              "description": "Examine the turn toward faithful representation of everyday life in the novels of Flaubert, Tolstoy, Eliot, and the deterministic vision of Zola's Naturalism",
+              "keyConcepts": [
+                "Gustave Flaubert",
+                "Leo Tolstoy",
+                "George Eliot",
+                "Émile Zola",
+                "Verisimilitude",
+                "Social novel"
+              ]
+            },
+            "ru": {
+              "name": "Реализм и натурализм",
+              "description": "Рассмотрите поворот к верному изображению повседневной жизни в романах Флобера, Толстого, Элиот и детерминистское видение натурализма Золя",
+              "keyConcepts": [
+                "Гюстав Флобер",
+                "Лев Толстой",
+                "Джордж Элиот",
+                "Эмиль Золя",
+                "Правдоподобие",
+                "Социальный роман"
+              ]
+            },
+            "zh": {
+              "name": "现实主义与自然主义",
+              "description": "考察福楼拜、托尔斯泰、艾略特小说中向忠实再现日常生活的转变，以及左拉自然主义的决定论视野",
+              "keyConcepts": [
+                "居斯塔夫·福楼拜",
+                "列夫·托尔斯泰",
+                "乔治·艾略特",
+                "埃米尔·左拉",
+                "逼真性",
+                "社会小说"
+              ]
+            },
+            "es": {
+              "name": "Realismo y naturalismo",
+              "description": "Examine el giro hacia la representación fiel de la vida cotidiana en las novelas de Flaubert, Tolstói y Eliot, y la visión determinista del naturalismo de Zola",
+              "keyConcepts": [
+                "Gustave Flaubert",
+                "León Tolstói",
+                "George Eliot",
+                "Émile Zola",
+                "Verosimilitud",
+                "Novela social"
+              ]
+            },
+            "de": {
+              "name": "Realismus und Naturalismus",
+              "description": "Analysieren Sie die literarischen Strömungen des Realismus und Naturalismus, die alltägliche Erfahrung und gesellschaftliche Verhältnisse wahrheitsgetreu darzustellen suchten",
+              "keyConcepts": [
+                "Gustave Flaubert",
+                "Leo Tolstoi",
+                "George Eliot",
+                "Émile Zola",
+                "Wahrscheinlichkeit",
+                "Gesellschaftsroman"
+              ]
+            },
+            "fr": {
+              "name": "Réalisme et naturalisme",
+              "description": "Découvrez comment le réalisme et le naturalisme ont cherché à représenter fidèlement la société et la condition humaine",
+              "keyConcepts": [
+                "Gustave Flaubert",
+                "Léon Tolstoï",
+                "George Eliot",
+                "Émile Zola",
+                "Vraisemblance",
+                "Roman social"
+              ]
+            },
+            "ja": {
+              "name": "リアリズムと自然主義",
+              "description": "19世紀のリアリズム・自然主義文学の特徴と社会的背景を理解する",
+              "keyConcepts": [
+                "ギュスターヴ・フローベール",
+                "レフ・トルストイ",
+                "ジョージ・エリオット",
+                "エミール・ゾラ",
+                "真実味",
+                "社会小説"
+              ]
+            },
+            "cs": {
+              "name": "Realismus a naturalismus",
+              "description": "Studujte literární realismus a naturalismus jako reakci na romantismus s jejich důrazem na věrné zobrazení každodenní reality",
+              "keyConcepts": [
+                "Gustave Flaubert",
+                "Lev Tolstoj",
+                "George Eliotová",
+                "Émile Zola",
+                "Věrohodnost",
+                "Sociální román"
+              ]
+            },
+            "hi": {
+              "name": "यथार्थवाद और प्रकृतवाद",
+              "description": "फ्लॉबेर, टॉल्स्टॉय, एलियट के उपन्यासों में दैनिक जीवन के विश्वसनीय चित्रण की ओर मोड़ और ज़ोला के प्रकृतवाद की नियतिवादी दृष्टि की जाँच करें",
+              "keyConcepts": [
+                "गुस्ताव फ्लोबेर",
+                "लेव तोल्स्तोय",
+                "जॉर्ज एलियट",
+                "एमिल ज़ोला",
+                "यथार्थाभास",
+                "सामाजिक उपन्यास"
+              ]
+            },
+            "ar": {
+              "name": "الواقعية والطبيعية",
+              "description": "ادرس كيف سعى أدباء القرن التاسع عشر إلى تصوير الحياة كما هي، مع التركيز على الطبقات الاجتماعية والقوى التي تشكّل المصير الإنساني",
+              "keyConcepts": [
+                "غوستاف فلوبير",
+                "ليو تولستوي",
+                "جورج إليوت",
+                "إميل زولا",
+                "المعقولية",
+                "الرواية الاجتماعية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gustave Flaubert",
+            "Leo Tolstoy",
+            "George Eliot",
+            "Émile Zola",
+            "Verisimilitude",
+            "Social novel"
+          ]
+        },
+        {
+          "id": "modernism-in-literature",
+          "translations": {
+            "en": {
+              "name": "Modernism in Literature",
+              "description": "Analyze the Modernist break with tradition through stream of consciousness, fragmentation, and experimentation in Joyce, Woolf, Kafka, and T.S. Eliot",
+              "keyConcepts": [
+                "Stream of consciousness",
+                "James Joyce",
+                "Virginia Woolf",
+                "Franz Kafka",
+                "T.S. Eliot",
+                "Fragmentation"
+              ]
+            },
+            "ru": {
+              "name": "Модернизм в литературе",
+              "description": "Проанализируйте модернистский разрыв с традицией через поток сознания, фрагментацию и эксперимент у Джойса, Вулф, Кафки и Т. С. Элиота",
+              "keyConcepts": [
+                "Поток сознания",
+                "Джеймс Джойс",
+                "Вирджиния Вулф",
+                "Франц Кафка",
+                "Т. С. Элиот",
+                "Фрагментарность"
+              ]
+            },
+            "zh": {
+              "name": "文学中的现代主义",
+              "description": "分析乔伊斯、伍尔夫、卡夫卡和T.S.艾略特作品中现代主义对传统的断裂——意识流、碎片化和实验性手法",
+              "keyConcepts": [
+                "意识流",
+                "詹姆斯·乔伊斯",
+                "弗吉尼亚·伍尔夫",
+                "弗兰茨·卡夫卡",
+                "T.S.艾略特",
+                "碎片化"
+              ]
+            },
+            "es": {
+              "name": "Modernismo literario",
+              "description": "Analice la ruptura modernista con la tradición mediante el flujo de conciencia, la fragmentación y la experimentación en Joyce, Woolf, Kafka y T. S. Eliot",
+              "keyConcepts": [
+                "Flujo de conciencia",
+                "James Joyce",
+                "Virginia Woolf",
+                "Franz Kafka",
+                "T.S. Eliot",
+                "Fragmentación"
+              ]
+            },
+            "de": {
+              "name": "Literarische Moderne",
+              "description": "Erkunden Sie den radikalen Bruch der literarischen Moderne mit traditionellen Erzähl- und Darstellungsformen zu Beginn des 20. Jahrhunderts",
+              "keyConcepts": [
+                "Bewusstseinsstrom",
+                "James Joyce",
+                "Virginia Woolf",
+                "Franz Kafka",
+                "T.S. Eliot",
+                "Fragmentierung"
+              ]
+            },
+            "fr": {
+              "name": "Modernisme littéraire",
+              "description": "Analysez les innovations formelles et thématiques du modernisme dans la littérature du début du XXe siècle",
+              "keyConcepts": [
+                "Flux de conscience",
+                "James Joyce",
+                "Virginia Woolf",
+                "Franz Kafka",
+                "T.S. Eliot",
+                "Fragmentation"
+              ]
+            },
+            "ja": {
+              "name": "文学におけるモダニズム",
+              "description": "意識の流れ、断片化、実験的形式など、モダニズム文学の革新を探る",
+              "keyConcepts": [
+                "意識の流れ",
+                "ジェイムズ・ジョイス",
+                "ヴァージニア・ウルフ",
+                "フランツ・カフカ",
+                "T.S.エリオット",
+                "断片化"
+              ]
+            },
+            "cs": {
+              "name": "Modernismus v literatuře",
+              "description": "Prozkoumejte modernistické experimenty s formou, jazykem a vyprávěním v literárních dílech 20. století",
+              "keyConcepts": [
+                "Proud vědomí",
+                "James Joyce",
+                "Virginia Woolfová",
+                "Franz Kafka",
+                "T. S. Eliot",
+                "Fragmentace"
+              ]
+            },
+            "hi": {
+              "name": "साहित्य में आधुनिकतावाद",
+              "description": "जॉयस, वुल्फ़, काफ़्का और टी.एस. एलियट में चेतना-प्रवाह, विखंडन और प्रयोग के माध्यम से परंपरा से आधुनिकतावादी विच्छेद का विश्लेषण करें",
+              "keyConcepts": [
+                "चेतना प्रवाह",
+                "जेम्स जॉयस",
+                "वर्जीनिया वुल्फ़",
+                "फ्रांत्स काफ्का",
+                "टी.एस. एलियट",
+                "खंडित शैली"
+              ]
+            },
+            "ar": {
+              "name": "الحداثة في الأدب",
+              "description": "دراسة الحركة الحداثية وتجريبها في الشكل واللغة، مع تحليل تيار الوعي والتشظي والاغتراب في أعمال القرن العشرين",
+              "keyConcepts": [
+                "تيار الوعي",
+                "جيمس جويس",
+                "فيرجينيا وولف",
+                "فرانتس كافكا",
+                "ت. س. إليوت",
+                "التشظي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Stream of consciousness",
+            "James Joyce",
+            "Virginia Woolf",
+            "Franz Kafka",
+            "T.S. Eliot",
+            "Fragmentation"
+          ]
+        },
+        {
+          "id": "postmodernism-in-literature",
+          "translations": {
+            "en": {
+              "name": "Postmodernism in Literature",
+              "description": "Explore postmodern literature's playful skepticism toward grand narratives, its use of irony, metafiction, and pastiche in writers like Borges, Pynchon, and Morrison",
+              "keyConcepts": [
+                "Metafiction",
+                "Pastiche",
+                "Irony",
+                "Jorge Luis Borges",
+                "Thomas Pynchon",
+                "Toni Morrison"
+              ]
+            },
+            "ru": {
+              "name": "Постмодернизм в литературе",
+              "description": "Исследуйте игровой скептицизм постмодернистской литературы по отношению к метанарративам, использование иронии, метапрозы и пастиша у таких авторов, как Борхес, Пинчон и Моррисон",
+              "keyConcepts": [
+                "Метапроза",
+                "Пастиш",
+                "Ирония",
+                "Хорхе Луис Борхес",
+                "Томас Пинчон",
+                "Тони Моррисон"
+              ]
+            },
+            "zh": {
+              "name": "文学中的后现代主义",
+              "description": "探索后现代文学对宏大叙事的戏谑式怀疑，以及博尔赫斯、品钦和莫里森等作家对反讽、元小说和拼贴手法的运用",
+              "keyConcepts": [
+                "元小说",
+                "仿作",
+                "反讽",
+                "豪尔赫·路易斯·博尔赫斯",
+                "托马斯·品钦",
+                "托妮·莫里森"
+              ]
+            },
+            "es": {
+              "name": "Posmodernismo literario",
+              "description": "Explore el escepticismo lúdico de la literatura posmoderna frente a las grandes narrativas, su uso de la ironía, la metaficción y el pastiche en autores como Borges, Pynchon y Morrison",
+              "keyConcepts": [
+                "Metaficción",
+                "Pastiche",
+                "Ironía",
+                "Jorge Luis Borges",
+                "Thomas Pynchon",
+                "Toni Morrison"
+              ]
+            },
+            "de": {
+              "name": "Postmoderne in der Literatur",
+              "description": "Untersuchen Sie, wie die Postmoderne Grenzen zwischen Hoch- und Populärkultur aufhebt, Metafiktion einsetzt und stabile Bedeutung in Frage stellt",
+              "keyConcepts": [
+                "Metafiktion",
+                "Pastiche",
+                "Ironie",
+                "Jorge Luis Borges",
+                "Thomas Pynchon",
+                "Toni Morrison"
+              ]
+            },
+            "fr": {
+              "name": "Postmodernisme littéraire",
+              "description": "Explorez les stratégies postmodernes : métafiction, ironie, fragmentation et remise en question des grands récits",
+              "keyConcepts": [
+                "Métafiction",
+                "Pastiche",
+                "Ironie",
+                "Jorge Luis Borges",
+                "Thomas Pynchon",
+                "Toni Morrison"
+              ]
+            },
+            "ja": {
+              "name": "文学におけるポストモダニズム",
+              "description": "メタフィクション、パロディ、脱構築など、ポストモダン文学の特徴を理解する",
+              "keyConcepts": [
+                "メタフィクション",
+                "パスティーシュ",
+                "アイロニー",
+                "ホルヘ・ルイス・ボルヘス",
+                "トマス・ピンチョン",
+                "トニ・モリスン"
+              ]
+            },
+            "cs": {
+              "name": "Postmodernismus v literatuře",
+              "description": "Pochopte postmoderní literární strategie včetně ironie, intertextuality, metafikce a zpochybnění velkých vyprávění",
+              "keyConcepts": [
+                "Metafikce",
+                "Pastiš",
+                "Ironie",
+                "Jorge Luis Borges",
+                "Thomas Pynchon",
+                "Toni Morrisonová"
+              ]
+            },
+            "hi": {
+              "name": "साहित्य में उत्तर-आधुनिकतावाद",
+              "description": "बोर्हेस, पिंचन और मॉरिसन जैसे लेखकों में विडंबना, मेटाफिक्शन और पैस्टिश के उपयोग सहित, महावृत्तांतों के प्रति उत्तर-आधुनिक साहित्य के चंचल संदेह का अन्वेषण करें",
+              "keyConcepts": [
+                "मेटाफ़िक्शन",
+                "पैस्टीश",
+                "विडंबना",
+                "होर्हे लुइस बोर्हेस",
+                "थॉमस पिन्चन",
+                "टोनी मॉरिसन"
+              ]
+            },
+            "ar": {
+              "name": "ما بعد الحداثة في الأدب",
+              "description": "استكشاف أدب ما بعد الحداثة وتقنياته كالتناص والسخرية والميتاقص وتفكيك السرديات الكبرى",
+              "keyConcepts": [
+                "ما وراء القص",
+                "المحاكاة الساخرة",
+                "السخرية",
+                "خورخي لويس بورخيس",
+                "توماس بينشون",
+                "توني موريسون"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Metafiction",
+            "Pastiche",
+            "Irony",
+            "Jorge Luis Borges",
+            "Thomas Pynchon",
+            "Toni Morrison"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critical-theory-and-interpretation",
+      "translations": {
+        "en": {
+          "name": "Critical Theory & Interpretation",
+          "description": "Learn the major schools of literary criticism and how different theoretical lenses reveal new dimensions of meaning in texts"
+        },
+        "ru": {
+          "name": "Критическая теория и интерпретация",
+          "description": "Изучите основные школы литературной критики и узнайте, как различные теоретические подходы раскрывают новые измерения смысла в текстах"
+        },
+        "zh": {
+          "name": "批评理论与阐释",
+          "description": "学习文学批评的主要流派，了解不同的理论视角如何揭示文本中新的意义维度"
+        },
+        "es": {
+          "name": "Teoría crítica e interpretación",
+          "description": "Conozca las principales escuelas de crítica literaria y cómo distintas perspectivas teóricas revelan nuevas dimensiones de significado en los textos"
+        },
+        "de": {
+          "name": "Literaturtheorie und Interpretation",
+          "description": "Lernen Sie die wichtigsten theoretischen Ansätze kennen, die bestimmen, wie wir Literatur lesen, interpretieren und bewerten"
+        },
+        "fr": {
+          "name": "Théorie critique et interprétation",
+          "description": "Découvrez les principales approches théoriques utilisées pour interpréter et analyser les textes littéraires"
+        },
+        "ja": {
+          "name": "文学批評と解釈理論",
+          "description": "形式主義、構造主義、フェミニズム批評、ポストコロニアル理論など、主要な批評的アプローチを学ぶ"
+        },
+        "cs": {
+          "name": "Literární teorie a interpretace",
+          "description": "Prozkoumejte hlavní směry literární kritiky a jejich přístupy k interpretaci textů"
+        },
+        "hi": {
+          "name": "आलोचनात्मक सिद्धांत और व्याख्या",
+          "description": "साहित्यिक आलोचना के प्रमुख संप्रदायों को सीखें और जानें कि विभिन्न सैद्धांतिक दृष्टिकोण पाठों में अर्थ के नए आयामों को कैसे उजागर करते हैं"
+        },
+        "ar": {
+          "name": "النظرية النقدية والتأويل",
+          "description": "دراسة المناهج النقدية الرئيسية في تفسير النصوص الأدبية، من البنيوية إلى النقد النسوي وما بعد الاستعمار ونظرية استجابة القارئ"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "formalism-and-new-criticism",
+          "translations": {
+            "en": {
+              "name": "Formalism & New Criticism",
+              "description": "Study the formalist approach that treats the text as a self-contained object, focusing on structure, language, and internal coherence rather than authorial intent",
+              "keyConcepts": [
+                "Close reading",
+                "New Criticism",
+                "Intentional fallacy",
+                "Affective fallacy",
+                "Organic unity"
+              ]
+            },
+            "ru": {
+              "name": "Формализм и «Новая критика»",
+              "description": "Изучите формалистский подход, рассматривающий текст как самодостаточный объект, сосредоточенный на структуре, языке и внутренней связности, а не на авторском замысле",
+              "keyConcepts": [
+                "Пристальное чтение",
+                "Новая критика",
+                "Интенциональная ошибка",
+                "Аффективная ошибка",
+                "Органическое единство"
+              ]
+            },
+            "zh": {
+              "name": "形式主义与新批评",
+              "description": "研究将文本视为自足客体的形式主义方法，关注结构、语言和内在一致性而非作者意图",
+              "keyConcepts": [
+                "细读",
+                "新批评",
+                "意图谬误",
+                "感受谬误",
+                "有机统一"
+              ]
+            },
+            "es": {
+              "name": "Formalismo y Nueva Crítica",
+              "description": "Estudie el enfoque formalista que trata el texto como un objeto autosuficiente, centrado en la estructura, el lenguaje y la coherencia interna en lugar de la intención autoral",
+              "keyConcepts": [
+                "Lectura atenta",
+                "Nueva Crítica",
+                "Falacia intencional",
+                "Falacia afectiva",
+                "Unidad orgánica"
+              ]
+            },
+            "de": {
+              "name": "Formalismus und New Criticism",
+              "description": "Erkunden Sie den textimmanenten Ansatz, der sich auf Struktur, Sprache und literarische Verfahren konzentriert, ohne auf biografische oder historische Kontexte zurückzugreifen",
+              "keyConcepts": [
+                "Close Reading",
+                "New Criticism",
+                "Intentionaler Fehlschluss",
+                "Affektiver Fehlschluss",
+                "Organische Einheit"
+              ]
+            },
+            "fr": {
+              "name": "Formalisme et Nouvelle Critique",
+              "description": "Étudiez l'approche formaliste qui analyse les textes en se concentrant sur leur structure et leur langage intrinsèques",
+              "keyConcepts": [
+                "Lecture attentive",
+                "Nouvelle Critique",
+                "Erreur intentionnelle",
+                "Erreur affective",
+                "Unité organique"
+              ]
+            },
+            "ja": {
+              "name": "形式主義とニュークリティシズム",
+              "description": "テキスト自体に焦点を当てる形式主義的アプローチと精読の方法論を学ぶ",
+              "keyConcepts": [
+                "精読",
+                "ニュー・クリティシズム",
+                "意図の誤謬",
+                "感情の誤謬",
+                "有機的統一"
+              ]
+            },
+            "cs": {
+              "name": "Formalismus a nová kritika",
+              "description": "Studujte formalistický přístup k literatuře zaměřený na textové prvky nezávisle na vnějším kontextu",
+              "keyConcepts": [
+                "Pečlivé čtení",
+                "Nová kritika",
+                "Intencionální klam",
+                "Afektivní klam",
+                "Organická jednota"
+              ]
+            },
+            "hi": {
+              "name": "रूपवाद और नई आलोचना",
+              "description": "रूपवादी दृष्टिकोण का अध्ययन करें जो पाठ को एक आत्मनिर्भर वस्तु मानता है, लेखकीय अभिप्राय के बजाय संरचना, भाषा और आंतरिक सुसंगतता पर ध्यान केंद्रित करता है",
+              "keyConcepts": [
+                "सूक्ष्म पठन",
+                "नई समालोचना",
+                "आशयगत भ्रांति",
+                "भावात्मक भ्रांति",
+                "सावयवी एकता"
+              ]
+            },
+            "ar": {
+              "name": "الشكلانية والنقد الجديد",
+              "description": "تعرّف على المنهج الشكلاني الذي يركّز على النص ذاته — بنيته ولغته — بمعزل عن سياقه التاريخي أو سيرة المؤلف",
+              "keyConcepts": [
+                "القراءة المتأنية",
+                "النقد الجديد",
+                "مغالطة القصد",
+                "المغالطة العاطفية",
+                "الوحدة العضوية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Close reading",
+            "New Criticism",
+            "Intentional fallacy",
+            "Affective fallacy",
+            "Organic unity"
+          ]
+        },
+        {
+          "id": "structuralism-and-semiotics",
+          "translations": {
+            "en": {
+              "name": "Structuralism & Semiotics",
+              "description": "Explore how structuralists analyze literature as a system of signs, drawing on Saussure's linguistics and Barthes' narrative codes",
+              "keyConcepts": [
+                "Ferdinand de Saussure",
+                "Roland Barthes",
+                "Sign",
+                "Signifier and signified",
+                "Binary opposition",
+                "Narrative codes"
+              ]
+            },
+            "ru": {
+              "name": "Структурализм и семиотика",
+              "description": "Исследуйте, как структуралисты анализируют литературу как систему знаков, опираясь на лингвистику Соссюра и повествовательные коды Барта",
+              "keyConcepts": [
+                "Фердинанд де Соссюр",
+                "Ролан Барт",
+                "Знак",
+                "Означающее и означаемое",
+                "Бинарная оппозиция",
+                "Нарративные коды"
+              ]
+            },
+            "zh": {
+              "name": "结构主义与符号学",
+              "description": "探索结构主义者如何借助索绪尔的语言学和巴特的叙事编码将文学作为符号系统进行分析",
+              "keyConcepts": [
+                "费迪南·德·索绪尔",
+                "罗兰·巴特",
+                "符号",
+                "能指与所指",
+                "二元对立",
+                "叙事编码"
+              ]
+            },
+            "es": {
+              "name": "Estructuralismo y semiótica",
+              "description": "Explore cómo los estructuralistas analizan la literatura como un sistema de signos, basándose en la lingüística de Saussure y los códigos narrativos de Barthes",
+              "keyConcepts": [
+                "Ferdinand de Saussure",
+                "Roland Barthes",
+                "Signo",
+                "Significante y significado",
+                "Oposición binaria",
+                "Códigos narrativos"
+              ]
+            },
+            "de": {
+              "name": "Strukturalismus und Semiotik",
+              "description": "Verstehen Sie, wie strukturalistische und semiotische Ansätze Literatur als Zeichensystem analysieren und nach zugrundeliegenden Strukturen suchen",
+              "keyConcepts": [
+                "Ferdinand de Saussure",
+                "Roland Barthes",
+                "Zeichen",
+                "Signifikant und Signifikat",
+                "Binäre Opposition",
+                "Narrative Codes"
+              ]
+            },
+            "fr": {
+              "name": "Structuralisme et sémiotique",
+              "description": "Explorez comment le structuralisme et la sémiotique analysent les systèmes de signes et les structures profondes des textes",
+              "keyConcepts": [
+                "Ferdinand de Saussure",
+                "Roland Barthes",
+                "Signe",
+                "Signifiant et signifié",
+                "Opposition binaire",
+                "Codes narratifs"
+              ]
+            },
+            "ja": {
+              "name": "構造主義と記号学",
+              "description": "言語の構造とテキストの記号体系に着目する批評的アプローチを理解する",
+              "keyConcepts": [
+                "フェルディナン・ド・ソシュール",
+                "ロラン・バルト",
+                "記号",
+                "シニフィアンとシニフィエ",
+                "二項対立",
+                "物語コード"
+              ]
+            },
+            "cs": {
+              "name": "Strukturalismus a sémiotika",
+              "description": "Pochopte strukturalistický přístup k literatuře a roli znakových systémů v produkci významu",
+              "keyConcepts": [
+                "Ferdinand de Saussure",
+                "Roland Barthes",
+                "Znak",
+                "Označující a označované",
+                "Binární opozice",
+                "Narativní kódy"
+              ]
+            },
+            "hi": {
+              "name": "संरचनावाद और चिह्नविज्ञान",
+              "description": "जानें कि संरचनावादी साहित्य का चिह्नों की प्रणाली के रूप में कैसे विश्लेषण करते हैं, सॉस्यूर की भाषाविज्ञान और बार्थ की कथा संहिताओं का उपयोग करते हुए",
+              "keyConcepts": [
+                "फर्दिनांद द सोस्यूर",
+                "रोलां बार्त",
+                "चिह्न",
+                "चिह्नक और चिह्नित",
+                "द्विआधारी विरोध",
+                "कथा संकेत"
+              ]
+            },
+            "ar": {
+              "name": "البنيوية والسيميائية",
+              "description": "فهم كيف تحلّل البنيوية الأنظمة الكامنة وراء النصوص، ودراسة أساسيات السيميائية وعلم الإشارات في تفسير الأدب",
+              "keyConcepts": [
+                "فرديناند دي سوسير",
+                "رولان بارت",
+                "العلامة",
+                "الدال والمدلول",
+                "التعارض الثنائي",
+                "الشفرات السردية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ferdinand de Saussure",
+            "Roland Barthes",
+            "Sign",
+            "Signifier and signified",
+            "Binary opposition",
+            "Narrative codes"
+          ]
+        },
+        {
+          "id": "feminist-literary-criticism",
+          "translations": {
+            "en": {
+              "name": "Feminist Literary Criticism",
+              "description": "Examine how feminist critics interrogate gender representation, the female literary tradition, and patriarchal structures embedded in texts",
+              "keyConcepts": [
+                "Virginia Woolf",
+                "Simone de Beauvoir",
+                "Elaine Showalter",
+                "Gynocriticism",
+                "Gender and literature"
+              ]
+            },
+            "ru": {
+              "name": "Феминистская литературная критика",
+              "description": "Рассмотрите, как феминистская критика исследует репрезентацию гендера, женскую литературную традицию и патриархальные структуры, заложенные в текстах",
+              "keyConcepts": [
+                "Вирджиния Вулф",
+                "Симона де Бовуар",
+                "Элейн Шоуолтер",
+                "Гинокритика",
+                "Гендер и литература"
+              ]
+            },
+            "zh": {
+              "name": "女性主义文学批评",
+              "description": "考察女性主义批评家如何审视性别再现、女性文学传统以及嵌入文本中的父权结构",
+              "keyConcepts": [
+                "弗吉尼亚·伍尔夫",
+                "西蒙娜·德·波伏瓦",
+                "伊莱恩·肖瓦尔特",
+                "女性批评",
+                "性别与文学"
+              ]
+            },
+            "es": {
+              "name": "Crítica literaria feminista",
+              "description": "Examine cómo la crítica feminista cuestiona la representación de género, la tradición literaria femenina y las estructuras patriarcales presentes en los textos",
+              "keyConcepts": [
+                "Virginia Woolf",
+                "Simone de Beauvoir",
+                "Elaine Showalter",
+                "Ginocrítica",
+                "Género y literatura"
+              ]
+            },
+            "de": {
+              "name": "Feministische Literaturkritik",
+              "description": "Untersuchen Sie, wie feministische Literaturkritik Geschlechterdarstellungen in Texten analysiert und den literarischen Kanon hinterfragt",
+              "keyConcepts": [
+                "Virginia Woolf",
+                "Simone de Beauvoir",
+                "Elaine Showalter",
+                "Gynokritik",
+                "Gender und Literatur"
+              ]
+            },
+            "fr": {
+              "name": "Critique littéraire féministe",
+              "description": "Découvrez comment la critique féministe examine les représentations du genre et les dynamiques de pouvoir dans la littérature",
+              "keyConcepts": [
+                "Virginia Woolf",
+                "Simone de Beauvoir",
+                "Elaine Showalter",
+                "Gynocritique",
+                "Genre et littérature"
+              ]
+            },
+            "ja": {
+              "name": "フェミニズム文学批評",
+              "description": "ジェンダーの視点から文学テキストを分析するフェミニズム批評の理論と実践を学ぶ",
+              "keyConcepts": [
+                "ヴァージニア・ウルフ",
+                "シモーヌ・ド・ボーヴォワール",
+                "イレイン・ショウォルター",
+                "ジャイノクリティシズム",
+                "ジェンダーと文学"
+              ]
+            },
+            "cs": {
+              "name": "Feministická literární kritika",
+              "description": "Prozkoumejte feministické přístupy k literatuře zaměřené na genderové reprezentace a mocenské vztahy v textech",
+              "keyConcepts": [
+                "Virginia Woolfová",
+                "Simone de Beauvoirová",
+                "Elaine Showalterová",
+                "Gynokritika",
+                "Gender a literatura"
+              ]
+            },
+            "hi": {
+              "name": "नारीवादी साहित्यिक आलोचना",
+              "description": "जाँच करें कि नारीवादी आलोचक लिंग प्रतिनिधित्व, स्त्री साहित्यिक परंपरा और पाठों में अंतर्निहित पितृसत्तात्मक संरचनाओं पर कैसे प्रश्न उठाते हैं",
+              "keyConcepts": [
+                "वर्जीनिया वुल्फ़",
+                "सिमोन द बोवुआर",
+                "इलेन शोवाल्टर",
+                "स्त्री-आलोचना",
+                "लिंग और साहित्य"
+              ]
+            },
+            "ar": {
+              "name": "النقد الأدبي النسوي",
+              "description": "دراسة كيف يكشف النقد النسوي عن تمثيلات النوع الاجتماعي في الأدب ويتحدى الهيمنة الذكورية في الإنتاج والتلقي الأدبيين",
+              "keyConcepts": [
+                "فيرجينيا وولف",
+                "سيمون دو بوفوار",
+                "إيلين شوالتر",
+                "النقد النسوي",
+                "الجندر والأدب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Virginia Woolf",
+            "Simone de Beauvoir",
+            "Elaine Showalter",
+            "Gynocriticism",
+            "Gender and literature"
+          ]
+        },
+        {
+          "id": "postcolonial-theory",
+          "translations": {
+            "en": {
+              "name": "Postcolonial Theory",
+              "description": "Analyze how postcolonial critics reveal the dynamics of empire, race, and cultural identity in literature, drawing on Said, Spivak, and Bhabha",
+              "keyConcepts": [
+                "Edward Said",
+                "Orientalism",
+                "Gayatri Spivak",
+                "Homi Bhabha",
+                "Hybridity",
+                "Subaltern"
+              ]
+            },
+            "ru": {
+              "name": "Постколониальная теория",
+              "description": "Проанализируйте, как постколониальные критики раскрывают динамику империи, расы и культурной идентичности в литературе, опираясь на Саида, Спивак и Бхабху",
+              "keyConcepts": [
+                "Эдвард Саид",
+                "Ориентализм",
+                "Гаятри Спивак",
+                "Хоми Бхабха",
+                "Гибридность",
+                "Субалтерн"
+              ]
+            },
+            "zh": {
+              "name": "后殖民理论",
+              "description": "分析后殖民批评家如何借鉴萨义德、斯皮瓦克和巴巴的理论揭示文学中帝国、种族和文化身份的动态",
+              "keyConcepts": [
+                "爱德华·萨义德",
+                "东方主义",
+                "佳亚特里·斯皮瓦克",
+                "霍米·巴巴",
+                "混杂性",
+                "属下"
+              ]
+            },
+            "es": {
+              "name": "Teoría poscolonial",
+              "description": "Analice cómo la crítica poscolonial revela las dinámicas del imperio, la raza y la identidad cultural en la literatura, apoyándose en Said, Spivak y Bhabha",
+              "keyConcepts": [
+                "Edward Said",
+                "Orientalismo",
+                "Gayatri Spivak",
+                "Homi Bhabha",
+                "Hibridez",
+                "Subalterno"
+              ]
+            },
+            "de": {
+              "name": "Postkoloniale Theorie",
+              "description": "Erforschen Sie, wie postkoloniale Theorie die Darstellung von Macht, Identität und Kultur in der Literatur aus der Perspektive ehemals kolonisierter Völker untersucht",
+              "keyConcepts": [
+                "Edward Said",
+                "Orientalismus",
+                "Gayatri Spivak",
+                "Homi Bhabha",
+                "Hybridität",
+                "Subalterne"
+              ]
+            },
+            "fr": {
+              "name": "Théorie postcoloniale",
+              "description": "Analysez comment la théorie postcoloniale étudie les relations de pouvoir, d'identité et de résistance dans les textes littéraires",
+              "keyConcepts": [
+                "Edward Said",
+                "Orientalisme",
+                "Gayatri Spivak",
+                "Homi Bhabha",
+                "Hybridité",
+                "Subalterne"
+              ]
+            },
+            "ja": {
+              "name": "ポストコロニアル理論",
+              "description": "植民地主義の遺産と文学的表現、アイデンティティ、言語の問題を探る",
+              "keyConcepts": [
+                "エドワード・サイード",
+                "オリエンタリズム",
+                "ガヤトリ・スピヴァク",
+                "ホミ・バーバ",
+                "ハイブリディティ",
+                "サバルタン"
+              ]
+            },
+            "cs": {
+              "name": "Postkoloniální teorie",
+              "description": "Studujte postkoloniální perspektivy v literatuře a jejich zkoumání kulturní identity, moci a odporu",
+              "keyConcepts": [
+                "Edward Said",
+                "Orientalismus",
+                "Gayatri Spivak",
+                "Homi Bhabha",
+                "Hybridita",
+                "Subaltern"
+              ]
+            },
+            "hi": {
+              "name": "उत्तर-औपनिवेशिक सिद्धांत",
+              "description": "विश्लेषण करें कि उत्तर-औपनिवेशिक आलोचक साहित्य में साम्राज्य, जाति और सांस्कृतिक पहचान की गतिशीलता को कैसे प्रकट करते हैं, सईद, स्पिवाक और भाभा के आधार पर",
+              "keyConcepts": [
+                "एडवर्ड सईद",
+                "प्राच्यवाद",
+                "गायत्री स्पिवक",
+                "होमी भाभा",
+                "संकरता",
+                "अधीनस्थ"
+              ]
+            },
+            "ar": {
+              "name": "نظرية ما بعد الاستعمار",
+              "description": "استكشاف كيف يفحص النقد ما بعد الاستعماري آثار الاستعمار على الأدب والثقافة والهوية، مع دراسة مفاهيم الآخر والهجنة",
+              "keyConcepts": [
+                "إدوارد سعيد",
+                "الاستشراق",
+                "غاياتري سبيفاك",
+                "هومي بابا",
+                "الهجنة",
+                "التابع"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Edward Said",
+            "Orientalism",
+            "Gayatri Spivak",
+            "Homi Bhabha",
+            "Hybridity",
+            "Subaltern"
+          ]
+        },
+        {
+          "id": "reader-response-theory",
+          "translations": {
+            "en": {
+              "name": "Reader-Response Theory",
+              "description": "Investigate how meaning is created in the act of reading itself, exploring the roles of the reader, interpretive communities, and reception aesthetics",
+              "keyConcepts": [
+                "Wolfgang Iser",
+                "Stanley Fish",
+                "Interpretive communities",
+                "Reception aesthetics",
+                "Implied reader"
+              ]
+            },
+            "ru": {
+              "name": "Теория читательского отклика",
+              "description": "Исследуйте, как смысл создаётся в самом акте чтения, изучая роли читателя, интерпретационных сообществ и рецептивной эстетики",
+              "keyConcepts": [
+                "Вольфганг Изер",
+                "Стэнли Фиш",
+                "Интерпретативные сообщества",
+                "Рецептивная эстетика",
+                "Имплицитный читатель"
+              ]
+            },
+            "zh": {
+              "name": "读者反应理论",
+              "description": "探究意义如何在阅读行为本身中产生，考察读者的角色、阐释共同体和接受美学",
+              "keyConcepts": [
+                "沃尔夫冈·伊瑟尔",
+                "斯坦利·费什",
+                "阐释共同体",
+                "接受美学",
+                "隐含读者"
+              ]
+            },
+            "es": {
+              "name": "Teoría de la recepción",
+              "description": "Investigue cómo el significado se crea en el acto mismo de la lectura, explorando el papel del lector, las comunidades interpretativas y la estética de la recepción",
+              "keyConcepts": [
+                "Wolfgang Iser",
+                "Stanley Fish",
+                "Comunidades interpretativas",
+                "Estética de la recepción",
+                "Lector implícito"
+              ]
+            },
+            "de": {
+              "name": "Rezeptionsästhetik",
+              "description": "Untersuchen Sie, wie die Rezeptionsästhetik den Schwerpunkt von der Autorenintention auf die aktive Rolle des Lesers bei der Bedeutungskonstruktion verlagert",
+              "keyConcepts": [
+                "Wolfgang Iser",
+                "Stanley Fish",
+                "Interpretationsgemeinschaften",
+                "Rezeptionsästhetik",
+                "Impliziter Leser"
+              ]
+            },
+            "fr": {
+              "name": "Théorie de la réception",
+              "description": "Étudiez comment le rôle du lecteur dans la construction du sens transforme l'interprétation des textes littéraires",
+              "keyConcepts": [
+                "Wolfgang Iser",
+                "Stanley Fish",
+                "Communautés interprétatives",
+                "Esthétique de la réception",
+                "Lecteur implicite"
+              ]
+            },
+            "ja": {
+              "name": "読者反応理論",
+              "description": "読者の解釈行為がテキストの意味生成にどう関わるかを探る",
+              "keyConcepts": [
+                "ヴォルフガング・イーザー",
+                "スタンリー・フィッシュ",
+                "解釈共同体",
+                "受容美学",
+                "暗示された読者"
+              ]
+            },
+            "cs": {
+              "name": "Teorie čtenářské odezvy",
+              "description": "Pochopte přístupy zdůrazňující roli čtenáře při tvorbě významu literárního textu",
+              "keyConcepts": [
+                "Wolfgang Iser",
+                "Stanley Fish",
+                "Interpretační komunity",
+                "Recepční estetika",
+                "Implicitní čtenář"
+              ]
+            },
+            "hi": {
+              "name": "पाठक-प्रतिक्रिया सिद्धांत",
+              "description": "जाँच करें कि पठन की क्रिया में ही अर्थ कैसे निर्मित होता है, पाठक की भूमिकाओं, व्याख्यात्मक समुदायों और ग्रहण सौंदर्यशास्त्र का अन्वेषण करें",
+              "keyConcepts": [
+                "वोल्फ़गांग ईज़र",
+                "स्टैनली फ़िश",
+                "व्याख्यात्मक समुदाय",
+                "ग्रहण सौंदर्यशास्त्र",
+                "अंतर्निहित पाठक"
+              ]
+            },
+            "ar": {
+              "name": "نظرية استجابة القارئ",
+              "description": "فهم كيف تُحوِّل نظرية استجابة القارئ التركيز من المؤلف والنص إلى دور القارئ الفعّال في بناء المعنى الأدبي",
+              "keyConcepts": [
+                "فولفغانغ إيزر",
+                "ستانلي فيش",
+                "المجتمعات التأويلية",
+                "جماليات التلقي",
+                "القارئ الضمني"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Wolfgang Iser",
+            "Stanley Fish",
+            "Interpretive communities",
+            "Reception aesthetics",
+            "Implied reader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-literature-and-contemporary-voices",
+      "translations": {
+        "en": {
+          "name": "World Literature & Contemporary Voices",
+          "description": "Broaden your literary horizons beyond Western traditions to explore global storytelling, translation, and innovative contemporary forms"
+        },
+        "ru": {
+          "name": "Мировая литература и современные голоса",
+          "description": "Расширьте литературные горизонты за пределы западных традиций, исследуя глобальное повествование, перевод и инновационные современные формы"
+        },
+        "zh": {
+          "name": "世界文学与当代声音",
+          "description": "拓展超越西方传统的文学视野，探索全球叙事、翻译以及富有创新性的当代文学形式"
+        },
+        "es": {
+          "name": "Literatura universal y voces contemporáneas",
+          "description": "Amplíe sus horizontes literarios más allá de las tradiciones occidentales para explorar la narrativa global, la traducción y las formas contemporáneas innovadoras"
+        },
+        "de": {
+          "name": "Weltliteratur und zeitgenössische Stimmen",
+          "description": "Erweitern Sie Ihren literarischen Horizont mit Werken aus verschiedenen Kulturkreisen und zeitgenössischen Stimmen, die den Kanon bereichern und neu definieren"
+        },
+        "fr": {
+          "name": "Littérature mondiale et voix contemporaines",
+          "description": "Explorez la diversité des traditions littéraires mondiales et les voix contemporaines qui enrichissent le paysage littéraire"
+        },
+        "ja": {
+          "name": "世界文学と現代の声",
+          "description": "非西洋の文学伝統、翻訳の問題、現代小説、グラフィックノベル、デジタル文学を探る"
+        },
+        "cs": {
+          "name": "Světová literatura a současné hlasy",
+          "description": "Prozkoumejte nezápadní literární tradice, současnou fikci a nové formy vyprávění včetně grafických románů a digitální literatury"
+        },
+        "hi": {
+          "name": "विश्व साहित्य और समकालीन स्वर",
+          "description": "पश्चिमी परंपराओं से परे अपने साहित्यिक क्षितिज का विस्तार करें, वैश्विक कहानी कहने, अनुवाद और नवाचारी समकालीन रूपों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الأدب العالمي والأصوات المعاصرة",
+          "description": "توسيع الأفق الأدبي ليشمل التقاليد الأدبية غير الغربية والأدب المعاصر والأشكال الجديدة كالرواية المصورة والأدب الرقمي"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "non-western-literary-traditions",
+          "translations": {
+            "en": {
+              "name": "Non-Western Literary Traditions",
+              "description": "Discover rich literary traditions beyond Europe, including classical Arabic poetry, Japanese narrative forms, Sanskrit epics, and African oral literature",
+              "keyConcepts": [
+                "Muallaqat",
+                "Haiku and monogatari",
+                "Mahabharata and Ramayana",
+                "Oral tradition",
+                "Comparative literature"
+              ]
+            },
+            "ru": {
+              "name": "Незападные литературные традиции",
+              "description": "Откройте богатые литературные традиции за пределами Европы, включая классическую арабскую поэзию, японские повествовательные формы, санскритские эпосы и африканскую устную литературу",
+              "keyConcepts": [
+                "Муаллакат",
+                "Хайку и моногатари",
+                "Махабхарата и Рамаяна",
+                "Устная традиция",
+                "Сравнительное литературоведение"
+              ]
+            },
+            "zh": {
+              "name": "非西方文学传统",
+              "description": "发现欧洲之外的丰富文学传统，包括古典阿拉伯诗歌、日本叙事形式、梵语史诗和非洲口头文学",
+              "keyConcepts": [
+                "悬诗",
+                "俳句与物语",
+                "摩诃婆罗多与罗摩衍那",
+                "口头传统",
+                "比较文学"
+              ]
+            },
+            "es": {
+              "name": "Tradiciones literarias no occidentales",
+              "description": "Descubra ricas tradiciones literarias más allá de Europa, incluyendo la poesía clásica árabe, las formas narrativas japonesas, las epopeyas sánscritas y la literatura oral africana",
+              "keyConcepts": [
+                "Muallaqat",
+                "Haiku y monogatari",
+                "Mahabhárata y Ramayana",
+                "Tradición oral",
+                "Literatura comparada"
+              ]
+            },
+            "de": {
+              "name": "Außereuropäische Literaturtraditionen",
+              "description": "Entdecken Sie reiche literarische Traditionen aus Asien, Afrika, Lateinamerika und dem Nahen Osten, die eigenständige Erzählweisen und Weltsichten bieten",
+              "keyConcepts": [
+                "Muallaqat",
+                "Haiku und Monogatari",
+                "Mahabharata und Ramayana",
+                "Mündliche Tradition",
+                "Vergleichende Literaturwissenschaft"
+              ]
+            },
+            "fr": {
+              "name": "Traditions littéraires non occidentales",
+              "description": "Découvrez les grandes traditions littéraires d'Asie, d'Afrique, du Moyen-Orient et d'Amérique latine",
+              "keyConcepts": [
+                "Mu'allaqât",
+                "Haïku et monogatari",
+                "Mahabharata et Ramayana",
+                "Tradition orale",
+                "Littérature comparée"
+              ]
+            },
+            "ja": {
+              "name": "非西洋の文学伝統",
+              "description": "アフリカ、アジア、ラテンアメリカなど、非西洋圏の主要な文学伝統を概観する",
+              "keyConcepts": [
+                "ムアッラカート",
+                "俳句と物語",
+                "マハーバーラタとラーマーヤナ",
+                "口承伝統",
+                "比較文学"
+              ]
+            },
+            "cs": {
+              "name": "Nezápadní literární tradice",
+              "description": "Objevte bohaté literární tradice Asie, Afriky, Středního východu a Latinské Ameriky",
+              "keyConcepts": [
+                "Muallakát",
+                "Haiku a monogatari",
+                "Mahábhárata a Rámájana",
+                "Ústní tradice",
+                "Srovnávací literatura"
+              ]
+            },
+            "hi": {
+              "name": "गैर-पश्चिमी साहित्यिक परंपराएँ",
+              "description": "यूरोप से परे समृद्ध साहित्यिक परंपराओं की खोज करें, जिनमें शास्त्रीय अरबी कविता, जापानी कथा रूप, संस्कृत महाकाव्य और अफ्रीकी मौखिक साहित्य शामिल हैं",
+              "keyConcepts": [
+                "मुअल्लक़ात",
+                "हाइकु और मोनोगतारी",
+                "महाभारत और रामायण",
+                "मौखिक परंपरा",
+                "तुलनात्मक साहित्य"
+              ]
+            },
+            "ar": {
+              "name": "التقاليد الأدبية غير الغربية",
+              "description": "اكتشاف التقاليد الأدبية الغنية من آسيا وأفريقيا والشرق الأوسط وأمريكا اللاتينية وتأثيرها على الأدب العالمي",
+              "keyConcepts": [
+                "المعلقات",
+                "الهايكو والمونوغاتاري",
+                "المهابهاراتا والرامايانا",
+                "التقليد الشفهي",
+                "الأدب المقارن"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Muallaqat",
+            "Haiku and monogatari",
+            "Mahabharata and Ramayana",
+            "Oral tradition",
+            "Comparative literature"
+          ]
+        },
+        {
+          "id": "translation-and-adaptation",
+          "translations": {
+            "en": {
+              "name": "Translation & Adaptation",
+              "description": "Examine the art and politics of literary translation, exploring how texts change across languages and how adaptations reimagine source material",
+              "keyConcepts": [
+                "Translation theory",
+                "Domestication vs. foreignization",
+                "Adaptation",
+                "Fidelity",
+                "Lawrence Venuti"
+              ]
+            },
+            "ru": {
+              "name": "Перевод и адаптация",
+              "description": "Изучите искусство и политику литературного перевода, исследуя, как тексты меняются при переходе между языками и как адаптации переосмысляют первоисточник",
+              "keyConcepts": [
+                "Теория перевода",
+                "Доместикация и форенизация",
+                "Адаптация",
+                "Верность оригиналу",
+                "Лоренс Венути"
+              ]
+            },
+            "zh": {
+              "name": "翻译与改编",
+              "description": "考察文学翻译的艺术与政治，探索文本如何在不同语言间转变，以及改编作品如何重新想象原始材料",
+              "keyConcepts": [
+                "翻译理论",
+                "归化与异化",
+                "改编",
+                "忠实性",
+                "劳伦斯·韦努蒂"
+              ]
+            },
+            "es": {
+              "name": "Traducción y adaptación",
+              "description": "Examine el arte y la política de la traducción literaria, explorando cómo los textos se transforman entre lenguas y cómo las adaptaciones reimaginan el material original",
+              "keyConcepts": [
+                "Teoría de la traducción",
+                "Domesticación vs. extranjerización",
+                "Adaptación",
+                "Fidelidad",
+                "Lawrence Venuti"
+              ]
+            },
+            "de": {
+              "name": "Übersetzung und Adaptation",
+              "description": "Reflektieren Sie über die Rolle der Übersetzung bei der Verbreitung von Literatur über Sprachgrenzen hinweg und die kreativen Herausforderungen literarischer Adaptation",
+              "keyConcepts": [
+                "Übersetzungstheorie",
+                "Einbürgerung vs. Verfremdung",
+                "Adaption",
+                "Treue zum Original",
+                "Lawrence Venuti"
+              ]
+            },
+            "fr": {
+              "name": "Traduction et adaptation",
+              "description": "Étudiez les enjeux de la traduction littéraire et de l'adaptation des œuvres d'un médium ou d'une culture à l'autre",
+              "keyConcepts": [
+                "Théorie de la traduction",
+                "Domestication vs. étrangéisation",
+                "Adaptation",
+                "Fidélité",
+                "Lawrence Venuti"
+              ]
+            },
+            "ja": {
+              "name": "翻訳と翻案",
+              "description": "文学の翻訳をめぐる問題と、異文化間での作品の変容を考察する",
+              "keyConcepts": [
+                "翻訳理論",
+                "自国化と異国化",
+                "翻案",
+                "忠実性",
+                "ローレンス・ヴェヌティ"
+              ]
+            },
+            "cs": {
+              "name": "Překlad a adaptace",
+              "description": "Prozkoumejte výzvy a strategie literárního překladu a roli adaptací napříč médii a kulturami",
+              "keyConcepts": [
+                "Teorie překladu",
+                "Domestikace vs. foreignizace",
+                "Adaptace",
+                "Věrnost originálu",
+                "Lawrence Venuti"
+              ]
+            },
+            "hi": {
+              "name": "अनुवाद और रूपांतरण",
+              "description": "साहित्यिक अनुवाद की कला और राजनीति की जाँच करें, यह जानें कि भाषाओं में पाठ कैसे बदलते हैं और रूपांतरण स्रोत सामग्री की पुनर्कल्पना कैसे करते हैं",
+              "keyConcepts": [
+                "अनुवाद सिद्धांत",
+                "स्वदेशीकरण बनाम विदेशीकरण",
+                "रूपांतरण",
+                "मूल के प्रति निष्ठा",
+                "लॉरेंस वेनुटी"
+              ]
+            },
+            "ar": {
+              "name": "الترجمة والاقتباس",
+              "description": "دراسة دور الترجمة في نقل الأعمال الأدبية عبر اللغات والثقافات، وتحديات الأمانة والتكييف الثقافي",
+              "keyConcepts": [
+                "نظرية الترجمة",
+                "التوطين مقابل التغريب",
+                "الاقتباس",
+                "الأمانة",
+                "لورنس فينوتي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Translation theory",
+            "Domestication vs. foreignization",
+            "Adaptation",
+            "Fidelity",
+            "Lawrence Venuti"
+          ]
+        },
+        {
+          "id": "contemporary-fiction",
+          "translations": {
+            "en": {
+              "name": "Contemporary Fiction",
+              "description": "Survey the landscape of contemporary fiction, from multicultural voices and autofiction to climate fiction and the global novel",
+              "keyConcepts": [
+                "Autofiction",
+                "Multicultural literature",
+                "Climate fiction",
+                "Global novel",
+                "Chimamanda Ngozi Adichie"
+              ]
+            },
+            "ru": {
+              "name": "Современная проза",
+              "description": "Рассмотрите ландшафт современной прозы — от мультикультурных голосов и автофикшена до клаймфай и глобального романа",
+              "keyConcepts": [
+                "Автофикшн",
+                "Мультикультурная литература",
+                "Климатическая фантастика",
+                "Глобальный роман",
+                "Чимаманда Нгози Адичи"
+              ]
+            },
+            "zh": {
+              "name": "当代小说",
+              "description": "概览当代小说的版图，从多元文化声音和自传体小说到气候小说和全球化小说",
+              "keyConcepts": [
+                "自我虚构",
+                "多元文化文学",
+                "气候小说",
+                "全球小说",
+                "奇玛曼达·恩戈齐·阿迪契"
+              ]
+            },
+            "es": {
+              "name": "Ficción contemporánea",
+              "description": "Recorra el panorama de la ficción contemporánea, desde voces multiculturales y la autoficción hasta la ficción climática y la novela global",
+              "keyConcepts": [
+                "Autoficción",
+                "Literatura multicultural",
+                "Ficción climática",
+                "Novela global",
+                "Chimamanda Ngozi Adichie"
+              ]
+            },
+            "de": {
+              "name": "Zeitgenössische Erzählliteratur",
+              "description": "Erkunden Sie aktuelle Tendenzen der Erzählliteratur, darunter autofiktionales Schreiben, Globalisierungsliteratur und neue narrative Formen",
+              "keyConcepts": [
+                "Autofiktion",
+                "Multikulturelle Literatur",
+                "Klimafiktion",
+                "Globaler Roman",
+                "Chimamanda Ngozi Adichie"
+              ]
+            },
+            "fr": {
+              "name": "Fiction contemporaine",
+              "description": "Explorez les tendances et les thèmes de la fiction contemporaine dans un contexte littéraire mondialisé",
+              "keyConcepts": [
+                "Autofiction",
+                "Littérature multiculturelle",
+                "Fiction climatique",
+                "Roman mondial",
+                "Chimamanda Ngozi Adichie"
+              ]
+            },
+            "ja": {
+              "name": "現代小説",
+              "description": "現代の小説における主要なテーマ、手法、潮流を探る",
+              "keyConcepts": [
+                "オートフィクション",
+                "多文化文学",
+                "気候フィクション",
+                "グローバル小説",
+                "チママンダ・ンゴズィ・アディーチェ"
+              ]
+            },
+            "cs": {
+              "name": "Současná fikce",
+              "description": "Studujte hlavní trendy a témata současné prózy v globálním kontextu",
+              "keyConcepts": [
+                "Autofikce",
+                "Multikulturní literatura",
+                "Klimatická fikce",
+                "Globální román",
+                "Chimamanda Ngozi Adichieová"
+              ]
+            },
+            "hi": {
+              "name": "समकालीन कथा साहित्य",
+              "description": "बहुसांस्कृतिक स्वरों और आत्मकथात्मक कथा से लेकर जलवायु कथा और वैश्विक उपन्यास तक, समकालीन कथा साहित्य के परिदृश्य का सर्वेक्षण करें",
+              "keyConcepts": [
+                "ऑटोफ़िक्शन",
+                "बहुसांस्कृतिक साहित्य",
+                "जलवायु कथा साहित्य",
+                "वैश्विक उपन्यास",
+                "चिमामांडा न्गोज़ी अदीची"
+              ]
+            },
+            "ar": {
+              "name": "القصة المعاصرة",
+              "description": "استكشاف الاتجاهات الرئيسية في القصة المعاصرة، من الواقعية السحرية إلى الخيال التأملي والسرد متعدد الأصوات",
+              "keyConcepts": [
+                "التخييل الذاتي",
+                "الأدب متعدد الثقافات",
+                "أدب المناخ",
+                "الرواية العالمية",
+                "تشيماماندا نغوزي أديتشي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Autofiction",
+            "Multicultural literature",
+            "Climate fiction",
+            "Global novel",
+            "Chimamanda Ngozi Adichie"
+          ]
+        },
+        {
+          "id": "graphic-novels-and-visual-narrative",
+          "translations": {
+            "en": {
+              "name": "Graphic Novels & Visual Narrative",
+              "description": "Explore the graphic novel as a legitimate literary form, analyzing how visual and verbal storytelling intersect in works by Spiegelman, Satrapi, and others",
+              "keyConcepts": [
+                "Art Spiegelman",
+                "Maus",
+                "Marjane Satrapi",
+                "Persepolis",
+                "Visual literacy",
+                "Panel composition"
+              ]
+            },
+            "ru": {
+              "name": "Графические романы и визуальное повествование",
+              "description": "Исследуйте графический роман как полноценную литературную форму, анализируя взаимодействие визуального и словесного повествования в работах Шпигельмана, Сатрапи и других",
+              "keyConcepts": [
+                "Арт Шпигельман",
+                "Маус",
+                "Маржан Сатрапи",
+                "Персеполис",
+                "Визуальная грамотность",
+                "Композиция панелей"
+              ]
+            },
+            "zh": {
+              "name": "图像小说与视觉叙事",
+              "description": "探索图像小说作为一种合法文学形式，分析斯皮格尔曼、萨特拉皮等人作品中视觉与文字叙事的交汇",
+              "keyConcepts": [
+                "阿特·斯皮格尔曼",
+                "鼠族",
+                "玛赞·莎塔碧",
+                "我在伊朗长大",
+                "视觉素养",
+                "分格构图"
+              ]
+            },
+            "es": {
+              "name": "Novela gráfica y narrativa visual",
+              "description": "Explore la novela gráfica como forma literaria legítima, analizando la intersección de lo visual y lo verbal en obras de Spiegelman, Satrapi y otros",
+              "keyConcepts": [
+                "Art Spiegelman",
+                "Maus",
+                "Marjane Satrapi",
+                "Persépolis",
+                "Alfabetización visual",
+                "Composición de viñetas"
+              ]
+            },
+            "de": {
+              "name": "Graphic Novels und visuelle Erzählung",
+              "description": "Analysieren Sie die Graphic Novel als eigenständige literarische Form, in der Text und Bild zusammenwirken, um komplexe Geschichten zu erzählen",
+              "keyConcepts": [
+                "Art Spiegelman",
+                "Maus",
+                "Marjane Satrapi",
+                "Persepolis",
+                "Visuelle Kompetenz",
+                "Panelkomposition"
+              ]
+            },
+            "fr": {
+              "name": "Romans graphiques et narration visuelle",
+              "description": "Analysez le roman graphique comme forme littéraire qui combine texte et image pour raconter des histoires",
+              "keyConcepts": [
+                "Art Spiegelman",
+                "Maus",
+                "Marjane Satrapi",
+                "Persepolis",
+                "Littératie visuelle",
+                "Composition de cases"
+              ]
+            },
+            "ja": {
+              "name": "グラフィックノベルと視覚的物語",
+              "description": "グラフィックノベルの文学的価値と、視覚表現による物語技法を分析する",
+              "keyConcepts": [
+                "アート・スピーゲルマン",
+                "マウス",
+                "マルジャン・サトラピ",
+                "ペルセポリス",
+                "視覚リテラシー",
+                "コマ割り"
+              ]
+            },
+            "cs": {
+              "name": "Grafické romány a vizuální vyprávění",
+              "description": "Prozkoumejte grafický román jako literární formu spojující text a obrazový narativ",
+              "keyConcepts": [
+                "Art Spiegelman",
+                "Maus",
+                "Marjane Satrapi",
+                "Persepolis",
+                "Vizuální gramotnost",
+                "Kompozice panelů"
+              ]
+            },
+            "hi": {
+              "name": "ग्राफिक उपन्यास और दृश्य कथा",
+              "description": "एक वैध साहित्यिक विधा के रूप में ग्राफिक उपन्यास का अन्वेषण करें, स्पीगलमैन, सत्रापी और अन्य की कृतियों में दृश्य और मौखिक कहानी कहने के मिलन का विश्लेषण करें",
+              "keyConcepts": [
+                "आर्ट स्पीगलमैन",
+                "मॉस",
+                "मार्जेन सतरापी",
+                "पर्सेपोलिस",
+                "दृश्य साक्षरता",
+                "पैनल रचना"
+              ]
+            },
+            "ar": {
+              "name": "الروايات المصورة والسرد البصري",
+              "description": "دراسة الرواية المصورة كشكل أدبي مشروع، وتحليل كيف يتفاعل النص والصورة لخلق سرد فريد",
+              "keyConcepts": [
+                "آرت شبيغلمان",
+                "ماوس",
+                "مرجان ساترابي",
+                "بيرسيبوليس",
+                "الثقافة البصرية",
+                "تكوين اللوحات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Art Spiegelman",
+            "Maus",
+            "Marjane Satrapi",
+            "Persepolis",
+            "Visual literacy",
+            "Panel composition"
+          ]
+        },
+        {
+          "id": "digital-literature-and-new-media",
+          "translations": {
+            "en": {
+              "name": "Digital Literature & New Media",
+              "description": "Examine how digital technology is transforming literature through hypertext fiction, interactive narratives, electronic poetry, and social media storytelling",
+              "keyConcepts": [
+                "Hypertext fiction",
+                "Interactive narrative",
+                "Electronic literature",
+                "E-poetry",
+                "Transmedia storytelling"
+              ]
+            },
+            "ru": {
+              "name": "Цифровая литература и новые медиа",
+              "description": "Рассмотрите, как цифровые технологии преобразуют литературу через гипертекстовую прозу, интерактивные нарративы, электронную поэзию и повествование в социальных сетях",
+              "keyConcepts": [
+                "Гипертекстовая проза",
+                "Интерактивное повествование",
+                "Электронная литература",
+                "Электронная поэзия",
+                "Трансмедийное повествование"
+              ]
+            },
+            "zh": {
+              "name": "数字文学与新媒体",
+              "description": "考察数字技术如何通过超文本小说、互动叙事、电子诗歌和社交媒体叙事改变文学",
+              "keyConcepts": [
+                "超文本小说",
+                "互动叙事",
+                "电子文学",
+                "电子诗歌",
+                "跨媒体叙事"
+              ]
+            },
+            "es": {
+              "name": "Literatura digital y nuevos medios",
+              "description": "Examine cómo la tecnología digital transforma la literatura a través de la ficción hipertextual, las narrativas interactivas, la poesía electrónica y la narración en redes sociales",
+              "keyConcepts": [
+                "Ficción hipertextual",
+                "Narrativa interactiva",
+                "Literatura electrónica",
+                "Poesía electrónica",
+                "Narrativa transmedia"
+              ]
+            },
+            "de": {
+              "name": "Digitale Literatur und neue Medien",
+              "description": "Erkunden Sie, wie digitale Technologien neue literarische Formen wie Hypertext-Fiktion, interaktive Erzählungen und Social-Media-Literatur hervorgebracht haben",
+              "keyConcepts": [
+                "Hypertextliteratur",
+                "Interaktive Erzählung",
+                "Elektronische Literatur",
+                "E-Poetry",
+                "Transmediales Erzählen"
+              ]
+            },
+            "fr": {
+              "name": "Littérature numérique et nouveaux médias",
+              "description": "Découvrez comment les technologies numériques transforment la création, la diffusion et la lecture de la littérature",
+              "keyConcepts": [
+                "Fiction hypertextuelle",
+                "Récit interactif",
+                "Littérature électronique",
+                "Poésie numérique",
+                "Narration transmédia"
+              ]
+            },
+            "ja": {
+              "name": "デジタル文学とニューメディア",
+              "description": "ハイパーテキスト、電子文学、デジタル環境における物語表現の新たな可能性を探る",
+              "keyConcepts": [
+                "ハイパーテキスト小説",
+                "インタラクティブ物語",
+                "電子文学",
+                "電子詩",
+                "トランスメディア・ストーリーテリング"
+              ]
+            },
+            "cs": {
+              "name": "Digitální literatura a nová média",
+              "description": "Objevte nové formy literatury vznikající v digitálním prostředí a jejich vliv na vyprávění a čtenářský zážitek",
+              "keyConcepts": [
+                "Hypertextová fikce",
+                "Interaktivní vyprávění",
+                "Elektronická literatura",
+                "E-poezie",
+                "Transmediální vyprávění"
+              ]
+            },
+            "hi": {
+              "name": "डिजिटल साहित्य और नए मीडिया",
+              "description": "जाँच करें कि डिजिटल तकनीक हाइपरटेक्स्ट कथा, इंटरैक्टिव कथा, इलेक्ट्रॉनिक कविता और सोशल मीडिया कहानी कहने के माध्यम से साहित्य को कैसे बदल रही है",
+              "keyConcepts": [
+                "हाइपरटेक्स्ट कथा",
+                "संवादात्मक कथा",
+                "इलेक्ट्रॉनिक साहित्य",
+                "ई-कविता",
+                "ट्रांसमीडिया कथाकथन"
+              ]
+            },
+            "ar": {
+              "name": "الأدب الرقمي والوسائط الجديدة",
+              "description": "استكشاف الأشكال الأدبية الرقمية كالقصة التفاعلية والشعر الإلكتروني وتأثير التكنولوجيا على مستقبل الأدب",
+              "keyConcepts": [
+                "القص التشعبي",
+                "السرد التفاعلي",
+                "الأدب الإلكتروني",
+                "الشعر الرقمي",
+                "السرد العابر للوسائط"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Hypertext fiction",
+            "Interactive narrative",
+            "Electronic literature",
+            "E-poetry",
+            "Transmedia storytelling"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4344 @@
+{
+  "id": "art-history",
+  "translations": {
+    "en": {
+      "name": "Art History",
+      "description": "Journey through the visual arts from prehistoric cave paintings to contemporary installations, exploring the styles, movements, and masterworks that define human creative expression"
+    },
+    "ru": {
+      "name": "История искусств",
+      "description": "Совершите путешествие по изобразительному искусству от наскальных рисунков до современных инсталляций, изучая стили, направления и шедевры, определяющие творческое самовыражение человечества"
+    },
+    "zh": {
+      "name": "艺术史",
+      "description": "从史前洞穴壁画到当代装置艺术，纵览视觉艺术的发展历程，探索定义人类创造性表达的风格、运动和杰作"
+    },
+    "es": {
+      "name": "Historia del Arte",
+      "description": "Recorra las artes visuales desde las pinturas rupestres prehistóricas hasta las instalaciones contemporáneas, explorando los estilos, movimientos y obras maestras que definen la expresión creativa humana"
+    },
+    "de": {
+      "name": "Kunstgeschichte",
+      "description": "Eine Reise durch die bildende Kunst von prähistorischen Höhlenmalereien bis zu zeitgenössischen Installationen – entdecken Sie die Stile, Bewegungen und Meisterwerke, die den kreativen Ausdruck der Menschheit prägen"
+    },
+    "fr": {
+      "name": "Histoire de l'art",
+      "description": "Parcourez les arts visuels des peintures rupestres préhistoriques aux installations contemporaines, en explorant les styles, les mouvements et les chefs-d'œuvre qui définissent l'expression créative humaine"
+    },
+    "ja": {
+      "name": "美術史",
+      "description": "先史時代の洞窟壁画から現代のインスタレーションまで、人類の創造的表現を定義するスタイル、運動、傑作を探究する視覚芸術の旅"
+    },
+    "cs": {
+      "name": "Dějiny umění",
+      "description": "Putování vizuálním uměním od pravěkých jeskynních maleb po současné instalace, zkoumání stylů, směrů a mistrovských děl, která definují lidský tvůrčí projev"
+    },
+    "hi": {
+      "name": "कला का इतिहास",
+      "description": "प्रागैतिहासिक गुफा चित्रों से समकालीन कला तक, प्रमुख कलात्मक आंदोलनों, शैलियों और उत्कृष्ट कृतियों का अन्वेषण करें — मानक विश्वविद्यालय कला इतिहास सर्वेक्षण पाठ्यक्रम के अनुसार"
+    },
+    "ar": {
+      "name": "تاريخ الفن",
+      "description": "رحلة عبر الفنون البصرية من رسوم الكهوف في عصور ما قبل التاريخ إلى الفن المعاصر، وفقاً لمنهج تاريخ الفن الجامعي المعياري"
+    }
+  },
+  "category": "Humanities",
+  "iconEmoji": "🎨",
+  "iconImage": "assets/roadmaps/icons/art-history.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "art history",
+    "visual arts",
+    "painting",
+    "sculpture",
+    "architecture",
+    "museums",
+    "aesthetics",
+    "culture"
+  ],
+  "sections": [
+    {
+      "id": "prehistoric-and-ancient-art",
+      "translations": {
+        "en": {
+          "name": "Prehistoric & Ancient Art",
+          "description": "Discover the earliest human artistic expressions from cave paintings through the monumental art of ancient civilizations"
+        },
+        "ru": {
+          "name": "Первобытное и древнее искусство",
+          "description": "Откройте древнейшие художественные проявления человека — от наскальных рисунков до монументального искусства древних цивилизаций"
+        },
+        "zh": {
+          "name": "史前与古代艺术",
+          "description": "发现从洞穴壁画到古代文明纪念性艺术的最早人类艺术表达"
+        },
+        "es": {
+          "name": "Arte prehistórico y antiguo",
+          "description": "Descubra las primeras expresiones artísticas de la humanidad, desde las pinturas rupestres hasta el arte monumental de las civilizaciones antiguas"
+        },
+        "de": {
+          "name": "Ur- und frühgeschichtliche Kunst",
+          "description": "Entdecken Sie die frühesten künstlerischen Ausdrucksformen der Menschheit von Höhlenmalereien bis zur monumentalen Kunst antiker Hochkulturen"
+        },
+        "fr": {
+          "name": "Art préhistorique et antique",
+          "description": "Découvrez les premières expressions artistiques de l'humanité, des peintures rupestres à l'art monumental des civilisations antiques"
+        },
+        "ja": {
+          "name": "先史・古代美術",
+          "description": "洞窟壁画からメソポタミア、エジプトの記念碑的芸術まで、文明以前と古代世界の美術を探る"
+        },
+        "cs": {
+          "name": "Pravěké a starověké umění",
+          "description": "Objevte nejstarší umělecké projevy lidstva od jeskynních maleb po monumentální umění starověkých civilizací"
+        },
+        "hi": {
+          "name": "प्रागैतिहासिक और प्राचीन कला",
+          "description": "प्रागैतिहासिक गुफा चित्रों से प्राचीन सभ्यताओं की कला और वास्तुकला तक का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "فن ما قبل التاريخ والفن القديم",
+          "description": "استكشف أقدم أشكال التعبير الفني البشري، من رسوم الكهوف إلى الحضارات العظيمة في بلاد الرافدين ومصر والأمريكتين وآسيا"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "cave-art-and-prehistoric-expression",
+          "translations": {
+            "en": {
+              "name": "Cave Art & Prehistoric Expression",
+              "description": "Explore Paleolithic cave paintings at Lascaux and Altamira, Venus figurines, and the origins of human artistic impulse",
+              "keyConcepts": [
+                "Lascaux",
+                "Altamira",
+                "Venus figurines",
+                "Megalithic art"
+              ]
+            },
+            "ru": {
+              "name": "Наскальное искусство и первобытное творчество",
+              "description": "Исследуйте палеолитические пещерные росписи Ласко и Альтамиры, статуэтки Венер и истоки художественного импульса человека",
+              "keyConcepts": [
+                "Ласко",
+                "Альтамира",
+                "Палеолитические Венеры",
+                "Мегалитическое искусство"
+              ]
+            },
+            "zh": {
+              "name": "洞穴艺术与史前表达",
+              "description": "探索拉斯科和阿尔塔米拉的旧石器时代洞穴壁画、维纳斯雕像以及人类艺术冲动的起源",
+              "keyConcepts": [
+                "拉斯科洞窟",
+                "阿尔塔米拉",
+                "维纳斯雕像",
+                "巨石艺术"
+              ]
+            },
+            "es": {
+              "name": "Arte rupestre y expresión prehistórica",
+              "description": "Explore las pinturas paleolíticas de Lascaux y Altamira, las figurillas de Venus y los orígenes del impulso artístico humano",
+              "keyConcepts": [
+                "Lascaux",
+                "Altamira",
+                "Figurillas de Venus",
+                "Arte megalítico"
+              ]
+            },
+            "de": {
+              "name": "Höhlenmalerei und prähistorischer Ausdruck",
+              "description": "Entdecken Sie die frühesten Formen menschlicher Kunst von Lascaux bis Altamira",
+              "keyConcepts": [
+                "Lascaux",
+                "Altamira",
+                "Venusfigurinen",
+                "Megalithkunst"
+              ]
+            },
+            "fr": {
+              "name": "Art rupestre et expression préhistorique",
+              "description": "Exploration des peintures paléolithiques de Lascaux et d'Altamira, des Vénus préhistoriques et des origines de l'impulsion artistique humaine",
+              "keyConcepts": [
+                "Lascaux",
+                "Altamira",
+                "Vénus paléolithiques",
+                "Art mégalithique"
+              ]
+            },
+            "ja": {
+              "name": "先史時代の美術",
+              "description": "ラスコーやアルタミラの洞窟壁画、ヴィレンドルフのヴィーナスなど、初期人類の芸術表現を学ぶ",
+              "keyConcepts": [
+                "ラスコー洞窟",
+                "アルタミラ洞窟",
+                "ヴィーナス像",
+                "巨石芸術"
+              ]
+            },
+            "cs": {
+              "name": "Jeskynní umění a pravěký výraz",
+              "description": "Prozkoumejte paleolitické jeskynní malby v Lascaux a Altamiře, sošky Venuší a počátky lidského uměleckého impulzu",
+              "keyConcepts": [
+                "Lascaux",
+                "Altamira",
+                "Venuše paleolitu",
+                "Megalitické umění"
+              ]
+            },
+            "hi": {
+              "name": "गुफा कला और प्रागैतिहासिक अभिव्यक्ति",
+              "description": "गुफा चित्रों, शिलालेखों और प्रारंभिक मानव कलात्मक अभिव्यक्ति के रूपों को समझें",
+              "keyConcepts": [
+                "लास्को",
+                "अल्तामीरा",
+                "वीनस मूर्तियाँ",
+                "महापाषाण कला"
+              ]
+            },
+            "ar": {
+              "name": "فن الكهوف والتعبير في عصور ما قبل التاريخ",
+              "description": "تعرّف على أقدم الأعمال الفنية المعروفة بما في ذلك رسوم كهوف لاسكو وألتاميرا وتمثال فينوس فيلندورف، واستكشف نظريات الغرض منها.",
+              "keyConcepts": [
+                "لاسكو",
+                "ألتاميرا",
+                "تماثيل فينوس",
+                "الفن الصخري الضخم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Lascaux",
+            "Altamira",
+            "Venus figurines",
+            "Megalithic art"
+          ]
+        },
+        {
+          "id": "mesopotamian-art",
+          "translations": {
+            "en": {
+              "name": "Mesopotamian Art",
+              "description": "Study the art and architecture of Sumer, Babylon, and Assyria, including ziggurats, relief sculptures, and cylinder seals",
+              "keyConcepts": [
+                "Ziggurats",
+                "Cuneiform",
+                "Lamassu",
+                "Standard of Ur",
+                "Relief sculpture"
+              ]
+            },
+            "ru": {
+              "name": "Искусство Месопотамии",
+              "description": "Изучите искусство и архитектуру Шумера, Вавилона и Ассирии, включая зиккураты, рельефные скульптуры и цилиндрические печати",
+              "keyConcepts": [
+                "Зиккураты",
+                "Клинопись",
+                "Ламассу",
+                "Штандарт из Ура",
+                "Рельефная скульптура"
+              ]
+            },
+            "zh": {
+              "name": "美索不达米亚艺术",
+              "description": "研究苏美尔、巴比伦和亚述的艺术与建筑，包括塔庙、浮雕雕塑和滚筒印章",
+              "keyConcepts": [
+                "金字形神塔",
+                "楔形文字",
+                "拉马苏",
+                "乌尔旗",
+                "浮雕"
+              ]
+            },
+            "es": {
+              "name": "Arte mesopotámico",
+              "description": "Estudie el arte y la arquitectura de Sumeria, Babilonia y Asiria, incluyendo zigurats, relieves escultóricos y sellos cilíndricos",
+              "keyConcepts": [
+                "Zigurats",
+                "Cuneiforme",
+                "Lamassu",
+                "Estandarte de Ur",
+                "Escultura en relieve"
+              ]
+            },
+            "de": {
+              "name": "Mesopotamische Kunst",
+              "description": "Erkunden Sie die Kunst der Sumerer, Babylonier und Assyrer im Zweistromland",
+              "keyConcepts": [
+                "Zikkurate",
+                "Keilschrift",
+                "Lamassu",
+                "Standarte von Ur",
+                "Reliefplastik"
+              ]
+            },
+            "fr": {
+              "name": "Art mésopotamien et égyptien",
+              "description": "Les styles visuels monumentaux de la Mésopotamie et de l'Égypte ancienne, des ziggourats et de l'écriture cunéiforme aux pyramides et à l'art funéraire",
+              "keyConcepts": [
+                "Ziggourats",
+                "Cunéiforme",
+                "Lamassu",
+                "Étendard d'Ur",
+                "Sculpture en relief"
+              ]
+            },
+            "ja": {
+              "name": "メソポタミア美術",
+              "description": "シュメール、バビロニア、アッシリアの神殿建築、彫刻、円筒印章の芸術を探る",
+              "keyConcepts": [
+                "ジッグラト",
+                "楔形文字",
+                "ラマス",
+                "ウルのスタンダード",
+                "浮き彫り彫刻"
+              ]
+            },
+            "cs": {
+              "name": "Mezopotámské umění",
+              "description": "Studujte umění a architekturu Sumeru, Babylonu a Asýrie, včetně zikkuratů, reliéfních soch a válečkových pečetí",
+              "keyConcepts": [
+                "Zikkuraty",
+                "Klínové písmo",
+                "Lamassu",
+                "Standarta z Uru",
+                "Reliéfní plastika"
+              ]
+            },
+            "hi": {
+              "name": "मेसोपोटामिया की कला",
+              "description": "सुमेरी, बेबीलोनियाई और असीरियाई कला तथा वास्तुकला का अध्ययन करें",
+              "keyConcepts": [
+                "ज़िगुरात",
+                "कीलाक्षर लिपि",
+                "लमस्सू",
+                "उर का ध्वज",
+                "उभरी नक्काशी"
+              ]
+            },
+            "ar": {
+              "name": "فن بلاد الرافدين",
+              "description": "ادرس فنون السومريين والأكاديين والبابليين والآشوريين بما في ذلك الزقورات والنقوش البارزة والأختام الأسطوانية.",
+              "keyConcepts": [
+                "الزقورات",
+                "الكتابة المسمارية",
+                "لاماسو",
+                "لوحة أور",
+                "النحت البارز"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ziggurats",
+            "Cuneiform",
+            "Lamassu",
+            "Standard of Ur",
+            "Relief sculpture"
+          ]
+        },
+        {
+          "id": "egyptian-art",
+          "translations": {
+            "en": {
+              "name": "Egyptian Art",
+              "description": "Examine the art of ancient Egypt, from pyramids and tomb paintings to the conventions of pharaonic representation",
+              "keyConcepts": [
+                "Pyramids of Giza",
+                "Hieratic scale",
+                "Frontalism",
+                "Book of the Dead",
+                "Tutankhamun"
+              ]
+            },
+            "ru": {
+              "name": "Египетское искусство",
+              "description": "Рассмотрите искусство Древнего Египта — от пирамид и росписей гробниц до канонов фараонского изображения",
+              "keyConcepts": [
+                "Пирамиды Гизы",
+                "Иерархия масштаба",
+                "Фронтальность",
+                "Книга мёртвых",
+                "Тутанхамон"
+              ]
+            },
+            "zh": {
+              "name": "埃及艺术",
+              "description": "考察古埃及艺术，从金字塔和墓室壁画到法老表现的惯例",
+              "keyConcepts": [
+                "吉萨金字塔",
+                "等级比例法",
+                "正面律",
+                "亡灵书",
+                "图坦卡蒙"
+              ]
+            },
+            "es": {
+              "name": "Arte egipcio",
+              "description": "Examine el arte del antiguo Egipto, desde las pirámides y las pinturas funerarias hasta los cánones de representación faraónica",
+              "keyConcepts": [
+                "Pirámides de Guiza",
+                "Escala jerárquica",
+                "Frontalismo",
+                "Libro de los Muertos",
+                "Tutankamón"
+              ]
+            },
+            "de": {
+              "name": "Ägyptische Kunst",
+              "description": "Untersuchen Sie die monumentale Kunst und Grabmalerei des alten Ägypten",
+              "keyConcepts": [
+                "Pyramiden von Gizeh",
+                "Hieratische Proportionen",
+                "Frontalität",
+                "Totenbuch",
+                "Tutanchamun"
+              ]
+            },
+            "fr": {
+              "name": "Art grec classique",
+              "description": "L'idéalisme et les proportions de la sculpture, de la céramique et de l'architecture grecques, du style archaïque aux chefs-d'œuvre classiques et hellénistiques",
+              "keyConcepts": [
+                "Pyramides de Gizeh",
+                "Échelle hiératique",
+                "Frontalité",
+                "Livre des Morts",
+                "Toutânkhamon"
+              ]
+            },
+            "ja": {
+              "name": "エジプト美術",
+              "description": "ピラミッド、スフィンクス、墓室壁画など古代エジプトの壮大な芸術と建築を学ぶ",
+              "keyConcepts": [
+                "ギザのピラミッド",
+                "ヒエラティック・スケール",
+                "正面性",
+                "死者の書",
+                "ツタンカーメン"
+              ]
+            },
+            "cs": {
+              "name": "Egyptské umění",
+              "description": "Prozkoumejte umění starověkého Egypta, od pyramid a hrobních maleb po konvence faraonského zobrazování",
+              "keyConcepts": [
+                "Pyramidy v Gíze",
+                "Hieratické měřítko",
+                "Frontalita",
+                "Kniha mrtvých",
+                "Tutanchamon"
+              ]
+            },
+            "hi": {
+              "name": "मिस्र की कला",
+              "description": "प्राचीन मिस्र की कला, वास्तुकला, पिरामिड और प्रतीकवाद का अध्ययन करें",
+              "keyConcepts": [
+                "गीज़ा के पिरामिड",
+                "पदानुक्रमिक मापन",
+                "ललाट दृश्यता",
+                "मृतकों की पुस्तक",
+                "तूतनखामेन"
+              ]
+            },
+            "ar": {
+              "name": "الفن المصري",
+              "description": "استكشف فن مصر القديمة بما في ذلك الأهرامات والمعابد والنقوش الجدارية والتماثيل والفن الجنائزي.",
+              "keyConcepts": [
+                "أهرامات الجيزة",
+                "التدرج الهرمي",
+                "المواجهة الأمامية",
+                "كتاب الموتى",
+                "توت عنخ آمون"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pyramids of Giza",
+            "Hieratic scale",
+            "Frontalism",
+            "Book of the Dead",
+            "Tutankhamun"
+          ]
+        },
+        {
+          "id": "art-of-the-ancient-americas-and-asia",
+          "translations": {
+            "en": {
+              "name": "Art of the Ancient Americas & Asia",
+              "description": "Explore artistic traditions of the Olmec, Maya, Chinese bronze age, and Indus Valley civilizations",
+              "keyConcepts": [
+                "Olmec heads",
+                "Maya murals",
+                "Chinese bronzes",
+                "Indus Valley seals"
+              ]
+            },
+            "ru": {
+              "name": "Искусство Древней Америки и Азии",
+              "description": "Исследуйте художественные традиции ольмеков, майя, китайского бронзового века и цивилизации долины Инда",
+              "keyConcepts": [
+                "Головы ольмеков",
+                "Фрески майя",
+                "Китайские бронзы",
+                "Печати долины Инда"
+              ]
+            },
+            "zh": {
+              "name": "古代美洲与亚洲艺术",
+              "description": "探索奥尔梅克、玛雅、中国青铜时代和印度河流域文明的艺术传统",
+              "keyConcepts": [
+                "奥尔梅克巨石头像",
+                "玛雅壁画",
+                "中国青铜器",
+                "印度河流域印章"
+              ]
+            },
+            "es": {
+              "name": "Arte de la América antigua y Asia",
+              "description": "Explore las tradiciones artísticas de los olmecas, los mayas, la Edad del Bronce china y las civilizaciones del valle del Indo",
+              "keyConcepts": [
+                "Cabezas olmecas",
+                "Murales mayas",
+                "Bronces chinos",
+                "Sellos del Valle del Indo"
+              ]
+            },
+            "de": {
+              "name": "Kunst des antiken Amerika und Asiens",
+              "description": "Entdecken Sie die Kunsttraditionen der Maya, Inka sowie früher asiatischer Hochkulturen",
+              "keyConcepts": [
+                "Olmeken-Köpfe",
+                "Maya-Wandmalereien",
+                "Chinesische Bronzen",
+                "Indus-Tal-Siegel"
+              ]
+            },
+            "fr": {
+              "name": "Art et architecture romains",
+              "description": "Les innovations romaines en matière de voûtes, d'aqueducs et de bustes réalistes qui ont étendu la tradition artistique gréco-romaine à travers un vaste empire",
+              "keyConcepts": [
+                "Têtes olmèques",
+                "Peintures murales mayas",
+                "Bronzes chinois",
+                "Sceaux de la vallée de l'Indus"
+              ]
+            },
+            "ja": {
+              "name": "エーゲ海文明の美術",
+              "description": "ミノア文明とミケーネ文明のフレスコ画、陶器、宮殿建築を探究する",
+              "keyConcepts": [
+                "オルメカの巨石頭像",
+                "マヤの壁画",
+                "中国の青銅器",
+                "インダス文明の印章"
+              ]
+            },
+            "cs": {
+              "name": "Umění starověké Ameriky a Asie",
+              "description": "Prozkoumejte umělecké tradice Olméků, Mayů, čínské doby bronzové a civilizace údolí Indu",
+              "keyConcepts": [
+                "Olmécké hlavy",
+                "Mayské nástěnné malby",
+                "Čínské bronzy",
+                "Pečetě z údolí Indu"
+              ]
+            },
+            "hi": {
+              "name": "प्राचीन अमेरिका और एशिया की कला",
+              "description": "मेसोअमेरिकी, दक्षिण अमेरिकी और प्राचीन एशियाई सभ्यताओं की कला का अन्वेषण करें",
+              "keyConcepts": [
+                "ओल्मेक शीर्ष",
+                "माया भित्तिचित्र",
+                "चीनी कांस्य",
+                "सिंधु घाटी मुहरें"
+              ]
+            },
+            "ar": {
+              "name": "فنون الأمريكتين القديمة وآسيا",
+              "description": "اكتشف التقاليد الفنية لحضارات المايا والأزتك والإنكا إلى جانب الفن البوذي المبكر وفنون وادي السند والفن الصيني.",
+              "keyConcepts": [
+                "رؤوس الأولمك",
+                "جداريات المايا",
+                "البرونزيات الصينية",
+                "أختام وادي السند"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Olmec heads",
+            "Maya murals",
+            "Chinese bronzes",
+            "Indus Valley seals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classical-and-medieval-art",
+      "translations": {
+        "en": {
+          "name": "Classical & Medieval Art",
+          "description": "Trace artistic developments from Greek and Roman ideals of beauty through the spiritual art of the Byzantine and Gothic periods"
+        },
+        "ru": {
+          "name": "Классическое и средневековое искусство",
+          "description": "Проследите развитие искусства от греческих и римских идеалов красоты до духовного искусства византийского и готического периодов"
+        },
+        "zh": {
+          "name": "古典与中世纪艺术",
+          "description": "追溯从希腊罗马美的理想到拜占庭和哥特时期精神性艺术的发展历程"
+        },
+        "es": {
+          "name": "Arte clásico y medieval",
+          "description": "Siga el desarrollo artístico desde los ideales de belleza griegos y romanos hasta el arte espiritual de los períodos bizantino y gótico"
+        },
+        "de": {
+          "name": "Klassische und mittelalterliche Kunst",
+          "description": "Von der griechisch-römischen Antike über Byzanz bis zur Gotik – die Grundlagen europäischer Kunsttradition"
+        },
+        "fr": {
+          "name": "Art médiéval et byzantin",
+          "description": "Explorez un millénaire de création visuelle, de l'iconographie byzantine aux cathédrales gothiques, où la foi a façonné chaque image"
+        },
+        "ja": {
+          "name": "古典美術：ギリシア・ローマ",
+          "description": "古代ギリシアとローマの彫刻、建築、陶器に表れた美の理想と技術革新を学ぶ"
+        },
+        "cs": {
+          "name": "Antické a středověké umění",
+          "description": "Sledujte umělecký vývoj od řeckých a římských ideálů krásy přes duchovní umění byzantského a gotického období"
+        },
+        "hi": {
+          "name": "शास्त्रीय और मध्यकालीन कला",
+          "description": "ग्रीक, रोमन, बाइज़ेंटाइन और गॉथिक कला तथा वास्तुकला का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الفن الكلاسيكي والقروسطي",
+          "description": "تتبّع تطور الفن من المثالية اليونانية والعظمة الرومانية عبر الروحانية البيزنطية إلى الأساليب الرومانسكية والقوطية في أوروبا القروسطية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "greek-art-and-architecture",
+          "translations": {
+            "en": {
+              "name": "Greek Art & Architecture",
+              "description": "Study the ideals of Greek art including the classical orders, contrapposto sculpture, and the Parthenon",
+              "keyConcepts": [
+                "Parthenon",
+                "Contrapposto",
+                "Classical orders",
+                "Idealized form",
+                "Phidias"
+              ]
+            },
+            "ru": {
+              "name": "Греческое искусство и архитектура",
+              "description": "Изучите идеалы греческого искусства, включая классические ордера, скульптуру контрапоста и Парфенон",
+              "keyConcepts": [
+                "Парфенон",
+                "Контрапост",
+                "Классические ордера",
+                "Идеализированная форма",
+                "Фидий"
+              ]
+            },
+            "zh": {
+              "name": "希腊艺术与建筑",
+              "description": "研究希腊艺术理想，包括古典柱式、对立式站姿雕塑和帕特农神庙",
+              "keyConcepts": [
+                "帕特农神庙",
+                "对立式站姿",
+                "古典柱式",
+                "理想化形体",
+                "菲迪亚斯"
+              ]
+            },
+            "es": {
+              "name": "Arte y arquitectura griegos",
+              "description": "Estudie los ideales del arte griego, incluyendo los órdenes clásicos, la escultura en contrapposto y el Partenón",
+              "keyConcepts": [
+                "Partenón",
+                "Contrapposto",
+                "Órdenes clásicos",
+                "Forma idealizada",
+                "Fidias"
+              ]
+            },
+            "de": {
+              "name": "Griechische Kunst und Architektur",
+              "description": "Studieren Sie die Tempel, Skulpturen und Vasenmalerei des antiken Griechenlands",
+              "keyConcepts": [
+                "Parthenon",
+                "Kontrapost",
+                "Klassische Säulenordnungen",
+                "Idealisierte Form",
+                "Phidias"
+              ]
+            },
+            "fr": {
+              "name": "Art et iconographie byzantins",
+              "description": "La tradition visuelle de Byzance : mosaïques dorées, icônes et conventions théologiques strictes qui ont guidé la représentation du sacré pendant des siècles",
+              "keyConcepts": [
+                "Parthénon",
+                "Contrapposto",
+                "Ordres classiques",
+                "Forme idéalisée",
+                "Phidias"
+              ]
+            },
+            "ja": {
+              "name": "ギリシア彫刻の変遷",
+              "description": "アルカイック期からヘレニズム期までのギリシア彫刻の様式的発展を辿る",
+              "keyConcepts": [
+                "パルテノン神殿",
+                "コントラポスト",
+                "古典オーダー",
+                "理想化された形体",
+                "フェイディアス"
+              ]
+            },
+            "cs": {
+              "name": "Řecké umění a architektura",
+              "description": "Studujte ideály řeckého umění včetně klasických sloupových řádů, kontrapostu v sochařství a Parthenonu",
+              "keyConcepts": [
+                "Parthenón",
+                "Kontrapost",
+                "Klasické řády",
+                "Idealizovaná forma",
+                "Feidiás"
+              ]
+            },
+            "hi": {
+              "name": "ग्रीक कला और वास्तुकला",
+              "description": "ग्रीक मूर्तिकला, मिट्टी के बर्तन और वास्तुकला में शास्त्रीय आदर्शों का अन्वेषण करें",
+              "keyConcepts": [
+                "पार्थेनन",
+                "कॉन्ट्रापोस्टो",
+                "शास्त्रीय स्तंभ शैलियाँ",
+                "आदर्शीकृत रूप",
+                "फ़ीडियास"
+              ]
+            },
+            "ar": {
+              "name": "الفن والعمارة اليونانية",
+              "description": "ادرس تطور الفن اليوناني من الأسلوب الهندسي إلى الكلاسيكي والهلنستي بما في ذلك النحت والفخار والأعمدة المعمارية.",
+              "keyConcepts": [
+                "البارثينون",
+                "الكونترابوستو",
+                "الطرز المعمارية الكلاسيكية",
+                "الشكل المثالي",
+                "فيدياس"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Parthenon",
+            "Contrapposto",
+            "Classical orders",
+            "Idealized form",
+            "Phidias"
+          ]
+        },
+        {
+          "id": "roman-art",
+          "translations": {
+            "en": {
+              "name": "Roman Art",
+              "description": "Examine Roman contributions to art including portraiture, architectural engineering, mosaics, and wall painting",
+              "keyConcepts": [
+                "Colosseum",
+                "Roman portraiture",
+                "Pompeii frescoes",
+                "Triumphal arch",
+                "Pantheon"
+              ]
+            },
+            "ru": {
+              "name": "Римское искусство",
+              "description": "Рассмотрите вклад Рима в искусство, включая портретную живопись, архитектурную инженерию, мозаики и настенную роспись",
+              "keyConcepts": [
+                "Колизей",
+                "Римский портрет",
+                "Фрески Помпеев",
+                "Триумфальная арка",
+                "Пантеон"
+              ]
+            },
+            "zh": {
+              "name": "罗马艺术",
+              "description": "考察罗马对艺术的贡献，包括肖像画、建筑工程、马赛克和壁画",
+              "keyConcepts": [
+                "罗马斗兽场",
+                "罗马肖像",
+                "庞贝壁画",
+                "凯旋门",
+                "万神殿"
+              ]
+            },
+            "es": {
+              "name": "Arte romano",
+              "description": "Examine las contribuciones de Roma al arte, incluyendo el retrato, la ingeniería arquitectónica, los mosaicos y la pintura mural",
+              "keyConcepts": [
+                "Coliseo",
+                "Retrato romano",
+                "Frescos de Pompeya",
+                "Arco de triunfo",
+                "Panteón"
+              ]
+            },
+            "de": {
+              "name": "Römische Kunst",
+              "description": "Entdecken Sie die Architektur, Porträtkunst und Wandmalerei des Römischen Reiches",
+              "keyConcepts": [
+                "Kolosseum",
+                "Römische Porträtkunst",
+                "Fresken von Pompeji",
+                "Triumphbogen",
+                "Pantheon"
+              ]
+            },
+            "fr": {
+              "name": "Art celtique et des migrations",
+              "description": "Les entrelacs, l'orfèvrerie et les manuscrits enluminés créés par les peuples celtiques, anglo-saxons et germaniques durant le haut Moyen Âge",
+              "keyConcepts": [
+                "Colisée",
+                "Portrait romain",
+                "Fresques de Pompéi",
+                "Arc de triomphe",
+                "Panthéon"
+              ]
+            },
+            "ja": {
+              "name": "ギリシア建築",
+              "description": "パルテノン神殿に代表されるドーリア式・イオニア式・コリント式の柱頭と神殿建築を学ぶ",
+              "keyConcepts": [
+                "コロッセオ",
+                "ローマの肖像彫刻",
+                "ポンペイのフレスコ画",
+                "凱旋門",
+                "パンテオン"
+              ]
+            },
+            "cs": {
+              "name": "Římské umění",
+              "description": "Prozkoumejte římský přínos umění včetně portrétní tvorby, stavebního inženýrství, mozaik a nástěnné malby",
+              "keyConcepts": [
+                "Koloseum",
+                "Římská portrétní tvorba",
+                "Pompejské fresky",
+                "Triumfální oblouk",
+                "Pantheon"
+              ]
+            },
+            "hi": {
+              "name": "रोमन कला",
+              "description": "रोमन कला और वास्तुकला में यथार्थवाद, इंजीनियरिंग और शाही प्रचार को समझें",
+              "keyConcepts": [
+                "कोलोसियम",
+                "रोमन चित्रण",
+                "पोम्पेई भित्तिचित्र",
+                "विजय तोरण",
+                "पैन्थियन"
+              ]
+            },
+            "ar": {
+              "name": "الفن الروماني",
+              "description": "استكشف الإنجازات الفنية الرومانية في فن البورتريه والفسيفساء والعمارة كالكولوسيوم والبانثيون.",
+              "keyConcepts": [
+                "الكولوسيوم",
+                "فن البورتريه الروماني",
+                "جداريات بومبي",
+                "قوس النصر",
+                "البانثيون"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Colosseum",
+            "Roman portraiture",
+            "Pompeii frescoes",
+            "Triumphal arch",
+            "Pantheon"
+          ]
+        },
+        {
+          "id": "byzantine-art",
+          "translations": {
+            "en": {
+              "name": "Byzantine Art",
+              "description": "Explore the iconic art of the Eastern Roman Empire, including mosaics, icons, and the Hagia Sophia",
+              "keyConcepts": [
+                "Hagia Sophia",
+                "Icons",
+                "Mosaics",
+                "Gold ground",
+                "Iconoclasm"
+              ]
+            },
+            "ru": {
+              "name": "Византийское искусство",
+              "description": "Исследуйте иконическое искусство Восточной Римской империи, включая мозаики, иконы и Святую Софию",
+              "keyConcepts": [
+                "Собор Святой Софии",
+                "Иконы",
+                "Мозаики",
+                "Золотой фон",
+                "Иконоборчество"
+              ]
+            },
+            "zh": {
+              "name": "拜占庭艺术",
+              "description": "探索东罗马帝国的标志性艺术，包括马赛克、圣像画和圣索菲亚大教堂",
+              "keyConcepts": [
+                "圣索菲亚大教堂",
+                "圣像",
+                "马赛克镶嵌画",
+                "金色背景",
+                "圣像破坏运动"
+              ]
+            },
+            "es": {
+              "name": "Arte bizantino",
+              "description": "Explore el arte icónico del Imperio romano de Oriente, incluyendo los mosaicos, los íconos y Santa Sofía",
+              "keyConcepts": [
+                "Santa Sofía",
+                "Iconos",
+                "Mosaicos",
+                "Fondo dorado",
+                "Iconoclasia"
+              ]
+            },
+            "de": {
+              "name": "Byzantinische Kunst",
+              "description": "Erkunden Sie die Ikonen, Mosaiken und sakrale Architektur des Byzantinischen Reiches",
+              "keyConcepts": [
+                "Hagia Sophia",
+                "Ikonen",
+                "Mosaike",
+                "Goldgrund",
+                "Ikonoklasmus"
+              ]
+            },
+            "fr": {
+              "name": "Art roman",
+              "description": "L'architecture à voûtes en berceau, les tympans sculptés et les fresques des églises romanes qui ont diffusé des récits bibliques visuels à travers l'Europe",
+              "keyConcepts": [
+                "Sainte-Sophie",
+                "Icônes",
+                "Mosaïques",
+                "Fond d'or",
+                "Iconoclasme"
+              ]
+            },
+            "ja": {
+              "name": "ギリシア陶器と絵画",
+              "description": "黒絵式・赤絵式陶器に描かれた神話世界と日常生活の表現を探る",
+              "keyConcepts": [
+                "ハギア・ソフィア",
+                "イコン",
+                "モザイク",
+                "金地",
+                "聖像破壊運動"
+              ]
+            },
+            "cs": {
+              "name": "Byzantské umění",
+              "description": "Prozkoumejte ikonické umění Východořímské říše, včetně mozaik, ikon a chrámu Hagia Sofia",
+              "keyConcepts": [
+                "Hagia Sofia",
+                "Ikony",
+                "Mozaiky",
+                "Zlaté pozadí",
+                "Ikonoklasmus"
+              ]
+            },
+            "hi": {
+              "name": "बाइज़ेंटाइन कला",
+              "description": "बाइज़ेंटाइन मोज़ेक, आइकन और धार्मिक कला की परंपरा को समझें",
+              "keyConcepts": [
+                "हागिया सोफ़िया",
+                "प्रतिमाएँ",
+                "मोज़ेक",
+                "स्वर्ण पृष्ठभूमि",
+                "मूर्तिभंजन"
+              ]
+            },
+            "ar": {
+              "name": "الفن البيزنطي",
+              "description": "تعرّف على الأيقونات البيزنطية والفسيفساء وكنيسة آيا صوفيا والتأثير اللاهوتي على الفن البيزنطي.",
+              "keyConcepts": [
+                "آيا صوفيا",
+                "الأيقونات",
+                "الفسيفساء",
+                "الخلفية الذهبية",
+                "تحطيم الأيقونات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Hagia Sophia",
+            "Icons",
+            "Mosaics",
+            "Gold ground",
+            "Iconoclasm"
+          ]
+        },
+        {
+          "id": "romanesque-art",
+          "translations": {
+            "en": {
+              "name": "Romanesque Art",
+              "description": "Study the heavy stone architecture, tympanum sculptures, and illuminated manuscripts of the early medieval period",
+              "keyConcepts": [
+                "Round arches",
+                "Tympanum sculpture",
+                "Illuminated manuscripts",
+                "Pilgrimage churches"
+              ]
+            },
+            "ru": {
+              "name": "Романское искусство",
+              "description": "Изучите массивную каменную архитектуру, тимпанные скульптуры и иллюминированные рукописи раннего Средневековья",
+              "keyConcepts": [
+                "Полуциркульные арки",
+                "Тимпанная скульптура",
+                "Иллюминированные рукописи",
+                "Паломнические церкви"
+              ]
+            },
+            "zh": {
+              "name": "罗马式艺术",
+              "description": "研究中世纪早期的厚重石建筑、山花浮雕和泥金装饰手抄本",
+              "keyConcepts": [
+                "半圆拱",
+                "山墙雕塑",
+                "彩饰手抄本",
+                "朝圣教堂"
+              ]
+            },
+            "es": {
+              "name": "Arte románico",
+              "description": "Estudie la arquitectura de piedra maciza, las esculturas de tímpano y los manuscritos iluminados del período medieval temprano",
+              "keyConcepts": [
+                "Arcos de medio punto",
+                "Escultura de tímpano",
+                "Manuscritos iluminados",
+                "Iglesias de peregrinación"
+              ]
+            },
+            "de": {
+              "name": "Romanische Kunst",
+              "description": "Untersuchen Sie die Kirchenarchitektur, Skulptur und Buchmalerei der Romanik",
+              "keyConcepts": [
+                "Rundbögen",
+                "Tympanonplastik",
+                "Buchmalerei",
+                "Pilgerkirchen"
+              ]
+            },
+            "fr": {
+              "name": "Art gothique et cathédrales",
+              "description": "Les innovations structurelles de l'arc brisé, de la voûte sur croisée d'ogives et des vitraux qui ont élevé les cathédrales gothiques vers la lumière",
+              "keyConcepts": [
+                "Arcs en plein cintre",
+                "Sculpture de tympan",
+                "Manuscrits enluminés",
+                "Églises de pèlerinage"
+              ]
+            },
+            "ja": {
+              "name": "ローマ美術と建築",
+              "description": "コロッセオ、凱旋門、フレスコ画など、ローマ帝国の芸術的遺産を学ぶ",
+              "keyConcepts": [
+                "半円アーチ",
+                "ティンパヌム彫刻",
+                "装飾写本",
+                "巡礼教会"
+              ]
+            },
+            "cs": {
+              "name": "Románské umění",
+              "description": "Studujte masivní kamennou architekturu, tympanony a iluminované rukopisy raného středověku",
+              "keyConcepts": [
+                "Půlkruhové oblouky",
+                "Tympanon",
+                "Iluminované rukopisy",
+                "Poutní kostely"
+              ]
+            },
+            "hi": {
+              "name": "रोमनस्क कला",
+              "description": "रोमनस्क वास्तुकला, मूर्तिकला और पांडुलिपि प्रकाशन का अन्वेषण करें",
+              "keyConcepts": [
+                "गोल मेहराब",
+                "टिम्पेनम मूर्तिकला",
+                "चित्रित पांडुलिपियाँ",
+                "तीर्थयात्रा गिरजाघर"
+              ]
+            },
+            "ar": {
+              "name": "الفن الرومانسكي",
+              "description": "ادرس العمارة والنحت الرومانسكي بما في ذلك الكنائس ذات الأقبية نصف الدائرية والنقوش البارزة والمخطوطات المزخرفة.",
+              "keyConcepts": [
+                "الأقواس المستديرة",
+                "نحت الطبلة",
+                "المخطوطات المزخرفة",
+                "كنائس الحج"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Round arches",
+            "Tympanum sculpture",
+            "Illuminated manuscripts",
+            "Pilgrimage churches"
+          ]
+        },
+        {
+          "id": "gothic-art-and-architecture",
+          "translations": {
+            "en": {
+              "name": "Gothic Art & Architecture",
+              "description": "Discover the soaring cathedrals, stained glass, and sculptural programs that define the Gothic period",
+              "keyConcepts": [
+                "Pointed arches",
+                "Flying buttresses",
+                "Stained glass",
+                "Notre-Dame de Paris",
+                "Chartres Cathedral"
+              ]
+            },
+            "ru": {
+              "name": "Готическое искусство и архитектура",
+              "description": "Откройте устремлённые ввысь соборы, витражи и скульптурные программы, определяющие готический период",
+              "keyConcepts": [
+                "Стрельчатые арки",
+                "Аркбутаны",
+                "Витражи",
+                "Собор Парижской Богоматери",
+                "Шартрский собор"
+              ]
+            },
+            "zh": {
+              "name": "哥特式艺术与建筑",
+              "description": "了解定义哥特时期的高耸大教堂、彩色玻璃窗和雕塑装饰方案",
+              "keyConcepts": [
+                "尖拱",
+                "飞扶壁",
+                "彩色玻璃",
+                "巴黎圣母院",
+                "沙特尔大教堂"
+              ]
+            },
+            "es": {
+              "name": "Arte y arquitectura góticos",
+              "description": "Descubra las catedrales elevadas, los vitrales y los programas escultóricos que definen el período gótico",
+              "keyConcepts": [
+                "Arcos ojivales",
+                "Arbotantes",
+                "Vidrieras",
+                "Notre-Dame de París",
+                "Catedral de Chartres"
+              ]
+            },
+            "de": {
+              "name": "Gotische Kunst und Architektur",
+              "description": "Bestaunen Sie die Kathedralen, Glasfenster und Tafelmalerei der Gotik",
+              "keyConcepts": [
+                "Spitzbögen",
+                "Strebepfeiler",
+                "Glasmalerei",
+                "Notre-Dame de Paris",
+                "Kathedrale von Chartres"
+              ]
+            },
+            "fr": {
+              "name": "Art islamique médiéval",
+              "description": "Les motifs géométriques, les arabesques et la calligraphie qui ornent les mosquées, les palais et les manuscrits enluminés de la civilisation islamique",
+              "keyConcepts": [
+                "Arcs brisés",
+                "Arcs-boutants",
+                "Vitraux",
+                "Notre-Dame de Paris",
+                "Cathédrale de Chartres"
+              ]
+            },
+            "ja": {
+              "name": "ポンペイとモザイク芸術",
+              "description": "ポンペイ遺跡のフレスコ画とローマ帝国全土に広がったモザイク芸術を探究する",
+              "keyConcepts": [
+                "尖頭アーチ",
+                "フライング・バットレス",
+                "ステンドグラス",
+                "ノートルダム大聖堂",
+                "シャルトル大聖堂"
+              ]
+            },
+            "cs": {
+              "name": "Gotické umění a architektura",
+              "description": "Objevte vznosné katedrály, vitráže a sochařské programy, které definují gotické období",
+              "keyConcepts": [
+                "Lomené oblouky",
+                "Opěrné oblouky",
+                "Vitráže",
+                "Notre-Dame v Paříži",
+                "Katedrála v Chartres"
+              ]
+            },
+            "hi": {
+              "name": "गॉथिक कला और वास्तुकला",
+              "description": "गॉथिक कैथेड्रल, रंगीन काँच की खिड़कियों और मूर्तिकला का अध्ययन करें",
+              "keyConcepts": [
+                "नुकीले मेहराब",
+                "उड़ते बट्रेस",
+                "रंगीन काँच",
+                "नोट्र-डेम द पैरिस",
+                "शार्त्र गिरजाघर"
+              ]
+            },
+            "ar": {
+              "name": "الفن والعمارة القوطية",
+              "description": "استكشف الكاتدرائيات القوطية بأقواسها المدببة ودعاماتها الطائرة ونوافذها الزجاجية الملونة كعناصر مميزة لهذا الأسلوب.",
+              "keyConcepts": [
+                "الأقواس المدببة",
+                "الدعامات الطائرة",
+                "الزجاج المعشّق",
+                "نوتردام دو باري",
+                "كاتدرائية شارتر"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Pointed arches",
+            "Flying buttresses",
+            "Stained glass",
+            "Notre-Dame de Paris",
+            "Chartres Cathedral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance-and-baroque",
+      "translations": {
+        "en": {
+          "name": "Renaissance & Baroque",
+          "description": "Witness the rebirth of classical ideals in the Renaissance and the dramatic grandeur of the Baroque across Europe"
+        },
+        "ru": {
+          "name": "Ренессанс и барокко",
+          "description": "Станьте свидетелем возрождения классических идеалов в эпоху Ренессанса и драматического величия барокко в Европе"
+        },
+        "zh": {
+          "name": "文艺复兴与巴洛克",
+          "description": "见证文艺复兴时期古典理想的重生以及巴洛克在整个欧洲的戏剧性宏伟"
+        },
+        "es": {
+          "name": "Renacimiento y Barroco",
+          "description": "Sea testigo del renacer de los ideales clásicos en el Renacimiento y la grandiosidad dramática del Barroco en toda Europa"
+        },
+        "de": {
+          "name": "Renaissance und Barock",
+          "description": "Erleben Sie die Wiedergeburt der Antike und die dramatische Kunst des Barockzeitalters"
+        },
+        "fr": {
+          "name": "La Renaissance",
+          "description": "Assistez à la renaissance de l'idéalisme classique à travers la perspective, l'anatomie et le génie de maîtres comme Léonard de Vinci, Michel-Ange et Raphaël"
+        },
+        "ja": {
+          "name": "中世美術",
+          "description": "ビザンツ帝国のイコンからゴシック大聖堂まで、信仰と芸術が融合した中世の視覚文化を学ぶ"
+        },
+        "cs": {
+          "name": "Renesance a baroko",
+          "description": "Staňte se svědky znovuzrození klasických ideálů v renesanci a dramatické velkoleposti baroka napříč Evropou"
+        },
+        "hi": {
+          "name": "पुनर्जागरण और बारोक",
+          "description": "पुनर्जागरण मानववाद से बारोक नाटकीयता तक, यूरोपीय कला के स्वर्ण युग का अध्ययन करें"
+        },
+        "ar": {
+          "name": "عصر النهضة والباروك",
+          "description": "تعمّق في الابتكارات الفنية لعصر النهضة في إيطاليا وشمال أوروبا ثم الأسلوب الباروكي الدرامي والعصر الذهبي الهولندي"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "early-renaissance",
+          "translations": {
+            "en": {
+              "name": "Early Renaissance",
+              "description": "Study the innovations of Brunelleschi, Masaccio, and Botticelli that launched the artistic revolution in Florence",
+              "keyConcepts": [
+                "Linear perspective",
+                "Brunelleschi",
+                "Masaccio",
+                "Botticelli",
+                "Humanism"
+              ]
+            },
+            "ru": {
+              "name": "Раннее Возрождение",
+              "description": "Изучите новаторство Брунеллески, Мазаччо и Боттичелли, положившее начало художественной революции во Флоренции",
+              "keyConcepts": [
+                "Линейная перспектива",
+                "Брунеллески",
+                "Мазаччо",
+                "Боттичелли",
+                "Гуманизм"
+              ]
+            },
+            "zh": {
+              "name": "早期文艺复兴",
+              "description": "研究布鲁内莱斯基、马萨乔和波提切利发起佛罗伦萨艺术革命的创新",
+              "keyConcepts": [
+                "线性透视",
+                "布鲁内莱斯基",
+                "马萨乔",
+                "波提切利",
+                "人文主义"
+              ]
+            },
+            "es": {
+              "name": "Renacimiento temprano",
+              "description": "Estudie las innovaciones de Brunelleschi, Masaccio y Botticelli que iniciaron la revolución artística en Florencia",
+              "keyConcepts": [
+                "Perspectiva lineal",
+                "Brunelleschi",
+                "Masaccio",
+                "Botticelli",
+                "Humanismo"
+              ]
+            },
+            "de": {
+              "name": "Frührenaissance",
+              "description": "Verfolgen Sie die Anfänge der Renaissance mit Giotto, Masaccio und Brunelleschi",
+              "keyConcepts": [
+                "Linearperspektive",
+                "Brunelleschi",
+                "Masaccio",
+                "Botticelli",
+                "Humanismus"
+              ]
+            },
+            "fr": {
+              "name": "La première Renaissance en Italie",
+              "description": "L'essor de l'humanisme à Florence avec la perspective linéaire de Brunelleschi, la sculpture de Donatello et les fresques de Masaccio qui ont ouvert la voie",
+              "keyConcepts": [
+                "Perspective linéaire",
+                "Brunelleschi",
+                "Masaccio",
+                "Botticelli",
+                "Humanisme"
+              ]
+            },
+            "ja": {
+              "name": "初期キリスト教美術",
+              "description": "カタコンベの壁画やバシリカ建築に見る初期キリスト教の芸術表現を学ぶ",
+              "keyConcepts": [
+                "線遠近法",
+                "ブルネレスキ",
+                "マザッチオ",
+                "ボッティチェッリ",
+                "人文主義"
+              ]
+            },
+            "cs": {
+              "name": "Raná renesance",
+              "description": "Studujte inovace Brunelleschiho, Masaccia a Botticelliho, které zahájily uměleckou revoluci ve Florencii",
+              "keyConcepts": [
+                "Lineární perspektiva",
+                "Brunelleschi",
+                "Masaccio",
+                "Botticelli",
+                "Humanismus"
+              ]
+            },
+            "hi": {
+              "name": "प्रारंभिक पुनर्जागरण",
+              "description": "फ्लोरेंस में कलात्मक नवाचार और परिप्रेक्ष्य की खोज को समझें",
+              "keyConcepts": [
+                "रैखिक परिप्रेक्ष्य",
+                "ब्रुनेलेस्की",
+                "मसाच्चो",
+                "बोत्तिचेल्ली",
+                "मानवतावाद"
+              ]
+            },
+            "ar": {
+              "name": "النهضة المبكرة",
+              "description": "ادرس رواد النهضة المبكرة في فلورنسا بما في ذلك جيوتو وبرونليسكي وماساتشيو واكتشاف المنظور الخطي.",
+              "keyConcepts": [
+                "المنظور الخطي",
+                "برونليسكي",
+                "مازاتشو",
+                "بوتيتشيلي",
+                "النزعة الإنسانية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Linear perspective",
+            "Brunelleschi",
+            "Masaccio",
+            "Botticelli",
+            "Humanism"
+          ]
+        },
+        {
+          "id": "high-renaissance",
+          "translations": {
+            "en": {
+              "name": "High Renaissance",
+              "description": "Explore the masterworks of Leonardo da Vinci, Michelangelo, and Raphael at the peak of Renaissance achievement",
+              "keyConcepts": [
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Raphael",
+                "Sistine Chapel",
+                "Mona Lisa",
+                "Sfumato"
+              ]
+            },
+            "ru": {
+              "name": "Высокое Возрождение",
+              "description": "Исследуйте шедевры Леонардо да Винчи, Микеланджело и Рафаэля на вершине достижений Ренессанса",
+              "keyConcepts": [
+                "Леонардо да Винчи",
+                "Микеланджело",
+                "Рафаэль",
+                "Сикстинская капелла",
+                "Мона Лиза",
+                "Сфумато"
+              ]
+            },
+            "zh": {
+              "name": "盛期文艺复兴",
+              "description": "探索文艺复兴成就巅峰时期达·芬奇、米开朗基罗和拉斐尔的杰作",
+              "keyConcepts": [
+                "列奥纳多·达·芬奇",
+                "米开朗基罗",
+                "拉斐尔",
+                "西斯廷教堂",
+                "蒙娜丽莎",
+                "晕涂法"
+              ]
+            },
+            "es": {
+              "name": "Alto Renacimiento",
+              "description": "Explore las obras maestras de Leonardo da Vinci, Miguel Ángel y Rafael en la cumbre del logro renacentista",
+              "keyConcepts": [
+                "Leonardo da Vinci",
+                "Miguel Ángel",
+                "Rafael",
+                "Capilla Sixtina",
+                "Mona Lisa",
+                "Sfumato"
+              ]
+            },
+            "de": {
+              "name": "Hochrenaissance",
+              "description": "Studieren Sie die Meisterwerke von Leonardo, Michelangelo und Raffael",
+              "keyConcepts": [
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Raffael",
+                "Sixtinische Kapelle",
+                "Mona Lisa",
+                "Sfumato"
+              ]
+            },
+            "fr": {
+              "name": "La Haute Renaissance",
+              "description": "L'apogée de l'accomplissement artistique avec La Joconde de Léonard, le plafond de la Chapelle Sixtine de Michel-Ange et L'École d'Athènes de Raphaël",
+              "keyConcepts": [
+                "Léonard de Vinci",
+                "Michel-Ange",
+                "Raphaël",
+                "Chapelle Sixtine",
+                "La Joconde",
+                "Sfumato"
+              ]
+            },
+            "ja": {
+              "name": "ビザンツ美術",
+              "description": "ハギア・ソフィア、モザイク、イコンに代表されるビザンツ美術の特質を探る",
+              "keyConcepts": [
+                "レオナルド・ダ・ヴィンチ",
+                "ミケランジェロ",
+                "ラファエロ",
+                "システィーナ礼拝堂",
+                "モナ・リザ",
+                "スフマート"
+              ]
+            },
+            "cs": {
+              "name": "Vrcholná renesance",
+              "description": "Prozkoumejte mistrovská díla Leonarda da Vinciho, Michelangela a Rafaela na vrcholu renesančních úspěchů",
+              "keyConcepts": [
+                "Leonardo da Vinci",
+                "Michelangelo",
+                "Rafael",
+                "Sixtinská kaple",
+                "Mona Lisa",
+                "Sfumato"
+              ]
+            },
+            "hi": {
+              "name": "उच्च पुनर्जागरण",
+              "description": "लियोनार्दो, माइकलएंजेलो और राफेल की उत्कृष्ट कृतियों का अध्ययन करें",
+              "keyConcepts": [
+                "लियोनार्दो दा विंची",
+                "माइकलएंजेलो",
+                "राफ़ेल",
+                "सिस्टिन चैपल",
+                "मोना लिसा",
+                "स्फ़ूमातो"
+              ]
+            },
+            "ar": {
+              "name": "النهضة العليا",
+              "description": "حلّل روائع ليوناردو دافنشي ومايكل أنجلو ورافائيل التي تمثل ذروة مُثُل عصر النهضة في التوازن والانسجام.",
+              "keyConcepts": [
+                "ليوناردو دا فينشي",
+                "مايكل أنجلو",
+                "رافائيل",
+                "كنيسة سيستينا",
+                "الموناليزا",
+                "السفوماتو"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Leonardo da Vinci",
+            "Michelangelo",
+            "Raphael",
+            "Sistine Chapel",
+            "Mona Lisa",
+            "Sfumato"
+          ]
+        },
+        {
+          "id": "northern-renaissance",
+          "translations": {
+            "en": {
+              "name": "Northern Renaissance",
+              "description": "Discover the meticulous oil painting techniques of Van Eyck, Bosch, and Durer north of the Alps",
+              "keyConcepts": [
+                "Jan van Eyck",
+                "Hieronymus Bosch",
+                "Albrecht Durer",
+                "Oil painting",
+                "Symbolism"
+              ]
+            },
+            "ru": {
+              "name": "Северное Возрождение",
+              "description": "Откройте тщательные техники масляной живописи Ван Эйка, Босха и Дюрера к северу от Альп",
+              "keyConcepts": [
+                "Ян ван Эйк",
+                "Иероним Босх",
+                "Альбрехт Дюрер",
+                "Масляная живопись",
+                "Символизм"
+              ]
+            },
+            "zh": {
+              "name": "北方文艺复兴",
+              "description": "发现阿尔卑斯山以北凡·艾克、博斯和丢勒精细的油画技法",
+              "keyConcepts": [
+                "扬·凡·艾克",
+                "耶罗尼米斯·博斯",
+                "阿尔布雷特·丢勒",
+                "油画",
+                "象征主义"
+              ]
+            },
+            "es": {
+              "name": "Renacimiento nórdico",
+              "description": "Descubra las meticulosas técnicas de pintura al óleo de Van Eyck, El Bosco y Durero al norte de los Alpes",
+              "keyConcepts": [
+                "Jan van Eyck",
+                "El Bosco",
+                "Alberto Durero",
+                "Pintura al óleo",
+                "Simbolismo"
+              ]
+            },
+            "de": {
+              "name": "Nördliche Renaissance",
+              "description": "Entdecken Sie die detailreiche Malerei von van Eyck, Dürer und Holbein",
+              "keyConcepts": [
+                "Jan van Eyck",
+                "Hieronymus Bosch",
+                "Albrecht Dürer",
+                "Ölmalerei",
+                "Symbolismus"
+              ]
+            },
+            "fr": {
+              "name": "La Renaissance nordique",
+              "description": "Le réalisme minutieux de Van Eyck, Dürer et Bruegel, où la peinture à l'huile, la gravure et les scènes de genre ont prospéré dans le Nord de l'Europe",
+              "keyConcepts": [
+                "Jan van Eyck",
+                "Jérôme Bosch",
+                "Albrecht Dürer",
+                "Peinture à l'huile",
+                "Symbolisme"
+              ]
+            },
+            "ja": {
+              "name": "ロマネスク美術",
+              "description": "厚い壁と半円アーチを特徴とするロマネスク建築と彫刻装飾を学ぶ",
+              "keyConcepts": [
+                "ヤン・ファン・エイク",
+                "ヒエロニムス・ボス",
+                "アルブレヒト・デューラー",
+                "油彩画",
+                "象徴主義"
+              ]
+            },
+            "cs": {
+              "name": "Severní renesance",
+              "description": "Objevte pečlivé techniky olejomalby Van Eycka, Bosche a Dürera severně od Alp",
+              "keyConcepts": [
+                "Jan van Eyck",
+                "Hieronymus Bosch",
+                "Albrecht Dürer",
+                "Olejomalba",
+                "Symbolismus"
+              ]
+            },
+            "hi": {
+              "name": "उत्तरी पुनर्जागरण",
+              "description": "फ्लेमिश और जर्मन कलाकारों के यथार्थवाद और विस्तृत तकनीकों का अन्वेषण करें",
+              "keyConcepts": [
+                "यान वान आइक",
+                "हिरोनिमस बॉश",
+                "अल्ब्रेख़्ट ड्यूरर",
+                "तैल चित्रकला",
+                "प्रतीकवाद"
+              ]
+            },
+            "ar": {
+              "name": "نهضة شمال أوروبا",
+              "description": "استكشف الواقعية الدقيقة والرمزية لدى فان إيك ودورر وبروغل وتطور الرسم الزيتي في شمال أوروبا.",
+              "keyConcepts": [
+                "يان فان إيك",
+                "هيرونيموس بوش",
+                "ألبريخت دورر",
+                "الرسم الزيتي",
+                "الرمزية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Jan van Eyck",
+            "Hieronymus Bosch",
+            "Albrecht Durer",
+            "Oil painting",
+            "Symbolism"
+          ]
+        },
+        {
+          "id": "baroque-art",
+          "translations": {
+            "en": {
+              "name": "Baroque Art",
+              "description": "Experience the dramatic intensity, movement, and emotional power of Caravaggio, Bernini, and Rubens",
+              "keyConcepts": [
+                "Caravaggio",
+                "Bernini",
+                "Rubens",
+                "Chiaroscuro",
+                "Tenebrism",
+                "Counter-Reformation"
+              ]
+            },
+            "ru": {
+              "name": "Искусство барокко",
+              "description": "Ощутите драматическую интенсивность, движение и эмоциональную силу Караваджо, Бернини и Рубенса",
+              "keyConcepts": [
+                "Караваджо",
+                "Бернини",
+                "Рубенс",
+                "Кьяроскуро",
+                "Тенебризм",
+                "Контрреформация"
+              ]
+            },
+            "zh": {
+              "name": "巴洛克艺术",
+              "description": "感受卡拉瓦乔、贝尼尼和鲁本斯的戏剧性张力、动感和情感力量",
+              "keyConcepts": [
+                "卡拉瓦乔",
+                "贝尔尼尼",
+                "鲁本斯",
+                "明暗对比法",
+                "暗色主义",
+                "反宗教改革"
+              ]
+            },
+            "es": {
+              "name": "Arte barroco",
+              "description": "Experimente la intensidad dramática, el movimiento y el poder emocional de Caravaggio, Bernini y Rubens",
+              "keyConcepts": [
+                "Caravaggio",
+                "Bernini",
+                "Rubens",
+                "Claroscuro",
+                "Tenebrismo",
+                "Contrarreforma"
+              ]
+            },
+            "de": {
+              "name": "Barockkunst",
+              "description": "Erleben Sie die dramatische Bildsprache von Caravaggio, Rubens und Bernini",
+              "keyConcepts": [
+                "Caravaggio",
+                "Bernini",
+                "Rubens",
+                "Chiaroscuro",
+                "Tenebrismus",
+                "Gegenreformation"
+              ]
+            },
+            "fr": {
+              "name": "Le maniérisme",
+              "description": "Le style allongé et expressif qui a succédé à la Haute Renaissance, avec le Greco, Pontormo et Parmigianino repoussant les limites de la représentation classique",
+              "keyConcepts": [
+                "Le Caravage",
+                "Le Bernin",
+                "Rubens",
+                "Clair-obscur",
+                "Ténébrisme",
+                "Contre-Réforme"
+              ]
+            },
+            "ja": {
+              "name": "ゴシック美術と建築",
+              "description": "尖頭アーチ、リブ・ヴォールト、ステンドグラスに輝くゴシック大聖堂の革新を探究する",
+              "keyConcepts": [
+                "カラヴァッジョ",
+                "ベルニーニ",
+                "ルーベンス",
+                "キアロスクーロ",
+                "テネブリスム",
+                "対抗宗教改革"
+              ]
+            },
+            "cs": {
+              "name": "Barokní umění",
+              "description": "Zažijte dramatickou intenzitu, pohyb a emocionální sílu Caravaggia, Berniniho a Rubense",
+              "keyConcepts": [
+                "Caravaggio",
+                "Bernini",
+                "Rubens",
+                "Šerosvit",
+                "Tenebrismus",
+                "Protireformace"
+              ]
+            },
+            "hi": {
+              "name": "बारोक कला",
+              "description": "कारावाज्जो, बर्निनी और बारोक युग की नाटकीय प्रकाश व्यवस्था को समझें",
+              "keyConcepts": [
+                "कारावाज्जो",
+                "बेर्नीनी",
+                "रूबेन्स",
+                "कियारोस्कूरो",
+                "टेनेब्रिज़्म",
+                "प्रति-सुधार"
+              ]
+            },
+            "ar": {
+              "name": "الفن الباروكي",
+              "description": "ادرس الأعمال الدرامية لكارافاجيو وبرنيني وروبنز وفيلاسكيز التي تميزت بالحركة والعاطفة والتباين الضوئي.",
+              "keyConcepts": [
+                "كارافاجيو",
+                "بيرنيني",
+                "روبنز",
+                "الكياروسكورو",
+                "التينيبريزم",
+                "الإصلاح المضاد"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Caravaggio",
+            "Bernini",
+            "Rubens",
+            "Chiaroscuro",
+            "Tenebrism",
+            "Counter-Reformation"
+          ]
+        },
+        {
+          "id": "dutch-golden-age",
+          "translations": {
+            "en": {
+              "name": "Dutch Golden Age",
+              "description": "Explore the flourishing of Dutch painting with Rembrandt, Vermeer, and the rise of genre and still-life painting",
+              "keyConcepts": [
+                "Rembrandt",
+                "Vermeer",
+                "Genre painting",
+                "Still life",
+                "The Night Watch"
+              ]
+            },
+            "ru": {
+              "name": "Золотой век Голландии",
+              "description": "Исследуйте расцвет голландской живописи — Рембрандт, Вермеер и становление жанровой и натюрмортной живописи",
+              "keyConcepts": [
+                "Рембрандт",
+                "Вермеер",
+                "Жанровая живопись",
+                "Натюрморт",
+                "Ночной дозор"
+              ]
+            },
+            "zh": {
+              "name": "荷兰黄金时代",
+              "description": "探索荷兰绘画的繁荣，伦勃朗、维米尔以及风俗画和静物画的兴起",
+              "keyConcepts": [
+                "伦勃朗",
+                "维米尔",
+                "风俗画",
+                "静物画",
+                "夜巡"
+              ]
+            },
+            "es": {
+              "name": "Siglo de Oro neerlandés",
+              "description": "Explore el florecimiento de la pintura holandesa con Rembrandt, Vermeer y el auge de la pintura de género y el bodegón",
+              "keyConcepts": [
+                "Rembrandt",
+                "Vermeer",
+                "Pintura de género",
+                "Naturaleza muerta",
+                "La ronda de noche"
+              ]
+            },
+            "de": {
+              "name": "Niederländisches Goldenes Zeitalter",
+              "description": "Erkunden Sie Rembrandt, Vermeer und die Blütezeit der niederländischen Malerei",
+              "keyConcepts": [
+                "Rembrandt",
+                "Vermeer",
+                "Genremalerei",
+                "Stillleben",
+                "Die Nachtwache"
+              ]
+            },
+            "fr": {
+              "name": "Art et mécénat de la Renaissance",
+              "description": "Le rôle des mécènes — les Médicis, les papes et les guildes marchandes — dans le financement de l'art et la transformation du statut social de l'artiste",
+              "keyConcepts": [
+                "Rembrandt",
+                "Vermeer",
+                "Peinture de genre",
+                "Nature morte",
+                "La Ronde de nuit"
+              ]
+            },
+            "ja": {
+              "name": "写本装飾",
+              "description": "中世の彩飾写本における繊細な装飾技法とその文化的意義を学ぶ",
+              "keyConcepts": [
+                "レンブラント",
+                "フェルメール",
+                "風俗画",
+                "静物画",
+                "夜警"
+              ]
+            },
+            "cs": {
+              "name": "Nizozemský zlatý věk",
+              "description": "Prozkoumejte rozkvět nizozemského malířství s Rembrandtem, Vermeerem a vzestup žánrové a zátiší malby",
+              "keyConcepts": [
+                "Rembrandt",
+                "Vermeer",
+                "Žánrová malba",
+                "Zátiší",
+                "Noční hlídka"
+              ]
+            },
+            "hi": {
+              "name": "डच स्वर्ण युग",
+              "description": "रेम्ब्रांट, वर्मीयर और सत्रहवीं शताब्दी के डच चित्रकारों का अध्ययन करें",
+              "keyConcepts": [
+                "रेम्ब्रांट",
+                "वर्मीर",
+                "शैली चित्रकला",
+                "स्थिर जीवन",
+                "नाइट वॉच"
+              ]
+            },
+            "ar": {
+              "name": "العصر الذهبي الهولندي",
+              "description": "استكشف أعمال رامبرانت وفيرمير واللوحات النوعية والطبيعة الصامتة وصعود سوق الفن في هولندا القرن السابع عشر.",
+              "keyConcepts": [
+                "رمبرانت",
+                "فيرمير",
+                "الرسم النوعي",
+                "الطبيعة الصامتة",
+                "حراسة الليل"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Rembrandt",
+            "Vermeer",
+            "Genre painting",
+            "Still life",
+            "The Night Watch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neoclassicism-and-romanticism",
+      "translations": {
+        "en": {
+          "name": "Neoclassicism & Romanticism",
+          "description": "Contrast the rational order of Neoclassicism with the emotional intensity and individualism of Romanticism"
+        },
+        "ru": {
+          "name": "Неоклассицизм и романтизм",
+          "description": "Сопоставьте рациональный порядок неоклассицизма с эмоциональной интенсивностью и индивидуализмом романтизма"
+        },
+        "zh": {
+          "name": "新古典主义与浪漫主义",
+          "description": "对比新古典主义的理性秩序与浪漫主义的情感强度和个人主义"
+        },
+        "es": {
+          "name": "Neoclasicismo y Romanticismo",
+          "description": "Contraste el orden racional del Neoclasicismo con la intensidad emocional y el individualismo del Romanticismo"
+        },
+        "de": {
+          "name": "Klassizismus und Romantik",
+          "description": "Vergleichen Sie die Rückkehr zur antiken Formensprache mit der emotionalen Kraft der Romantik"
+        },
+        "fr": {
+          "name": "Art baroque et rococo",
+          "description": "Vivez le théâtre et la grandeur de l'art baroque, puis l'élégance légère du rococo, à travers des œuvres maîtresses de Rembrandt à Watteau"
+        },
+        "ja": {
+          "name": "ルネサンスとマニエリスム",
+          "description": "古典古代の復興と人間中心主義に基づくルネサンス芸術の開花を、イタリアと北方の両面から学ぶ"
+        },
+        "cs": {
+          "name": "Klasicismus a romantismus",
+          "description": "Porovnejte racionální řád klasicismu s emocionální intenzitou a individualismem romantismu"
+        },
+        "hi": {
+          "name": "नवशास्त्रवाद और रोमांटिसिज़्म",
+          "description": "प्रबोधन और रोमांटिक युग की कला में तर्क और भावना के बीच तनाव का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الكلاسيكية الجديدة والرومانسية",
+          "description": "افهم التوتر بين العقلانية الكلاسيكية الجديدة والعاطفة الرومانسية في فن القرنين الثامن عشر والتاسع عشر"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "neoclassical-art",
+          "translations": {
+            "en": {
+              "name": "Neoclassical Art",
+              "description": "Study the revival of Greco-Roman aesthetics in the works of Jacques-Louis David and Antonio Canova",
+              "keyConcepts": [
+                "Jacques-Louis David",
+                "Antonio Canova",
+                "Oath of the Horatii",
+                "Greco-Roman revival",
+                "Enlightenment ideals"
+              ]
+            },
+            "ru": {
+              "name": "Неоклассическое искусство",
+              "description": "Изучите возрождение греко-римской эстетики в произведениях Жака-Луи Давида и Антонио Кановы",
+              "keyConcepts": [
+                "Жак-Луи Давид",
+                "Антонио Канова",
+                "Клятва Горациев",
+                "Греко-римское возрождение",
+                "Идеалы Просвещения"
+              ]
+            },
+            "zh": {
+              "name": "新古典主义艺术",
+              "description": "研究雅克-路易·大卫和安东尼奥·卡诺瓦作品中希腊罗马美学的复兴",
+              "keyConcepts": [
+                "雅克-路易·大卫",
+                "安东尼奥·卡诺瓦",
+                "荷拉斯兄弟之誓",
+                "希腊罗马复兴",
+                "启蒙理想"
+              ]
+            },
+            "es": {
+              "name": "Arte neoclásico",
+              "description": "Estudie el resurgimiento de la estética grecorromana en las obras de Jacques-Louis David y Antonio Canova",
+              "keyConcepts": [
+                "Jacques-Louis David",
+                "Antonio Canova",
+                "El juramento de los Horacios",
+                "Renacimiento grecorromano",
+                "Ideales de la Ilustración"
+              ]
+            },
+            "de": {
+              "name": "Klassizistische Kunst",
+              "description": "Untersuchen Sie die an der Antike orientierte Kunst von David und Canova",
+              "keyConcepts": [
+                "Jacques-Louis David",
+                "Antonio Canova",
+                "Der Schwur der Horatier",
+                "Griechisch-römische Wiederbelebung",
+                "Aufklärungsideale"
+              ]
+            },
+            "fr": {
+              "name": "Art baroque italien",
+              "description": "Le naturalisme dramatique du Caravage, les sculptures extatiques du Bernin et les plafonds illusionnistes qui ont fait de Rome la capitale de la Contre-Réforme artistique",
+              "keyConcepts": [
+                "Jacques-Louis David",
+                "Antonio Canova",
+                "Le Serment des Horaces",
+                "Renouveau gréco-romain",
+                "Idéaux des Lumières"
+              ]
+            },
+            "ja": {
+              "name": "初期ルネサンス",
+              "description": "ブルネレスキ、マサッチオ、ボッティチェリらが切り拓いた遠近法と人体表現の革新を学ぶ",
+              "keyConcepts": [
+                "ジャック＝ルイ・ダヴィッド",
+                "アントニオ・カノーヴァ",
+                "ホラティウス兄弟の誓い",
+                "ギリシャ・ローマ様式の復興",
+                "啓蒙思想"
+              ]
+            },
+            "cs": {
+              "name": "Klasicistní umění",
+              "description": "Studujte obrození řecko-římské estetiky v dílech Jacquese-Louise Davida a Antonia Canovy",
+              "keyConcepts": [
+                "Jacques-Louis David",
+                "Antonio Canova",
+                "Přísaha Horatiů",
+                "Řecko-římské oživení",
+                "Osvícenské ideály"
+              ]
+            },
+            "hi": {
+              "name": "नवशास्त्रीय कला",
+              "description": "शास्त्रीय प्राचीनता की ओर लौटने और प्रबोधन के आदर्शों को प्रतिबिंबित करने वाली कला को समझें",
+              "keyConcepts": [
+                "ज़ाक-लुई डेविड",
+                "एंटोनियो कानोवा",
+                "होराटी की शपथ",
+                "ग्रीको-रोमन पुनरुत्थान",
+                "प्रबोधन के आदर्श"
+              ]
+            },
+            "ar": {
+              "name": "الفن الكلاسيكي الجديد",
+              "description": "ادرس عودة المُثُل اليونانية الرومانية في أعمال دافيد وكانوفا وإنغر استجابةً لعصر التنوير والثورة.",
+              "keyConcepts": [
+                "جاك لوي دافيد",
+                "أنطونيو كانوفا",
+                "قسم الهوراتي",
+                "إحياء الفن اليوناني الروماني",
+                "مُثل عصر التنوير"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Jacques-Louis David",
+            "Antonio Canova",
+            "Oath of the Horatii",
+            "Greco-Roman revival",
+            "Enlightenment ideals"
+          ]
+        },
+        {
+          "id": "romantic-painting",
+          "translations": {
+            "en": {
+              "name": "Romantic Painting",
+              "description": "Experience the sublime landscapes and passionate narratives of Delacroix, Friedrich, and Turner",
+              "keyConcepts": [
+                "The Sublime",
+                "Delacroix",
+                "Caspar David Friedrich",
+                "J.M.W. Turner",
+                "Emotion in art"
+              ]
+            },
+            "ru": {
+              "name": "Романтическая живопись",
+              "description": "Ощутите возвышенные пейзажи и страстные повествования Делакруа, Фридриха и Тёрнера",
+              "keyConcepts": [
+                "Возвышенное",
+                "Делакруа",
+                "Каспар Давид Фридрих",
+                "Уильям Тёрнер",
+                "Эмоции в искусстве"
+              ]
+            },
+            "zh": {
+              "name": "浪漫主义绘画",
+              "description": "体验德拉克洛瓦、弗里德里希和特纳崇高的风景画和激情的叙事作品",
+              "keyConcepts": [
+                "崇高美",
+                "德拉克洛瓦",
+                "卡斯帕·大卫·弗里德里希",
+                "J.M.W.透纳",
+                "艺术中的情感"
+              ]
+            },
+            "es": {
+              "name": "Pintura romántica",
+              "description": "Experimente los paisajes sublimes y las narrativas apasionadas de Delacroix, Friedrich y Turner",
+              "keyConcepts": [
+                "Lo Sublime",
+                "Delacroix",
+                "Caspar David Friedrich",
+                "J.M.W. Turner",
+                "La emoción en el arte"
+              ]
+            },
+            "de": {
+              "name": "Romantische Malerei",
+              "description": "Erleben Sie die leidenschaftliche Bildwelt von Delacroix, Friedrich und Turner",
+              "keyConcepts": [
+                "Das Erhabene",
+                "Delacroix",
+                "Caspar David Friedrich",
+                "J.M.W. Turner",
+                "Emotion in der Kunst"
+              ]
+            },
+            "fr": {
+              "name": "L'Âge d'or hollandais",
+              "description": "Les scènes de genre de Vermeer, les portraits de Rembrandt et les natures mortes qui ont reflété la prospérité et les valeurs de la République des Provinces-Unies",
+              "keyConcepts": [
+                "Le Sublime",
+                "Delacroix",
+                "Caspar David Friedrich",
+                "J.M.W. Turner",
+                "L'émotion dans l'art"
+              ]
+            },
+            "ja": {
+              "name": "盛期ルネサンス",
+              "description": "レオナルド・ダ・ヴィンチ、ミケランジェロ、ラファエロの傑作に見る芸術の頂点を探る",
+              "keyConcepts": [
+                "崇高",
+                "ドラクロワ",
+                "カスパー・ダーヴィト・フリードリヒ",
+                "J.M.W.ターナー",
+                "芸術における感情"
+              ]
+            },
+            "cs": {
+              "name": "Romantická malba",
+              "description": "Zažijte vznešené krajiny a vášnivé příběhy Delacroixe, Friedricha a Turnera",
+              "keyConcepts": [
+                "Vznešenost",
+                "Delacroix",
+                "Caspar David Friedrich",
+                "J.M.W. Turner",
+                "Emoce v umění"
+              ]
+            },
+            "hi": {
+              "name": "रोमांटिक चित्रकला",
+              "description": "भावना, प्रकृति और व्यक्तिगत अभिव्यक्ति पर ज़ोर देने वाली रोमांटिक कला का अध्ययन करें",
+              "keyConcepts": [
+                "उदात्त",
+                "देलाक्रोआ",
+                "कैस्पर डेविड फ्रीड्रिख",
+                "J.M.W. टर्नर",
+                "कला में भावना"
+              ]
+            },
+            "ar": {
+              "name": "الرسم الرومانسي",
+              "description": "استكشف كيف أكدت الرومانسية على العاطفة والطبيعة والفردية في أعمال ديلاكروا وفريدريش وتيرنر.",
+              "keyConcepts": [
+                "السمو",
+                "ديلاكروا",
+                "كاسبار ديفيد فريدريش",
+                "ج.م.و. تيرنر",
+                "العاطفة في الفن"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "The Sublime",
+            "Delacroix",
+            "Caspar David Friedrich",
+            "J.M.W. Turner",
+            "Emotion in art"
+          ]
+        },
+        {
+          "id": "goya-and-the-dark-side",
+          "translations": {
+            "en": {
+              "name": "Goya & the Dark Side",
+              "description": "Analyze Francisco Goya's transition from court painter to visionary critic of war and human darkness",
+              "keyConcepts": [
+                "Francisco Goya",
+                "The Third of May 1808",
+                "Black Paintings",
+                "Saturn Devouring His Son"
+              ]
+            },
+            "ru": {
+              "name": "Гойя и тёмная сторона",
+              "description": "Проанализируйте переход Франсиско Гойи от придворного живописца к провидческому критику войны и тёмной стороны человечества",
+              "keyConcepts": [
+                "Франсиско Гойя",
+                "Третье мая 1808 года",
+                "Чёрные картины",
+                "Сатурн, пожирающий своего сына"
+              ]
+            },
+            "zh": {
+              "name": "戈雅与黑暗面",
+              "description": "分析弗朗西斯科·戈雅从宫廷画家到战争与人性黑暗的先知式批评者的转变",
+              "keyConcepts": [
+                "弗朗西斯科·戈雅",
+                "1808年5月3日",
+                "黑色绘画",
+                "农神吞噬其子"
+              ]
+            },
+            "es": {
+              "name": "Goya y el lado oscuro",
+              "description": "Analice la transición de Francisco de Goya de pintor de corte a crítico visionario de la guerra y la oscuridad humana",
+              "keyConcepts": [
+                "Francisco Goya",
+                "El tres de mayo de 1808",
+                "Pinturas negras",
+                "Saturno devorando a su hijo"
+              ]
+            },
+            "de": {
+              "name": "Goya und die dunkle Seite",
+              "description": "Entdecken Sie Goyas eindringliche Darstellungen von Krieg, Wahnsinn und gesellschaftlicher Kritik",
+              "keyConcepts": [
+                "Francisco Goya",
+                "Der dritte Mai 1808",
+                "Schwarze Gemälde",
+                "Saturn verschlingt seinen Sohn"
+              ]
+            },
+            "fr": {
+              "name": "Art baroque espagnol et flamand",
+              "description": "La piété intense de Velázquez et Zurbarán aux côtés de la grandeur exubérante de Rubens dans la peinture flamande d'Anvers",
+              "keyConcepts": [
+                "Francisco Goya",
+                "Tres de Mayo",
+                "Peintures noires",
+                "Saturne dévorant un de ses fils"
+              ]
+            },
+            "ja": {
+              "name": "北方ルネサンス",
+              "description": "ファン・エイク、デューラーらの油彩技法と緻密な写実表現を学ぶ",
+              "keyConcepts": [
+                "フランシスコ・ゴヤ",
+                "1808年5月3日",
+                "黒い絵",
+                "我が子を食らうサトゥルヌス"
+              ]
+            },
+            "cs": {
+              "name": "Goya a temná stránka",
+              "description": "Analyzujte přechod Francisca Goyi od dvorního malíře k vizionářskému kritikovi války a lidské temnoty",
+              "keyConcepts": [
+                "Francisco Goya",
+                "Třetí květen 1808",
+                "Černé malby",
+                "Saturn požírající svého syna"
+              ]
+            },
+            "hi": {
+              "name": "गोया और अंधेरा पक्ष",
+              "description": "गोया की कला में युद्ध, हिंसा और मानव अंधकार की अभिव्यक्ति का अन्वेषण करें",
+              "keyConcepts": [
+                "फ्रांसिस्को गोया",
+                "3 मई 1808",
+                "काली पेंटिंग्स",
+                "सैटर्न अपने पुत्र को खाते हुए"
+              ]
+            },
+            "ar": {
+              "name": "غويا والجانب المظلم",
+              "description": "حلّل أعمال غويا من رسوم البلاط إلى الرسوم السوداء وكيف وثّق مآسي الحرب والطبيعة البشرية المظلمة.",
+              "keyConcepts": [
+                "فرانسيسكو غويا",
+                "الثالث من مايو 1808",
+                "اللوحات السوداء",
+                "ساتورن يلتهم ابنه"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Francisco Goya",
+            "The Third of May 1808",
+            "Black Paintings",
+            "Saturn Devouring His Son"
+          ]
+        },
+        {
+          "id": "realism",
+          "translations": {
+            "en": {
+              "name": "Realism",
+              "description": "Examine the Realist movement's rejection of idealization in favor of honest depictions of everyday life and labor",
+              "keyConcepts": [
+                "Gustave Courbet",
+                "Jean-Francois Millet",
+                "Honore Daumier",
+                "Social realism",
+                "The Stone Breakers"
+              ]
+            },
+            "ru": {
+              "name": "Реализм",
+              "description": "Рассмотрите отказ реалистического движения от идеализации в пользу честного изображения повседневной жизни и труда",
+              "keyConcepts": [
+                "Гюстав Курбе",
+                "Жан-Франсуа Милле",
+                "Оноре Домье",
+                "Социальный реализм",
+                "Дробильщики камней"
+              ]
+            },
+            "zh": {
+              "name": "现实主义",
+              "description": "考察现实主义运动对理想化的拒绝，转而忠实描绘日常生活和劳动",
+              "keyConcepts": [
+                "居斯塔夫·库尔贝",
+                "让-弗朗索瓦·米勒",
+                "奥诺雷·杜米埃",
+                "社会现实主义",
+                "碎石工"
+              ]
+            },
+            "es": {
+              "name": "Realismo",
+              "description": "Examine el rechazo del movimiento realista a la idealización en favor de representaciones honestas de la vida cotidiana y el trabajo",
+              "keyConcepts": [
+                "Gustave Courbet",
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Realismo social",
+                "Los picapedreros"
+              ]
+            },
+            "de": {
+              "name": "Realismus",
+              "description": "Studieren Sie die ungeschönte Darstellung des Alltags bei Courbet und Millet",
+              "keyConcepts": [
+                "Gustave Courbet",
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Sozialer Realismus",
+                "Die Steinklopfer"
+              ]
+            },
+            "fr": {
+              "name": "L'art rococo",
+              "description": "Les fêtes galantes de Watteau, les scènes pastorales de Boucher et les intérieurs ornementés qui incarnent l'élégance aristocratique du XVIIIe siècle français",
+              "keyConcepts": [
+                "Gustave Courbet",
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Réalisme social",
+                "Les Casseurs de pierres"
+              ]
+            },
+            "ja": {
+              "name": "ヴェネツィア派",
+              "description": "ティツィアーノ、ジョルジョーネ、ティントレットらの色彩豊かなヴェネツィア絵画を探る",
+              "keyConcepts": [
+                "ギュスターヴ・クールベ",
+                "ジャン＝フランソワ・ミレー",
+                "オノレ・ドーミエ",
+                "社会的リアリズム",
+                "石割り"
+              ]
+            },
+            "cs": {
+              "name": "Realismus",
+              "description": "Prozkoumejte odmítnutí idealizace realistickým hnutím ve prospěch upřímného zobrazení každodenního života a práce",
+              "keyConcepts": [
+                "Gustave Courbet",
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Sociální realismus",
+                "Štěrkači"
+              ]
+            },
+            "hi": {
+              "name": "यथार्थवाद",
+              "description": "दैनिक जीवन और सामाजिक यथार्थ को चित्रित करने वाली यथार्थवादी कला को समझें",
+              "keyConcepts": [
+                "गुस्ताव कुर्बे",
+                "ज्याँ-फ्रांस्वा मिले",
+                "ऑनोरे दोमिए",
+                "सामाजिक यथार्थवाद",
+                "पत्थर तोड़ने वाले"
+              ]
+            },
+            "ar": {
+              "name": "الواقعية",
+              "description": "تعرّف على حركة الواقعية في أعمال كوربيه وميليه ودومييه ورفضهم المثالية لصالح تصوير الحياة اليومية كما هي.",
+              "keyConcepts": [
+                "غوستاف كوربيه",
+                "جان فرانسوا ميليه",
+                "أونوريه دومييه",
+                "الواقعية الاجتماعية",
+                "كاسرو الحجارة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Gustave Courbet",
+            "Jean-Francois Millet",
+            "Honore Daumier",
+            "Social realism",
+            "The Stone Breakers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impressionism-and-post-impressionism",
+      "translations": {
+        "en": {
+          "name": "Impressionism & Post-Impressionism",
+          "description": "Explore the revolutionary break with tradition as artists captured light, color, and subjective experience in new ways"
+        },
+        "ru": {
+          "name": "Импрессионизм и постимпрессионизм",
+          "description": "Исследуйте революционный разрыв с традицией, когда художники по-новому запечатлевали свет, цвет и субъективный опыт"
+        },
+        "zh": {
+          "name": "印象派与后印象派",
+          "description": "探索艺术家以新方式捕捉光线、色彩和主观体验的革命性突破"
+        },
+        "es": {
+          "name": "Impresionismo y Postimpresionismo",
+          "description": "Explore la ruptura revolucionaria con la tradición en la que los artistas capturaron la luz, el color y la experiencia subjetiva de nuevas maneras"
+        },
+        "de": {
+          "name": "Impressionismus und Postimpressionismus",
+          "description": "Verfolgen Sie die Revolution des Lichts und der Farbe in der Malerei des späten 19. Jahrhunderts"
+        },
+        "fr": {
+          "name": "Art du XIXe siècle",
+          "description": "Suivez la transformation rapide de l'art à travers le romantisme, le réalisme et l'impressionnisme, alors que les artistes se libèrent des conventions académiques"
+        },
+        "ja": {
+          "name": "バロックからロマン主義へ",
+          "description": "バロックの劇的表現からロココの優雅さ、新古典主義の理性、ロマン主義の情熱まで、近世美術の展開を辿る"
+        },
+        "cs": {
+          "name": "Impresionismus a postimpresionismus",
+          "description": "Prozkoumejte revoluční odklon od tradice, kdy umělci zachycovali světlo, barvu a subjektivní zkušenost novými způsoby"
+        },
+        "hi": {
+          "name": "प्रभाववाद और उत्तर-प्रभाववाद",
+          "description": "प्रभाववादी क्रांति और उत्तर-प्रभाववादी नवाचारों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "الانطباعية وما بعد الانطباعية",
+          "description": "تتبّع الثورة في الرؤية الفنية من الانطباعية إلى ما بعد الانطباعية والحركات الانتقالية نحو الفن الحديث"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "impressionism",
+          "translations": {
+            "en": {
+              "name": "Impressionism",
+              "description": "Discover how Monet, Renoir, and Degas captured fleeting moments of light and modern life with revolutionary brushwork",
+              "keyConcepts": [
+                "Claude Monet",
+                "Pierre-Auguste Renoir",
+                "Edgar Degas",
+                "En plein air",
+                "Impression, Sunrise"
+              ]
+            },
+            "ru": {
+              "name": "Импрессионизм",
+              "description": "Узнайте, как Моне, Ренуар и Дега запечатлевали мимолётные мгновения света и современной жизни революционной техникой мазка",
+              "keyConcepts": [
+                "Клод Моне",
+                "Пьер-Огюст Ренуар",
+                "Эдгар Дега",
+                "Пленэр",
+                "Впечатление. Восходящее солнце"
+              ]
+            },
+            "zh": {
+              "name": "印象派",
+              "description": "了解莫奈、雷诺阿和德加如何以革命性的笔触捕捉光线和现代生活的瞬间",
+              "keyConcepts": [
+                "克洛德·莫奈",
+                "皮埃尔-奥古斯特·雷诺阿",
+                "埃德加·德加",
+                "户外写生",
+                "印象·日出"
+              ]
+            },
+            "es": {
+              "name": "Impresionismo",
+              "description": "Descubra cómo Monet, Renoir y Degas capturaron momentos fugaces de luz y vida moderna con pinceladas revolucionarias",
+              "keyConcepts": [
+                "Claude Monet",
+                "Pierre-Auguste Renoir",
+                "Edgar Degas",
+                "Al aire libre",
+                "Impresión, sol naciente"
+              ]
+            },
+            "de": {
+              "name": "Impressionismus",
+              "description": "Entdecken Sie die Lichtmalerei von Monet, Renoir und Degas",
+              "keyConcepts": [
+                "Claude Monet",
+                "Pierre-Auguste Renoir",
+                "Edgar Degas",
+                "Freilichtmalerei",
+                "Impression, Sonnenaufgang"
+              ]
+            },
+            "fr": {
+              "name": "Romantisme",
+              "description": "La célébration de l'émotion, du sublime et de l'individualisme dans les paysages de Turner, les visions de Delacroix et les peintures sombres de Goya",
+              "keyConcepts": [
+                "Claude Monet",
+                "Pierre-Auguste Renoir",
+                "Edgar Degas",
+                "En plein air",
+                "Impression, soleil levant"
+              ]
+            },
+            "ja": {
+              "name": "バロック美術",
+              "description": "カラヴァッジョ、ベルニーニ、ルーベンスに見る劇的な明暗法と動的構図を学ぶ",
+              "keyConcepts": [
+                "クロード・モネ",
+                "ピエール＝オーギュスト・ルノワール",
+                "エドガー・ドガ",
+                "戸外制作",
+                "印象・日の出"
+              ]
+            },
+            "cs": {
+              "name": "Impresionismus",
+              "description": "Objevte, jak Monet, Renoir a Degas zachycovali prchavé okamžiky světla a moderního života revolučním rukopisem",
+              "keyConcepts": [
+                "Claude Monet",
+                "Pierre-Auguste Renoir",
+                "Edgar Degas",
+                "Malba v plenéru",
+                "Imprese, východ slunce"
+              ]
+            },
+            "hi": {
+              "name": "प्रभाववाद",
+              "description": "प्रकाश, रंग और क्षणिक प्रभावों को पकड़ने वाली प्रभाववादी तकनीकों का अध्ययन करें",
+              "keyConcepts": [
+                "क्लॉड मोने",
+                "पियेर-ऑगस्ट रेनोआर",
+                "एडगर देगा",
+                "खुली हवा में चित्रण",
+                "इंप्रेशन, सूर्योदय"
+              ]
+            },
+            "ar": {
+              "name": "الانطباعية",
+              "description": "ادرس كيف غيّر مونيه ورينوار وديغا الفن بالرسم في الهواء الطلق والتركيز على الضوء واللحظة العابرة.",
+              "keyConcepts": [
+                "كلود مونيه",
+                "بيير أوغست رينوار",
+                "إدغار ديغا",
+                "الرسم في الهواء الطلق",
+                "انطباع، شروق الشمس"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Claude Monet",
+            "Pierre-Auguste Renoir",
+            "Edgar Degas",
+            "En plein air",
+            "Impression, Sunrise"
+          ]
+        },
+        {
+          "id": "post-impressionism",
+          "translations": {
+            "en": {
+              "name": "Post-Impressionism",
+              "description": "Examine how Cezanne, Van Gogh, and Gauguin pushed beyond Impressionism toward new forms of personal expression",
+              "keyConcepts": [
+                "Paul Cezanne",
+                "Vincent van Gogh",
+                "Paul Gauguin",
+                "Starry Night",
+                "Pointillism"
+              ]
+            },
+            "ru": {
+              "name": "Постимпрессионизм",
+              "description": "Рассмотрите, как Сезанн, Ван Гог и Гоген вышли за рамки импрессионизма к новым формам личного самовыражения",
+              "keyConcepts": [
+                "Поль Сезанн",
+                "Винсент ван Гог",
+                "Поль Гоген",
+                "Звёздная ночь",
+                "Пуантилизм"
+              ]
+            },
+            "zh": {
+              "name": "后印象派",
+              "description": "考察塞尚、梵高和高更如何超越印象派走向个人表达的新形式",
+              "keyConcepts": [
+                "保罗·塞尚",
+                "文森特·梵高",
+                "保罗·高更",
+                "星夜",
+                "点彩画法"
+              ]
+            },
+            "es": {
+              "name": "Postimpresionismo",
+              "description": "Examine cómo Cézanne, Van Gogh y Gauguin trascendieron el Impresionismo hacia nuevas formas de expresión personal",
+              "keyConcepts": [
+                "Paul Cézanne",
+                "Vincent van Gogh",
+                "Paul Gauguin",
+                "La noche estrellada",
+                "Puntillismo"
+              ]
+            },
+            "de": {
+              "name": "Postimpressionismus",
+              "description": "Erkunden Sie die individuellen Wege von Cézanne, van Gogh und Gauguin",
+              "keyConcepts": [
+                "Paul Cézanne",
+                "Vincent van Gogh",
+                "Paul Gauguin",
+                "Sternennacht",
+                "Pointillismus"
+              ]
+            },
+            "fr": {
+              "name": "Réalisme",
+              "description": "La représentation sans fard de la vie quotidienne et du travail par Courbet et Millet, en réaction à l'idéalisme romantique et aux bouleversements de l'industrialisation",
+              "keyConcepts": [
+                "Paul Cézanne",
+                "Vincent van Gogh",
+                "Paul Gauguin",
+                "La Nuit étoilée",
+                "Pointillisme"
+              ]
+            },
+            "ja": {
+              "name": "オランダ黄金時代",
+              "description": "レンブラント、フェルメールらオランダ共和国の市民社会が生んだ絵画芸術を探る",
+              "keyConcepts": [
+                "ポール・セザンヌ",
+                "フィンセント・ファン・ゴッホ",
+                "ポール・ゴーギャン",
+                "星月夜",
+                "点描法"
+              ]
+            },
+            "cs": {
+              "name": "Postimpresionismus",
+              "description": "Prozkoumejte, jak Cézanne, Van Gogh a Gauguin překročili impresionismus směrem k novým formám osobního vyjádření",
+              "keyConcepts": [
+                "Paul Cézanne",
+                "Vincent van Gogh",
+                "Paul Gauguin",
+                "Hvězdná noc",
+                "Pointilismus"
+              ]
+            },
+            "hi": {
+              "name": "उत्तर-प्रभाववाद",
+              "description": "सेज़ान, वैन गॉग और गॉगिन के नवाचारों और आधुनिक कला की ओर संक्रमण को समझें",
+              "keyConcepts": [
+                "पॉल सेज़ान",
+                "विन्सेंट वैन गॉग",
+                "पॉल गोगन",
+                "तारों भरी रात",
+                "बिंदुवाद"
+              ]
+            },
+            "ar": {
+              "name": "ما بعد الانطباعية",
+              "description": "استكشف كيف طوّر سيزان وفان غوخ وغوغان وسورا الانطباعية في اتجاهات جديدة أسست للفن الحديث.",
+              "keyConcepts": [
+                "بول سيزان",
+                "فنسنت فان غوخ",
+                "بول غوغان",
+                "ليلة مرصّعة بالنجوم",
+                "التنقيطية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Paul Cezanne",
+            "Vincent van Gogh",
+            "Paul Gauguin",
+            "Starry Night",
+            "Pointillism"
+          ]
+        },
+        {
+          "id": "sculpture-and-rodin",
+          "translations": {
+            "en": {
+              "name": "Sculpture & Rodin",
+              "description": "Study how Auguste Rodin revolutionized sculpture with expressive surfaces and psychological intensity",
+              "keyConcepts": [
+                "Auguste Rodin",
+                "The Thinker",
+                "The Kiss",
+                "Modern sculpture",
+                "Expressive form"
+              ]
+            },
+            "ru": {
+              "name": "Скульптура и Роден",
+              "description": "Изучите, как Огюст Роден произвёл революцию в скульптуре экспрессивными поверхностями и психологической интенсивностью",
+              "keyConcepts": [
+                "Огюст Роден",
+                "Мыслитель",
+                "Поцелуй",
+                "Современная скульптура",
+                "Экспрессивная форма"
+              ]
+            },
+            "zh": {
+              "name": "雕塑与罗丹",
+              "description": "研究奥古斯特·罗丹如何以富有表现力的表面处理和心理深度革新了雕塑",
+              "keyConcepts": [
+                "奥古斯特·罗丹",
+                "思想者",
+                "吻",
+                "现代雕塑",
+                "表现性形式"
+              ]
+            },
+            "es": {
+              "name": "Escultura y Rodin",
+              "description": "Estudie cómo Auguste Rodin revolucionó la escultura con superficies expresivas e intensidad psicológica",
+              "keyConcepts": [
+                "Auguste Rodin",
+                "El pensador",
+                "El beso",
+                "Escultura moderna",
+                "Forma expresiva"
+              ]
+            },
+            "de": {
+              "name": "Skulptur und Rodin",
+              "description": "Untersuchen Sie Rodins revolutionäre Bildhauerkunst und ihren Einfluss auf die Moderne",
+              "keyConcepts": [
+                "Auguste Rodin",
+                "Der Denker",
+                "Der Kuss",
+                "Moderne Plastik",
+                "Expressive Form"
+              ]
+            },
+            "fr": {
+              "name": "Impressionnisme",
+              "description": "La révolution de la lumière et de l'instant avec Monet, Renoir et Degas, capturant des impressions fugitives en plein air avec des touches de couleur vibrantes",
+              "keyConcepts": [
+                "Auguste Rodin",
+                "Le Penseur",
+                "Le Baiser",
+                "Sculpture moderne",
+                "Forme expressive"
+              ]
+            },
+            "ja": {
+              "name": "ロココ美術",
+              "description": "ワトー、フラゴナール、ブーシェに代表される優美で装飾的なロココ様式を学ぶ",
+              "keyConcepts": [
+                "オーギュスト・ロダン",
+                "考える人",
+                "接吻",
+                "近代彫刻",
+                "表現的形態"
+              ]
+            },
+            "cs": {
+              "name": "Sochařství a Rodin",
+              "description": "Studujte, jak Auguste Rodin zrevolucionizoval sochařství expresivními povrchy a psychologickou intenzitou",
+              "keyConcepts": [
+                "Auguste Rodin",
+                "Myslitel",
+                "Polibek",
+                "Moderní sochařství",
+                "Expresivní forma"
+              ]
+            },
+            "hi": {
+              "name": "मूर्तिकला और रोदां",
+              "description": "रोदां और उन्नीसवीं शताब्दी की मूर्तिकला में नवाचार का अध्ययन करें",
+              "keyConcepts": [
+                "ऑगस्ट रोदिन",
+                "विचारक",
+                "चुंबन",
+                "आधुनिक मूर्तिकला",
+                "अभिव्यंजक रूप"
+              ]
+            },
+            "ar": {
+              "name": "النحت ورودان",
+              "description": "ادرس ثورة رودان في النحت الحديث وأعماله المبتكرة مثل المفكر وبوابة الجحيم.",
+              "keyConcepts": [
+                "أوغست رودان",
+                "المفكّر",
+                "القُبلة",
+                "النحت الحديث",
+                "الشكل التعبيري"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Auguste Rodin",
+            "The Thinker",
+            "The Kiss",
+            "Modern sculpture",
+            "Expressive form"
+          ]
+        },
+        {
+          "id": "art-nouveau",
+          "translations": {
+            "en": {
+              "name": "Art Nouveau",
+              "description": "Explore the decorative elegance of Art Nouveau with its organic forms, sinuous lines, and applied arts integration",
+              "keyConcepts": [
+                "Gustav Klimt",
+                "Alphonse Mucha",
+                "Antoni Gaudi",
+                "Organic forms",
+                "Decorative arts"
+              ]
+            },
+            "ru": {
+              "name": "Ар-нуво",
+              "description": "Исследуйте декоративную элегантность ар-нуво с его органическими формами, извилистыми линиями и интеграцией прикладных искусств",
+              "keyConcepts": [
+                "Густав Климт",
+                "Альфонс Муха",
+                "Антони Гауди",
+                "Органические формы",
+                "Декоративное искусство"
+              ]
+            },
+            "zh": {
+              "name": "新艺术运动",
+              "description": "探索新艺术运动以有机形态、蜿蜒线条和应用艺术整合为特征的装饰优雅",
+              "keyConcepts": [
+                "古斯塔夫·克里姆特",
+                "阿尔丰斯·穆夏",
+                "安东尼·高迪",
+                "有机形式",
+                "装饰艺术"
+              ]
+            },
+            "es": {
+              "name": "Art Nouveau",
+              "description": "Explore la elegancia decorativa del Art Nouveau con sus formas orgánicas, líneas sinuosas e integración de las artes aplicadas",
+              "keyConcepts": [
+                "Gustav Klimt",
+                "Alphonse Mucha",
+                "Antoni Gaudí",
+                "Formas orgánicas",
+                "Artes decorativas"
+              ]
+            },
+            "de": {
+              "name": "Jugendstil",
+              "description": "Entdecken Sie die organischen Formen und dekorativen Künste des Jugendstils",
+              "keyConcepts": [
+                "Gustav Klimt",
+                "Alfons Mucha",
+                "Antoni Gaudí",
+                "Organische Formen",
+                "Kunstgewerbe"
+              ]
+            },
+            "fr": {
+              "name": "Postimpressionnisme",
+              "description": "Les voies divergentes de Cézanne, Van Gogh, Gauguin et Seurat qui ont élargi les possibilités de la couleur, de la forme et de l'expression personnelle au-delà de l'impressionnisme",
+              "keyConcepts": [
+                "Gustav Klimt",
+                "Alphonse Mucha",
+                "Antoni Gaudí",
+                "Formes organiques",
+                "Arts décoratifs"
+              ]
+            },
+            "ja": {
+              "name": "新古典主義",
+              "description": "古代ギリシア・ローマへの回帰を掲げたダヴィッドやカノーヴァの理性的芸術を学ぶ",
+              "keyConcepts": [
+                "グスタフ・クリムト",
+                "アルフォンス・ミュシャ",
+                "アントニ・ガウディ",
+                "有機的形態",
+                "装飾美術"
+              ]
+            },
+            "cs": {
+              "name": "Secese",
+              "description": "Prozkoumejte dekorativní eleganci secese s jejími organickými formami, vlnitými liniemi a integrací užitého umění",
+              "keyConcepts": [
+                "Gustav Klimt",
+                "Alfons Mucha",
+                "Antoni Gaudí",
+                "Organické formy",
+                "Dekorativní umění"
+              ]
+            },
+            "hi": {
+              "name": "आर्ट नूवो",
+              "description": "आर्ट नूवो की सजावटी शैली, प्राकृतिक रूपों और कला एवं शिल्प आंदोलन को समझें",
+              "keyConcepts": [
+                "गुस्ताव क्लिम्ट",
+                "अल्फ़ोंस मुखा",
+                "एंटोनी गौडी",
+                "जैविक रूप",
+                "सजावटी कला"
+              ]
+            },
+            "ar": {
+              "name": "الفن الجديد",
+              "description": "استكشف حركة الفن الجديد بخطوطها المنحنية المستوحاة من الطبيعة في فنون الزخرفة والعمارة والتصميم.",
+              "keyConcepts": [
+                "غوستاف كليمت",
+                "ألفونس موخا",
+                "أنطوني غاودي",
+                "الأشكال العضوية",
+                "الفنون الزخرفية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Gustav Klimt",
+            "Alphonse Mucha",
+            "Antoni Gaudi",
+            "Organic forms",
+            "Decorative arts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern-art-movements",
+      "translations": {
+        "en": {
+          "name": "Modern Art Movements",
+          "description": "Navigate the radical artistic experiments of the 20th century, from Cubism and Surrealism to Abstract Expressionism"
+        },
+        "ru": {
+          "name": "Направления модернизма",
+          "description": "Проследите радикальные художественные эксперименты XX века — от кубизма и сюрреализма до абстрактного экспрессионизма"
+        },
+        "zh": {
+          "name": "现代艺术运动",
+          "description": "纵览20世纪激进的艺术实验，从立体主义和超现实主义到抽象表现主义"
+        },
+        "es": {
+          "name": "Movimientos del arte moderno",
+          "description": "Recorra los experimentos artísticos radicales del siglo XX, desde el Cubismo y el Surrealismo hasta el Expresionismo abstracto"
+        },
+        "de": {
+          "name": "Kunstbewegungen der Moderne",
+          "description": "Erkunden Sie die bahnbrechenden Strömungen der Kunst im 20. Jahrhundert"
+        },
+        "fr": {
+          "name": "Art moderne",
+          "description": "Explorez les ruptures radicales de l'art moderne, du cubisme de Picasso à l'expressionnisme abstrait de Pollock"
+        },
+        "ja": {
+          "name": "近代美術",
+          "description": "印象派から抽象表現主義まで、伝統を打破し新たな表現を模索した近代美術の革命的展開を学ぶ"
+        },
+        "cs": {
+          "name": "Směry moderního umění",
+          "description": "Projděte radikální umělecké experimenty 20. století, od kubismu a surrealismu po abstraktní expresionismus"
+        },
+        "hi": {
+          "name": "आधुनिक कला आंदोलन",
+          "description": "बीसवीं शताब्दी के प्रमुख अवांट-गार्ड आंदोलनों और उनके क्रांतिकारी प्रयोगों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "حركات الفن الحديث",
+          "description": "حلّل الحركات الفنية الثورية في القرن العشرين من الوحشية والتكعيبية إلى التعبيرية التجريدية وفن البوب"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "fauvism-and-expressionism",
+          "translations": {
+            "en": {
+              "name": "Fauvism & Expressionism",
+              "description": "Discover the explosive use of color in Matisse's Fauvism and the emotional distortion of German Expressionism",
+              "keyConcepts": [
+                "Henri Matisse",
+                "Ernst Ludwig Kirchner",
+                "Edvard Munch",
+                "The Scream",
+                "Die Brucke"
+              ]
+            },
+            "ru": {
+              "name": "Фовизм и экспрессионизм",
+              "description": "Откройте взрывное использование цвета в фовизме Матисса и эмоциональное искажение немецкого экспрессионизма",
+              "keyConcepts": [
+                "Анри Матисс",
+                "Эрнст Людвиг Кирхнер",
+                "Эдвард Мунк",
+                "Крик",
+                "Мост (Die Brücke)"
+              ]
+            },
+            "zh": {
+              "name": "野兽派与表现主义",
+              "description": "发现马蒂斯野兽派中色彩的爆发性运用和德国表现主义的情感变形",
+              "keyConcepts": [
+                "亨利·马蒂斯",
+                "恩斯特·路德维希·基尔希纳",
+                "爱德华·蒙克",
+                "呐喊",
+                "桥社"
+              ]
+            },
+            "es": {
+              "name": "Fauvismo y Expresionismo",
+              "description": "Descubra el uso explosivo del color en el fauvismo de Matisse y la distorsión emocional del Expresionismo alemán",
+              "keyConcepts": [
+                "Henri Matisse",
+                "Ernst Ludwig Kirchner",
+                "Edvard Munch",
+                "El grito",
+                "Die Brücke"
+              ]
+            },
+            "de": {
+              "name": "Fauvismus und Expressionismus",
+              "description": "Erleben Sie die Farbexplosionen der Fauves und die emotionale Intensität des Expressionismus",
+              "keyConcepts": [
+                "Henri Matisse",
+                "Ernst Ludwig Kirchner",
+                "Edvard Munch",
+                "Der Schrei",
+                "Die Brücke"
+              ]
+            },
+            "fr": {
+              "name": "Fauvisme et Expressionnisme",
+              "description": "Les couleurs pures et audacieuses de Matisse et des fauves, puis la distorsion émotionnelle de Kirchner, Munch et des expressionnistes allemands",
+              "keyConcepts": [
+                "Henri Matisse",
+                "Ernst Ludwig Kirchner",
+                "Edvard Munch",
+                "Le Cri",
+                "Die Brücke"
+              ]
+            },
+            "ja": {
+              "name": "印象派",
+              "description": "モネ、ルノワール、ドガらが追究した光と色彩の瞬間的印象を捉える革新的技法を学ぶ",
+              "keyConcepts": [
+                "アンリ・マティス",
+                "エルンスト・ルートヴィヒ・キルヒナー",
+                "エドヴァルド・ムンク",
+                "叫び",
+                "ブリュッケ"
+              ]
+            },
+            "cs": {
+              "name": "Fauvismus a expresionismus",
+              "description": "Objevte výbušné použití barvy v Matissově fauvismu a emocionální deformaci německého expresionismu",
+              "keyConcepts": [
+                "Henri Matisse",
+                "Ernst Ludwig Kirchner",
+                "Edvard Munch",
+                "Výkřik",
+                "Die Brücke"
+              ]
+            },
+            "hi": {
+              "name": "फ़ौविज़्म और अभिव्यक्तिवाद",
+              "description": "रंग की शक्ति और भावनात्मक अभिव्यक्ति पर आधारित कला आंदोलनों को समझें",
+              "keyConcepts": [
+                "हेनरी मातीस",
+                "एर्न्स्ट लुडविग किर्चनर",
+                "एडवर्ड मंक",
+                "चीख़",
+                "डी ब्रुक"
+              ]
+            },
+            "ar": {
+              "name": "الوحشية والتعبيرية",
+              "description": "ادرس استخدام ماتيس وكيرشنر ومونك للألوان الجريئة والأشكال المشوّهة للتعبير عن العواطف الداخلية.",
+              "keyConcepts": [
+                "هنري ماتيس",
+                "إرنست لودفيغ كيرشنر",
+                "إدفارد مونك",
+                "الصرخة",
+                "دي بروكه"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Henri Matisse",
+            "Ernst Ludwig Kirchner",
+            "Edvard Munch",
+            "The Scream",
+            "Die Brucke"
+          ]
+        },
+        {
+          "id": "cubism-and-abstraction",
+          "translations": {
+            "en": {
+              "name": "Cubism & Abstraction",
+              "description": "Analyze Picasso and Braque's fragmentation of form, and the path to pure abstraction with Kandinsky and Mondrian",
+              "keyConcepts": [
+                "Pablo Picasso",
+                "Georges Braque",
+                "Wassily Kandinsky",
+                "Piet Mondrian",
+                "Les Demoiselles d'Avignon"
+              ]
+            },
+            "ru": {
+              "name": "Кубизм и абстракция",
+              "description": "Проанализируйте фрагментацию формы у Пикассо и Брака и путь к чистой абстракции с Кандинским и Мондрианом",
+              "keyConcepts": [
+                "Пабло Пикассо",
+                "Жорж Брак",
+                "Василий Кандинский",
+                "Пит Мондриан",
+                "Авиньонские девицы"
+              ]
+            },
+            "zh": {
+              "name": "立体主义与抽象",
+              "description": "分析毕加索和布拉克的形式解构，以及康定斯基和蒙德里安走向纯粹抽象的道路",
+              "keyConcepts": [
+                "巴勃罗·毕加索",
+                "乔治·布拉克",
+                "瓦西里·康定斯基",
+                "皮特·蒙德里安",
+                "亚维农的少女"
+              ]
+            },
+            "es": {
+              "name": "Cubismo y abstracción",
+              "description": "Analice la fragmentación de la forma en Picasso y Braque, y el camino hacia la abstracción pura con Kandinsky y Mondrian",
+              "keyConcepts": [
+                "Pablo Picasso",
+                "Georges Braque",
+                "Vasili Kandinski",
+                "Piet Mondrian",
+                "Las señoritas de Aviñón"
+              ]
+            },
+            "de": {
+              "name": "Kubismus und Abstraktion",
+              "description": "Studieren Sie Picassos und Braques Revolution der Form sowie den Weg zur abstrakten Kunst",
+              "keyConcepts": [
+                "Pablo Picasso",
+                "Georges Braque",
+                "Wassily Kandinsky",
+                "Piet Mondrian",
+                "Les Demoiselles d'Avignon"
+              ]
+            },
+            "fr": {
+              "name": "Cubisme et Futurisme",
+              "description": "La fragmentation de la forme par Picasso et Braque, puis la célébration de la vitesse et de la modernité par les futuristes italiens",
+              "keyConcepts": [
+                "Pablo Picasso",
+                "Georges Braque",
+                "Vassily Kandinsky",
+                "Piet Mondrian",
+                "Les Demoiselles d'Avignon"
+              ]
+            },
+            "ja": {
+              "name": "後期印象派",
+              "description": "セザンヌ、ゴッホ、ゴーギャンが印象派を超えて開拓した個性的な表現世界を探る",
+              "keyConcepts": [
+                "パブロ・ピカソ",
+                "ジョルジュ・ブラック",
+                "ワシリー・カンディンスキー",
+                "ピエト・モンドリアン",
+                "アヴィニョンの娘たち"
+              ]
+            },
+            "cs": {
+              "name": "Kubismus a abstrakce",
+              "description": "Analyzujte fragmentaci formy u Picassa a Braqua a cestu k čisté abstrakci s Kandinským a Mondrianem",
+              "keyConcepts": [
+                "Pablo Picasso",
+                "Georges Braque",
+                "Vasilij Kandinskij",
+                "Piet Mondrian",
+                "Avignonské slečny"
+              ]
+            },
+            "hi": {
+              "name": "क्यूबिज़्म और अमूर्तन",
+              "description": "पिकासो, ब्रैक और अमूर्त कला की ओर ले जाने वाले ज्यामितीय नवाचार का अध्ययन करें",
+              "keyConcepts": [
+                "पाब्लो पिकासो",
+                "जॉर्ज ब्राक",
+                "वासिली कैंडिंस्की",
+                "पीट मॉन्ड्रियन",
+                "आविन्यों की युवतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "التكعيبية والتجريد",
+              "description": "حلّل كيف حطّم بيكاسو وبراك وموندريان وكاندينسكي قواعد التمثيل البصري التقليدي.",
+              "keyConcepts": [
+                "بابلو بيكاسو",
+                "جورج براك",
+                "فاسيلي كاندينسكي",
+                "بيت موندريان",
+                "آنسات أفينيون"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Pablo Picasso",
+            "Georges Braque",
+            "Wassily Kandinsky",
+            "Piet Mondrian",
+            "Les Demoiselles d'Avignon"
+          ]
+        },
+        {
+          "id": "dada-and-surrealism",
+          "translations": {
+            "en": {
+              "name": "Dada & Surrealism",
+              "description": "Explore Dada's anarchic rejection of convention and Surrealism's exploration of dreams and the unconscious mind",
+              "keyConcepts": [
+                "Marcel Duchamp",
+                "Salvador Dali",
+                "Rene Magritte",
+                "Readymades",
+                "Automatism"
+              ]
+            },
+            "ru": {
+              "name": "Дадаизм и сюрреализм",
+              "description": "Исследуйте анархический отказ дадаизма от условностей и исследование снов и бессознательного в сюрреализме",
+              "keyConcepts": [
+                "Марсель Дюшан",
+                "Сальвадор Дали",
+                "Рене Магритт",
+                "Реди-мейд",
+                "Автоматизм"
+              ]
+            },
+            "zh": {
+              "name": "达达主义与超现实主义",
+              "description": "探索达达主义对传统的无政府式拒绝以及超现实主义对梦境和无意识的探索",
+              "keyConcepts": [
+                "马塞尔·杜尚",
+                "萨尔瓦多·达利",
+                "勒内·马格利特",
+                "现成品艺术",
+                "自动主义"
+              ]
+            },
+            "es": {
+              "name": "Dadaísmo y Surrealismo",
+              "description": "Explore el rechazo anárquico del Dadá a las convenciones y la exploración surrealista de los sueños y el inconsciente",
+              "keyConcepts": [
+                "Marcel Duchamp",
+                "Salvador Dalí",
+                "René Magritte",
+                "Readymades",
+                "Automatismo"
+              ]
+            },
+            "de": {
+              "name": "Dada und Surrealismus",
+              "description": "Entdecken Sie die anarchische Antikunst von Dada und die Traumwelten des Surrealismus",
+              "keyConcepts": [
+                "Marcel Duchamp",
+                "Salvador Dalí",
+                "René Magritte",
+                "Readymades",
+                "Automatismus"
+              ]
+            },
+            "fr": {
+              "name": "Dadaïsme et Surréalisme",
+              "description": "La provocation anti-art de Duchamp et des dadaïstes, suivie de l'exploration de l'inconscient par Dalí, Magritte et les surréalistes",
+              "keyConcepts": [
+                "Marcel Duchamp",
+                "Salvador Dalí",
+                "René Magritte",
+                "Ready-made",
+                "Automatisme"
+              ]
+            },
+            "ja": {
+              "name": "キュビスムとフォーヴィスム",
+              "description": "ピカソ、ブラックのキュビスムとマティスのフォーヴィスムによる形態と色彩の革命を学ぶ",
+              "keyConcepts": [
+                "マルセル・デュシャン",
+                "サルバドール・ダリ",
+                "ルネ・マグリット",
+                "レディメイド",
+                "オートマティスム"
+              ]
+            },
+            "cs": {
+              "name": "Dadaismus a surrealismus",
+              "description": "Prozkoumejte anarchické odmítnutí konvencí dadaismu a zkoumání snů a nevědomí v surrealismu",
+              "keyConcepts": [
+                "Marcel Duchamp",
+                "Salvador Dalí",
+                "René Magritte",
+                "Readymade",
+                "Automatismus"
+              ]
+            },
+            "hi": {
+              "name": "दादा और अतियथार्थवाद",
+              "description": "दादा की विद्रोही भावना और अतियथार्थवादी स्वप्नलोक का अन्वेषण करें",
+              "keyConcepts": [
+                "मार्सेल दुशां",
+                "सैल्वाडोर डाली",
+                "रेने मैग्रिट",
+                "रेडीमेड",
+                "स्वचालितवाद"
+              ]
+            },
+            "ar": {
+              "name": "الدادائية والسريالية",
+              "description": "استكشف حركة الدادا المناهضة للفن والسريالية المستلهمة من اللاوعي في أعمال دوشامب وماغريت ودالي.",
+              "keyConcepts": [
+                "مارسيل دوشامب",
+                "سلفادور دالي",
+                "رينيه ماغريت",
+                "الأعمال الجاهزة",
+                "الكتابة الآلية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Marcel Duchamp",
+            "Salvador Dali",
+            "Rene Magritte",
+            "Readymades",
+            "Automatism"
+          ]
+        },
+        {
+          "id": "abstract-expressionism",
+          "translations": {
+            "en": {
+              "name": "Abstract Expressionism",
+              "description": "Study the bold canvases of Pollock, de Kooning, and Rothko that shifted the art world's center to New York",
+              "keyConcepts": [
+                "Jackson Pollock",
+                "Willem de Kooning",
+                "Mark Rothko",
+                "Action painting",
+                "Color field painting"
+              ]
+            },
+            "ru": {
+              "name": "Абстрактный экспрессионизм",
+              "description": "Изучите смелые полотна Поллока, де Кунинга и Ротко, переместившие центр мира искусства в Нью-Йорк",
+              "keyConcepts": [
+                "Джексон Поллок",
+                "Виллем де Кунинг",
+                "Марк Ротко",
+                "Живопись действия",
+                "Живопись цветового поля"
+              ]
+            },
+            "zh": {
+              "name": "抽象表现主义",
+              "description": "研究波洛克、德·库宁和罗斯科将艺术世界中心转移到纽约的大胆画作",
+              "keyConcepts": [
+                "杰克逊·波洛克",
+                "威廉·德·库宁",
+                "马克·罗斯科",
+                "行动绘画",
+                "色域绘画"
+              ]
+            },
+            "es": {
+              "name": "Expresionismo abstracto",
+              "description": "Estudie los lienzos audaces de Pollock, de Kooning y Rothko que trasladaron el centro del mundo artístico a Nueva York",
+              "keyConcepts": [
+                "Jackson Pollock",
+                "Willem de Kooning",
+                "Mark Rothko",
+                "Pintura de acción",
+                "Pintura de campos de color"
+              ]
+            },
+            "de": {
+              "name": "Abstrakter Expressionismus",
+              "description": "Untersuchen Sie die gestische Malerei von Pollock und die Farbfeldmalerei von Rothko",
+              "keyConcepts": [
+                "Jackson Pollock",
+                "Willem de Kooning",
+                "Mark Rothko",
+                "Aktionsmalerei",
+                "Farbfeldmalerei"
+              ]
+            },
+            "fr": {
+              "name": "Expressionnisme abstrait",
+              "description": "L'essor de New York comme capitale artistique avec le dripping de Pollock, les champs colorés de Rothko et la peinture gestuelle de De Kooning",
+              "keyConcepts": [
+                "Jackson Pollock",
+                "Willem de Kooning",
+                "Mark Rothko",
+                "Peinture gestuelle",
+                "Color field painting"
+              ]
+            },
+            "ja": {
+              "name": "シュルレアリスムとダダ",
+              "description": "ダリ、マグリット、デュシャンらが追求した無意識と反芸術の前衛運動を探究する",
+              "keyConcepts": [
+                "ジャクソン・ポロック",
+                "ウィレム・デ・クーニング",
+                "マーク・ロスコ",
+                "アクション・ペインティング",
+                "カラーフィールド・ペインティング"
+              ]
+            },
+            "cs": {
+              "name": "Abstraktní expresionismus",
+              "description": "Studujte odvážná plátna Pollocka, de Kooninga a Rothka, která přesunula centrum uměleckého světa do New Yorku",
+              "keyConcepts": [
+                "Jackson Pollock",
+                "Willem de Kooning",
+                "Mark Rothko",
+                "Akční malba",
+                "Malba barevných ploch"
+              ]
+            },
+            "hi": {
+              "name": "अमूर्त अभिव्यक्तिवाद",
+              "description": "पोलॉक, डि कूनिंग और युद्धोत्तर अमेरिकी अमूर्त कला को समझें",
+              "keyConcepts": [
+                "जैक्सन पोलॉक",
+                "विलेम डी कूनिंग",
+                "मार्क रोथको",
+                "क्रिया चित्रकला",
+                "रंग क्षेत्र चित्रकला"
+              ]
+            },
+            "ar": {
+              "name": "التعبيرية التجريدية",
+              "description": "ادرس حركة التعبيرية التجريدية الأمريكية في أعمال بولوك ودي كونينغ وروثكو وانتقال مركز الفن من باريس إلى نيويورك.",
+              "keyConcepts": [
+                "جاكسون بولوك",
+                "ويليم دي كونينغ",
+                "مارك روثكو",
+                "الرسم الحركي",
+                "رسم الحقول اللونية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Jackson Pollock",
+            "Willem de Kooning",
+            "Mark Rothko",
+            "Action painting",
+            "Color field painting"
+          ]
+        },
+        {
+          "id": "pop-art-and-minimalism",
+          "translations": {
+            "en": {
+              "name": "Pop Art & Minimalism",
+              "description": "Contrast Warhol's embrace of mass culture with the stripped-down purity of Minimalist sculpture and painting",
+              "keyConcepts": [
+                "Andy Warhol",
+                "Roy Lichtenstein",
+                "Donald Judd",
+                "Campbell's Soup Cans",
+                "Minimalism"
+              ]
+            },
+            "ru": {
+              "name": "Поп-арт и минимализм",
+              "description": "Сопоставьте обращение Уорхола к массовой культуре с обнажённой чистотой минималистской скульптуры и живописи",
+              "keyConcepts": [
+                "Энди Уорхол",
+                "Рой Лихтенштейн",
+                "Дональд Джадд",
+                "Банки супа Кэмпбелл",
+                "Минимализм"
+              ]
+            },
+            "zh": {
+              "name": "波普艺术与极简主义",
+              "description": "对比沃霍尔对大众文化的拥抱与极简主义雕塑和绘画的纯粹简约",
+              "keyConcepts": [
+                "安迪·沃霍尔",
+                "罗伊·利希滕斯坦",
+                "唐纳德·贾德",
+                "金宝汤罐头",
+                "极简主义"
+              ]
+            },
+            "es": {
+              "name": "Pop Art y Minimalismo",
+              "description": "Contraste la adopción de la cultura de masas por Warhol con la pureza despojada de la escultura y la pintura minimalistas",
+              "keyConcepts": [
+                "Andy Warhol",
+                "Roy Lichtenstein",
+                "Donald Judd",
+                "Latas de sopa Campbell",
+                "Minimalismo"
+              ]
+            },
+            "de": {
+              "name": "Pop Art und Minimalismus",
+              "description": "Vergleichen Sie Warhols Konsumkultur-Bilder mit der reduzierten Formensprache des Minimalismus",
+              "keyConcepts": [
+                "Andy Warhol",
+                "Roy Lichtenstein",
+                "Donald Judd",
+                "Campbells Suppendosen",
+                "Minimalismus"
+              ]
+            },
+            "fr": {
+              "name": "Art moderne mondial",
+              "description": "Les mouvements modernistes au-delà de l'Occident, du muralisme mexicain de Rivera et Kahlo au mouvement Gutai japonais et à l'art moderne africain",
+              "keyConcepts": [
+                "Andy Warhol",
+                "Roy Lichtenstein",
+                "Donald Judd",
+                "Boîtes de soupe Campbell",
+                "Minimalisme"
+              ]
+            },
+            "ja": {
+              "name": "抽象表現主義",
+              "description": "ポロック、デ・クーニング、ロスコらがニューヨークを中心に展開した抽象絵画の新潮流を学ぶ",
+              "keyConcepts": [
+                "アンディ・ウォーホル",
+                "ロイ・リキテンスタイン",
+                "ドナルド・ジャッド",
+                "キャンベルのスープ缶",
+                "ミニマリズム"
+              ]
+            },
+            "cs": {
+              "name": "Pop-art a minimalismus",
+              "description": "Porovnejte Warholovo přijetí masové kultury s oproštěnou čistotou minimalistického sochařství a malby",
+              "keyConcepts": [
+                "Andy Warhol",
+                "Roy Lichtenstein",
+                "Donald Judd",
+                "Plechovky polévky Campbell",
+                "Minimalismus"
+              ]
+            },
+            "hi": {
+              "name": "पॉप आर्ट और न्यूनतावाद",
+              "description": "जन संस्कृति से प्रेरित पॉप आर्ट और न्यूनतावादी कला आंदोलनों का अध्ययन करें",
+              "keyConcepts": [
+                "एंडी वॉरहोल",
+                "रॉय लिचटेंस्टाइन",
+                "डोनाल्ड जड",
+                "कैम्पबेल सूप के डिब्बे",
+                "न्यूनतावाद"
+              ]
+            },
+            "ar": {
+              "name": "فن البوب والمينيمالية",
+              "description": "حلّل كيف تحدّى وارهول وليختنشتاين الحدود بين الفن الراقي والثقافة الشعبية، وكيف سعت المينيمالية إلى الجوهرية.",
+              "keyConcepts": [
+                "آندي وارهول",
+                "روي ليشتنشتاين",
+                "دونالد جود",
+                "علب شوربة كامبل",
+                "الحد الأدنى"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Andy Warhol",
+            "Roy Lichtenstein",
+            "Donald Judd",
+            "Campbell's Soup Cans",
+            "Minimalism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contemporary-art-and-global-perspectives",
+      "translations": {
+        "en": {
+          "name": "Contemporary Art & Global Perspectives",
+          "description": "Engage with art from the 1970s to today, including conceptual art, installation, digital media, and global voices"
+        },
+        "ru": {
+          "name": "Современное искусство и глобальные перспективы",
+          "description": "Познакомьтесь с искусством с 1970-х годов до наших дней, включая концептуальное искусство, инсталляцию, цифровые медиа и глобальные голоса"
+        },
+        "zh": {
+          "name": "当代艺术与全球视野",
+          "description": "接触从1970年代至今的艺术，包括概念艺术、装置艺术、数字媒体和全球声音"
+        },
+        "es": {
+          "name": "Arte contemporáneo y perspectivas globales",
+          "description": "Interactúe con el arte desde la década de 1970 hasta hoy, incluyendo arte conceptual, instalación, medios digitales y voces globales"
+        },
+        "de": {
+          "name": "Zeitgenössische Kunst und globale Perspektiven",
+          "description": "Erkunden Sie die Vielfalt der Gegenwartskunst in einem globalisierten Kunstbetrieb"
+        },
+        "fr": {
+          "name": "Art contemporain",
+          "description": "Naviguez dans le paysage diversifié de l'art depuis les années 1960, du pop art aux pratiques numériques et multiculturelles d'aujourd'hui"
+        },
+        "ja": {
+          "name": "現代美術と今日の芸術",
+          "description": "ポップアートからデジタルアートまで、現代の多様な芸術表現とその社会的文脈を探究する"
+        },
+        "cs": {
+          "name": "Současné umění a globální perspektivy",
+          "description": "Seznamte se s uměním od 70. let do současnosti, včetně konceptuálního umění, instalací, digitálních médií a globálních hlasů"
+        },
+        "hi": {
+          "name": "समकालीन कला और वैश्विक दृष्टिकोण",
+          "description": "समकालीन कला के विविध रूपों, नए माध्यमों और वैश्विक दृष्टिकोणों का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "الفن المعاصر والمنظورات العالمية",
+          "description": "استكشف الفن المعاصر بتنوّع ممارساته من الفن المفاهيمي والأدائي إلى الوسائط الجديدة والمنظورات العالمية غير الغربية"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "conceptual-and-performance-art",
+          "translations": {
+            "en": {
+              "name": "Conceptual & Performance Art",
+              "description": "Examine art where the idea or action takes precedence over the finished object, from Kosuth to Abramovic",
+              "keyConcepts": [
+                "Joseph Kosuth",
+                "Marina Abramovic",
+                "Sol LeWitt",
+                "Conceptual art",
+                "Performance art"
+              ]
+            },
+            "ru": {
+              "name": "Концептуальное искусство и перформанс",
+              "description": "Рассмотрите искусство, где идея или действие первичнее готового объекта — от Козута до Абрамович",
+              "keyConcepts": [
+                "Джозеф Кошут",
+                "Марина Абрамович",
+                "Сол Ле Витт",
+                "Концептуальное искусство",
+                "Перформанс"
+              ]
+            },
+            "zh": {
+              "name": "概念艺术与行为艺术",
+              "description": "考察理念或行为优先于完成品的艺术，从科苏斯到阿布拉莫维奇",
+              "keyConcepts": [
+                "约瑟夫·科苏斯",
+                "玛丽娜·阿布拉莫维奇",
+                "索尔·勒维特",
+                "概念艺术",
+                "行为艺术"
+              ]
+            },
+            "es": {
+              "name": "Arte conceptual y performance",
+              "description": "Examine el arte donde la idea o la acción prevalecen sobre el objeto terminado, de Kosuth a Abramović",
+              "keyConcepts": [
+                "Joseph Kosuth",
+                "Marina Abramović",
+                "Sol LeWitt",
+                "Arte conceptual",
+                "Arte de performance"
+              ]
+            },
+            "de": {
+              "name": "Konzeptkunst und Performancekunst",
+              "description": "Untersuchen Sie Kunst, bei der die Idee und Handlung über das materielle Werk gestellt wird",
+              "keyConcepts": [
+                "Joseph Kosuth",
+                "Marina Abramović",
+                "Sol LeWitt",
+                "Konzeptkunst",
+                "Performancekunst"
+              ]
+            },
+            "fr": {
+              "name": "Pop Art et Minimalisme",
+              "description": "L'imagerie de la culture de masse de Warhol et Lichtenstein, et la réduction radicale de la forme par Judd, Flavin et les minimalistes",
+              "keyConcepts": [
+                "Joseph Kosuth",
+                "Marina Abramović",
+                "Sol LeWitt",
+                "Art conceptuel",
+                "Art de la performance"
+              ]
+            },
+            "ja": {
+              "name": "ポップアートとミニマリズム",
+              "description": "ウォーホル、リキテンスタインのポップアートとジャッドらのミニマリズムを学ぶ",
+              "keyConcepts": [
+                "ジョセフ・コスース",
+                "マリーナ・アブラモヴィッチ",
+                "ソル・ルウィット",
+                "コンセプチュアル・アート",
+                "パフォーマンス・アート"
+              ]
+            },
+            "cs": {
+              "name": "Konceptuální a performanční umění",
+              "description": "Prozkoumejte umění, kde myšlenka nebo akce má přednost před hotovým dílem, od Kosutha po Abramovićovou",
+              "keyConcepts": [
+                "Joseph Kosuth",
+                "Marina Abramovićová",
+                "Sol LeWitt",
+                "Konceptuální umění",
+                "Performativní umění"
+              ]
+            },
+            "hi": {
+              "name": "अवधारणात्मक और प्रदर्शन कला",
+              "description": "अवधारणात्मक कला में विचार की प्रधानता और प्रदर्शन कला की क्षणभंगुरता को समझें",
+              "keyConcepts": [
+                "जोसेफ़ कोसुथ",
+                "मरीना अब्रामोविच",
+                "सोल लेविट",
+                "संकल्पनात्मक कला",
+                "प्रदर्शन कला"
+              ]
+            },
+            "ar": {
+              "name": "الفن المفاهيمي والأدائي",
+              "description": "ادرس كيف حوّل الفن المفاهيمي والأدائي التركيز من الموضوع إلى الفكرة والعملية في أعمال فلكسوس وأبراموفيتش وآي ويوي.",
+              "keyConcepts": [
+                "جوزيف كوسوث",
+                "مارينا أبراموفيتش",
+                "سول لوويت",
+                "الفن المفاهيمي",
+                "فن الأداء"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Joseph Kosuth",
+            "Marina Abramovic",
+            "Sol LeWitt",
+            "Conceptual art",
+            "Performance art"
+          ]
+        },
+        {
+          "id": "postmodernism-in-art",
+          "translations": {
+            "en": {
+              "name": "Postmodernism in Art",
+              "description": "Explore postmodern strategies of appropriation, pastiche, and the questioning of artistic authority and originality",
+              "keyConcepts": [
+                "Appropriation",
+                "Pastiche",
+                "Cindy Sherman",
+                "Jeff Koons",
+                "Jean-Michel Basquiat"
+              ]
+            },
+            "ru": {
+              "name": "Постмодернизм в искусстве",
+              "description": "Исследуйте постмодернистские стратегии присвоения, пастиша и оспаривания авторитета художника и оригинальности",
+              "keyConcepts": [
+                "Апроприация",
+                "Пастиш",
+                "Синди Шерман",
+                "Джефф Кунс",
+                "Жан-Мишель Баскиа"
+              ]
+            },
+            "zh": {
+              "name": "艺术中的后现代主义",
+              "description": "探索后现代的挪用、拼贴策略以及对艺术权威和原创性的质疑",
+              "keyConcepts": [
+                "挪用",
+                "拼贴模仿",
+                "辛迪·舍曼",
+                "杰夫·昆斯",
+                "让-米歇尔·巴斯奎特"
+              ]
+            },
+            "es": {
+              "name": "Posmodernismo en el arte",
+              "description": "Explore las estrategias posmodernas de apropiación, pastiche y el cuestionamiento de la autoridad artística y la originalidad",
+              "keyConcepts": [
+                "Apropiación",
+                "Pastiche",
+                "Cindy Sherman",
+                "Jeff Koons",
+                "Jean-Michel Basquiat"
+              ]
+            },
+            "de": {
+              "name": "Postmoderne in der Kunst",
+              "description": "Analysieren Sie die Vielstimmigkeit, Ironie und Zitatkultur postmoderner Kunstpraxis",
+              "keyConcepts": [
+                "Appropriation",
+                "Pastiche",
+                "Cindy Sherman",
+                "Jeff Koons",
+                "Jean-Michel Basquiat"
+              ]
+            },
+            "fr": {
+              "name": "Art conceptuel et performance",
+              "description": "Le primat de l'idée sur l'objet chez Kosuth et LeWitt, et l'art corporel de Marina Abramović et des performeurs",
+              "keyConcepts": [
+                "Appropriation",
+                "Pastiche",
+                "Cindy Sherman",
+                "Jeff Koons",
+                "Jean-Michel Basquiat"
+              ]
+            },
+            "ja": {
+              "name": "コンセプチュアル・アートとパフォーマンス",
+              "description": "観念を重視するコンセプチュアル・アートと身体表現によるパフォーマンス・アートを探る",
+              "keyConcepts": [
+                "アプロプリエーション",
+                "パスティーシュ",
+                "シンディ・シャーマン",
+                "ジェフ・クーンズ",
+                "ジャン＝ミシェル・バスキア"
+              ]
+            },
+            "cs": {
+              "name": "Postmodernismus v umění",
+              "description": "Prozkoumejte postmoderní strategie přivlastňování, pastiše a zpochybňování umělecké autority a originality",
+              "keyConcepts": [
+                "Apropriace",
+                "Pastiš",
+                "Cindy Sherman",
+                "Jeff Koons",
+                "Jean-Michel Basquiat"
+              ]
+            },
+            "hi": {
+              "name": "कला में उत्तर-आधुनिकतावाद",
+              "description": "उत्तर-आधुनिक कला में बहुलवाद, विनियोग और पहचान के प्रश्नों का अन्वेषण करें",
+              "keyConcepts": [
+                "विनियोजन",
+                "पैस्टीश",
+                "सिंडी शेरमन",
+                "जेफ़ कून्स",
+                "ज्याँ-मिशेल बास्कियात"
+              ]
+            },
+            "ar": {
+              "name": "ما بعد الحداثة في الفن",
+              "description": "افهم النهج ما بعد الحداثي الذي يتحدى الروايات الكبرى ويمزج الأساليب والمراجع في أعمال شيرمان وكونز وهيرست.",
+              "keyConcepts": [
+                "الاستيلاء الفني",
+                "المحاكاة",
+                "سيندي شيرمان",
+                "جيف كونز",
+                "جان ميشيل باسكيا"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Appropriation",
+            "Pastiche",
+            "Cindy Sherman",
+            "Jeff Koons",
+            "Jean-Michel Basquiat"
+          ]
+        },
+        {
+          "id": "installation-and-new-media",
+          "translations": {
+            "en": {
+              "name": "Installation & New Media",
+              "description": "Discover how artists use space, technology, video, and digital tools to create immersive art experiences",
+              "keyConcepts": [
+                "Video art",
+                "Digital art",
+                "Nam June Paik",
+                "Yayoi Kusama",
+                "Immersive environments"
+              ]
+            },
+            "ru": {
+              "name": "Инсталляция и новые медиа",
+              "description": "Узнайте, как художники используют пространство, технологии, видео и цифровые инструменты для создания иммерсивного художественного опыта",
+              "keyConcepts": [
+                "Видеоарт",
+                "Цифровое искусство",
+                "Нам Джун Пайк",
+                "Яёй Кусама",
+                "Иммерсивные среды"
+              ]
+            },
+            "zh": {
+              "name": "装置艺术与新媒体",
+              "description": "了解艺术家如何利用空间、技术、视频和数字工具创造沉浸式艺术体验",
+              "keyConcepts": [
+                "视频艺术",
+                "数字艺术",
+                "白南准",
+                "草间弥生",
+                "沉浸式环境"
+              ]
+            },
+            "es": {
+              "name": "Instalación y nuevos medios",
+              "description": "Descubra cómo los artistas utilizan el espacio, la tecnología, el video y las herramientas digitales para crear experiencias artísticas inmersivas",
+              "keyConcepts": [
+                "Videoarte",
+                "Arte digital",
+                "Nam June Paik",
+                "Yayoi Kusama",
+                "Entornos inmersivos"
+              ]
+            },
+            "de": {
+              "name": "Installation und neue Medien",
+              "description": "Entdecken Sie raumbezogene Installationen und digitale Kunstformen",
+              "keyConcepts": [
+                "Videokunst",
+                "Digitale Kunst",
+                "Nam June Paik",
+                "Yayoi Kusama",
+                "Immersive Umgebungen"
+              ]
+            },
+            "fr": {
+              "name": "Postmodernisme",
+              "description": "L'appropriation, le pastiche et la remise en question des grands récits par Cindy Sherman, Jean-Michel Basquiat et les artistes postmodernes",
+              "keyConcepts": [
+                "Art vidéo",
+                "Art numérique",
+                "Nam June Paik",
+                "Yayoi Kusama",
+                "Environnements immersifs"
+              ]
+            },
+            "ja": {
+              "name": "ポストモダニズム",
+              "description": "近代美術の前提を問い直すポストモダンの多元的・引用的表現を学ぶ",
+              "keyConcepts": [
+                "ビデオアート",
+                "デジタルアート",
+                "ナム・ジュン・パイク",
+                "草間彌生",
+                "没入型環境"
+              ]
+            },
+            "cs": {
+              "name": "Instalace a nová média",
+              "description": "Objevte, jak umělci využívají prostor, technologie, video a digitální nástroje k vytváření pohlcujících uměleckých zážitků",
+              "keyConcepts": [
+                "Videoart",
+                "Digitální umění",
+                "Nam June Paik",
+                "Yayoi Kusama",
+                "Imerzní prostředí"
+              ]
+            },
+            "hi": {
+              "name": "इंस्टॉलेशन और नए माध्यम",
+              "description": "इंस्टॉलेशन कला, वीडियो कला और डिजिटल माध्यमों का अध्ययन करें",
+              "keyConcepts": [
+                "वीडियो कला",
+                "डिजिटल कला",
+                "नाम जून पाइक",
+                "यायोई कुसामा",
+                "तल्लीन वातावरण"
+              ]
+            },
+            "ar": {
+              "name": "فن التجهيز والوسائط الجديدة",
+              "description": "استكشف فن التجهيز في الفراغ وفن الفيديو والفن الرقمي في أعمال نام جون بايك وأولافور إلياسون وتيم لاب.",
+              "keyConcepts": [
+                "فن الفيديو",
+                "الفن الرقمي",
+                "نام جون بايك",
+                "يايوي كوساما",
+                "البيئات الغامرة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Video art",
+            "Digital art",
+            "Nam June Paik",
+            "Yayoi Kusama",
+            "Immersive environments"
+          ]
+        },
+        {
+          "id": "global-and-non-western-contemporary-art",
+          "translations": {
+            "en": {
+              "name": "Global & Non-Western Contemporary Art",
+              "description": "Broaden perspectives with contemporary art from Africa, Asia, Latin America, and Indigenous traditions worldwide",
+              "keyConcepts": [
+                "Ai Weiwei",
+                "El Anatsui",
+                "Frida Kahlo legacy",
+                "Indigenous art",
+                "Biennales"
+              ]
+            },
+            "ru": {
+              "name": "Глобальное и незападное современное искусство",
+              "description": "Расширьте кругозор современным искусством Африки, Азии, Латинской Америки и коренных народов мира",
+              "keyConcepts": [
+                "Ай Вэйвэй",
+                "Эль Анатсуи",
+                "Наследие Фриды Кало",
+                "Искусство коренных народов",
+                "Биеннале"
+              ]
+            },
+            "zh": {
+              "name": "全球与非西方当代艺术",
+              "description": "通过来自非洲、亚洲、拉丁美洲和世界各地原住民传统的当代艺术拓宽视野",
+              "keyConcepts": [
+                "艾未未",
+                "埃尔·阿纳苏伊",
+                "弗里达·卡罗的遗产",
+                "原住民艺术",
+                "双年展"
+              ]
+            },
+            "es": {
+              "name": "Arte contemporáneo global y no occidental",
+              "description": "Amplíe perspectivas con el arte contemporáneo de África, Asia, América Latina y las tradiciones indígenas del mundo",
+              "keyConcepts": [
+                "Ai Weiwei",
+                "El Anatsui",
+                "Legado de Frida Kahlo",
+                "Arte indígena",
+                "Bienales"
+              ]
+            },
+            "de": {
+              "name": "Globale und außereuropäische Gegenwartskunst",
+              "description": "Erkunden Sie zeitgenössische Kunst aus Afrika, Asien, Lateinamerika und dem Nahen Osten",
+              "keyConcepts": [
+                "Ai Weiwei",
+                "El Anatsui",
+                "Frida Kahlos Vermächtnis",
+                "Indigene Kunst",
+                "Biennalen"
+              ]
+            },
+            "fr": {
+              "name": "Installation et Land Art",
+              "description": "Les environnements immersifs de Turrell et Eliasson, et les interventions monumentales dans le paysage de Smithson et Christo",
+              "keyConcepts": [
+                "Ai Weiwei",
+                "El Anatsui",
+                "L'héritage de Frida Kahlo",
+                "Art autochtone",
+                "Biennales"
+              ]
+            },
+            "ja": {
+              "name": "グローバルな現代美術",
+              "description": "西洋中心主義を超えた世界各地域の現代美術の動向と文化的多様性を探究する",
+              "keyConcepts": [
+                "アイ・ウェイウェイ",
+                "エル・アナツイ",
+                "フリーダ・カーロの遺産",
+                "先住民芸術",
+                "ビエンナーレ"
+              ]
+            },
+            "cs": {
+              "name": "Globální a nezápadní současné umění",
+              "description": "Rozšiřte své obzory o současné umění z Afriky, Asie, Latinské Ameriky a domorodých tradic celého světa",
+              "keyConcepts": [
+                "Aj Wej-wej",
+                "El Anatsui",
+                "Odkaz Fridy Kahlo",
+                "Domorodé umění",
+                "Bienále"
+              ]
+            },
+            "hi": {
+              "name": "वैश्विक और गैर-पश्चिमी समकालीन कला",
+              "description": "अफ्रीकी, एशियाई और लैटिन अमेरिकी समकालीन कला के दृष्टिकोणों को समझें",
+              "keyConcepts": [
+                "आई वेईवेई",
+                "एल अनात्सुई",
+                "फ्रीडा काहलो की विरासत",
+                "आदिवासी कला",
+                "द्विवार्षिक प्रदर्शनियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الفن المعاصر العالمي وغير الغربي",
+              "description": "اكتشف الأصوات الفنية المعاصرة من أفريقيا وآسيا وأمريكا اللاتينية والشرق الأوسط ودور بيناليات الفن العالمية.",
+              "keyConcepts": [
+                "آي ويوي",
+                "إل أناتسوي",
+                "إرث فريدا كاهلو",
+                "فن الشعوب الأصلية",
+                "البيناليات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ai Weiwei",
+            "El Anatsui",
+            "Frida Kahlo legacy",
+            "Indigenous art",
+            "Biennales"
+          ]
+        },
+        {
+          "id": "art-in-the-21st-century",
+          "translations": {
+            "en": {
+              "name": "Art in the 21st Century",
+              "description": "Examine current trends including street art, NFTs, socially engaged practice, and the evolving role of museums",
+              "keyConcepts": [
+                "Banksy",
+                "NFT art",
+                "Street art",
+                "Socially engaged art",
+                "Museum evolution"
+              ]
+            },
+            "ru": {
+              "name": "Искусство XXI века",
+              "description": "Рассмотрите актуальные тенденции, включая уличное искусство, NFT, социально вовлечённые практики и эволюцию роли музеев",
+              "keyConcepts": [
+                "Бэнкси",
+                "NFT-искусство",
+                "Стрит-арт",
+                "Социально ангажированное искусство",
+                "Эволюция музеев"
+              ]
+            },
+            "zh": {
+              "name": "21世纪的艺术",
+              "description": "考察当前趋势，包括街头艺术、NFT、社会参与实践和博物馆角色的演变",
+              "keyConcepts": [
+                "班克斯",
+                "NFT艺术",
+                "街头艺术",
+                "社会参与艺术",
+                "博物馆演变"
+              ]
+            },
+            "es": {
+              "name": "El arte en el siglo XXI",
+              "description": "Examine las tendencias actuales, incluyendo el arte urbano, los NFT, las prácticas de compromiso social y la evolución del rol de los museos",
+              "keyConcepts": [
+                "Banksy",
+                "Arte NFT",
+                "Arte urbano",
+                "Arte socialmente comprometido",
+                "Evolución de los museos"
+              ]
+            },
+            "de": {
+              "name": "Kunst im 21. Jahrhundert",
+              "description": "Betrachten Sie aktuelle Trends wie NFT-Kunst, sozial engagierte Kunst und KI-generierte Werke",
+              "keyConcepts": [
+                "Banksy",
+                "NFT-Kunst",
+                "Straßenkunst",
+                "Sozial engagierte Kunst",
+                "Museumswandel"
+              ]
+            },
+            "fr": {
+              "name": "Art numérique et nouvelles pratiques",
+              "description": "L'art à l'ère numérique — NFT, art génératif, réalité virtuelle et pratiques multiculturelles qui redéfinissent les frontières de la création artistique",
+              "keyConcepts": [
+                "Banksy",
+                "Art NFT",
+                "Art urbain",
+                "Art socialement engagé",
+                "Évolution des musées"
+              ]
+            },
+            "ja": {
+              "name": "デジタルアートとニューメディア",
+              "description": "テクノロジーが可能にした新しい芸術形態とその美学的・社会的意義を学ぶ",
+              "keyConcepts": [
+                "バンクシー",
+                "NFTアート",
+                "ストリートアート",
+                "社会関与型アート",
+                "美術館の進化"
+              ]
+            },
+            "cs": {
+              "name": "Umění v 21. století",
+              "description": "Prozkoumejte současné trendy včetně street artu, NFT, sociálně angažované praxe a proměňující se role muzeí",
+              "keyConcepts": [
+                "Banksy",
+                "NFT umění",
+                "Street art",
+                "Společensky angažované umění",
+                "Proměny muzeí"
+              ]
+            },
+            "hi": {
+              "name": "इक्कीसवीं सदी में कला",
+              "description": "डिजिटल कला, AI कला और इक्कीसवीं सदी की कला प्रवृत्तियों का अन्वेषण करें",
+              "keyConcepts": [
+                "बैंक्सी",
+                "NFT कला",
+                "सड़क कला",
+                "सामाजिक रूप से जुड़ी कला",
+                "संग्रहालय का विकास"
+              ]
+            },
+            "ar": {
+              "name": "الفن في القرن الحادي والعشرين",
+              "description": "حلّل الاتجاهات الراهنة بما في ذلك الفن الرقمي وفن الذكاء الاصطناعي وفن NFT والنشاط الفني ومستقبل الممارسة الفنية.",
+              "keyConcepts": [
+                "بانكسي",
+                "فن NFT",
+                "فن الشارع",
+                "الفن المنخرط اجتماعياً",
+                "تطوّر المتاحف"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Banksy",
+            "NFT art",
+            "Street art",
+            "Socially engaged art",
+            "Museum evolution"
+          ]
+        }
+      ]
+    }
+  ]
+}

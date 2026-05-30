@@ -1,0 +1,4322 @@
+{
+  "id": "philosophy-101",
+  "translations": {
+    "en": {
+      "name": "Philosophy 101",
+      "description": "Explore the fundamental questions of existence, knowledge, ethics, and reason, following a standard introductory philosophy curriculum from ancient thinkers to modern debates"
+    },
+    "ru": {
+      "name": "Философия 101",
+      "description": "Исследуйте фундаментальные вопросы бытия, познания, этики и разума, следуя стандартному вводному курсу философии от античных мыслителей до современных дискуссий"
+    },
+    "zh": {
+      "name": "哲学导论",
+      "description": "探索存在、知识、伦理和理性的根本问题，遵循从古代思想家到现代辩论的标准哲学入门课程体系"
+    },
+    "es": {
+      "name": "Introducción a la Filosofía",
+      "description": "Explora las preguntas fundamentales sobre la existencia, el conocimiento, la ética y la razón, siguiendo un programa introductorio estándar de filosofía desde los pensadores antiguos hasta los debates modernos"
+    },
+    "de": {
+      "name": "Philosophie 101",
+      "description": "Erkunden Sie die grundlegenden Fragen der Existenz, des Wissens, der Ethik und der Vernunft anhand eines einführenden Philosophiekurses von den antiken Denkern bis zu modernen Debatten"
+    },
+    "fr": {
+      "name": "Introduction à la philosophie",
+      "description": "Explorez les questions fondamentales de l'existence, de la connaissance, de l'éthique et de la raison, en suivant un programme introductif standard de philosophie, des penseurs antiques aux débats modernes"
+    },
+    "ja": {
+      "name": "哲学入門",
+      "description": "古代の思想家から現代の論争まで、存在、知識、倫理、理性の根本問題を標準的な哲学入門カリキュラムに沿って探究する"
+    },
+    "cs": {
+      "name": "Úvod do filozofie",
+      "description": "Prozkoumejte základní otázky existence, poznání, etiky a rozumu v rámci standardního úvodního kurzu filozofie od antických myslitelů po moderní debaty"
+    },
+    "hi": {
+      "name": "दर्शनशास्त्र 101",
+      "description": "प्राचीन विचारकों से लेकर आधुनिक बहसों तक, एक मानक प्रारंभिक दर्शनशास्त्र पाठ्यक्रम के अनुसार अस्तित्व, ज्ञान, नैतिकता और तर्क के मूलभूत प्रश्नों का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "مدخل إلى الفلسفة",
+      "description": "استكشف الأسئلة الجوهرية حول الوجود والمعرفة والأخلاق والعقل، وفقاً لمنهج جامعي تمهيدي معياري في الفلسفة من المفكرين القدماء إلى النقاشات المعاصرة"
+    }
+  },
+  "category": "Humanities",
+  "iconEmoji": "💭",
+  "iconImage": "assets/roadmaps/icons/philosophy-101.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "philosophy",
+    "ethics",
+    "logic",
+    "metaphysics",
+    "epistemology",
+    "political philosophy",
+    "ancient philosophy",
+    "critical thinking"
+  ],
+  "sections": [
+    {
+      "id": "what-is-philosophy",
+      "translations": {
+        "en": {
+          "name": "What Is Philosophy?",
+          "description": "Discover the origins, methods, and central questions of philosophy as a discipline of rigorous inquiry"
+        },
+        "ru": {
+          "name": "Что такое философия?",
+          "description": "Откройте истоки, методы и центральные вопросы философии как дисциплины строгого исследования"
+        },
+        "zh": {
+          "name": "什么是哲学？",
+          "description": "了解哲学作为严谨探究学科的起源、方法和核心问题"
+        },
+        "es": {
+          "name": "¿Qué es la Filosofía?",
+          "description": "Descubre los orígenes, métodos y preguntas centrales de la filosofía como disciplina de investigación rigurosa"
+        },
+        "de": {
+          "name": "Was ist Philosophie?",
+          "description": "Entdecken Sie die Ursprünge, Methoden und zentralen Fragen der Philosophie als Disziplin gründlicher Untersuchung"
+        },
+        "fr": {
+          "name": "Qu'est-ce que la philosophie ?",
+          "description": "Découvrez la nature de l'enquête philosophique, ses branches principales et les méthodes de raisonnement critique qui distinguent la philosophie des autres disciplines"
+        },
+        "ja": {
+          "name": "哲学とは何か",
+          "description": "哲学的探究の本質、その主要分野、そして批判的思考が日常生活にどう役立つかを学ぶ"
+        },
+        "cs": {
+          "name": "Co je filozofie?",
+          "description": "Objevte počátky, metody a ústřední otázky filozofie jako disciplíny důsledného zkoumání"
+        },
+        "hi": {
+          "name": "दर्शनशास्त्र क्या है?",
+          "description": "कठोर अन्वेषण की विधा के रूप में दर्शनशास्त्र की उत्पत्ति, विधियों और केंद्रीय प्रश्नों की खोज करें"
+        },
+        "ar": {
+          "name": "ما هي الفلسفة؟",
+          "description": "اكتشف أصول الفلسفة ومناهجها وأسئلتها المحورية بوصفها تخصصاً قائماً على البحث الدقيق"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "the-love-of-wisdom",
+          "translations": {
+            "en": {
+              "name": "The Love of Wisdom",
+              "description": "Learn what philosophy means, how it differs from science and religion, and why it matters today",
+              "keyConcepts": [
+                "Philosophy",
+                "Wisdom",
+                "Wonder",
+                "Critical inquiry"
+              ]
+            },
+            "ru": {
+              "name": "Любовь к мудрости",
+              "description": "Узнайте, что означает философия, чем она отличается от науки и религии и почему она важна сегодня",
+              "keyConcepts": [
+                "Философия",
+                "Мудрость",
+                "Удивление",
+                "Критическое исследование"
+              ]
+            },
+            "zh": {
+              "name": "爱智之学",
+              "description": "了解哲学的含义，它与科学和宗教的区别，以及为什么它在今天仍然重要",
+              "keyConcepts": [
+                "哲学",
+                "智慧",
+                "惊奇",
+                "批判性探究"
+              ]
+            },
+            "es": {
+              "name": "El amor a la sabiduría",
+              "description": "Aprende qué significa filosofía, en qué se diferencia de la ciencia y la religión, y por qué sigue siendo relevante hoy",
+              "keyConcepts": [
+                "Filosofía",
+                "Sabiduría",
+                "Asombro",
+                "Investigación crítica"
+              ]
+            },
+            "de": {
+              "name": "Die Liebe zur Weisheit",
+              "description": "Erfahren Sie, was Philosophie bedeutet, wie sie sich von Wissenschaft und Religion unterscheidet und warum sie heute noch relevant ist",
+              "keyConcepts": [
+                "Philosophie",
+                "Weisheit",
+                "Staunen",
+                "Kritische Untersuchung"
+              ]
+            },
+            "fr": {
+              "name": "L'amour de la sagesse",
+              "description": "Explorez ce que signifie philosopher, les grandes questions que pose la philosophie et en quoi elle se distingue de la science, de la religion et de l'opinion courante",
+              "keyConcepts": [
+                "Philosophie",
+                "Sagesse",
+                "Étonnement",
+                "Enquête critique"
+              ]
+            },
+            "ja": {
+              "name": "知恵への愛",
+              "description": "哲学の意味、科学や宗教との違い、そして今日なぜ哲学が重要なのかを学ぶ",
+              "keyConcepts": [
+                "哲学",
+                "知恵",
+                "驚き",
+                "批判的探究"
+              ]
+            },
+            "cs": {
+              "name": "Láska k moudrosti",
+              "description": "Zjistěte, co znamená filozofie, jak se liší od vědy a náboženství a proč je dnes důležitá",
+              "keyConcepts": [
+                "Filozofie",
+                "Moudrost",
+                "Údiv",
+                "Kritické zkoumání"
+              ]
+            },
+            "hi": {
+              "name": "ज्ञान का प्रेम",
+              "description": "जानें कि दर्शनशास्त्र का क्या अर्थ है, यह विज्ञान और धर्म से कैसे भिन्न है, और आज यह क्यों महत्वपूर्ण है",
+              "keyConcepts": [
+                "दर्शनशास्त्र",
+                "ज्ञान",
+                "आश्चर्य",
+                "आलोचनात्मक अन्वेषण"
+              ]
+            },
+            "ar": {
+              "name": "حبّ الحكمة",
+              "description": "تعرّف على معنى الفلسفة وكيف تختلف عن العلم والدين ولماذا لا تزال مهمة اليوم",
+              "keyConcepts": [
+                "الفلسفة",
+                "الحكمة",
+                "الدهشة",
+                "البحث النقدي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Philosophy",
+            "Wisdom",
+            "Wonder",
+            "Critical inquiry"
+          ]
+        },
+        {
+          "id": "branches-of-philosophy",
+          "translations": {
+            "en": {
+              "name": "Branches of Philosophy",
+              "description": "Survey the major divisions of philosophy: metaphysics, epistemology, ethics, logic, and aesthetics",
+              "keyConcepts": [
+                "Metaphysics",
+                "Epistemology",
+                "Ethics",
+                "Logic",
+                "Aesthetics"
+              ]
+            },
+            "ru": {
+              "name": "Разделы философии",
+              "description": "Обзор основных разделов философии: метафизика, эпистемология, этика, логика и эстетика",
+              "keyConcepts": [
+                "Метафизика",
+                "Эпистемология",
+                "Этика",
+                "Логика",
+                "Эстетика"
+              ]
+            },
+            "zh": {
+              "name": "哲学的分支",
+              "description": "概览哲学的主要分支：形而上学、认识论、伦理学、逻辑学和美学",
+              "keyConcepts": [
+                "形而上学",
+                "认识论",
+                "伦理学",
+                "逻辑学",
+                "美学"
+              ]
+            },
+            "es": {
+              "name": "Ramas de la filosofía",
+              "description": "Panorama de las principales divisiones de la filosofía: metafísica, epistemología, ética, lógica y estética",
+              "keyConcepts": [
+                "Metafísica",
+                "Epistemología",
+                "Ética",
+                "Lógica",
+                "Estética"
+              ]
+            },
+            "de": {
+              "name": "Teilgebiete der Philosophie",
+              "description": "Überblick über die Hauptbereiche der Philosophie: Metaphysik, Erkenntnistheorie, Ethik, Logik und Ästhetik",
+              "keyConcepts": [
+                "Metaphysik",
+                "Erkenntnistheorie",
+                "Ethik",
+                "Logik",
+                "Ästhetik"
+              ]
+            },
+            "fr": {
+              "name": "Branches de la philosophie",
+              "description": "Distinguez les domaines fondamentaux : métaphysique, épistémologie, éthique, logique, esthétique et philosophie politique, et comprenez comment ils interagissent",
+              "keyConcepts": [
+                "Métaphysique",
+                "Épistémologie",
+                "Éthique",
+                "Logique",
+                "Esthétique"
+              ]
+            },
+            "ja": {
+              "name": "哲学の主要分野",
+              "description": "形而上学、認識論、倫理学、論理学、美学、政治哲学の各分野を概観する",
+              "keyConcepts": [
+                "形而上学",
+                "認識論",
+                "倫理学",
+                "論理学",
+                "美学"
+              ]
+            },
+            "cs": {
+              "name": "Odvětví filozofie",
+              "description": "Přehled hlavních oblastí filozofie: metafyzika, epistemologie, etika, logika a estetika",
+              "keyConcepts": [
+                "Metafyzika",
+                "Epistemologie",
+                "Etika",
+                "Logika",
+                "Estetika"
+              ]
+            },
+            "hi": {
+              "name": "दर्शनशास्त्र की शाखाएँ",
+              "description": "दर्शनशास्त्र के प्रमुख विभागों का सर्वेक्षण करें: तत्वमीमांसा, ज्ञानमीमांसा, नैतिकता, तर्कशास्त्र और सौंदर्यशास्त्र",
+              "keyConcepts": [
+                "तत्वमीमांसा",
+                "ज्ञानमीमांसा",
+                "नीतिशास्त्र",
+                "तर्कशास्त्र",
+                "सौंदर्यशास्त्र"
+              ]
+            },
+            "ar": {
+              "name": "فروع الفلسفة",
+              "description": "استعرض الأقسام الرئيسية للفلسفة: الميتافيزيقا ونظرية المعرفة والأخلاق والمنطق وعلم الجمال",
+              "keyConcepts": [
+                "الميتافيزيقا",
+                "نظرية المعرفة",
+                "الأخلاق",
+                "المنطق",
+                "علم الجمال"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Metaphysics",
+            "Epistemology",
+            "Ethics",
+            "Logic",
+            "Aesthetics"
+          ]
+        },
+        {
+          "id": "philosophical-reasoning",
+          "translations": {
+            "en": {
+              "name": "Philosophical Reasoning",
+              "description": "Master the tools of philosophical thinking: arguments, premises, conclusions, and logical validity",
+              "keyConcepts": [
+                "Deductive reasoning",
+                "Inductive reasoning",
+                "Validity",
+                "Soundness",
+                "Logical fallacies"
+              ]
+            },
+            "ru": {
+              "name": "Философское рассуждение",
+              "description": "Освойте инструменты философского мышления: аргументы, посылки, выводы и логическую обоснованность",
+              "keyConcepts": [
+                "Дедуктивное рассуждение",
+                "Индуктивное рассуждение",
+                "Валидность",
+                "Обоснованность",
+                "Логические ошибки"
+              ]
+            },
+            "zh": {
+              "name": "哲学推理",
+              "description": "掌握哲学思维的工具：论证、前提、结论和逻辑有效性",
+              "keyConcepts": [
+                "演绎推理",
+                "归纳推理",
+                "有效性",
+                "健全性",
+                "逻辑谬误"
+              ]
+            },
+            "es": {
+              "name": "Razonamiento filosófico",
+              "description": "Domina las herramientas del pensamiento filosófico: argumentos, premisas, conclusiones y validez lógica",
+              "keyConcepts": [
+                "Razonamiento deductivo",
+                "Razonamiento inductivo",
+                "Validez",
+                "Solidez",
+                "Falacias lógicas"
+              ]
+            },
+            "de": {
+              "name": "Philosophisches Argumentieren",
+              "description": "Beherrschen Sie die Werkzeuge des philosophischen Denkens: Argumente, Prämissen, Schlussfolgerungen und logische Gültigkeit",
+              "keyConcepts": [
+                "Deduktives Denken",
+                "Induktives Denken",
+                "Gültigkeit",
+                "Schlüssigkeit",
+                "Logische Fehlschlüsse"
+              ]
+            },
+            "fr": {
+              "name": "Le raisonnement philosophique",
+              "description": "Apprenez les bases du raisonnement valide : arguments déductifs et inductifs, sophismes courants et les principes de la pensée critique",
+              "keyConcepts": [
+                "Raisonnement déductif",
+                "Raisonnement inductif",
+                "Validité",
+                "Solidité",
+                "Sophismes"
+              ]
+            },
+            "ja": {
+              "name": "哲学的推論",
+              "description": "論証、前提、結論、論理的妥当性など哲学的思考のツールを習得する",
+              "keyConcepts": [
+                "演繹的推論",
+                "帰納的推論",
+                "妥当性",
+                "健全性",
+                "論理的誤謬"
+              ]
+            },
+            "cs": {
+              "name": "Filozofické uvažování",
+              "description": "Osvojte si nástroje filozofického myšlení: argumenty, premisy, závěry a logickou platnost",
+              "keyConcepts": [
+                "Deduktivní uvažování",
+                "Induktivní uvažování",
+                "Platnost",
+                "Správnost",
+                "Logické klamy"
+              ]
+            },
+            "hi": {
+              "name": "दार्शनिक तर्क",
+              "description": "दार्शनिक चिंतन के उपकरणों में महारत हासिल करें: तर्क, आधार-वाक्य, निष्कर्ष और तार्किक वैधता",
+              "keyConcepts": [
+                "निगमनात्मक तर्क",
+                "आगमनात्मक तर्क",
+                "वैधता",
+                "सुदृढ़ता",
+                "तार्किक दोष"
+              ]
+            },
+            "ar": {
+              "name": "الاستدلال الفلسفي",
+              "description": "أتقن أدوات التفكير الفلسفي: الحجج والمقدمات والنتائج والصحة المنطقية",
+              "keyConcepts": [
+                "الاستدلال الاستنباطي",
+                "الاستدلال الاستقرائي",
+                "الصلاحية",
+                "المتانة",
+                "المغالطات المنطقية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Deductive reasoning",
+            "Inductive reasoning",
+            "Validity",
+            "Soundness",
+            "Logical fallacies"
+          ]
+        },
+        {
+          "id": "thought-experiments",
+          "translations": {
+            "en": {
+              "name": "Thought Experiments",
+              "description": "Engage with classic thought experiments that illuminate philosophical problems and sharpen critical thinking",
+              "keyConcepts": [
+                "Trolley problem",
+                "Ship of Theseus",
+                "Brain in a vat",
+                "Plato's cave"
+              ]
+            },
+            "ru": {
+              "name": "Мысленные эксперименты",
+              "description": "Познакомьтесь с классическими мысленными экспериментами, которые освещают философские проблемы и оттачивают критическое мышление",
+              "keyConcepts": [
+                "Проблема вагонетки",
+                "Корабль Тесея",
+                "Мозг в колбе",
+                "Пещера Платона"
+              ]
+            },
+            "zh": {
+              "name": "思想实验",
+              "description": "参与经典思想实验，阐明哲学问题并锻炼批判性思维",
+              "keyConcepts": [
+                "电车难题",
+                "忒修斯之船",
+                "缸中之脑",
+                "柏拉图的洞穴"
+              ]
+            },
+            "es": {
+              "name": "Experimentos mentales",
+              "description": "Participa en experimentos mentales clásicos que iluminan problemas filosóficos y agudizan el pensamiento crítico",
+              "keyConcepts": [
+                "Dilema del tranvía",
+                "Barco de Teseo",
+                "Cerebro en una cubeta",
+                "Caverna de Platón"
+              ]
+            },
+            "de": {
+              "name": "Gedankenexperimente",
+              "description": "Setzen Sie sich mit klassischen Gedankenexperimenten auseinander, die philosophische Probleme erhellen und das kritische Denken schärfen",
+              "keyConcepts": [
+                "Trolley-Problem",
+                "Schiff des Theseus",
+                "Gehirn im Tank",
+                "Platons Höhlengleichnis"
+              ]
+            },
+            "fr": {
+              "name": "Les expériences de pensée",
+              "description": "Découvrez les expériences de pensée classiques qui éclairent les problèmes philosophiques et apprenez à les utiliser comme outils d'analyse conceptuelle",
+              "keyConcepts": [
+                "Problème du tramway",
+                "Bateau de Thésée",
+                "Cerveau dans une cuve",
+                "Caverne de Platon"
+              ]
+            },
+            "ja": {
+              "name": "思考実験",
+              "description": "哲学的問題を照らし出し批判的思考を鍛える古典的な思考実験に取り組む",
+              "keyConcepts": [
+                "トロッコ問題",
+                "テセウスの船",
+                "水槽の中の脳",
+                "プラトンの洞窟"
+              ]
+            },
+            "cs": {
+              "name": "Myšlenkové experimenty",
+              "description": "Seznamte se s klasickými myšlenkovými experimenty, které osvětlují filozofické problémy a zostřují kritické myšlení",
+              "keyConcepts": [
+                "Problém tramvaje",
+                "Théseova loď",
+                "Mozek ve váze",
+                "Platónova jeskyně"
+              ]
+            },
+            "hi": {
+              "name": "विचार प्रयोग",
+              "description": "उन शास्त्रीय विचार प्रयोगों से जुड़ें जो दार्शनिक समस्याओं को स्पष्ट करते हैं और आलोचनात्मक सोच को तीक्ष्ण बनाते हैं",
+              "keyConcepts": [
+                "ट्रॉली समस्या",
+                "थीसियस का जहाज़",
+                "पात्र में मस्तिष्क",
+                "प्लेटो की गुफ़ा"
+              ]
+            },
+            "ar": {
+              "name": "التجارب الذهنية",
+              "description": "تفاعل مع التجارب الذهنية الكلاسيكية التي تُلقي الضوء على المشكلات الفلسفية وتشحذ التفكير النقدي",
+              "keyConcepts": [
+                "مسألة العربة",
+                "سفينة ثيسيوس",
+                "الدماغ في الوعاء",
+                "كهف أفلاطون"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Trolley problem",
+            "Ship of Theseus",
+            "Brain in a vat",
+            "Plato's cave"
+          ]
+        },
+        {
+          "id": "philosophy-and-everyday-life",
+          "translations": {
+            "en": {
+              "name": "Philosophy & Everyday Life",
+              "description": "Explore how philosophical inquiry applies to personal decisions, social issues, and the search for meaning",
+              "keyConcepts": [
+                "Applied philosophy",
+                "Meaning of life",
+                "Practical wisdom",
+                "Philosophical reflection"
+              ]
+            },
+            "ru": {
+              "name": "Философия и повседневная жизнь",
+              "description": "Исследуйте, как философское исследование применяется к личным решениям, социальным проблемам и поиску смысла",
+              "keyConcepts": [
+                "Прикладная философия",
+                "Смысл жизни",
+                "Практическая мудрость",
+                "Философская рефлексия"
+              ]
+            },
+            "zh": {
+              "name": "哲学与日常生活",
+              "description": "探索哲学探究如何应用于个人决策、社会问题和意义的追寻",
+              "keyConcepts": [
+                "应用哲学",
+                "生命的意义",
+                "实践智慧",
+                "哲学反思"
+              ]
+            },
+            "es": {
+              "name": "Filosofía y vida cotidiana",
+              "description": "Explora cómo la indagación filosófica se aplica a las decisiones personales, los problemas sociales y la búsqueda de sentido",
+              "keyConcepts": [
+                "Filosofía aplicada",
+                "Sentido de la vida",
+                "Sabiduría práctica",
+                "Reflexión filosófica"
+              ]
+            },
+            "de": {
+              "name": "Philosophie und Alltag",
+              "description": "Erkunden Sie, wie philosophisches Nachdenken auf persönliche Entscheidungen, gesellschaftliche Fragen und die Suche nach Sinn anwendbar ist",
+              "keyConcepts": [
+                "Angewandte Philosophie",
+                "Sinn des Lebens",
+                "Praktische Weisheit",
+                "Philosophische Reflexion"
+              ]
+            },
+            "fr": {
+              "name": "Philosophie et vie quotidienne",
+              "description": "Explorez comment les questions philosophiques touchent la vie quotidienne : l'éthique, la liberté, le sens de la vie et l'engagement citoyen",
+              "keyConcepts": [
+                "Philosophie appliquée",
+                "Sens de la vie",
+                "Sagesse pratique",
+                "Réflexion philosophique"
+              ]
+            },
+            "ja": {
+              "name": "哲学と日常生活",
+              "description": "個人の意思決定、社会問題、意味の探究に哲学的探究がどう応用されるかを探る",
+              "keyConcepts": [
+                "応用哲学",
+                "人生の意味",
+                "実践的知恵",
+                "哲学的省察"
+              ]
+            },
+            "cs": {
+              "name": "Filozofie a každodenní život",
+              "description": "Prozkoumejte, jak se filozofické zkoumání uplatňuje v osobních rozhodnutích, společenských otázkách a hledání smyslu",
+              "keyConcepts": [
+                "Aplikovaná filozofie",
+                "Smysl života",
+                "Praktická moudrost",
+                "Filozofická reflexe"
+              ]
+            },
+            "hi": {
+              "name": "दर्शनशास्त्र और दैनिक जीवन",
+              "description": "जानें कि दार्शनिक अन्वेषण व्यक्तिगत निर्णयों, सामाजिक मुद्दों और अर्थ की खोज पर कैसे लागू होता है",
+              "keyConcepts": [
+                "व्यावहारिक दर्शन",
+                "जीवन का अर्थ",
+                "व्यावहारिक बुद्धि",
+                "दार्शनिक चिंतन"
+              ]
+            },
+            "ar": {
+              "name": "الفلسفة والحياة اليومية",
+              "description": "استكشف كيف ينطبق البحث الفلسفي على القرارات الشخصية والقضايا الاجتماعية والبحث عن المعنى",
+              "keyConcepts": [
+                "الفلسفة التطبيقية",
+                "معنى الحياة",
+                "الحكمة العملية",
+                "التأمل الفلسفي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 20,
+          "keyConcepts": [
+            "Applied philosophy",
+            "Meaning of life",
+            "Practical wisdom",
+            "Philosophical reflection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient-greek-philosophy",
+      "translations": {
+        "en": {
+          "name": "Ancient Greek Philosophy",
+          "description": "Trace the birth of Western philosophy through the revolutionary ideas of the Pre-Socratics, Socrates, Plato, and Aristotle"
+        },
+        "ru": {
+          "name": "Древнегреческая философия",
+          "description": "Проследите зарождение западной философии через революционные идеи досократиков, Сократа, Платона и Аристотеля"
+        },
+        "zh": {
+          "name": "古希腊哲学",
+          "description": "通过前苏格拉底学派、苏格拉底、柏拉图和亚里士多德的革命性思想追溯西方哲学的诞生"
+        },
+        "es": {
+          "name": "Filosofía griega antigua",
+          "description": "Recorre el nacimiento de la filosofía occidental a través de las ideas revolucionarias de los presocráticos, Sócrates, Platón y Aristóteles"
+        },
+        "de": {
+          "name": "Altgriechische Philosophie",
+          "description": "Verfolgen Sie die Geburt der westlichen Philosophie durch die revolutionären Ideen der Vorsokratiker, Sokrates, Platon und Aristoteles"
+        },
+        "fr": {
+          "name": "Philosophie grecque antique",
+          "description": "Étudiez les fondateurs de la pensée occidentale : les présocratiques, Socrate, Platon, Aristote et les philosophes hellénistiques"
+        },
+        "ja": {
+          "name": "古代ギリシア哲学",
+          "description": "ソクラテス以前の思想家からプラトン、アリストテレスまで、西洋哲学の源流を学ぶ"
+        },
+        "cs": {
+          "name": "Antická řecká filozofie",
+          "description": "Sledujte zrození západní filozofie od presokratiků přes Sokrata a Platóna až po Aristotela"
+        },
+        "hi": {
+          "name": "प्राचीन यूनानी दर्शनशास्त्र",
+          "description": "पूर्व-सुकरातवादियों, सुकरात, प्लेटो और अरस्तू के क्रांतिकारी विचारों के माध्यम से पश्चिमी दर्शनशास्त्र के जन्म का अनुसरण करें"
+        },
+        "ar": {
+          "name": "الفلسفة اليونانية القديمة",
+          "description": "تتبّع ولادة الفلسفة الغربية من خلال الأفكار الثورية لفلاسفة ما قبل سقراط وسقراط وأفلاطون وأرسطو"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "the-pre-socratics",
+          "translations": {
+            "en": {
+              "name": "The Pre-Socratics",
+              "description": "Discover the first philosophers who sought natural explanations for the cosmos, from Thales to Heraclitus and Parmenides",
+              "keyConcepts": [
+                "Thales",
+                "Heraclitus",
+                "Parmenides",
+                "Democritus",
+                "Arche"
+              ]
+            },
+            "ru": {
+              "name": "Досократики",
+              "description": "Откройте первых философов, искавших естественные объяснения космоса — от Фалеса до Гераклита и Парменида",
+              "keyConcepts": [
+                "Фалес",
+                "Гераклит",
+                "Парменид",
+                "Демокрит",
+                "Архэ"
+              ]
+            },
+            "zh": {
+              "name": "前苏格拉底学派",
+              "description": "认识最早寻求宇宙自然解释的哲学家，从泰勒斯到赫拉克利特和巴门尼德",
+              "keyConcepts": [
+                "泰勒斯",
+                "赫拉克利特",
+                "巴门尼德",
+                "德谟克利特",
+                "始基"
+              ]
+            },
+            "es": {
+              "name": "Los presocráticos",
+              "description": "Descubre a los primeros filósofos que buscaron explicaciones naturales del cosmos, desde Tales hasta Heráclito y Parménides",
+              "keyConcepts": [
+                "Tales",
+                "Heráclito",
+                "Parménides",
+                "Demócrito",
+                "Arjé"
+              ]
+            },
+            "de": {
+              "name": "Die Vorsokratiker",
+              "description": "Entdecken Sie die ersten Philosophen, die natürliche Erklärungen für den Kosmos suchten, von Thales über Heraklit bis Parmenides",
+              "keyConcepts": [
+                "Thales",
+                "Heraklit",
+                "Parmenides",
+                "Demokrit",
+                "Arché"
+              ]
+            },
+            "fr": {
+              "name": "Les présocratiques",
+              "description": "Examinez les premiers philosophes grecs et leur quête de l'archè : Thalès, Héraclite, Parménide et les atomistes qui ont lancé l'enquête rationnelle sur la nature",
+              "keyConcepts": [
+                "Thalès",
+                "Héraclite",
+                "Parménide",
+                "Démocrite",
+                "Arkhè"
+              ]
+            },
+            "ja": {
+              "name": "ソクラテス以前の哲学者",
+              "description": "タレスからヘラクレイトス、パルメニデスまで、宇宙の自然的説明を求めた最初の哲学者たちを学ぶ",
+              "keyConcepts": [
+                "タレス",
+                "ヘラクレイトス",
+                "パルメニデス",
+                "デモクリトス",
+                "アルケー"
+              ]
+            },
+            "cs": {
+              "name": "Presokratici",
+              "description": "Prozkoumejte první pokusy vysvětlit svět pomocí rozumu: Thalés, Hérakleitos, Parmenidés a atomisté",
+              "keyConcepts": [
+                "Thalés",
+                "Hérakleitos",
+                "Parmenidés",
+                "Démokritos",
+                "Arché"
+              ]
+            },
+            "hi": {
+              "name": "पूर्व-सुकरातवादी",
+              "description": "थेल्स से हेराक्लिटस और पार्मेनाइड्स तक, ब्रह्मांड के लिए प्राकृतिक स्पष्टीकरण खोजने वाले पहले दार्शनिकों की खोज करें",
+              "keyConcepts": [
+                "थेल्स",
+                "हेराक्लिटस",
+                "पार्मेनिडीज़",
+                "डेमोक्रिटस",
+                "आर्के"
+              ]
+            },
+            "ar": {
+              "name": "فلاسفة ما قبل سقراط",
+              "description": "اكتشف الفلاسفة الأوائل الذين بحثوا عن تفسيرات طبيعية للكون، من طاليس إلى هيراقليطس وبارمنيدس",
+              "keyConcepts": [
+                "طاليس",
+                "هيراقليطس",
+                "بارمنيدس",
+                "ديموقريطس",
+                "الأرخي"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Thales",
+            "Heraclitus",
+            "Parmenides",
+            "Democritus",
+            "Arche"
+          ]
+        },
+        {
+          "id": "socrates-and-the-examined-life",
+          "translations": {
+            "en": {
+              "name": "Socrates & the Examined Life",
+              "description": "Study Socrates' revolutionary method of questioning and his conviction that the unexamined life is not worth living",
+              "keyConcepts": [
+                "Socratic method",
+                "Socratic irony",
+                "Elenchus",
+                "Apology",
+                "Examined life"
+              ]
+            },
+            "ru": {
+              "name": "Сократ и исследованная жизнь",
+              "description": "Изучите революционный метод вопрошания Сократа и его убеждение, что неисследованная жизнь не стоит того, чтобы быть прожитой",
+              "keyConcepts": [
+                "Сократический метод",
+                "Сократическая ирония",
+                "Эленхос",
+                "Апология",
+                "Исследованная жизнь"
+              ]
+            },
+            "zh": {
+              "name": "苏格拉底与省察的人生",
+              "description": "研究苏格拉底革命性的追问方法以及他关于未经省察的人生不值得过的信念",
+              "keyConcepts": [
+                "苏格拉底方法",
+                "苏格拉底式反讽",
+                "反诘法",
+                "申辩篇",
+                "经过审视的生活"
+              ]
+            },
+            "es": {
+              "name": "Sócrates y la vida examinada",
+              "description": "Estudia el método revolucionario de cuestionamiento de Sócrates y su convicción de que la vida no examinada no merece ser vivida",
+              "keyConcepts": [
+                "Método socrático",
+                "Ironía socrática",
+                "Elenco",
+                "Apología",
+                "Vida examinada"
+              ]
+            },
+            "de": {
+              "name": "Sokrates und das geprüfte Leben",
+              "description": "Studieren Sie Sokrates' revolutionäre Methode des Fragens und seine Überzeugung, dass das ungeprüfte Leben nicht lebenswert ist",
+              "keyConcepts": [
+                "Sokratische Methode",
+                "Sokratische Ironie",
+                "Elenchus",
+                "Apologie",
+                "Geprüftes Leben"
+              ]
+            },
+            "fr": {
+              "name": "Socrate et la vie examinée",
+              "description": "Explorez la vie de Socrate, sa méthode d'interrogation dialectique, sa défense lors du procès et l'héritage de l'examen de soi",
+              "keyConcepts": [
+                "Méthode socratique",
+                "Ironie socratique",
+                "Elenchos",
+                "Apologie",
+                "Vie examinée"
+              ]
+            },
+            "ja": {
+              "name": "ソクラテスと吟味された生",
+              "description": "ソクラテスの革命的な問答法と、「吟味されない生は生きるに値しない」という信念を学ぶ",
+              "keyConcepts": [
+                "ソクラテス式問答法",
+                "ソクラテス的アイロニー",
+                "エレンコス",
+                "弁明",
+                "吟味された生"
+              ]
+            },
+            "cs": {
+              "name": "Sókratés a zkoumaný život",
+              "description": "Studujte Sókratovu metodu, jeho etiku a jeho trvalý vliv na filozofické zkoumání",
+              "keyConcepts": [
+                "Sokratovská metoda",
+                "Sokratovská ironie",
+                "Elenchos",
+                "Apologie",
+                "Zkoumaný život"
+              ]
+            },
+            "hi": {
+              "name": "सुकरात और परीक्षित जीवन",
+              "description": "सुकरात की प्रश्न पूछने की क्रांतिकारी विधि और उनकी इस मान्यता का अध्ययन करें कि अपरीक्षित जीवन जीने योग्य नहीं है",
+              "keyConcepts": [
+                "सुकरात पद्धति",
+                "सुकराती विडंबना",
+                "एलेंकस",
+                "अपोलॉजी",
+                "परीक्षित जीवन"
+              ]
+            },
+            "ar": {
+              "name": "سقراط والحياة المُمتحَنة",
+              "description": "ادرس منهج سقراط الثوري في طرح الأسئلة وإيمانه بأن الحياة التي لا تُفحَص لا تستحق العيش",
+              "keyConcepts": [
+                "المنهج السقراطي",
+                "السخرية السقراطية",
+                "الإلينخوس",
+                "الدفاع",
+                "الحياة المُمتحَنة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Socratic method",
+            "Socratic irony",
+            "Elenchus",
+            "Apology",
+            "Examined life"
+          ]
+        },
+        {
+          "id": "platos-theory-of-forms",
+          "translations": {
+            "en": {
+              "name": "Plato's Theory of Forms",
+              "description": "Explore Plato's vision of an ideal realm of Forms, the Allegory of the Cave, and the nature of true knowledge",
+              "keyConcepts": [
+                "Theory of Forms",
+                "Allegory of the Cave",
+                "The Republic",
+                "Philosopher-king",
+                "Dualism"
+              ]
+            },
+            "ru": {
+              "name": "Теория идей Платона",
+              "description": "Исследуйте учение Платона об идеальном мире идей, аллегорию пещеры и природу истинного знания",
+              "keyConcepts": [
+                "Теория идей",
+                "Аллегория пещеры",
+                "Государство",
+                "Философ-правитель",
+                "Дуализм"
+              ]
+            },
+            "zh": {
+              "name": "柏拉图的理念论",
+              "description": "探索柏拉图关于理念世界的构想、洞穴寓言以及真正知识的本质",
+              "keyConcepts": [
+                "理念论",
+                "洞穴寓言",
+                "理想国",
+                "哲人王",
+                "二元论"
+              ]
+            },
+            "es": {
+              "name": "La teoría de las Ideas de Platón",
+              "description": "Explora la visión platónica de un mundo ideal de las Formas, la alegoría de la caverna y la naturaleza del conocimiento verdadero",
+              "keyConcepts": [
+                "Teoría de las Formas",
+                "Alegoría de la caverna",
+                "La República",
+                "Rey filósofo",
+                "Dualismo"
+              ]
+            },
+            "de": {
+              "name": "Platons Ideenlehre",
+              "description": "Erkunden Sie Platons Vision eines idealen Reichs der Formen, das Höhlengleichnis und das Wesen wahren Wissens",
+              "keyConcepts": [
+                "Ideenlehre",
+                "Höhlengleichnis",
+                "Der Staat",
+                "Philosophenkönig",
+                "Dualismus"
+              ]
+            },
+            "fr": {
+              "name": "La théorie des Formes de Platon",
+              "description": "Analysez la métaphysique de Platon, l'allégorie de la caverne, la théorie des Formes, sa conception de la justice dans la République",
+              "keyConcepts": [
+                "Théorie des Formes",
+                "Allégorie de la caverne",
+                "La République",
+                "Roi-philosophe",
+                "Dualisme"
+              ]
+            },
+            "ja": {
+              "name": "プラトンのイデア論",
+              "description": "理想的なイデアの世界に関するプラトンの構想、洞窟の比喩、真の知識の本質を探究する",
+              "keyConcepts": [
+                "イデア論",
+                "洞窟の比喩",
+                "国家",
+                "哲人王",
+                "二元論"
+              ]
+            },
+            "cs": {
+              "name": "Platón a svět idejí",
+              "description": "Ponořte se do Platónovy teorie forem, podobenství o jeskyni a jeho vize spravedlivé společnosti",
+              "keyConcepts": [
+                "Teorie idejí",
+                "Podobenství o jeskyni",
+                "Ústava",
+                "Filozof-král",
+                "Dualismus"
+              ]
+            },
+            "hi": {
+              "name": "प्लेटो का प्रत्ययवाद",
+              "description": "प्लेटो के प्रत्ययों के आदर्श लोक, गुफा के रूपक और सच्चे ज्ञान की प्रकृति का अन्वेषण करें",
+              "keyConcepts": [
+                "प्रत्ययों का सिद्धांत",
+                "गुफा का रूपक",
+                "गणतंत्र",
+                "दार्शनिक-राजा",
+                "द्वैतवाद"
+              ]
+            },
+            "ar": {
+              "name": "نظرية أفلاطون في المُثُل",
+              "description": "استكشف رؤية أفلاطون لعالم المُثُل، وأسطورة الكهف، وطبيعة المعرفة الحقيقية",
+              "keyConcepts": [
+                "نظرية المُثُل",
+                "رمزية الكهف",
+                "الجمهورية",
+                "الملك الفيلسوف",
+                "الثنائية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Theory of Forms",
+            "Allegory of the Cave",
+            "The Republic",
+            "Philosopher-king",
+            "Dualism"
+          ]
+        },
+        {
+          "id": "aristotles-philosophy",
+          "translations": {
+            "en": {
+              "name": "Aristotle's Philosophy",
+              "description": "Examine Aristotle's empirical approach, his logic, ethics of virtue, and classification of knowledge",
+              "keyConcepts": [
+                "Virtue ethics",
+                "Golden mean",
+                "Four causes",
+                "Syllogism",
+                "Eudaimonia"
+              ]
+            },
+            "ru": {
+              "name": "Философия Аристотеля",
+              "description": "Рассмотрите эмпирический подход Аристотеля, его логику, этику добродетели и классификацию знания",
+              "keyConcepts": [
+                "Этика добродетели",
+                "Золотая середина",
+                "Четыре причины",
+                "Силлогизм",
+                "Эвдемония"
+              ]
+            },
+            "zh": {
+              "name": "亚里士多德哲学",
+              "description": "考察亚里士多德的经验主义方法、逻辑学、德性伦理学和知识分类",
+              "keyConcepts": [
+                "德性伦理学",
+                "中庸之道",
+                "四因说",
+                "三段论",
+                "幸福"
+              ]
+            },
+            "es": {
+              "name": "La filosofía de Aristóteles",
+              "description": "Examina el enfoque empírico de Aristóteles, su lógica, la ética de la virtud y la clasificación del conocimiento",
+              "keyConcepts": [
+                "Ética de la virtud",
+                "Justo medio",
+                "Cuatro causas",
+                "Silogismo",
+                "Eudemonía"
+              ]
+            },
+            "de": {
+              "name": "Aristoteles' Philosophie",
+              "description": "Untersuchen Sie Aristoteles' empirischen Ansatz, seine Logik, Tugendethik und Wissensklassifikation",
+              "keyConcepts": [
+                "Tugendethik",
+                "Goldene Mitte",
+                "Vier Ursachen",
+                "Syllogismus",
+                "Eudaimonia"
+              ]
+            },
+            "fr": {
+              "name": "La philosophie d'Aristote",
+              "description": "Étudiez le système d'Aristote : logique formelle, les quatre causes, l'éthique des vertus, la politique et sa rupture avec Platon",
+              "keyConcepts": [
+                "Éthique de la vertu",
+                "Juste milieu",
+                "Quatre causes",
+                "Syllogisme",
+                "Eudaimonia"
+              ]
+            },
+            "ja": {
+              "name": "アリストテレスの哲学",
+              "description": "アリストテレスの経験的アプローチ、論理学、徳の倫理学、知識の分類を考察する",
+              "keyConcepts": [
+                "徳倫理学",
+                "中庸",
+                "四原因説",
+                "三段論法",
+                "エウダイモニア"
+              ]
+            },
+            "cs": {
+              "name": "Aristotelés a ctnostný život",
+              "description": "Prozkoumejte Aristotelovu logiku, etiku ctnosti a jeho systematický přístup ke vědění",
+              "keyConcepts": [
+                "Etika ctnosti",
+                "Zlatý střed",
+                "Čtyři příčiny",
+                "Sylogismus",
+                "Eudaimonia"
+              ]
+            },
+            "hi": {
+              "name": "अरस्तू का दर्शन",
+              "description": "अरस्तू के अनुभववादी दृष्टिकोण, उनके तर्कशास्त्र, सद्गुण की नैतिकता और ज्ञान के वर्गीकरण की परीक्षा करें",
+              "keyConcepts": [
+                "सद्गुण नीतिशास्त्र",
+                "स्वर्णिम मध्य",
+                "चार कारण",
+                "न्यायवाक्य",
+                "यूडेमोनिया"
+              ]
+            },
+            "ar": {
+              "name": "فلسفة أرسطو",
+              "description": "افحص منهج أرسطو التجريبي ومنطقه وأخلاق الفضيلة وتصنيفه للمعرفة",
+              "keyConcepts": [
+                "أخلاق الفضيلة",
+                "الوسط الذهبي",
+                "العلل الأربع",
+                "القياس المنطقي",
+                "السعادة القصوى"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Virtue ethics",
+            "Golden mean",
+            "Four causes",
+            "Syllogism",
+            "Eudaimonia"
+          ]
+        },
+        {
+          "id": "hellenistic-philosophy",
+          "translations": {
+            "en": {
+              "name": "Hellenistic Philosophy",
+              "description": "Survey Stoicism, Epicureanism, and Skepticism as practical philosophies for living a good life",
+              "keyConcepts": [
+                "Stoicism",
+                "Epicureanism",
+                "Skepticism",
+                "Ataraxia",
+                "Apatheia"
+              ]
+            },
+            "ru": {
+              "name": "Эллинистическая философия",
+              "description": "Обзор стоицизма, эпикурейства и скептицизма как практических философий хорошей жизни",
+              "keyConcepts": [
+                "Стоицизм",
+                "Эпикуреизм",
+                "Скептицизм",
+                "Атараксия",
+                "Апатия"
+              ]
+            },
+            "zh": {
+              "name": "希腊化时期哲学",
+              "description": "概览斯多葛主义、伊壁鸠鲁主义和怀疑主义作为追求美好生活的实践哲学",
+              "keyConcepts": [
+                "斯多葛主义",
+                "伊壁鸠鲁主义",
+                "怀疑主义",
+                "心灵宁静",
+                "无动于衷"
+              ]
+            },
+            "es": {
+              "name": "Filosofía helenística",
+              "description": "Panorama del estoicismo, el epicureísmo y el escepticismo como filosofías prácticas para vivir bien",
+              "keyConcepts": [
+                "Estoicismo",
+                "Epicureísmo",
+                "Escepticismo",
+                "Ataraxia",
+                "Apatía"
+              ]
+            },
+            "de": {
+              "name": "Hellenistische Philosophie",
+              "description": "Überblick über Stoizismus, Epikureismus und Skeptizismus als praktische Lebensphilosophien",
+              "keyConcepts": [
+                "Stoizismus",
+                "Epikureismus",
+                "Skeptizismus",
+                "Ataraxie",
+                "Apatheia"
+              ]
+            },
+            "fr": {
+              "name": "La philosophie hellénistique",
+              "description": "Explorez le stoïcisme, l'épicurisme et le scepticisme hellénistique, leurs approches du bonheur, de la vertu et de la vie bonne",
+              "keyConcepts": [
+                "Stoïcisme",
+                "Épicurisme",
+                "Scepticisme",
+                "Ataraxie",
+                "Apatheia"
+              ]
+            },
+            "ja": {
+              "name": "ヘレニズム哲学",
+              "description": "善き生を送るための実践哲学としてのストア派、エピクロス派、懐疑派を概観する",
+              "keyConcepts": [
+                "ストア主義",
+                "エピクロス主義",
+                "懐疑主義",
+                "アタラクシア",
+                "アパテイア"
+              ]
+            },
+            "cs": {
+              "name": "Helénistická filozofie",
+              "description": "Prozkoumejte stoicismus, epikureismus a skepticismus a jejich praktický přístup k dobrému životu",
+              "keyConcepts": [
+                "Stoicismus",
+                "Epikureismus",
+                "Skepticismus",
+                "Ataraxie",
+                "Apatheia"
+              ]
+            },
+            "hi": {
+              "name": "हेलेनिस्टिक दर्शन",
+              "description": "अच्छे जीवन जीने के व्यावहारिक दर्शन के रूप में स्टोइकवाद, एपिक्यूरवाद और संशयवाद का सर्वेक्षण करें",
+              "keyConcepts": [
+                "स्टोइकवाद",
+                "एपिक्यूरियनवाद",
+                "संशयवाद",
+                "आतारक्सिया",
+                "अपथिया"
+              ]
+            },
+            "ar": {
+              "name": "الفلسفة الهلنستية",
+              "description": "استعرض الرواقية والأبيقورية والشكّية بوصفها فلسفات عملية لعيش حياة طيبة",
+              "keyConcepts": [
+                "الرواقية",
+                "الأبيقورية",
+                "الشكوكية",
+                "الأتاراكسيا",
+                "الأباثيا"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Stoicism",
+            "Epicureanism",
+            "Skepticism",
+            "Ataraxia",
+            "Apatheia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epistemology",
+      "translations": {
+        "en": {
+          "name": "Epistemology (Theory of Knowledge)",
+          "description": "Investigate the nature, sources, and limits of human knowledge through the great epistemological debates"
+        },
+        "ru": {
+          "name": "Эпистемология (теория познания)",
+          "description": "Исследуйте природу, источники и пределы человеческого знания через великие эпистемологические дебаты"
+        },
+        "zh": {
+          "name": "认识论（知识论）",
+          "description": "通过伟大的认识论辩论探究人类知识的本质、来源和界限"
+        },
+        "es": {
+          "name": "Epistemología (Teoría del conocimiento)",
+          "description": "Investiga la naturaleza, las fuentes y los límites del conocimiento humano a través de los grandes debates epistemológicos"
+        },
+        "de": {
+          "name": "Erkenntnistheorie",
+          "description": "Untersuchen Sie die Natur, die Quellen und die Grenzen menschlichen Wissens und ergründen Sie, wie wir Überzeugungen rechtfertigen"
+        },
+        "fr": {
+          "name": "Épistémologie",
+          "description": "Explorez la théorie de la connaissance : comment savons-nous ce que nous savons, les débats entre rationalisme et empirisme, et les défis posés par le scepticisme"
+        },
+        "ja": {
+          "name": "認識論：知識と信念",
+          "description": "知識の本質、正当化、懐疑主義、そして我々が何を知りうるかという問いを探究する"
+        },
+        "cs": {
+          "name": "Epistemologie: teorie poznání",
+          "description": "Zkoumejte povahu, zdroje a hranice lidského poznání"
+        },
+        "hi": {
+          "name": "ज्ञानमीमांसा (ज्ञान का सिद्धांत)",
+          "description": "महान ज्ञानमीमांसीय बहसों के माध्यम से मानव ज्ञान की प्रकृति, स्रोतों और सीमाओं की जाँच करें"
+        },
+        "ar": {
+          "name": "نظرية المعرفة (الإبستمولوجيا)",
+          "description": "ابحث في طبيعة المعرفة الإنسانية ومصادرها وحدودها من خلال النقاشات المعرفية الكبرى"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "what-is-knowledge",
+          "translations": {
+            "en": {
+              "name": "What Is Knowledge?",
+              "description": "Analyze the classical definition of knowledge as justified true belief and the challenges posed by Gettier cases",
+              "keyConcepts": [
+                "Justified true belief",
+                "Gettier problem",
+                "Propositional knowledge",
+                "Belief"
+              ]
+            },
+            "ru": {
+              "name": "Что такое знание?",
+              "description": "Проанализируйте классическое определение знания как обоснованного истинного убеждения и вызовы, поставленные проблемой Геттье",
+              "keyConcepts": [
+                "Обоснованное истинное убеждение",
+                "Проблема Геттиера",
+                "Пропозициональное знание",
+                "Убеждение"
+              ]
+            },
+            "zh": {
+              "name": "什么是知识？",
+              "description": "分析知识作为有理由的真信念的经典定义以及盖梯尔问题带来的挑战",
+              "keyConcepts": [
+                "确证的真信念",
+                "盖梯尔问题",
+                "命题知识",
+                "信念"
+              ]
+            },
+            "es": {
+              "name": "¿Qué es el conocimiento?",
+              "description": "Analiza la definición clásica de conocimiento como creencia verdadera justificada y los desafíos planteados por los casos de Gettier",
+              "keyConcepts": [
+                "Creencia verdadera justificada",
+                "Problema de Gettier",
+                "Conocimiento proposicional",
+                "Creencia"
+              ]
+            },
+            "de": {
+              "name": "Was ist Wissen?",
+              "description": "Analysieren Sie die klassische Definition von Wissen als gerechtfertigte wahre Meinung und die Gettier-Probleme, die sie in Frage stellen",
+              "keyConcepts": [
+                "Gerechtfertigte wahre Überzeugung",
+                "Gettier-Problem",
+                "Propositionales Wissen",
+                "Überzeugung"
+              ]
+            },
+            "fr": {
+              "name": "Qu'est-ce que la connaissance ?",
+              "description": "Examinez la définition traditionnelle de la connaissance comme croyance vraie justifiée, les cas de Gettier et les théories alternatives de la justification",
+              "keyConcepts": [
+                "Croyance vraie justifiée",
+                "Problème de Gettier",
+                "Connaissance propositionnelle",
+                "Croyance"
+              ]
+            },
+            "ja": {
+              "name": "知識とは何か",
+              "description": "正当化された真なる信念としての知識の古典的定義と、ゲティア問題が提起する課題を分析する",
+              "keyConcepts": [
+                "正当化された真なる信念",
+                "ゲティア問題",
+                "命題的知識",
+                "信念"
+              ]
+            },
+            "cs": {
+              "name": "Co je poznání?",
+              "description": "Analyzujte klasickou definici poznání jako zdůvodněného pravdivého přesvědčení a moderní námitky proti ní",
+              "keyConcepts": [
+                "Zdůvodněné pravdivé přesvědčení",
+                "Gettierův problém",
+                "Propoziční vědění",
+                "Přesvědčení"
+              ]
+            },
+            "hi": {
+              "name": "ज्ञान क्या है?",
+              "description": "ज्ञान की शास्त्रीय परिभाषा का विश्लेषण करें — न्यायसंगत सत्य विश्वास — और गेटियर प्रकरणों द्वारा प्रस्तुत चुनौतियों की जाँच करें",
+              "keyConcepts": [
+                "उचित सत्य विश्वास",
+                "गेटियर समस्या",
+                "प्रतिज्ञप्तिपरक ज्ञान",
+                "विश्वास"
+              ]
+            },
+            "ar": {
+              "name": "ما هي المعرفة؟",
+              "description": "افحص التعريف الكلاسيكي للمعرفة بوصفها اعتقاداً صادقاً مبرّراً، والتحديات التي يطرحها مشكلة غيتييه",
+              "keyConcepts": [
+                "الاعتقاد الصادق المبرَّر",
+                "مشكلة غيتييه",
+                "المعرفة القضوية",
+                "الاعتقاد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Justified true belief",
+            "Gettier problem",
+            "Propositional knowledge",
+            "Belief"
+          ]
+        },
+        {
+          "id": "rationalism-vs-empiricism",
+          "translations": {
+            "en": {
+              "name": "Rationalism vs. Empiricism",
+              "description": "Compare the rationalist view that reason is the primary source of knowledge with the empiricist emphasis on sensory experience",
+              "keyConcepts": [
+                "Rationalism",
+                "Empiricism",
+                "Descartes",
+                "Locke",
+                "Innate ideas",
+                "Tabula rasa"
+              ]
+            },
+            "ru": {
+              "name": "Рационализм и эмпиризм",
+              "description": "Сравните рационалистический взгляд, что разум — первичный источник знания, с эмпирическим акцентом на чувственном опыте",
+              "keyConcepts": [
+                "Рационализм",
+                "Эмпиризм",
+                "Декарт",
+                "Локк",
+                "Врождённые идеи",
+                "Чистый лист"
+              ]
+            },
+            "zh": {
+              "name": "理性主义与经验主义",
+              "description": "比较理性主义关于理性是知识首要来源的观点与经验主义对感官经验的强调",
+              "keyConcepts": [
+                "理性主义",
+                "经验主义",
+                "笛卡尔",
+                "洛克",
+                "天赋观念",
+                "白板说"
+              ]
+            },
+            "es": {
+              "name": "Racionalismo y empirismo",
+              "description": "Compara la postura racionalista que sitúa la razón como fuente primaria del conocimiento con el énfasis empirista en la experiencia sensorial",
+              "keyConcepts": [
+                "Racionalismo",
+                "Empirismo",
+                "Descartes",
+                "Locke",
+                "Ideas innatas",
+                "Tabula rasa"
+              ]
+            },
+            "de": {
+              "name": "Rationalismus vs. Empirismus",
+              "description": "Vergleichen Sie die rationalistischen und empiristischen Traditionen bei der Suche danach, wie menschliches Wissen seinen Ursprung hat",
+              "keyConcepts": [
+                "Rationalismus",
+                "Empirismus",
+                "Descartes",
+                "Locke",
+                "Angeborene Ideen",
+                "Tabula rasa"
+              ]
+            },
+            "fr": {
+              "name": "Rationalisme contre empirisme",
+              "description": "Comparez les théories de Descartes, Leibniz et Spinoza avec celles de Locke, Berkeley et Hume sur les sources et les limites de la connaissance",
+              "keyConcepts": [
+                "Rationalisme",
+                "Empirisme",
+                "Descartes",
+                "Locke",
+                "Idées innées",
+                "Table rase"
+              ]
+            },
+            "ja": {
+              "name": "合理主義と経験主義",
+              "description": "知識の源泉をめぐるデカルト・ライプニッツの合理主義とロック・ヒュームの経験主義の大論争を理解する",
+              "keyConcepts": [
+                "合理主義",
+                "経験主義",
+                "デカルト",
+                "ロック",
+                "生得観念",
+                "タブラ・ラーサ"
+              ]
+            },
+            "cs": {
+              "name": "Racionalismus vs. empirismus",
+              "description": "Porovnejte rozum a smyslovou zkušenost jako zdroje poznání u Descarta, Locka a Huma",
+              "keyConcepts": [
+                "Racionalismus",
+                "Empirismus",
+                "Descartes",
+                "Locke",
+                "Vrozené ideje",
+                "Tabula rasa"
+              ]
+            },
+            "hi": {
+              "name": "बुद्धिवाद बनाम अनुभववाद",
+              "description": "बुद्धिवादी दृष्टिकोण कि तर्क ज्ञान का प्राथमिक स्रोत है, की तुलना अनुभववादी दृष्टिकोण से करें जो संवेदी अनुभव पर बल देता है",
+              "keyConcepts": [
+                "बुद्धिवाद",
+                "अनुभववाद",
+                "देकार्त",
+                "लॉक",
+                "जन्मजात विचार",
+                "कोरी पट्टी"
+              ]
+            },
+            "ar": {
+              "name": "العقلانية مقابل التجريبية",
+              "description": "قارن وقابل بين المدرستين المعرفيتين العظيمتين: العقلانية عند ديكارت وليبنتز، والتجريبية عند لوك وهيوم",
+              "keyConcepts": [
+                "العقلانية",
+                "التجريبية",
+                "ديكارت",
+                "لوك",
+                "الأفكار الفطرية",
+                "الصفحة البيضاء"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Rationalism",
+            "Empiricism",
+            "Descartes",
+            "Locke",
+            "Innate ideas",
+            "Tabula rasa"
+          ]
+        },
+        {
+          "id": "skepticism-and-certainty",
+          "translations": {
+            "en": {
+              "name": "Skepticism & Certainty",
+              "description": "Confront radical doubt from Descartes' demon to modern skeptical scenarios and examine responses to skepticism",
+              "keyConcepts": [
+                "Cartesian doubt",
+                "Cogito ergo sum",
+                "Evil demon",
+                "Solipsism",
+                "Foundationalism"
+              ]
+            },
+            "ru": {
+              "name": "Скептицизм и достоверность",
+              "description": "Столкнитесь с радикальным сомнением — от демона Декарта до современных скептических сценариев — и изучите ответы на скептицизм",
+              "keyConcepts": [
+                "Картезианское сомнение",
+                "Cogito ergo sum",
+                "Злой демон",
+                "Солипсизм",
+                "Фундаментализм"
+              ]
+            },
+            "zh": {
+              "name": "怀疑主义与确定性",
+              "description": "面对从笛卡尔的恶魔到现代怀疑论场景的彻底怀疑，并考察对怀疑主义的回应",
+              "keyConcepts": [
+                "笛卡尔式怀疑",
+                "我思故我在",
+                "邪恶精灵",
+                "唯我论",
+                "基础主义"
+              ]
+            },
+            "es": {
+              "name": "Escepticismo y certeza",
+              "description": "Enfrenta la duda radical desde el demonio de Descartes hasta escenarios escépticos modernos y examina las respuestas al escepticismo",
+              "keyConcepts": [
+                "Duda cartesiana",
+                "Cogito ergo sum",
+                "Genio maligno",
+                "Solipsismo",
+                "Fundacionalismo"
+              ]
+            },
+            "de": {
+              "name": "Skeptizismus und Gewissheit",
+              "description": "Konfrontieren Sie radikale Zweifel von Descartes' Dämon bis zu modernen skeptischen Szenarien und untersuchen Sie Antworten auf den Skeptizismus",
+              "keyConcepts": [
+                "Cartesischer Zweifel",
+                "Cogito ergo sum",
+                "Böser Dämon",
+                "Solipsismus",
+                "Fundamentalismus"
+              ]
+            },
+            "fr": {
+              "name": "Scepticisme et certitude",
+              "description": "Explorez les arguments sceptiques, du doute méthodique de Descartes au problème de l'induction de Hume, et les réponses philosophiques",
+              "keyConcepts": [
+                "Doute cartésien",
+                "Cogito ergo sum",
+                "Malin génie",
+                "Solipsisme",
+                "Fondationnalisme"
+              ]
+            },
+            "ja": {
+              "name": "懐疑主義と確実性",
+              "description": "デカルトの方法的懐疑からヒュームの帰納への疑問まで、我々が本当に知りうることの限界を探る",
+              "keyConcepts": [
+                "方法的懐疑",
+                "我思う、故に我あり",
+                "邪悪な悪魔",
+                "独我論",
+                "基礎づけ主義"
+              ]
+            },
+            "cs": {
+              "name": "Skepticismus",
+              "description": "Konfrontujte radikální pochybnosti o možnosti poznání od antického pyrrhonismu po Descartova démona",
+              "keyConcepts": [
+                "Kartesiánská pochybnost",
+                "Cogito ergo sum",
+                "Zlý démon",
+                "Solipsismus",
+                "Foundacionalismus"
+              ]
+            },
+            "hi": {
+              "name": "संशयवाद और निश्चितता",
+              "description": "देकार्त के दानव से लेकर आधुनिक संशयवादी परिदृश्यों तक मूलगामी संदेह का सामना करें और संशयवाद के प्रत्युत्तरों की जाँच करें",
+              "keyConcepts": [
+                "कार्तेसियन संदेह",
+                "कोगितो एर्गो सुम",
+                "दुष्ट दानव",
+                "एकमात्रवाद",
+                "आधारवाद"
+              ]
+            },
+            "ar": {
+              "name": "الشكّية واليقين",
+              "description": "واجه الشكّ الجذري من شيطان ديكارت إلى السيناريوهات الشكّية الحديثة وافحص الردود على الشكّية",
+              "keyConcepts": [
+                "الشك الديكارتي",
+                "أنا أفكر إذن أنا موجود",
+                "الشيطان الماكر",
+                "الأنَوِيّة",
+                "التأسيسية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cartesian doubt",
+            "Cogito ergo sum",
+            "Evil demon",
+            "Solipsism",
+            "Foundationalism"
+          ]
+        },
+        {
+          "id": "kants-epistemology",
+          "translations": {
+            "en": {
+              "name": "Kant's Epistemology",
+              "description": "Understand Kant's revolutionary synthesis of rationalism and empiricism through his critical philosophy",
+              "keyConcepts": [
+                "Synthetic a priori",
+                "Categories of understanding",
+                "Phenomena vs. noumena",
+                "Critique of Pure Reason"
+              ]
+            },
+            "ru": {
+              "name": "Эпистемология Канта",
+              "description": "Поймите революционный синтез рационализма и эмпиризма Канта через его критическую философию",
+              "keyConcepts": [
+                "Синтетическое априори",
+                "Категории рассудка",
+                "Феномены и ноумены",
+                "Критика чистого разума"
+              ]
+            },
+            "zh": {
+              "name": "康德的认识论",
+              "description": "通过康德的批判哲学理解他对理性主义和经验主义的革命性综合",
+              "keyConcepts": [
+                "先天综合判断",
+                "知性范畴",
+                "现象与物自体",
+                "纯粹理性批判"
+              ]
+            },
+            "es": {
+              "name": "La epistemología de Kant",
+              "description": "Comprende la síntesis revolucionaria de Kant entre racionalismo y empirismo a través de su filosofía crítica",
+              "keyConcepts": [
+                "Sintético a priori",
+                "Categorías del entendimiento",
+                "Fenómenos y noúmenos",
+                "Crítica de la razón pura"
+              ]
+            },
+            "de": {
+              "name": "Kants Erkenntnistheorie",
+              "description": "Verstehen Sie Kants revolutionäre Synthese von Rationalismus und Empirismus durch seine kritische Philosophie",
+              "keyConcepts": [
+                "Synthetisch a priori",
+                "Verstandeskategorien",
+                "Phänomene und Noumena",
+                "Kritik der reinen Vernunft"
+              ]
+            },
+            "fr": {
+              "name": "L'épistémologie de Kant",
+              "description": "Analysez la synthèse kantienne du rationalisme et de l'empirisme : jugements synthétiques a priori, catégories de l'entendement et limites de la raison",
+              "keyConcepts": [
+                "Synthétique a priori",
+                "Catégories de l'entendement",
+                "Phénomènes et noumènes",
+                "Critique de la raison pure"
+              ]
+            },
+            "ja": {
+              "name": "カントの認識論",
+              "description": "カントの超越論的観念論による合理主義と経験主義の統合と、認識の限界に関する理論を学ぶ",
+              "keyConcepts": [
+                "先天的総合判断",
+                "悟性のカテゴリー",
+                "現象と物自体",
+                "純粋理性批判"
+              ]
+            },
+            "cs": {
+              "name": "Kantova syntéza",
+              "description": "Pochopte, jak Kant spojil racionalismus s empirismem a transformoval moderní epistemologii",
+              "keyConcepts": [
+                "Syntetické a priori",
+                "Kategorie rozvažování",
+                "Fenomény a noumena",
+                "Kritika čistého rozumu"
+              ]
+            },
+            "hi": {
+              "name": "कांट का ज्ञानमीमांसा",
+              "description": "कांट की आलोचनात्मक दर्शन के माध्यम से बुद्धिवाद और अनुभववाद के क्रांतिकारी संश्लेषण को समझें",
+              "keyConcepts": [
+                "संश्लेषणात्मक पूर्वानुभविक",
+                "बोध की श्रेणियाँ",
+                "दृश्यमान बनाम अदृश्य सत्ता",
+                "शुद्ध बुद्धि की समीक्षा"
+              ]
+            },
+            "ar": {
+              "name": "نظرية المعرفة عند كانط",
+              "description": "ادرس التركيب الثوري لكانط بين العقلانية والتجريبية ومفاهيمه عن الأحكام القبلية التركيبية",
+              "keyConcepts": [
+                "التركيبي القبلي",
+                "مقولات الفهم",
+                "الظواهر والأشياء بذاتها",
+                "نقد العقل المحض"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Synthetic a priori",
+            "Categories of understanding",
+            "Phenomena vs. noumena",
+            "Critique of Pure Reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ethics-and-moral-philosophy",
+      "translations": {
+        "en": {
+          "name": "Ethics & Moral Philosophy",
+          "description": "Examine the major ethical theories that guide our understanding of right and wrong, duty, and the good life"
+        },
+        "ru": {
+          "name": "Этика и моральная философия",
+          "description": "Рассмотрите основные этические теории, определяющие наше понимание добра и зла, долга и благой жизни"
+        },
+        "zh": {
+          "name": "伦理学与道德哲学",
+          "description": "考察指导我们理解对错、义务和美好生活的主要伦理理论"
+        },
+        "es": {
+          "name": "Ética y filosofía moral",
+          "description": "Examina las principales teorías éticas que guían nuestra comprensión del bien y el mal, el deber y la vida buena"
+        },
+        "de": {
+          "name": "Ethik und Moralphilosophie",
+          "description": "Untersuchen Sie die großen ethischen Theorien, die unser Verständnis von Richtig und Falsch, Pflicht und dem guten Leben leiten"
+        },
+        "fr": {
+          "name": "Éthique et philosophie morale",
+          "description": "Étudiez les grands cadres éthiques : utilitarisme, déontologie et éthique des vertus, et appliquez-les aux dilemmes moraux contemporains"
+        },
+        "ja": {
+          "name": "倫理学と道徳哲学",
+          "description": "功利主義、義務論、徳倫理学の三大倫理理論を学び、道徳判断の根拠を探究する"
+        },
+        "cs": {
+          "name": "Metafyzika: podstata skutečnosti",
+          "description": "Zkoumejte základní otázky o bytí, existenci, kauzalitě a povaze reality"
+        },
+        "hi": {
+          "name": "नैतिकता और नीतिशास्त्र",
+          "description": "सही और गलत, कर्तव्य और अच्छे जीवन की हमारी समझ का मार्गदर्शन करने वाले प्रमुख नैतिक सिद्धांतों की परीक्षा करें"
+        },
+        "ar": {
+          "name": "الأخلاق والفلسفة الأخلاقية",
+          "description": "افحص النظريات الأخلاقية الكبرى التي توجّه فهمنا للصواب والخطأ والواجب والحياة الطيبة"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "moral-foundations",
+          "translations": {
+            "en": {
+              "name": "Moral Foundations",
+              "description": "Explore the basic questions of ethics: What makes an action right or wrong? Where do moral values come from?",
+              "keyConcepts": [
+                "Moral objectivism",
+                "Moral relativism",
+                "Moral realism",
+                "Descriptive vs. normative ethics"
+              ]
+            },
+            "ru": {
+              "name": "Основы морали",
+              "description": "Исследуйте основные вопросы этики: что делает действие правильным или неправильным? Откуда берутся моральные ценности?",
+              "keyConcepts": [
+                "Моральный объективизм",
+                "Моральный релятивизм",
+                "Моральный реализм",
+                "Описательная и нормативная этика"
+              ]
+            },
+            "zh": {
+              "name": "道德基础",
+              "description": "探索伦理学的基本问题：什么使一个行为正确或错误？道德价值从何而来？",
+              "keyConcepts": [
+                "道德客观主义",
+                "道德相对主义",
+                "道德实在论",
+                "描述性伦理学与规范性伦理学"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos morales",
+              "description": "Explora las preguntas básicas de la ética: ¿qué hace que una acción sea correcta o incorrecta? ¿De dónde provienen los valores morales?",
+              "keyConcepts": [
+                "Objetivismo moral",
+                "Relativismo moral",
+                "Realismo moral",
+                "Ética descriptiva y normativa"
+              ]
+            },
+            "de": {
+              "name": "Moralische Grundlagen",
+              "description": "Erkunden Sie die Grundfragen der Ethik: Was macht eine Handlung richtig oder falsch? Woher kommen moralische Werte?",
+              "keyConcepts": [
+                "Moralischer Objektivismus",
+                "Moralischer Relativismus",
+                "Moralischer Realismus",
+                "Deskriptive und normative Ethik"
+              ]
+            },
+            "fr": {
+              "name": "Les fondements de la morale",
+              "description": "Explorez les questions fondamentales de l'éthique : qu'est-ce qui rend une action bonne ou mauvaise, les sources de la moralité et le relativisme moral",
+              "keyConcepts": [
+                "Objectivisme moral",
+                "Relativisme moral",
+                "Réalisme moral",
+                "Éthique descriptive et normative"
+              ]
+            },
+            "ja": {
+              "name": "道徳の基礎",
+              "description": "道徳的相対主義と客観主義、メタ倫理学の主要な立場、道徳的推論の方法を理解する",
+              "keyConcepts": [
+                "道徳的客観主義",
+                "道徳的相対主義",
+                "道徳的実在論",
+                "記述倫理学と規範倫理学"
+              ]
+            },
+            "cs": {
+              "name": "Bytí a existence",
+              "description": "Prozkoumejte základní otázky: Co existuje? Proč existuje něco a ne nic?",
+              "keyConcepts": [
+                "Morální objektivismus",
+                "Morální relativismus",
+                "Morální realismus",
+                "Deskriptivní a normativní etika"
+              ]
+            },
+            "hi": {
+              "name": "नैतिक आधार",
+              "description": "नैतिकता के मूल प्रश्नों का अन्वेषण करें: किसी कार्य को सही या गलत क्या बनाता है? नैतिक मूल्य कहाँ से आते हैं?",
+              "keyConcepts": [
+                "नैतिक वस्तुनिष्ठवाद",
+                "नैतिक सापेक्षवाद",
+                "नैतिक यथार्थवाद",
+                "वर्णनात्मक बनाम आदर्शात्मक नीतिशास्त्र"
+              ]
+            },
+            "ar": {
+              "name": "الأسس الأخلاقية",
+              "description": "استكشف الأسئلة الأساسية في الأخلاق: ما الذي يجعل الفعل صواباً أو خطأً؟ ومن أين تأتي القيم الأخلاقية؟",
+              "keyConcepts": [
+                "الموضوعية الأخلاقية",
+                "النسبية الأخلاقية",
+                "الواقعية الأخلاقية",
+                "الأخلاق الوصفية والمعيارية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Moral objectivism",
+            "Moral relativism",
+            "Moral realism",
+            "Descriptive vs. normative ethics"
+          ]
+        },
+        {
+          "id": "utilitarianism",
+          "translations": {
+            "en": {
+              "name": "Utilitarianism",
+              "description": "Study the consequentialist theory that the right action is the one that produces the greatest happiness for the greatest number",
+              "keyConcepts": [
+                "Jeremy Bentham",
+                "John Stuart Mill",
+                "Greatest happiness principle",
+                "Act vs. rule utilitarianism",
+                "Consequentialism"
+              ]
+            },
+            "ru": {
+              "name": "Утилитаризм",
+              "description": "Изучите консеквенциалистскую теорию о том, что правильное действие — то, которое приносит наибольшее счастье наибольшему числу людей",
+              "keyConcepts": [
+                "Джереми Бентам",
+                "Джон Стюарт Милль",
+                "Принцип наибольшего счастья",
+                "Утилитаризм действия и правила",
+                "Консеквенциализм"
+              ]
+            },
+            "zh": {
+              "name": "功利主义",
+              "description": "研究后果主义理论，即正确的行为是为最大多数人带来最大幸福的行为",
+              "keyConcepts": [
+                "杰里米·边沁",
+                "约翰·斯图尔特·密尔",
+                "最大幸福原则",
+                "行为功利主义与规则功利主义",
+                "后果主义"
+              ]
+            },
+            "es": {
+              "name": "Utilitarismo",
+              "description": "Estudia la teoría consecuencialista según la cual la acción correcta es la que produce la mayor felicidad para el mayor número de personas",
+              "keyConcepts": [
+                "Jeremy Bentham",
+                "John Stuart Mill",
+                "Principio de la mayor felicidad",
+                "Utilitarismo de acto y de regla",
+                "Consecuencialismo"
+              ]
+            },
+            "de": {
+              "name": "Utilitarismus",
+              "description": "Analysieren Sie den konsequentialistischen Rahmen, der richtiges Handeln an der Maximierung des Gesamtwohls misst",
+              "keyConcepts": [
+                "Jeremy Bentham",
+                "John Stuart Mill",
+                "Prinzip des größten Glücks",
+                "Handlungs- und Regelutilitarismus",
+                "Konsequentialismus"
+              ]
+            },
+            "fr": {
+              "name": "L'utilitarisme",
+              "description": "Étudiez les théories de Bentham et Mill : le principe du plus grand bonheur, l'utilitarisme de l'acte et de la règle, et les objections classiques",
+              "keyConcepts": [
+                "Jeremy Bentham",
+                "John Stuart Mill",
+                "Principe du plus grand bonheur",
+                "Utilitarisme de l'acte et de la règle",
+                "Conséquentialisme"
+              ]
+            },
+            "ja": {
+              "name": "功利主義",
+              "description": "ベンサムとミルの功利主義、幸福の最大化原理、功利主義への批判を理解する",
+              "keyConcepts": [
+                "ジェレミー・ベンサム",
+                "ジョン・スチュアート・ミル",
+                "最大幸福の原理",
+                "行為功利主義と規則功利主義",
+                "帰結主義"
+              ]
+            },
+            "cs": {
+              "name": "Problém mysli a těla",
+              "description": "Studujte vztah mezi vědomím a fyzickým světem: dualismus, materialismus a jejich alternativy",
+              "keyConcepts": [
+                "Jeremy Bentham",
+                "John Stuart Mill",
+                "Princip největšího štěstí",
+                "Aktový a pravidlový utilitarismus",
+                "Konsekvencialismus"
+              ]
+            },
+            "hi": {
+              "name": "उपयोगितावाद",
+              "description": "उस परिणामवादी सिद्धांत का अध्ययन करें जिसके अनुसार सही कार्य वह है जो अधिकतम लोगों के लिए अधिकतम सुख उत्पन्न करे",
+              "keyConcepts": [
+                "जेरेमी बेंथम",
+                "जॉन स्टुअर्ट मिल",
+                "सर्वाधिक सुख का सिद्धांत",
+                "कर्म बनाम नियम उपयोगितावाद",
+                "परिणामवाद"
+              ]
+            },
+            "ar": {
+              "name": "النفعية",
+              "description": "حلّل الأخلاقيات القائمة على النتائج عند بنثام وميل: السعي لتحقيق أقصى قدر من السعادة",
+              "keyConcepts": [
+                "جيريمي بنثام",
+                "جون ستيوارت ميل",
+                "مبدأ أعظم سعادة",
+                "نفعية الفعل ونفعية القاعدة",
+                "العواقبية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Jeremy Bentham",
+            "John Stuart Mill",
+            "Greatest happiness principle",
+            "Act vs. rule utilitarianism",
+            "Consequentialism"
+          ]
+        },
+        {
+          "id": "deontological-ethics",
+          "translations": {
+            "en": {
+              "name": "Deontological Ethics",
+              "description": "Examine Kant's duty-based ethics and the categorical imperative as a foundation for universal moral law",
+              "keyConcepts": [
+                "Categorical imperative",
+                "Duty",
+                "Good will",
+                "Universalizability",
+                "Means and ends"
+              ]
+            },
+            "ru": {
+              "name": "Деонтологическая этика",
+              "description": "Рассмотрите этику долга Канта и категорический императив как основу универсального морального закона",
+              "keyConcepts": [
+                "Категорический императив",
+                "Долг",
+                "Добрая воля",
+                "Универсализуемость",
+                "Средства и цели"
+              ]
+            },
+            "zh": {
+              "name": "义务论伦理学",
+              "description": "考察康德的义务伦理学和绝对命令作为普遍道德法则的基础",
+              "keyConcepts": [
+                "绝对命令",
+                "义务",
+                "善良意志",
+                "可普遍化",
+                "手段与目的"
+              ]
+            },
+            "es": {
+              "name": "Ética deontológica",
+              "description": "Examina la ética del deber de Kant y el imperativo categórico como fundamento de una ley moral universal",
+              "keyConcepts": [
+                "Imperativo categórico",
+                "Deber",
+                "Buena voluntad",
+                "Universalizabilidad",
+                "Medios y fines"
+              ]
+            },
+            "de": {
+              "name": "Deontologische Ethik",
+              "description": "Studieren Sie Kants Moralphilosophie, den kategorischen Imperativ und pflichtbasierte Ethik",
+              "keyConcepts": [
+                "Kategorischer Imperativ",
+                "Pflicht",
+                "Guter Wille",
+                "Universalisierbarkeit",
+                "Mittel und Zwecke"
+              ]
+            },
+            "fr": {
+              "name": "L'éthique déontologique",
+              "description": "Analysez l'éthique du devoir de Kant : l'impératif catégorique, le respect des personnes comme fins en soi et les limites de la morale fondée sur les règles",
+              "keyConcepts": [
+                "Impératif catégorique",
+                "Devoir",
+                "Bonne volonté",
+                "Universalisabilité",
+                "Moyens et fins"
+              ]
+            },
+            "ja": {
+              "name": "義務論的倫理学",
+              "description": "カントの定言命法、義務と権利に基づく道徳理論、義務論への批判を学ぶ",
+              "keyConcepts": [
+                "定言命法",
+                "義務",
+                "善意志",
+                "普遍化可能性",
+                "手段と目的"
+              ]
+            },
+            "cs": {
+              "name": "Svobodná vůle a determinismus",
+              "description": "Zkoumejte, zda jsou naše volby svobodné, nebo determinované, a jaké to má důsledky",
+              "keyConcepts": [
+                "Kategorický imperativ",
+                "Povinnost",
+                "Dobrá vůle",
+                "Univerzalizovatelnost",
+                "Prostředky a cíle"
+              ]
+            },
+            "hi": {
+              "name": "कर्तव्यमूलक नैतिकता",
+              "description": "कांट की कर्तव्य-आधारित नैतिकता और सार्वभौमिक नैतिक नियम की नींव के रूप में निरपेक्ष आदेश की परीक्षा करें",
+              "keyConcepts": [
+                "नियमात्मक आदेश",
+                "कर्तव्य",
+                "सद्इच्छा",
+                "सार्वभौमिकरण",
+                "साधन और साध्य"
+              ]
+            },
+            "ar": {
+              "name": "الأخلاق الواجبية",
+              "description": "افحص نظرية كانط الأخلاقية القائمة على الواجب: الأمر المطلق وكرامة الإنسان ومبدأ القابلية للتعميم",
+              "keyConcepts": [
+                "الأمر المطلق",
+                "الواجب",
+                "الإرادة الخيّرة",
+                "القابلية للتعميم",
+                "الوسائل والغايات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Categorical imperative",
+            "Duty",
+            "Good will",
+            "Universalizability",
+            "Means and ends"
+          ]
+        },
+        {
+          "id": "virtue-ethics",
+          "translations": {
+            "en": {
+              "name": "Virtue Ethics",
+              "description": "Return to Aristotle's character-based ethics focusing on virtues, practical wisdom, and human flourishing",
+              "keyConcepts": [
+                "Aristotle",
+                "Virtue",
+                "Phronesis",
+                "Eudaimonia",
+                "Character"
+              ]
+            },
+            "ru": {
+              "name": "Этика добродетели",
+              "description": "Вернитесь к этике характера Аристотеля, сосредоточенной на добродетелях, практической мудрости и человеческом процветании",
+              "keyConcepts": [
+                "Аристотель",
+                "Добродетель",
+                "Фронезис",
+                "Эвдемония",
+                "Характер"
+              ]
+            },
+            "zh": {
+              "name": "德性伦理学",
+              "description": "回归亚里士多德以品格为基础的伦理学，关注美德、实践智慧和人的繁荣",
+              "keyConcepts": [
+                "亚里士多德",
+                "德性",
+                "实践智慧",
+                "幸福",
+                "品格"
+              ]
+            },
+            "es": {
+              "name": "Ética de la virtud",
+              "description": "Regresa a la ética del carácter de Aristóteles, centrada en las virtudes, la sabiduría práctica y el florecimiento humano",
+              "keyConcepts": [
+                "Aristóteles",
+                "Virtud",
+                "Frónesis",
+                "Eudemonía",
+                "Carácter"
+              ]
+            },
+            "de": {
+              "name": "Tugendethik",
+              "description": "Erkunden Sie den aristotelischen Ansatz der Ethik, der Charaktereigenschaften und das Streben nach dem guten Leben betont",
+              "keyConcepts": [
+                "Aristoteles",
+                "Tugend",
+                "Phronesis",
+                "Eudaimonia",
+                "Charakter"
+              ]
+            },
+            "fr": {
+              "name": "L'éthique des vertus",
+              "description": "Explorez l'éthique des vertus d'Aristote : le juste milieu, l'eudaimonia et les développements modernes de l'éthique du caractère",
+              "keyConcepts": [
+                "Aristote",
+                "Vertu",
+                "Phronèsis",
+                "Eudaimonia",
+                "Caractère"
+              ]
+            },
+            "ja": {
+              "name": "徳倫理学",
+              "description": "アリストテレス的徳倫理学の現代的復興、人格と卓越性、ケアの倫理を探究する",
+              "keyConcepts": [
+                "アリストテレス",
+                "徳",
+                "フロネシス",
+                "エウダイモニア",
+                "人格"
+              ]
+            },
+            "cs": {
+              "name": "Identita a změna",
+              "description": "Analyzujte problémy osobní identity, persistence v čase a povahu změny",
+              "keyConcepts": [
+                "Aristotelés",
+                "Ctnost",
+                "Fronésis",
+                "Eudaimonia",
+                "Charakter"
+              ]
+            },
+            "hi": {
+              "name": "सद्गुण नैतिकता",
+              "description": "अरस्तू की चरित्र-आधारित नैतिकता की ओर लौटें जो सद्गुणों, व्यावहारिक बुद्धि और मानव समृद्धि पर केंद्रित है",
+              "keyConcepts": [
+                "अरस्तू",
+                "सद्गुण",
+                "फ्रोनेसिस",
+                "यूडेमोनिया",
+                "चरित्र"
+              ]
+            },
+            "ar": {
+              "name": "أخلاق الفضيلة",
+              "description": "ادرس مقاربة أرسطو في الأخلاق المتمركزة حول الشخصية والسعادة والوسط الذهبي",
+              "keyConcepts": [
+                "أرسطو",
+                "الفضيلة",
+                "الفرونيسيس",
+                "السعادة القصوى",
+                "الخُلُق"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Aristotle",
+            "Virtue",
+            "Phronesis",
+            "Eudaimonia",
+            "Character"
+          ]
+        },
+        {
+          "id": "applied-ethics",
+          "translations": {
+            "en": {
+              "name": "Applied Ethics",
+              "description": "Apply ethical theories to real-world dilemmas in bioethics, environmental ethics, and technology",
+              "keyConcepts": [
+                "Bioethics",
+                "Environmental ethics",
+                "Ethics of technology",
+                "Moral dilemmas"
+              ]
+            },
+            "ru": {
+              "name": "Прикладная этика",
+              "description": "Примените этические теории к реальным дилеммам биоэтики, экологической этики и технологий",
+              "keyConcepts": [
+                "Биоэтика",
+                "Экологическая этика",
+                "Этика технологий",
+                "Моральные дилеммы"
+              ]
+            },
+            "zh": {
+              "name": "应用伦理学",
+              "description": "将伦理理论应用于生命伦理学、环境伦理学和技术领域的现实困境",
+              "keyConcepts": [
+                "生命伦理学",
+                "环境伦理学",
+                "技术伦理学",
+                "道德困境"
+              ]
+            },
+            "es": {
+              "name": "Ética aplicada",
+              "description": "Aplica las teorías éticas a dilemas reales en bioética, ética ambiental y tecnología",
+              "keyConcepts": [
+                "Bioética",
+                "Ética ambiental",
+                "Ética de la tecnología",
+                "Dilemas morales"
+              ]
+            },
+            "de": {
+              "name": "Angewandte Ethik",
+              "description": "Wenden Sie ethische Theorien auf reale Dilemmata in Bioethik, Umweltethik und Technologie an",
+              "keyConcepts": [
+                "Bioethik",
+                "Umweltethik",
+                "Technikethik",
+                "Moralische Dilemmata"
+              ]
+            },
+            "fr": {
+              "name": "L'éthique appliquée",
+              "description": "Appliquez les cadres éthiques à des problèmes concrets : le problème du trolley, l'éthique médicale, la justice sociale et les dilemmes moraux contemporains",
+              "keyConcepts": [
+                "Bioéthique",
+                "Éthique environnementale",
+                "Éthique de la technologie",
+                "Dilemmes moraux"
+              ]
+            },
+            "ja": {
+              "name": "応用倫理学",
+              "description": "中絶、安楽死、動物の権利、環境倫理など現代の倫理的問題に倫理理論を適用する",
+              "keyConcepts": [
+                "生命倫理学",
+                "環境倫理学",
+                "技術の倫理",
+                "道徳的ジレンマ"
+              ]
+            },
+            "cs": {
+              "name": "Kauzalita a přírodní zákony",
+              "description": "Prozkoumejte filozofické teorie příčinnosti a podstatu přírodních zákonů",
+              "keyConcepts": [
+                "Bioetika",
+                "Environmentální etika",
+                "Etika technologií",
+                "Morální dilemata"
+              ]
+            },
+            "hi": {
+              "name": "व्यावहारिक नैतिकता",
+              "description": "जैव-नैतिकता, पर्यावरण नैतिकता और प्रौद्योगिकी में वास्तविक दुनिया की दुविधाओं पर नैतिक सिद्धांतों को लागू करें",
+              "keyConcepts": [
+                "जैवनीतिशास्त्र",
+                "पर्यावरण नीतिशास्त्र",
+                "प्रौद्योगिकी की नीतिशास्त्र",
+                "नैतिक दुविधाएँ"
+              ]
+            },
+            "ar": {
+              "name": "الأخلاق التطبيقية",
+              "description": "طبّق النظريات الأخلاقية على قضايا العالم الواقعي: أخلاقيات البيولوجيا والعدالة البيئية والذكاء الاصطناعي",
+              "keyConcepts": [
+                "أخلاقيات الطب الحيوي",
+                "الأخلاق البيئية",
+                "أخلاقيات التكنولوجيا",
+                "المعضلات الأخلاقية"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Bioethics",
+            "Environmental ethics",
+            "Ethics of technology",
+            "Moral dilemmas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-philosophy",
+      "translations": {
+        "en": {
+          "name": "Political Philosophy",
+          "description": "Analyze foundational ideas about justice, rights, the state, and the social contract that shape political thought"
+        },
+        "ru": {
+          "name": "Политическая философия",
+          "description": "Проанализируйте основополагающие идеи о справедливости, правах, государстве и общественном договоре, формирующие политическую мысль"
+        },
+        "zh": {
+          "name": "政治哲学",
+          "description": "分析塑造政治思想的关于正义、权利、国家和社会契约的基础性思想"
+        },
+        "es": {
+          "name": "Filosofía política",
+          "description": "Analiza las ideas fundacionales sobre la justicia, los derechos, el Estado y el contrato social que configuran el pensamiento político"
+        },
+        "de": {
+          "name": "Politische Philosophie",
+          "description": "Untersuchen Sie die philosophischen Grundlagen von Gerechtigkeit, Rechten und der Legitimität politischer Autorität"
+        },
+        "fr": {
+          "name": "Philosophie politique",
+          "description": "Étudiez les théories de la justice, des droits et de la gouvernance, du contrat social au libéralisme, au communautarisme et à la démocratie contemporaine"
+        },
+        "ja": {
+          "name": "政治哲学",
+          "description": "正義、権利、国家の正当性、自由と平等に関する主要な政治哲学理論を学ぶ"
+        },
+        "cs": {
+          "name": "Etika: správné a špatné",
+          "description": "Studujte hlavní etické teorie a jejich aplikaci na morální dilemata"
+        },
+        "hi": {
+          "name": "राजनीतिक दर्शन",
+          "description": "न्याय, अधिकार, राज्य और सामाजिक अनुबंध के बारे में उन आधारभूत विचारों का विश्लेषण करें जो राजनीतिक चिंतन को आकार देते हैं"
+        },
+        "ar": {
+          "name": "الفلسفة السياسية",
+          "description": "استكشف الأسس الفلسفية للعدالة والحقوق والحرية وشرعية السلطة السياسية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "social-contract-theory",
+          "translations": {
+            "en": {
+              "name": "Social Contract Theory",
+              "description": "Trace the social contract tradition from Hobbes' Leviathan through Locke and Rousseau to modern formulations",
+              "keyConcepts": [
+                "Thomas Hobbes",
+                "John Locke",
+                "Jean-Jacques Rousseau",
+                "State of nature",
+                "Leviathan"
+              ]
+            },
+            "ru": {
+              "name": "Теория общественного договора",
+              "description": "Проследите традицию общественного договора от «Левиафана» Гоббса через Локка и Руссо до современных формулировок",
+              "keyConcepts": [
+                "Томас Гоббс",
+                "Джон Локк",
+                "Жан-Жак Руссо",
+                "Естественное состояние",
+                "Левиафан"
+              ]
+            },
+            "zh": {
+              "name": "社会契约论",
+              "description": "追溯从霍布斯的《利维坦》经洛克和卢梭到现代表述的社会契约传统",
+              "keyConcepts": [
+                "托马斯·霍布斯",
+                "约翰·洛克",
+                "让-雅克·卢梭",
+                "自然状态",
+                "利维坦"
+              ]
+            },
+            "es": {
+              "name": "Teoría del contrato social",
+              "description": "Recorre la tradición del contrato social desde el Leviatán de Hobbes, pasando por Locke y Rousseau, hasta las formulaciones modernas",
+              "keyConcepts": [
+                "Thomas Hobbes",
+                "John Locke",
+                "Jean-Jacques Rousseau",
+                "Estado de naturaleza",
+                "Leviatán"
+              ]
+            },
+            "de": {
+              "name": "Vertragstheorie",
+              "description": "Studieren Sie die Gesellschaftsvertragstheorien von Hobbes, Locke und Rousseau, die den Staat rechtfertigen",
+              "keyConcepts": [
+                "Thomas Hobbes",
+                "John Locke",
+                "Jean-Jacques Rousseau",
+                "Naturzustand",
+                "Leviathan"
+              ]
+            },
+            "fr": {
+              "name": "La théorie du contrat social",
+              "description": "Comparez les théories du contrat social de Hobbes, Locke et Rousseau : l'état de nature, la légitimité politique et les fondements des droits",
+              "keyConcepts": [
+                "Thomas Hobbes",
+                "John Locke",
+                "Jean-Jacques Rousseau",
+                "État de nature",
+                "Léviathan"
+              ]
+            },
+            "ja": {
+              "name": "社会契約論",
+              "description": "ホッブズ、ロック、ルソーの社会契約論と、国家権力の正当化根拠を理解する",
+              "keyConcepts": [
+                "トマス・ホッブズ",
+                "ジョン・ロック",
+                "ジャン＝ジャック・ルソー",
+                "自然状態",
+                "リヴァイアサン"
+              ]
+            },
+            "cs": {
+              "name": "Etika ctností",
+              "description": "Prozkoumejte Aristotelovu etiku ctností zaměřenou na charakter, střední cestu a lidský rozkvět",
+              "keyConcepts": [
+                "Thomas Hobbes",
+                "John Locke",
+                "Jean-Jacques Rousseau",
+                "Přirozený stav",
+                "Leviathan"
+              ]
+            },
+            "hi": {
+              "name": "सामाजिक अनुबंध सिद्धांत",
+              "description": "हॉब्स के लेवायथन से लॉक और रूसो होते हुए आधुनिक सूत्रीकरणों तक सामाजिक अनुबंध परंपरा का अनुसरण करें",
+              "keyConcepts": [
+                "थॉमस हॉब्स",
+                "जॉन लॉक",
+                "ज्याँ-ज़ाक रूसो",
+                "प्राकृतिक अवस्था",
+                "लेवियाथन"
+              ]
+            },
+            "ar": {
+              "name": "نظرية العقد الاجتماعي",
+              "description": "افحص كيف يُبرّر هوبز ولوك وروسو السلطة السياسية من خلال اتفاق بين المحكومين",
+              "keyConcepts": [
+                "توماس هوبز",
+                "جون لوك",
+                "جان جاك روسو",
+                "حالة الطبيعة",
+                "اللفياثان"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Thomas Hobbes",
+            "John Locke",
+            "Jean-Jacques Rousseau",
+            "State of nature",
+            "Leviathan"
+          ]
+        },
+        {
+          "id": "justice-and-rights",
+          "translations": {
+            "en": {
+              "name": "Justice & Rights",
+              "description": "Examine competing theories of justice, from Rawls' veil of ignorance to libertarian and communitarian perspectives",
+              "keyConcepts": [
+                "John Rawls",
+                "Veil of ignorance",
+                "Distributive justice",
+                "Natural rights",
+                "Liberty"
+              ]
+            },
+            "ru": {
+              "name": "Справедливость и права",
+              "description": "Рассмотрите конкурирующие теории справедливости — от «завесы неведения» Ролза до либертарианских и коммунитаристских перспектив",
+              "keyConcepts": [
+                "Джон Ролз",
+                "Завеса неведения",
+                "Распределительная справедливость",
+                "Естественные права",
+                "Свобода"
+              ]
+            },
+            "zh": {
+              "name": "正义与权利",
+              "description": "考察相互竞争的正义理论，从罗尔斯的无知之幕到自由至上主义和社群主义的视角",
+              "keyConcepts": [
+                "约翰·罗尔斯",
+                "无知之幕",
+                "分配正义",
+                "自然权利",
+                "自由"
+              ]
+            },
+            "es": {
+              "name": "Justicia y derechos",
+              "description": "Examina las teorías rivales de la justicia, desde el velo de ignorancia de Rawls hasta las perspectivas libertaria y comunitarista",
+              "keyConcepts": [
+                "John Rawls",
+                "Velo de ignorancia",
+                "Justicia distributiva",
+                "Derechos naturales",
+                "Libertad"
+              ]
+            },
+            "de": {
+              "name": "Gerechtigkeit und Rechte",
+              "description": "Untersuchen Sie konkurrierende Gerechtigkeitstheorien, von Rawls' Schleier des Nichtwissens bis zu libertären und kommunitaristischen Perspektiven",
+              "keyConcepts": [
+                "John Rawls",
+                "Schleier des Nichtwissens",
+                "Verteilungsgerechtigkeit",
+                "Naturrechte",
+                "Freiheit"
+              ]
+            },
+            "fr": {
+              "name": "Justice et droits",
+              "description": "Analysez la théorie de la justice de Rawls : le voile d'ignorance, le principe de différence et les critiques libertariennes et communautariennes",
+              "keyConcepts": [
+                "John Rawls",
+                "Voile d'ignorance",
+                "Justice distributive",
+                "Droits naturels",
+                "Liberté"
+              ]
+            },
+            "ja": {
+              "name": "正義と権利",
+              "description": "ロールズの正義論、ノージックのリバタリアニズム、人権の哲学的基盤を探究する",
+              "keyConcepts": [
+                "ジョン・ロールズ",
+                "無知のヴェール",
+                "分配的正義",
+                "自然権",
+                "自由"
+              ]
+            },
+            "cs": {
+              "name": "Deontologie a Kant",
+              "description": "Pochopte Kantovu etiku povinnosti, kategorický imperativ a morální zákon založený na rozumu",
+              "keyConcepts": [
+                "John Rawls",
+                "Závoj nevědomosti",
+                "Distribuční spravedlnost",
+                "Přirozená práva",
+                "Svoboda"
+              ]
+            },
+            "hi": {
+              "name": "न्याय और अधिकार",
+              "description": "रॉल्स के अज्ञानता के पर्दे से लेकर स्वतंत्रतावादी और सामुदायिकवादी दृष्टिकोणों तक न्याय के प्रतिस्पर्धी सिद्धांतों की जाँच करें",
+              "keyConcepts": [
+                "जॉन रॉल्स",
+                "अज्ञानता का पर्दा",
+                "वितरणात्मक न्याय",
+                "प्राकृतिक अधिकार",
+                "स्वतंत्रता"
+              ]
+            },
+            "ar": {
+              "name": "العدالة والحقوق",
+              "description": "افحص النظريات المتنافسة للعدالة، من حجاب الجهل عند رولز إلى المنظورات الليبرتارية والمجتمعية",
+              "keyConcepts": [
+                "جون رولز",
+                "حجاب الجهل",
+                "العدالة التوزيعية",
+                "الحقوق الطبيعية",
+                "الحرية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "John Rawls",
+            "Veil of ignorance",
+            "Distributive justice",
+            "Natural rights",
+            "Liberty"
+          ]
+        },
+        {
+          "id": "liberty-and-authority",
+          "translations": {
+            "en": {
+              "name": "Liberty & Authority",
+              "description": "Investigate the tension between individual freedom and state authority, including Mill's harm principle",
+              "keyConcepts": [
+                "John Stuart Mill",
+                "Harm principle",
+                "Negative liberty",
+                "Positive liberty",
+                "Civil disobedience"
+              ]
+            },
+            "ru": {
+              "name": "Свобода и власть",
+              "description": "Исследуйте напряжение между индивидуальной свободой и государственной властью, включая принцип вреда Милля",
+              "keyConcepts": [
+                "Джон Стюарт Милль",
+                "Принцип вреда",
+                "Негативная свобода",
+                "Позитивная свобода",
+                "Гражданское неповиновение"
+              ]
+            },
+            "zh": {
+              "name": "自由与权威",
+              "description": "探究个人自由与国家权威之间的张力，包括密尔的伤害原则",
+              "keyConcepts": [
+                "约翰·斯图尔特·密尔",
+                "伤害原则",
+                "消极自由",
+                "积极自由",
+                "公民不服从"
+              ]
+            },
+            "es": {
+              "name": "Libertad y autoridad",
+              "description": "Investiga la tensión entre la libertad individual y la autoridad estatal, incluyendo el principio de daño de Mill",
+              "keyConcepts": [
+                "John Stuart Mill",
+                "Principio del daño",
+                "Libertad negativa",
+                "Libertad positiva",
+                "Desobediencia civil"
+              ]
+            },
+            "de": {
+              "name": "Freiheit und Autorität",
+              "description": "Untersuchen Sie die Spannung zwischen individueller Freiheit und staatlicher Autorität, einschließlich Mills Schadensprinzip",
+              "keyConcepts": [
+                "John Stuart Mill",
+                "Schadensprinzip",
+                "Negative Freiheit",
+                "Positive Freiheit",
+                "Ziviler Ungehorsam"
+              ]
+            },
+            "fr": {
+              "name": "Liberté et autorité",
+              "description": "Étudiez le principe de non-nuisance de Mill, les libertés positives et négatives et la tension entre liberté individuelle et bien commun",
+              "keyConcepts": [
+                "John Stuart Mill",
+                "Principe de non-nuisance",
+                "Liberté négative",
+                "Liberté positive",
+                "Désobéissance civile"
+              ]
+            },
+            "ja": {
+              "name": "自由と権威",
+              "description": "ミルの自由論、個人の自由の限界、国家の正当な権力の範囲について考察する",
+              "keyConcepts": [
+                "ジョン・スチュアート・ミル",
+                "危害原理",
+                "消極的自由",
+                "積極的自由",
+                "市民的不服従"
+              ]
+            },
+            "cs": {
+              "name": "Utilitarismus",
+              "description": "Studujte důsledkovou etiku Benthama a Milla zaměřenou na maximalizaci štěstí",
+              "keyConcepts": [
+                "John Stuart Mill",
+                "Princip škody",
+                "Negativní svoboda",
+                "Pozitivní svoboda",
+                "Občanská neposlušnost"
+              ]
+            },
+            "hi": {
+              "name": "स्वतंत्रता और सत्ता",
+              "description": "व्यक्तिगत स्वतंत्रता और राज्य सत्ता के बीच तनाव की जाँच करें, जिसमें मिल का हानि सिद्धांत शामिल है",
+              "keyConcepts": [
+                "जॉन स्टुअर्ट मिल",
+                "हानि सिद्धांत",
+                "नकारात्मक स्वतंत्रता",
+                "सकारात्मक स्वतंत्रता",
+                "सविनय अवज्ञा"
+              ]
+            },
+            "ar": {
+              "name": "الحرية والسلطة",
+              "description": "ابحث في التوتر بين الحرية الفردية وسلطة الدولة، بما في ذلك مبدأ الضرر عند ميل",
+              "keyConcepts": [
+                "جون ستيوارت ميل",
+                "مبدأ الضرر",
+                "الحرية السلبية",
+                "الحرية الإيجابية",
+                "العصيان المدني"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "John Stuart Mill",
+            "Harm principle",
+            "Negative liberty",
+            "Positive liberty",
+            "Civil disobedience"
+          ]
+        },
+        {
+          "id": "democracy-and-political-ideals",
+          "translations": {
+            "en": {
+              "name": "Democracy & Political Ideals",
+              "description": "Evaluate the philosophical foundations of democracy, equality, and competing visions of the ideal political order",
+              "keyConcepts": [
+                "Democracy",
+                "Equality",
+                "Political legitimacy",
+                "Republicanism",
+                "Pluralism"
+              ]
+            },
+            "ru": {
+              "name": "Демократия и политические идеалы",
+              "description": "Оцените философские основания демократии, равенства и конкурирующие представления об идеальном политическом устройстве",
+              "keyConcepts": [
+                "Демократия",
+                "Равенство",
+                "Политическая легитимность",
+                "Республиканизм",
+                "Плюрализм"
+              ]
+            },
+            "zh": {
+              "name": "民主与政治理想",
+              "description": "评估民主、平等的哲学基础以及理想政治秩序的不同构想",
+              "keyConcepts": [
+                "民主",
+                "平等",
+                "政治合法性",
+                "共和主义",
+                "多元主义"
+              ]
+            },
+            "es": {
+              "name": "Democracia e ideales políticos",
+              "description": "Evalúa los fundamentos filosóficos de la democracia, la igualdad y las distintas visiones del orden político ideal",
+              "keyConcepts": [
+                "Democracia",
+                "Igualdad",
+                "Legitimidad política",
+                "Republicanismo",
+                "Pluralismo"
+              ]
+            },
+            "de": {
+              "name": "Demokratie und politische Ideale",
+              "description": "Bewerten Sie die philosophischen Grundlagen der Demokratie, Gleichheit und konkurrierender Visionen einer idealen politischen Ordnung",
+              "keyConcepts": [
+                "Demokratie",
+                "Gleichheit",
+                "Politische Legitimität",
+                "Republikanismus",
+                "Pluralismus"
+              ]
+            },
+            "fr": {
+              "name": "Démocratie et idéaux politiques",
+              "description": "Examinez les justifications philosophiques de la démocratie, la tyrannie de la majorité et les théories contemporaines du pouvoir politique",
+              "keyConcepts": [
+                "Démocratie",
+                "Égalité",
+                "Légitimité politique",
+                "Républicanisme",
+                "Pluralisme"
+              ]
+            },
+            "ja": {
+              "name": "民主主義と政治的理想",
+              "description": "民主主義の哲学的基盤、市民的不服従、平等と自由の関係を探究する",
+              "keyConcepts": [
+                "民主主義",
+                "平等",
+                "政治的正統性",
+                "共和主義",
+                "多元主義"
+              ]
+            },
+            "cs": {
+              "name": "Etika péče a feministická etika",
+              "description": "Prozkoumejte alternativní etické přístupy zdůrazňující vztahy, péči a sociální kontext",
+              "keyConcepts": [
+                "Demokracie",
+                "Rovnost",
+                "Politická legitimita",
+                "Republikanismus",
+                "Pluralismus"
+              ]
+            },
+            "hi": {
+              "name": "लोकतंत्र और राजनीतिक आदर्श",
+              "description": "लोकतंत्र, समानता और आदर्श राजनीतिक व्यवस्था की प्रतिस्पर्धी दृष्टियों की दार्शनिक नींव का मूल्यांकन करें",
+              "keyConcepts": [
+                "लोकतंत्र",
+                "समानता",
+                "राजनीतिक वैधता",
+                "गणतंत्रवाद",
+                "बहुलवाद"
+              ]
+            },
+            "ar": {
+              "name": "الديمقراطية والمُثُل السياسية",
+              "description": "قيّم الأسس الفلسفية للديمقراطية والمساواة والرؤى المتنافسة للنظام السياسي المثالي",
+              "keyConcepts": [
+                "الديمقراطية",
+                "المساواة",
+                "الشرعية السياسية",
+                "الجمهورية",
+                "التعددية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Democracy",
+            "Equality",
+            "Political legitimacy",
+            "Republicanism",
+            "Pluralism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metaphysics-and-philosophy-of-mind",
+      "translations": {
+        "en": {
+          "name": "Metaphysics & Philosophy of Mind",
+          "description": "Grapple with the deepest questions about reality, existence, identity, consciousness, and the mind-body problem"
+        },
+        "ru": {
+          "name": "Метафизика и философия сознания",
+          "description": "Разберитесь с глубочайшими вопросами о реальности, существовании, идентичности, сознании и проблеме «сознание — тело»"
+        },
+        "zh": {
+          "name": "形而上学与心灵哲学",
+          "description": "探讨关于实在、存在、同一性、意识和心身问题的最深层问题"
+        },
+        "es": {
+          "name": "Metafísica y filosofía de la mente",
+          "description": "Aborda las preguntas más profundas sobre la realidad, la existencia, la identidad, la conciencia y el problema mente-cuerpo"
+        },
+        "de": {
+          "name": "Metaphysik und Philosophie des Geistes",
+          "description": "Ringen Sie mit den tiefsten Fragen über Realität, Existenz, Identität, Bewusstsein und das Leib-Seele-Problem"
+        },
+        "fr": {
+          "name": "Métaphysique et philosophie de l'esprit",
+          "description": "Explorez les questions sur la nature de la réalité, l'identité personnelle, le problème corps-esprit et le libre arbitre"
+        },
+        "ja": {
+          "name": "形而上学と心の哲学",
+          "description": "実在の本質、心身問題、自由意志と決定論に関する根本的な問いを探究する"
+        },
+        "cs": {
+          "name": "Politická filozofie",
+          "description": "Prozkoumejte otázky spravedlnosti, moci, práv a uspořádání ideální společnosti"
+        },
+        "hi": {
+          "name": "तत्वमीमांसा और मन का दर्शन",
+          "description": "वास्तविकता, अस्तित्व, पहचान, चेतना और मन-शरीर समस्या के बारे में गहनतम प्रश्नों से जूझें"
+        },
+        "ar": {
+          "name": "الميتافيزيقا وفلسفة العقل",
+          "description": "واجه أعمق الأسئلة حول الواقع والوجود والهوية والوعي ومشكلة العقل والجسد"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "the-nature-of-reality",
+          "translations": {
+            "en": {
+              "name": "The Nature of Reality",
+              "description": "Explore fundamental metaphysical questions about what exists, substance, and the structure of reality",
+              "keyConcepts": [
+                "Substance",
+                "Materialism",
+                "Idealism",
+                "Monism",
+                "Dualism"
+              ]
+            },
+            "ru": {
+              "name": "Природа реальности",
+              "description": "Исследуйте фундаментальные метафизические вопросы о том, что существует, о субстанции и структуре реальности",
+              "keyConcepts": [
+                "Субстанция",
+                "Материализм",
+                "Идеализм",
+                "Монизм",
+                "Дуализм"
+              ]
+            },
+            "zh": {
+              "name": "实在的本质",
+              "description": "探索关于什么存在、实体和实在结构的基本形而上学问题",
+              "keyConcepts": [
+                "实体",
+                "唯物主义",
+                "唯心主义",
+                "一元论",
+                "二元论"
+              ]
+            },
+            "es": {
+              "name": "La naturaleza de la realidad",
+              "description": "Explora preguntas metafísicas fundamentales sobre qué existe, la sustancia y la estructura de la realidad",
+              "keyConcepts": [
+                "Sustancia",
+                "Materialismo",
+                "Idealismo",
+                "Monismo",
+                "Dualismo"
+              ]
+            },
+            "de": {
+              "name": "Die Natur der Wirklichkeit",
+              "description": "Erkunden Sie grundlegende metaphysische Fragen darüber, was existiert, was Substanz ist und wie die Realität strukturiert ist",
+              "keyConcepts": [
+                "Substanz",
+                "Materialismus",
+                "Idealismus",
+                "Monismus",
+                "Dualismus"
+              ]
+            },
+            "fr": {
+              "name": "La nature de la réalité",
+              "description": "Explorez les questions fondamentales de la métaphysique : qu'est-ce qui existe, la nature de la substance, le temps, l'espace et la causalité",
+              "keyConcepts": [
+                "Substance",
+                "Matérialisme",
+                "Idéalisme",
+                "Monisme",
+                "Dualisme"
+              ]
+            },
+            "ja": {
+              "name": "実在の本質",
+              "description": "唯物論、観念論、二元論など存在するものの究極的な本質に関する主要な形而上学的立場を学ぶ",
+              "keyConcepts": [
+                "実体",
+                "唯物論",
+                "観念論",
+                "一元論",
+                "二元論"
+              ]
+            },
+            "cs": {
+              "name": "Společenská smlouva",
+              "description": "Porovnejte teorie společenské smlouvy u Hobbese, Locka a Rousseaua a jejich vliv na moderní politiku",
+              "keyConcepts": [
+                "Substance",
+                "Materialismus",
+                "Idealismus",
+                "Monismus",
+                "Dualismus"
+              ]
+            },
+            "hi": {
+              "name": "वास्तविकता की प्रकृति",
+              "description": "क्या अस्तित्व में है, द्रव्य और वास्तविकता की संरचना के बारे में मूलभूत तत्वमीमांसीय प्रश्नों का अन्वेषण करें",
+              "keyConcepts": [
+                "द्रव्य",
+                "भौतिकवाद",
+                "प्रत्ययवाद",
+                "एकत्ववाद",
+                "द्वैतवाद"
+              ]
+            },
+            "ar": {
+              "name": "طبيعة الواقع",
+              "description": "افحص الأسئلة الأساسية حول ماهية الوجود: المثالية والواقعية وفلسفة الزمان والمكان",
+              "keyConcepts": [
+                "الجوهر",
+                "المادية",
+                "المثالية",
+                "الوحدانية",
+                "الثنائية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Substance",
+            "Materialism",
+            "Idealism",
+            "Monism",
+            "Dualism"
+          ]
+        },
+        {
+          "id": "personal-identity",
+          "translations": {
+            "en": {
+              "name": "Personal Identity",
+              "description": "Investigate what makes you the same person over time and across possible changes in body and mind",
+              "keyConcepts": [
+                "Personal identity",
+                "John Locke",
+                "Memory theory",
+                "Ship of Theseus",
+                "Psychological continuity"
+              ]
+            },
+            "ru": {
+              "name": "Тождество личности",
+              "description": "Исследуйте, что делает вас тем же самым человеком с течением времени и при возможных изменениях тела и разума",
+              "keyConcepts": [
+                "Личная идентичность",
+                "Джон Локк",
+                "Теория памяти",
+                "Корабль Тесея",
+                "Психологическая непрерывность"
+              ]
+            },
+            "zh": {
+              "name": "人格同一性",
+              "description": "探究是什么使你在时间流逝中以及身心可能发生变化的情况下仍然是同一个人",
+              "keyConcepts": [
+                "个人同一性",
+                "约翰·洛克",
+                "记忆理论",
+                "忒修斯之船",
+                "心理连续性"
+              ]
+            },
+            "es": {
+              "name": "Identidad personal",
+              "description": "Investiga qué te hace ser la misma persona a lo largo del tiempo y ante posibles cambios de cuerpo y mente",
+              "keyConcepts": [
+                "Identidad personal",
+                "John Locke",
+                "Teoría de la memoria",
+                "Barco de Teseo",
+                "Continuidad psicológica"
+              ]
+            },
+            "de": {
+              "name": "Personale Identität",
+              "description": "Fragen Sie, was ein Individuum über die Zeit hinweg zur selben Person macht, und erkunden Sie Gedankenexperimente zu Identität und Überleben",
+              "keyConcepts": [
+                "Personale Identität",
+                "John Locke",
+                "Gedächtnistheorie",
+                "Schiff des Theseus",
+                "Psychologische Kontinuität"
+              ]
+            },
+            "fr": {
+              "name": "L'identité personnelle",
+              "description": "Explorez ce qui fait de vous la même personne au fil du temps : les théories de Locke, le problème de la téléportation et les perspectives sur le soi",
+              "keyConcepts": [
+                "Identité personnelle",
+                "John Locke",
+                "Théorie de la mémoire",
+                "Bateau de Thésée",
+                "Continuité psychologique"
+              ]
+            },
+            "ja": {
+              "name": "人格の同一性",
+              "description": "時間を通じた同一性の条件、記憶説、身体説、心理的連続性について探究する",
+              "keyConcepts": [
+                "人格の同一性",
+                "ジョン・ロック",
+                "記憶理論",
+                "テセウスの船",
+                "心理的連続性"
+              ]
+            },
+            "cs": {
+              "name": "Spravedlnost a rovnost",
+              "description": "Studujte moderní teorie spravedlnosti od Rawlsova závoje nevědomosti po libertariánské a komunitaristické přístupy",
+              "keyConcepts": [
+                "Osobní identita",
+                "John Locke",
+                "Teorie paměti",
+                "Théseova loď",
+                "Psychologická kontinuita"
+              ]
+            },
+            "hi": {
+              "name": "व्यक्तिगत पहचान",
+              "description": "जाँचें कि समय के साथ और शरीर तथा मन में संभावित परिवर्तनों के बावजूद आपको वही व्यक्ति क्या बनाता है",
+              "keyConcepts": [
+                "व्यक्तिगत पहचान",
+                "जॉन लॉक",
+                "स्मृति सिद्धांत",
+                "थीसियस का जहाज़",
+                "मनोवैज्ञानिक निरंतरता"
+              ]
+            },
+            "ar": {
+              "name": "الهوية الشخصية",
+              "description": "استكشف ما الذي يجعلك أنت عبر الزمن: نظريات الذاكرة والاستمرارية الجسدية والذات",
+              "keyConcepts": [
+                "الهوية الشخصية",
+                "جون لوك",
+                "نظرية الذاكرة",
+                "سفينة ثيسيوس",
+                "الاستمرارية النفسية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Personal identity",
+            "John Locke",
+            "Memory theory",
+            "Ship of Theseus",
+            "Psychological continuity"
+          ]
+        },
+        {
+          "id": "the-mind-body-problem",
+          "translations": {
+            "en": {
+              "name": "The Mind-Body Problem",
+              "description": "Examine the relationship between mental states and physical processes through dualism, physicalism, and functionalism",
+              "keyConcepts": [
+                "Cartesian dualism",
+                "Physicalism",
+                "Functionalism",
+                "Qualia",
+                "Intentionality"
+              ]
+            },
+            "ru": {
+              "name": "Проблема сознания и тела",
+              "description": "Рассмотрите соотношение ментальных состояний и физических процессов через дуализм, физикализм и функционализм",
+              "keyConcepts": [
+                "Картезианский дуализм",
+                "Физикализм",
+                "Функционализм",
+                "Квалиа",
+                "Интенциональность"
+              ]
+            },
+            "zh": {
+              "name": "心身问题",
+              "description": "通过二元论、物理主义和功能主义考察心理状态与物理过程之间的关系",
+              "keyConcepts": [
+                "笛卡尔二元论",
+                "物理主义",
+                "功能主义",
+                "感质",
+                "意向性"
+              ]
+            },
+            "es": {
+              "name": "El problema mente-cuerpo",
+              "description": "Examina la relación entre estados mentales y procesos físicos a través del dualismo, el fisicalismo y el funcionalismo",
+              "keyConcepts": [
+                "Dualismo cartesiano",
+                "Fisicalismo",
+                "Funcionalismo",
+                "Qualia",
+                "Intencionalidad"
+              ]
+            },
+            "de": {
+              "name": "Das Leib-Seele-Problem",
+              "description": "Untersuchen Sie die Beziehung zwischen mentalem Erleben und dem physischen Gehirn, von Descartes bis zur modernen Philosophie des Geistes",
+              "keyConcepts": [
+                "Kartesischer Dualismus",
+                "Physikalismus",
+                "Funktionalismus",
+                "Qualia",
+                "Intentionalität"
+              ]
+            },
+            "fr": {
+              "name": "Le problème corps-esprit",
+              "description": "Examinez le dualisme, le physicalisme, le fonctionnalisme et les théories contemporaines de la conscience, de Descartes aux neurosciences",
+              "keyConcepts": [
+                "Dualisme cartésien",
+                "Physicalisme",
+                "Fonctionnalisme",
+                "Qualia",
+                "Intentionnalité"
+              ]
+            },
+            "ja": {
+              "name": "心身問題",
+              "description": "心と体の関係をめぐるデカルト的二元論、物理主義、機能主義の議論を理解する",
+              "keyConcepts": [
+                "デカルト的二元論",
+                "物理主義",
+                "機能主義",
+                "クオリア",
+                "志向性"
+              ]
+            },
+            "cs": {
+              "name": "Svoboda a autorita",
+              "description": "Zkoumejte napětí mezi individuální svobodou a státní autoritou a hranice oprávněné moci",
+              "keyConcepts": [
+                "Kartesiánský dualismus",
+                "Fyzikalismus",
+                "Funkcionalismus",
+                "Kvália",
+                "Intencionalita"
+              ]
+            },
+            "hi": {
+              "name": "मन-शरीर समस्या",
+              "description": "द्वैतवाद, भौतिकवाद और प्रकार्यवाद के माध्यम से मानसिक अवस्थाओं और भौतिक प्रक्रियाओं के बीच संबंध की जाँच करें",
+              "keyConcepts": [
+                "कार्तेसियन द्वैतवाद",
+                "भौतिकवाद",
+                "प्रकार्यवाद",
+                "क्वालिया",
+                "आशयता"
+              ]
+            },
+            "ar": {
+              "name": "مشكلة العقل والجسد",
+              "description": "افحص العلاقة بين الوعي والدماغ المادي: الثنائية والمادية وما وراءهما",
+              "keyConcepts": [
+                "الثنائية الديكارتية",
+                "الفيزيائية",
+                "الوظيفية",
+                "الكيفيات الحسية",
+                "القصدية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Cartesian dualism",
+            "Physicalism",
+            "Functionalism",
+            "Qualia",
+            "Intentionality"
+          ]
+        },
+        {
+          "id": "free-will-and-determinism",
+          "translations": {
+            "en": {
+              "name": "Free Will & Determinism",
+              "description": "Debate whether human actions are truly free or determined by prior causes, and explore compatibilist solutions",
+              "keyConcepts": [
+                "Determinism",
+                "Libertarianism",
+                "Compatibilism",
+                "Causal determinism",
+                "Moral responsibility"
+              ]
+            },
+            "ru": {
+              "name": "Свобода воли и детерминизм",
+              "description": "Обсудите, являются ли человеческие действия по-настоящему свободными или определёнными предшествующими причинами, и изучите компатибилистские решения",
+              "keyConcepts": [
+                "Детерминизм",
+                "Либертарианство",
+                "Компатибилизм",
+                "Каузальный детерминизм",
+                "Моральная ответственность"
+              ]
+            },
+            "zh": {
+              "name": "自由意志与决定论",
+              "description": "辩论人类行为是否真正自由还是由先前原因决定，并探索兼容论的解决方案",
+              "keyConcepts": [
+                "决定论",
+                "自由意志论",
+                "相容论",
+                "因果决定论",
+                "道德责任"
+              ]
+            },
+            "es": {
+              "name": "Libre albedrío y determinismo",
+              "description": "Debate si las acciones humanas son verdaderamente libres o están determinadas por causas previas, y explora soluciones compatibilistas",
+              "keyConcepts": [
+                "Determinismo",
+                "Libertarismo",
+                "Compatibilismo",
+                "Determinismo causal",
+                "Responsabilidad moral"
+              ]
+            },
+            "de": {
+              "name": "Willensfreiheit und Determinismus",
+              "description": "Debattieren Sie, ob menschliche Handlungen wirklich frei oder durch vorherige Ursachen bestimmt sind, und erkunden Sie kompatibilistische Lösungen",
+              "keyConcepts": [
+                "Determinismus",
+                "Libertarismus",
+                "Kompatibilismus",
+                "Kausaler Determinismus",
+                "Moralische Verantwortung"
+              ]
+            },
+            "fr": {
+              "name": "Libre arbitre et déterminisme",
+              "description": "Étudiez le débat entre déterminisme, libertarianisme et compatibilisme, et ses implications pour la responsabilité morale",
+              "keyConcepts": [
+                "Déterminisme",
+                "Libertarisme",
+                "Compatibilisme",
+                "Déterminisme causal",
+                "Responsabilité morale"
+              ]
+            },
+            "ja": {
+              "name": "自由意志と決定論",
+              "description": "自由意志、決定論、両立論に関する論争と、道徳的責任への含意を考察する",
+              "keyConcepts": [
+                "決定論",
+                "自由意志論",
+                "両立論",
+                "因果的決定論",
+                "道徳的責任"
+              ]
+            },
+            "cs": {
+              "name": "Lidská práva a globální spravedlnost",
+              "description": "Analyzujte filozofické základy lidských práv a otázky spravedlnosti v globálním měřítku",
+              "keyConcepts": [
+                "Determinismus",
+                "Libertarianismus",
+                "Kompatibilismus",
+                "Kauzální determinismus",
+                "Morální odpovědnost"
+              ]
+            },
+            "hi": {
+              "name": "स्वतंत्र इच्छा और नियतिवाद",
+              "description": "बहस करें कि क्या मानवीय कार्य वास्तव में स्वतंत्र हैं या पूर्व कारणों द्वारा निर्धारित, और संगतवादी समाधानों का अन्वेषण करें",
+              "keyConcepts": [
+                "नियतिवाद",
+                "स्वतंत्रतावाद",
+                "संगतिवाद",
+                "कार्य-कारण नियतिवाद",
+                "नैतिक उत्तरदायित्व"
+              ]
+            },
+            "ar": {
+              "name": "الإرادة الحرة والحتمية",
+              "description": "ناقش ما إذا كان البشر يمتلكون حقاً حرية الاختيار، أم أن أفعالنا محددة سلفاً بالقوانين الطبيعية",
+              "keyConcepts": [
+                "الحتمية",
+                "الإرادة الحرة المطلقة",
+                "التوافقية",
+                "الحتمية السببية",
+                "المسؤولية الأخلاقية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Determinism",
+            "Libertarianism",
+            "Compatibilism",
+            "Causal determinism",
+            "Moral responsibility"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern-and-contemporary-philosophy",
+      "translations": {
+        "en": {
+          "name": "Modern & Contemporary Philosophy",
+          "description": "Survey the major movements from the Enlightenment through existentialism, pragmatism, and today's philosophical frontiers"
+        },
+        "ru": {
+          "name": "Философия Нового и Новейшего времени",
+          "description": "Обзор основных течений от Просвещения через экзистенциализм, прагматизм до современных философских направлений"
+        },
+        "zh": {
+          "name": "近现代哲学",
+          "description": "概览从启蒙运动到存在主义、实用主义以及当今哲学前沿的主要运动"
+        },
+        "es": {
+          "name": "Filosofía moderna y contemporánea",
+          "description": "Recorre los principales movimientos desde la Ilustración hasta el existencialismo, el pragmatismo y las fronteras filosóficas actuales"
+        },
+        "de": {
+          "name": "Moderne und zeitgenössische Philosophie",
+          "description": "Überblick über die großen Strömungen von der Aufklärung über den Existenzialismus und Pragmatismus bis zu den philosophischen Frontlinien von heute"
+        },
+        "fr": {
+          "name": "Philosophie moderne et contemporaine",
+          "description": "Explorez les mouvements philosophiques des Lumières à nos jours : existentialisme, pragmatisme, philosophie analytique et continentale"
+        },
+        "ja": {
+          "name": "近現代哲学",
+          "description": "啓蒙思想からプラグマティズム、分析哲学、大陸哲学まで、近現代の哲学的潮流を学ぶ"
+        },
+        "cs": {
+          "name": "Současná filozofie",
+          "description": "Prozkoumejte klíčové směry a debaty filozofie 20. a 21. století"
+        },
+        "hi": {
+          "name": "आधुनिक और समकालीन दर्शन",
+          "description": "प्रबोधन काल से अस्तित्ववाद, व्यावहारिकतावाद और आज की दार्शनिक सीमाओं तक प्रमुख आंदोलनों का सर्वेक्षण करें"
+        },
+        "ar": {
+          "name": "الفلسفة الحديثة والمعاصرة",
+          "description": "استعرض الحركات الفكرية الكبرى من عصر التنوير عبر الوجودية والبراغماتية إلى آفاق الفلسفة المعاصرة"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "enlightenment-philosophy",
+          "translations": {
+            "en": {
+              "name": "Enlightenment Philosophy",
+              "description": "Explore the Age of Reason and its emphasis on rationality, science, individual rights, and progress",
+              "keyConcepts": [
+                "Enlightenment",
+                "Reason",
+                "Voltaire",
+                "David Hume",
+                "Progress"
+              ]
+            },
+            "ru": {
+              "name": "Философия Просвещения",
+              "description": "Исследуйте Эпоху Разума и её акцент на рациональности, науке, правах личности и прогрессе",
+              "keyConcepts": [
+                "Просвещение",
+                "Разум",
+                "Вольтер",
+                "Дэвид Юм",
+                "Прогресс"
+              ]
+            },
+            "zh": {
+              "name": "启蒙哲学",
+              "description": "探索理性时代及其对理性、科学、个人权利和进步的强调",
+              "keyConcepts": [
+                "启蒙运动",
+                "理性",
+                "伏尔泰",
+                "大卫·休谟",
+                "进步"
+              ]
+            },
+            "es": {
+              "name": "Filosofía de la Ilustración",
+              "description": "Explora la Edad de la Razón y su énfasis en la racionalidad, la ciencia, los derechos individuales y el progreso",
+              "keyConcepts": [
+                "Ilustración",
+                "Razón",
+                "Voltaire",
+                "David Hume",
+                "Progreso"
+              ]
+            },
+            "de": {
+              "name": "Philosophie der Aufklärung",
+              "description": "Erkunden Sie das Zeitalter der Vernunft und seine Betonung von Rationalität, Wissenschaft, individuellen Rechten und Fortschritt",
+              "keyConcepts": [
+                "Aufklärung",
+                "Vernunft",
+                "Voltaire",
+                "David Hume",
+                "Fortschritt"
+              ]
+            },
+            "fr": {
+              "name": "La philosophie des Lumières",
+              "description": "Retracez les Lumières et leurs penseurs majeurs : Descartes, Hume, Kant, et la naissance de la pensée moderne",
+              "keyConcepts": [
+                "Lumières",
+                "Raison",
+                "Voltaire",
+                "David Hume",
+                "Progrès"
+              ]
+            },
+            "ja": {
+              "name": "啓蒙思想の哲学",
+              "description": "理性・科学・進歩を重視する啓蒙時代の思想家たちの遺産を探究する",
+              "keyConcepts": [
+                "啓蒙主義",
+                "理性",
+                "ヴォルテール",
+                "デイヴィッド・ヒューム",
+                "進歩"
+              ]
+            },
+            "cs": {
+              "name": "Existencialismus",
+              "description": "Studujte filozofii svobody, odpovědnosti a autenticity u Kierkegaarda, Sartra a de Beauvoirové",
+              "keyConcepts": [
+                "Osvícenství",
+                "Rozum",
+                "Voltaire",
+                "David Hume",
+                "Pokrok"
+              ]
+            },
+            "hi": {
+              "name": "प्रबोधन दर्शन",
+              "description": "तर्कबुद्धि, विज्ञान, व्यक्तिगत अधिकारों और प्रगति पर बल देने वाले विवेक के युग का अन्वेषण करें",
+              "keyConcepts": [
+                "प्रबोधन",
+                "तर्कबुद्धि",
+                "वोल्तेयर",
+                "डेविड ह्यूम",
+                "प्रगति"
+              ]
+            },
+            "ar": {
+              "name": "فلسفة التنوير",
+              "description": "استكشف عصر العقل وتأكيده على العقلانية والعلم والحقوق الفردية والتقدم",
+              "keyConcepts": [
+                "التنوير",
+                "العقل",
+                "فولتير",
+                "ديفيد هيوم",
+                "التقدم"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Enlightenment",
+            "Reason",
+            "Voltaire",
+            "David Hume",
+            "Progress"
+          ]
+        },
+        {
+          "id": "existentialism",
+          "translations": {
+            "en": {
+              "name": "Existentialism",
+              "description": "Engage with the existentialist emphasis on freedom, authenticity, and the human condition in Kierkegaard, Nietzsche, and Sartre",
+              "keyConcepts": [
+                "Kierkegaard",
+                "Nietzsche",
+                "Sartre",
+                "Authenticity",
+                "Existence precedes essence",
+                "Absurdity"
+              ]
+            },
+            "ru": {
+              "name": "Экзистенциализм",
+              "description": "Познакомьтесь с экзистенциалистским акцентом на свободе, подлинности и положении человека у Кьеркегора, Ницше и Сартра",
+              "keyConcepts": [
+                "Кьеркегор",
+                "Ницше",
+                "Сартр",
+                "Подлинность",
+                "Существование предшествует сущности",
+                "Абсурд"
+              ]
+            },
+            "zh": {
+              "name": "存在主义",
+              "description": "了解存在主义对自由、本真性和人的境况的强调，涉及克尔凯郭尔、尼采和萨特",
+              "keyConcepts": [
+                "克尔凯郭尔",
+                "尼采",
+                "萨特",
+                "本真性",
+                "存在先于本质",
+                "荒谬"
+              ]
+            },
+            "es": {
+              "name": "Existencialismo",
+              "description": "Conoce el énfasis existencialista en la libertad, la autenticidad y la condición humana en Kierkegaard, Nietzsche y Sartre",
+              "keyConcepts": [
+                "Kierkegaard",
+                "Nietzsche",
+                "Sartre",
+                "Autenticidad",
+                "La existencia precede a la esencia",
+                "Absurdo"
+              ]
+            },
+            "de": {
+              "name": "Existenzialismus",
+              "description": "Beschäftigen Sie sich mit der existenzialistischen Betonung von Freiheit, Authentizität und der menschlichen Condition bei Kierkegaard, Nietzsche und Sartre",
+              "keyConcepts": [
+                "Kierkegaard",
+                "Nietzsche",
+                "Sartre",
+                "Authentizität",
+                "Existenz geht der Essenz voraus",
+                "Absurdität"
+              ]
+            },
+            "fr": {
+              "name": "L'existentialisme",
+              "description": "Étudiez Kierkegaard, Nietzsche, Sartre et de Beauvoir : la liberté radicale, l'angoisse, l'authenticité et la construction du sens",
+              "keyConcepts": [
+                "Kierkegaard",
+                "Nietzsche",
+                "Sartre",
+                "Authenticité",
+                "L'existence précède l'essence",
+                "Absurde"
+              ]
+            },
+            "ja": {
+              "name": "実存主義",
+              "description": "キルケゴール、サルトル、カミュの思想を中心に、実存、自由、不条理の哲学を探究する",
+              "keyConcepts": [
+                "キェルケゴール",
+                "ニーチェ",
+                "サルトル",
+                "本来性",
+                "実存は本質に先立つ",
+                "不条理"
+              ]
+            },
+            "cs": {
+              "name": "Analytická filozofie a filozofie jazyka",
+              "description": "Prozkoumejte logický obrat ve filozofii a analýzu jazyka u Frega, Russella a Wittgensteina",
+              "keyConcepts": [
+                "Kierkegaard",
+                "Nietzsche",
+                "Sartre",
+                "Autenticita",
+                "Existence předchází esenci",
+                "Absurdita"
+              ]
+            },
+            "hi": {
+              "name": "अस्तित्ववाद",
+              "description": "कीर्केगार्ड, नीत्शे और सार्त्र में स्वतंत्रता, प्रामाणिकता और मानव स्थिति पर अस्तित्ववादी बल से जुड़ें",
+              "keyConcepts": [
+                "कीर्केगार्ड",
+                "नीत्शे",
+                "सार्त्र",
+                "प्रामाणिकता",
+                "अस्तित्व सार से पहले है",
+                "असंगति"
+              ]
+            },
+            "ar": {
+              "name": "الوجودية",
+              "description": "ادرس كيركغارد وهايدغر وسارتر ودو بوفوار حول الحرية والأصالة والعبثية ومعنى الوجود",
+              "keyConcepts": [
+                "كيركغارد",
+                "نيتشه",
+                "سارتر",
+                "الأصالة",
+                "الوجود يسبق الماهية",
+                "العبثية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Kierkegaard",
+            "Nietzsche",
+            "Sartre",
+            "Authenticity",
+            "Existence precedes essence",
+            "Absurdity"
+          ]
+        },
+        {
+          "id": "pragmatism-and-analytic-philosophy",
+          "translations": {
+            "en": {
+              "name": "Pragmatism & Analytic Philosophy",
+              "description": "Discover the American pragmatist tradition and the analytic turn toward language, logic, and clarity in philosophy",
+              "keyConcepts": [
+                "William James",
+                "John Dewey",
+                "Ludwig Wittgenstein",
+                "Bertrand Russell",
+                "Logical positivism"
+              ]
+            },
+            "ru": {
+              "name": "Прагматизм и аналитическая философия",
+              "description": "Откройте американскую прагматическую традицию и аналитический поворот к языку, логике и ясности в философии",
+              "keyConcepts": [
+                "Уильям Джеймс",
+                "Джон Дьюи",
+                "Людвиг Витгенштейн",
+                "Бертран Рассел",
+                "Логический позитивизм"
+              ]
+            },
+            "zh": {
+              "name": "实用主义与分析哲学",
+              "description": "了解美国实用主义传统以及哲学中转向语言、逻辑和清晰性的分析转向",
+              "keyConcepts": [
+                "威廉·詹姆斯",
+                "约翰·杜威",
+                "路德维希·维特根斯坦",
+                "伯特兰·罗素",
+                "逻辑实证主义"
+              ]
+            },
+            "es": {
+              "name": "Pragmatismo y filosofía analítica",
+              "description": "Descubre la tradición pragmatista estadounidense y el giro analítico hacia el lenguaje, la lógica y la claridad en filosofía",
+              "keyConcepts": [
+                "William James",
+                "John Dewey",
+                "Ludwig Wittgenstein",
+                "Bertrand Russell",
+                "Positivismo lógico"
+              ]
+            },
+            "de": {
+              "name": "Pragmatismus und analytische Philosophie",
+              "description": "Entdecken Sie die amerikanische pragmatistische Tradition und die analytische Hinwendung zu Sprache, Logik und Klarheit in der Philosophie",
+              "keyConcepts": [
+                "William James",
+                "John Dewey",
+                "Ludwig Wittgenstein",
+                "Bertrand Russell",
+                "Logischer Positivismus"
+              ]
+            },
+            "fr": {
+              "name": "Pragmatisme et philosophie analytique",
+              "description": "Explorez le pragmatisme américain de James et Dewey, et le tournant analytique avec Russell, Wittgenstein et la philosophie du langage",
+              "keyConcepts": [
+                "William James",
+                "John Dewey",
+                "Ludwig Wittgenstein",
+                "Bertrand Russell",
+                "Positivisme logique"
+              ]
+            },
+            "ja": {
+              "name": "プラグマティズムと分析哲学",
+              "description": "ジェームズ、デューイのプラグマティズムとラッセル、ウィトゲンシュタインの分析哲学を学ぶ",
+              "keyConcepts": [
+                "ウィリアム・ジェイムズ",
+                "ジョン・デューイ",
+                "ルートヴィヒ・ヴィトゲンシュタイン",
+                "バートランド・ラッセル",
+                "論理実証主義"
+              ]
+            },
+            "cs": {
+              "name": "Fenomenologie a hermeneutika",
+              "description": "Seznamte se se zkoumáním vědomí u Husserla a interpretací u Heideggera a Gadamera",
+              "keyConcepts": [
+                "William James",
+                "John Dewey",
+                "Ludwig Wittgenstein",
+                "Bertrand Russell",
+                "Logický pozitivismus"
+              ]
+            },
+            "hi": {
+              "name": "व्यावहारिकतावाद और विश्लेषणात्मक दर्शन",
+              "description": "अमेरिकी व्यावहारिकतावादी परंपरा और दर्शन में भाषा, तर्क और स्पष्टता की ओर विश्लेषणात्मक मोड़ की खोज करें",
+              "keyConcepts": [
+                "विलियम जेम्स",
+                "जॉन डूई",
+                "लुडविग विट्गेंश्टाइन",
+                "बर्ट्रेंड रसेल",
+                "तार्किक प्रत्यक्षवाद"
+              ]
+            },
+            "ar": {
+              "name": "البراغماتية والفلسفة التحليلية",
+              "description": "اكتشف التقليد البراغماتي الأمريكي والتحوّل التحليلي نحو اللغة والمنطق والوضوح في الفلسفة",
+              "keyConcepts": [
+                "ويليام جيمس",
+                "جون ديوي",
+                "لودفيغ فيتغنشتاين",
+                "برتراند راسل",
+                "الوضعية المنطقية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "William James",
+            "John Dewey",
+            "Ludwig Wittgenstein",
+            "Bertrand Russell",
+            "Logical positivism"
+          ]
+        },
+        {
+          "id": "continental-philosophy",
+          "translations": {
+            "en": {
+              "name": "Continental Philosophy",
+              "description": "Survey phenomenology, hermeneutics, critical theory, and poststructuralism as major continental traditions",
+              "keyConcepts": [
+                "Phenomenology",
+                "Husserl",
+                "Heidegger",
+                "Hermeneutics",
+                "Critical theory",
+                "Foucault"
+              ]
+            },
+            "ru": {
+              "name": "Континентальная философия",
+              "description": "Обзор феноменологии, герменевтики, критической теории и постструктурализма как основных континентальных традиций",
+              "keyConcepts": [
+                "Феноменология",
+                "Гуссерль",
+                "Хайдеггер",
+                "Герменевтика",
+                "Критическая теория",
+                "Фуко"
+              ]
+            },
+            "zh": {
+              "name": "欧陆哲学",
+              "description": "概览现象学、诠释学、批判理论和后结构主义作为主要的欧陆传统",
+              "keyConcepts": [
+                "现象学",
+                "胡塞尔",
+                "海德格尔",
+                "诠释学",
+                "批判理论",
+                "福柯"
+              ]
+            },
+            "es": {
+              "name": "Filosofía continental",
+              "description": "Panorama de la fenomenología, la hermenéutica, la teoría crítica y el postestructuralismo como grandes tradiciones continentales",
+              "keyConcepts": [
+                "Fenomenología",
+                "Husserl",
+                "Heidegger",
+                "Hermenéutica",
+                "Teoría crítica",
+                "Foucault"
+              ]
+            },
+            "de": {
+              "name": "Kontinentalphilosophie",
+              "description": "Überblick über Phänomenologie, Hermeneutik, Kritische Theorie und Poststrukturalismus als große kontinentaleuropäische Traditionen",
+              "keyConcepts": [
+                "Phänomenologie",
+                "Husserl",
+                "Heidegger",
+                "Hermeneutik",
+                "Kritische Theorie",
+                "Foucault"
+              ]
+            },
+            "fr": {
+              "name": "La philosophie continentale",
+              "description": "Découvrez la phénoménologie, l'herméneutique, le structuralisme et le post-structuralisme : Husserl, Heidegger, Foucault et Derrida",
+              "keyConcepts": [
+                "Phénoménologie",
+                "Husserl",
+                "Heidegger",
+                "Herméneutique",
+                "Théorie critique",
+                "Foucault"
+              ]
+            },
+            "ja": {
+              "name": "大陸哲学",
+              "description": "実存主義、現象学、構造主義、ポスト構造主義の主要な思想と思想家を理解する",
+              "keyConcepts": [
+                "現象学",
+                "フッサール",
+                "ハイデガー",
+                "解釈学",
+                "批判理論",
+                "フーコー"
+              ]
+            },
+            "cs": {
+              "name": "Filozofie mysli a umělé inteligence",
+              "description": "Zkoumejte současné debaty o vědomí, umělé inteligenci a budoucnosti filozofického myšlení",
+              "keyConcepts": [
+                "Fenomenologie",
+                "Husserl",
+                "Heidegger",
+                "Hermeneutika",
+                "Kritická teorie",
+                "Foucault"
+              ]
+            },
+            "hi": {
+              "name": "महाद्वीपीय दर्शन",
+              "description": "घटनाविज्ञान, व्याख्याशास्त्र, आलोचनात्मक सिद्धांत और उत्तर-संरचनावाद का प्रमुख महाद्वीपीय परंपराओं के रूप में सर्वेक्षण करें",
+              "keyConcepts": [
+                "घटनाविज्ञान",
+                "हुसर्ल",
+                "हाइडेगर",
+                "व्याख्याशास्त्र",
+                "आलोचनात्मक सिद्धांत",
+                "फूको"
+              ]
+            },
+            "ar": {
+              "name": "الفلسفة القارّية",
+              "description": "استعرض الفينومينولوجيا والهرمنيوطيقا والنظرية النقدية وما بعد البنيوية بوصفها تقاليد قارّية كبرى",
+              "keyConcepts": [
+                "الفينومينولوجيا",
+                "هوسرل",
+                "هايدغر",
+                "الهرمنيوطيقا",
+                "النظرية النقدية",
+                "فوكو"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Phenomenology",
+            "Husserl",
+            "Heidegger",
+            "Hermeneutics",
+            "Critical theory",
+            "Foucault"
+          ]
+        },
+        {
+          "id": "philosophy-today",
+          "translations": {
+            "en": {
+              "name": "Philosophy Today",
+              "description": "Explore current philosophical frontiers including ethics of AI, philosophy of race and gender, and global philosophy",
+              "keyConcepts": [
+                "Ethics of AI",
+                "Philosophy of race",
+                "Feminist philosophy",
+                "Global philosophy",
+                "Effective altruism"
+              ]
+            },
+            "ru": {
+              "name": "Философия сегодня",
+              "description": "Исследуйте современные философские рубежи, включая этику ИИ, философию расы и гендера и глобальную философию",
+              "keyConcepts": [
+                "Этика ИИ",
+                "Философия расы",
+                "Феминистская философия",
+                "Глобальная философия",
+                "Эффективный альтруизм"
+              ]
+            },
+            "zh": {
+              "name": "当代哲学前沿",
+              "description": "探索当前哲学前沿，包括人工智能伦理、种族与性别哲学以及全球哲学",
+              "keyConcepts": [
+                "人工智能伦理",
+                "种族哲学",
+                "女性主义哲学",
+                "全球哲学",
+                "有效利他主义"
+              ]
+            },
+            "es": {
+              "name": "La filosofía hoy",
+              "description": "Explora las fronteras filosóficas actuales, incluyendo la ética de la IA, la filosofía de la raza y el género, y la filosofía global",
+              "keyConcepts": [
+                "Ética de la IA",
+                "Filosofía de la raza",
+                "Filosofía feminista",
+                "Filosofía global",
+                "Altruismo eficaz"
+              ]
+            },
+            "de": {
+              "name": "Philosophie heute",
+              "description": "Erkunden Sie aktuelle philosophische Grenzgebiete, darunter Ethik der KI, Philosophie von Ethnie und Geschlecht sowie globale Philosophie",
+              "keyConcepts": [
+                "Ethik der KI",
+                "Philosophie der Rasse",
+                "Feministische Philosophie",
+                "Globale Philosophie",
+                "Effektiver Altruismus"
+              ]
+            },
+            "fr": {
+              "name": "La philosophie aujourd'hui",
+              "description": "Explorez les débats philosophiques contemporains : éthique de l'intelligence artificielle, justice mondiale, bioéthique et les nouvelles frontières de la philosophie",
+              "keyConcepts": [
+                "Éthique de l'IA",
+                "Philosophie de la race",
+                "Philosophie féministe",
+                "Philosophie mondiale",
+                "Altruisme efficace"
+              ]
+            },
+            "ja": {
+              "name": "今日の哲学",
+              "description": "AI倫理、気候変動、社会正義など現代の問題に対する哲学的アプローチを探究する",
+              "keyConcepts": [
+                "AI倫理",
+                "人種の哲学",
+                "フェミニスト哲学",
+                "グローバル哲学",
+                "効果的利他主義"
+              ]
+            },
+            "cs": {
+              "name": "Filozofie dnes",
+              "description": "Zamyslete se nad současným stavem filozofie a jejím významem v éře technologií a globálních výzev",
+              "keyConcepts": [
+                "Etika umělé inteligence",
+                "Filozofie rasy",
+                "Feministická filozofie",
+                "Globální filozofie",
+                "Efektivní altruismus"
+              ]
+            },
+            "hi": {
+              "name": "आज का दर्शनशास्त्र",
+              "description": "एआई की नैतिकता, नस्ल और लिंग का दर्शन, और वैश्विक दर्शन सहित वर्तमान दार्शनिक सीमाओं का अन्वेषण करें",
+              "keyConcepts": [
+                "कृत्रिम बुद्धिमत्ता की नीतिशास्त्र",
+                "प्रजाति का दर्शन",
+                "नारीवादी दर्शन",
+                "वैश्विक दर्शन",
+                "प्रभावी परोपकारिता"
+              ]
+            },
+            "ar": {
+              "name": "الفلسفة اليوم",
+              "description": "استكشف الآفاق الفلسفية الراهنة بما في ذلك أخلاقيات الذكاء الاصطناعي وفلسفة العرق والجنس والفلسفة العالمية",
+              "keyConcepts": [
+                "أخلاقيات الذكاء الاصطناعي",
+                "فلسفة العرق",
+                "الفلسفة النسوية",
+                "الفلسفة العالمية",
+                "الإيثار الفعّال"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Ethics of AI",
+            "Philosophy of race",
+            "Feminist philosophy",
+            "Global philosophy",
+            "Effective altruism"
+          ]
+        }
+      ]
+    }
+  ]
+}

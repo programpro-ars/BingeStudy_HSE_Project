@@ -1,0 +1,3326 @@
+{
+  "id": "personal-finance",
+  "translations": {
+    "en": {
+      "name": "Personal Finance",
+      "description": "Master the essential skills of money management, from budgeting and investing to retirement planning and wealth building, following a practical university-level curriculum"
+    },
+    "ru": {
+      "name": "Личные финансы",
+      "description": "Освойте ключевые навыки управления деньгами — от составления бюджета и инвестирования до пенсионного планирования и накопления капитала, следуя практическому университетскому курсу"
+    },
+    "zh": {
+      "name": "个人理财",
+      "description": "掌握资金管理的核心技能，从预算编制和投资到退休规划和财富积累，遵循实用的大学级课程体系"
+    },
+    "es": {
+      "name": "Finanzas personales",
+      "description": "Domine las habilidades esenciales de gestión del dinero, desde la elaboración de presupuestos y la inversión hasta la planificación de la jubilación y la acumulación de patrimonio, siguiendo un currículo práctico de nivel universitario"
+    },
+    "de": {
+      "name": "Persönliche Finanzen",
+      "description": "Beherrschen Sie die wesentlichen Fähigkeiten der Geldverwaltung, von Budgetierung und Investieren bis hin zur Altersvorsorge und zum Vermögensaufbau, angelehnt an ein praxisorientiertes Hochschulcurriculum"
+    },
+    "fr": {
+      "name": "Finances personnelles",
+      "description": "Maîtrisez les bases des finances personnelles : budget, crédit, investissement, retraite, assurance et patrimoine"
+    },
+    "ja": {
+      "name": "個人の資産管理",
+      "description": "予算管理と投資から退職計画と資産形成まで、お金の管理に必要な基本スキルを実践的な大学レベルのカリキュラムに沿って学ぶ"
+    },
+    "cs": {
+      "name": "Osobní finance",
+      "description": "Osvojte si základy osobních financí od rozpočtování a úvěrů po investice, daně, pojištění a budování majetku"
+    },
+    "hi": {
+      "name": "व्यक्तिगत वित्त",
+      "description": "एक व्यावहारिक विश्वविद्यालय-स्तरीय पाठ्यक्रम के अनुसार, बजट बनाने और निवेश से लेकर सेवानिवृत्ति योजना और धन निर्माण तक, धन प्रबंधन के आवश्यक कौशल में निपुणता प्राप्त करें"
+    },
+    "ar": {
+      "name": "التمويل الشخصي",
+      "description": "أتقن المهارات الأساسية لإدارة المال، من إعداد الميزانية والاستثمار إلى تخطيط التقاعد وبناء الثروة، وفق منهج جامعي عملي"
+    }
+  },
+  "category": "Business",
+  "iconEmoji": "💰",
+  "iconImage": "assets/roadmaps/icons/personal-finance.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "personal finance",
+    "investing",
+    "budgeting",
+    "money management",
+    "retirement",
+    "credit",
+    "savings",
+    "wealth"
+  ],
+  "sections": [
+    {
+      "id": "financial-foundations",
+      "translations": {
+        "en": {
+          "name": "Financial Foundations",
+          "description": "Build a solid foundation in financial literacy, learn to create effective budgets, and set meaningful financial goals that guide your money decisions"
+        },
+        "ru": {
+          "name": "Основы финансовой грамотности",
+          "description": "Заложите прочный фундамент финансовой грамотности, научитесь составлять эффективный бюджет и ставить осмысленные финансовые цели для принятия верных денежных решений"
+        },
+        "zh": {
+          "name": "财务基础",
+          "description": "建立扎实的财务知识基础，学习制定有效的预算，并设定有意义的财务目标来指导您的理财决策"
+        },
+        "es": {
+          "name": "Fundamentos financieros",
+          "description": "Construya una base sólida en educación financiera, aprenda a crear presupuestos efectivos y establezca metas financieras significativas que guíen sus decisiones monetarias"
+        },
+        "de": {
+          "name": "Finanzielle Grundlagen",
+          "description": "Bauen Sie ein solides Fundament in Finanzwissen auf, lernen Sie, effektive Budgets zu erstellen, und setzen Sie sich sinnvolle finanzielle Ziele als Leitfaden für Ihre Geldentscheidungen"
+        },
+        "fr": {
+          "name": "Fondements financiers",
+          "description": "Établissez des bases solides en littératie financière, budgétisation et définition d'objectifs financiers"
+        },
+        "ja": {
+          "name": "財務の基礎",
+          "description": "資産管理の基本概念、お金の時間的価値、財務目標の設定を学ぶ"
+        },
+        "cs": {
+          "name": "Finanční základy",
+          "description": "Pochopte základní principy finanční gramotnosti, rozpočtování, řízení příjmů a výdajů a stanovení finančních cílů"
+        },
+        "hi": {
+          "name": "वित्तीय नींव",
+          "description": "वित्तीय साक्षरता में ठोस नींव बनाएँ, प्रभावी बजट बनाना सीखें, और सार्थक वित्तीय लक्ष्य निर्धारित करें जो आपके धन संबंधी निर्णयों का मार्गदर्शन करें"
+        },
+        "ar": {
+          "name": "الأسس المالية",
+          "description": "ابنِ أساسًا متينًا في الثقافة المالية، وتعلّم إعداد ميزانيات فعالة، وضع أهدافًا مالية ذات معنى توجّه قراراتك المالية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "financial-literacy-fundamentals",
+          "translations": {
+            "en": {
+              "name": "Financial Literacy Fundamentals",
+              "description": "Understand what financial literacy means and why it is the single most important skill for long-term financial well-being. Learn the key terminology and concepts that form the language of personal finance.",
+              "keyConcepts": [
+                "Financial literacy definition",
+                "Assets vs liabilities",
+                "Net worth calculation",
+                "Opportunity cost",
+                "Financial decision-making"
+              ]
+            },
+            "ru": {
+              "name": "Основы финансовой грамотности",
+              "description": "Разберитесь, что такое финансовая грамотность и почему это важнейший навык для долгосрочного финансового благополучия. Изучите ключевую терминологию и понятия, составляющие язык личных финансов.",
+              "keyConcepts": [
+                "определение финансовой грамотности",
+                "активы и обязательства",
+                "расчёт чистой стоимости",
+                "альтернативная стоимость",
+                "финансовое принятие решений"
+              ]
+            },
+            "zh": {
+              "name": "财务素养基础",
+              "description": "了解财务素养的含义，以及它为何是实现长期财务健康最重要的技能。学习构成个人理财语言的关键术语和概念。",
+              "keyConcepts": [
+                "财务素养定义",
+                "资产与负债",
+                "净资产计算",
+                "机会成本",
+                "财务决策"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de educación financiera",
+              "description": "Comprenda qué significa la educación financiera y por qué es la habilidad más importante para el bienestar financiero a largo plazo. Aprenda la terminología y los conceptos clave del lenguaje de las finanzas personales",
+              "keyConcepts": [
+                "definición de educación financiera",
+                "activos vs pasivos",
+                "cálculo del patrimonio neto",
+                "costo de oportunidad",
+                "toma de decisiones financieras"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Finanzbildung",
+              "description": "Verstehen Sie, was Finanzbildung bedeutet und warum sie die wichtigste Fähigkeit für langfristiges finanzielles Wohlbefinden ist. Erlernen Sie die Fachbegriffe und Konzepte der persönlichen Finanzen.",
+              "keyConcepts": [
+                "Definition finanzieller Bildung",
+                "Vermögen vs. Verbindlichkeiten",
+                "Nettovermögen berechnen",
+                "Opportunitätskosten",
+                "finanzielle Entscheidungsfindung"
+              ]
+            },
+            "fr": {
+              "name": "Fondamentaux de la littératie financière",
+              "description": "Comprenez les concepts clés de la littératie financière pour prendre des décisions éclairées",
+              "keyConcepts": [
+                "définition de la littératie financière",
+                "actifs vs passifs",
+                "calcul de la valeur nette",
+                "coût d'opportunité",
+                "prise de décisions financières"
+              ]
+            },
+            "ja": {
+              "name": "金融リテラシーの基礎",
+              "description": "財務健全性の指標、お金の基本概念、経済的自立の考え方を学ぶ",
+              "keyConcepts": [
+                "金融リテラシーの定義",
+                "資産と負債",
+                "純資産の計算",
+                "機会費用",
+                "財務上の意思決定"
+              ]
+            },
+            "cs": {
+              "name": "Základy finanční gramotnosti",
+              "description": "Naučte se klíčové koncepty finanční gramotnosti a proč je správa peněz důležitá pro finanční zdraví",
+              "keyConcepts": [
+                "definice finanční gramotnosti",
+                "aktiva vs. pasiva",
+                "výpočet čistého jmění",
+                "náklady příležitosti",
+                "finanční rozhodování"
+              ]
+            },
+            "hi": {
+              "name": "वित्तीय साक्षरता की मूल बातें",
+              "description": "समझें कि वित्तीय साक्षरता का क्या अर्थ है और यह दीर्घकालिक वित्तीय कल्याण के लिए सबसे महत्वपूर्ण कौशल क्यों है। व्यक्तिगत वित्त की भाषा बनाने वाली प्रमुख शब्दावली और अवधारणाएँ सीखें।",
+              "keyConcepts": [
+                "वित्तीय साक्षरता की परिभाषा",
+                "संपत्ति बनाम देनदारियाँ",
+                "निवल संपत्ति गणना",
+                "अवसर लागत",
+                "वित्तीय निर्णय"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات الثقافة المالية",
+              "description": "تعرّف على المفاهيم المالية الأساسية: القيمة الزمنية للنقود والتضخم والفائدة المركبة وصافي الثروة",
+              "keyConcepts": [
+                "تعريف الثقافة المالية",
+                "الأصول مقابل الالتزامات",
+                "حساب صافي الثروة",
+                "تكلفة الفرصة البديلة",
+                "اتخاذ القرارات المالية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Financial literacy definition",
+            "Assets vs liabilities",
+            "Net worth calculation",
+            "Opportunity cost",
+            "Financial decision-making"
+          ]
+        },
+        {
+          "id": "budgeting-essentials",
+          "translations": {
+            "en": {
+              "name": "Budgeting Essentials",
+              "description": "Learn proven budgeting methods such as the 50/30/20 rule and zero-based budgeting. Discover how to track income and expenses to take control of your cash flow.",
+              "keyConcepts": [
+                "50/30/20 budgeting rule",
+                "Zero-based budgeting",
+                "Fixed vs variable expenses",
+                "Cash flow tracking",
+                "Needs vs wants"
+              ]
+            },
+            "ru": {
+              "name": "Основы бюджетирования",
+              "description": "Изучите проверенные методы составления бюджета, такие как правило 50/30/20 и бюджетирование с нуля. Узнайте, как отслеживать доходы и расходы для контроля денежного потока.",
+              "keyConcepts": [
+                "правило бюджета 50/30/20",
+                "бюджетирование с нуля",
+                "постоянные и переменные расходы",
+                "отслеживание денежного потока",
+                "потребности и желания"
+              ]
+            },
+            "zh": {
+              "name": "预算编制要点",
+              "description": "学习经过验证的预算方法，例如50/30/20法则和零基预算法。了解如何追踪收入和支出，掌控您的现金流。",
+              "keyConcepts": [
+                "50/30/20预算法则",
+                "零基预算",
+                "固定与可变支出",
+                "现金流追踪",
+                "需求与欲望"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos del presupuesto",
+              "description": "Aprenda métodos probados de presupuesto como la regla 50/30/20 y el presupuesto base cero. Descubra cómo rastrear ingresos y gastos para tomar el control de su flujo de efectivo",
+              "keyConcepts": [
+                "regla presupuestaria 50/30/20",
+                "presupuesto base cero",
+                "gastos fijos vs variables",
+                "seguimiento del flujo de caja",
+                "necesidades vs deseos"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Budgetierung",
+              "description": "Erlernen Sie bewährte Budgetierungsmethoden wie die 50/30/20-Regel und das Nullbasierte Budget. Erfahren Sie, wie Sie Einnahmen und Ausgaben verfolgen, um Ihren Cashflow zu steuern.",
+              "keyConcepts": [
+                "50/30/20-Budgetregel",
+                "Nullbasierte Budgetierung",
+                "fixe vs. variable Ausgaben",
+                "Cashflow-Tracking",
+                "Bedürfnisse vs. Wünsche"
+              ]
+            },
+            "fr": {
+              "name": "Les essentiels du budget",
+              "description": "Apprenez à créer et gérer un budget personnel efficace pour atteindre vos objectifs financiers",
+              "keyConcepts": [
+                "règle budgétaire 50/30/20",
+                "budget base zéro",
+                "dépenses fixes vs variables",
+                "suivi des flux de trésorerie",
+                "besoins vs envies"
+              ]
+            },
+            "ja": {
+              "name": "予算管理の基本",
+              "description": "効果的な予算の立て方、支出カテゴリ、予算管理ツールの活用を学ぶ",
+              "keyConcepts": [
+                "50/30/20予算ルール",
+                "ゼロベース予算",
+                "固定費と変動費",
+                "キャッシュフロー追跡",
+                "ニーズとウォンツ"
+              ]
+            },
+            "cs": {
+              "name": "Základy rozpočtování",
+              "description": "Vytvořte si osobní rozpočet a naučte se sledovat a kontrolovat své finanční toky",
+              "keyConcepts": [
+                "pravidlo rozpočtu 50/30/20",
+                "rozpočet na nulové bázi",
+                "fixní vs. variabilní výdaje",
+                "sledování peněžních toků",
+                "potřeby vs. přání"
+              ]
+            },
+            "hi": {
+              "name": "बजट निर्माण की अनिवार्यताएँ",
+              "description": "50/30/20 नियम और शून्य-आधारित बजट जैसी सिद्ध बजट विधियाँ सीखें। अपने नकदी प्रवाह पर नियंत्रण पाने के लिए आय और व्यय को ट्रैक करना जानें।",
+              "keyConcepts": [
+                "50/30/20 बजट नियम",
+                "शून्य-आधारित बजट",
+                "स्थिर बनाम परिवर्तनशील व्यय",
+                "नकदी प्रवाह ट्रैकिंग",
+                "ज़रूरतें बनाम इच्छाएँ"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات الميزانية",
+              "description": "تعلّم كيفية إنشاء ميزانية شخصية فعالة وتتبّع الإنفاق وتحديد أولويات المصروفات",
+              "keyConcepts": [
+                "قاعدة الميزانية 50/30/20",
+                "الميزانية الصفرية",
+                "المصروفات الثابتة والمتغيرة",
+                "تتبع التدفق النقدي",
+                "الاحتياجات مقابل الرغبات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "50/30/20 budgeting rule",
+            "Zero-based budgeting",
+            "Fixed vs variable expenses",
+            "Cash flow tracking",
+            "Needs vs wants"
+          ]
+        },
+        {
+          "id": "income-and-expenses",
+          "translations": {
+            "en": {
+              "name": "Income and Expenses",
+              "description": "Analyze the different types of income — earned, passive, and portfolio — and categorize your expenses to understand where your money goes each month.",
+              "keyConcepts": [
+                "Earned vs passive income",
+                "Gross vs net income",
+                "Expense categorization",
+                "Discretionary spending",
+                "Pay yourself first principle"
+              ]
+            },
+            "ru": {
+              "name": "Доходы и расходы",
+              "description": "Проанализируйте различные виды дохода — трудовой, пассивный и портфельный — и классифицируйте свои расходы, чтобы понять, куда уходят деньги каждый месяц.",
+              "keyConcepts": [
+                "трудовой и пассивный доход",
+                "валовой и чистый доход",
+                "категоризация расходов",
+                "необязательные расходы",
+                "принцип заплати себе первому"
+              ]
+            },
+            "zh": {
+              "name": "收入与支出",
+              "description": "分析不同类型的收入——劳动收入、被动收入和投资组合收入，并对支出进行分类，了解每月的资金去向。",
+              "keyConcepts": [
+                "主动收入与被动收入",
+                "总收入与净收入",
+                "支出分类",
+                "可自由支配支出",
+                "先付给自己原则"
+              ]
+            },
+            "es": {
+              "name": "Ingresos y gastos",
+              "description": "Analice los diferentes tipos de ingresos —laborales, pasivos y de portafolio— y categorice sus gastos para entender a dónde va su dinero cada mes",
+              "keyConcepts": [
+                "ingreso activo vs pasivo",
+                "ingreso bruto vs neto",
+                "categorización de gastos",
+                "gasto discrecional",
+                "principio de pagarse primero"
+              ]
+            },
+            "de": {
+              "name": "Einnahmen und Ausgaben",
+              "description": "Analysieren Sie verschiedene Einkommensarten — Erwerbseinkommen, passives Einkommen und Anlageeinkommen — und kategorisieren Sie Ihre Ausgaben, um zu verstehen, wohin Ihr Geld fließt.",
+              "keyConcepts": [
+                "aktives vs. passives Einkommen",
+                "Brutto- vs. Nettoeinkommen",
+                "Ausgabenkategorisierung",
+                "diskretionäre Ausgaben",
+                "Sich-selbst-zuerst-zahlen-Prinzip"
+              ]
+            },
+            "fr": {
+              "name": "Revenus et dépenses",
+              "description": "Analysez vos sources de revenus et catégorisez vos dépenses pour une gestion financière optimale",
+              "keyConcepts": [
+                "revenu actif vs passif",
+                "revenu brut vs net",
+                "catégorisation des dépenses",
+                "dépenses discrétionnaires",
+                "principe de se payer en premier"
+              ]
+            },
+            "ja": {
+              "name": "収入と支出",
+              "description": "収入源の把握、固定費と変動費の分類、キャッシュフローの管理を学ぶ",
+              "keyConcepts": [
+                "勤労所得と不労所得",
+                "総収入と手取り",
+                "支出の分類",
+                "裁量的支出",
+                "自分に先に払う原則"
+              ]
+            },
+            "cs": {
+              "name": "Příjmy a výdaje",
+              "description": "Pochopte různé zdroje příjmů, kategorie výdajů a strategie pro optimalizaci finančních toků",
+              "keyConcepts": [
+                "aktivní vs. pasivní příjem",
+                "hrubý vs. čistý příjem",
+                "kategorizace výdajů",
+                "volné výdaje",
+                "princip zaplať nejdřív sobě"
+              ]
+            },
+            "hi": {
+              "name": "आय और व्यय",
+              "description": "विभिन्न प्रकार की आय — अर्जित, निष्क्रिय और पोर्टफ़ोलियो — का विश्लेषण करें और यह समझने के लिए अपने खर्चों को वर्गीकृत करें कि आपका पैसा हर महीने कहाँ जाता है।",
+              "keyConcepts": [
+                "अर्जित बनाम निष्क्रिय आय",
+                "सकल बनाम शुद्ध आय",
+                "व्यय वर्गीकरण",
+                "विवेकाधीन खर्च",
+                "पहले स्वयं को भुगतान करें सिद्धांत"
+              ]
+            },
+            "ar": {
+              "name": "الدخل والمصروفات",
+              "description": "فهم مصادر الدخل المختلفة وتصنيف المصروفات الثابتة والمتغيرة وإدارة التدفق النقدي",
+              "keyConcepts": [
+                "الدخل المكتسب مقابل السلبي",
+                "الدخل الإجمالي مقابل الصافي",
+                "تصنيف المصروفات",
+                "الإنفاق التقديري",
+                "مبدأ ادفع لنفسك أولاً"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Earned vs passive income",
+            "Gross vs net income",
+            "Expense categorization",
+            "Discretionary spending",
+            "Pay yourself first principle"
+          ]
+        },
+        {
+          "id": "financial-goals-and-time-value",
+          "translations": {
+            "en": {
+              "name": "Financial Goals & Time Value of Money",
+              "description": "Set SMART financial goals for the short, medium, and long term. Understand the time value of money and how compound interest can work for or against you.",
+              "keyConcepts": [
+                "SMART financial goals",
+                "Time value of money",
+                "Compound interest",
+                "Present vs future value",
+                "Rule of 72"
+              ]
+            },
+            "ru": {
+              "name": "Финансовые цели и временная стоимость денег",
+              "description": "Ставьте SMART-цели на краткосрочную, среднесрочную и долгосрочную перспективу. Поймите концепцию временной стоимости денег и как сложные проценты могут работать на вас или против вас.",
+              "keyConcepts": [
+                "SMART-цели в финансах",
+                "временная стоимость денег",
+                "сложные проценты",
+                "текущая и будущая стоимость",
+                "правило 72"
+              ]
+            },
+            "zh": {
+              "name": "财务目标与货币时间价值",
+              "description": "设定短期、中期和长期的SMART财务目标。理解货币的时间价值以及复利如何为您所用或对您不利。",
+              "keyConcepts": [
+                "SMART财务目标",
+                "货币时间价值",
+                "复利",
+                "现值与未来值",
+                "72法则"
+              ]
+            },
+            "es": {
+              "name": "Metas financieras y valor temporal del dinero",
+              "description": "Establezca metas financieras SMART a corto, mediano y largo plazo. Comprenda el valor temporal del dinero y cómo el interés compuesto puede trabajar a su favor o en su contra",
+              "keyConcepts": [
+                "metas financieras SMART",
+                "valor temporal del dinero",
+                "interés compuesto",
+                "valor presente vs futuro",
+                "regla del 72"
+              ]
+            },
+            "de": {
+              "name": "Finanzielle Ziele und Zeitwert des Geldes",
+              "description": "Setzen Sie SMART-Finanzziele für kurz-, mittel- und langfristige Zeiträume. Verstehen Sie den Zeitwert des Geldes und wie Zinseszins für oder gegen Sie arbeiten kann.",
+              "keyConcepts": [
+                "SMART-Finanzziele",
+                "Zeitwert des Geldes",
+                "Zinseszins",
+                "Barwert vs. Zukunftswert",
+                "72er-Regel"
+              ]
+            },
+            "fr": {
+              "name": "Objectifs financiers et valeur temporelle de l'argent",
+              "description": "Définissez des objectifs financiers réalistes et comprenez le principe de la valeur temporelle de l'argent",
+              "keyConcepts": [
+                "objectifs financiers SMART",
+                "valeur temporelle de l'argent",
+                "intérêts composés",
+                "valeur actuelle vs future",
+                "règle de 72"
+              ]
+            },
+            "ja": {
+              "name": "財務目標とお金の時間的価値",
+              "description": "短期・長期の目標設定と複利・現在価値の概念を理解する",
+              "keyConcepts": [
+                "SMART財務目標",
+                "貨幣の時間価値",
+                "複利",
+                "現在価値と将来価値",
+                "72の法則"
+              ]
+            },
+            "cs": {
+              "name": "Finanční cíle a časová hodnota peněz",
+              "description": "Stanovte si krátkodobé a dlouhodobé finanční cíle a pochopte koncept časové hodnoty peněz",
+              "keyConcepts": [
+                "finanční cíle SMART",
+                "časová hodnota peněz",
+                "složené úročení",
+                "současná vs. budoucí hodnota",
+                "pravidlo 72"
+              ]
+            },
+            "hi": {
+              "name": "वित्तीय लक्ष्य और पैसे का समय मूल्य",
+              "description": "अल्पकालिक, मध्यमकालिक और दीर्घकालिक के लिए SMART वित्तीय लक्ष्य निर्धारित करें। पैसे का समय मूल्य समझें और चक्रवृद्धि ब्याज आपके पक्ष या विपक्ष में कैसे काम कर सकता है।",
+              "keyConcepts": [
+                "SMART वित्तीय लक्ष्य",
+                "धन का समय मूल्य",
+                "चक्रवृद्धि ब्याज",
+                "वर्तमान बनाम भविष्य मूल्य",
+                "72 का नियम"
+              ]
+            },
+            "ar": {
+              "name": "الأهداف المالية والقيمة الزمنية للمال",
+              "description": "تحديد الأهداف المالية القصيرة والطويلة الأجل وفهم كيف تتغير قيمة المال عبر الزمن",
+              "keyConcepts": [
+                "الأهداف المالية الذكية SMART",
+                "القيمة الزمنية للنقود",
+                "الفائدة المركبة",
+                "القيمة الحالية مقابل المستقبلية",
+                "قاعدة 72"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "SMART financial goals",
+            "Time value of money",
+            "Compound interest",
+            "Present vs future value",
+            "Rule of 72"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banking-and-credit",
+      "translations": {
+        "en": {
+          "name": "Banking & Credit",
+          "description": "Navigate the banking system with confidence, understand how credit scores work, and learn to use credit cards and loans responsibly to build a strong financial profile"
+        },
+        "ru": {
+          "name": "Банковское дело и кредит",
+          "description": "Уверенно ориентируйтесь в банковской системе, поймите принципы работы кредитного рейтинга и научитесь ответственно пользоваться кредитными картами и займами для формирования надёжного финансового профиля"
+        },
+        "zh": {
+          "name": "银行与信用",
+          "description": "自信地使用银行系统，了解信用评分的运作方式，学习负责任地使用信用卡和贷款以建立良好的财务记录"
+        },
+        "es": {
+          "name": "Banca y crédito",
+          "description": "Navegue el sistema bancario con confianza, comprenda cómo funcionan las puntuaciones de crédito y aprenda a usar tarjetas de crédito y préstamos responsablemente para construir un perfil financiero sólido"
+        },
+        "de": {
+          "name": "Bankwesen und Kredit",
+          "description": "Navigieren Sie sicher durch das Bankensystem, verstehen Sie die Funktionsweise von Kreditwürdigkeitsbewertungen und lernen Sie, Kreditkarten und Darlehen verantwortungsvoll zu nutzen"
+        },
+        "fr": {
+          "name": "Banque et crédit",
+          "description": "Naviguez dans le système bancaire et comprenez le fonctionnement du crédit et de la dette"
+        },
+        "ja": {
+          "name": "銀行と信用",
+          "description": "銀行口座の種類、クレジットスコア、クレジットカード管理、ローンと金利を学ぶ"
+        },
+        "cs": {
+          "name": "Bankovnictví a úvěry",
+          "description": "Naučte se orientovat v bankovních produktech, kreditních skóre, kreditních kartách a úvěrech"
+        },
+        "hi": {
+          "name": "बैंकिंग और ऋण",
+          "description": "बैंकिंग प्रणाली को आत्मविश्वास से समझें, जानें कि क्रेडिट स्कोर कैसे काम करते हैं, और एक मज़बूत वित्तीय प्रोफ़ाइल बनाने के लिए क्रेडिट कार्ड और ऋणों का ज़िम्मेदारी से उपयोग करना सीखें"
+        },
+        "ar": {
+          "name": "الخدمات المصرفية والائتمان",
+          "description": "فهم المنتجات المصرفية ونظام الائتمان وإدارة الديون والقروض بحكمة"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "bank-accounts-and-services",
+          "translations": {
+            "en": {
+              "name": "Bank Accounts & Services",
+              "description": "Compare checking accounts, savings accounts, money market accounts, and certificates of deposit. Learn how to choose the right banking products for your needs.",
+              "keyConcepts": [
+                "Checking vs savings accounts",
+                "Money market accounts",
+                "Certificates of deposit",
+                "FDIC insurance",
+                "Online vs traditional banking"
+              ]
+            },
+            "ru": {
+              "name": "Банковские счета и услуги",
+              "description": "Сравните текущие и сберегательные счета, счета денежного рынка и депозитные сертификаты. Узнайте, как выбрать подходящие банковские продукты для ваших потребностей.",
+              "keyConcepts": [
+                "текущий и сберегательный счёт",
+                "счета денежного рынка",
+                "депозитные сертификаты",
+                "страхование FDIC",
+                "онлайн- и традиционный банкинг"
+              ]
+            },
+            "zh": {
+              "name": "银行账户与服务",
+              "description": "比较支票账户、储蓄账户、货币市场账户和定期存单。学习如何选择适合您需求的银行产品。",
+              "keyConcepts": [
+                "活期与储蓄账户",
+                "货币市场账户",
+                "定期存单",
+                "FDIC保险",
+                "网上银行与传统银行"
+              ]
+            },
+            "es": {
+              "name": "Cuentas bancarias y servicios",
+              "description": "Compare cuentas corrientes, cuentas de ahorro, cuentas de mercado monetario y certificados de depósito. Aprenda a elegir los productos bancarios adecuados para sus necesidades",
+              "keyConcepts": [
+                "cuenta corriente vs de ahorro",
+                "cuentas del mercado monetario",
+                "certificados de depósito",
+                "seguro FDIC",
+                "banca en línea vs tradicional"
+              ]
+            },
+            "de": {
+              "name": "Bankkonten und -dienstleistungen",
+              "description": "Vergleichen Sie Girokonten, Sparkonten, Tagesgeldkonten und Festgeldanlagen. Lernen Sie, die richtigen Bankprodukte für Ihre Bedürfnisse auszuwählen.",
+              "keyConcepts": [
+                "Giro- vs. Sparkonto",
+                "Geldmarktkonten",
+                "Festgeldanlagen",
+                "FDIC-Einlagensicherung",
+                "Online- vs. Filialbanking"
+              ]
+            },
+            "fr": {
+              "name": "Comptes bancaires et services",
+              "description": "Découvrez les types de comptes bancaires et les services financiers disponibles",
+              "keyConcepts": [
+                "compte courant vs épargne",
+                "comptes du marché monétaire",
+                "certificats de dépôt",
+                "assurance FDIC",
+                "banque en ligne vs traditionnelle"
+              ]
+            },
+            "ja": {
+              "name": "銀行口座とサービス",
+              "description": "普通預金、定期預金、当座預金など、銀行口座の種類と活用法を学ぶ",
+              "keyConcepts": [
+                "当座預金と普通預金",
+                "マネーマーケット口座",
+                "定期預金",
+                "FDIC保険",
+                "ネット銀行と従来型銀行"
+              ]
+            },
+            "cs": {
+              "name": "Bankovní účty a služby",
+              "description": "Prozkoumejte typy bankovních účtů, poplatky a jak si vybrat správnou banku pro vaše potřeby",
+              "keyConcepts": [
+                "běžný vs. spořicí účet",
+                "účty peněžního trhu",
+                "termínované vklady",
+                "pojištění FDIC",
+                "online vs. tradiční bankovnictví"
+              ]
+            },
+            "hi": {
+              "name": "बैंक खाते और सेवाएँ",
+              "description": "चालू खाते, बचत खाते, मनी मार्केट खाते और जमा प्रमाणपत्रों की तुलना करें। अपनी ज़रूरतों के लिए सही बैंकिंग उत्पाद चुनना सीखें।",
+              "keyConcepts": [
+                "चालू बनाम बचत खाता",
+                "मुद्रा बाज़ार खाते",
+                "जमा प्रमाणपत्र",
+                "FDIC बीमा",
+                "ऑनलाइन बनाम पारंपरिक बैंकिंग"
+              ]
+            },
+            "ar": {
+              "name": "الحسابات والخدمات المصرفية",
+              "description": "التعرف على أنواع الحسابات المصرفية والخدمات المتاحة واختيار الأنسب لاحتياجاتك",
+              "keyConcepts": [
+                "الحساب الجاري مقابل التوفير",
+                "حسابات سوق المال",
+                "شهادات الإيداع",
+                "تأمين FDIC",
+                "البنوك الرقمية مقابل التقليدية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Checking vs savings accounts",
+            "Money market accounts",
+            "Certificates of deposit",
+            "FDIC insurance",
+            "Online vs traditional banking"
+          ]
+        },
+        {
+          "id": "understanding-credit-scores",
+          "translations": {
+            "en": {
+              "name": "Understanding Credit Scores",
+              "description": "Learn how FICO and VantageScore credit scores are calculated, what factors affect your score, and why maintaining good credit is essential for your financial future.",
+              "keyConcepts": [
+                "FICO score components",
+                "Payment history impact",
+                "Credit utilization ratio",
+                "Credit report monitoring",
+                "Building credit from scratch"
+              ]
+            },
+            "ru": {
+              "name": "Кредитный рейтинг",
+              "description": "Узнайте, как рассчитываются кредитные рейтинги FICO и VantageScore, какие факторы влияют на ваш показатель и почему хорошая кредитная история важна для финансового будущего.",
+              "keyConcepts": [
+                "компоненты оценки FICO",
+                "влияние платёжной истории",
+                "коэффициент использования кредита",
+                "мониторинг кредитного отчёта",
+                "создание кредитной истории с нуля"
+              ]
+            },
+            "zh": {
+              "name": "理解信用评分",
+              "description": "了解FICO和VantageScore信用评分的计算方式、影响评分的因素，以及保持良好信用对您财务未来的重要性。",
+              "keyConcepts": [
+                "FICO评分组成",
+                "还款记录影响",
+                "信用利用率",
+                "信用报告监控",
+                "从零建立信用"
+              ]
+            },
+            "es": {
+              "name": "Comprensión de las puntuaciones de crédito",
+              "description": "Aprenda cómo se calculan las puntuaciones de crédito FICO y VantageScore, qué factores afectan su puntuación y por qué mantener un buen crédito es esencial para su futuro financiero",
+              "keyConcepts": [
+                "componentes del puntaje FICO",
+                "impacto del historial de pagos",
+                "ratio de utilización de crédito",
+                "monitoreo del informe crediticio",
+                "construir crédito desde cero"
+              ]
+            },
+            "de": {
+              "name": "Kreditwürdigkeit verstehen",
+              "description": "Erfahren Sie, wie Kreditbewertungen berechnet werden, welche Faktoren Ihre Bewertung beeinflussen und warum eine gute Kreditwürdigkeit für Ihre finanzielle Zukunft entscheidend ist.",
+              "keyConcepts": [
+                "FICO-Score-Komponenten",
+                "Einfluss der Zahlungshistorie",
+                "Kreditauslastungsquote",
+                "Überwachung der Kreditauskunft",
+                "Kreditaufbau von Grund auf"
+              ]
+            },
+            "fr": {
+              "name": "Comprendre les scores de crédit",
+              "description": "Apprenez comment les scores de crédit sont calculés et comment les améliorer",
+              "keyConcepts": [
+                "composantes du score FICO",
+                "impact de l'historique de paiement",
+                "taux d'utilisation du crédit",
+                "suivi du rapport de crédit",
+                "construire un crédit à partir de zéro"
+              ]
+            },
+            "ja": {
+              "name": "クレジットスコアの理解",
+              "description": "クレジットスコアの仕組み、影響要因、信用力の改善方法を学ぶ",
+              "keyConcepts": [
+                "FICOスコアの構成要素",
+                "支払い履歴の影響",
+                "クレジット利用率",
+                "信用報告書のモニタリング",
+                "ゼロからの信用構築"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění kreditnímu skóre",
+              "description": "Pochopte, jak kreditní skóre funguje, co ho ovlivňuje a jak si budovat dobrou úvěrovou historii",
+              "keyConcepts": [
+                "složky skóre FICO",
+                "vliv platební historie",
+                "míra využití úvěru",
+                "monitorování úvěrové zprávy",
+                "budování kreditu od nuly"
+              ]
+            },
+            "hi": {
+              "name": "क्रेडिट स्कोर को समझना",
+              "description": "जानें कि FICO और VantageScore क्रेडिट स्कोर की गणना कैसे होती है, कौन से कारक आपके स्कोर को प्रभावित करते हैं, और अच्छा क्रेडिट बनाए रखना आपके वित्तीय भविष्य के लिए क्यों आवश्यक है।",
+              "keyConcepts": [
+                "FICO स्कोर घटक",
+                "भुगतान इतिहास का प्रभाव",
+                "क्रेडिट उपयोग अनुपात",
+                "क्रेडिट रिपोर्ट निगरानी",
+                "शून्य से क्रेडिट बनाना"
+              ]
+            },
+            "ar": {
+              "name": "فهم التصنيف الائتماني",
+              "description": "فهم كيفية حساب التصنيف الائتماني والعوامل المؤثرة فيه وأهميته في الحصول على القروض",
+              "keyConcepts": [
+                "مكونات تقييم FICO",
+                "تأثير سجل الدفع",
+                "نسبة استخدام الائتمان",
+                "مراقبة التقرير الائتماني",
+                "بناء الائتمان من الصفر"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "FICO score components",
+            "Payment history impact",
+            "Credit utilization ratio",
+            "Credit report monitoring",
+            "Building credit from scratch"
+          ]
+        },
+        {
+          "id": "credit-cards-and-debt-management",
+          "translations": {
+            "en": {
+              "name": "Credit Cards & Debt Management",
+              "description": "Master responsible credit card usage, understand APR and fees, and learn proven strategies like the debt avalanche and debt snowball methods to eliminate debt efficiently.",
+              "keyConcepts": [
+                "Annual percentage rate (APR)",
+                "Minimum payments trap",
+                "Debt avalanche method",
+                "Debt snowball method",
+                "Credit card rewards optimization"
+              ]
+            },
+            "ru": {
+              "name": "Кредитные карты и управление долгом",
+              "description": "Освойте ответственное использование кредитных карт, разберитесь в процентных ставках и комиссиях и изучите проверенные стратегии погашения долга, такие как метод лавины и метод снежного кома.",
+              "keyConcepts": [
+                "годовая процентная ставка (APR)",
+                "ловушка минимальных платежей",
+                "метод лавины долгов",
+                "метод снежного кома",
+                "оптимизация бонусов кредитных карт"
+              ]
+            },
+            "zh": {
+              "name": "信用卡与债务管理",
+              "description": "掌握负责任的信用卡使用方法，了解年利率和费用，学习债务雪崩法和债务滚雪球法等有效的还债策略。",
+              "keyConcepts": [
+                "年利率 (APR)",
+                "最低还款陷阱",
+                "债务雪崩法",
+                "债务滚雪球法",
+                "信用卡奖励优化"
+              ]
+            },
+            "es": {
+              "name": "Tarjetas de crédito y gestión de deudas",
+              "description": "Domine el uso responsable de tarjetas de crédito, comprenda la TAE y las comisiones, y aprenda estrategias probadas como el método avalancha y bola de nieve para eliminar deudas eficientemente",
+              "keyConcepts": [
+                "tasa porcentual anual (APR)",
+                "trampa del pago mínimo",
+                "método de avalancha de deudas",
+                "método de bola de nieve",
+                "optimización de recompensas de tarjeta"
+              ]
+            },
+            "de": {
+              "name": "Kreditkarten und Schuldenmanagement",
+              "description": "Beherrschen Sie den verantwortungsvollen Umgang mit Kreditkarten, verstehen Sie Zinssätze und Gebühren und erlernen Sie bewährte Strategien wie die Lawinenmethode und die Schneeballmethode zur effizienten Schuldentilgung.",
+              "keyConcepts": [
+                "effektiver Jahreszins (APR)",
+                "Falle der Mindestzahlung",
+                "Schulden-Lawinenmethode",
+                "Schulden-Schneeballmethode",
+                "Optimierung von Kreditkartenvorteilen"
+              ]
+            },
+            "fr": {
+              "name": "Cartes de crédit et gestion de la dette",
+              "description": "Utilisez les cartes de crédit de manière responsable et élaborez des stratégies de remboursement de dette",
+              "keyConcepts": [
+                "taux annuel effectif global (TAEG)",
+                "piège du paiement minimum",
+                "méthode avalanche de dettes",
+                "méthode boule de neige",
+                "optimisation des récompenses de carte"
+              ]
+            },
+            "ja": {
+              "name": "クレジットカードと負債管理",
+              "description": "クレジットカードの賢い利用法と負債の管理・返済戦略を学ぶ",
+              "keyConcepts": [
+                "年率 (APR)",
+                "最低支払額の罠",
+                "債務アバランチ法",
+                "債務スノーボール法",
+                "クレジットカード特典の最適化"
+              ]
+            },
+            "cs": {
+              "name": "Kreditní karty a správa dluhů",
+              "description": "Naučte se zodpovědně používat kreditní karty a efektivní strategie pro splácení a správu dluhů",
+              "keyConcepts": [
+                "roční úroková sazba (APR)",
+                "past minimálních splátek",
+                "metoda dluhové laviny",
+                "metoda dluhové sněhové koule",
+                "optimalizace odměn kreditních karet"
+              ]
+            },
+            "hi": {
+              "name": "क्रेडिट कार्ड और ऋण प्रबंधन",
+              "description": "ज़िम्मेदार क्रेडिट कार्ड उपयोग में निपुणता प्राप्त करें, APR और शुल्क समझें, और ऋण को कुशलतापूर्वक समाप्त करने के लिए ऋण हिमस्खलन और ऋण स्नोबॉल जैसी सिद्ध रणनीतियाँ सीखें।",
+              "keyConcepts": [
+                "वार्षिक प्रतिशत दर (APR)",
+                "न्यूनतम भुगतान जाल",
+                "ऋण हिमस्खलन विधि",
+                "ऋण स्नोबॉल विधि",
+                "क्रेडिट कार्ड पुरस्कार अनुकूलन"
+              ]
+            },
+            "ar": {
+              "name": "بطاقات الائتمان وإدارة الديون",
+              "description": "الاستخدام الحكيم لبطاقات الائتمان واستراتيجيات سداد الديون وتجنّب الفوائد المتراكمة",
+              "keyConcepts": [
+                "معدل النسبة السنوية (APR)",
+                "فخ الحد الأدنى للسداد",
+                "طريقة الانهيار الثلجي للديون",
+                "طريقة كرة الثلج للديون",
+                "تحسين مكافآت بطاقة الائتمان"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Annual percentage rate (APR)",
+            "Minimum payments trap",
+            "Debt avalanche method",
+            "Debt snowball method",
+            "Credit card rewards optimization"
+          ]
+        },
+        {
+          "id": "loans-and-interest-rates",
+          "translations": {
+            "en": {
+              "name": "Loans & Interest Rates",
+              "description": "Explore the world of personal loans, auto loans, and student loans. Understand how fixed and variable interest rates work and how to compare loan offers effectively.",
+              "keyConcepts": [
+                "Fixed vs variable interest rates",
+                "Loan amortization",
+                "Student loan repayment plans",
+                "Annual percentage yield (APY)",
+                "Predatory lending red flags"
+              ]
+            },
+            "ru": {
+              "name": "Займы и процентные ставки",
+              "description": "Изучите мир потребительских, автомобильных и образовательных кредитов. Поймите, как работают фиксированные и переменные процентные ставки и как эффективно сравнивать кредитные предложения.",
+              "keyConcepts": [
+                "фиксированная и переменная ставка",
+                "амортизация кредита",
+                "планы погашения студенческих займов",
+                "годовая процентная доходность (APY)",
+                "признаки хищнического кредитования"
+              ]
+            },
+            "zh": {
+              "name": "贷款与利率",
+              "description": "探索个人贷款、汽车贷款和学生贷款的世界。了解固定利率和浮动利率的运作方式，以及如何有效比较贷款方案。",
+              "keyConcepts": [
+                "固定与浮动利率",
+                "贷款摊销",
+                "学生贷款还款计划",
+                "年收益率 (APY)",
+                "掠夺性贷款警示"
+              ]
+            },
+            "es": {
+              "name": "Préstamos y tasas de interés",
+              "description": "Explore el mundo de los préstamos personales, de auto y estudiantiles. Comprenda cómo funcionan las tasas de interés fijas y variables y cómo comparar ofertas de préstamos eficazmente",
+              "keyConcepts": [
+                "tasa fija vs variable",
+                "amortización de préstamos",
+                "planes de pago de préstamos estudiantiles",
+                "rendimiento porcentual anual (APY)",
+                "señales de préstamos abusivos"
+              ]
+            },
+            "de": {
+              "name": "Darlehen und Zinssätze",
+              "description": "Erkunden Sie die Welt der Privat-, Auto- und Studienkredite. Verstehen Sie feste und variable Zinssätze und wie Sie Kreditangebote effektiv vergleichen.",
+              "keyConcepts": [
+                "fester vs. variabler Zinssatz",
+                "Kredittilgung",
+                "Rückzahlungspläne für Studienkredite",
+                "effektive Jahresrendite (APY)",
+                "Warnsignale bei Raubkrediten"
+              ]
+            },
+            "fr": {
+              "name": "Prêts et taux d'intérêt",
+              "description": "Comprenez les différents types de prêts, les taux d'intérêt et les conditions d'emprunt",
+              "keyConcepts": [
+                "taux fixe vs variable",
+                "amortissement de prêt",
+                "plans de remboursement étudiant",
+                "rendement annuel en pourcentage (APY)",
+                "signaux d'alerte du prêt prédateur"
+              ]
+            },
+            "ja": {
+              "name": "ローンと金利",
+              "description": "ローンの種類、固定金利と変動金利、借入コストの計算を学ぶ",
+              "keyConcepts": [
+                "固定金利と変動金利",
+                "ローンの償却",
+                "学生ローン返済プラン",
+                "年率利回り (APY)",
+                "略奪的融資の警告サイン"
+              ]
+            },
+            "cs": {
+              "name": "Úvěry a úrokové sazby",
+              "description": "Pochopte různé typy úvěrů, jak fungují úrokové sazby a jak porovnávat nabídky půjček",
+              "keyConcepts": [
+                "fixní vs. variabilní úroková sazba",
+                "amortizace úvěru",
+                "plány splácení studentských půjček",
+                "roční procentní výnos (APY)",
+                "varovné signály predátorského úvěrování"
+              ]
+            },
+            "hi": {
+              "name": "ऋण और ब्याज दरें",
+              "description": "व्यक्तिगत ऋण, वाहन ऋण और शिक्षा ऋण की दुनिया का अन्वेषण करें। समझें कि स्थिर और परिवर्तनीय ब्याज दरें कैसे काम करती हैं और ऋण प्रस्तावों की प्रभावी तुलना कैसे करें।",
+              "keyConcepts": [
+                "स्थिर बनाम परिवर्तनशील ब्याज दर",
+                "ऋण परिशोधन",
+                "छात्र ऋण चुकौती योजनाएँ",
+                "वार्षिक प्रतिशत उपज (APY)",
+                "शोषणकारी ऋण चेतावनी"
+              ]
+            },
+            "ar": {
+              "name": "القروض ومعدلات الفائدة",
+              "description": "فهم أنواع القروض وكيفية حساب معدلات الفائدة والمقارنة بين عروض الإقراض",
+              "keyConcepts": [
+                "أسعار الفائدة الثابتة والمتغيرة",
+                "إطفاء القرض",
+                "خطط سداد قروض الطلاب",
+                "العائد السنوي (APY)",
+                "علامات الإقراض الجائر"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Fixed vs variable interest rates",
+            "Loan amortization",
+            "Student loan repayment plans",
+            "Annual percentage yield (APY)",
+            "Predatory lending red flags"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "investing-basics",
+      "translations": {
+        "en": {
+          "name": "Investing Basics",
+          "description": "Learn the fundamental principles of investing, explore different asset classes, and understand how to build a diversified portfolio aligned with your risk tolerance"
+        },
+        "ru": {
+          "name": "Основы инвестирования",
+          "description": "Изучите фундаментальные принципы инвестирования, познакомьтесь с различными классами активов и поймите, как создать диверсифицированный портфель в соответствии с вашей толерантностью к риску"
+        },
+        "zh": {
+          "name": "投资基础",
+          "description": "学习投资的基本原则，探索不同的资产类别，了解如何根据您的风险承受能力构建多元化投资组合"
+        },
+        "es": {
+          "name": "Fundamentos de inversión",
+          "description": "Aprenda los principios fundamentales de la inversión, explore diferentes clases de activos y comprenda cómo construir un portafolio diversificado alineado con su tolerancia al riesgo"
+        },
+        "de": {
+          "name": "Grundlagen des Investierens",
+          "description": "Erlernen Sie die grundlegenden Prinzipien des Investierens, erkunden Sie verschiedene Anlageklassen und verstehen Sie, wie Sie ein diversifiziertes Portfolio aufbauen, das zu Ihrer Risikotoleranz passt"
+        },
+        "fr": {
+          "name": "Bases de l'investissement",
+          "description": "Découvrez les principes fondamentaux de l'investissement et les principaux instruments financiers"
+        },
+        "ja": {
+          "name": "投資の基礎",
+          "description": "株式、債券、投資信託、リスク・リターン・分散投資の基本を学ぶ"
+        },
+        "cs": {
+          "name": "Základy investování",
+          "description": "Naučte se investovat do akcií, dluhopisů a fondů a pochopte principy rizika, výnosu a diverzifikace"
+        },
+        "hi": {
+          "name": "निवेश की मूल बातें",
+          "description": "निवेश के मूलभूत सिद्धांत सीखें, विभिन्न परिसंपत्ति वर्गों का अन्वेषण करें, और अपनी जोखिम सहनशीलता के अनुरूप एक विविध पोर्टफ़ोलियो बनाना समझें"
+        },
+        "ar": {
+          "name": "أساسيات الاستثمار",
+          "description": "تعلّم أساسيات الاستثمار في الأسواق المالية بما في ذلك الأسهم والسندات وصناديق الاستثمار"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "stocks-and-equity-markets",
+          "translations": {
+            "en": {
+              "name": "Stocks & Equity Markets",
+              "description": "Understand what stocks represent, how stock exchanges operate, and the difference between common and preferred shares. Learn to read basic stock metrics and market indicators.",
+              "keyConcepts": [
+                "Common vs preferred stock",
+                "Stock exchanges and indices",
+                "Price-to-earnings ratio",
+                "Dividends and capital gains",
+                "Market capitalization"
+              ]
+            },
+            "ru": {
+              "name": "Акции и фондовые рынки",
+              "description": "Поймите, что представляют собой акции, как работают фондовые биржи и в чём разница между обыкновенными и привилегированными акциями. Научитесь читать основные показатели акций и рыночные индикаторы.",
+              "keyConcepts": [
+                "обыкновенные и привилегированные акции",
+                "фондовые биржи и индексы",
+                "соотношение цена/прибыль",
+                "дивиденды и прирост капитала",
+                "рыночная капитализация"
+              ]
+            },
+            "zh": {
+              "name": "股票与股权市场",
+              "description": "了解股票代表什么、证券交易所如何运作，以及普通股与优先股的区别。学习阅读基本的股票指标和市场信号。",
+              "keyConcepts": [
+                "普通股与优先股",
+                "证券交易所与指数",
+                "市盈率",
+                "股息与资本利得",
+                "市值"
+              ]
+            },
+            "es": {
+              "name": "Acciones y mercados de renta variable",
+              "description": "Comprenda qué representan las acciones, cómo operan las bolsas de valores y la diferencia entre acciones ordinarias y preferentes. Aprenda a leer métricas básicas de acciones e indicadores de mercado",
+              "keyConcepts": [
+                "acciones ordinarias vs preferentes",
+                "bolsas de valores e índices",
+                "relación precio-beneficio",
+                "dividendos y plusvalías",
+                "capitalización bursátil"
+              ]
+            },
+            "de": {
+              "name": "Aktien und Aktienmärkte",
+              "description": "Verstehen Sie, was Aktien darstellen, wie Börsen funktionieren und den Unterschied zwischen Stammaktien und Vorzugsaktien. Lernen Sie, grundlegende Aktienkennzahlen und Marktindikatoren zu lesen.",
+              "keyConcepts": [
+                "Stamm- vs. Vorzugsaktien",
+                "Börsen und Indizes",
+                "Kurs-Gewinn-Verhältnis",
+                "Dividenden und Kursgewinne",
+                "Marktkapitalisierung"
+              ]
+            },
+            "fr": {
+              "name": "Actions et marchés boursiers",
+              "description": "Comprenez le fonctionnement des actions et des marchés boursiers pour les investisseurs débutants",
+              "keyConcepts": [
+                "actions ordinaires vs privilégiées",
+                "bourses et indices",
+                "ratio cours/bénéfice",
+                "dividendes et plus-values",
+                "capitalisation boursière"
+              ]
+            },
+            "ja": {
+              "name": "株式と株式市場",
+              "description": "株式の仕組み、株式市場の構造、株式投資の基礎を学ぶ",
+              "keyConcepts": [
+                "普通株と優先株",
+                "証券取引所と株価指数",
+                "株価収益率",
+                "配当とキャピタルゲイン",
+                "時価総額"
+              ]
+            },
+            "cs": {
+              "name": "Akcie a akciové trhy",
+              "description": "Pochopte, jak fungují akcie a akciové trhy, a naučte se základy investování do akcií",
+              "keyConcepts": [
+                "kmenové vs. prioritní akcie",
+                "burzy a indexy",
+                "poměr ceny a zisku",
+                "dividendy a kapitálové zisky",
+                "tržní kapitalizace"
+              ]
+            },
+            "hi": {
+              "name": "शेयर और इक्विटी बाज़ार",
+              "description": "समझें कि शेयर क्या दर्शाते हैं, शेयर बाज़ार कैसे काम करते हैं, और सामान्य तथा अधिमान्य शेयरों में अंतर। बुनियादी शेयर मापदंड और बाज़ार संकेतक पढ़ना सीखें।",
+              "keyConcepts": [
+                "सामान्य बनाम वरीयता शेयर",
+                "शेयर बाज़ार और सूचकांक",
+                "मूल्य-आय अनुपात",
+                "लाभांश और पूँजीगत लाभ",
+                "बाज़ार पूँजीकरण"
+              ]
+            },
+            "ar": {
+              "name": "الأسهم وأسواق المال",
+              "description": "فهم كيفية عمل سوق الأسهم وتقييم الشركات والمخاطر والعوائد المرتبطة بالاستثمار في الأسهم",
+              "keyConcepts": [
+                "الأسهم العادية مقابل الممتازة",
+                "البورصات والمؤشرات",
+                "نسبة السعر إلى الأرباح",
+                "الأرباح الموزعة والمكاسب الرأسمالية",
+                "القيمة السوقية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Common vs preferred stock",
+            "Stock exchanges and indices",
+            "Price-to-earnings ratio",
+            "Dividends and capital gains",
+            "Market capitalization"
+          ]
+        },
+        {
+          "id": "bonds-and-fixed-income",
+          "translations": {
+            "en": {
+              "name": "Bonds & Fixed Income",
+              "description": "Discover how bonds work as debt instruments, the relationship between bond prices and interest rates, and the role of fixed-income securities in a balanced portfolio.",
+              "keyConcepts": [
+                "Bond face value and coupon rate",
+                "Government vs corporate bonds",
+                "Bond price and yield relationship",
+                "Credit ratings for bonds",
+                "Interest rate risk"
+              ]
+            },
+            "ru": {
+              "name": "Облигации и инструменты с фиксированным доходом",
+              "description": "Узнайте, как работают облигации как долговые инструменты, какова связь между ценами облигаций и процентными ставками и какова роль ценных бумаг с фиксированным доходом в сбалансированном портфеле.",
+              "keyConcepts": [
+                "номинал облигации и купонная ставка",
+                "государственные и корпоративные облигации",
+                "соотношение цены и доходности облигаций",
+                "кредитные рейтинги облигаций",
+                "процентный риск"
+              ]
+            },
+            "zh": {
+              "name": "债券与固定收益",
+              "description": "了解债券作为债务工具的运作方式、债券价格与利率之间的关系，以及固定收益证券在均衡投资组合中的作用。",
+              "keyConcepts": [
+                "债券面值与票面利率",
+                "政府债券与公司债券",
+                "债券价格与收益率关系",
+                "债券信用评级",
+                "利率风险"
+              ]
+            },
+            "es": {
+              "name": "Bonos y renta fija",
+              "description": "Descubra cómo funcionan los bonos como instrumentos de deuda, la relación entre precios de bonos y tasas de interés, y el papel de los valores de renta fija en un portafolio equilibrado",
+              "keyConcepts": [
+                "valor nominal y tasa cupón",
+                "bonos gubernamentales vs corporativos",
+                "relación precio-rendimiento de bonos",
+                "calificaciones crediticias de bonos",
+                "riesgo de tasa de interés"
+              ]
+            },
+            "de": {
+              "name": "Anleihen und festverzinsliche Wertpapiere",
+              "description": "Erfahren Sie, wie Anleihen als Schuldtitel funktionieren, den Zusammenhang zwischen Anleihepreisen und Zinssätzen und die Rolle festverzinslicher Wertpapiere in einem ausgewogenen Portfolio.",
+              "keyConcepts": [
+                "Nennwert und Kuponzins",
+                "Staats- vs. Unternehmensanleihen",
+                "Kurs-Rendite-Beziehung",
+                "Bonitätsbewertungen für Anleihen",
+                "Zinsänderungsrisiko"
+              ]
+            },
+            "fr": {
+              "name": "Obligations et revenu fixe",
+              "description": "Étudiez le fonctionnement des obligations et leur rôle dans un portefeuille d'investissement",
+              "keyConcepts": [
+                "valeur nominale et taux du coupon",
+                "obligations d'État vs d'entreprise",
+                "relation prix-rendement des obligations",
+                "notations de crédit obligataire",
+                "risque de taux d'intérêt"
+              ]
+            },
+            "ja": {
+              "name": "債券と確定利付証券",
+              "description": "債券の仕組み、利回り、信用リスク、債券投資の基礎を学ぶ",
+              "keyConcepts": [
+                "債券の額面とクーポン利率",
+                "国債と社債",
+                "債券価格と利回りの関係",
+                "債券の信用格付け",
+                "金利リスク"
+              ]
+            },
+            "cs": {
+              "name": "Dluhopisy a fixní výnos",
+              "description": "Studujte dluhopisy jako investiční nástroj, jejich typy, výnosy a vztah mezi cenou a úrokovou sazbou",
+              "keyConcepts": [
+                "nominální hodnota a kupónová sazba",
+                "státní vs. korporátní dluhopisy",
+                "vztah ceny a výnosu dluhopisu",
+                "úvěrové ratingy dluhopisů",
+                "úrokové riziko"
+              ]
+            },
+            "hi": {
+              "name": "बॉन्ड और निश्चित आय",
+              "description": "जानें कि बॉन्ड ऋण साधनों के रूप में कैसे काम करते हैं, बॉन्ड की कीमतों और ब्याज दरों के बीच संबंध, और संतुलित पोर्टफ़ोलियो में निश्चित आय प्रतिभूतियों की भूमिका।",
+              "keyConcepts": [
+                "बॉन्ड अंकित मूल्य और कूपन दर",
+                "सरकारी बनाम कॉर्पोरेट बॉन्ड",
+                "बॉन्ड मूल्य और उपज संबंध",
+                "बॉन्ड क्रेडिट रेटिंग",
+                "ब्याज दर जोखिम"
+              ]
+            },
+            "ar": {
+              "name": "السندات والدخل الثابت",
+              "description": "دراسة أنواع السندات وآلية عملها والعلاقة بين أسعار الفائدة وقيمة السندات",
+              "keyConcepts": [
+                "القيمة الاسمية ومعدل القسيمة",
+                "السندات الحكومية مقابل سندات الشركات",
+                "العلاقة بين سعر السند والعائد",
+                "التصنيفات الائتمانية للسندات",
+                "مخاطر أسعار الفائدة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Bond face value and coupon rate",
+            "Government vs corporate bonds",
+            "Bond price and yield relationship",
+            "Credit ratings for bonds",
+            "Interest rate risk"
+          ]
+        },
+        {
+          "id": "mutual-funds-and-etfs",
+          "translations": {
+            "en": {
+              "name": "Mutual Funds & ETFs",
+              "description": "Compare mutual funds and exchange-traded funds, understand expense ratios and management styles, and learn why index funds have become the cornerstone of modern investing.",
+              "keyConcepts": [
+                "Active vs passive management",
+                "Expense ratios",
+                "Index fund investing",
+                "ETF vs mutual fund structure",
+                "Dollar-cost averaging"
+              ]
+            },
+            "ru": {
+              "name": "Паевые фонды и ETF",
+              "description": "Сравните паевые инвестиционные фонды и биржевые фонды, разберитесь в коэффициентах расходов и стилях управления и узнайте, почему индексные фонды стали основой современного инвестирования.",
+              "keyConcepts": [
+                "активное и пассивное управление",
+                "коэффициент расходов",
+                "инвестирование в индексные фонды",
+                "структура ETF и паевых фондов",
+                "усреднение стоимости в долларах"
+              ]
+            },
+            "zh": {
+              "name": "共同基金与ETF",
+              "description": "比较共同基金和交易所交易基金，了解费用比率和管理方式，学习为什么指数基金已成为现代投资的基石。",
+              "keyConcepts": [
+                "主动与被动管理",
+                "费用比率",
+                "指数基金投资",
+                "ETF与共同基金结构",
+                "定额定投"
+              ]
+            },
+            "es": {
+              "name": "Fondos mutuos y ETF",
+              "description": "Compare fondos mutuos y fondos cotizados en bolsa, comprenda los ratios de gastos y estilos de gestión, y aprenda por qué los fondos indexados se han convertido en la piedra angular de la inversión moderna",
+              "keyConcepts": [
+                "gestión activa vs pasiva",
+                "ratios de gastos",
+                "inversión en fondos indexados",
+                "estructura ETF vs fondo mutuo",
+                "promedio de costo en dólares"
+              ]
+            },
+            "de": {
+              "name": "Investmentfonds und ETFs",
+              "description": "Vergleichen Sie Investmentfonds und börsengehandelte Fonds, verstehen Sie Kostenquoten und Verwaltungsstile und erfahren Sie, warum Indexfonds zum Eckpfeiler modernen Investierens geworden sind.",
+              "keyConcepts": [
+                "aktives vs. passives Management",
+                "Kostenquoten",
+                "Indexfonds-Investitionen",
+                "ETF- vs. Investmentfondsstruktur",
+                "Cost-Average-Effekt"
+              ]
+            },
+            "fr": {
+              "name": "Fonds communs de placement et ETF",
+              "description": "Découvrez les avantages des fonds communs de placement et des fonds négociés en bourse",
+              "keyConcepts": [
+                "gestion active vs passive",
+                "ratios de frais",
+                "investissement en fonds indiciels",
+                "structure ETF vs fonds commun",
+                "investissement progressif"
+              ]
+            },
+            "ja": {
+              "name": "投資信託とETF",
+              "description": "投資信託とETFの種類、手数料、インデックス投資の利点を学ぶ",
+              "keyConcepts": [
+                "アクティブ運用とパッシブ運用",
+                "経費率",
+                "インデックスファンド投資",
+                "ETFと投資信託の構造",
+                "ドルコスト平均法"
+              ]
+            },
+            "cs": {
+              "name": "Podílové fondy a ETF",
+              "description": "Pochopte fungování podílových fondů a ETF jako nástrojů pro diverzifikované investování",
+              "keyConcepts": [
+                "aktivní vs. pasivní správa",
+                "nákladové poměry",
+                "investování do indexových fondů",
+                "struktura ETF vs. podílových fondů",
+                "průměrování nákladů"
+              ]
+            },
+            "hi": {
+              "name": "म्यूचुअल फंड और ETF",
+              "description": "म्यूचुअल फंड और एक्सचेंज-ट्रेडेड फंड की तुलना करें, व्यय अनुपात और प्रबंधन शैलियों को समझें, और जानें कि इंडेक्स फंड आधुनिक निवेश की आधारशिला क्यों बन गए हैं।",
+              "keyConcepts": [
+                "सक्रिय बनाम निष्क्रिय प्रबंधन",
+                "व्यय अनुपात",
+                "इंडेक्स फ़ंड निवेश",
+                "ETF बनाम म्यूचुअल फ़ंड संरचना",
+                "डॉलर-कॉस्ट एवरेजिंग"
+              ]
+            },
+            "ar": {
+              "name": "صناديق الاستثمار المشتركة وصناديق المؤشرات",
+              "description": "فهم صناديق الاستثمار المشتركة وصناديق المؤشرات المتداولة ومزاياها في التنويع",
+              "keyConcepts": [
+                "الإدارة النشطة مقابل السلبية",
+                "نسب المصروفات",
+                "الاستثمار في صناديق المؤشرات",
+                "هيكل ETF مقابل صناديق الاستثمار",
+                "متوسط التكلفة بالدولار"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Active vs passive management",
+            "Expense ratios",
+            "Index fund investing",
+            "ETF vs mutual fund structure",
+            "Dollar-cost averaging"
+          ]
+        },
+        {
+          "id": "risk-return-and-diversification",
+          "translations": {
+            "en": {
+              "name": "Risk, Return & Diversification",
+              "description": "Grasp the fundamental risk-return tradeoff in investing, learn how asset allocation and diversification reduce portfolio risk, and understand your own risk tolerance.",
+              "keyConcepts": [
+                "Risk-return tradeoff",
+                "Asset allocation strategies",
+                "Portfolio diversification",
+                "Modern portfolio theory basics",
+                "Rebalancing a portfolio"
+              ]
+            },
+            "ru": {
+              "name": "Риск, доходность и диверсификация",
+              "description": "Осознайте фундаментальное соотношение риска и доходности в инвестировании, узнайте, как распределение активов и диверсификация снижают портфельный риск, и определите собственную толерантность к риску.",
+              "keyConcepts": [
+                "соотношение риска и доходности",
+                "стратегии распределения активов",
+                "диверсификация портфеля",
+                "основы современной портфельной теории",
+                "ребалансировка портфеля"
+              ]
+            },
+            "zh": {
+              "name": "风险、回报与分散投资",
+              "description": "理解投资中风险与回报之间的基本权衡关系，学习资产配置和分散投资如何降低投资组合风险，并了解自己的风险承受能力。",
+              "keyConcepts": [
+                "风险与回报权衡",
+                "资产配置策略",
+                "投资组合多元化",
+                "现代投资组合理论基础",
+                "投资组合再平衡"
+              ]
+            },
+            "es": {
+              "name": "Riesgo, rendimiento y diversificación",
+              "description": "Comprenda la relación fundamental entre riesgo y rendimiento en la inversión, aprenda cómo la asignación de activos y la diversificación reducen el riesgo del portafolio, y conozca su propia tolerancia al riesgo",
+              "keyConcepts": [
+                "equilibrio riesgo-rendimiento",
+                "estrategias de asignación de activos",
+                "diversificación de cartera",
+                "bases de la teoría moderna de carteras",
+                "rebalanceo de cartera"
+              ]
+            },
+            "de": {
+              "name": "Risiko, Rendite und Diversifikation",
+              "description": "Verstehen Sie das fundamentale Verhältnis von Risiko und Rendite beim Investieren, lernen Sie, wie Vermögensallokation und Diversifikation das Portfoliorisiko senken, und bestimmen Sie Ihre eigene Risikotoleranz.",
+              "keyConcepts": [
+                "Risiko-Rendite-Abwägung",
+                "Strategien zur Vermögensallokation",
+                "Portfoliodiversifikation",
+                "Grundlagen der modernen Portfoliotheorie",
+                "Portfolio-Rebalancing"
+              ]
+            },
+            "fr": {
+              "name": "Risque, rendement et diversification",
+              "description": "Comprenez la relation entre risque et rendement et l'importance de la diversification du portefeuille",
+              "keyConcepts": [
+                "compromis risque-rendement",
+                "stratégies d'allocation d'actifs",
+                "diversification du portefeuille",
+                "bases de la théorie moderne du portefeuille",
+                "rééquilibrage du portefeuille"
+              ]
+            },
+            "ja": {
+              "name": "リスク・リターンと分散投資",
+              "description": "リスクとリターンの関係、分散投資の原則、資産配分を理解する",
+              "keyConcepts": [
+                "リスクとリターンのトレードオフ",
+                "資産配分戦略",
+                "ポートフォリオの分散",
+                "現代ポートフォリオ理論の基礎",
+                "ポートフォリオのリバランス"
+              ]
+            },
+            "cs": {
+              "name": "Riziko, výnos a diverzifikace",
+              "description": "Naučte se měřit a řídit investiční riziko a jak diverzifikace pomáhá chránit portfolio",
+              "keyConcepts": [
+                "poměr rizika a výnosu",
+                "strategie alokace aktiv",
+                "diverzifikace portfolia",
+                "základy moderní teorie portfolia",
+                "rebalancování portfolia"
+              ]
+            },
+            "hi": {
+              "name": "जोखिम, प्रतिफल और विविधीकरण",
+              "description": "निवेश में मूलभूत जोखिम-प्रतिफल संतुलन को समझें, जानें कि परिसंपत्ति आवंटन और विविधीकरण पोर्टफ़ोलियो जोखिम को कैसे कम करते हैं, और अपनी जोखिम सहनशीलता को समझें।",
+              "keyConcepts": [
+                "जोखिम-प्रतिफल संतुलन",
+                "परिसंपत्ति आवंटन रणनीतियाँ",
+                "पोर्टफ़ोलियो विविधीकरण",
+                "आधुनिक पोर्टफ़ोलियो सिद्धांत",
+                "पोर्टफ़ोलियो पुनर्संतुलन"
+              ]
+            },
+            "ar": {
+              "name": "المخاطر والعوائد والتنويع",
+              "description": "افهم العلاقة بين المخاطر والعوائد وكيف يقلل التنويع من المخاطر الاستثمارية",
+              "keyConcepts": [
+                "المقايضة بين المخاطرة والعائد",
+                "استراتيجيات توزيع الأصول",
+                "تنويع المحفظة",
+                "أساسيات نظرية المحفظة الحديثة",
+                "إعادة توازن المحفظة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Risk-return tradeoff",
+            "Asset allocation strategies",
+            "Portfolio diversification",
+            "Modern portfolio theory basics",
+            "Rebalancing a portfolio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement-and-tax-planning",
+      "translations": {
+        "en": {
+          "name": "Retirement & Tax Planning",
+          "description": "Plan for a secure retirement using tax-advantaged accounts and understand how the tax system works so you can minimize your tax burden legally and strategically"
+        },
+        "ru": {
+          "name": "Пенсионное и налоговое планирование",
+          "description": "Спланируйте обеспеченную пенсию с помощью счетов с налоговыми льготами и разберитесь в налоговой системе, чтобы законно и стратегически минимизировать налоговую нагрузку"
+        },
+        "zh": {
+          "name": "退休与税务规划",
+          "description": "利用税收优惠账户规划安稳的退休生活，了解税收制度的运作方式，以便合法且有策略地减少税务负担"
+        },
+        "es": {
+          "name": "Planificación de jubilación e impuestos",
+          "description": "Planifique una jubilación segura usando cuentas con ventajas fiscales y comprenda cómo funciona el sistema tributario para minimizar su carga fiscal de manera legal y estratégica"
+        },
+        "de": {
+          "name": "Altersvorsorge und Steuerplanung",
+          "description": "Planen Sie eine sichere Altersvorsorge mit steuerbegünstigten Konten und verstehen Sie das Steuersystem, um Ihre Steuerlast legal und strategisch zu minimieren"
+        },
+        "fr": {
+          "name": "Planification de la retraite et fiscalité",
+          "description": "Préparez votre retraite et optimisez votre situation fiscale grâce à des stratégies adaptées"
+        },
+        "ja": {
+          "name": "退職と税金の計画",
+          "description": "退職口座、複利の力、所得税の理解、税制優遇戦略を学ぶ"
+        },
+        "cs": {
+          "name": "Plánování důchodu a daní",
+          "description": "Studujte důchodové účty, složené úročení, daně z příjmu a daňově výhodné strategie"
+        },
+        "hi": {
+          "name": "सेवानिवृत्ति और कर नियोजन",
+          "description": "कर-लाभप्रद खातों का उपयोग करके सुरक्षित सेवानिवृत्ति की योजना बनाएँ और समझें कि कर प्रणाली कैसे काम करती है ताकि आप कानूनी और रणनीतिक रूप से अपना कर भार कम कर सकें"
+        },
+        "ar": {
+          "name": "التخطيط للتقاعد والضرائب",
+          "description": "تعلّم التخطيط المالي للتقاعد والاستراتيجيات الضريبية لتعظيم المدخرات"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "retirement-accounts-401k-ira",
+          "translations": {
+            "en": {
+              "name": "Retirement Accounts: 401(k) & IRA",
+              "description": "Explore employer-sponsored 401(k) plans and Individual Retirement Accounts. Compare Traditional and Roth options and learn how employer matching can accelerate your retirement savings.",
+              "keyConcepts": [
+                "401(k) employer matching",
+                "Traditional vs Roth IRA",
+                "Contribution limits",
+                "Vesting schedules",
+                "Early withdrawal penalties"
+              ]
+            },
+            "ru": {
+              "name": "Пенсионные счета: 401(k) и IRA",
+              "description": "Изучите спонсируемые работодателем планы 401(k) и индивидуальные пенсионные счета. Сравните традиционные и Roth-варианты и узнайте, как софинансирование работодателя ускоряет накопления на пенсию.",
+              "keyConcepts": [
+                "софинансирование работодателя 401(k)",
+                "традиционный и Roth IRA",
+                "лимиты взносов",
+                "графики наделения правами",
+                "штрафы за досрочный вывод"
+              ]
+            },
+            "zh": {
+              "name": "退休账户：401(k)与IRA",
+              "description": "探索雇主赞助的401(k)计划和个人退休账户。比较传统型和Roth型选项，了解雇主匹配如何加速您的退休储蓄。",
+              "keyConcepts": [
+                "401(k)雇主匹配",
+                "传统IRA与Roth IRA",
+                "缴费限额",
+                "归属时间表",
+                "提前取款罚款"
+              ]
+            },
+            "es": {
+              "name": "Cuentas de jubilación: 401(k) e IRA",
+              "description": "Explore los planes 401(k) patrocinados por el empleador y las Cuentas de Retiro Individual. Compare las opciones tradicional y Roth y aprenda cómo la contribución del empleador puede acelerar sus ahorros para la jubilación",
+              "keyConcepts": [
+                "aportación equivalente del empleador 401(k)",
+                "IRA tradicional vs Roth",
+                "límites de contribución",
+                "calendarios de adquisición de derechos",
+                "penalizaciones por retiro anticipado"
+              ]
+            },
+            "de": {
+              "name": "Altersvorsorgekonten: 401(k) und IRA",
+              "description": "Erkunden Sie arbeitgeberfinanzierte 401(k)-Pläne und individuelle Altersvorsorgekonten. Vergleichen Sie traditionelle und Roth-Varianten und erfahren Sie, wie Arbeitgeberzuschüsse Ihre Altersvorsorge beschleunigen.",
+              "keyConcepts": [
+                "401(k)-Arbeitgeberzuschuss",
+                "traditionelles vs. Roth-IRA",
+                "Beitragsgrenzen",
+                "Unverfallbarkeitspläne",
+                "Strafen für vorzeitige Entnahme"
+              ]
+            },
+            "fr": {
+              "name": "Comptes de retraite : 401(k) et IRA",
+              "description": "Explorez les comptes de retraite à avantages fiscaux et leurs règles de fonctionnement",
+              "keyConcepts": [
+                "abondement employeur 401(k)",
+                "IRA traditionnel vs Roth",
+                "plafonds de cotisation",
+                "calendriers d'acquisition",
+                "pénalités de retrait anticipé"
+              ]
+            },
+            "ja": {
+              "name": "退職口座：401(k)とIRA",
+              "description": "確定拠出年金、IRA、401(k)の種類と税制上の利点を学ぶ",
+              "keyConcepts": [
+                "401(k)雇用主マッチング",
+                "従来型IRAとRoth IRA",
+                "拠出限度額",
+                "権利確定スケジュール",
+                "早期引出しペナルティ"
+              ]
+            },
+            "cs": {
+              "name": "Důchodové účty: 401(k) a IRA",
+              "description": "Pochopte různé typy důchodových účtů a jak je efektivně využívat pro spoření na důchod",
+              "keyConcepts": [
+                "zaměstnavatelský příspěvek 401(k)",
+                "tradiční vs. Roth IRA",
+                "limity příspěvků",
+                "harmonogramy nabývání práv",
+                "sankce za předčasný výběr"
+              ]
+            },
+            "hi": {
+              "name": "सेवानिवृत्ति खाते: 401(k) और IRA",
+              "description": "नियोक्ता-प्रायोजित 401(k) योजनाओं और व्यक्तिगत सेवानिवृत्ति खातों का अन्वेषण करें। पारंपरिक और रॉथ विकल्पों की तुलना करें और जानें कि नियोक्ता मिलान आपकी सेवानिवृत्ति बचत को कैसे तेज़ कर सकता है।",
+              "keyConcepts": [
+                "401(k) नियोक्ता मिलान",
+                "पारंपरिक बनाम Roth IRA",
+                "अंशदान सीमाएँ",
+                "निहित अनुसूचियाँ",
+                "समय पूर्व निकासी दंड"
+              ]
+            },
+            "ar": {
+              "name": "حسابات التقاعد: 401(k) و IRA",
+              "description": "فهم أنواع حسابات التقاعد الرئيسية ومزاياها الضريبية وحدود المساهمة واستراتيجيات الاستثمار",
+              "keyConcepts": [
+                "مطابقة صاحب العمل 401(k)",
+                "حساب IRA التقليدي مقابل Roth",
+                "حدود المساهمة",
+                "جداول الاستحقاق",
+                "عقوبات السحب المبكر"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "401(k) employer matching",
+            "Traditional vs Roth IRA",
+            "Contribution limits",
+            "Vesting schedules",
+            "Early withdrawal penalties"
+          ]
+        },
+        {
+          "id": "compound-growth-and-retirement-math",
+          "translations": {
+            "en": {
+              "name": "Compound Growth & Retirement Math",
+              "description": "See the extraordinary power of compound growth over decades and learn to calculate how much you need to save monthly to reach your retirement goals at different ages.",
+              "keyConcepts": [
+                "Power of compound growth",
+                "Retirement savings calculators",
+                "The 4% withdrawal rule",
+                "Inflation impact on retirement",
+                "Starting early vs catching up"
+              ]
+            },
+            "ru": {
+              "name": "Сложный рост и пенсионная математика",
+              "description": "Оцените невероятную силу сложного роста на протяжении десятилетий и научитесь рассчитывать, сколько нужно откладывать ежемесячно, чтобы достичь пенсионных целей в разном возрасте.",
+              "keyConcepts": [
+                "сила сложного роста",
+                "калькуляторы пенсионных накоплений",
+                "правило вывода 4%",
+                "влияние инфляции на пенсию",
+                "раннее начало vs догоняющие взносы"
+              ]
+            },
+            "zh": {
+              "name": "复利增长与退休计算",
+              "description": "体验复利增长在数十年中的惊人力量，学习计算在不同年龄段达到退休目标所需的每月储蓄金额。",
+              "keyConcepts": [
+                "复利增长的力量",
+                "退休储蓄计算器",
+                "4%提取法则",
+                "通胀对退休的影响",
+                "早起步与后追赶"
+              ]
+            },
+            "es": {
+              "name": "Crecimiento compuesto y cálculos de jubilación",
+              "description": "Observe el extraordinario poder del crecimiento compuesto a lo largo de décadas y aprenda a calcular cuánto necesita ahorrar mensualmente para alcanzar sus metas de jubilación a diferentes edades",
+              "keyConcepts": [
+                "poder del crecimiento compuesto",
+                "calculadoras de ahorro jubilatorio",
+                "regla del retiro del 4%",
+                "impacto de la inflación en la jubilación",
+                "empezar temprano vs ponerse al día"
+              ]
+            },
+            "de": {
+              "name": "Zinseszinswachstum und Altersvorsorge-Mathematik",
+              "description": "Erleben Sie die außergewöhnliche Kraft des Zinseszinswachstums über Jahrzehnte und lernen Sie zu berechnen, wie viel Sie monatlich sparen müssen, um Ihre Altersvorsorgeziele in verschiedenem Alter zu erreichen.",
+              "keyConcepts": [
+                "Kraft des Zinseszinswachstums",
+                "Rentenrechner",
+                "4%-Entnahmeregel",
+                "Inflationseinfluss auf die Rente",
+                "früh anfangen vs. aufholen"
+              ]
+            },
+            "fr": {
+              "name": "Croissance composée et calculs de retraite",
+              "description": "Comprenez la puissance des intérêts composés et calculez vos besoins de retraite",
+              "keyConcepts": [
+                "puissance de la croissance composée",
+                "calculateurs d'épargne retraite",
+                "règle de retrait des 4 %",
+                "impact de l'inflation sur la retraite",
+                "commencer tôt vs rattraper"
+              ]
+            },
+            "ja": {
+              "name": "複利成長と退職の計算",
+              "description": "複利の力と退職に必要な資金の計算方法を理解する",
+              "keyConcepts": [
+                "複利成長の力",
+                "退職貯蓄シミュレーター",
+                "4%ルール",
+                "インフレが退職に及ぼす影響",
+                "早期開始と追い上げ"
+              ]
+            },
+            "cs": {
+              "name": "Složené úročení a matematika důchodu",
+              "description": "Naučte se sílu složeného úročení a jak vypočítat, kolik potřebujete naspořit na důchod",
+              "keyConcepts": [
+                "síla složeného růstu",
+                "kalkulačky důchodových úspor",
+                "pravidlo výběru 4 %",
+                "vliv inflace na důchod",
+                "včasný start vs. dohánění"
+              ]
+            },
+            "hi": {
+              "name": "चक्रवृद्धि वृद्धि और सेवानिवृत्ति गणित",
+              "description": "दशकों में चक्रवृद्धि वृद्धि की असाधारण शक्ति देखें और विभिन्न आयु में अपने सेवानिवृत्ति लक्ष्यों तक पहुँचने के लिए मासिक कितना बचत करनी है, इसकी गणना करना सीखें।",
+              "keyConcepts": [
+                "चक्रवृद्धि वृद्धि की शक्ति",
+                "सेवानिवृत्ति बचत कैलकुलेटर",
+                "4% निकासी नियम",
+                "सेवानिवृत्ति पर मुद्रास्फीति प्रभाव",
+                "जल्दी शुरू करना बनाम पकड़ना"
+              ]
+            },
+            "ar": {
+              "name": "النمو المركّب ورياضيات التقاعد",
+              "description": "فهم قوة الفائدة المركّبة وحساب المبالغ اللازمة للتقاعد وأهمية البدء المبكر",
+              "keyConcepts": [
+                "قوة النمو المركب",
+                "حاسبات مدخرات التقاعد",
+                "قاعدة السحب 4٪",
+                "تأثير التضخم على التقاعد",
+                "البدء المبكر مقابل اللحاق"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Power of compound growth",
+            "Retirement savings calculators",
+            "The 4% withdrawal rule",
+            "Inflation impact on retirement",
+            "Starting early vs catching up"
+          ]
+        },
+        {
+          "id": "understanding-income-taxes",
+          "translations": {
+            "en": {
+              "name": "Understanding Income Taxes",
+              "description": "Demystify the tax system by learning how progressive tax brackets work, the difference between marginal and effective tax rates, and the distinction between deductions and credits.",
+              "keyConcepts": [
+                "Progressive tax brackets",
+                "Marginal vs effective tax rate",
+                "Standard vs itemized deductions",
+                "Tax credits vs deductions",
+                "Filing status categories"
+              ]
+            },
+            "ru": {
+              "name": "Основы подоходного налогообложения",
+              "description": "Разберитесь в налоговой системе: узнайте, как работают прогрессивные налоговые ставки, в чём разница между предельной и эффективной ставками и чем отличаются вычеты от налоговых кредитов.",
+              "keyConcepts": [
+                "прогрессивные налоговые ставки",
+                "предельная и эффективная ставка",
+                "стандартный и постатейный вычеты",
+                "налоговые кредиты и вычеты",
+                "категории налогового статуса"
+              ]
+            },
+            "zh": {
+              "name": "理解所得税",
+              "description": "通过学习累进税率的运作方式、边际税率与有效税率的区别，以及扣除额与税收抵免的不同，揭开税收制度的面纱。",
+              "keyConcepts": [
+                "累进税率档次",
+                "边际税率与有效税率",
+                "标准扣除与逐项扣除",
+                "税收抵免与扣除",
+                "报税身份类别"
+              ]
+            },
+            "es": {
+              "name": "Comprensión del impuesto sobre la renta",
+              "description": "Desmitifique el sistema tributario aprendiendo cómo funcionan los tramos impositivos progresivos, la diferencia entre tasas marginales y efectivas, y la distinción entre deducciones y créditos fiscales",
+              "keyConcepts": [
+                "tramos impositivos progresivos",
+                "tasa marginal vs efectiva",
+                "deducción estándar vs detallada",
+                "créditos fiscales vs deducciones",
+                "categorías de estado civil fiscal"
+              ]
+            },
+            "de": {
+              "name": "Einkommensteuer verstehen",
+              "description": "Entmystifizieren Sie das Steuersystem: Erfahren Sie, wie progressive Steuersätze funktionieren, den Unterschied zwischen Grenz- und Effektivsteuersatz und die Unterscheidung zwischen Freibeträgen und Steuerermäßigungen.",
+              "keyConcepts": [
+                "progressive Steuerstufen",
+                "Grenzsteuersatz vs. effektiver Steuersatz",
+                "Standardabzug vs. Einzelabzüge",
+                "Steuergutschriften vs. Abzüge",
+                "Veranlagungskategorien"
+              ]
+            },
+            "fr": {
+              "name": "Comprendre l'impôt sur le revenu",
+              "description": "Apprenez les bases du système fiscal, les tranches d'imposition et les déductions courantes",
+              "keyConcepts": [
+                "tranches d'imposition progressives",
+                "taux marginal vs effectif",
+                "déduction standard vs détaillée",
+                "crédits d'impôt vs déductions",
+                "catégories de déclaration"
+              ]
+            },
+            "ja": {
+              "name": "所得税の理解",
+              "description": "累進課税、課税所得の計算、控除の種類を学ぶ",
+              "keyConcepts": [
+                "累進課税区分",
+                "限界税率と実効税率",
+                "標準控除と項目別控除",
+                "税額控除と所得控除",
+                "申告区分のカテゴリ"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění daním z příjmu",
+              "description": "Pochopte strukturu daní z příjmu, daňové sazby, odpočty a daňové přiznání",
+              "keyConcepts": [
+                "progresivní daňové sazby",
+                "mezní vs. efektivní daňová sazba",
+                "standardní vs. podrobné odpočty",
+                "daňové slevy vs. odpočty",
+                "kategorie daňového statusu"
+              ]
+            },
+            "hi": {
+              "name": "आयकर को समझना",
+              "description": "प्रगतिशील कर ब्रैकेट कैसे काम करते हैं, सीमांत और प्रभावी कर दरों में अंतर, और कटौतियों तथा क्रेडिट के बीच भेद सीखकर कर प्रणाली को सरल बनाएँ।",
+              "keyConcepts": [
+                "प्रगतिशील कर स्लैब",
+                "सीमांत बनाम प्रभावी कर दर",
+                "मानक बनाम मदवार कटौतियाँ",
+                "कर क्रेडिट बनाम कटौतियाँ",
+                "फ़ाइलिंग स्थिति श्रेणियाँ"
+              ]
+            },
+            "ar": {
+              "name": "فهم ضريبة الدخل",
+              "description": "فهم نظام ضريبة الدخل التصاعدي والشرائح الضريبية والخصومات والإعفاءات الأساسية",
+              "keyConcepts": [
+                "شرائح الضريبة التصاعدية",
+                "المعدل الهامشي مقابل الفعلي",
+                "الخصم القياسي مقابل المفصّل",
+                "الائتمانات الضريبية مقابل الخصومات",
+                "فئات حالة التقديم"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Progressive tax brackets",
+            "Marginal vs effective tax rate",
+            "Standard vs itemized deductions",
+            "Tax credits vs deductions",
+            "Filing status categories"
+          ]
+        },
+        {
+          "id": "tax-advantaged-strategies",
+          "translations": {
+            "en": {
+              "name": "Tax-Advantaged Strategies",
+              "description": "Discover legal strategies to reduce your tax bill, including HSAs, 529 education plans, tax-loss harvesting, and the benefits of long-term capital gains treatment.",
+              "keyConcepts": [
+                "Health Savings Accounts (HSA)",
+                "529 education savings plans",
+                "Tax-loss harvesting",
+                "Long-term vs short-term capital gains",
+                "Tax-deferred vs tax-free growth"
+              ]
+            },
+            "ru": {
+              "name": "Стратегии налоговой оптимизации",
+              "description": "Откройте для себя законные стратегии снижения налогов, включая медицинские сберегательные счета, образовательные планы 529, налоговый сбор убытков и преимущества долгосрочного налогообложения прироста капитала.",
+              "keyConcepts": [
+                "медицинские сберегательные счета (HSA)",
+                "план 529 для образования",
+                "сбор налоговых убытков",
+                "долгосрочный и краткосрочный прирост капитала",
+                "отложенный налог vs безналоговый рост"
+              ]
+            },
+            "zh": {
+              "name": "税收优惠策略",
+              "description": "了解合法的减税策略，包括健康储蓄账户、529教育计划、税损收割，以及长期资本利得税率的优势。",
+              "keyConcepts": [
+                "健康储蓄账户 (HSA)",
+                "529教育储蓄计划",
+                "税损收割",
+                "长期与短期资本利得",
+                "延税增长与免税增长"
+              ]
+            },
+            "es": {
+              "name": "Estrategias con ventajas fiscales",
+              "description": "Descubra estrategias legales para reducir su carga impositiva, incluyendo HSA, planes educativos 529, cosecha de pérdidas fiscales y los beneficios del tratamiento de ganancias de capital a largo plazo",
+              "keyConcepts": [
+                "cuentas de ahorro de salud (HSA)",
+                "planes de ahorro educativo 529",
+                "cosecha de pérdidas fiscales",
+                "ganancias de capital a largo vs corto plazo",
+                "crecimiento con impuestos diferidos vs libre"
+              ]
+            },
+            "de": {
+              "name": "Steuerbegünstigte Strategien",
+              "description": "Entdecken Sie legale Strategien zur Senkung Ihrer Steuerlast, darunter Gesundheitssparkonten, Bildungssparpläne, steuerliche Verlustverrechnung und die Vorteile langfristiger Kapitalertragssteuersätze.",
+              "keyConcepts": [
+                "Gesundheitssparkonto (HSA)",
+                "529-Bildungssparpläne",
+                "Tax-Loss Harvesting",
+                "langfristige vs. kurzfristige Kapitalgewinne",
+                "steuerbegünstigtes vs. steuerfreies Wachstum"
+              ]
+            },
+            "fr": {
+              "name": "Stratégies fiscalement avantageuses",
+              "description": "Découvrez les stratégies légales pour optimiser votre charge fiscale",
+              "keyConcepts": [
+                "comptes épargne santé (HSA)",
+                "plans d'épargne éducation 529",
+                "récolte de pertes fiscales",
+                "plus-values à long terme vs court terme",
+                "croissance à impôt différé vs exonérée"
+              ]
+            },
+            "ja": {
+              "name": "税制優遇戦略",
+              "description": "税の繰延べ口座、控除の最大化、投資関連の税務戦略を学ぶ",
+              "keyConcepts": [
+                "医療貯蓄口座 (HSA)",
+                "529教育貯蓄プラン",
+                "タックスロスハーベスティング",
+                "長期と短期のキャピタルゲイン",
+                "課税繰延と非課税の成長"
+              ]
+            },
+            "cs": {
+              "name": "Daňově výhodné strategie",
+              "description": "Prozkoumejte legální strategie pro minimalizaci daňové zátěže a maximalizaci čistého výnosu",
+              "keyConcepts": [
+                "zdravotní spořicí účty (HSA)",
+                "spořicí plány 529 na vzdělání",
+                "sklízení daňových ztrát",
+                "dlouhodobé vs. krátkodobé kapitálové zisky",
+                "odložené zdanění vs. daňově osvobozený růst"
+              ]
+            },
+            "hi": {
+              "name": "कर-लाभप्रद रणनीतियाँ",
+              "description": "HSA, 529 शिक्षा योजनाओं, कर-हानि कटाई और दीर्घकालिक पूँजीगत लाभ उपचार के लाभों सहित अपना कर बिल कम करने की कानूनी रणनीतियाँ खोजें।",
+              "keyConcepts": [
+                "स्वास्थ्य बचत खाते (HSA)",
+                "529 शिक्षा बचत योजनाएँ",
+                "कर-हानि हार्वेस्टिंग",
+                "दीर्घकालिक बनाम अल्पकालिक पूँजी लाभ",
+                "कर-स्थगित बनाम कर-मुक्त वृद्धि"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجيات المزايا الضريبية",
+              "description": "استكشاف الاستراتيجيات القانونية لتقليل العبء الضريبي من خلال الحسابات والاستثمارات ذات المزايا الضريبية",
+              "keyConcepts": [
+                "حسابات التوفير الصحية (HSA)",
+                "خطط التوفير التعليمية 529",
+                "حصاد الخسائر الضريبية",
+                "أرباح رأسمالية طويلة مقابل قصيرة الأجل",
+                "النمو المؤجل ضريبياً مقابل المعفى"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Health Savings Accounts (HSA)",
+            "529 education savings plans",
+            "Tax-loss harvesting",
+            "Long-term vs short-term capital gains",
+            "Tax-deferred vs tax-free growth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insurance-and-risk-management",
+      "translations": {
+        "en": {
+          "name": "Insurance & Risk Management",
+          "description": "Protect your financial well-being by understanding different types of insurance, building an emergency fund, and developing a comprehensive risk management strategy"
+        },
+        "ru": {
+          "name": "Страхование и управление рисками",
+          "description": "Защитите своё финансовое благополучие, разобравшись в различных видах страхования, создав резервный фонд и разработав комплексную стратегию управления рисками"
+        },
+        "zh": {
+          "name": "保险与风险管理",
+          "description": "通过了解不同类型的保险、建立应急基金以及制定全面的风险管理策略来保护您的财务健康"
+        },
+        "es": {
+          "name": "Seguros y gestión de riesgos",
+          "description": "Proteja su bienestar financiero comprendiendo los diferentes tipos de seguros, construyendo un fondo de emergencia y desarrollando una estrategia integral de gestión de riesgos"
+        },
+        "de": {
+          "name": "Versicherungen und Risikomanagement",
+          "description": "Schützen Sie Ihr finanzielles Wohlbefinden, indem Sie verschiedene Versicherungsarten verstehen, einen Notgroschen aufbauen und eine umfassende Risikomanagementstrategie entwickeln"
+        },
+        "fr": {
+          "name": "Assurance et gestion des risques",
+          "description": "Protégez votre patrimoine grâce à des stratégies d'assurance et de gestion des risques appropriées"
+        },
+        "ja": {
+          "name": "保険とリスク管理",
+          "description": "健康保険、生命保険、損害保険、緊急資金、リスク評価を学ぶ"
+        },
+        "cs": {
+          "name": "Pojištění a řízení rizik",
+          "description": "Pochopte roli pojištění v osobních financích a naučte se řídit finanční rizika"
+        },
+        "hi": {
+          "name": "बीमा और जोखिम प्रबंधन",
+          "description": "विभिन्न प्रकार के बीमा को समझकर, आपातकालीन निधि बनाकर, और एक व्यापक जोखिम प्रबंधन रणनीति विकसित करके अपनी वित्तीय भलाई की रक्षा करें"
+        },
+        "ar": {
+          "name": "التأمين وإدارة المخاطر",
+          "description": "افهم أنواع التأمين المختلفة وكيفية حماية نفسك وأسرتك من المخاطر المالية"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "health-and-life-insurance",
+          "translations": {
+            "en": {
+              "name": "Health & Life Insurance",
+              "description": "Understand health insurance plans including HMOs, PPOs, and high-deductible plans. Learn how life insurance — both term and whole — protects your family's financial future.",
+              "keyConcepts": [
+                "HMO vs PPO plans",
+                "Premiums, deductibles, and copays",
+                "Term vs whole life insurance",
+                "Coverage amount calculation",
+                "Open enrollment periods"
+              ]
+            },
+            "ru": {
+              "name": "Медицинское и страхование жизни",
+              "description": "Разберитесь в планах медицинского страхования, включая HMO, PPO и планы с высокой франшизой. Узнайте, как страхование жизни — срочное и накопительное — защищает финансовое будущее вашей семьи.",
+              "keyConcepts": [
+                "планы HMO и PPO",
+                "страховые взносы, франшизы и доплаты",
+                "срочное и накопительное страхование жизни",
+                "расчёт суммы покрытия",
+                "периоды открытой записи"
+              ]
+            },
+            "zh": {
+              "name": "健康与人寿保险",
+              "description": "了解健康保险计划，包括HMO、PPO和高免赔额计划。学习人寿保险——定期和终身——如何保护您家庭的财务未来。",
+              "keyConcepts": [
+                "HMO与PPO计划",
+                "保费、免赔额与共付额",
+                "定期与终身人寿保险",
+                "保额计算",
+                "开放注册期"
+              ]
+            },
+            "es": {
+              "name": "Seguros de salud y de vida",
+              "description": "Comprenda los planes de seguro de salud incluyendo HMO, PPO y planes de deducible alto. Aprenda cómo el seguro de vida —temporal y permanente— protege el futuro financiero de su familia",
+              "keyConcepts": [
+                "planes HMO vs PPO",
+                "primas, deducibles y copagos",
+                "seguro temporal vs vitalicio",
+                "cálculo del monto de cobertura",
+                "periodos de inscripción abierta"
+              ]
+            },
+            "de": {
+              "name": "Kranken- und Lebensversicherung",
+              "description": "Verstehen Sie verschiedene Krankenversicherungsmodelle und erfahren Sie, wie Lebensversicherungen — sowohl Risikolebensversicherungen als auch Kapitallebensversicherungen — die finanzielle Zukunft Ihrer Familie schützen.",
+              "keyConcepts": [
+                "HMO- vs. PPO-Pläne",
+                "Prämien, Selbstbeteiligungen und Zuzahlungen",
+                "Risikolebens- vs. Kapitallebensversicherung",
+                "Berechnung der Deckungssumme",
+                "offene Anmeldezeiträume"
+              ]
+            },
+            "fr": {
+              "name": "Assurance santé et assurance vie",
+              "description": "Comprenez les types d'assurance santé et vie et choisissez la couverture adaptée à vos besoins",
+              "keyConcepts": [
+                "plans HMO vs PPO",
+                "primes, franchises et ticket modérateur",
+                "assurance vie temporaire vs entière",
+                "calcul du montant de couverture",
+                "périodes d'inscription ouverte"
+              ]
+            },
+            "ja": {
+              "name": "健康保険と生命保険",
+              "description": "医療保険と生命保険の種類、保障額の決め方を学ぶ",
+              "keyConcepts": [
+                "HMOとPPOプラン",
+                "保険料・免責額・自己負担",
+                "定期保険と終身保険",
+                "保障額の計算",
+                "オープン加入期間"
+              ]
+            },
+            "cs": {
+              "name": "Zdravotní a životní pojištění",
+              "description": "Prozkoumejte typy zdravotního a životního pojištění a jak si vybrat vhodné krytí",
+              "keyConcepts": [
+                "plány HMO vs. PPO",
+                "pojistné, spoluúčast a doplatky",
+                "rizikové vs. kapitálové životní pojištění",
+                "výpočet výše krytí",
+                "období otevřeného přihlášení"
+              ]
+            },
+            "hi": {
+              "name": "स्वास्थ्य और जीवन बीमा",
+              "description": "HMO, PPO और उच्च-कटौती योग्य योजनाओं सहित स्वास्थ्य बीमा योजनाओं को समझें। जानें कि जीवन बीमा — अवधि और संपूर्ण दोनों — आपके परिवार के वित्तीय भविष्य की कैसे रक्षा करता है।",
+              "keyConcepts": [
+                "HMO बनाम PPO योजनाएँ",
+                "प्रीमियम, कटौती और सह-भुगतान",
+                "सावधि बनाम संपूर्ण जीवन बीमा",
+                "कवरेज राशि गणना",
+                "खुली नामांकन अवधि"
+              ]
+            },
+            "ar": {
+              "name": "التأمين الصحي والتأمين على الحياة",
+              "description": "فهم أنواع التأمين الصحي والتأمين على الحياة وكيفية اختيار التغطية المناسبة لاحتياجاتك",
+              "keyConcepts": [
+                "خطط HMO مقابل PPO",
+                "الأقساط والخصومات والمدفوعات المشتركة",
+                "تأمين الحياة المؤقت مقابل الكامل",
+                "حساب مبلغ التغطية",
+                "فترات التسجيل المفتوح"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "HMO vs PPO plans",
+            "Premiums, deductibles, and copays",
+            "Term vs whole life insurance",
+            "Coverage amount calculation",
+            "Open enrollment periods"
+          ]
+        },
+        {
+          "id": "auto-and-property-insurance",
+          "translations": {
+            "en": {
+              "name": "Auto & Property Insurance",
+              "description": "Learn the essentials of auto insurance coverage including liability, collision, and comprehensive. Understand renters and homeowners insurance and how to choose appropriate coverage levels.",
+              "keyConcepts": [
+                "Liability coverage",
+                "Collision vs comprehensive",
+                "Renters insurance essentials",
+                "Homeowners insurance",
+                "Umbrella insurance policies"
+              ]
+            },
+            "ru": {
+              "name": "Автострахование и страхование имущества",
+              "description": "Изучите основы автострахования, включая ответственность, столкновение и комплексное покрытие. Разберитесь в страховании арендаторов и домовладельцев и узнайте, как выбрать подходящий уровень покрытия.",
+              "keyConcepts": [
+                "страхование ответственности",
+                "страхование от столкновения и полное",
+                "основы страхования арендаторов",
+                "страхование домовладельцев",
+                "зонтичное страхование"
+              ]
+            },
+            "zh": {
+              "name": "汽车与财产保险",
+              "description": "学习汽车保险的基本知识，包括责任险、碰撞险和综合险。了解租房者和房主保险，以及如何选择适当的保障水平。",
+              "keyConcepts": [
+                "责任险",
+                "碰撞险与综合险",
+                "租房保险要点",
+                "房屋保险",
+                "伞式保险"
+              ]
+            },
+            "es": {
+              "name": "Seguro de auto y de propiedad",
+              "description": "Aprenda los fundamentos de la cobertura de seguro de auto, incluyendo responsabilidad civil, colisión y cobertura integral. Comprenda el seguro de inquilinos y propietarios y cómo elegir niveles de cobertura apropiados",
+              "keyConcepts": [
+                "cobertura de responsabilidad",
+                "cobertura por colisión vs integral",
+                "seguro esencial de inquilinos",
+                "seguro de propietarios",
+                "pólizas paraguas"
+              ]
+            },
+            "de": {
+              "name": "Kfz- und Sachversicherung",
+              "description": "Erlernen Sie die Grundlagen der Kfz-Versicherung einschließlich Haftpflicht-, Teil- und Vollkasko. Verstehen Sie Mieter- und Wohngebäudeversicherungen und wie Sie den passenden Versicherungsschutz wählen.",
+              "keyConcepts": [
+                "Haftpflichtversicherung",
+                "Kasko- vs. Vollkaskoversicherung",
+                "Grundlagen der Mietversicherung",
+                "Wohngebäudeversicherung",
+                "Regenschirm-Versicherung"
+              ]
+            },
+            "fr": {
+              "name": "Assurance automobile et habitation",
+              "description": "Évaluez vos besoins en assurance automobile et habitation et comprenez les garanties disponibles",
+              "keyConcepts": [
+                "assurance responsabilité civile",
+                "collision vs tous risques",
+                "assurance locataire essentielle",
+                "assurance propriétaire",
+                "assurance parapluie"
+              ]
+            },
+            "ja": {
+              "name": "自動車保険と住宅保険",
+              "description": "自動車保険と住宅保険の仕組み、補償内容を理解する",
+              "keyConcepts": [
+                "賠償責任保険",
+                "衝突保険と総合保険",
+                "借家人保険の基本",
+                "住宅保険",
+                "アンブレラ保険"
+              ]
+            },
+            "cs": {
+              "name": "Pojištění vozidel a majetku",
+              "description": "Pochopte pojištění automobilů a nemovitostí, typy krytí a jak minimalizovat náklady",
+              "keyConcepts": [
+                "pojištění odpovědnosti",
+                "pojištění srážky vs. havarijní",
+                "základy pojištění nájemníků",
+                "pojištění majitelů domů",
+                "zastřešující pojistka"
+              ]
+            },
+            "hi": {
+              "name": "वाहन और संपत्ति बीमा",
+              "description": "दायित्व, टक्कर और व्यापक कवरेज सहित वाहन बीमा कवरेज की अनिवार्यताएँ सीखें। किराएदार और गृहस्वामी बीमा समझें और उचित कवरेज स्तर कैसे चुनें।",
+              "keyConcepts": [
+                "देयता कवरेज",
+                "टक्कर बनाम व्यापक बीमा",
+                "किराएदार बीमा मूल बातें",
+                "गृहस्वामी बीमा",
+                "अम्ब्रेला बीमा पॉलिसी"
+              ]
+            },
+            "ar": {
+              "name": "تأمين السيارات والممتلكات",
+              "description": "فهم أنواع تأمين السيارات والممتلكات والتغطيات الأساسية وكيفية تقليل الأقساط",
+              "keyConcepts": [
+                "تغطية المسؤولية",
+                "التصادم مقابل الشامل",
+                "أساسيات تأمين المستأجرين",
+                "تأمين أصحاب المنازل",
+                "بوليصة التأمين الشاملة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Liability coverage",
+            "Collision vs comprehensive",
+            "Renters insurance essentials",
+            "Homeowners insurance",
+            "Umbrella insurance policies"
+          ]
+        },
+        {
+          "id": "emergency-fund-strategy",
+          "translations": {
+            "en": {
+              "name": "Emergency Fund Strategy",
+              "description": "Build a financial safety net by determining the right size for your emergency fund, choosing where to keep it, and creating an actionable savings plan to reach your target.",
+              "keyConcepts": [
+                "Three to six months rule",
+                "High-yield savings accounts",
+                "Automating emergency savings",
+                "When to use emergency funds",
+                "Rebuilding after withdrawals"
+              ]
+            },
+            "ru": {
+              "name": "Стратегия резервного фонда",
+              "description": "Создайте финансовую подушку безопасности: определите оптимальный размер резервного фонда, выберите, где его хранить, и составьте практичный план накопления для достижения цели.",
+              "keyConcepts": [
+                "правило трёх-шести месяцев",
+                "высокодоходные сберегательные счета",
+                "автоматизация аварийных сбережений",
+                "когда использовать резервный фонд",
+                "восстановление после снятия средств"
+              ]
+            },
+            "zh": {
+              "name": "应急基金策略",
+              "description": "通过确定应急基金的合理规模、选择存放位置，并制定可执行的储蓄计划来建立财务安全网。",
+              "keyConcepts": [
+                "三到六个月法则",
+                "高收益储蓄账户",
+                "自动化应急储蓄",
+                "何时使用应急基金",
+                "提取后重建"
+              ]
+            },
+            "es": {
+              "name": "Estrategia de fondo de emergencia",
+              "description": "Construya una red de seguridad financiera determinando el tamaño adecuado de su fondo de emergencia, eligiendo dónde guardarlo y creando un plan de ahorro viable para alcanzar su meta",
+              "keyConcepts": [
+                "regla de tres a seis meses",
+                "cuentas de ahorro de alto rendimiento",
+                "ahorro de emergencia automatizado",
+                "cuándo usar fondos de emergencia",
+                "reconstrucción tras retiros"
+              ]
+            },
+            "de": {
+              "name": "Strategie für den Notgroschen",
+              "description": "Bauen Sie ein finanzielles Sicherheitsnetz auf, indem Sie die richtige Größe Ihres Notgroschens bestimmen, den richtigen Aufbewahrungsort wählen und einen konkreten Sparplan erstellen.",
+              "keyConcepts": [
+                "Drei-bis-Sechs-Monate-Regel",
+                "Hochzinssparkonten",
+                "Automatisierung der Notfallrücklage",
+                "wann den Notfallfonds nutzen",
+                "Wiederaufbau nach Entnahmen"
+              ]
+            },
+            "fr": {
+              "name": "Stratégie de fonds d'urgence",
+              "description": "Constituez et gérez un fonds d'urgence pour faire face aux imprévus financiers",
+              "keyConcepts": [
+                "règle de trois à six mois",
+                "comptes d'épargne à haut rendement",
+                "automatisation de l'épargne d'urgence",
+                "quand utiliser le fonds d'urgence",
+                "reconstitution après retraits"
+              ]
+            },
+            "ja": {
+              "name": "緊急資金の戦略",
+              "description": "緊急資金の適切な規模と積み立て方法を学ぶ",
+              "keyConcepts": [
+                "3〜6か月分ルール",
+                "高利回り貯蓄口座",
+                "緊急貯蓄の自動化",
+                "緊急資金の使いどき",
+                "引出し後の再構築"
+              ]
+            },
+            "cs": {
+              "name": "Strategie krizového fondu",
+              "description": "Naučte se vybudovat a udržovat krizový fond jako finanční záchrannou síť pro neočekávané výdaje",
+              "keyConcepts": [
+                "pravidlo tří až šesti měsíců",
+                "vysokoúročené spořicí účty",
+                "automatizace nouzových úspor",
+                "kdy použít nouzový fond",
+                "obnova po výběrech"
+              ]
+            },
+            "hi": {
+              "name": "आपातकालीन निधि रणनीति",
+              "description": "अपनी आपातकालीन निधि का सही आकार निर्धारित करके, इसे कहाँ रखना है यह चुनकर, और अपने लक्ष्य तक पहुँचने के लिए एक कार्यशील बचत योजना बनाकर वित्तीय सुरक्षा जाल बनाएँ।",
+              "keyConcepts": [
+                "तीन से छह महीने का नियम",
+                "उच्च-प्रतिफल बचत खाते",
+                "आपातकालीन बचत स्वचालन",
+                "आपातकालीन निधि कब उपयोग करें",
+                "निकासी के बाद पुनर्निर्माण"
+              ]
+            },
+            "ar": {
+              "name": "استراتيجية صندوق الطوارئ",
+              "description": "بناء وإدارة صندوق طوارئ يكفي لتغطية النفقات الأساسية لثلاثة إلى ستة أشهر",
+              "keyConcepts": [
+                "قاعدة ثلاثة إلى ستة أشهر",
+                "حسابات التوفير عالية العائد",
+                "أتمتة مدخرات الطوارئ",
+                "متى تستخدم صندوق الطوارئ",
+                "إعادة البناء بعد السحب"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Three to six months rule",
+            "High-yield savings accounts",
+            "Automating emergency savings",
+            "When to use emergency funds",
+            "Rebuilding after withdrawals"
+          ]
+        },
+        {
+          "id": "risk-assessment-and-liability",
+          "translations": {
+            "en": {
+              "name": "Risk Assessment & Liability",
+              "description": "Learn to evaluate your personal risk exposure, understand the concept of liability, and make informed decisions about which risks to insure, retain, or avoid entirely.",
+              "keyConcepts": [
+                "Personal risk exposure",
+                "Insure, retain, or avoid",
+                "Liability protection",
+                "Cost-benefit analysis of insurance",
+                "Self-insurance thresholds"
+              ]
+            },
+            "ru": {
+              "name": "Оценка рисков и ответственность",
+              "description": "Научитесь оценивать личную подверженность рискам, поймите концепцию ответственности и принимайте обоснованные решения о том, какие риски страховать, принимать или избегать полностью.",
+              "keyConcepts": [
+                "личная подверженность риску",
+                "страховать, удерживать или избегать",
+                "защита от ответственности",
+                "анализ затрат и выгод страхования",
+                "пороги самострахования"
+              ]
+            },
+            "zh": {
+              "name": "风险评估与责任",
+              "description": "学习评估个人风险敞口，理解责任的概念，并就哪些风险应该投保、自留或完全规避做出明智决策。",
+              "keyConcepts": [
+                "个人风险暴露",
+                "投保、自留或规避",
+                "责任保护",
+                "保险成本效益分析",
+                "自我保险门槛"
+              ]
+            },
+            "es": {
+              "name": "Evaluación de riesgos y responsabilidad",
+              "description": "Aprenda a evaluar su exposición personal al riesgo, comprenda el concepto de responsabilidad y tome decisiones informadas sobre qué riesgos asegurar, retener o evitar por completo",
+              "keyConcepts": [
+                "exposición al riesgo personal",
+                "asegurar, retener o evitar",
+                "protección de responsabilidad",
+                "análisis costo-beneficio del seguro",
+                "umbrales de autoseguro"
+              ]
+            },
+            "de": {
+              "name": "Risikobewertung und Haftung",
+              "description": "Lernen Sie, Ihre persönliche Risikoexposition einzuschätzen, verstehen Sie das Konzept der Haftung und treffen Sie fundierte Entscheidungen darüber, welche Risiken zu versichern, zu tragen oder ganz zu vermeiden sind.",
+              "keyConcepts": [
+                "persönliche Risikobelastung",
+                "versichern, behalten oder vermeiden",
+                "Haftungsschutz",
+                "Kosten-Nutzen-Analyse der Versicherung",
+                "Selbstversicherungsschwellen"
+              ]
+            },
+            "fr": {
+              "name": "Évaluation des risques et responsabilité",
+              "description": "Évaluez vos risques financiers personnels et protégez-vous contre les responsabilités potentielles",
+              "keyConcepts": [
+                "exposition personnelle au risque",
+                "assurer, conserver ou éviter",
+                "protection de responsabilité",
+                "analyse coût-bénéfice de l'assurance",
+                "seuils d'auto-assurance"
+              ]
+            },
+            "ja": {
+              "name": "リスク評価と賠償責任",
+              "description": "個人のリスク評価と賠償責任への備えを理解する",
+              "keyConcepts": [
+                "個人のリスクエクスポージャー",
+                "保険・保有・回避",
+                "賠償責任からの保護",
+                "保険の費用対効果分析",
+                "自家保険の閾値"
+              ]
+            },
+            "cs": {
+              "name": "Hodnocení rizik a odpovědnost",
+              "description": "Analyzujte osobní finanční rizika a pochopte pojmy odpovědnosti a ochrany majetku",
+              "keyConcepts": [
+                "osobní rizikové expozice",
+                "pojistit, zadržet nebo vyhnout se",
+                "ochrana před odpovědností",
+                "analýza nákladů a přínosů pojištění",
+                "prahy samopojištění"
+              ]
+            },
+            "hi": {
+              "name": "जोखिम मूल्यांकन और दायित्व",
+              "description": "अपने व्यक्तिगत जोखिम जोखिम का मूल्यांकन करना सीखें, दायित्व की अवधारणा समझें, और कौन से जोखिमों का बीमा करना, धारण करना या पूरी तरह से बचना है, इसके बारे में सूचित निर्णय लें।",
+              "keyConcepts": [
+                "व्यक्तिगत जोखिम एक्सपोज़र",
+                "बीमा करें, बनाए रखें या बचें",
+                "देयता सुरक्षा",
+                "बीमा का लागत-लाभ विश्लेषण",
+                "स्व-बीमा सीमाएँ"
+              ]
+            },
+            "ar": {
+              "name": "تقييم المخاطر والمسؤولية",
+              "description": "تقييم المخاطر المالية الشخصية وفهم المسؤولية القانونية وأهمية الحماية التأمينية الشاملة",
+              "keyConcepts": [
+                "التعرض الشخصي للمخاطر",
+                "التأمين أو الاحتفاظ أو التجنب",
+                "حماية المسؤولية",
+                "تحليل تكلفة-عائد التأمين",
+                "عتبات التأمين الذاتي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Personal risk exposure",
+            "Insure, retain, or avoid",
+            "Liability protection",
+            "Cost-benefit analysis of insurance",
+            "Self-insurance thresholds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real-estate-and-wealth-building",
+      "translations": {
+        "en": {
+          "name": "Real Estate & Wealth Building",
+          "description": "Explore real estate as a path to wealth, make informed decisions about renting versus buying, understand mortgages, and learn the principles of long-term wealth accumulation and estate planning"
+        },
+        "ru": {
+          "name": "Недвижимость и накопление капитала",
+          "description": "Изучите недвижимость как путь к богатству, принимайте обоснованные решения об аренде или покупке, разберитесь в ипотеке и освойте принципы долгосрочного накопления капитала и планирования наследства"
+        },
+        "zh": {
+          "name": "房地产与财富积累",
+          "description": "探索房地产作为财富积累的途径，在租房与购房之间做出明智决策，理解抵押贷款，学习长期财富积累和遗产规划的原则"
+        },
+        "es": {
+          "name": "Bienes raíces y acumulación de patrimonio",
+          "description": "Explore los bienes raíces como camino hacia el patrimonio, tome decisiones informadas sobre alquilar o comprar, comprenda las hipotecas y aprenda los principios de acumulación de riqueza a largo plazo y planificación patrimonial"
+        },
+        "de": {
+          "name": "Immobilien und Vermögensaufbau",
+          "description": "Erkunden Sie Immobilien als Weg zum Vermögen, treffen Sie fundierte Entscheidungen über Mieten oder Kaufen, verstehen Sie Hypotheken und erlernen Sie die Prinzipien des langfristigen Vermögensaufbaus und der Nachlassplanung"
+        },
+        "fr": {
+          "name": "Immobilier et constitution de patrimoine",
+          "description": "Explorez les stratégies immobilières et de constitution de patrimoine à long terme"
+        },
+        "ja": {
+          "name": "不動産と資産形成",
+          "description": "住宅ローン、賃貸と購入の比較、不動産投資、遺産計画を学ぶ"
+        },
+        "cs": {
+          "name": "Nemovitosti a budování majetku",
+          "description": "Studujte hypotéky, rozhodování mezi nájmem a vlastnictvím, investice do nemovitostí a plánování dědictví"
+        },
+        "hi": {
+          "name": "रियल एस्टेट और धन निर्माण",
+          "description": "धन के मार्ग के रूप में रियल एस्टेट का अन्वेषण करें, किराए पर लेने बनाम खरीदने के बारे में सूचित निर्णय लें, बंधक को समझें, और दीर्घकालिक धन संचय तथा संपदा नियोजन के सिद्धांत सीखें"
+        },
+        "ar": {
+          "name": "العقارات وبناء الثروة",
+          "description": "فهم دور العقارات في بناء الثروة واستراتيجيات الشراء والاستثمار العقاري والتخطيط للإرث"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "mortgages-and-home-buying",
+          "translations": {
+            "en": {
+              "name": "Mortgages & Home Buying",
+              "description": "Navigate the home-buying process from pre-approval to closing. Understand mortgage types, down payments, closing costs, and how to determine how much house you can truly afford.",
+              "keyConcepts": [
+                "Fixed-rate vs adjustable-rate mortgages",
+                "Down payment requirements",
+                "Closing costs breakdown",
+                "Mortgage pre-approval process",
+                "Debt-to-income ratio"
+              ]
+            },
+            "ru": {
+              "name": "Ипотека и покупка жилья",
+              "description": "Пройдите путь покупки жилья от предварительного одобрения до закрытия сделки. Разберитесь в видах ипотеки, первоначальном взносе, расходах на оформление и в том, какое жильё вы реально можете себе позволить.",
+              "keyConcepts": [
+                "ипотека с фиксированной и плавающей ставкой",
+                "требования к первоначальному взносу",
+                "структура расходов на закрытие сделки",
+                "предварительное одобрение ипотеки",
+                "соотношение долга к доходу"
+              ]
+            },
+            "zh": {
+              "name": "抵押贷款与购房",
+              "description": "从预批准到交割，全面了解购房流程。理解抵押贷款类型、首付、交割费用，以及如何确定您真正能负担的房价。",
+              "keyConcepts": [
+                "固定利率与浮动利率抵押贷款",
+                "首付要求",
+                "交割费用明细",
+                "抵押贷款预批流程",
+                "负债收入比"
+              ]
+            },
+            "es": {
+              "name": "Hipotecas y compra de vivienda",
+              "description": "Navegue el proceso de compra de vivienda desde la preaprobación hasta el cierre. Comprenda los tipos de hipoteca, los enganches, los costos de cierre y cómo determinar cuánta vivienda realmente puede pagar",
+              "keyConcepts": [
+                "hipotecas de tasa fija vs ajustable",
+                "requisitos de enganche",
+                "desglose de costos de cierre",
+                "preaprobación hipotecaria",
+                "relación deuda-ingreso"
+              ]
+            },
+            "de": {
+              "name": "Hypotheken und Immobilienkauf",
+              "description": "Navigieren Sie durch den Hauskaufprozess von der Vorabgenehmigung bis zum Abschluss. Verstehen Sie Hypothekenarten, Anzahlungen, Nebenkosten und wie Sie bestimmen, welche Immobilie Sie sich wirklich leisten können.",
+              "keyConcepts": [
+                "Festzins- vs. variable Hypothek",
+                "Eigenkapitalanforderungen",
+                "Aufschlüsselung der Abschlusskosten",
+                "Hypothekenvorabgenehmigung",
+                "Schulden-Einkommen-Verhältnis"
+              ]
+            },
+            "fr": {
+              "name": "Prêts hypothécaires et achat immobilier",
+              "description": "Comprenez le processus d'achat immobilier, les types de prêts hypothécaires et les coûts associés",
+              "keyConcepts": [
+                "hypothèque à taux fixe vs variable",
+                "exigences d'apport personnel",
+                "détail des frais de clôture",
+                "pré-approbation hypothécaire",
+                "ratio dette/revenu"
+              ]
+            },
+            "ja": {
+              "name": "住宅ローンと住宅購入",
+              "description": "住宅ローンの種類、頭金、住宅購入プロセスを学ぶ",
+              "keyConcepts": [
+                "固定金利型と変動金利型住宅ローン",
+                "頭金の要件",
+                "クロージングコストの内訳",
+                "住宅ローンの事前承認プロセス",
+                "負債対収入比率"
+              ]
+            },
+            "cs": {
+              "name": "Hypotéky a koupě bydlení",
+              "description": "Pochopte proces koupě nemovitosti, typy hypoték a jak se připravit na financování bydlení",
+              "keyConcepts": [
+                "hypotéka s fixní vs. variabilní sazbou",
+                "požadavky na zálohu",
+                "přehled uzavíracích nákladů",
+                "předschválení hypotéky",
+                "poměr dluhu k příjmu"
+              ]
+            },
+            "hi": {
+              "name": "बंधक और घर खरीदना",
+              "description": "पूर्व-अनुमोदन से समापन तक घर खरीदने की प्रक्रिया को समझें। बंधक प्रकार, डाउन पेमेंट, समापन लागत और यह निर्धारित करना सीखें कि आप वास्तव में कितना घर वहन कर सकते हैं।",
+              "keyConcepts": [
+                "स्थिर दर बनाम समायोज्य दर बंधक",
+                "डाउन पेमेंट आवश्यकताएँ",
+                "क्लोज़िंग लागत विवरण",
+                "बंधक पूर्व-अनुमोदन प्रक्रिया",
+                "ऋण-आय अनुपात"
+              ]
+            },
+            "ar": {
+              "name": "الرهن العقاري وشراء المنزل",
+              "description": "فهم أنواع الرهن العقاري وعملية شراء المنزل والتكاليف المرتبطة بها",
+              "keyConcepts": [
+                "الرهن العقاري الثابت مقابل المتغير",
+                "متطلبات الدفعة الأولى",
+                "تفصيل تكاليف الإغلاق",
+                "عملية الموافقة المسبقة",
+                "نسبة الدين إلى الدخل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Fixed-rate vs adjustable-rate mortgages",
+            "Down payment requirements",
+            "Closing costs breakdown",
+            "Mortgage pre-approval process",
+            "Debt-to-income ratio"
+          ]
+        },
+        {
+          "id": "renting-vs-buying-analysis",
+          "translations": {
+            "en": {
+              "name": "Renting vs Buying Analysis",
+              "description": "Analyze the true costs and benefits of renting versus owning a home. Learn to use the price-to-rent ratio and break-even analysis to make the right housing decision for your situation.",
+              "keyConcepts": [
+                "Price-to-rent ratio",
+                "Break-even analysis",
+                "Hidden costs of homeownership",
+                "Opportunity cost of down payment",
+                "Housing as investment vs expense"
+              ]
+            },
+            "ru": {
+              "name": "Аренда или покупка: анализ",
+              "description": "Проанализируйте реальные затраты и преимущества аренды по сравнению с владением жильём. Научитесь использовать коэффициент цена/аренда и анализ точки безубыточности для принятия верного жилищного решения.",
+              "keyConcepts": [
+                "соотношение цены к аренде",
+                "анализ точки безубыточности",
+                "скрытые расходы на владение жильём",
+                "альтернативная стоимость первоначального взноса",
+                "жильё как инвестиция и как расход"
+              ]
+            },
+            "zh": {
+              "name": "租房与买房分析",
+              "description": "分析租房与买房的真实成本和收益。学习使用房价租金比和盈亏平衡分析，为您的具体情况做出正确的住房决策。",
+              "keyConcepts": [
+                "房价租金比",
+                "盈亏平衡分析",
+                "购房隐性成本",
+                "首付的机会成本",
+                "住房作为投资还是消费"
+              ]
+            },
+            "es": {
+              "name": "Análisis de alquilar vs. comprar",
+              "description": "Analice los costos y beneficios reales de alquilar frente a ser propietario. Aprenda a usar el ratio precio-alquiler y el análisis de punto de equilibrio para tomar la decisión de vivienda correcta para su situación",
+              "keyConcepts": [
+                "relación precio-alquiler",
+                "análisis de punto de equilibrio",
+                "costos ocultos de ser propietario",
+                "costo de oportunidad del enganche",
+                "vivienda como inversión vs gasto"
+              ]
+            },
+            "de": {
+              "name": "Mieten vs. Kaufen: Analyse",
+              "description": "Analysieren Sie die tatsächlichen Kosten und Vorteile des Mietens gegenüber dem Eigentum. Lernen Sie, das Preis-Miet-Verhältnis und die Break-even-Analyse zu nutzen, um die richtige Wohnentscheidung zu treffen.",
+              "keyConcepts": [
+                "Preis-Miet-Verhältnis",
+                "Break-even-Analyse",
+                "versteckte Kosten des Eigenheims",
+                "Opportunitätskosten der Anzahlung",
+                "Wohnen als Investition vs. Ausgabe"
+              ]
+            },
+            "fr": {
+              "name": "Analyse location vs achat",
+              "description": "Comparez les avantages financiers de la location et de l'achat pour prendre une décision éclairée",
+              "keyConcepts": [
+                "ratio prix/loyer",
+                "analyse du seuil de rentabilité",
+                "coûts cachés de la propriété",
+                "coût d'opportunité de l'apport",
+                "logement comme investissement vs dépense"
+              ]
+            },
+            "ja": {
+              "name": "賃貸と購入の比較分析",
+              "description": "賃貸と購入の財務的な比較と意思決定の枠組みを学ぶ",
+              "keyConcepts": [
+                "価格対家賃比率",
+                "損益分岐点分析",
+                "持ち家の隠れたコスト",
+                "頭金の機会費用",
+                "住宅は投資か支出か"
+              ]
+            },
+            "cs": {
+              "name": "Analýza nájmu versus koupě",
+              "description": "Porovnejte finanční aspekty nájemního a vlastnického bydlení pro informované rozhodnutí",
+              "keyConcepts": [
+                "poměr ceny k nájmu",
+                "analýza bodu zvratu",
+                "skryté náklady vlastnictví",
+                "náklady příležitosti zálohy",
+                "bydlení jako investice vs. výdaj"
+              ]
+            },
+            "hi": {
+              "name": "किराये बनाम खरीदारी विश्लेषण",
+              "description": "घर किराये पर लेने बनाम स्वामित्व की वास्तविक लागतों और लाभों का विश्लेषण करें। अपनी स्थिति के लिए सही आवास निर्णय लेने के लिए मूल्य-से-किराया अनुपात और ब्रेक-ईवन विश्लेषण का उपयोग करना सीखें।",
+              "keyConcepts": [
+                "मूल्य-किराया अनुपात",
+                "समतुल्य बिंदु विश्लेषण",
+                "गृह स्वामित्व की छिपी लागतें",
+                "डाउन पेमेंट की अवसर लागत",
+                "निवेश बनाम व्यय के रूप में आवास"
+              ]
+            },
+            "ar": {
+              "name": "تحليل الإيجار مقابل الشراء",
+              "description": "مقارنة التكاليف والفوائد المالية طويلة الأجل للإيجار مقابل شراء المسكن",
+              "keyConcepts": [
+                "نسبة السعر إلى الإيجار",
+                "تحليل نقطة التعادل",
+                "التكاليف الخفية لملكية المنزل",
+                "تكلفة الفرصة للدفعة الأولى",
+                "السكن كاستثمار مقابل مصروف"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Price-to-rent ratio",
+            "Break-even analysis",
+            "Hidden costs of homeownership",
+            "Opportunity cost of down payment",
+            "Housing as investment vs expense"
+          ]
+        },
+        {
+          "id": "real-estate-investing-basics",
+          "translations": {
+            "en": {
+              "name": "Real Estate Investing Basics",
+              "description": "Explore real estate investment options beyond your primary home, including rental properties, REITs, and real estate crowdfunding platforms, along with the key metrics investors use.",
+              "keyConcepts": [
+                "Rental property cash flow",
+                "Real Estate Investment Trusts (REITs)",
+                "Cap rate and cash-on-cash return",
+                "Real estate crowdfunding",
+                "Leverage in real estate"
+              ]
+            },
+            "ru": {
+              "name": "Основы инвестирования в недвижимость",
+              "description": "Изучите варианты инвестиций в недвижимость помимо основного жилья, включая арендную недвижимость, REIT и краудфандинговые платформы, а также ключевые показатели, используемые инвесторами.",
+              "keyConcepts": [
+                "денежный поток от аренды",
+                "фонды недвижимости (REIT)",
+                "ставка капитализации и доход на вложения",
+                "краудфандинг недвижимости",
+                "леверидж в недвижимости"
+              ]
+            },
+            "zh": {
+              "name": "房地产投资基础",
+              "description": "探索自住房以外的房地产投资选择，包括出租物业、房地产投资信托基金和房地产众筹平台，以及投资者使用的关键指标。",
+              "keyConcepts": [
+                "租赁物业现金流",
+                "房地产投资信托 (REITs)",
+                "资本化率与现金回报率",
+                "房地产众筹",
+                "房地产杠杆"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de inversión inmobiliaria",
+              "description": "Explore opciones de inversión inmobiliaria más allá de su vivienda principal, incluyendo propiedades de alquiler, REIT y plataformas de crowdfunding inmobiliario, junto con las métricas clave que usan los inversores",
+              "keyConcepts": [
+                "flujo de caja de propiedades de alquiler",
+                "fondos de inversión inmobiliaria (REIT)",
+                "tasa de capitalización y rendimiento efectivo",
+                "crowdfunding inmobiliario",
+                "apalancamiento inmobiliario"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Immobilieninvestition",
+              "description": "Erkunden Sie Immobilienanlageoptionen jenseits des Eigenheims, darunter Mietobjekte, REITs und Immobilien-Crowdfunding-Plattformen sowie die wichtigsten Kennzahlen für Investoren.",
+              "keyConcepts": [
+                "Cashflow aus Mietobjekten",
+                "Immobilieninvestmentfonds (REITs)",
+                "Kapitalisierungsrate und Cash-on-Cash-Rendite",
+                "Immobilien-Crowdfunding",
+                "Hebelwirkung bei Immobilien"
+              ]
+            },
+            "fr": {
+              "name": "Bases de l'investissement immobilier",
+              "description": "Découvrez les fondamentaux de l'investissement immobilier : location, plus-value et SCPI",
+              "keyConcepts": [
+                "flux de trésorerie locatif",
+                "sociétés d'investissement immobilier (REIT)",
+                "taux de capitalisation et rendement sur fonds propres",
+                "financement participatif immobilier",
+                "effet de levier immobilier"
+              ]
+            },
+            "ja": {
+              "name": "不動産投資の基礎",
+              "description": "賃貸物件、REIT、不動産投資の基本的な手法を学ぶ",
+              "keyConcepts": [
+                "賃貸物件のキャッシュフロー",
+                "不動産投資信託 (REITs)",
+                "キャップレートとキャッシュオンキャッシュリターン",
+                "不動産クラウドファンディング",
+                "不動産レバレッジ"
+              ]
+            },
+            "cs": {
+              "name": "Základy investování do nemovitostí",
+              "description": "Prozkoumejte investiční strategie v oblasti nemovitostí a jejich potenciální přínosy a rizika",
+              "keyConcepts": [
+                "peněžní tok z pronájmu",
+                "realitní investiční fondy (REITs)",
+                "kapitalizační míra a hotovostní výnos",
+                "crowdfunding nemovitostí",
+                "pákový efekt v nemovitostech"
+              ]
+            },
+            "hi": {
+              "name": "रियल एस्टेट निवेश की मूल बातें",
+              "description": "किराये की संपत्ति, REIT और रियल एस्टेट क्राउडफंडिंग प्लेटफ़ॉर्म सहित अपने प्राथमिक आवास से परे रियल एस्टेट निवेश विकल्पों का अन्वेषण करें, साथ ही निवेशकों द्वारा उपयोग किए जाने वाले प्रमुख मापदंडों को जानें।",
+              "keyConcepts": [
+                "किराये की संपत्ति नकदी प्रवाह",
+                "रियल एस्टेट निवेश ट्रस्ट (REITs)",
+                "कैप रेट और कैश-ऑन-कैश रिटर्न",
+                "रियल एस्टेट क्राउडफ़ंडिंग",
+                "रियल एस्टेट में लीवरेज"
+              ]
+            },
+            "ar": {
+              "name": "أساسيات الاستثمار العقاري",
+              "description": "تعلّم أساسيات الاستثمار في العقارات بما في ذلك التقييم والتمويل وإدارة العائد",
+              "keyConcepts": [
+                "التدفق النقدي من العقار المؤجر",
+                "صناديق الاستثمار العقاري (REITs)",
+                "معدل الرسملة والعائد النقدي",
+                "التمويل الجماعي العقاري",
+                "الرافعة المالية في العقارات"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Rental property cash flow",
+            "Real Estate Investment Trusts (REITs)",
+            "Cap rate and cash-on-cash return",
+            "Real estate crowdfunding",
+            "Leverage in real estate"
+          ]
+        },
+        {
+          "id": "estate-planning-and-net-worth",
+          "translations": {
+            "en": {
+              "name": "Estate Planning & Net Worth",
+              "description": "Learn the fundamentals of estate planning including wills, trusts, and beneficiary designations. Understand how to track and grow your net worth as the ultimate measure of financial health.",
+              "keyConcepts": [
+                "Wills and trusts",
+                "Beneficiary designations",
+                "Power of attorney",
+                "Net worth tracking",
+                "Wealth building milestones"
+              ]
+            },
+            "ru": {
+              "name": "Планирование наследства и чистый капитал",
+              "description": "Изучите основы планирования наследства, включая завещания, трасты и назначение бенефициаров. Поймите, как отслеживать и наращивать чистый капитал как главный показатель финансового здоровья.",
+              "keyConcepts": [
+                "завещания и трасты",
+                "назначение бенефициаров",
+                "доверенность",
+                "отслеживание чистой стоимости",
+                "вехи накопления богатства"
+              ]
+            },
+            "zh": {
+              "name": "遗产规划与净资产",
+              "description": "学习遗产规划的基础知识，包括遗嘱、信托和受益人指定。了解如何追踪和增长净资产——衡量财务健康的终极指标。",
+              "keyConcepts": [
+                "遗嘱与信托",
+                "受益人指定",
+                "授权委托书",
+                "净资产追踪",
+                "财富积累里程碑"
+              ]
+            },
+            "es": {
+              "name": "Planificación patrimonial y patrimonio neto",
+              "description": "Aprenda los fundamentos de la planificación patrimonial, incluyendo testamentos, fideicomisos y designaciones de beneficiarios. Comprenda cómo rastrear y hacer crecer su patrimonio neto como la medida definitiva de salud financiera",
+              "keyConcepts": [
+                "testamentos y fideicomisos",
+                "designación de beneficiarios",
+                "poder notarial",
+                "seguimiento del patrimonio neto",
+                "hitos de construcción de riqueza"
+              ]
+            },
+            "de": {
+              "name": "Nachlassplanung und Nettovermögen",
+              "description": "Erlernen Sie die Grundlagen der Nachlassplanung, einschließlich Testamente, Treuhandvermögen und Begünstigtenbestimmungen. Verstehen Sie, wie Sie Ihr Nettovermögen als ultimativen Maßstab finanzieller Gesundheit verfolgen und steigern.",
+              "keyConcepts": [
+                "Testamente und Trusts",
+                "Begünstigtenbestimmung",
+                "Vollmacht",
+                "Nettovermögensverfolgung",
+                "Meilensteine des Vermögensaufbaus"
+              ]
+            },
+            "fr": {
+              "name": "Planification successorale et patrimoine net",
+              "description": "Apprenez les bases de la planification successorale et du suivi de votre patrimoine net",
+              "keyConcepts": [
+                "testaments et fiducies",
+                "désignation des bénéficiaires",
+                "procuration",
+                "suivi de la valeur nette",
+                "étapes de construction patrimoniale"
+              ]
+            },
+            "ja": {
+              "name": "遺産計画と純資産",
+              "description": "遺言、信託、純資産の管理と長期的な資産形成を理解する",
+              "keyConcepts": [
+                "遺言と信託",
+                "受益者の指定",
+                "委任状",
+                "純資産の追跡",
+                "資産形成のマイルストーン"
+              ]
+            },
+            "cs": {
+              "name": "Plánování dědictví a čisté jmění",
+              "description": "Naučte se základy plánování dědictví, ochrany majetku a sledování čistého jmění",
+              "keyConcepts": [
+                "závěti a svěřenské fondy",
+                "určení oprávněných osob",
+                "plná moc",
+                "sledování čistého jmění",
+                "milníky budování bohatství"
+              ]
+            },
+            "hi": {
+              "name": "संपदा नियोजन और निवल संपत्ति",
+              "description": "वसीयत, ट्रस्ट और लाभार्थी पदनाम सहित संपदा नियोजन की मूल बातें सीखें। वित्तीय स्वास्थ्य के अंतिम माप के रूप में अपनी निवल संपत्ति को ट्रैक और बढ़ाना समझें।",
+              "keyConcepts": [
+                "वसीयत और ट्रस्ट",
+                "लाभार्थी पदनाम",
+                "मुख्तारनामा",
+                "निवल संपत्ति ट्रैकिंग",
+                "धन निर्माण के मील के पत्थर"
+              ]
+            },
+            "ar": {
+              "name": "التخطيط للإرث وصافي الثروة",
+              "description": "حساب صافي الثروة ووضع خطة لنقل الأصول والتركة بما يحمي المستفيدين ويقلل الضرائب",
+              "keyConcepts": [
+                "الوصايا والصناديق الائتمانية",
+                "تعيين المستفيدين",
+                "التوكيل الرسمي",
+                "تتبع صافي الثروة",
+                "معالم بناء الثروة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Wills and trusts",
+            "Beneficiary designations",
+            "Power of attorney",
+            "Net worth tracking",
+            "Wealth building milestones"
+          ]
+        }
+      ]
+    }
+  ]
+}

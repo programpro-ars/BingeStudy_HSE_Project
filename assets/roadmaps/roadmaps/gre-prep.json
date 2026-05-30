@@ -1,0 +1,2572 @@
+{
+  "id": "gre-prep",
+  "translations": {
+    "en": {
+      "name": "GRE Prep",
+      "description": "Master the verbal reasoning, quantitative reasoning, and analytical writing skills tested on the GRE General Test"
+    },
+    "ru": {
+      "name": "Подготовка к GRE",
+      "description": "Освойте вербальное мышление, количественные навыки и аналитическое письмо для GRE General Test"
+    },
+    "zh": {
+      "name": "GRE备考",
+      "description": "掌握GRE通用考试中测试的语言推理、定量推理和分析写作技能"
+    },
+    "es": {
+      "name": "Preparación para el GRE",
+      "description": "Domine las habilidades de razonamiento verbal, razonamiento cuantitativo y escritura analítica evaluadas en el GRE General Test"
+    },
+    "de": {
+      "name": "GRE-Vorbereitung",
+      "description": "Beherrschen Sie die verbalen, quantitativen und analytischen Schreibfähigkeiten, die im GRE General Test geprüft werden"
+    },
+    "fr": {
+      "name": "Préparation au GRE",
+      "description": "Maîtrisez le raisonnement verbal, le raisonnement quantitatif et la rédaction analytique évalués au GRE General Test"
+    },
+    "ja": {
+      "name": "GRE対策",
+      "description": "GRE一般テストで問われる言語推論、数量推論、分析的記述のスキルを習得する"
+    },
+    "cs": {
+      "name": "Příprava na GRE",
+      "description": "Osvojte si verbální uvažování, kvantitativní uvažování a analytické psaní testované v GRE General Test"
+    },
+    "hi": {
+      "name": "GRE तैयारी",
+      "description": "GRE परीक्षा में उच्च अंक प्राप्त करने के लिए शाब्दिक तर्क, मात्रात्मक तर्क और विश्लेषणात्मक लेखन कौशल में महारत हासिल करें"
+    },
+    "ar": {
+      "name": "التحضير لاختبار GRE",
+      "description": "إتقان مهارات الاستدلال اللفظي والاستدلال الكمي والكتابة التحليلية المطلوبة في اختبار GRE العام"
+    }
+  },
+  "category": "Exams",
+  "iconEmoji": "🎯",
+  "iconImage": "assets/roadmaps/icons/gre-prep.png",
+  "estimatedHours": 70,
+  "difficulty": "Advanced",
+  "tags": [
+    "GRE",
+    "graduate school",
+    "verbal reasoning",
+    "quantitative reasoning",
+    "analytical writing",
+    "ETS",
+    "test prep"
+  ],
+  "sections": [
+    {
+      "id": "gre-overview",
+      "translations": {
+        "en": {
+          "name": "Test Overview & Format",
+          "description": "Understand the GRE General Test structure, adaptive scoring, and question types across all sections"
+        },
+        "ru": {
+          "name": "Обзор и формат теста",
+          "description": "Разберитесь в структуре GRE, адаптивной оценке и типах вопросов"
+        },
+        "zh": {
+          "name": "考试概览与格式",
+          "description": "了解GRE通用考试结构、自适应评分和各部分题型"
+        },
+        "es": {
+          "name": "Resumen y formato del examen",
+          "description": "Comprenda la estructura del GRE General Test, el sistema de puntuación adaptativa y los tipos de preguntas en todas las secciones"
+        },
+        "de": {
+          "name": "Testüberblick und Format",
+          "description": "Verstehen Sie Aufbau, adaptives Bewertungssystem und Fragetypen des GRE General Test"
+        },
+        "fr": {
+          "name": "Aperçu et format du test",
+          "description": "Comprenez la structure du GRE General Test, le système de notation adaptative et les types de questions"
+        },
+        "ja": {
+          "name": "テスト概要と形式",
+          "description": "GRE一般テストの構造、適応型スコアリング、各セクションの出題形式を理解する"
+        },
+        "cs": {
+          "name": "Přehled a formát testu",
+          "description": "Pochopte strukturu GRE General Test, adaptivní hodnocení a typy otázek ve všech sekcích"
+        },
+        "hi": {
+          "name": "GRE अवलोकन और रणनीति",
+          "description": "GRE परीक्षा की संरचना, स्कोरिंग और प्रभावी तैयारी रणनीतियों को समझें"
+        },
+        "ar": {
+          "name": "نظرة عامة على الاختبار وشكله",
+          "description": "فهم هيكل اختبار GRE العام ونظام التقييم التكيُّفي وأنواع الأسئلة في جميع الأقسام"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "gre-format-scoring",
+          "translations": {
+            "en": {
+              "name": "GRE Format, Scoring & Question Types",
+              "description": "Learn the three GRE sections, the 130-170 scoring scale, section-level adaptation, and all question formats",
+              "keyConcepts": [
+                "three sections overview",
+                "130-170 scoring per section",
+                "section-level adaptive testing",
+                "verbal question types",
+                "quantitative question types",
+                "analytical writing prompts"
+              ]
+            },
+            "ru": {
+              "name": "Формат, оценка и типы вопросов GRE",
+              "description": "Изучите три секции GRE, шкалу 130-170, адаптацию секций и форматы вопросов",
+              "keyConcepts": [
+                "обзор трёх разделов",
+                "шкала 130–170 за раздел",
+                "адаптивное тестирование по разделам",
+                "типы вербальных вопросов",
+                "типы количественных вопросов",
+                "темы аналитического письма"
+              ]
+            },
+            "zh": {
+              "name": "GRE格式、评分与题型",
+              "description": "了解GRE三个部分、130-170评分、部分级自适应和所有题型",
+              "keyConcepts": [
+                "三个部分概述",
+                "每部分130–170分制",
+                "分段自适应测试",
+                "语文题型",
+                "数量推理题型",
+                "分析写作题目"
+              ]
+            },
+            "es": {
+              "name": "Formato, puntuación y tipos de preguntas del GRE",
+              "description": "Conozca las tres secciones del GRE, la escala de puntuación 130-170, la adaptación por sección y todos los formatos de preguntas",
+              "keyConcepts": [
+                "resumen de las tres secciones",
+                "puntuación de 130 a 170 por sección",
+                "prueba adaptativa por sección",
+                "tipos de preguntas verbales",
+                "tipos de preguntas cuantitativas",
+                "ensayos de escritura analítica"
+              ]
+            },
+            "de": {
+              "name": "GRE-Format, Bewertung und Fragetypen",
+              "description": "Lernen Sie die drei GRE-Abschnitte, die Bewertungsskala von 130 bis 170, die abschnittsweise Anpassung und alle Frageformate kennen",
+              "keyConcepts": [
+                "Überblick über drei Abschnitte",
+                "Bewertung 130–170 pro Abschnitt",
+                "abschnittsadaptives Testen",
+                "verbale Fragetypen",
+                "quantitative Fragetypen",
+                "Aufgaben zum analytischen Schreiben"
+              ]
+            },
+            "fr": {
+              "name": "Format, notation et types de questions du GRE",
+              "description": "Découvrez les trois sections du GRE, l'échelle de notation 130-170, l'adaptation par section et tous les formats de questions",
+              "keyConcepts": [
+                "aperçu des trois sections",
+                "notation de 130 à 170 par section",
+                "test adaptatif par section",
+                "types de questions verbales",
+                "types de questions quantitatives",
+                "sujets de rédaction analytique"
+              ]
+            },
+            "ja": {
+              "name": "GREの形式・スコア・出題タイプ",
+              "description": "GREの三セクション、130〜170の配点スケール、セクションレベルの適応型テスト、全出題形式を学ぶ",
+              "keyConcepts": [
+                "3セクションの概要",
+                "セクションごとの130〜170点スケール",
+                "セクション別適応型テスト",
+                "言語セクションの問題形式",
+                "数量セクションの問題形式",
+                "分析的ライティングの課題"
+              ]
+            },
+            "cs": {
+              "name": "Formát, hodnocení a typy otázek GRE",
+              "description": "Poznejte tři sekce GRE, bodovou stupnici 130–170, adaptaci na úrovni sekcí a všechny formáty otázek",
+              "keyConcepts": [
+                "přehled tří sekcí",
+                "bodování 130–170 za sekci",
+                "adaptivní testování po sekcích",
+                "typy verbálních otázek",
+                "typy kvantitativních otázek",
+                "zadání analytického psaní"
+              ]
+            },
+            "hi": {
+              "name": "GRE परीक्षा प्रारूप",
+              "description": "GRE की संरचना, अनुभाग, समय सीमा और अनुकूली परीक्षण प्रारूप",
+              "keyConcepts": [
+                "तीन खंडों का अवलोकन",
+                "प्रत्येक खंड में 130–170 अंक",
+                "खंड-स्तरीय अनुकूली परीक्षण",
+                "मौखिक प्रश्न प्रकार",
+                "मात्रात्मक प्रश्न प्रकार",
+                "विश्लेषणात्मक लेखन विषय"
+              ]
+            },
+            "ar": {
+              "name": "شكل اختبار GRE ونظام التقييم وأنواع الأسئلة",
+              "description": "التعرُّف على أقسام الاختبار الثلاثة ومقياس التقييم 130-170 والتكيُّف على مستوى القسم وجميع أشكال الأسئلة",
+              "keyConcepts": [
+                "نظرة عامة على الأقسام الثلاثة",
+                "تقييم 130–170 لكل قسم",
+                "اختبار تكيفي على مستوى القسم",
+                "أنواع الأسئلة اللفظية",
+                "أنواع الأسئلة الكمية",
+                "موضوعات الكتابة التحليلية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "three sections overview",
+            "130-170 scoring per section",
+            "section-level adaptive testing",
+            "verbal question types",
+            "quantitative question types",
+            "analytical writing prompts"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "gre-vocabulary",
+      "translations": {
+        "en": {
+          "name": "GRE Vocabulary",
+          "description": "Build the high-level vocabulary essential for GRE Verbal Reasoning — the single most impactful study area"
+        },
+        "ru": {
+          "name": "Лексика GRE",
+          "description": "Наращивайте продвинутую лексику для GRE Verbal — самая влиятельная область подготовки"
+        },
+        "zh": {
+          "name": "GRE词汇",
+          "description": "积累GRE语言推理所需的高级词汇——最有影响力的备考领域"
+        },
+        "es": {
+          "name": "Vocabulario del GRE",
+          "description": "Amplíe el vocabulario de nivel avanzado esencial para el razonamiento verbal del GRE, el área de estudio de mayor impacto"
+        },
+        "de": {
+          "name": "GRE-Wortschatz",
+          "description": "Bauen Sie den gehobenen Wortschatz auf, der für das verbale Denken im GRE unverzichtbar ist — der wirkungsvollste Lernbereich"
+        },
+        "fr": {
+          "name": "Vocabulaire du GRE",
+          "description": "Développez le vocabulaire de haut niveau indispensable au raisonnement verbal du GRE — le domaine d'étude le plus déterminant"
+        },
+        "ja": {
+          "name": "GRE語彙",
+          "description": "GRE言語推論に不可欠な高度な語彙力を養う——最も効果の高い学習分野"
+        },
+        "cs": {
+          "name": "Slovní zásoba GRE",
+          "description": "Budujte pokročilou slovní zásobu nezbytnou pro verbální uvažování GRE — nejdůležitější oblast přípravy"
+        },
+        "hi": {
+          "name": "शाब्दिक तर्क: शब्दावली",
+          "description": "GRE स्तर की शब्दावली बनाएँ और शब्द अर्थ समझने की रणनीतियाँ सीखें"
+        },
+        "ar": {
+          "name": "مفردات GRE",
+          "description": "بناء المفردات المتقدمة الأساسية للاستدلال اللفظي في GRE — أكثر مجالات الدراسة تأثيراً"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "gre-vocab-core",
+          "translations": {
+            "en": {
+              "name": "Core GRE Words",
+              "description": "Master the most frequently tested GRE vocabulary words that appear in Text Completion and Sentence Equivalence",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "ru": {
+              "name": "Базовые слова GRE",
+              "description": "Освойте самые частотные слова GRE для Text Completion и Sentence Equivalence",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "zh": {
+              "name": "GRE核心词汇",
+              "description": "掌握文本填空和句子等价中最常考的GRE词汇",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "es": {
+              "name": "Palabras clave del GRE",
+              "description": "Domine las palabras de vocabulario del GRE que aparecen con mayor frecuencia en completar textos y equivalencia de oraciones",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "de": {
+              "name": "GRE-Kernwortschatz",
+              "description": "Beherrschen Sie die am häufigsten geprüften GRE-Vokabeln aus den Bereichen Text Completion und Sentence Equivalence",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "fr": {
+              "name": "Mots fondamentaux du GRE",
+              "description": "Maîtrisez les mots de vocabulaire les plus fréquemment testés au GRE dans les exercices de complétion de texte et d'équivalence de phrases",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "ja": {
+              "name": "GRE基本語彙",
+              "description": "テキスト補完と文等価で最も頻出するGRE語彙を習得する",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "cs": {
+              "name": "Základní slovíčka GRE",
+              "description": "Osvojte si nejčastěji testovaná slovíčka GRE, která se objevují v doplňování textu a ekvivalenci vět",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "hi": {
+              "name": "उच्च-आवृत्ति GRE शब्द",
+              "description": "GRE में सबसे अधिक आने वाले शब्दों का अध्ययन और अभ्यास",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            },
+            "ar": {
+              "name": "المفردات الأساسية لـGRE",
+              "description": "إتقان المفردات الأكثر شيوعاً في اختبار GRE والتي تظهر في أسئلة إكمال النص وتكافؤ الجمل",
+              "keyConcepts": [
+                "aberrant",
+                "acumen",
+                "ameliorate",
+                "bolster",
+                "cogent",
+                "desiccate",
+                "enervate",
+                "equivocate",
+                "garrulous",
+                "laconic",
+                "obdurate",
+                "perfunctory",
+                "recalcitrant",
+                "sanguine",
+                "truculent"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "aberrant",
+            "acumen",
+            "ameliorate",
+            "bolster",
+            "cogent",
+            "desiccate",
+            "enervate",
+            "equivocate",
+            "garrulous",
+            "laconic",
+            "obdurate",
+            "perfunctory",
+            "recalcitrant",
+            "sanguine",
+            "truculent"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "gre-vocab-advanced",
+          "translations": {
+            "en": {
+              "name": "Advanced GRE Words",
+              "description": "Expand your vocabulary with harder GRE words that distinguish 160+ verbal scores from average ones",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "ru": {
+              "name": "Продвинутые слова GRE",
+              "description": "Расширьте запас сложными словами, отличающими результат 160+ от среднего",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "zh": {
+              "name": "GRE高级词汇",
+              "description": "扩展高难度GRE词汇，这些词汇区分160+语言分数和平均分数",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "es": {
+              "name": "Palabras avanzadas del GRE",
+              "description": "Amplíe su vocabulario con palabras más difíciles del GRE que distinguen las puntuaciones verbales de 160+ de las promedio",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "de": {
+              "name": "Fortgeschrittener GRE-Wortschatz",
+              "description": "Erweitern Sie Ihren Wortschatz mit anspruchsvolleren GRE-Wörtern, die eine Verbalpunktzahl von 160+ vom Durchschnitt unterscheiden",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "fr": {
+              "name": "Mots avancés du GRE",
+              "description": "Enrichissez votre vocabulaire avec des mots plus difficiles du GRE qui distinguent un score verbal de 160+ d'un score moyen",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "ja": {
+              "name": "GRE上級語彙",
+              "description": "言語セクション160点以上と平均点を分ける高難度GRE語彙を学ぶ",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "cs": {
+              "name": "Pokročilá slovíčka GRE",
+              "description": "Rozšiřte slovní zásobu o obtížnější slova GRE, která odlišují verbální skóre 160+ od průměru",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "hi": {
+              "name": "शब्द मूल और उपसर्ग",
+              "description": "लैटिन और ग्रीक मूल शब्दों से शब्दावली बढ़ाना",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            },
+            "ar": {
+              "name": "المفردات المتقدمة لـGRE",
+              "description": "توسيع المفردات بكلمات أصعب تميّز درجة 160+ في القسم اللفظي عن المتوسط",
+              "keyConcepts": [
+                "antipathy",
+                "calumny",
+                "churlish",
+                "deleterious",
+                "epigram",
+                "felicitous",
+                "iconoclast",
+                "loquacious",
+                "magnanimous",
+                "pernicious",
+                "querulous",
+                "sagacious",
+                "temerity",
+                "venerable",
+                "zeitgeist"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "antipathy",
+            "calumny",
+            "churlish",
+            "deleterious",
+            "epigram",
+            "felicitous",
+            "iconoclast",
+            "loquacious",
+            "magnanimous",
+            "pernicious",
+            "querulous",
+            "sagacious",
+            "temerity",
+            "venerable",
+            "zeitgeist"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "gre-word-roots",
+          "translations": {
+            "en": {
+              "name": "Word Roots, Prefixes & Strategies",
+              "description": "Learn Latin and Greek roots, common prefixes and suffixes, and strategies for decoding unfamiliar words on the GRE",
+              "keyConcepts": [
+                "Latin roots bene mal dict",
+                "Greek roots logos philo",
+                "negative prefixes un in dis",
+                "suffixes ous ive tion",
+                "context-based word guessing",
+                "word charge positive vs negative"
+              ]
+            },
+            "ru": {
+              "name": "Корни, приставки и стратегии",
+              "description": "Изучите латинские и греческие корни, приставки и суффиксы для расшифровки незнакомых слов",
+              "keyConcepts": [
+                "латинские корни bene, mal, dict",
+                "греческие корни logos, philo",
+                "отрицательные приставки un, in, dis",
+                "суффиксы -ous, -ive, -tion",
+                "угадывание слов по контексту",
+                "эмоциональный заряд: позитивный и негативный"
+              ]
+            },
+            "zh": {
+              "name": "词根、前缀与策略",
+              "description": "学习拉丁和希腊词根、常见前后缀及推断陌生词义的策略",
+              "keyConcepts": [
+                "拉丁词根 bene, mal, dict",
+                "希腊词根 logos, philo",
+                "否定前缀 un, in, dis",
+                "后缀 -ous, -ive, -tion",
+                "根据上下文猜测词义",
+                "词汇的情感色彩：正面与负面"
+              ]
+            },
+            "es": {
+              "name": "Raíces, prefijos y estrategias",
+              "description": "Aprenda raíces latinas y griegas, prefijos y sufijos comunes, y estrategias para descifrar palabras desconocidas en el GRE",
+              "keyConcepts": [
+                "raíces latinas bene, mal, dict",
+                "raíces griegas logos, philo",
+                "prefijos negativos un, in, dis",
+                "sufijos -ous, -ive, -tion",
+                "adivinación de palabras por contexto",
+                "carga de la palabra: positiva vs. negativa"
+              ]
+            },
+            "de": {
+              "name": "Wortstämme, Vorsilben und Strategien",
+              "description": "Lernen Sie lateinische und griechische Wortstämme, gängige Vor- und Nachsilben und Strategien zur Erschließung unbekannter Wörter im GRE",
+              "keyConcepts": [
+                "lateinische Wurzeln bene, mal, dict",
+                "griechische Wurzeln logos, philo",
+                "negative Präfixe un, in, dis",
+                "Suffixe -ous, -ive, -tion",
+                "kontextbasiertes Wörterraten",
+                "Wortladung: positiv vs. negativ"
+              ]
+            },
+            "fr": {
+              "name": "Racines, préfixes et stratégies",
+              "description": "Apprenez les racines latines et grecques, les préfixes et suffixes courants et les stratégies pour décoder les mots inconnus au GRE",
+              "keyConcepts": [
+                "racines latines bene, mal, dict",
+                "racines grecques logos, philo",
+                "préfixes négatifs un, in, dis",
+                "suffixes -ous, -ive, -tion",
+                "deviner les mots par le contexte",
+                "charge du mot : positive vs. négative"
+              ]
+            },
+            "ja": {
+              "name": "語根・接頭辞・対策法",
+              "description": "ラテン語・ギリシャ語の語根、一般的な接頭辞・接尾辞、GREで未知の単語を解読する戦略を学ぶ",
+              "keyConcepts": [
+                "ラテン語の語根 bene, mal, dict",
+                "ギリシャ語の語根 logos, philo",
+                "否定の接頭辞 un, in, dis",
+                "接尾辞 -ous, -ive, -tion",
+                "文脈から意味を推測する",
+                "単語の感情色：肯定 vs. 否定"
+              ]
+            },
+            "cs": {
+              "name": "Slovní kořeny, předpony a strategie",
+              "description": "Naučte se latinské a řecké kořeny, běžné předpony a přípony a strategie pro rozluštění neznámých slov",
+              "keyConcepts": [
+                "latinské kořeny bene, mal, dict",
+                "řecké kořeny logos, philo",
+                "záporné předpony un, in, dis",
+                "přípony -ous, -ive, -tion",
+                "hádání slov z kontextu",
+                "náboj slova: pozitivní vs. negativní"
+              ]
+            },
+            "hi": {
+              "name": "संदर्भ से अर्थ",
+              "description": "संदर्भ सुरागों का उपयोग करके अपरिचित शब्दों का अर्थ निकालना",
+              "keyConcepts": [
+                "लैटिन मूल bene, mal, dict",
+                "यूनानी मूल logos, philo",
+                "नकारात्मक उपसर्ग un, in, dis",
+                "प्रत्यय -ous, -ive, -tion",
+                "संदर्भ-आधारित शब्द अनुमान",
+                "शब्द का भाव: सकारात्मक बनाम नकारात्मक"
+              ]
+            },
+            "ar": {
+              "name": "جذور الكلمات والسوابق والاستراتيجيات",
+              "description": "تعلُّم الجذور اللاتينية واليونانية والسوابق واللواحق الشائعة واستراتيجيات فك رموز الكلمات غير المألوفة",
+              "keyConcepts": [
+                "جذور لاتينية bene, mal, dict",
+                "جذور يونانية logos, philo",
+                "بادئات سلبية un, in, dis",
+                "لواحق -ous, -ive, -tion",
+                "تخمين الكلمات من السياق",
+                "شحنة الكلمة: إيجابية مقابل سلبية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Latin roots bene mal dict",
+            "Greek roots logos philo",
+            "negative prefixes un in dis",
+            "suffixes ous ive tion",
+            "context-based word guessing",
+            "word charge positive vs negative"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "gre-verbal",
+      "translations": {
+        "en": {
+          "name": "Verbal Reasoning",
+          "description": "Master the three GRE verbal question types: Text Completion, Sentence Equivalence, and Reading Comprehension"
+        },
+        "ru": {
+          "name": "Вербальное мышление",
+          "description": "Освойте три типа вербальных вопросов: Text Completion, Sentence Equivalence и Reading Comprehension"
+        },
+        "zh": {
+          "name": "语言推理",
+          "description": "掌握三种GRE语言题型：文本填空、句子等价和阅读理解"
+        },
+        "es": {
+          "name": "Razonamiento verbal",
+          "description": "Domine los tres tipos de preguntas verbales del GRE: completar textos, equivalencia de oraciones y comprensión lectora"
+        },
+        "de": {
+          "name": "Verbales Denken",
+          "description": "Beherrschen Sie die drei verbalen GRE-Fragetypen: Text Completion, Sentence Equivalence und Reading Comprehension"
+        },
+        "fr": {
+          "name": "Raisonnement verbal",
+          "description": "Maîtrisez les trois types de questions verbales du GRE : complétion de texte, équivalence de phrases et compréhension écrite"
+        },
+        "ja": {
+          "name": "言語推論",
+          "description": "GRE言語セクションの三つの出題形式——テキスト補完、文等価、読解——を攻略する"
+        },
+        "cs": {
+          "name": "Verbální uvažování",
+          "description": "Osvojte si tři typy verbálních otázek GRE: doplňování textu, ekvivalence vět a porozumění čtenému"
+        },
+        "hi": {
+          "name": "शाब्दिक तर्क: बोधगम्यता",
+          "description": "GRE के रीडिंग कॉम्प्रिहेंशन और टेक्स्ट कम्प्लीशन प्रश्नों में महारत"
+        },
+        "ar": {
+          "name": "الاستدلال اللفظي",
+          "description": "إتقان أنواع الأسئلة اللفظية الثلاثة في GRE: إكمال النص وتكافؤ الجمل والفهم القرائي"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "gre-text-completion",
+          "translations": {
+            "en": {
+              "name": "Text Completion",
+              "description": "Learn to fill in one, two, or three blanks by analyzing sentence structure, logic, and context clues",
+              "keyConcepts": [
+                "sentence logic and structure",
+                "transition word clues",
+                "contrast and agreement signals",
+                "one-blank strategy",
+                "two and three blank strategy",
+                "elimination technique"
+              ]
+            },
+            "ru": {
+              "name": "Заполнение текста",
+              "description": "Научитесь заполнять один, два или три пропуска, анализируя структуру и логику предложения",
+              "keyConcepts": [
+                "логика и структура предложения",
+                "подсказки слов-связок",
+                "сигналы контраста и согласия",
+                "стратегия для одного пропуска",
+                "стратегия для двух и трёх пропусков",
+                "метод исключения"
+              ]
+            },
+            "zh": {
+              "name": "文本填空",
+              "description": "学习通过分析句子结构、逻辑和语境线索填写一至三个空白",
+              "keyConcepts": [
+                "句子逻辑和结构",
+                "过渡词线索",
+                "对比和一致信号",
+                "单空策略",
+                "双空和三空策略",
+                "排除法"
+              ]
+            },
+            "es": {
+              "name": "Completar textos",
+              "description": "Aprenda a llenar uno, dos o tres espacios analizando la estructura, la lógica y las pistas contextuales de la oración",
+              "keyConcepts": [
+                "lógica y estructura de la oración",
+                "pistas de palabras de transición",
+                "señales de contraste y acuerdo",
+                "estrategia de un espacio en blanco",
+                "estrategia de dos y tres espacios",
+                "técnica de eliminación"
+              ]
+            },
+            "de": {
+              "name": "Text Completion",
+              "description": "Lernen Sie, ein, zwei oder drei Lücken durch Analyse von Satzstruktur, Logik und Kontexthinweisen zu füllen",
+              "keyConcepts": [
+                "Satzlogik und -struktur",
+                "Hinweise durch Übergangswörter",
+                "Kontrast- und Übereinstimmungssignale",
+                "Strategie für eine Lücke",
+                "Strategie für zwei und drei Lücken",
+                "Ausschlusstechnik"
+              ]
+            },
+            "fr": {
+              "name": "Complétion de texte",
+              "description": "Apprenez à remplir un, deux ou trois blancs en analysant la structure, la logique et les indices contextuels de la phrase",
+              "keyConcepts": [
+                "logique et structure de la phrase",
+                "indices des mots de transition",
+                "signaux de contraste et d'accord",
+                "stratégie à un blanc",
+                "stratégie à deux et trois blancs",
+                "technique d'élimination"
+              ]
+            },
+            "ja": {
+              "name": "テキスト補完",
+              "description": "文の構造、論理、文脈の手がかりを分析して一つから三つの空欄を埋める方法を学ぶ",
+              "keyConcepts": [
+                "文の論理と構造",
+                "つなぎ言葉の手がかり",
+                "対比と一致のシグナル",
+                "1空欄の戦略",
+                "2空欄・3空欄の戦略",
+                "消去法"
+              ]
+            },
+            "cs": {
+              "name": "Doplňování textu",
+              "description": "Naučte se vyplňovat jedno, dvě nebo tři prázdná místa analýzou větné stavby, logiky a kontextových vodítek",
+              "keyConcepts": [
+                "logika a struktura věty",
+                "vodítka přechodových slov",
+                "signály kontrastu a shody",
+                "strategie pro jedno prázdné místo",
+                "strategie pro dvě a tři prázdná místa",
+                "eliminační technika"
+              ]
+            },
+            "hi": {
+              "name": "रीडिंग कॉम्प्रिहेंशन",
+              "description": "गद्यांश पढ़ने की रणनीतियाँ और प्रश्न प्रकारों का विश्लेषण",
+              "keyConcepts": [
+                "वाक्य तर्क और संरचना",
+                "संक्रमण शब्दों के सुराग",
+                "विपरीतता और सहमति संकेत",
+                "एक-रिक्त स्थान रणनीति",
+                "दो और तीन रिक्त स्थान रणनीति",
+                "उन्मूलन तकनीक"
+              ]
+            },
+            "ar": {
+              "name": "إكمال النص",
+              "description": "تعلُّم ملء فراغ واحد أو اثنين أو ثلاثة بتحليل بنية الجملة والمنطق والقرائن السياقية",
+              "keyConcepts": [
+                "منطق الجملة وبنيتها",
+                "أدلة الكلمات الانتقالية",
+                "إشارات التباين والتوافق",
+                "استراتيجية الفراغ الواحد",
+                "استراتيجية الفراغين والثلاثة",
+                "تقنية الاستبعاد"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "sentence logic and structure",
+            "transition word clues",
+            "contrast and agreement signals",
+            "one-blank strategy",
+            "two and three blank strategy",
+            "elimination technique"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "gre-sentence-equivalence",
+          "translations": {
+            "en": {
+              "name": "Sentence Equivalence",
+              "description": "Select two answer choices that produce sentences with equivalent meaning — a vocabulary and logic challenge",
+              "keyConcepts": [
+                "synonym pair identification",
+                "sentence meaning prediction",
+                "eliminating trap pairs",
+                "context clue analysis",
+                "positive vs negative charge",
+                "working from the sentence not the choices"
+              ]
+            },
+            "ru": {
+              "name": "Эквивалентность предложений",
+              "description": "Выберите два ответа, создающих предложения с эквивалентным значением",
+              "keyConcepts": [
+                "определение пар синонимов",
+                "прогнозирование значения предложения",
+                "исключение ложных пар",
+                "анализ контекстных подсказок",
+                "позитивный vs. негативный заряд",
+                "работа от предложения, а не от вариантов"
+              ]
+            },
+            "zh": {
+              "name": "句子等价",
+              "description": "选择两个产生等义句子的答案——词汇和逻辑的挑战",
+              "keyConcepts": [
+                "同义词对识别",
+                "句意预测",
+                "排除陷阱选项对",
+                "上下文线索分析",
+                "正面与负面情感",
+                "从句子出发而非从选项出发"
+              ]
+            },
+            "es": {
+              "name": "Equivalencia de oraciones",
+              "description": "Seleccione dos opciones de respuesta que produzcan oraciones con significado equivalente: un desafío de vocabulario y lógica",
+              "keyConcepts": [
+                "identificación de pares de sinónimos",
+                "predicción del significado de la oración",
+                "eliminación de pares trampa",
+                "análisis de pistas contextuales",
+                "carga positiva vs. negativa",
+                "partir de la oración, no de las opciones"
+              ]
+            },
+            "de": {
+              "name": "Sentence Equivalence",
+              "description": "Wählen Sie zwei Antwortmöglichkeiten, die Sätze mit gleichwertiger Bedeutung ergeben — eine Herausforderung für Wortschatz und Logik",
+              "keyConcepts": [
+                "Identifikation von Synonympaaren",
+                "Satzbedeutung vorhersagen",
+                "Ausschluss von Fallenpärchen",
+                "Analyse kontextueller Hinweise",
+                "positive vs. negative Ladung",
+                "vom Satz ausgehen, nicht von den Antworten"
+              ]
+            },
+            "fr": {
+              "name": "Équivalence de phrases",
+              "description": "Sélectionnez deux réponses qui produisent des phrases de sens équivalent — un défi de vocabulaire et de logique",
+              "keyConcepts": [
+                "identification de paires de synonymes",
+                "prédiction du sens de la phrase",
+                "élimination des paires pièges",
+                "analyse des indices contextuels",
+                "charge positive vs. négative",
+                "partir de la phrase, pas des choix"
+              ]
+            },
+            "ja": {
+              "name": "文等価",
+              "description": "等価な意味を持つ文を作る二つの選択肢を選ぶ——語彙力と論理力の問題",
+              "keyConcepts": [
+                "同義語ペアの特定",
+                "文意の予測",
+                "引っかけペアの排除",
+                "文脈の手がかり分析",
+                "肯定的 vs. 否定的な語感",
+                "選択肢ではなく文から考える"
+              ]
+            },
+            "cs": {
+              "name": "Ekvivalence vět",
+              "description": "Vyberte dvě odpovědi, které vytvoří věty s ekvivalentním významem — výzva pro slovní zásobu a logiku",
+              "keyConcepts": [
+                "identifikace dvojic synonym",
+                "předvídání významu věty",
+                "vyřazení klamných dvojic",
+                "analýza kontextových vodítek",
+                "pozitivní vs. negativní náboj",
+                "vycházet z věty, ne z možností"
+              ]
+            },
+            "hi": {
+              "name": "टेक्स्ट कम्प्लीशन",
+              "description": "रिक्त स्थान भरने के प्रश्नों की रणनीतियाँ और अभ्यास",
+              "keyConcepts": [
+                "समानार्थी जोड़ी पहचान",
+                "वाक्य अर्थ भविष्यवाणी",
+                "जाल जोड़ियों को हटाना",
+                "संदर्भ सुराग विश्लेषण",
+                "सकारात्मक बनाम नकारात्मक भाव",
+                "विकल्पों से नहीं वाक्य से काम करना"
+              ]
+            },
+            "ar": {
+              "name": "تكافؤ الجمل",
+              "description": "اختيار إجابتين تُنتجان جملتين متكافئتين في المعنى — تحدٍّ في المفردات والمنطق",
+              "keyConcepts": [
+                "تحديد أزواج المرادفات",
+                "توقع معنى الجملة",
+                "استبعاد الأزواج المضللة",
+                "تحليل أدلة السياق",
+                "الشحنة الإيجابية مقابل السلبية",
+                "الانطلاق من الجملة لا من الخيارات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "synonym pair identification",
+            "sentence meaning prediction",
+            "eliminating trap pairs",
+            "context clue analysis",
+            "positive vs negative charge",
+            "working from the sentence not the choices"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "gre-reading-comp",
+          "translations": {
+            "en": {
+              "name": "Reading Comprehension",
+              "description": "Analyze complex academic passages and answer questions about main ideas, arguments, inferences, and logical structure",
+              "keyConcepts": [
+                "main point questions",
+                "inference questions",
+                "strengthen and weaken",
+                "select-in-passage questions",
+                "multiple-answer questions",
+                "critical reasoning in short passages"
+              ]
+            },
+            "ru": {
+              "name": "Понимание прочитанного",
+              "description": "Анализируйте сложные тексты и отвечайте на вопросы о главных идеях, аргументах и логике",
+              "keyConcepts": [
+                "вопросы на основную идею",
+                "вопросы на вывод",
+                "усиление и ослабление аргумента",
+                "вопросы «выбери в тексте»",
+                "вопросы с несколькими ответами",
+                "критическое мышление в коротких отрывках"
+              ]
+            },
+            "zh": {
+              "name": "阅读理解",
+              "description": "分析复杂学术文章，回答关于主旨、论证、推断和逻辑结构的问题",
+              "keyConcepts": [
+                "主旨题",
+                "推理题",
+                "加强和削弱",
+                "段落选择题",
+                "多选题",
+                "短文批判性推理"
+              ]
+            },
+            "es": {
+              "name": "Comprensión lectora",
+              "description": "Analice pasajes académicos complejos y responda preguntas sobre ideas principales, argumentos, inferencias y estructura lógica",
+              "keyConcepts": [
+                "preguntas sobre la idea principal",
+                "preguntas de inferencia",
+                "fortalecer y debilitar",
+                "preguntas de selección en el pasaje",
+                "preguntas de respuesta múltiple",
+                "razonamiento crítico en pasajes cortos"
+              ]
+            },
+            "de": {
+              "name": "Leseverständnis",
+              "description": "Analysieren Sie komplexe akademische Texte und beantworten Sie Fragen zu Hauptgedanken, Argumenten, Schlussfolgerungen und logischer Struktur",
+              "keyConcepts": [
+                "Fragen zur Hauptaussage",
+                "Schlussfolgerungsfragen",
+                "Stärken und Schwächen",
+                "Fragen mit Textauswahl",
+                "Mehrfachantwort-Fragen",
+                "kritisches Denken in Kurzpassagen"
+              ]
+            },
+            "fr": {
+              "name": "Compréhension écrite",
+              "description": "Analysez des passages académiques complexes et répondez à des questions sur les idées principales, les arguments, les inférences et la structure logique",
+              "keyConcepts": [
+                "questions sur l'idée principale",
+                "questions d'inférence",
+                "renforcer et affaiblir",
+                "questions de sélection dans le passage",
+                "questions à réponses multiples",
+                "raisonnement critique dans les courts passages"
+              ]
+            },
+            "ja": {
+              "name": "読解",
+              "description": "複雑な学術文章を分析し、主旨、議論、推論、論理構造に関する問題に答える",
+              "keyConcepts": [
+                "主旨問題",
+                "推論問題",
+                "論証の強化と弱化",
+                "本文選択問題",
+                "複数回答問題",
+                "短文の批判的推論"
+              ]
+            },
+            "cs": {
+              "name": "Porozumění čtenému",
+              "description": "Analyzujte složité akademické pasáže a odpovídejte na otázky o hlavních myšlenkách, argumentech a logické struktuře",
+              "keyConcepts": [
+                "otázky na hlavní myšlenku",
+                "inferenční otázky",
+                "posílení a oslabení",
+                "otázky s výběrem v textu",
+                "otázky s více odpověďmi",
+                "kritické myšlení v krátkých pasážích"
+              ]
+            },
+            "hi": {
+              "name": "वाक्य तुल्यता",
+              "description": "समानार्थी शब्दों और वाक्य अर्थ की पहचान",
+              "keyConcepts": [
+                "मुख्य बिंदु प्रश्न",
+                "अनुमान प्रश्न",
+                "तर्क को मजबूत और कमजोर करना",
+                "गद्यांश में चयन प्रश्न",
+                "बहुउत्तर प्रश्न",
+                "लघु गद्यांशों में आलोचनात्मक तर्क"
+              ]
+            },
+            "ar": {
+              "name": "الفهم القرائي",
+              "description": "تحليل نصوص أكاديمية معقدة والإجابة عن أسئلة حول الأفكار الرئيسية والحجج والاستنتاجات",
+              "keyConcepts": [
+                "أسئلة الفكرة الرئيسية",
+                "أسئلة الاستنتاج",
+                "التعزيز والإضعاف",
+                "أسئلة الاختيار من النص",
+                "أسئلة الإجابات المتعددة",
+                "التفكير النقدي في المقاطع القصيرة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "main point questions",
+            "inference questions",
+            "strengthen and weaken",
+            "select-in-passage questions",
+            "multiple-answer questions",
+            "critical reasoning in short passages"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "gre-quant-arithmetic",
+      "translations": {
+        "en": {
+          "name": "Quantitative: Arithmetic & Number Properties",
+          "description": "Master the arithmetic and number properties fundamentals that underpin GRE quantitative reasoning"
+        },
+        "ru": {
+          "name": "Количественный: арифметика и свойства чисел",
+          "description": "Освойте арифметику и свойства чисел — основу количественного мышления GRE"
+        },
+        "zh": {
+          "name": "定量：算术与数论",
+          "description": "掌握GRE定量推理基础的算术和数论知识"
+        },
+        "es": {
+          "name": "Cuantitativo: aritmética y propiedades numéricas",
+          "description": "Domine la aritmética y las propiedades numéricas fundamentales que sustentan el razonamiento cuantitativo del GRE"
+        },
+        "de": {
+          "name": "Quantitativ: Arithmetik und Zahleneigenschaften",
+          "description": "Beherrschen Sie die arithmetischen Grundlagen und Zahleneigenschaften, die dem quantitativen Denken im GRE zugrunde liegen"
+        },
+        "fr": {
+          "name": "Quantitatif : arithmétique et propriétés des nombres",
+          "description": "Maîtrisez les fondamentaux d'arithmétique et les propriétés des nombres qui sous-tendent le raisonnement quantitatif du GRE"
+        },
+        "ja": {
+          "name": "数量推論：算術と数論",
+          "description": "GRE数量推論の基盤となる算術と数の性質を習得する"
+        },
+        "cs": {
+          "name": "Kvantitativní: aritmetika a vlastnosti čísel",
+          "description": "Osvojte si základy aritmetiky a vlastností čísel, které tvoří základ kvantitativního uvažování GRE"
+        },
+        "hi": {
+          "name": "मात्रात्मक तर्क: अंकगणित और बीजगणित",
+          "description": "GRE गणित के अंकगणितीय और बीजगणितीय प्रश्नों में महारत"
+        },
+        "ar": {
+          "name": "القسم الكمي: الحساب وخصائص الأعداد",
+          "description": "إتقان أساسيات الحساب وخصائص الأعداد التي يقوم عليها الاستدلال الكمي في GRE"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "gre-number-properties",
+          "translations": {
+            "en": {
+              "name": "Number Properties & Divisibility",
+              "description": "Master integers, primes, factors, multiples, remainders, even/odd rules, and divisibility that GRE tests heavily",
+              "keyConcepts": [
+                "prime factorization",
+                "GCD and LCM",
+                "remainder problems",
+                "even odd rules",
+                "divisibility rules",
+                "positive negative number properties"
+              ]
+            },
+            "ru": {
+              "name": "Свойства чисел и делимость",
+              "description": "Освойте целые числа, простые числа, множители, остатки и правила чётности",
+              "keyConcepts": [
+                "разложение на простые множители",
+                "НОД и НОК",
+                "задачи на остатки",
+                "правила чётных и нечётных",
+                "признаки делимости",
+                "свойства положительных и отрицательных чисел"
+              ]
+            },
+            "zh": {
+              "name": "数论与整除",
+              "description": "掌握整数、质数、因数、倍数、余数、奇偶规则和整除性",
+              "keyConcepts": [
+                "质因数分解",
+                "最大公因数和最小公倍数",
+                "余数问题",
+                "奇偶数规则",
+                "整除规则",
+                "正负数性质"
+              ]
+            },
+            "es": {
+              "name": "Propiedades numéricas y divisibilidad",
+              "description": "Domine los enteros, números primos, factores, múltiplos, residuos y reglas de paridad que el GRE evalúa intensamente",
+              "keyConcepts": [
+                "factorización en primos",
+                "MCD y MCM",
+                "problemas de residuo",
+                "reglas de pares e impares",
+                "reglas de divisibilidad",
+                "propiedades de números positivos y negativos"
+              ]
+            },
+            "de": {
+              "name": "Zahleneigenschaften und Teilbarkeit",
+              "description": "Beherrschen Sie ganze Zahlen, Primzahlen, Faktoren, Vielfache, Reste und Paritätsregeln, die im GRE intensiv geprüft werden",
+              "keyConcepts": [
+                "Primfaktorzerlegung",
+                "ggT und kgV",
+                "Restaufgaben",
+                "Regeln für gerade und ungerade Zahlen",
+                "Teilbarkeitsregeln",
+                "Eigenschaften positiver und negativer Zahlen"
+              ]
+            },
+            "fr": {
+              "name": "Propriétés des nombres et divisibilité",
+              "description": "Maîtrisez les entiers, les nombres premiers, les facteurs, les multiples, les restes et les règles de parité testés au GRE",
+              "keyConcepts": [
+                "décomposition en facteurs premiers",
+                "PGCD et PPCM",
+                "problèmes de reste",
+                "règles pair/impair",
+                "critères de divisibilité",
+                "propriétés des nombres positifs et négatifs"
+              ]
+            },
+            "ja": {
+              "name": "数の性質と整除性",
+              "description": "整数、素数、因数、倍数、余り、偶奇の規則、整除性を習得する",
+              "keyConcepts": [
+                "素因数分解",
+                "最大公約数と最小公倍数",
+                "余りの問題",
+                "偶数と奇数の法則",
+                "整除性の規則",
+                "正の数と負の数の性質"
+              ]
+            },
+            "cs": {
+              "name": "Vlastnosti čísel a dělitelnost",
+              "description": "Osvojte si celá čísla, prvočísla, dělitele, násobky, zbytky a pravidla sudosti a lichosti",
+              "keyConcepts": [
+                "rozklad na prvočinitele",
+                "NSD a NSN",
+                "úlohy se zbytky",
+                "pravidla sudých a lichých",
+                "pravidla dělitelnosti",
+                "vlastnosti kladných a záporných čísel"
+              ]
+            },
+            "hi": {
+              "name": "संख्या गुण और अंकगणित",
+              "description": "पूर्णांक गुण, भिन्न, प्रतिशत और अनुपात",
+              "keyConcepts": [
+                "अभाज्य गुणनखंडन",
+                "म.स. और ल.स.",
+                "शेषफल समस्याएँ",
+                "सम-विषम नियम",
+                "विभाज्यता नियम",
+                "धनात्मक-ऋणात्मक संख्या गुण"
+              ]
+            },
+            "ar": {
+              "name": "خصائص الأعداد والقسمة",
+              "description": "إتقان الأعداد الصحيحة والأولية والعوامل والمضاعفات والباقي وقواعد الزوجية والفردية",
+              "keyConcepts": [
+                "التحليل إلى عوامل أولية",
+                "القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+                "مسائل الباقي",
+                "قواعد الزوجي والفردي",
+                "قواعد القابلية للقسمة",
+                "خصائص الأعداد الموجبة والسالبة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "prime factorization",
+            "GCD and LCM",
+            "remainder problems",
+            "even odd rules",
+            "divisibility rules",
+            "positive negative number properties"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "gre-fractions-percents",
+          "translations": {
+            "en": {
+              "name": "Fractions, Decimals, Percents & Ratios",
+              "description": "Master fraction operations, decimal-fraction-percent conversions, ratio and proportion problems, and percent change",
+              "keyConcepts": [
+                "fraction arithmetic",
+                "decimal-fraction-percent conversion",
+                "ratio and proportion",
+                "percent change formula",
+                "compound percent change",
+                "mixture and work rate problems"
+              ]
+            },
+            "ru": {
+              "name": "Дроби, десятичные, проценты и пропорции",
+              "description": "Освойте операции с дробями, преобразования, пропорции и процентные изменения",
+              "keyConcepts": [
+                "арифметика дробей",
+                "перевод десятичных, дробей и процентов",
+                "пропорции и отношения",
+                "формула процентного изменения",
+                "сложное процентное изменение",
+                "задачи на смеси и производительность"
+              ]
+            },
+            "zh": {
+              "name": "分数、小数、百分比与比率",
+              "description": "掌握分数运算、小数-分数-百分比转换、比例问题和百分比变化",
+              "keyConcepts": [
+                "分数运算",
+                "小数-分数-百分数互换",
+                "比和比例",
+                "百分比变化公式",
+                "复合百分比变化",
+                "混合物和工作效率问题"
+              ]
+            },
+            "es": {
+              "name": "Fracciones, decimales, porcentajes y razones",
+              "description": "Domine las operaciones con fracciones, las conversiones entre decimales, fracciones y porcentajes, los problemas de razones y proporciones, y el cambio porcentual",
+              "keyConcepts": [
+                "aritmética de fracciones",
+                "conversión decimal-fracción-porcentaje",
+                "razón y proporción",
+                "fórmula de cambio porcentual",
+                "cambio porcentual compuesto",
+                "problemas de mezclas y ritmo de trabajo"
+              ]
+            },
+            "de": {
+              "name": "Brüche, Dezimalzahlen, Prozent und Verhältnisse",
+              "description": "Beherrschen Sie Bruchrechenoperationen, Umrechnungen zwischen Dezimalzahlen, Brüchen und Prozent, Verhältnisaufgaben und prozentuale Veränderungen",
+              "keyConcepts": [
+                "Bruchrechnung",
+                "Dezimal-Bruch-Prozent-Umrechnung",
+                "Verhältnis und Proportion",
+                "Formel für prozentuale Änderung",
+                "zusammengesetzte Prozentänderung",
+                "Mischungs- und Arbeitsratenaufgaben"
+              ]
+            },
+            "fr": {
+              "name": "Fractions, décimales, pourcentages et proportions",
+              "description": "Maîtrisez les opérations sur les fractions, les conversions, les problèmes de proportions et les variations en pourcentage",
+              "keyConcepts": [
+                "arithmétique des fractions",
+                "conversion décimale-fraction-pourcentage",
+                "rapport et proportion",
+                "formule de variation en pourcentage",
+                "variation en pourcentage composée",
+                "problèmes de mélange et de débit de travail"
+              ]
+            },
+            "ja": {
+              "name": "分数・小数・百分率・比",
+              "description": "分数の演算、小数・分数・百分率の変換、比と割合、百分率変化を習得する",
+              "keyConcepts": [
+                "分数の計算",
+                "小数・分数・パーセントの変換",
+                "比と比例",
+                "パーセント変化の公式",
+                "複合パーセント変化",
+                "混合問題と仕事算"
+              ]
+            },
+            "cs": {
+              "name": "Zlomky, desetinná čísla, procenta a poměry",
+              "description": "Osvojte si operace se zlomky, převody, úlohy s poměry a procentní změny",
+              "keyConcepts": [
+                "aritmetika zlomků",
+                "převod desetinných čísel, zlomků a procent",
+                "poměr a úměra",
+                "vzorec procentuální změny",
+                "složená procentuální změna",
+                "směsné úlohy a úlohy o pracovním výkonu"
+              ]
+            },
+            "hi": {
+              "name": "बीजगणित और समीकरण",
+              "description": "रैखिक और द्विघात समीकरण, असमिकाएँ और फलन",
+              "keyConcepts": [
+                "भिन्न अंकगणित",
+                "दशमलव-भिन्न-प्रतिशत रूपांतरण",
+                "अनुपात और समानुपात",
+                "प्रतिशत परिवर्तन सूत्र",
+                "चक्रवृद्धि प्रतिशत परिवर्तन",
+                "मिश्रण और कार्य दर समस्याएँ"
+              ]
+            },
+            "ar": {
+              "name": "الكسور والأعداد العشرية والنسب المئوية",
+              "description": "إتقان عمليات الكسور وتحويلات الأعداد العشرية والنسب المئوية ومسائل النسب",
+              "keyConcepts": [
+                "حساب الكسور",
+                "تحويل الكسور العشرية والكسور والنسب المئوية",
+                "النسبة والتناسب",
+                "صيغة التغير المئوي",
+                "التغير المئوي المركب",
+                "مسائل الخلط ومعدل العمل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "fraction arithmetic",
+            "decimal-fraction-percent conversion",
+            "ratio and proportion",
+            "percent change formula",
+            "compound percent change",
+            "mixture and work rate problems"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "gre-exponents-roots",
+          "translations": {
+            "en": {
+              "name": "Exponents & Roots",
+              "description": "Master exponent rules, radical simplification, and scientific notation as they appear on the GRE",
+              "keyConcepts": [
+                "exponent multiplication and division rules",
+                "negative and fractional exponents",
+                "square root properties",
+                "simplifying radicals",
+                "comparing exponent expressions",
+                "scientific notation"
+              ]
+            },
+            "ru": {
+              "name": "Степени и корни",
+              "description": "Освойте правила степеней, упрощение радикалов и научную нотацию",
+              "keyConcepts": [
+                "правила умножения и деления степеней",
+                "отрицательные и дробные показатели",
+                "свойства квадратного корня",
+                "упрощение радикалов",
+                "сравнение степенных выражений",
+                "научная запись"
+              ]
+            },
+            "zh": {
+              "name": "指数与根",
+              "description": "掌握GRE中出现的指数规则、根式化简和科学记数法",
+              "keyConcepts": [
+                "指数乘除法则",
+                "负指数和分数指数",
+                "平方根性质",
+                "化简根式",
+                "指数表达式比较",
+                "科学记数法"
+              ]
+            },
+            "es": {
+              "name": "Exponentes y raíces",
+              "description": "Domine las reglas de exponentes, la simplificación de radicales y la notación científica tal como aparecen en el GRE",
+              "keyConcepts": [
+                "reglas de multiplicación y división de exponentes",
+                "exponentes negativos y fraccionarios",
+                "propiedades de la raíz cuadrada",
+                "simplificación de radicales",
+                "comparación de expresiones exponenciales",
+                "notación científica"
+              ]
+            },
+            "de": {
+              "name": "Potenzen und Wurzeln",
+              "description": "Beherrschen Sie Potenzregeln, Wurzelvereinfachung und wissenschaftliche Schreibweise, wie sie im GRE vorkommen",
+              "keyConcepts": [
+                "Multiplikations- und Divisionsregeln für Exponenten",
+                "negative und gebrochene Exponenten",
+                "Quadratwurzeleigenschaften",
+                "Vereinfachung von Wurzeln",
+                "Vergleich von Potenzausdrücken",
+                "wissenschaftliche Notation"
+              ]
+            },
+            "fr": {
+              "name": "Exposants et racines",
+              "description": "Maîtrisez les règles des exposants, la simplification des radicaux et la notation scientifique tels qu'ils apparaissent au GRE",
+              "keyConcepts": [
+                "règles de multiplication et division des exposants",
+                "exposants négatifs et fractionnaires",
+                "propriétés de la racine carrée",
+                "simplification des radicaux",
+                "comparaison d'expressions exponentielles",
+                "notation scientifique"
+              ]
+            },
+            "ja": {
+              "name": "指数と根",
+              "description": "GREで出題される指数法則、根の簡略化、科学的記数法を習得する",
+              "keyConcepts": [
+                "指数の乗除法則",
+                "負の指数と分数指数",
+                "平方根の性質",
+                "根号の簡略化",
+                "指数式の比較",
+                "科学的記数法"
+              ]
+            },
+            "cs": {
+              "name": "Mocniny a odmocniny",
+              "description": "Osvojte si pravidla mocnin, zjednodušování odmocnin a vědecký zápis podle GRE",
+              "keyConcepts": [
+                "pravidla násobení a dělení mocnin",
+                "záporné a zlomkové exponenty",
+                "vlastnosti odmocnin",
+                "zjednodušování odmocnin",
+                "porovnávání mocninových výrazů",
+                "vědecký zápis"
+              ]
+            },
+            "hi": {
+              "name": "शब्द समस्याएँ",
+              "description": "GRE शब्द समस्याओं को हल करने की रणनीतियाँ",
+              "keyConcepts": [
+                "घातांक गुणन और भाग नियम",
+                "ऋणात्मक और भिन्नात्मक घातांक",
+                "वर्गमूल गुण",
+                "करणी का सरलीकरण",
+                "घातांक व्यंजकों की तुलना",
+                "वैज्ञानिक संकेतन"
+              ]
+            },
+            "ar": {
+              "name": "الأسُس والجذور",
+              "description": "إتقان قوانين الأسُس وتبسيط الجذور والترميز العلمي كما تظهر في اختبار GRE",
+              "keyConcepts": [
+                "قواعد ضرب وقسمة الأسس",
+                "الأسس السالبة والكسرية",
+                "خصائص الجذر التربيعي",
+                "تبسيط الجذور",
+                "مقارنة التعبيرات الأسية",
+                "الترميز العلمي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "exponent multiplication and division rules",
+            "negative and fractional exponents",
+            "square root properties",
+            "simplifying radicals",
+            "comparing exponent expressions",
+            "scientific notation"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "gre-quant-algebra-geometry",
+      "translations": {
+        "en": {
+          "name": "Quantitative: Algebra & Geometry",
+          "description": "Master algebra, coordinate geometry, and plane geometry concepts tested on the GRE"
+        },
+        "ru": {
+          "name": "Количественный: алгебра и геометрия",
+          "description": "Освойте алгебру, координатную и планиметрическую геометрию GRE"
+        },
+        "zh": {
+          "name": "定量：代数与几何",
+          "description": "掌握GRE测试的代数、坐标几何和平面几何概念"
+        },
+        "es": {
+          "name": "Cuantitativo: álgebra y geometría",
+          "description": "Domine los conceptos de álgebra, geometría del plano y geometría analítica evaluados en el GRE"
+        },
+        "de": {
+          "name": "Quantitativ: Algebra und Geometrie",
+          "description": "Beherrschen Sie die im GRE geprüften Konzepte der Algebra, Koordinatengeometrie und ebenen Geometrie"
+        },
+        "fr": {
+          "name": "Quantitatif : algèbre et géométrie",
+          "description": "Maîtrisez les concepts d'algèbre, de géométrie analytique et de géométrie plane évalués au GRE"
+        },
+        "ja": {
+          "name": "数量推論：代数と幾何",
+          "description": "GREで出題される代数、座標幾何、平面幾何の概念を習得する"
+        },
+        "cs": {
+          "name": "Kvantitativní: algebra a geometrie",
+          "description": "Osvojte si pojmy algebry, souřadnicové geometrie a planimetrie testované v GRE"
+        },
+        "hi": {
+          "name": "मात्रात्मक तर्क: ज्यामिति और डेटा",
+          "description": "ज्यामिति, डेटा विश्लेषण और सांख्यिकी के GRE प्रश्नों में महारत"
+        },
+        "ar": {
+          "name": "القسم الكمي: الجبر والهندسة",
+          "description": "إتقان مفاهيم الجبر والهندسة التحليلية والهندسة المستوية المطلوبة في GRE"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "gre-algebra",
+          "translations": {
+            "en": {
+              "name": "Algebra & Equations",
+              "description": "Solve linear and quadratic equations, inequalities, absolute value, and systems of equations as tested on the GRE",
+              "keyConcepts": [
+                "linear equations and inequalities",
+                "quadratic equations and factoring",
+                "absolute value equations",
+                "systems of equations",
+                "function notation",
+                "algebraic word problems"
+              ]
+            },
+            "ru": {
+              "name": "Алгебра и уравнения",
+              "description": "Решайте линейные и квадратные уравнения, неравенства, модуль и системы уравнений",
+              "keyConcepts": [
+                "линейные уравнения и неравенства",
+                "квадратные уравнения и разложение",
+                "уравнения с модулем",
+                "системы уравнений",
+                "функциональная запись",
+                "алгебраические текстовые задачи"
+              ]
+            },
+            "zh": {
+              "name": "代数与方程",
+              "description": "解GRE中的线性和二次方程、不等式、绝对值和方程组",
+              "keyConcepts": [
+                "线性方程和不等式",
+                "二次方程和因式分解",
+                "绝对值方程",
+                "方程组",
+                "函数表示法",
+                "代数文字题"
+              ]
+            },
+            "es": {
+              "name": "Álgebra y ecuaciones",
+              "description": "Resuelva ecuaciones lineales y cuadráticas, desigualdades, valor absoluto y sistemas de ecuaciones tal como se evalúan en el GRE",
+              "keyConcepts": [
+                "ecuaciones e inecuaciones lineales",
+                "ecuaciones cuadráticas y factorización",
+                "ecuaciones con valor absoluto",
+                "sistemas de ecuaciones",
+                "notación funcional",
+                "problemas de palabras algebraicos"
+              ]
+            },
+            "de": {
+              "name": "Algebra und Gleichungen",
+              "description": "Lösen Sie lineare und quadratische Gleichungen, Ungleichungen, Betragsgleichungen und Gleichungssysteme, wie sie im GRE vorkommen",
+              "keyConcepts": [
+                "lineare Gleichungen und Ungleichungen",
+                "quadratische Gleichungen und Faktorisierung",
+                "Betragsgleichungen",
+                "Gleichungssysteme",
+                "Funktionsschreibweise",
+                "algebraische Textaufgaben"
+              ]
+            },
+            "fr": {
+              "name": "Algèbre et équations",
+              "description": "Résolvez des équations linéaires et quadratiques, des inégalités, des valeurs absolues et des systèmes d'équations tels qu'évalués au GRE",
+              "keyConcepts": [
+                "équations et inéquations linéaires",
+                "équations quadratiques et factorisation",
+                "équations en valeur absolue",
+                "systèmes d'équations",
+                "notation fonctionnelle",
+                "problèmes algébriques en mots"
+              ]
+            },
+            "ja": {
+              "name": "代数と方程式",
+              "description": "GREで出題される一次方程式・二次方程式、不等式、絶対値、連立方程式を解く",
+              "keyConcepts": [
+                "一次方程式と不等式",
+                "二次方程式と因数分解",
+                "絶対値方程式",
+                "連立方程式",
+                "関数表記",
+                "代数の文章題"
+              ]
+            },
+            "cs": {
+              "name": "Algebra a rovnice",
+              "description": "Řešte lineární a kvadratické rovnice, nerovnice, absolutní hodnoty a soustavy rovnic",
+              "keyConcepts": [
+                "lineární rovnice a nerovnice",
+                "kvadratické rovnice a rozklad",
+                "rovnice s absolutní hodnotou",
+                "soustavy rovnic",
+                "funkční zápis",
+                "algebraické slovní úlohy"
+              ]
+            },
+            "hi": {
+              "name": "ज्यामिति",
+              "description": "रेखाएँ, कोण, त्रिभुज, वृत्त और निर्देशांक ज्यामिति",
+              "keyConcepts": [
+                "रैखिक समीकरण और असमिकाएँ",
+                "द्विघात समीकरण और गुणनखंडन",
+                "निरपेक्ष मान समीकरण",
+                "समीकरण निकाय",
+                "फलन संकेतन",
+                "बीजगणितीय शब्द समस्याएँ"
+              ]
+            },
+            "ar": {
+              "name": "الجبر والمعادلات",
+              "description": "حل المعادلات الخطية والتربيعية والمتباينات والقيمة المطلقة وأنظمة المعادلات",
+              "keyConcepts": [
+                "المعادلات والمتباينات الخطية",
+                "المعادلات التربيعية والتحليل",
+                "معادلات القيمة المطلقة",
+                "أنظمة المعادلات",
+                "ترميز الدوال",
+                "مسائل جبرية كلامية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "linear equations and inequalities",
+            "quadratic equations and factoring",
+            "absolute value equations",
+            "systems of equations",
+            "function notation",
+            "algebraic word problems"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "gre-geometry",
+          "translations": {
+            "en": {
+              "name": "Geometry",
+              "description": "Master lines, angles, triangles, circles, quadrilaterals, area, perimeter, volume, and coordinate geometry",
+              "keyConcepts": [
+                "triangle properties and Pythagorean theorem",
+                "circle circumference and area",
+                "special right triangles 30-60-90 45-45-90",
+                "quadrilateral properties",
+                "volume of cylinders and boxes",
+                "coordinate geometry slope and distance"
+              ]
+            },
+            "ru": {
+              "name": "Геометрия",
+              "description": "Освойте линии, углы, треугольники, окружности, четырёхугольники, площади и объёмы",
+              "keyConcepts": [
+                "свойства треугольников и теорема Пифагора",
+                "длина окружности и площадь круга",
+                "особые прямоугольные треугольники 30-60-90, 45-45-90",
+                "свойства четырёхугольников",
+                "объём цилиндров и параллелепипедов",
+                "координатная геометрия: наклон и расстояние"
+              ]
+            },
+            "zh": {
+              "name": "几何",
+              "description": "掌握直线、角、三角形、圆、四边形、面积、周长、体积和坐标几何",
+              "keyConcepts": [
+                "三角形性质和勾股定理",
+                "圆的周长和面积",
+                "特殊直角三角形 30-60-90 和 45-45-90",
+                "四边形性质",
+                "圆柱和长方体的体积",
+                "坐标几何中的斜率和距离"
+              ]
+            },
+            "es": {
+              "name": "Geometría",
+              "description": "Domine rectas, ángulos, triángulos, círculos, cuadriláteros, áreas, perímetros, volúmenes y geometría analítica",
+              "keyConcepts": [
+                "propiedades de triángulos y teorema de Pitágoras",
+                "circunferencia y área del círculo",
+                "triángulos rectángulos especiales 30-60-90 y 45-45-90",
+                "propiedades de cuadriláteros",
+                "volumen de cilindros y prismas",
+                "geometría de coordenadas: pendiente y distancia"
+              ]
+            },
+            "de": {
+              "name": "Geometrie",
+              "description": "Beherrschen Sie Geraden, Winkel, Dreiecke, Kreise, Vierecke, Flächen, Umfänge, Volumen und Koordinatengeometrie",
+              "keyConcepts": [
+                "Dreieckeigenschaften und Satz des Pythagoras",
+                "Kreisumfang und -fläche",
+                "spezielle rechtwinklige Dreiecke 30-60-90, 45-45-90",
+                "Viereckeigenschaften",
+                "Volumen von Zylindern und Quadern",
+                "Koordinatengeometrie: Steigung und Abstand"
+              ]
+            },
+            "fr": {
+              "name": "Géométrie",
+              "description": "Maîtrisez les droites, angles, triangles, cercles, quadrilatères, aires, périmètres, volumes et la géométrie analytique",
+              "keyConcepts": [
+                "propriétés des triangles et théorème de Pythagore",
+                "périmètre et aire du cercle",
+                "triangles rectangles spéciaux 30-60-90 et 45-45-90",
+                "propriétés des quadrilatères",
+                "volume de cylindres et parallélépipèdes",
+                "géométrie analytique : pente et distance"
+              ]
+            },
+            "ja": {
+              "name": "幾何",
+              "description": "直線、角度、三角形、円、四辺形、面積、周長、体積、座標幾何を習得する",
+              "keyConcepts": [
+                "三角形の性質とピタゴラスの定理",
+                "円周と円の面積",
+                "特殊な直角三角形 30-60-90, 45-45-90",
+                "四角形の性質",
+                "円柱と直方体の体積",
+                "座標幾何：傾きと距離"
+              ]
+            },
+            "cs": {
+              "name": "Geometrie",
+              "description": "Osvojte si přímky, úhly, trojúhelníky, kružnice, čtyřúhelníky, obsah, obvod a souřadnicovou geometrii",
+              "keyConcepts": [
+                "vlastnosti trojúhelníků a Pythagorova věta",
+                "obvod a obsah kruhu",
+                "speciální pravoúhlé trojúhelníky 30-60-90, 45-45-90",
+                "vlastnosti čtyřúhelníků",
+                "objem válců a kvádrů",
+                "souřadnicová geometrie: sklon a vzdálenost"
+              ]
+            },
+            "hi": {
+              "name": "डेटा विश्लेषण",
+              "description": "ग्राफ, चार्ट, तालिकाएँ और डेटा व्याख्या",
+              "keyConcepts": [
+                "त्रिभुज गुण और पाइथागोरस प्रमेय",
+                "वृत्त की परिधि और क्षेत्रफल",
+                "विशेष समकोण त्रिभुज 30-60-90, 45-45-90",
+                "चतुर्भुज गुण",
+                "बेलन और घनाभ का आयतन",
+                "निर्देशांक ज्यामिति: ढाल और दूरी"
+              ]
+            },
+            "ar": {
+              "name": "الهندسة",
+              "description": "إتقان المستقيمات والزوايا والمثلثات والدوائر والأشكال الرباعية والمساحات والحجوم والهندسة التحليلية",
+              "keyConcepts": [
+                "خصائص المثلث ونظرية فيثاغورس",
+                "محيط ومساحة الدائرة",
+                "المثلثات القائمة الخاصة 30-60-90 و 45-45-90",
+                "خصائص الأشكال الرباعية",
+                "حجم الأسطوانات والصناديق",
+                "الهندسة الإحداثية: الميل والمسافة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "triangle properties and Pythagorean theorem",
+            "circle circumference and area",
+            "special right triangles 30-60-90 45-45-90",
+            "quadrilateral properties",
+            "volume of cylinders and boxes",
+            "coordinate geometry slope and distance"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "gre-data-statistics",
+          "translations": {
+            "en": {
+              "name": "Data Interpretation & Statistics",
+              "description": "Interpret charts, tables, and graphs; understand mean, median, standard deviation, probability, and counting",
+              "keyConcepts": [
+                "mean median mode range",
+                "standard deviation interpretation",
+                "normal distribution basics",
+                "probability fundamentals",
+                "permutations and combinations",
+                "reading bar graph and pie chart data"
+              ]
+            },
+            "ru": {
+              "name": "Интерпретация данных и статистика",
+              "description": "Интерпретируйте графики и таблицы; среднее, медиана, отклонение, вероятность и комбинаторика",
+              "keyConcepts": [
+                "среднее, медиана, мода, размах",
+                "интерпретация стандартного отклонения",
+                "основы нормального распределения",
+                "основы теории вероятностей",
+                "перестановки и сочетания",
+                "чтение столбчатых и круговых диаграмм"
+              ]
+            },
+            "zh": {
+              "name": "数据解读与统计",
+              "description": "解读图表和表格；理解均值、中位数、标准差、概率和计数",
+              "keyConcepts": [
+                "均值、中位数、众数、极差",
+                "标准差的解读",
+                "正态分布基础",
+                "概率基础",
+                "排列与组合",
+                "柱状图和饼图的数据阅读"
+              ]
+            },
+            "es": {
+              "name": "Interpretación de datos y estadística",
+              "description": "Interprete gráficos, tablas y diagramas; comprenda la media, la mediana, la desviación estándar, la probabilidad y el conteo",
+              "keyConcepts": [
+                "media, mediana, moda, rango",
+                "interpretación de la desviación estándar",
+                "fundamentos de la distribución normal",
+                "fundamentos de probabilidad",
+                "permutaciones y combinaciones",
+                "lectura de gráficos de barras y circulares"
+              ]
+            },
+            "de": {
+              "name": "Dateninterpretation und Statistik",
+              "description": "Interpretieren Sie Diagramme, Tabellen und Grafiken; verstehen Sie Mittelwert, Median, Standardabweichung, Wahrscheinlichkeit und Kombinatorik",
+              "keyConcepts": [
+                "Mittelwert, Median, Modus, Spannweite",
+                "Interpretation der Standardabweichung",
+                "Grundlagen der Normalverteilung",
+                "Grundlagen der Wahrscheinlichkeit",
+                "Permutationen und Kombinationen",
+                "Balken- und Kreisdiagramme lesen"
+              ]
+            },
+            "fr": {
+              "name": "Interprétation des données et statistiques",
+              "description": "Interprétez les graphiques, tableaux et diagrammes ; comprenez la moyenne, la médiane, l'écart-type, les probabilités et le dénombrement",
+              "keyConcepts": [
+                "moyenne, médiane, mode, étendue",
+                "interprétation de l'écart type",
+                "bases de la distribution normale",
+                "fondamentaux de probabilité",
+                "permutations et combinaisons",
+                "lecture de diagrammes en barres et camemberts"
+              ]
+            },
+            "ja": {
+              "name": "データ解釈と統計",
+              "description": "グラフや表を解釈し、平均、中央値、標準偏差、確率、場合の数を理解する",
+              "keyConcepts": [
+                "平均・中央値・最頻値・範囲",
+                "標準偏差の解釈",
+                "正規分布の基礎",
+                "確率の基本",
+                "順列と組み合わせ",
+                "棒グラフと円グラフの読み取り"
+              ]
+            },
+            "cs": {
+              "name": "Interpretace dat a statistika",
+              "description": "Interpretujte grafy a tabulky; pochopte průměr, medián, směrodatnou odchylku, pravděpodobnost a kombinatoriku",
+              "keyConcepts": [
+                "průměr, medián, modus, rozpětí",
+                "interpretace směrodatné odchylky",
+                "základy normálního rozdělení",
+                "základy pravděpodobnosti",
+                "permutace a kombinace",
+                "čtení sloupcových a koláčových grafů"
+              ]
+            },
+            "hi": {
+              "name": "सांख्यिकी और प्रायिकता",
+              "description": "माध्य, माध्यिका, मानक विचलन और प्रायिकता",
+              "keyConcepts": [
+                "माध्य, मध्यिका, बहुलक, परिसर",
+                "मानक विचलन की व्याख्या",
+                "सामान्य वितरण की मूल बातें",
+                "प्रायिकता के मूल तत्व",
+                "क्रमचय और संचय",
+                "दंड आलेख और पाई चार्ट डेटा पढ़ना"
+              ]
+            },
+            "ar": {
+              "name": "تفسير البيانات والإحصاء",
+              "description": "تفسير الرسوم البيانية والجداول وفهم المتوسط والوسيط والانحراف المعياري والاحتمالات",
+              "keyConcepts": [
+                "المتوسط والوسيط والمنوال والمدى",
+                "تفسير الانحراف المعياري",
+                "أساسيات التوزيع الطبيعي",
+                "أساسيات الاحتمالات",
+                "التباديل والتوافيق",
+                "قراءة بيانات الرسوم البيانية والدائرية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "mean median mode range",
+            "standard deviation interpretation",
+            "normal distribution basics",
+            "probability fundamentals",
+            "permutations and combinations",
+            "reading bar graph and pie chart data"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "gre-analytical-writing",
+      "translations": {
+        "en": {
+          "name": "Analytical Writing",
+          "description": "Learn to write a strong Analyze an Issue essay with clear argumentation and well-structured paragraphs"
+        },
+        "ru": {
+          "name": "Аналитическое письмо",
+          "description": "Научитесь писать сильное эссе Analyze an Issue с чёткой аргументацией и структурой"
+        },
+        "zh": {
+          "name": "分析写作",
+          "description": "学习撰写有力的Issue分析文章，包含清晰的论证和结构良好的段落"
+        },
+        "es": {
+          "name": "Escritura analítica",
+          "description": "Aprenda a escribir un ensayo sólido de análisis de un tema (Analyze an Issue) con argumentación clara y párrafos bien estructurados"
+        },
+        "de": {
+          "name": "Analytisches Schreiben",
+          "description": "Lernen Sie, einen überzeugenden Analyze-an-Issue-Aufsatz mit klarer Argumentation und gut strukturierten Absätzen zu verfassen"
+        },
+        "fr": {
+          "name": "Rédaction analytique",
+          "description": "Apprenez à rédiger un essai d'analyse de sujet avec une argumentation claire et des paragraphes bien structurés"
+        },
+        "ja": {
+          "name": "分析的記述",
+          "description": "明快な論証と整った段落構成でIssue分析エッセイを書く方法を学ぶ"
+        },
+        "cs": {
+          "name": "Analytické psaní",
+          "description": "Naučte se napsat přesvědčivou esej Analyze an Issue s jasnou argumentací a dobře strukturovanými odstavci"
+        },
+        "hi": {
+          "name": "विश्लेषणात्मक लेखन",
+          "description": "GRE विश्लेषणात्मक लेखन अनुभाग के लिए निबंध लेखन कौशल विकसित करें"
+        },
+        "ar": {
+          "name": "الكتابة التحليلية",
+          "description": "تعلُّم كتابة مقال تحليلي قوي حول قضية بحجج واضحة وفقرات منظمة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "gre-issue-essay",
+          "translations": {
+            "en": {
+              "name": "Issue Essay Structure & Strategy",
+              "description": "Learn the optimal essay structure, how to develop a nuanced position, and strategies for the 30-minute time limit",
+              "keyConcepts": [
+                "four-to-five paragraph structure",
+                "thesis statement with nuance",
+                "developing examples and evidence",
+                "counterargument and rebuttal",
+                "conclusion techniques",
+                "30-minute time management"
+              ]
+            },
+            "ru": {
+              "name": "Структура и стратегия Issue Essay",
+              "description": "Изучите оптимальную структуру эссе, развитие нюансированной позиции и стратегии за 30 минут",
+              "keyConcepts": [
+                "структура из 4–5 абзацев",
+                "тезис с нюансами",
+                "разработка примеров и доказательств",
+                "контраргумент и опровержение",
+                "техники заключения",
+                "управление временем за 30 минут"
+              ]
+            },
+            "zh": {
+              "name": "Issue论文结构与策略",
+              "description": "学习最佳论文结构、如何形成细致的立场和30分钟时间管理策略",
+              "keyConcepts": [
+                "四至五段结构",
+                "有层次的论点陈述",
+                "展开论据和证据",
+                "反驳论点与回应",
+                "结论技巧",
+                "30分钟时间管理"
+              ]
+            },
+            "es": {
+              "name": "Estructura y estrategia del ensayo Issue",
+              "description": "Conozca la estructura óptima del ensayo, cómo desarrollar una postura matizada y las estrategias para el límite de 30 minutos",
+              "keyConcepts": [
+                "estructura de cuatro a cinco párrafos",
+                "tesis con matices",
+                "desarrollo de ejemplos y evidencia",
+                "contraargumento y refutación",
+                "técnicas de conclusión",
+                "gestión del tiempo en 30 minutos"
+              ]
+            },
+            "de": {
+              "name": "Issue-Essay: Aufbau und Strategie",
+              "description": "Lernen Sie die optimale Aufsatzstruktur, wie Sie eine differenzierte Position entwickeln und Strategien für die 30-Minuten-Zeitvorgabe",
+              "keyConcepts": [
+                "Vier-bis-Fünf-Absatz-Struktur",
+                "These mit Nuancen",
+                "Ausarbeitung von Beispielen und Belegen",
+                "Gegenargument und Widerlegung",
+                "Schlusstechniken",
+                "Zeitmanagement in 30 Minuten"
+              ]
+            },
+            "fr": {
+              "name": "Structure et stratégie de l'essai Issue",
+              "description": "Apprenez la structure optimale de l'essai, comment développer une position nuancée et les stratégies pour la limite de 30 minutes",
+              "keyConcepts": [
+                "structure de quatre à cinq paragraphes",
+                "thèse nuancée",
+                "développement d'exemples et de preuves",
+                "contre-argument et réfutation",
+                "techniques de conclusion",
+                "gestion du temps en 30 minutes"
+              ]
+            },
+            "ja": {
+              "name": "Issueエッセイの構成と戦略",
+              "description": "最適なエッセイ構成、ニュアンスのある立場の展開法、30分の時間管理戦略を学ぶ",
+              "keyConcepts": [
+                "4〜5段落の構成",
+                "ニュアンスのある主張",
+                "例と根拠の展開",
+                "反論と再反論",
+                "結論のテクニック",
+                "30分の時間管理"
+              ]
+            },
+            "cs": {
+              "name": "Struktura a strategie eseje Issue",
+              "description": "Naučte se optimální strukturu eseje, jak rozvinout podrobnou pozici a strategie pro 30minutový časový limit",
+              "keyConcepts": [
+                "struktura čtyř až pěti odstavců",
+                "teze s nuancemi",
+                "rozvíjení příkladů a důkazů",
+                "protiargument a vyvrácení",
+                "techniky závěru",
+                "time management za 30 minut"
+              ]
+            },
+            "hi": {
+              "name": "मुद्दा विश्लेषण निबंध",
+              "description": "मुद्दा कार्य की संरचना, तर्क विकास और लेखन रणनीतियाँ",
+              "keyConcepts": [
+                "चार से पाँच अनुच्छेद संरचना",
+                "सूक्ष्म भेद सहित थीसिस कथन",
+                "उदाहरण और साक्ष्य का विकास",
+                "प्रतिवाद और खंडन",
+                "निष्कर्ष तकनीकें",
+                "30 मिनट का समय प्रबंधन"
+              ]
+            },
+            "ar": {
+              "name": "بنية مقال القضية واستراتيجيته",
+              "description": "تعلُّم البنية المثلى للمقال وكيفية تطوير موقف دقيق واستراتيجيات إدارة الوقت خلال 30 دقيقة",
+              "keyConcepts": [
+                "بنية من أربع إلى خمس فقرات",
+                "أطروحة دقيقة",
+                "تطوير الأمثلة والأدلة",
+                "الحجة المضادة والتفنيد",
+                "تقنيات الخاتمة",
+                "إدارة الوقت في 30 دقيقة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "four-to-five paragraph structure",
+            "thesis statement with nuance",
+            "developing examples and evidence",
+            "counterargument and rebuttal",
+            "conclusion techniques",
+            "30-minute time management"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "gre-writing-quality",
+          "translations": {
+            "en": {
+              "name": "Writing Quality & Scoring",
+              "description": "Understand the 0-6 scoring rubric and learn the vocabulary, sentence variety, and logic that earn high scores",
+              "keyConcepts": [
+                "0-6 scoring rubric",
+                "what scores 4 vs 5 vs 6",
+                "strong vocabulary for essays",
+                "sentence variety and complexity",
+                "logical reasoning quality",
+                "common pitfalls to avoid"
+              ]
+            },
+            "ru": {
+              "name": "Качество письма и оценка",
+              "description": "Поймите рубрику 0-6 и научитесь лексике, разнообразию предложений и логике высоких баллов",
+              "keyConcepts": [
+                "рубрика оценки 0–6",
+                "чем отличаются 4, 5 и 6 баллов",
+                "сильная лексика для эссе",
+                "разнообразие и сложность предложений",
+                "качество логического рассуждения",
+                "типичные ошибки, которых следует избегать"
+              ]
+            },
+            "zh": {
+              "name": "写作质量与评分",
+              "description": "理解0-6分评分标准，学习获得高分的词汇、句式多样性和逻辑",
+              "keyConcepts": [
+                "0–6分评分标准",
+                "4分、5分与6分的区别",
+                "写作中的高级词汇",
+                "句式多样性和复杂性",
+                "逻辑推理质量",
+                "常见陷阱和注意事项"
+              ]
+            },
+            "es": {
+              "name": "Calidad de escritura y puntuación",
+              "description": "Comprenda la rúbrica de puntuación de 0 a 6 y aprenda el vocabulario, la variedad de oraciones y la lógica que obtienen puntuaciones altas",
+              "keyConcepts": [
+                "rúbrica de puntuación 0–6",
+                "diferencia entre 4, 5 y 6 puntos",
+                "vocabulario sólido para ensayos",
+                "variedad y complejidad de oraciones",
+                "calidad del razonamiento lógico",
+                "errores comunes que evitar"
+              ]
+            },
+            "de": {
+              "name": "Schreibqualität und Bewertung",
+              "description": "Verstehen Sie die Bewertungsskala von 0 bis 6 und lernen Sie den Wortschatz, die Satzvielfalt und die Logik, die zu hohen Bewertungen führen",
+              "keyConcepts": [
+                "Bewertungsrubrik 0–6",
+                "Unterschied zwischen 4, 5 und 6 Punkten",
+                "starkes Vokabular für Aufsätze",
+                "Satzvielfalt und -komplexität",
+                "Qualität der logischen Argumentation",
+                "häufige Fehler vermeiden"
+              ]
+            },
+            "fr": {
+              "name": "Qualité rédactionnelle et notation",
+              "description": "Comprenez la grille de notation de 0 à 6 et apprenez le vocabulaire, la variété des phrases et la logique qui obtiennent des scores élevés",
+              "keyConcepts": [
+                "grille de notation 0–6",
+                "différence entre 4, 5 et 6 points",
+                "vocabulaire solide pour les essais",
+                "variété et complexité des phrases",
+                "qualité du raisonnement logique",
+                "pièges courants à éviter"
+              ]
+            },
+            "ja": {
+              "name": "記述の質とスコアリング",
+              "description": "0〜6点の採点基準を理解し、高得点を得る語彙力、文の多様性、論理を学ぶ",
+              "keyConcepts": [
+                "0〜6点の採点基準",
+                "4点・5点・6点の違い",
+                "エッセイ向けの高度な語彙",
+                "文の多様性と複雑さ",
+                "論理的推論の質",
+                "よくある落とし穴"
+              ]
+            },
+            "cs": {
+              "name": "Kvalita psaní a hodnocení",
+              "description": "Pochopte hodnoticí škálu 0–6 a naučte se slovní zásobu, pestrost vět a logiku, které vedou k vysokému skóre",
+              "keyConcepts": [
+                "bodovací rubrika 0–6",
+                "rozdíl mezi 4, 5 a 6 body",
+                "silná slovní zásoba pro eseje",
+                "pestrost a složitost vět",
+                "kvalita logického uvažování",
+                "běžné chyby, kterým se vyhnout"
+              ]
+            },
+            "hi": {
+              "name": "तर्क विश्लेषण निबंध",
+              "description": "तर्क कार्य में तार्किक त्रुटियों की पहचान और विश्लेषण",
+              "keyConcepts": [
+                "0–6 स्कोरिंग रूब्रिक",
+                "4 बनाम 5 बनाम 6 अंकों में अंतर",
+                "निबंधों के लिए प्रभावी शब्दावली",
+                "वाक्य विविधता और जटिलता",
+                "तार्किक तर्क की गुणवत्ता",
+                "बचने योग्य सामान्य गलतियाँ"
+              ]
+            },
+            "ar": {
+              "name": "جودة الكتابة والتقييم",
+              "description": "فهم مقياس التقييم من 0 إلى 6 وتعلُّم المفردات وتنوع الجمل والمنطق الذي يحقق درجات عالية",
+              "keyConcepts": [
+                "معيار التقييم 0–6",
+                "الفرق بين درجة 4 و 5 و 6",
+                "مفردات قوية للمقالات",
+                "تنوع الجمل وتعقيدها",
+                "جودة الاستدلال المنطقي",
+                "أخطاء شائعة يجب تجنبها"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "0-6 scoring rubric",
+            "what scores 4 vs 5 vs 6",
+            "strong vocabulary for essays",
+            "sentence variety and complexity",
+            "logical reasoning quality",
+            "common pitfalls to avoid"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    }
+  ]
+}

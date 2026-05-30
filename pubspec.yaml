@@ -1,0 +1,88 @@
+name: binge_study
+description: Binge Study — an AI-powered adaptive study companion. HSE University coursework project.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Utils
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  path_provider_foundation: ^2.6.0  # Pin to avoid objective_c x86_64 bug in 2.6.0
+
+  # UI & Effects
+  cupertino_icons: ^1.0.8
+  confetti: ^0.8.0
+  flutter_math_fork: ^0.7.2
+
+  # AI (direct Gemini SDK)
+  google_generative_ai: ^0.4.7
+
+  # File Picker & Camera
+  file_picker: ^10.3.10
+  image_picker: ^1.2.1
+
+  # PDF Text Extraction
+  syncfusion_flutter_pdf: ^33.1.44
+
+  # Notifications
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+
+  # Hashing
+  crypto: ^3.0.7
+
+  # Audio
+  audioplayers: ^6.5.1
+
+  # State Management & DI
+  flutter_riverpod: ^3.3.1
+
+  # Routing
+  go_router: ^17.1.0
+
+  # Code Generation (annotations)
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  google_fonts: ^8.0.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  freezed: ^3.2.5
+  json_serializable: ^6.9.4
+  build_runner: ^2.4.14
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  adaptive_icon_background: "#333333"
+  adaptive_icon_foreground: "assets/icon.png"
+  macos:
+    generate: true
+    image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/trophies/
+    - assets/headers/
+    - assets/roadmaps/manifest.json
+    - assets/roadmaps/roadmaps/
+    - assets/roadmaps/icons/
+    - assets/sounds/
+    - assets/avatars/
+    - assets/students/
+    - assets/character.png
+    - assets/icon.png

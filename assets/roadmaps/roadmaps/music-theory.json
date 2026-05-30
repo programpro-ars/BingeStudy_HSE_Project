@@ -1,0 +1,3326 @@
+{
+  "id": "music-theory",
+  "translations": {
+    "en": {
+      "name": "Music Theory",
+      "description": "Explore the building blocks of music, from notation and scales to harmony and form, following a standard introductory university music theory curriculum"
+    },
+    "ru": {
+      "name": "Теория музыки",
+      "description": "Изучите основы музыки — от нотной записи и гамм до гармонии и музыкальной формы — по программе вводного университетского курса теории музыки"
+    },
+    "zh": {
+      "name": "乐理",
+      "description": "从记谱法和音阶到和声与曲式，探索音乐的基本要素，遵循标准的大学音乐理论入门课程体系"
+    },
+    "es": {
+      "name": "Teoría musical",
+      "description": "Explore los elementos fundamentales de la música, desde la notación y las escalas hasta la armonía y la forma, siguiendo un currículo universitario introductorio estándar de teoría musical"
+    },
+    "de": {
+      "name": "Musiktheorie",
+      "description": "Erkunden Sie die Bausteine der Musik, von Notation und Tonleitern bis zu Harmonielehre und Formenlehre, angelehnt an einen einführenden universitären Musiktheorie-Kurs"
+    },
+    "fr": {
+      "name": "Théorie musicale",
+      "description": "Apprenez les fondements de la théorie musicale : notation, gammes, accords, rythme, harmonie et formes musicales"
+    },
+    "ja": {
+      "name": "音楽理論",
+      "description": "楽譜と音階から和声と楽式まで、音楽の構成要素を大学の標準的な音楽理論入門カリキュラムに沿って学ぶ"
+    },
+    "cs": {
+      "name": "Hudební teorie",
+      "description": "Osvojte si základy hudební teorie od notace a stupnic po akordy, harmonii a hudební formy"
+    },
+    "hi": {
+      "name": "संगीत सिद्धांत",
+      "description": "एक मानक परिचयात्मक विश्वविद्यालय संगीत सिद्धांत पाठ्यक्रम के अनुसार, स्वरलिपि और स्केल से लेकर सामंजस्य और रूप तक, संगीत के निर्माण खंडों का अन्वेषण करें"
+    },
+    "ar": {
+      "name": "نظرية الموسيقى",
+      "description": "استكشف اللبنات الأساسية للموسيقى، من التدوين والسلالم إلى التآلف والقوالب، وفق منهج جامعي تمهيدي معياري في نظرية الموسيقى"
+    }
+  },
+  "category": "Humanities",
+  "iconEmoji": "🎵",
+  "iconImage": "assets/roadmaps/icons/music-theory.png",
+  "estimatedHours": 15,
+  "difficulty": "Beginner",
+  "tags": [
+    "music theory",
+    "harmony",
+    "scales",
+    "chords",
+    "rhythm",
+    "notation",
+    "composition",
+    "ear training"
+  ],
+  "sections": [
+    {
+      "id": "fundamentals-of-sound-and-notation",
+      "translations": {
+        "en": {
+          "name": "Fundamentals of Sound & Notation",
+          "description": "Learn how sound becomes music through pitch, the staff, clefs, note values, and time signatures — the essential literacy of music"
+        },
+        "ru": {
+          "name": "Основы звука и нотации",
+          "description": "Узнайте, как звук становится музыкой благодаря высоте тона, нотному стану, ключам, длительностям нот и тактовым размерам — основам музыкальной грамотности"
+        },
+        "zh": {
+          "name": "声音与记谱基础",
+          "description": "了解声音如何通过音高、五线谱、谱号、音符时值和拍号转化为音乐——这是音乐素养的基本要素"
+        },
+        "es": {
+          "name": "Fundamentos del sonido y la notación",
+          "description": "Aprenda cómo el sonido se convierte en música a través de la altura, el pentagrama, las claves, los valores de las notas y los compases: la alfabetización esencial de la música"
+        },
+        "de": {
+          "name": "Grundlagen von Klang und Notation",
+          "description": "Erfahren Sie, wie Klang durch Tonhöhe, Notensystem, Notenschlüssel, Notenwerte und Taktarten zu Musik wird — die Grundlagen musikalischer Schriftkundigkeit"
+        },
+        "fr": {
+          "name": "Fondamentaux du son et de la notation",
+          "description": "Découvrez les bases physiques du son et le système de notation musicale occidentale"
+        },
+        "ja": {
+          "name": "音と記譜法の基礎",
+          "description": "音の物理学、楽譜の読み方、リズムと拍子の基本を学ぶ"
+        },
+        "cs": {
+          "name": "Základy zvuku a notace",
+          "description": "Naučte se fyziku zvuku, notový zápis, hodnoty not a taktová označení jako základ hudební gramotnosti"
+        },
+        "hi": {
+          "name": "ध्वनि और स्वरलिपि की मूल बातें",
+          "description": "स्वर, स्टाफ़, क्लेफ़, स्वर मान और ताल चिह्न — संगीत की आवश्यक साक्षरता — के माध्यम से ध्वनि कैसे संगीत बनती है, यह सीखें"
+        },
+        "ar": {
+          "name": "أساسيات الصوت والتدوين الموسيقي",
+          "description": "تعلّم كيف يتحول الصوت إلى موسيقى من خلال طبقة الصوت والمدرّج والمفاتيح وقيم النوتات والميزان"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "pitch-and-the-physics-of-sound",
+          "translations": {
+            "en": {
+              "name": "Pitch & the Physics of Sound",
+              "description": "Understand how sound waves produce pitch through frequency and amplitude, and learn the relationship between acoustics and musical tone.",
+              "keyConcepts": [
+                "Frequency",
+                "Amplitude",
+                "Overtones",
+                "Timbre",
+                "A440 tuning standard"
+              ]
+            },
+            "ru": {
+              "name": "Высота звука и физика звука",
+              "description": "Поймите, как звуковые волны порождают высоту тона через частоту и амплитуду, и изучите связь между акустикой и музыкальным тоном.",
+              "keyConcepts": [
+                "частота",
+                "амплитуда",
+                "обертоны",
+                "тембр",
+                "эталон настройки A440"
+              ]
+            },
+            "zh": {
+              "name": "音高与声学物理",
+              "description": "理解声波如何通过频率和振幅产生音高，并了解声学与乐音之间的关系。",
+              "keyConcepts": [
+                "频率",
+                "振幅",
+                "泛音",
+                "音色",
+                "A440调音标准"
+              ]
+            },
+            "es": {
+              "name": "Altura y física del sonido",
+              "description": "Comprenda cómo las ondas sonoras producen la altura tonal mediante la frecuencia y la amplitud, y aprenda la relación entre la acústica y el tono musical",
+              "keyConcepts": [
+                "frecuencia",
+                "amplitud",
+                "armónicos",
+                "timbre",
+                "estándar de afinación A440"
+              ]
+            },
+            "de": {
+              "name": "Tonhöhe und Akustik",
+              "description": "Verstehen Sie, wie Schallwellen durch Frequenz und Amplitude Tonhöhe erzeugen, und lernen Sie den Zusammenhang zwischen Akustik und musikalischem Ton kennen",
+              "keyConcepts": [
+                "Frequenz",
+                "Amplitude",
+                "Obertöne",
+                "Klangfarbe",
+                "Stimmton A440"
+              ]
+            },
+            "fr": {
+              "name": "Hauteur et physique du son",
+              "description": "Comprenez les propriétés physiques du son : fréquence, amplitude, timbre et harmoniques",
+              "keyConcepts": [
+                "fréquence",
+                "amplitude",
+                "harmoniques",
+                "timbre",
+                "standard d'accord La 440"
+              ]
+            },
+            "ja": {
+              "name": "音高と音の物理学",
+              "description": "周波数、振幅、倍音列、音色など音の物理的性質を理解する",
+              "keyConcepts": [
+                "周波数",
+                "振幅",
+                "倍音",
+                "音色",
+                "A440基準音"
+              ]
+            },
+            "cs": {
+              "name": "Výška tónu a fyzika zvuku",
+              "description": "Pochopte akustické základy hudby včetně frekvence, amplitudy a alikvotních tónů",
+              "keyConcepts": [
+                "frekvence",
+                "amplituda",
+                "alikvóty",
+                "barva tónu",
+                "ladění A440"
+              ]
+            },
+            "hi": {
+              "name": "स्वर और ध्वनि का भौतिक विज्ञान",
+              "description": "समझें कि ध्वनि तरंगें आवृत्ति और आयाम के माध्यम से स्वर कैसे उत्पन्न करती हैं, और ध्वनिकी तथा संगीतमय स्वर के बीच संबंध सीखें",
+              "keyConcepts": [
+                "आवृत्ति",
+                "आयाम",
+                "उपस्वर",
+                "ध्वनि-वर्ण",
+                "A440 ट्यूनिंग मानक"
+              ]
+            },
+            "ar": {
+              "name": "طبقة الصوت وفيزياء الصوت",
+              "description": "افهم كيف تنتج الموجات الصوتية طبقة الصوت من خلال التردد والسعة، وتعلّم العلاقة بين الصوتيات والنغمة الموسيقية",
+              "keyConcepts": [
+                "التردد",
+                "السعة",
+                "التوافقيات",
+                "الجرس الصوتي",
+                "معيار الضبط A440"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Frequency",
+            "Amplitude",
+            "Overtones",
+            "Timbre",
+            "A440 tuning standard"
+          ]
+        },
+        {
+          "id": "the-staff-clefs-and-ledger-lines",
+          "translations": {
+            "en": {
+              "name": "The Staff, Clefs & Ledger Lines",
+              "description": "Master reading the five-line staff, treble and bass clefs, the grand staff, and how ledger lines extend the range of notation.",
+              "keyConcepts": [
+                "Treble clef",
+                "Bass clef",
+                "Grand staff",
+                "Ledger lines",
+                "Middle C"
+              ]
+            },
+            "ru": {
+              "name": "Нотный стан, ключи и добавочные линейки",
+              "description": "Освойте чтение пятилинейного нотного стана, скрипичного и басового ключей, большого нотного стана и добавочных линеек, расширяющих диапазон нотации.",
+              "keyConcepts": [
+                "скрипичный ключ",
+                "басовый ключ",
+                "большой нотный стан",
+                "добавочные линейки",
+                "До первой октавы"
+              ]
+            },
+            "zh": {
+              "name": "五线谱、谱号与加线",
+              "description": "掌握五线谱的读法、高音谱号和低音谱号、大谱表以及加线如何扩展记谱范围。",
+              "keyConcepts": [
+                "高音谱号",
+                "低音谱号",
+                "大谱表",
+                "加线",
+                "中央C"
+              ]
+            },
+            "es": {
+              "name": "El pentagrama, las claves y las líneas adicionales",
+              "description": "Domine la lectura del pentagrama de cinco líneas, las claves de sol y fa, el sistema de gran pentagrama y cómo las líneas adicionales amplían el rango de la notación",
+              "keyConcepts": [
+                "clave de sol",
+                "clave de fa",
+                "pentagrama doble",
+                "líneas adicionales",
+                "Do central"
+              ]
+            },
+            "de": {
+              "name": "Notensystem, Schlüssel und Hilfslinien",
+              "description": "Beherrschen Sie das fünfzeilige Notensystem, Violin- und Bassschlüssel, das Akkoladesystem und wie Hilfslinien den Tonumfang der Notation erweitern",
+              "keyConcepts": [
+                "Violinschlüssel",
+                "Bassschlüssel",
+                "Akkolade",
+                "Hilfslinien",
+                "eingestrichenes C"
+              ]
+            },
+            "fr": {
+              "name": "Portée, clés et lignes supplémentaires",
+              "description": "Apprenez à lire les notes sur la portée musicale avec les différentes clés et les lignes supplémentaires",
+              "keyConcepts": [
+                "clé de sol",
+                "clé de fa",
+                "portée double",
+                "lignes supplémentaires",
+                "Do central"
+              ]
+            },
+            "ja": {
+              "name": "五線譜・音部記号・加線",
+              "description": "ト音記号とヘ音記号、五線上の音の位置、加線の読み方を学ぶ",
+              "keyConcepts": [
+                "ト音記号",
+                "ヘ音記号",
+                "大譜表",
+                "加線",
+                "中央ハ"
+              ]
+            },
+            "cs": {
+              "name": "Notová osnova, klíče a pomocné linky",
+              "description": "Naučte se číst a psát noty na notové osnově s různými klíči a pomocnými linkami",
+              "keyConcepts": [
+                "houslový klíč",
+                "basový klíč",
+                "velká osnova",
+                "pomocné linky",
+                "jednočárkované C"
+              ]
+            },
+            "hi": {
+              "name": "स्टाफ़, क्लेफ़ और लेजर लाइनें",
+              "description": "पाँच-रेखीय स्टाफ़, ट्रेबल और बेस क्लेफ़, ग्रैंड स्टाफ़ पढ़ने में निपुणता प्राप्त करें, और लेजर लाइनें स्वरलिपि की सीमा को कैसे विस्तारित करती हैं",
+              "keyConcepts": [
+                "ट्रेबल क्लेफ़",
+                "बेस क्लेफ़",
+                "ग्रैंड स्टाफ़",
+                "लेजर लाइन",
+                "मध्य C"
+              ]
+            },
+            "ar": {
+              "name": "المدرّج والمفاتيح والخطوط الإضافية",
+              "description": "أتقن قراءة المدرّج ذي الخطوط الخمسة ومفتاحَي الصول والفا والمدرّج الكبير والخطوط الإضافية",
+              "keyConcepts": [
+                "مفتاح صول",
+                "مفتاح فا",
+                "السلم الموسيقي الكبير",
+                "الخطوط الإضافية",
+                "دو الوسطى"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Treble clef",
+            "Bass clef",
+            "Grand staff",
+            "Ledger lines",
+            "Middle C"
+          ]
+        },
+        {
+          "id": "note-values-and-rests",
+          "translations": {
+            "en": {
+              "name": "Note Values & Rests",
+              "description": "Learn the hierarchy of note durations from whole notes to sixteenth notes, their corresponding rests, and how dots and ties modify duration.",
+              "keyConcepts": [
+                "Whole note",
+                "Half note",
+                "Quarter note",
+                "Eighth note",
+                "Dotted notes"
+              ]
+            },
+            "ru": {
+              "name": "Длительности нот и паузы",
+              "description": "Изучите иерархию длительностей от целой ноты до шестнадцатой, соответствующие паузы, а также как точки и лиги изменяют длительность.",
+              "keyConcepts": [
+                "целая нота",
+                "половинная нота",
+                "четвертная нота",
+                "восьмая нота",
+                "ноты с точкой"
+              ]
+            },
+            "zh": {
+              "name": "音符时值与休止符",
+              "description": "学习从全音符到十六分音符的时值层级、对应的休止符，以及附点和连音线如何改变时值。",
+              "keyConcepts": [
+                "全音符",
+                "二分音符",
+                "四分音符",
+                "八分音符",
+                "附点音符"
+              ]
+            },
+            "es": {
+              "name": "Valores de las notas y silencios",
+              "description": "Aprenda la jerarquía de duraciones desde la redonda hasta la semicorchea, sus silencios correspondientes y cómo los puntillos y las ligaduras modifican la duración",
+              "keyConcepts": [
+                "redonda",
+                "blanca",
+                "negra",
+                "corchea",
+                "notas con puntillo"
+              ]
+            },
+            "de": {
+              "name": "Notenwerte und Pausen",
+              "description": "Erlernen Sie die Hierarchie der Notendauern von der ganzen Note bis zur Sechzehntelnote, die zugehörigen Pausen sowie die Wirkung von Punktierungen und Haltebögen",
+              "keyConcepts": [
+                "ganze Note",
+                "halbe Note",
+                "Viertelnote",
+                "Achtelnote",
+                "punktierte Noten"
+              ]
+            },
+            "fr": {
+              "name": "Valeurs de notes et silences",
+              "description": "Maîtrisez les durées des notes et des silences et leur notation",
+              "keyConcepts": [
+                "ronde",
+                "blanche",
+                "noire",
+                "croche",
+                "notes pointées"
+              ]
+            },
+            "ja": {
+              "name": "音符と休符",
+              "description": "全音符から16分音符まで、音符と休符の種類と長さの関係を学ぶ",
+              "keyConcepts": [
+                "全音符",
+                "二分音符",
+                "四分音符",
+                "八分音符",
+                "付点音符"
+              ]
+            },
+            "cs": {
+              "name": "Hodnoty not a pomlky",
+              "description": "Pochopte délky not a pomlk od celé noty po šestnáctinovou a jejich vzájemné vztahy",
+              "keyConcepts": [
+                "celá nota",
+                "půlová nota",
+                "čtvrťová nota",
+                "osminová nota",
+                "tečkované noty"
+              ]
+            },
+            "hi": {
+              "name": "स्वर मान और विराम",
+              "description": "पूर्ण स्वर से सोलहवें स्वर तक स्वर अवधियों का पदानुक्रम, उनके संबंधित विराम, और बिंदु तथा संबंध अवधि को कैसे संशोधित करते हैं, सीखें",
+              "keyConcepts": [
+                "पूर्ण स्वर",
+                "अर्ध स्वर",
+                "चतुर्थांश स्वर",
+                "अष्टमांश स्वर",
+                "बिंदु स्वर"
+              ]
+            },
+            "ar": {
+              "name": "قيم النوتات والسكتات",
+              "description": "تعلّم تسلسل أزمنة النوتات من المستديرة إلى ذات السادسة عشر والسكتات المقابلة لها وتأثير النقطة والرباط",
+              "keyConcepts": [
+                "النوتة الكاملة",
+                "النوتة النصفية",
+                "النوتة الربعية",
+                "النوتة الثمنية",
+                "النوتات المنقطة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Whole note",
+            "Half note",
+            "Quarter note",
+            "Eighth note",
+            "Dotted notes"
+          ]
+        },
+        {
+          "id": "time-signatures-and-bar-lines",
+          "translations": {
+            "en": {
+              "name": "Time Signatures & Bar Lines",
+              "description": "Understand how time signatures organize beats into measures, the role of bar lines, and common meters like 4/4, 3/4, and 6/8.",
+              "keyConcepts": [
+                "Time signature",
+                "Measure",
+                "Bar line",
+                "Common time",
+                "Beat grouping"
+              ]
+            },
+            "ru": {
+              "name": "Тактовые размеры и тактовые черты",
+              "description": "Поймите, как тактовые размеры организуют доли в такты, роль тактовых черт и распространённые метры, такие как 4/4, 3/4 и 6/8.",
+              "keyConcepts": [
+                "размер такта",
+                "такт",
+                "тактовая черта",
+                "четыре четверти",
+                "группировка долей"
+              ]
+            },
+            "zh": {
+              "name": "拍号与小节线",
+              "description": "理解拍号如何将节拍组织成小节、小节线的作用，以及4/4、3/4和6/8等常见拍子。",
+              "keyConcepts": [
+                "拍号",
+                "小节",
+                "小节线",
+                "四四拍",
+                "节拍分组"
+              ]
+            },
+            "es": {
+              "name": "Indicaciones de compás y barras",
+              "description": "Comprenda cómo las indicaciones de compás organizan los tiempos en compases, el papel de las barras y los compases comunes como 4/4, 3/4 y 6/8",
+              "keyConcepts": [
+                "compás",
+                "compás/medida",
+                "barra de compás",
+                "compás de cuatro tiempos",
+                "agrupación de pulsos"
+              ]
+            },
+            "de": {
+              "name": "Taktarten und Taktstriche",
+              "description": "Verstehen Sie, wie Taktarten Schläge in Takte ordnen, die Funktion von Taktstrichen und gängige Metren wie 4/4, 3/4 und 6/8",
+              "keyConcepts": [
+                "Taktart",
+                "Takt",
+                "Taktstrich",
+                "Viervierteltakt",
+                "Schlaggruppierung"
+              ]
+            },
+            "fr": {
+              "name": "Indications de mesure et barres de mesure",
+              "description": "Comprenez les indications de mesure et l'organisation du temps musical en mesures",
+              "keyConcepts": [
+                "chiffrage de mesure",
+                "mesure",
+                "barre de mesure",
+                "mesure à quatre temps",
+                "groupement des temps"
+              ]
+            },
+            "ja": {
+              "name": "拍子記号と小節線",
+              "description": "4/4拍子、3/4拍子などの拍子記号の読み方と小節の概念を理解する",
+              "keyConcepts": [
+                "拍子記号",
+                "小節",
+                "小節線",
+                "四四拍子",
+                "拍のグループ"
+              ]
+            },
+            "cs": {
+              "name": "Taktová označení a taktové čáry",
+              "description": "Naučte se číst a interpretovat taktová označení a organizaci hudby do taktů",
+              "keyConcepts": [
+                "taktové označení",
+                "takt",
+                "taktová čára",
+                "čtyřčtvrťový takt",
+                "seskupení dob"
+              ]
+            },
+            "hi": {
+              "name": "ताल चिह्न और बार लाइनें",
+              "description": "समझें कि ताल चिह्न मापों में धड़कनों को कैसे व्यवस्थित करते हैं, बार लाइनों की भूमिका, और 4/4, 3/4, और 6/8 जैसे सामान्य ताल",
+              "keyConcepts": [
+                "ताल चिह्न",
+                "माप",
+                "बार रेखा",
+                "सामान्य ताल",
+                "बीट समूहन"
+              ]
+            },
+            "ar": {
+              "name": "الميزان وخطوط الحقل",
+              "description": "افهم كيف ينظّم الميزان النبضات في حقول، ودور خطوط الحقل، والموازين الشائعة كـ 4/4 و3/4 و6/8",
+              "keyConcepts": [
+                "الميزان الموسيقي",
+                "المازورة",
+                "خط القياس",
+                "الوقت الشائع",
+                "تجميع النبضات"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Time signature",
+            "Measure",
+            "Bar line",
+            "Common time",
+            "Beat grouping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scales-and-key-signatures",
+      "translations": {
+        "en": {
+          "name": "Scales & Key Signatures",
+          "description": "Discover how major and minor scales are constructed, navigate key signatures with the circle of fifths, and explore the church modes"
+        },
+        "ru": {
+          "name": "Гаммы и ключевые знаки",
+          "description": "Узнайте, как строятся мажорные и минорные гаммы, освойте ключевые знаки с помощью квинтового круга и изучите церковные лады"
+        },
+        "zh": {
+          "name": "音阶与调号",
+          "description": "了解大调和小调音阶的构成方式，通过五度圈掌握调号，并探索教会调式"
+        },
+        "es": {
+          "name": "Escalas y armaduras",
+          "description": "Descubra cómo se construyen las escalas mayores y menores, navegue las armaduras con el círculo de quintas y explore los modos eclesiásticos"
+        },
+        "de": {
+          "name": "Tonleitern und Tonarten",
+          "description": "Entdecken Sie den Aufbau von Dur- und Molltonleitern, navigieren Sie Tonartvorzeichnungen mit dem Quintenzirkel und erkunden Sie die Kirchentonarten"
+        },
+        "fr": {
+          "name": "Gammes et armures",
+          "description": "Étudiez les gammes majeures et mineures et le système des armures"
+        },
+        "ja": {
+          "name": "音階と調号",
+          "description": "長音階、短音階、調号、旋法の構造と特徴を学ぶ"
+        },
+        "cs": {
+          "name": "Stupnice a tóniny",
+          "description": "Studujte durové a mollové stupnice, předznamenání, kvintový kruh a modální stupnice"
+        },
+        "hi": {
+          "name": "स्केल और की सिग्नेचर",
+          "description": "जानें कि मेजर और माइनर स्केल कैसे बनाए जाते हैं, सर्कल ऑफ़ फ़िफ्थ्स से की सिग्नेचर को समझें, और चर्च मोड्स का अन्वेषण करें"
+        },
+        "ar": {
+          "name": "السلالم والدلائل المقامية",
+          "description": "اكتشف كيف تُبنى السلالم الكبرى والصغرى، واستخدم دائرة الأخماس، واستكشف المقامات الكنسية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "major-scales-and-whole-half-step-patterns",
+          "translations": {
+            "en": {
+              "name": "Major Scales & Whole/Half-Step Patterns",
+              "description": "Learn the whole-whole-half-whole-whole-whole-half step pattern that defines every major scale, and practice building major scales from any starting pitch.",
+              "keyConcepts": [
+                "Whole step",
+                "Half step",
+                "Major scale formula",
+                "Sharps and flats",
+                "Enharmonic equivalents"
+              ]
+            },
+            "ru": {
+              "name": "Мажорные гаммы и интервальная структура",
+              "description": "Изучите последовательность тон-тон-полутон-тон-тон-тон-полутон, определяющую каждую мажорную гамму, и потренируйтесь строить мажорные гаммы от любого звука.",
+              "keyConcepts": [
+                "целый тон",
+                "полутон",
+                "формула мажорной гаммы",
+                "диезы и бемоли",
+                "энгармонические эквиваленты"
+              ]
+            },
+            "zh": {
+              "name": "大调音阶与全半音模式",
+              "description": "学习定义每个大调音阶的全-全-半-全-全-全-半音级进模式，并练习从任意起始音构建大调音阶。",
+              "keyConcepts": [
+                "全音",
+                "半音",
+                "大调音阶公式",
+                "升号与降号",
+                "等音"
+              ]
+            },
+            "es": {
+              "name": "Escalas mayores y patrones de tonos y semitonos",
+              "description": "Aprenda el patrón tono-tono-semitono-tono-tono-tono-semitono que define cada escala mayor, y practique la construcción de escalas mayores desde cualquier nota",
+              "keyConcepts": [
+                "tono entero",
+                "semitono",
+                "fórmula de escala mayor",
+                "sostenidos y bemoles",
+                "equivalentes enarmónicos"
+              ]
+            },
+            "de": {
+              "name": "Durtonleitern und Ganz-/Halbtonmuster",
+              "description": "Erlernen Sie das Ganz-Ganz-Halb-Ganz-Ganz-Ganz-Halb-Muster, das jede Durtonleiter definiert, und üben Sie den Aufbau von Durtonleitern von jedem Ausgangston",
+              "keyConcepts": [
+                "Ganztonschritt",
+                "Halbtonschritt",
+                "Dur-Tonleiter-Formel",
+                "Kreuze und Be",
+                "enharmonische Verwechslung"
+              ]
+            },
+            "fr": {
+              "name": "Gammes majeures et intervalles de tons et demi-tons",
+              "description": "Construisez les gammes majeures en utilisant les schémas de tons et demi-tons",
+              "keyConcepts": [
+                "ton entier",
+                "demi-ton",
+                "formule de la gamme majeure",
+                "dièses et bémols",
+                "équivalents enharmoniques"
+              ]
+            },
+            "ja": {
+              "name": "長音階と全音・半音のパターン",
+              "description": "長音階の構造（全全半全全全半）と各調の音階を学ぶ",
+              "keyConcepts": [
+                "全音",
+                "半音",
+                "長音階の公式",
+                "シャープとフラット",
+                "異名同音"
+              ]
+            },
+            "cs": {
+              "name": "Durové stupnice a vzorce celých a půltónů",
+              "description": "Naučte se stavbu durových stupnic pomocí vzorců celých a půltónových kroků",
+              "keyConcepts": [
+                "celý tón",
+                "půltón",
+                "vzorec durové stupnice",
+                "křížky a béčka",
+                "enharmonické ekvivalenty"
+              ]
+            },
+            "hi": {
+              "name": "मेजर स्केल और पूर्ण/अर्ध-चरण पैटर्न",
+              "description": "पूर्ण-पूर्ण-अर्ध-पूर्ण-पूर्ण-पूर्ण-अर्ध चरण पैटर्न सीखें जो हर मेजर स्केल को परिभाषित करता है, और किसी भी प्रारंभिक स्वर से मेजर स्केल बनाने का अभ्यास करें",
+              "keyConcepts": [
+                "पूर्ण स्वरांतर",
+                "अर्ध स्वरांतर",
+                "मेजर स्केल सूत्र",
+                "शार्प और फ़्लैट",
+                "एनहार्मोनिक समतुल्य"
+              ]
+            },
+            "ar": {
+              "name": "السلالم الكبرى وأنماط البُعد الكامل والنصف بُعد",
+              "description": "تعلّم نمط كامل-كامل-نصف-كامل-كامل-كامل-نصف الذي يُعرّف كل سلّم كبير، وتدرّب على بنائها من أي نغمة",
+              "keyConcepts": [
+                "خطوة كاملة",
+                "نصف خطوة",
+                "صيغة السلم الكبير",
+                "الدييز والبيمول",
+                "المكافئات الإنهارمونية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Whole step",
+            "Half step",
+            "Major scale formula",
+            "Sharps and flats",
+            "Enharmonic equivalents"
+          ]
+        },
+        {
+          "id": "minor-scales-natural-harmonic-melodic",
+          "translations": {
+            "en": {
+              "name": "Minor Scales: Natural, Harmonic & Melodic",
+              "description": "Explore the three forms of the minor scale and understand the raised sixth and seventh degrees that distinguish harmonic and melodic minor.",
+              "keyConcepts": [
+                "Natural minor",
+                "Harmonic minor",
+                "Melodic minor",
+                "Relative major/minor",
+                "Raised leading tone"
+              ]
+            },
+            "ru": {
+              "name": "Минорные гаммы: натуральный, гармонический и мелодический",
+              "description": "Изучите три вида минорной гаммы и поймите повышенные шестую и седьмую ступени, отличающие гармонический и мелодический минор.",
+              "keyConcepts": [
+                "натуральный минор",
+                "гармонический минор",
+                "мелодический минор",
+                "параллельный мажор/минор",
+                "повышенный вводный тон"
+              ]
+            },
+            "zh": {
+              "name": "小调音阶：自然、和声与旋律小调",
+              "description": "探索小调音阶的三种形式，理解区分和声小调与旋律小调的升高第六和第七音级。",
+              "keyConcepts": [
+                "自然小调",
+                "和声小调",
+                "旋律小调",
+                "关系大调/小调",
+                "升高的导音"
+              ]
+            },
+            "es": {
+              "name": "Escalas menores: natural, armónica y melódica",
+              "description": "Explore las tres formas de la escala menor y comprenda los grados sexto y séptimo elevados que distinguen la menor armónica y la melódica",
+              "keyConcepts": [
+                "menor natural",
+                "menor armónica",
+                "menor melódica",
+                "relativo mayor/menor",
+                "sensible elevada"
+              ]
+            },
+            "de": {
+              "name": "Molltonleitern: natürlich, harmonisch und melodisch",
+              "description": "Erforschen Sie die drei Formen der Molltonleiter und verstehen Sie die erhöhte sechste und siebte Stufe, die harmonisches und melodisches Moll unterscheiden",
+              "keyConcepts": [
+                "natürliches Moll",
+                "harmonisches Moll",
+                "melodisches Moll",
+                "Paralleltonart",
+                "erhöhter Leitton"
+              ]
+            },
+            "fr": {
+              "name": "Gammes mineures : naturelle, harmonique et mélodique",
+              "description": "Distinguez et construisez les trois formes de gammes mineures",
+              "keyConcepts": [
+                "mineur naturel",
+                "mineur harmonique",
+                "mineur mélodique",
+                "relatif majeur/mineur",
+                "sensible élevée"
+              ]
+            },
+            "ja": {
+              "name": "短音階：自然・和声・旋律",
+              "description": "自然短音階、和声短音階、旋律短音階の構造の違いを学ぶ",
+              "keyConcepts": [
+                "自然短音階",
+                "和声短音階",
+                "旋律短音階",
+                "平行調",
+                "導音の半音上昇"
+              ]
+            },
+            "cs": {
+              "name": "Mollové stupnice: přirozená, harmonická a melodická",
+              "description": "Studujte tři typy mollových stupnic a jejich rozdíly ve stavbě a zvuku",
+              "keyConcepts": [
+                "přirozená mollová stupnice",
+                "harmonická mollová stupnice",
+                "melodická mollová stupnice",
+                "paralelní dur/moll",
+                "zvýšený citlivý tón"
+              ]
+            },
+            "hi": {
+              "name": "माइनर स्केल: प्राकृतिक, हार्मोनिक और मेलोडिक",
+              "description": "माइनर स्केल के तीन रूपों का अन्वेषण करें और समझें कि उठाए गए छठे और सातवें स्वर हार्मोनिक और मेलोडिक माइनर को कैसे अलग करते हैं",
+              "keyConcepts": [
+                "प्राकृतिक माइनर",
+                "हार्मोनिक माइनर",
+                "मेलोडिक माइनर",
+                "सापेक्ष मेजर/माइनर",
+                "उन्नत अग्रणी स्वर"
+              ]
+            },
+            "ar": {
+              "name": "السلالم الصغرى: الطبيعي والتوافقي واللحني",
+              "description": "استكشف الأشكال الثلاثة للسلّم الصغير وافهم الدرجتين المرفوعتين السادسة والسابعة اللتين تميّزان التوافقي واللحني",
+              "keyConcepts": [
+                "السلم الصغير الطبيعي",
+                "السلم الصغير الهارموني",
+                "السلم الصغير اللحني",
+                "النسبي الكبير/الصغير",
+                "النغمة القائدة المرفوعة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Natural minor",
+            "Harmonic minor",
+            "Melodic minor",
+            "Relative major/minor",
+            "Raised leading tone"
+          ]
+        },
+        {
+          "id": "key-signatures-and-the-circle-of-fifths",
+          "translations": {
+            "en": {
+              "name": "Key Signatures & the Circle of Fifths",
+              "description": "Navigate sharps and flats in key signatures using the circle of fifths, and learn to quickly identify the key of any piece from its signature.",
+              "keyConcepts": [
+                "Circle of fifths",
+                "Sharp keys",
+                "Flat keys",
+                "Key signature identification",
+                "Enharmonic keys"
+              ]
+            },
+            "ru": {
+              "name": "Ключевые знаки и квинтовый круг",
+              "description": "Ориентируйтесь в диезах и бемолях ключевых знаков с помощью квинтового круга и научитесь быстро определять тональность произведения по его ключевым знакам.",
+              "keyConcepts": [
+                "квинтовый круг",
+                "диезные тональности",
+                "бемольные тональности",
+                "определение тональности",
+                "энгармонические тональности"
+              ]
+            },
+            "zh": {
+              "name": "调号与五度圈",
+              "description": "利用五度圈掌握调号中的升号和降号，学会从调号快速识别任何乐曲的调性。",
+              "keyConcepts": [
+                "五度圈",
+                "升号调",
+                "降号调",
+                "调号识别",
+                "等音调"
+              ]
+            },
+            "es": {
+              "name": "Armaduras y el círculo de quintas",
+              "description": "Navegue los sostenidos y bemoles en las armaduras usando el círculo de quintas, y aprenda a identificar rápidamente la tonalidad de cualquier obra a partir de su armadura",
+              "keyConcepts": [
+                "círculo de quintas",
+                "tonalidades con sostenidos",
+                "tonalidades con bemoles",
+                "identificación de armadura",
+                "tonalidades enarmónicas"
+              ]
+            },
+            "de": {
+              "name": "Tonartvorzeichnungen und der Quintenzirkel",
+              "description": "Navigieren Sie Kreuze und Bes in Tonartvorzeichnungen mithilfe des Quintenzirkels und lernen Sie, die Tonart eines Stücks schnell zu erkennen",
+              "keyConcepts": [
+                "Quintenzirkel",
+                "Kreuztonarten",
+                "Be-Tonarten",
+                "Bestimmung der Tonart",
+                "enharmonische Tonarten"
+              ]
+            },
+            "fr": {
+              "name": "Armures et cycle des quintes",
+              "description": "Maîtrisez les armures et utilisez le cycle des quintes pour naviguer entre les tonalités",
+              "keyConcepts": [
+                "cycle des quintes",
+                "tonalités à dièses",
+                "tonalités à bémols",
+                "identification de l'armure",
+                "tonalités enharmoniques"
+              ]
+            },
+            "ja": {
+              "name": "調号と五度圏",
+              "description": "シャープとフラットの調号体系、五度圏の仕組みと活用を学ぶ",
+              "keyConcepts": [
+                "五度圏",
+                "シャープ系の調",
+                "フラット系の調",
+                "調号の判別",
+                "異名同音の調"
+              ]
+            },
+            "cs": {
+              "name": "Předznamenání a kvintový kruh",
+              "description": "Osvojte si předznamenání všech tónin a pochopte logiku kvintového kruhu",
+              "keyConcepts": [
+                "kvintový kruh",
+                "křížkové tóniny",
+                "béčkové tóniny",
+                "identifikace předznamenání",
+                "enharmonické tóniny"
+              ]
+            },
+            "hi": {
+              "name": "की सिग्नेचर और सर्कल ऑफ़ फ़िफ्थ्स",
+              "description": "सर्कल ऑफ़ फ़िफ्थ्स का उपयोग करके की सिग्नेचर में शार्प और फ्लैट को समझें, और किसी भी रचना की की को उसके सिग्नेचर से शीघ्र पहचानना सीखें",
+              "keyConcepts": [
+                "पंचम वृत्त",
+                "शार्प कुंजियाँ",
+                "फ़्लैट कुंजियाँ",
+                "कुंजी चिह्न पहचान",
+                "एनहार्मोनिक कुंजियाँ"
+              ]
+            },
+            "ar": {
+              "name": "الدلائل المقامية ودائرة الأخماس",
+              "description": "تنقّل بين الدييزات والبيمولات في الدلائل المقامية باستخدام دائرة الأخماس، وتعلّم تحديد سلّم أي قطعة بسرعة",
+              "keyConcepts": [
+                "دائرة الخامسات",
+                "المقامات الدييزية",
+                "المقامات البيمولية",
+                "تحديد دليل المقام",
+                "المقامات الإنهارمونية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Circle of fifths",
+            "Sharp keys",
+            "Flat keys",
+            "Key signature identification",
+            "Enharmonic keys"
+          ]
+        },
+        {
+          "id": "modes-and-modal-scales",
+          "translations": {
+            "en": {
+              "name": "Modes & Modal Scales",
+              "description": "Explore the seven diatonic modes — Ionian through Locrian — and understand how each mode creates a distinct musical color and mood.",
+              "keyConcepts": [
+                "Ionian",
+                "Dorian",
+                "Mixolydian",
+                "Aeolian",
+                "Modal character"
+              ]
+            },
+            "ru": {
+              "name": "Лады и модальные гаммы",
+              "description": "Изучите семь диатонических ладов — от ионийского до локрийского — и поймите, как каждый лад создаёт особый музыкальный колорит и настроение.",
+              "keyConcepts": [
+                "ионийский лад",
+                "дорийский лад",
+                "миксолидийский лад",
+                "эолийский лад",
+                "модальный характер"
+              ]
+            },
+            "zh": {
+              "name": "调式与调式音阶",
+              "description": "探索从伊奥尼亚到洛克里亚的七种自然调式，理解每种调式如何创造独特的音乐色彩和情绪。",
+              "keyConcepts": [
+                "伊奥尼亚调式",
+                "多利亚调式",
+                "混合利底亚调式",
+                "爱奥尼亚调式",
+                "调式特征"
+              ]
+            },
+            "es": {
+              "name": "Modos y escalas modales",
+              "description": "Explore los siete modos diatónicos —del jónico al locrio— y comprenda cómo cada modo crea un color y una atmósfera musical distintivos",
+              "keyConcepts": [
+                "jónico",
+                "dórico",
+                "mixolidio",
+                "eólico",
+                "carácter modal"
+              ]
+            },
+            "de": {
+              "name": "Kirchentonarten und modale Skalen",
+              "description": "Erkunden Sie die sieben diatonischen Modi — von Ionisch bis Lokrisch — und verstehen Sie, wie jeder Modus einen eigenen musikalischen Charakter erzeugt",
+              "keyConcepts": [
+                "ionisch",
+                "dorisch",
+                "mixolydisch",
+                "äolisch",
+                "modaler Charakter"
+              ]
+            },
+            "fr": {
+              "name": "Modes et gammes modales",
+              "description": "Explorez les modes musicaux — dorien, phrygien, lydien, mixolydien — et leur caractère sonore",
+              "keyConcepts": [
+                "ionien",
+                "dorien",
+                "mixolydien",
+                "éolien",
+                "caractère modal"
+              ]
+            },
+            "ja": {
+              "name": "旋法とモーダルスケール",
+              "description": "ドリアン、フリジアンなどの教会旋法の特徴と音楽的効果を学ぶ",
+              "keyConcepts": [
+                "イオニア旋法",
+                "ドリア旋法",
+                "ミクソリディア旋法",
+                "エオリア旋法",
+                "旋法の特性"
+              ]
+            },
+            "cs": {
+              "name": "Mody a modální stupnice",
+              "description": "Prozkoumejte církevní mody a jejich využití v klasické i populární hudbě",
+              "keyConcepts": [
+                "iónský",
+                "dórský",
+                "mixolydický",
+                "aiolský",
+                "modální charakter"
+              ]
+            },
+            "hi": {
+              "name": "मोड्स और मोडल स्केल",
+              "description": "सात डायटोनिक मोड्स — आयोनियन से लोक्रियन तक — का अन्वेषण करें और समझें कि प्रत्येक मोड कैसे एक विशिष्ट संगीतमय रंग और भाव बनाता है",
+              "keyConcepts": [
+                "आयोनियन",
+                "डोरियन",
+                "मिक्सोलिडियन",
+                "ईओलियन",
+                "मोडल स्वभाव"
+              ]
+            },
+            "ar": {
+              "name": "المقامات والسلالم المقامية",
+              "description": "استكشف المقامات السلّمية السبعة — من الأيوني إلى اللوكري — وافهم كيف يخلق كل مقام لونًا ومزاجًا موسيقيًا مميزًا",
+              "keyConcepts": [
+                "الأيوني",
+                "الدوري",
+                "الميكسوليدي",
+                "الإيولي",
+                "الطابع المقامي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Ionian",
+            "Dorian",
+            "Mixolydian",
+            "Aeolian",
+            "Modal character"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intervals-and-chords",
+      "translations": {
+        "en": {
+          "name": "Intervals & Chords",
+          "description": "Build your harmonic vocabulary by mastering intervals, constructing triads and seventh chords, and understanding inversions and chord symbols"
+        },
+        "ru": {
+          "name": "Интервалы и аккорды",
+          "description": "Расширьте свой гармонический словарь, освоив интервалы, построение трезвучий и септаккордов, а также обращения и аккордовые обозначения"
+        },
+        "zh": {
+          "name": "音程与和弦",
+          "description": "通过掌握音程、构建三和弦与七和弦以及理解转位和和弦标记来丰富你的和声词汇"
+        },
+        "es": {
+          "name": "Intervalos y acordes",
+          "description": "Amplíe su vocabulario armónico dominando intervalos, construyendo tríadas y acordes de séptima, y comprendiendo inversiones y cifrados de acordes"
+        },
+        "de": {
+          "name": "Intervalle und Akkorde",
+          "description": "Erweitern Sie Ihr harmonisches Vokabular, indem Sie Intervalle beherrschen, Drei- und Vierklänge aufbauen und Umkehrungen sowie Akkordsymbole verstehen"
+        },
+        "fr": {
+          "name": "Intervalles et accords",
+          "description": "Étudiez les intervalles musicaux et la construction des accords"
+        },
+        "ja": {
+          "name": "音程と和音",
+          "description": "音程の種類、三和音、七の和音、転回形と数字付き低音を学ぶ"
+        },
+        "cs": {
+          "name": "Intervaly a akordy",
+          "description": "Naučte se rozpoznávat, pojmenovávat a stavět intervaly, trojzvuky a septakordy"
+        },
+        "hi": {
+          "name": "अंतराल और स्वरक",
+          "description": "अंतरालों में निपुणता प्राप्त करके, त्रिस्वरक और सप्तक स्वरक बनाकर, और व्युत्क्रमण तथा स्वरक चिह्नों को समझकर अपनी सांगीतिक शब्दावली का निर्माण करें"
+        },
+        "ar": {
+          "name": "الأبعاد الموسيقية والتآلفات",
+          "description": "ابنِ مفرداتك التآلفية بإتقان الأبعاد وبناء الثلاثيات وتآلفات السابعة وفهم القلب ورموز التآلفات"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "melodic-and-harmonic-intervals",
+          "translations": {
+            "en": {
+              "name": "Melodic & Harmonic Intervals",
+              "description": "Identify and classify intervals by size and quality — perfect, major, minor, augmented, and diminished — both melodically and harmonically.",
+              "keyConcepts": [
+                "Perfect intervals",
+                "Major and minor intervals",
+                "Augmented intervals",
+                "Diminished intervals",
+                "Interval inversion"
+              ]
+            },
+            "ru": {
+              "name": "Мелодические и гармонические интервалы",
+              "description": "Определяйте и классифицируйте интервалы по величине и качеству — чистые, большие, малые, увеличенные и уменьшенные — как мелодически, так и гармонически.",
+              "keyConcepts": [
+                "чистые интервалы",
+                "большие и малые интервалы",
+                "увеличенные интервалы",
+                "уменьшённые интервалы",
+                "обращение интервалов"
+              ]
+            },
+            "zh": {
+              "name": "旋律音程与和声音程",
+              "description": "按大小和性质识别和分类音程——纯、大、小、增、减——包括旋律音程和和声音程。",
+              "keyConcepts": [
+                "纯音程",
+                "大小音程",
+                "增音程",
+                "减音程",
+                "音程转位"
+              ]
+            },
+            "es": {
+              "name": "Intervalos melódicos y armónicos",
+              "description": "Identifique y clasifique intervalos por tamaño y calidad —justos, mayores, menores, aumentados y disminuidos— tanto melódica como armónicamente",
+              "keyConcepts": [
+                "intervalos justos",
+                "intervalos mayores y menores",
+                "intervalos aumentados",
+                "intervalos disminuidos",
+                "inversión de intervalos"
+              ]
+            },
+            "de": {
+              "name": "Melodische und harmonische Intervalle",
+              "description": "Erkennen und klassifizieren Sie Intervalle nach Größe und Qualität — rein, groß, klein, übermäßig und vermindert — sowohl melodisch als auch harmonisch",
+              "keyConcepts": [
+                "reine Intervalle",
+                "große und kleine Intervalle",
+                "übermäßige Intervalle",
+                "verminderte Intervalle",
+                "Intervallumkehrung"
+              ]
+            },
+            "fr": {
+              "name": "Intervalles mélodiques et harmoniques",
+              "description": "Identifiez et classifiez les intervalles mélodiques et harmoniques par leur qualité et leur taille",
+              "keyConcepts": [
+                "intervalles justes",
+                "intervalles majeurs et mineurs",
+                "intervalles augmentés",
+                "intervalles diminués",
+                "renversement d'intervalles"
+              ]
+            },
+            "ja": {
+              "name": "旋律的音程と和声的音程",
+              "description": "音程の種類（長・短・完全・増・減）と識別方法を学ぶ",
+              "keyConcepts": [
+                "完全音程",
+                "長・短音程",
+                "増音程",
+                "減音程",
+                "音程の転回"
+              ]
+            },
+            "cs": {
+              "name": "Melodické a harmonické intervaly",
+              "description": "Pochopte klasifikaci intervalů, jejich kvalitu a inverze",
+              "keyConcepts": [
+                "čisté intervaly",
+                "velké a malé intervaly",
+                "zvětšené intervaly",
+                "zmenšené intervaly",
+                "inverze intervalů"
+              ]
+            },
+            "hi": {
+              "name": "स्वरात्मक और सांगीतिक अंतराल",
+              "description": "अंतरालों को आकार और गुणवत्ता के आधार पर पहचानें और वर्गीकृत करें — पूर्ण, मेजर, माइनर, वर्धित और ह्रासित — स्वरात्मक और सांगीतिक दोनों रूपों में",
+              "keyConcepts": [
+                "शुद्ध अंतराल",
+                "दीर्घ और लघु अंतराल",
+                "वर्धित अंतराल",
+                "न्यूनित अंतराल",
+                "अंतराल व्युत्क्रम"
+              ]
+            },
+            "ar": {
+              "name": "الأبعاد اللحنية والتوافقية",
+              "description": "حدّد الأبعاد وصنّفها حسب الحجم والنوع — تامة وكبرى وصغرى ومتزايدة وناقصة — لحنيًا وتوافقيًا",
+              "keyConcepts": [
+                "الفواصل التامة",
+                "الفواصل الكبيرة والصغيرة",
+                "الفواصل الزائدة",
+                "الفواصل الناقصة",
+                "عكس الفاصل"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Perfect intervals",
+            "Major and minor intervals",
+            "Augmented intervals",
+            "Diminished intervals",
+            "Interval inversion"
+          ]
+        },
+        {
+          "id": "triads-major-minor-augmented-diminished",
+          "translations": {
+            "en": {
+              "name": "Triads: Major, Minor, Augmented & Diminished",
+              "description": "Construct the four types of triads by stacking thirds, and learn to identify each triad quality by ear and on the staff.",
+              "keyConcepts": [
+                "Major triad",
+                "Minor triad",
+                "Augmented triad",
+                "Diminished triad",
+                "Stacked thirds"
+              ]
+            },
+            "ru": {
+              "name": "Трезвучия: мажорное, минорное, увеличенное и уменьшённое",
+              "description": "Постройте четыре типа трезвучий путём наслоения терций и научитесь определять качество каждого трезвучия на слух и на нотном стане.",
+              "keyConcepts": [
+                "мажорное трезвучие",
+                "минорное трезвучие",
+                "увеличенное трезвучие",
+                "уменьшённое трезвучие",
+                "наложение терций"
+              ]
+            },
+            "zh": {
+              "name": "三和弦：大、小、增、减",
+              "description": "通过叠加三度构建四种类型的三和弦，学会通过听觉和五线谱识别每种三和弦的性质。",
+              "keyConcepts": [
+                "大三和弦",
+                "小三和弦",
+                "增三和弦",
+                "减三和弦",
+                "三度叠置"
+              ]
+            },
+            "es": {
+              "name": "Tríadas: mayor, menor, aumentada y disminuida",
+              "description": "Construya los cuatro tipos de tríadas apilando terceras, y aprenda a identificar la calidad de cada tríada de oído y en el pentagrama",
+              "keyConcepts": [
+                "tríada mayor",
+                "tríada menor",
+                "tríada aumentada",
+                "tríada disminuida",
+                "terceras superpuestas"
+              ]
+            },
+            "de": {
+              "name": "Dreiklänge: Dur, Moll, übermäßig und vermindert",
+              "description": "Konstruieren Sie die vier Dreiklangstypen durch Terzschichtung und lernen Sie, jede Dreiklangsqualität nach Gehör und im Notenbild zu erkennen",
+              "keyConcepts": [
+                "Dur-Dreiklang",
+                "Moll-Dreiklang",
+                "übermäßiger Dreiklang",
+                "verminderter Dreiklang",
+                "Terzschichtung"
+              ]
+            },
+            "fr": {
+              "name": "Triades : majeure, mineure, augmentée et diminuée",
+              "description": "Construisez et identifiez les quatre types de triades fondamentales",
+              "keyConcepts": [
+                "accord parfait majeur",
+                "accord parfait mineur",
+                "accord augmenté",
+                "accord diminué",
+                "tierces empilées"
+              ]
+            },
+            "ja": {
+              "name": "三和音：長・短・増・減",
+              "description": "四種類の三和音の構成音と構造、響きの特徴を学ぶ",
+              "keyConcepts": [
+                "長三和音",
+                "短三和音",
+                "増三和音",
+                "減三和音",
+                "三度の積み重ね"
+              ]
+            },
+            "cs": {
+              "name": "Trojzvuky: dur, moll, zvětšený a zmenšený",
+              "description": "Naučte se stavět a rozpoznávat čtyři základní typy trojzvuků",
+              "keyConcepts": [
+                "durový kvintakord",
+                "mollový kvintakord",
+                "zvětšený kvintakord",
+                "zmenšený kvintakord",
+                "tercová stavba"
+              ]
+            },
+            "hi": {
+              "name": "त्रिस्वरक: मेजर, माइनर, ऑगमेंटेड और डिमिनिश्ड",
+              "description": "तिहाइयों को स्तरित करके चार प्रकार के त्रिस्वरक बनाएँ, और प्रत्येक त्रिस्वरक गुणवत्ता को कान और स्टाफ़ पर पहचानना सीखें",
+              "keyConcepts": [
+                "मेजर ट्रायड",
+                "माइनर ट्रायड",
+                "ऑग्मेंटेड ट्रायड",
+                "डिमिनिश्ड ट्रायड",
+                "तृतीयक स्तर"
+              ]
+            },
+            "ar": {
+              "name": "الثلاثيات: الكبرى والصغرى والمتزايدة والناقصة",
+              "description": "ابنِ الأنواع الأربعة من الثلاثيات بتراكم الأثلاث، وتعلّم تمييز كل نوع بالأذن وعلى المدرّج",
+              "keyConcepts": [
+                "الثلاثي الكبير",
+                "الثلاثي الصغير",
+                "الثلاثي الزائد",
+                "الثلاثي الناقص",
+                "الأثلاث المتراكبة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Major triad",
+            "Minor triad",
+            "Augmented triad",
+            "Diminished triad",
+            "Stacked thirds"
+          ]
+        },
+        {
+          "id": "seventh-chords",
+          "translations": {
+            "en": {
+              "name": "Seventh Chords",
+              "description": "Extend triads by adding a seventh to create major seventh, dominant seventh, minor seventh, half-diminished, and fully diminished seventh chords.",
+              "keyConcepts": [
+                "Major seventh chord",
+                "Dominant seventh chord",
+                "Minor seventh chord",
+                "Half-diminished seventh",
+                "Diminished seventh"
+              ]
+            },
+            "ru": {
+              "name": "Септаккорды",
+              "description": "Расширьте трезвучия добавлением септимы для создания большого мажорного, доминантового, малого минорного, полууменьшённого и уменьшённого септаккордов.",
+              "keyConcepts": [
+                "большой мажорный септаккорд",
+                "доминантсептаккорд",
+                "малый минорный септаккорд",
+                "полууменьшённый септаккорд",
+                "уменьшённый септаккорд"
+              ]
+            },
+            "zh": {
+              "name": "七和弦",
+              "description": "在三和弦上添加七度音，构建大七、属七、小七、半减七和减七和弦。",
+              "keyConcepts": [
+                "大七和弦",
+                "属七和弦",
+                "小七和弦",
+                "半减七和弦",
+                "减七和弦"
+              ]
+            },
+            "es": {
+              "name": "Acordes de séptima",
+              "description": "Extienda las tríadas añadiendo una séptima para crear acordes de séptima mayor, séptima dominante, séptima menor, semidisminuido y disminuido",
+              "keyConcepts": [
+                "acorde de séptima mayor",
+                "acorde de séptima dominante",
+                "acorde de séptima menor",
+                "acorde semidisminuido",
+                "acorde de séptima disminuida"
+              ]
+            },
+            "de": {
+              "name": "Septakkorde",
+              "description": "Erweitern Sie Dreiklänge durch Hinzufügen einer Septime zu Dur-Septakkorden, Dominantseptakkorden, Moll-Septakkorden, halbverminderten und verminderten Septakkorden",
+              "keyConcepts": [
+                "großer Septakkord",
+                "Dominantseptakkord",
+                "kleiner Septakkord",
+                "halbverminderter Septakkord",
+                "verminderter Septakkord"
+              ]
+            },
+            "fr": {
+              "name": "Accords de septième",
+              "description": "Étudiez les différents types d'accords de septième et leur sonorité caractéristique",
+              "keyConcepts": [
+                "accord de septième majeure",
+                "accord de septième de dominante",
+                "accord de septième mineure",
+                "accord demi-diminué",
+                "accord de septième diminuée"
+              ]
+            },
+            "ja": {
+              "name": "七の和音",
+              "description": "長七・短七・属七・減七・半減七の和音の構造と響きを学ぶ",
+              "keyConcepts": [
+                "長七の和音",
+                "属七の和音",
+                "短七の和音",
+                "半減七の和音",
+                "減七の和音"
+              ]
+            },
+            "cs": {
+              "name": "Septakordy",
+              "description": "Studujte různé typy septakordů a jejich charakteristický zvuk a použití",
+              "keyConcepts": [
+                "velký septakord",
+                "dominantní septakord",
+                "malý septakord",
+                "polozmenšený septakord",
+                "zmenšený septakord"
+              ]
+            },
+            "hi": {
+              "name": "सप्तक स्वरक",
+              "description": "मेजर सेवंथ, डोमिनेंट सेवंथ, माइनर सेवंथ, हाफ़-डिमिनिश्ड और फ़ुली डिमिनिश्ड सेवंथ स्वरक बनाने के लिए त्रिस्वरकों में सप्तक जोड़ें",
+              "keyConcepts": [
+                "मेजर सेवंथ कॉर्ड",
+                "डॉमिनेंट सेवंथ कॉर्ड",
+                "माइनर सेवंथ कॉर्ड",
+                "हाफ-डिमिनिश्ड सेवंथ",
+                "डिमिनिश्ड सेवंथ"
+              ]
+            },
+            "ar": {
+              "name": "تآلفات السابعة",
+              "description": "وسّع الثلاثيات بإضافة سابعة لإنشاء تآلفات السابعة الكبرى والمهيمنة والصغرى ونصف الناقصة والناقصة",
+              "keyConcepts": [
+                "تآلف السابعة الكبيرة",
+                "تآلف السابعة السائدة",
+                "تآلف السابعة الصغيرة",
+                "تآلف السابعة نصف الناقصة",
+                "تآلف السابعة الناقصة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Major seventh chord",
+            "Dominant seventh chord",
+            "Minor seventh chord",
+            "Half-diminished seventh",
+            "Diminished seventh"
+          ]
+        },
+        {
+          "id": "chord-inversions-and-figured-bass",
+          "translations": {
+            "en": {
+              "name": "Chord Inversions & Figured Bass",
+              "description": "Learn root position, first inversion, and second inversion of triads, and use figured bass notation to indicate chord voicings.",
+              "keyConcepts": [
+                "Root position",
+                "First inversion",
+                "Second inversion",
+                "Figured bass symbols",
+                "Bass note identification"
+              ]
+            },
+            "ru": {
+              "name": "Обращения аккордов и генерал-бас",
+              "description": "Изучите основной вид, первое и второе обращения трезвучий и используйте цифрованный бас для обозначения расположения аккордов.",
+              "keyConcepts": [
+                "основное положение",
+                "первое обращение",
+                "второе обращение",
+                "цифрованный бас",
+                "определение баса"
+              ]
+            },
+            "zh": {
+              "name": "和弦转位与数字低音",
+              "description": "学习三和弦的原位、第一转位和第二转位，并使用数字低音标记来表示和弦排列。",
+              "keyConcepts": [
+                "原位",
+                "第一转位",
+                "第二转位",
+                "数字低音符号",
+                "低音识别"
+              ]
+            },
+            "es": {
+              "name": "Inversiones de acordes y bajo cifrado",
+              "description": "Aprenda la posición fundamental, primera y segunda inversión de las tríadas, y use la notación de bajo cifrado para indicar las disposiciones de los acordes",
+              "keyConcepts": [
+                "posición fundamental",
+                "primera inversión",
+                "segunda inversión",
+                "bajo cifrado",
+                "identificación del bajo"
+              ]
+            },
+            "de": {
+              "name": "Akkordumkehrungen und Generalbass",
+              "description": "Erlernen Sie Grundstellung, erste und zweite Umkehrung von Dreiklängen und verwenden Sie die Generalbassnotation zur Bezeichnung von Akkordlagen",
+              "keyConcepts": [
+                "Grundstellung",
+                "erste Umkehrung",
+                "zweite Umkehrung",
+                "Generalbass-Symbole",
+                "Basston-Bestimmung"
+              ]
+            },
+            "fr": {
+              "name": "Renversements d'accords et basse chiffrée",
+              "description": "Maîtrisez les renversements d'accords et le système de basse chiffrée",
+              "keyConcepts": [
+                "état fondamental",
+                "premier renversement",
+                "deuxième renversement",
+                "basse chiffrée",
+                "identification de la basse"
+              ]
+            },
+            "ja": {
+              "name": "和音の転回形と数字付き低音",
+              "description": "転回形の種類と数字付き低音記法の読み方・書き方を学ぶ",
+              "keyConcepts": [
+                "基本形",
+                "第一転回形",
+                "第二転回形",
+                "数字付き低音記号",
+                "低音の判別"
+              ]
+            },
+            "cs": {
+              "name": "Obraty akordů a číslovaný bas",
+              "description": "Pochopte obraty akordů a systém číslovaného basu pro označení harmonie",
+              "keyConcepts": [
+                "základní poloha",
+                "první obrat",
+                "druhý obrat",
+                "číslovaný bas",
+                "identifikace basového tónu"
+              ]
+            },
+            "hi": {
+              "name": "स्वरक व्युत्क्रमण और फ़िगर्ड बेस",
+              "description": "त्रिस्वरकों का मूल स्थिति, प्रथम व्युत्क्रमण और द्वितीय व्युत्क्रमण सीखें, और स्वरक स्वरन्यास को इंगित करने के लिए फ़िगर्ड बेस स्वरलिपि का उपयोग करें",
+              "keyConcepts": [
+                "मूल स्थिति",
+                "प्रथम व्युत्क्रम",
+                "द्वितीय व्युत्क्रम",
+                "अंकित बेस चिह्न",
+                "बेस स्वर पहचान"
+              ]
+            },
+            "ar": {
+              "name": "قلب التآلفات والباص المرقّم",
+              "description": "تعلّم الوضع الأصلي والقلب الأول والثاني للثلاثيات واستخدم تدوين الباص المرقّم للإشارة إلى التوزيع الصوتي",
+              "keyConcepts": [
+                "الوضع الأساسي",
+                "القلب الأول",
+                "القلب الثاني",
+                "رموز الباص المرقّم",
+                "تحديد نغمة الباص"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Root position",
+            "First inversion",
+            "Second inversion",
+            "Figured bass symbols",
+            "Bass note identification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm-and-meter",
+      "translations": {
+        "en": {
+          "name": "Rhythm & Meter",
+          "description": "Deepen your understanding of rhythmic organization through simple and compound meters, syncopation, tempo markings, and rhythmic patterns"
+        },
+        "ru": {
+          "name": "Ритм и метр",
+          "description": "Углубите понимание ритмической организации через простые и составные метры, синкопу, обозначения темпа и ритмические фигуры"
+        },
+        "zh": {
+          "name": "节奏与节拍",
+          "description": "通过单拍子和复拍子、切分音、速度标记和节奏型深入理解节奏组织"
+        },
+        "es": {
+          "name": "Ritmo y compás",
+          "description": "Profundice en la organización rítmica a través de compases simples y compuestos, la síncopa, las indicaciones de tempo y los patrones rítmicos"
+        },
+        "de": {
+          "name": "Rhythmus und Metrum",
+          "description": "Vertiefen Sie Ihr Verständnis rhythmischer Organisation durch einfache und zusammengesetzte Taktarten, Synkopen, Tempobezeichnungen und rhythmische Muster"
+        },
+        "fr": {
+          "name": "Rythme et mesure",
+          "description": "Approfondissez votre compréhension du rythme, de la mesure et de l'organisation temporelle de la musique"
+        },
+        "ja": {
+          "name": "リズムと拍子",
+          "description": "単純拍子・複合拍子、シンコペーション、テンポと強弱の表現を学ぶ"
+        },
+        "cs": {
+          "name": "Rytmus a metrum",
+          "description": "Studujte jednoduché a složené metrum, synkopy a dynamické a tempové značení"
+        },
+        "hi": {
+          "name": "लय और ताल",
+          "description": "सरल और मिश्र ताल, सिंकोपेशन, टेम्पो चिह्न और लयबद्ध पैटर्न के माध्यम से लयबद्ध संगठन की अपनी समझ को गहरा करें"
+        },
+        "ar": {
+          "name": "الإيقاع والميزان",
+          "description": "عمّق فهمك للتنظيم الإيقاعي من خلال الموازين البسيطة والمركبة والتنغيم المبكر وعلامات الإيقاع"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "simple-meter-and-beat-division",
+          "translations": {
+            "en": {
+              "name": "Simple Meter & Beat Division",
+              "description": "Understand how beats divide into two equal parts in simple meter, and practice counting in 2/4, 3/4, and 4/4 time.",
+              "keyConcepts": [
+                "Simple duple",
+                "Simple triple",
+                "Simple quadruple",
+                "Beat subdivision",
+                "Downbeat and upbeat"
+              ]
+            },
+            "ru": {
+              "name": "Простой метр и деление долей",
+              "description": "Поймите, как доли делятся на две равные части в простом метре, и потренируйтесь считать в размерах 2/4, 3/4 и 4/4.",
+              "keyConcepts": [
+                "простой двухдольный",
+                "простой трёхдольный",
+                "простой четырёхдольный",
+                "подразделение доли",
+                "сильная и слабая доля"
+              ]
+            },
+            "zh": {
+              "name": "单拍子与拍子细分",
+              "description": "理解在单拍子中拍子如何分为两个相等的部分，并练习2/4、3/4和4/4拍的计数。",
+              "keyConcepts": [
+                "简单二拍",
+                "简单三拍",
+                "简单四拍",
+                "节拍细分",
+                "强拍与弱拍"
+              ]
+            },
+            "es": {
+              "name": "Compás simple y subdivisión del pulso",
+              "description": "Comprenda cómo los pulsos se dividen en dos partes iguales en el compás simple, y practique el conteo en 2/4, 3/4 y 4/4",
+              "keyConcepts": [
+                "binario simple",
+                "ternario simple",
+                "cuaternario simple",
+                "subdivisión del pulso",
+                "tiempo fuerte y débil"
+              ]
+            },
+            "de": {
+              "name": "Einfache Taktarten und Schlagaufteilung",
+              "description": "Verstehen Sie, wie Schläge in einfachen Taktarten in zwei gleiche Teile unterteilt werden, und üben Sie das Zählen in 2/4, 3/4 und 4/4",
+              "keyConcepts": [
+                "einfacher Zweiertakt",
+                "einfacher Dreiertakt",
+                "einfacher Vierertakt",
+                "Unterteilung des Schlags",
+                "Schwerpunkt und Auftakt"
+              ]
+            },
+            "fr": {
+              "name": "Mesure simple et division du temps",
+              "description": "Comprenez les mesures simples et la division binaire du temps",
+              "keyConcepts": [
+                "binaire simple",
+                "ternaire simple",
+                "quaternaire simple",
+                "subdivision du temps",
+                "temps fort et temps faible"
+              ]
+            },
+            "ja": {
+              "name": "単純拍子と拍の分割",
+              "description": "二拍子・三拍子・四拍子の単純拍子と二分割の概念を学ぶ",
+              "keyConcepts": [
+                "単純二拍子",
+                "単純三拍子",
+                "単純四拍子",
+                "拍の細分",
+                "強拍と弱拍"
+              ]
+            },
+            "cs": {
+              "name": "Jednoduché metrum a dělení doby",
+              "description": "Pochopte jednoduché takty s dvoudílným dělením doby",
+              "keyConcepts": [
+                "jednoduchý dvoudobý",
+                "jednoduchý třídobý",
+                "jednoduchý čtyřdobý",
+                "členění dob",
+                "přízvučná a nepřízvučná doba"
+              ]
+            },
+            "hi": {
+              "name": "सरल ताल और धड़कन विभाजन",
+              "description": "समझें कि सरल ताल में धड़कनें दो समान भागों में कैसे विभाजित होती हैं, और 2/4, 3/4 और 4/4 ताल में गिनती का अभ्यास करें",
+              "keyConcepts": [
+                "सरल दोहरा ताल",
+                "सरल तिहरा ताल",
+                "सरल चौगुना ताल",
+                "बीट उपविभाजन",
+                "डाउनबीट और अपबीट"
+              ]
+            },
+            "ar": {
+              "name": "الميزان البسيط وتقسيم النبضة",
+              "description": "افهم كيف تنقسم النبضات إلى قسمين متساويين في الميزان البسيط، وتدرّب على العدّ في 2/4 و3/4 و4/4",
+              "keyConcepts": [
+                "البسيط الثنائي",
+                "البسيط الثلاثي",
+                "البسيط الرباعي",
+                "تقسيم النبضة",
+                "النبضة القوية والضعيفة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Simple duple",
+            "Simple triple",
+            "Simple quadruple",
+            "Beat subdivision",
+            "Downbeat and upbeat"
+          ]
+        },
+        {
+          "id": "compound-meter-and-triplet-feel",
+          "translations": {
+            "en": {
+              "name": "Compound Meter & Triplet Feel",
+              "description": "Explore compound time signatures where beats divide into three, such as 6/8, 9/8, and 12/8, and feel the characteristic lilt of compound meter.",
+              "keyConcepts": [
+                "Compound duple",
+                "Compound triple",
+                "Dotted quarter note beat",
+                "Triplets",
+                "6/8 vs 3/4"
+              ]
+            },
+            "ru": {
+              "name": "Составной метр и триольное ощущение",
+              "description": "Изучите составные тактовые размеры, в которых доли делятся на три, например 6/8, 9/8 и 12/8, и почувствуйте характерную плавность составного метра.",
+              "keyConcepts": [
+                "сложный двухдольный",
+                "сложный трёхдольный",
+                "доля в виде четверти с точкой",
+                "триоли",
+                "6/8 против 3/4"
+              ]
+            },
+            "zh": {
+              "name": "复拍子与三连音感觉",
+              "description": "探索拍子分为三等份的复拍号，如6/8、9/8和12/8，感受复拍子特有的律动感。",
+              "keyConcepts": [
+                "复合二拍",
+                "复合三拍",
+                "附点四分音符拍",
+                "三连音",
+                "6/8与3/4对比"
+              ]
+            },
+            "es": {
+              "name": "Compás compuesto y sensación de tresillo",
+              "description": "Explore los compases compuestos donde los pulsos se dividen en tres, como 6/8, 9/8 y 12/8, y sienta el balanceo característico del compás compuesto",
+              "keyConcepts": [
+                "compuesto binario",
+                "compuesto ternario",
+                "pulso de negra con puntillo",
+                "tresillos",
+                "6/8 frente a 3/4"
+              ]
+            },
+            "de": {
+              "name": "Zusammengesetzte Taktarten und Triolengefühl",
+              "description": "Erkunden Sie zusammengesetzte Taktarten, in denen Schläge in drei Teile unterteilt werden, wie 6/8, 9/8 und 12/8, und spüren Sie den charakteristischen Schwung zusammengesetzter Metren",
+              "keyConcepts": [
+                "zusammengesetzter Zweiertakt",
+                "zusammengesetzter Dreiertakt",
+                "punktierter Viertelschlag",
+                "Triolen",
+                "6/8 vs. 3/4"
+              ]
+            },
+            "fr": {
+              "name": "Mesure composée et ressenti ternaire",
+              "description": "Étudiez les mesures composées et la division ternaire du temps",
+              "keyConcepts": [
+                "binaire composé",
+                "ternaire composé",
+                "temps de noire pointée",
+                "triolets",
+                "6/8 contre 3/4"
+              ]
+            },
+            "ja": {
+              "name": "複合拍子と三連符の感覚",
+              "description": "6/8拍子などの複合拍子と三分割のリズム感を学ぶ",
+              "keyConcepts": [
+                "複合二拍子",
+                "複合三拍子",
+                "付点四分音符の拍",
+                "三連符",
+                "6/8と3/4の違い"
+              ]
+            },
+            "cs": {
+              "name": "Složené metrum a triolový pocit",
+              "description": "Studujte složené takty s trojdílným dělením doby a triolový rytmický charakter",
+              "keyConcepts": [
+                "složený dvoudobý",
+                "složený třídobý",
+                "tečkovaná čtvrťová doba",
+                "trioly",
+                "6/8 versus 3/4"
+              ]
+            },
+            "hi": {
+              "name": "मिश्र ताल और त्रिपुट अनुभव",
+              "description": "मिश्र ताल चिह्नों का अन्वेषण करें जहाँ धड़कनें तीन में विभाजित होती हैं, जैसे 6/8, 9/8 और 12/8, और मिश्र ताल की विशिष्ट लय अनुभव करें",
+              "keyConcepts": [
+                "संयुक्त दोहरा ताल",
+                "संयुक्त तिहरा ताल",
+                "बिंदु चतुर्थांश स्वर बीट",
+                "त्रिक",
+                "6/8 बनाम 3/4"
+              ]
+            },
+            "ar": {
+              "name": "الميزان المركّب والإحساس الثلاثي",
+              "description": "استكشف الموازين المركّبة حيث تنقسم النبضات إلى ثلاثة أقسام، مثل 6/8 و9/8 و12/8",
+              "keyConcepts": [
+                "المركّب الثنائي",
+                "المركّب الثلاثي",
+                "نبضة الربعية المنقطة",
+                "الثلاثيات",
+                "6/8 مقابل 3/4"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Compound duple",
+            "Compound triple",
+            "Dotted quarter note beat",
+            "Triplets",
+            "6/8 vs 3/4"
+          ]
+        },
+        {
+          "id": "syncopation-and-rhythmic-displacement",
+          "translations": {
+            "en": {
+              "name": "Syncopation & Rhythmic Displacement",
+              "description": "Study how syncopation creates rhythmic tension by placing accents on weak beats or between beats, a technique central to jazz, Latin, and pop music.",
+              "keyConcepts": [
+                "Syncopation",
+                "Off-beat accents",
+                "Tied notes across bar lines",
+                "Anticipation",
+                "Rhythmic tension"
+              ]
+            },
+            "ru": {
+              "name": "Синкопа и ритмическое смещение",
+              "description": "Изучите, как синкопа создаёт ритмическое напряжение, размещая акценты на слабых долях или между долями — приём, ключевой для джаза, латинской и поп-музыки.",
+              "keyConcepts": [
+                "синкопа",
+                "акценты на слабую долю",
+                "лиги через тактовую черту",
+                "предвосхищение",
+                "ритмическое напряжение"
+              ]
+            },
+            "zh": {
+              "name": "切分音与节奏错位",
+              "description": "研究切分音如何通过将重音放在弱拍或拍间来制造节奏张力，这是爵士、拉丁和流行音乐的核心技法。",
+              "keyConcepts": [
+                "切分",
+                "弱拍重音",
+                "跨小节连音",
+                "先现音",
+                "节奏张力"
+              ]
+            },
+            "es": {
+              "name": "Síncopa y desplazamiento rítmico",
+              "description": "Estudie cómo la síncopa crea tensión rítmica al colocar acentos en tiempos débiles o entre tiempos, una técnica central en el jazz, la música latina y el pop",
+              "keyConcepts": [
+                "síncopa",
+                "acentos a contratiempo",
+                "ligaduras entre compases",
+                "anticipación",
+                "tensión rítmica"
+              ]
+            },
+            "de": {
+              "name": "Synkope und rhythmische Verschiebung",
+              "description": "Untersuchen Sie, wie Synkopen rhythmische Spannung erzeugen, indem Betonungen auf schwache Zählzeiten oder zwischen die Schläge gesetzt werden — zentral für Jazz, Latin und Popmusik",
+              "keyConcepts": [
+                "Synkope",
+                "Off-Beat-Akzente",
+                "Überbindung über den Taktstrich",
+                "Antizipation",
+                "rhythmische Spannung"
+              ]
+            },
+            "fr": {
+              "name": "Syncope et déplacement rythmique",
+              "description": "Explorez les techniques de syncope et de déplacement des accents rythmiques",
+              "keyConcepts": [
+                "syncope",
+                "accents en contretemps",
+                "liaisons entre mesures",
+                "anticipation",
+                "tension rythmique"
+              ]
+            },
+            "ja": {
+              "name": "シンコペーションとリズムのずれ",
+              "description": "強拍をずらすシンコペーションとその音楽的効果を理解する",
+              "keyConcepts": [
+                "シンコペーション",
+                "裏拍アクセント",
+                "小節線をまたぐタイ",
+                "先取音",
+                "リズムの緊張"
+              ]
+            },
+            "cs": {
+              "name": "Synkopa a rytmické posuny",
+              "description": "Prozkoumejte synkopy a rytmické posuny jako prostředky vytváření napětí a pohybu v hudbě",
+              "keyConcepts": [
+                "synkopa",
+                "přízvuky mimo dobu",
+                "ligatury přes taktovou čáru",
+                "anticipace",
+                "rytmické napětí"
+              ]
+            },
+            "hi": {
+              "name": "सिंकोपेशन और लयबद्ध विस्थापन",
+              "description": "जानें कि सिंकोपेशन कमज़ोर धड़कनों पर या धड़कनों के बीच बलाघात रखकर लयबद्ध तनाव कैसे बनाता है, जैज़, लैटिन और पॉप संगीत में एक केंद्रीय तकनीक",
+              "keyConcepts": [
+                "सिंकोपेशन",
+                "ऑफ-बीट एक्सेंट",
+                "बार रेखाओं पर बंधे स्वर",
+                "प्रत्याशा",
+                "लयात्मक तनाव"
+              ]
+            },
+            "ar": {
+              "name": "التنغيم المبكر والإزاحة الإيقاعية",
+              "description": "ادرس كيف يخلق التنغيم المبكر توترًا إيقاعيًا بوضع النبر على النبضات الضعيفة أو بينها",
+              "keyConcepts": [
+                "النبر المزاح",
+                "النبرات الضعيفة",
+                "النغمات المربوطة عبر خطوط القياس",
+                "الاستباق",
+                "التوتر الإيقاعي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Syncopation",
+            "Off-beat accents",
+            "Tied notes across bar lines",
+            "Anticipation",
+            "Rhythmic tension"
+          ]
+        },
+        {
+          "id": "tempo-dynamics-and-articulation",
+          "translations": {
+            "en": {
+              "name": "Tempo, Dynamics & Articulation",
+              "description": "Master the Italian terminology for tempo markings from largo to presto, dynamic levels from pianissimo to fortissimo, and articulation marks like staccato and legato.",
+              "keyConcepts": [
+                "Tempo markings",
+                "Dynamic markings",
+                "Staccato",
+                "Legato",
+                "Crescendo and decrescendo"
+              ]
+            },
+            "ru": {
+              "name": "Темп, динамика и артикуляция",
+              "description": "Освойте итальянскую терминологию для обозначений темпа от ларго до престо, динамических уровней от пианиссимо до фортиссимо и знаков артикуляции, таких как стаккато и легато.",
+              "keyConcepts": [
+                "обозначения темпа",
+                "обозначения динамики",
+                "стаккато",
+                "легато",
+                "крещендо и декрещендо"
+              ]
+            },
+            "zh": {
+              "name": "速度、力度与演奏法",
+              "description": "掌握从广板到急板的速度术语、从最弱到最强的力度层次，以及断奏和连奏等演奏法标记的意大利语术语。",
+              "keyConcepts": [
+                "速度标记",
+                "力度标记",
+                "断奏",
+                "连奏",
+                "渐强与渐弱"
+              ]
+            },
+            "es": {
+              "name": "Tempo, dinámica y articulación",
+              "description": "Domine la terminología italiana de las indicaciones de tempo desde largo hasta presto, los niveles dinámicos desde pianísimo hasta fortísimo, y las marcas de articulación como staccato y legato",
+              "keyConcepts": [
+                "indicaciones de tempo",
+                "indicaciones de dinámica",
+                "staccato",
+                "legato",
+                "crescendo y decrescendo"
+              ]
+            },
+            "de": {
+              "name": "Tempo, Dynamik und Artikulation",
+              "description": "Beherrschen Sie die italienische Terminologie für Tempobezeichnungen von Largo bis Presto, Dynamikstufen von Pianissimo bis Fortissimo und Artikulationszeichen wie Staccato und Legato",
+              "keyConcepts": [
+                "Tempobezeichnungen",
+                "Dynamikbezeichnungen",
+                "Staccato",
+                "Legato",
+                "Crescendo und Decrescendo"
+              ]
+            },
+            "fr": {
+              "name": "Tempo, dynamiques et articulation",
+              "description": "Apprenez les indications de tempo, de nuances et d'articulation et leur notation",
+              "keyConcepts": [
+                "indications de tempo",
+                "indications de nuances",
+                "staccato",
+                "legato",
+                "crescendo et decrescendo"
+              ]
+            },
+            "ja": {
+              "name": "テンポ・強弱・アーティキュレーション",
+              "description": "速度記号、強弱記号、スタッカートやレガートなどの表現記号を学ぶ",
+              "keyConcepts": [
+                "テンポ記号",
+                "強弱記号",
+                "スタッカート",
+                "レガート",
+                "クレッシェンドとデクレッシェンド"
+              ]
+            },
+            "cs": {
+              "name": "Tempo, dynamika a artikulace",
+              "description": "Naučte se značení tempa, dynamických značek a artikulačních způsobů v hudební notaci",
+              "keyConcepts": [
+                "tempová označení",
+                "dynamická označení",
+                "staccato",
+                "legato",
+                "crescendo a decrescendo"
+              ]
+            },
+            "hi": {
+              "name": "टेम्पो, गतिकी और उच्चारण",
+              "description": "लार्गो से प्रेस्टो तक टेम्पो चिह्नों, पियानिसिमो से फ़ोर्टिसिमो तक गतिकी स्तरों, और स्टैकाटो तथा लेगाटो जैसे उच्चारण चिह्नों के लिए इतालवी शब्दावली में निपुणता प्राप्त करें",
+              "keyConcepts": [
+                "गति चिह्न",
+                "गतिशीलता चिह्न",
+                "स्टकाटो",
+                "लेगाटो",
+                "क्रेशेंडो और डिक्रेशेंडो"
+              ]
+            },
+            "ar": {
+              "name": "السرعة والديناميكيات والتعبير",
+              "description": "أتقن المصطلحات الإيطالية لعلامات السرعة من لارغو إلى بريستو، ومستويات الشدة، وعلامات التعبير كالستاكاتو والليغاتو",
+              "keyConcepts": [
+                "علامات السرعة",
+                "علامات الشدة",
+                "ستاكاتو",
+                "ليغاتو",
+                "كريشندو وديكريشندو"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 25,
+          "keyConcepts": [
+            "Tempo markings",
+            "Dynamic markings",
+            "Staccato",
+            "Legato",
+            "Crescendo and decrescendo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harmony-and-chord-progressions",
+      "translations": {
+        "en": {
+          "name": "Harmony & Chord Progressions",
+          "description": "Analyze how chords function within a key using Roman numeral analysis, explore common progressions, cadences, and the fundamentals of voice leading"
+        },
+        "ru": {
+          "name": "Гармония и аккордовые последовательности",
+          "description": "Проанализируйте функции аккордов в тональности с помощью анализа римскими цифрами, изучите распространённые последовательности, каденции и основы голосоведения"
+        },
+        "zh": {
+          "name": "和声与和弦进行",
+          "description": "运用罗马数字分析法分析和弦在调内的功能，探索常见的和弦进行、终止式和声部进行的基础知识"
+        },
+        "es": {
+          "name": "Armonía y progresiones de acordes",
+          "description": "Analice cómo los acordes funcionan dentro de una tonalidad usando análisis con números romanos, explore progresiones comunes, cadencias y los fundamentos de la conducción de voces"
+        },
+        "de": {
+          "name": "Harmonielehre und Akkordfolgen",
+          "description": "Analysieren Sie die Funktion von Akkorden innerhalb einer Tonart mithilfe der Stufentheorie, erkunden Sie gängige Akkordfolgen, Kadenzen und die Grundlagen der Stimmführung"
+        },
+        "fr": {
+          "name": "Harmonie et progressions d'accords",
+          "description": "Explorez les principes de l'harmonie tonale et les enchaînements d'accords courants"
+        },
+        "ja": {
+          "name": "和声とコード進行",
+          "description": "機能和声、ケーデンス、一般的なコード進行パターンを学ぶ"
+        },
+        "cs": {
+          "name": "Harmonie a akordové postupy",
+          "description": "Analyzujte harmonii pomocí stupňových značek, běžných akordových postupů, kadencí a vedení hlasů"
+        },
+        "hi": {
+          "name": "सामंजस्य और स्वरक अनुक्रम",
+          "description": "रोमन अंक विश्लेषण का उपयोग करके विश्लेषण करें कि स्वरक किसी की के भीतर कैसे कार्य करते हैं, सामान्य अनुक्रमों, कैडेंसों और स्वर-संचालन की मूल बातें जानें"
+        },
+        "ar": {
+          "name": "التآلف وتتابعات الأوتار",
+          "description": "حلّل كيف تعمل التآلفات ضمن سلّم باستخدام التحليل بالأرقام الرومانية، واستكشف التتابعات الشائعة والختامات وأسس قيادة الأصوات"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "roman-numeral-analysis",
+          "translations": {
+            "en": {
+              "name": "Roman Numeral Analysis",
+              "description": "Label diatonic chords with Roman numerals to reveal their function within a key, distinguishing tonic, dominant, and predominant roles.",
+              "keyConcepts": [
+                "Diatonic chords",
+                "Tonic function",
+                "Dominant function",
+                "Predominant function",
+                "Roman numeral labeling"
+              ]
+            },
+            "ru": {
+              "name": "Анализ римскими цифрами",
+              "description": "Обозначайте диатонические аккорды римскими цифрами, чтобы раскрыть их функцию в тональности, различая тонику, доминанту и субдоминанту.",
+              "keyConcepts": [
+                "диатонические аккорды",
+                "тоническая функция",
+                "доминантовая функция",
+                "субдоминантовая функция",
+                "обозначение римскими цифрами"
+              ]
+            },
+            "zh": {
+              "name": "罗马数字分析",
+              "description": "用罗马数字标记自然音阶和弦以揭示它们在调内的功能，区分主、属和下属的角色。",
+              "keyConcepts": [
+                "自然音和弦",
+                "主功能",
+                "属功能",
+                "下属功能",
+                "罗马数字标记"
+              ]
+            },
+            "es": {
+              "name": "Análisis con números romanos",
+              "description": "Rotule los acordes diatónicos con números romanos para revelar su función dentro de una tonalidad, distinguiendo las funciones de tónica, dominante y subdominante",
+              "keyConcepts": [
+                "acordes diatónicos",
+                "función tónica",
+                "función dominante",
+                "función predominante",
+                "cifrado con números romanos"
+              ]
+            },
+            "de": {
+              "name": "Stufenanalyse mit römischen Ziffern",
+              "description": "Kennzeichnen Sie diatonische Akkorde mit römischen Ziffern, um ihre Funktion in einer Tonart zu verdeutlichen und zwischen Tonika-, Dominant- und Subdominantfunktion zu unterscheiden",
+              "keyConcepts": [
+                "diatonische Akkorde",
+                "Tonikafunktion",
+                "Dominantfunktion",
+                "Subdominantfunktion",
+                "Stufenbezeichnung"
+              ]
+            },
+            "fr": {
+              "name": "Analyse par chiffres romains",
+              "description": "Utilisez les chiffres romains pour analyser les fonctions harmoniques des accords dans une tonalité",
+              "keyConcepts": [
+                "accords diatoniques",
+                "fonction de tonique",
+                "fonction de dominante",
+                "fonction de sous-dominante",
+                "chiffrage en chiffres romains"
+              ]
+            },
+            "ja": {
+              "name": "ローマ数字分析",
+              "description": "ダイアトニックハーモニーをローマ数字で表記・分析する方法を学ぶ",
+              "keyConcepts": [
+                "全音階的和音",
+                "主和音機能",
+                "属和音機能",
+                "下属和音機能",
+                "ローマ数字による分析"
+              ]
+            },
+            "cs": {
+              "name": "Analýza římskými číslicemi",
+              "description": "Naučte se označovat akordy římskými číslicemi a analyzovat harmonické funkce v tónině",
+              "keyConcepts": [
+                "diatonické akordy",
+                "tónická funkce",
+                "dominantní funkce",
+                "subdominantní funkce",
+                "označení římskými číslicemi"
+              ]
+            },
+            "hi": {
+              "name": "रोमन अंक विश्लेषण",
+              "description": "डायटोनिक स्वरकों को रोमन अंकों से लेबल करें ताकि किसी की के भीतर उनके कार्य को प्रकट किया जा सके, टॉनिक, डोमिनेंट और प्री-डोमिनेंट भूमिकाओं में अंतर करें",
+              "keyConcepts": [
+                "विभाजी स्वर समूह",
+                "मूल स्वर कार्य",
+                "प्रधान स्वर कार्य",
+                "उप-प्रधान स्वर कार्य",
+                "रोमन अंक लेबलिंग"
+              ]
+            },
+            "ar": {
+              "name": "التحليل بالأرقام الرومانية",
+              "description": "رمّز التآلفات السلّمية بأرقام رومانية لكشف وظيفتها ضمن المقام، مميّزًا بين وظائف القرار والمهيمنة وشبه المهيمنة",
+              "keyConcepts": [
+                "التآلفات السلمية",
+                "وظيفة القرار",
+                "وظيفة المهيمن",
+                "وظيفة ما قبل المهيمن",
+                "الترقيم الروماني"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Diatonic chords",
+            "Tonic function",
+            "Dominant function",
+            "Predominant function",
+            "Roman numeral labeling"
+          ]
+        },
+        {
+          "id": "common-chord-progressions",
+          "translations": {
+            "en": {
+              "name": "Common Chord Progressions",
+              "description": "Study essential progressions like I-IV-V-I, I-vi-IV-V, and ii-V-I that form the backbone of Western music from classical to pop.",
+              "keyConcepts": [
+                "I-IV-V-I progression",
+                "I-vi-IV-V progression",
+                "ii-V-I progression",
+                "Circle progression",
+                "Harmonic rhythm"
+              ]
+            },
+            "ru": {
+              "name": "Распространённые аккордовые последовательности",
+              "description": "Изучите ключевые последовательности, такие как I-IV-V-I, I-vi-IV-V и ii-V-I, составляющие основу западной музыки от классики до поп-музыки.",
+              "keyConcepts": [
+                "последовательность I-IV-V-I",
+                "последовательность I-vi-IV-V",
+                "последовательность ii-V-I",
+                "квинтовая секвенция",
+                "гармонический ритм"
+              ]
+            },
+            "zh": {
+              "name": "常见和弦进行",
+              "description": "学习I-IV-V-I、I-vi-IV-V和ii-V-I等基本进行，它们构成了从古典到流行的西方音乐骨架。",
+              "keyConcepts": [
+                "I-IV-V-I进行",
+                "I-vi-IV-V进行",
+                "ii-V-I进行",
+                "循环进行",
+                "和声节奏"
+              ]
+            },
+            "es": {
+              "name": "Progresiones de acordes comunes",
+              "description": "Estudie progresiones esenciales como I-IV-V-I, I-vi-IV-V y ii-V-I que forman la columna vertebral de la música occidental, desde la clásica hasta el pop",
+              "keyConcepts": [
+                "progresión I-IV-V-I",
+                "progresión I-vi-IV-V",
+                "progresión ii-V-I",
+                "progresión circular",
+                "ritmo armónico"
+              ]
+            },
+            "de": {
+              "name": "Gängige Akkordfolgen",
+              "description": "Studieren Sie grundlegende Akkordfolgen wie I-IV-V-I, I-vi-IV-V und ii-V-I, die das Rückgrat der westlichen Musik von Klassik bis Pop bilden",
+              "keyConcepts": [
+                "I-IV-V-I-Kadenz",
+                "I-vi-IV-V-Kadenz",
+                "ii-V-I-Kadenz",
+                "Quintfallsequenz",
+                "harmonischer Rhythmus"
+              ]
+            },
+            "fr": {
+              "name": "Progressions d'accords courantes",
+              "description": "Étudiez les progressions harmoniques les plus fréquentes en musique tonale",
+              "keyConcepts": [
+                "progression I-IV-V-I",
+                "progression I-vi-IV-V",
+                "progression ii-V-I",
+                "progression circulaire",
+                "rythme harmonique"
+              ]
+            },
+            "ja": {
+              "name": "一般的なコード進行",
+              "description": "I-IV-V-I、ii-V-Iなどの代表的なコード進行パターンを学ぶ",
+              "keyConcepts": [
+                "I-IV-V-I進行",
+                "I-vi-IV-V進行",
+                "ii-V-I進行",
+                "循環進行",
+                "和声リズム"
+              ]
+            },
+            "cs": {
+              "name": "Běžné akordové postupy",
+              "description": "Studujte nejčastější akordové postupy v klasické a populární hudbě",
+              "keyConcepts": [
+                "posloupnost I-IV-V-I",
+                "posloupnost I-vi-IV-V",
+                "posloupnost ii-V-I",
+                "kruhová posloupnost",
+                "harmonický rytmus"
+              ]
+            },
+            "hi": {
+              "name": "सामान्य स्वरक अनुक्रम",
+              "description": "I-IV-V-I, I-vi-IV-V और ii-V-I जैसे आवश्यक अनुक्रमों का अध्ययन करें जो शास्त्रीय से पॉप तक पश्चिमी संगीत की रीढ़ बनाते हैं",
+              "keyConcepts": [
+                "I-IV-V-I प्रगति",
+                "I-vi-IV-V प्रगति",
+                "ii-V-I प्रगति",
+                "वृत्तीय प्रगति",
+                "हार्मोनिक लय"
+              ]
+            },
+            "ar": {
+              "name": "تتابعات الأوتار الشائعة",
+              "description": "ادرس التتابعات الأساسية مثل I-IV-V-I وI-vi-IV-V وii-V-I التي تشكّل عماد الموسيقى الغربية من الكلاسيكية إلى البوب",
+              "keyConcepts": [
+                "تسلسل I-IV-V-I",
+                "تسلسل I-vi-IV-V",
+                "تسلسل ii-V-I",
+                "التسلسل الدائري",
+                "الإيقاع الهارموني"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "I-IV-V-I progression",
+            "I-vi-IV-V progression",
+            "ii-V-I progression",
+            "Circle progression",
+            "Harmonic rhythm"
+          ]
+        },
+        {
+          "id": "cadences",
+          "translations": {
+            "en": {
+              "name": "Cadences",
+              "description": "Recognize the four main cadence types — authentic, plagal, half, and deceptive — and how they punctuate musical phrases like grammatical marks.",
+              "keyConcepts": [
+                "Authentic cadence",
+                "Plagal cadence",
+                "Half cadence",
+                "Deceptive cadence",
+                "Perfect authentic cadence"
+              ]
+            },
+            "ru": {
+              "name": "Каденции",
+              "description": "Распознавайте четыре основных типа каденций — автентическую, плагальную, половинную и ложную — и как они завершают музыкальные фразы подобно знакам препинания.",
+              "keyConcepts": [
+                "автентическая каденция",
+                "плагальная каденция",
+                "половинная каденция",
+                "прерванная каденция",
+                "полная автентическая каденция"
+              ]
+            },
+            "zh": {
+              "name": "终止式",
+              "description": "识别四种主要终止式类型——正格终止、变格终止、半终止和假终止——以及它们如何像标点符号一样为乐句断句。",
+              "keyConcepts": [
+                "正格终止",
+                "变格终止",
+                "半终止",
+                "阻碍终止",
+                "完全正格终止"
+              ]
+            },
+            "es": {
+              "name": "Cadencias",
+              "description": "Reconozca los cuatro tipos principales de cadencia —auténtica, plagal, semicadencia y rota— y cómo puntúan las frases musicales como signos gramaticales",
+              "keyConcepts": [
+                "cadencia auténtica",
+                "cadencia plagal",
+                "semicadencia",
+                "cadencia rota",
+                "cadencia auténtica perfecta"
+              ]
+            },
+            "de": {
+              "name": "Kadenzen",
+              "description": "Erkennen Sie die vier Hauptkadenztypen — authentisch, plagal, Halbschluss und Trugschluss — und wie sie musikalische Phrasen wie Satzzeichen gliedern",
+              "keyConcepts": [
+                "authentische Kadenz",
+                "plagale Kadenz",
+                "Halbschluss",
+                "Trugschluss",
+                "vollkommene authentische Kadenz"
+              ]
+            },
+            "fr": {
+              "name": "Cadences",
+              "description": "Identifiez et analysez les différents types de cadences : parfaite, imparfaite, plagale et rompue",
+              "keyConcepts": [
+                "cadence authentique",
+                "cadence plagale",
+                "demi-cadence",
+                "cadence rompue",
+                "cadence parfaite"
+              ]
+            },
+            "ja": {
+              "name": "ケーデンス（終止形）",
+              "description": "完全終止、半終止、偽終止、変格終止の種類と機能を理解する",
+              "keyConcepts": [
+                "正格終止",
+                "変格終止",
+                "半終止",
+                "偽終止",
+                "完全正格終止"
+              ]
+            },
+            "cs": {
+              "name": "Kadence",
+              "description": "Pochopte různé typy kadencí a jejich roli ve vytváření frázové struktury a ukončování hudebních celků",
+              "keyConcepts": [
+                "autentická kadence",
+                "plagální kadence",
+                "poloviční kadence",
+                "klamná kadence",
+                "dokonalá autentická kadence"
+              ]
+            },
+            "hi": {
+              "name": "कैडेंस",
+              "description": "चार मुख्य कैडेंस प्रकारों — ऑथेंटिक, प्लेगल, हाफ़ और डिसेप्टिव — को पहचानें और जानें कि वे व्याकरणिक चिह्नों की तरह संगीतमय वाक्यांशों को कैसे विराम देते हैं",
+              "keyConcepts": [
+                "प्रामाणिक कैडेंस",
+                "प्लागल कैडेंस",
+                "अर्ध कैडेंस",
+                "भ्रामक कैडेंस",
+                "पूर्ण प्रामाणिक कैडेंस"
+              ]
+            },
+            "ar": {
+              "name": "الختامات الموسيقية",
+              "description": "تعرّف على أنواع الختامات الأربعة — الأصلية والبلاغية والنصفية والخادعة — وكيف تضع علامات ترقيم في العبارات الموسيقية",
+              "keyConcepts": [
+                "القفلة الأصلية",
+                "القفلة الراجعة",
+                "نصف القفلة",
+                "القفلة المضللة",
+                "القفلة الأصلية التامة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Authentic cadence",
+            "Plagal cadence",
+            "Half cadence",
+            "Deceptive cadence",
+            "Perfect authentic cadence"
+          ]
+        },
+        {
+          "id": "voice-leading-fundamentals",
+          "translations": {
+            "en": {
+              "name": "Voice Leading Fundamentals",
+              "description": "Learn the principles of smooth voice leading: common tone retention, stepwise motion, avoiding parallel fifths and octaves, and resolving tendency tones.",
+              "keyConcepts": [
+                "Common tone retention",
+                "Stepwise motion",
+                "Parallel fifths and octaves",
+                "Leading tone resolution",
+                "Contrary motion"
+              ]
+            },
+            "ru": {
+              "name": "Основы голосоведения",
+              "description": "Изучите принципы плавного голосоведения: удержание общего тона, поступенное движение, избегание параллельных квинт и октав и разрешение тяготений.",
+              "keyConcepts": [
+                "удержание общего тона",
+                "плавное голосоведение",
+                "параллельные квинты и октавы",
+                "разрешение вводного тона",
+                "противоположное движение"
+              ]
+            },
+            "zh": {
+              "name": "声部进行基础",
+              "description": "学习流畅声部进行的原则：保持共同音、级进运动、避免平行五度和八度，以及解决倾向音。",
+              "keyConcepts": [
+                "保留共同音",
+                "级进运动",
+                "平行五度与八度",
+                "导音解决",
+                "反向运动"
+              ]
+            },
+            "es": {
+              "name": "Fundamentos de la conducción de voces",
+              "description": "Aprenda los principios de una conducción de voces fluida: retención de notas comunes, movimiento por grados conjuntos, evitar quintas y octavas paralelas, y resolución de notas de tendencia",
+              "keyConcepts": [
+                "retención de tono común",
+                "movimiento por grado conjunto",
+                "quintas y octavas paralelas",
+                "resolución de sensible",
+                "movimiento contrario"
+              ]
+            },
+            "de": {
+              "name": "Grundlagen der Stimmführung",
+              "description": "Erlernen Sie die Prinzipien guter Stimmführung: Beibehaltung gemeinsamer Töne, stufenweise Bewegung, Vermeidung von Parallelen Quinten und Oktaven und Auflösung von Leittönen",
+              "keyConcepts": [
+                "Beibehaltung des gemeinsamen Tons",
+                "Sekundschritte",
+                "Parallele Quinten und Oktaven",
+                "Leittonauflösung",
+                "Gegenbewegung"
+              ]
+            },
+            "fr": {
+              "name": "Fondamentaux de la conduite des voix",
+              "description": "Apprenez les règles de conduite des voix pour des enchaînements harmoniques fluides",
+              "keyConcepts": [
+                "maintien du son commun",
+                "mouvement conjoint",
+                "quintes et octaves parallèles",
+                "résolution de la sensible",
+                "mouvement contraire"
+              ]
+            },
+            "ja": {
+              "name": "声部連結の基礎",
+              "description": "スムーズな声部の動きを実現するための基本規則を学ぶ",
+              "keyConcepts": [
+                "共通音の保持",
+                "順次進行",
+                "平行五度・平行八度",
+                "導音の解決",
+                "反進行"
+              ]
+            },
+            "cs": {
+              "name": "Základy vedení hlasů",
+              "description": "Naučte se principy plynulého vedení hlasů pro přirozené a vyrovnané harmonické postupy",
+              "keyConcepts": [
+                "zachování společného tónu",
+                "stupňový pohyb",
+                "paralelní kvinty a oktávy",
+                "rozvedení citlivého tónu",
+                "protipohyb"
+              ]
+            },
+            "hi": {
+              "name": "स्वर-संचालन की मूल बातें",
+              "description": "सुगम स्वर-संचालन के सिद्धांत सीखें: सामान्य स्वर धारण, क्रमिक गति, समांतर पंचमों और अष्टकों से बचना, और प्रवृत्ति स्वरों का समाधान करना",
+              "keyConcepts": [
+                "सामान्य स्वर अवधारण",
+                "क्रमिक गति",
+                "समानांतर पंचम और अष्टम",
+                "अग्रणी स्वर संकल्प",
+                "विपरीत गति"
+              ]
+            },
+            "ar": {
+              "name": "أسس قيادة الأصوات",
+              "description": "تعلّم مبادئ قيادة الأصوات السلسة: الاحتفاظ بالنغمة المشتركة والحركة المتدرجة وتجنب الأخماس والأوكتافات المتوازية",
+              "keyConcepts": [
+                "الاحتفاظ بالنغمة المشتركة",
+                "الحركة التدريجية",
+                "الخامسات والأوكتافات المتوازية",
+                "حل النغمة القائدة",
+                "الحركة المعاكسة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Common tone retention",
+            "Stepwise motion",
+            "Parallel fifths and octaves",
+            "Leading tone resolution",
+            "Contrary motion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "form-and-musical-structure",
+      "translations": {
+        "en": {
+          "name": "Form & Musical Structure",
+          "description": "Understand how music is organized on a large scale through phrases, periods, and standard forms including binary, ternary, sonata, and rondo"
+        },
+        "ru": {
+          "name": "Форма и музыкальная структура",
+          "description": "Поймите, как музыка организована в крупном масштабе через фразы, периоды и стандартные формы, включая двухчастную, трёхчастную, сонатную и рондо"
+        },
+        "zh": {
+          "name": "曲式与音乐结构",
+          "description": "通过乐句、乐段和包括二段体、三段体、奏鸣曲式和回旋曲式在内的标准曲式，理解音乐的大尺度组织方式"
+        },
+        "es": {
+          "name": "Forma y estructura musical",
+          "description": "Comprenda cómo la música se organiza a gran escala a través de frases, períodos y formas estándar incluyendo binaria, ternaria, sonata y rondó"
+        },
+        "de": {
+          "name": "Form und musikalische Struktur",
+          "description": "Verstehen Sie, wie Musik in großem Maßstab durch Phrasen, Perioden und Standardformen wie zweiteilige, dreiteilige, Sonaten- und Rondoform organisiert ist"
+        },
+        "fr": {
+          "name": "Forme et structure musicale",
+          "description": "Analysez les grandes formes musicales et les principes d'organisation structurelle"
+        },
+        "ja": {
+          "name": "楽式と音楽の構造",
+          "description": "フレーズ、動機、二部形式、三部形式、ソナタ形式、ロンド形式を学ぶ"
+        },
+        "cs": {
+          "name": "Forma a hudební struktura",
+          "description": "Studujte hudební fráze, motivy, periody a hlavní hudební formy od binární po sonátovou"
+        },
+        "hi": {
+          "name": "रूप और संगीतमय संरचना",
+          "description": "वाक्यांशों, पीरियड्स और बाइनरी, टर्नरी, सोनाटा और रोंडो सहित मानक रूपों के माध्यम से संगीत बड़े पैमाने पर कैसे व्यवस्थित होता है, समझें"
+        },
+        "ar": {
+          "name": "القالب والبنية الموسيقية",
+          "description": "افهم كيف تُنظَّم الموسيقى على نطاق واسع عبر العبارات والجمل والقوالب المعيارية كالثنائي والثلاثي والسوناتا والروندو"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "phrases-motives-and-periods",
+          "translations": {
+            "en": {
+              "name": "Phrases, Motives & Periods",
+              "description": "Identify the building blocks of musical form: motives as the smallest meaningful units, phrases as musical sentences, and periods as paired antecedent-consequent structures.",
+              "keyConcepts": [
+                "Motive",
+                "Phrase",
+                "Antecedent phrase",
+                "Consequent phrase",
+                "Period structure"
+              ]
+            },
+            "ru": {
+              "name": "Фразы, мотивы и периоды",
+              "description": "Определите строительные блоки музыкальной формы: мотивы как наименьшие значимые единицы, фразы как музыкальные предложения и периоды как парные структуры вопрос-ответ.",
+              "keyConcepts": [
+                "мотив",
+                "фраза",
+                "вопросительная фраза",
+                "ответная фраза",
+                "периодическая структура"
+              ]
+            },
+            "zh": {
+              "name": "乐句、动机与乐段",
+              "description": "识别音乐形式的基本构件：动机作为最小的有意义单位，乐句作为音乐的句子，乐段作为前句-后句的配对结构。",
+              "keyConcepts": [
+                "动机",
+                "乐句",
+                "前句",
+                "后句",
+                "乐段结构"
+              ]
+            },
+            "es": {
+              "name": "Frases, motivos y períodos",
+              "description": "Identifique los elementos constructivos de la forma musical: motivos como las unidades significativas más pequeñas, frases como oraciones musicales y períodos como estructuras pareadas de antecedente-consecuente",
+              "keyConcepts": [
+                "motivo",
+                "frase",
+                "antecedente",
+                "consecuente",
+                "estructura de período"
+              ]
+            },
+            "de": {
+              "name": "Phrasen, Motive und Perioden",
+              "description": "Identifizieren Sie die Bausteine musikalischer Form: Motive als kleinste bedeutungstragende Einheiten, Phrasen als musikalische Sätze und Perioden als gepaarte Vordersatz-Nachsatz-Strukturen",
+              "keyConcepts": [
+                "Motiv",
+                "Phrase",
+                "Vordersatz",
+                "Nachsatz",
+                "Periodenstruktur"
+              ]
+            },
+            "fr": {
+              "name": "Phrases, motifs et périodes",
+              "description": "Identifiez les unités structurelles de base de la musique : motifs, phrases et périodes",
+              "keyConcepts": [
+                "motif",
+                "phrase",
+                "antécédent",
+                "conséquent",
+                "structure de période"
+              ]
+            },
+            "ja": {
+              "name": "フレーズ・動機・楽節",
+              "description": "楽曲の最小単位である動機から楽節の構造まで、旋律の構成単位を学ぶ",
+              "keyConcepts": [
+                "動機",
+                "楽句",
+                "前楽節",
+                "後楽節",
+                "楽節構造"
+              ]
+            },
+            "cs": {
+              "name": "Fráze, motivy a periody",
+              "description": "Pochopte základní stavební jednotky hudební formy a jejich vzájemné vztahy",
+              "keyConcepts": [
+                "motiv",
+                "fráze",
+                "antecedent",
+                "konsekvent",
+                "periodická struktura"
+              ]
+            },
+            "hi": {
+              "name": "वाक्यांश, मोटिफ़ और पीरियड",
+              "description": "संगीतमय रूप के निर्माण खंडों की पहचान करें: सबसे छोटी सार्थक इकाइयों के रूप में मोटिफ़, संगीतमय वाक्यों के रूप में वाक्यांश, और युग्मित पूर्वगामी-परिणामी संरचनाओं के रूप में पीरियड",
+              "keyConcepts": [
+                "प्रेरक",
+                "वाक्यांश",
+                "पूर्ववर्ती वाक्यांश",
+                "अनुवर्ती वाक्यांश",
+                "आवर्त संरचना"
+              ]
+            },
+            "ar": {
+              "name": "العبارات والمُوتيفات والجمل الموسيقية",
+              "description": "حدّد لبنات القالب الموسيقي: المُوتيفات كأصغر وحدات ذات معنى، والعبارات كجمل موسيقية، والجمل كأزواج سؤال-جواب",
+              "keyConcepts": [
+                "اللحن الأساسي",
+                "الجملة الموسيقية",
+                "الجملة الاستهلالية",
+                "الجملة الختامية",
+                "البنية الدورية"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Motive",
+            "Phrase",
+            "Antecedent phrase",
+            "Consequent phrase",
+            "Period structure"
+          ]
+        },
+        {
+          "id": "binary-and-ternary-form",
+          "translations": {
+            "en": {
+              "name": "Binary & Ternary Form",
+              "description": "Analyze two-part (AB) and three-part (ABA) structures that underpin dance movements, songs, and character pieces from the Baroque era onward.",
+              "keyConcepts": [
+                "Binary form (AB)",
+                "Ternary form (ABA)",
+                "Rounded binary",
+                "Da capo form",
+                "Sectional vs continuous"
+              ]
+            },
+            "ru": {
+              "name": "Двухчастная и трёхчастная форма",
+              "description": "Проанализируйте двухчастные (AB) и трёхчастные (ABA) структуры, лежащие в основе танцевальных частей, песен и характерных пьес начиная с эпохи барокко.",
+              "keyConcepts": [
+                "двухчастная форма (AB)",
+                "трёхчастная форма (ABA)",
+                "округлённая двухчастная",
+                "форма da capo",
+                "расчленённая и слитная"
+              ]
+            },
+            "zh": {
+              "name": "二段体与三段体",
+              "description": "分析从巴洛克时期以来支撑舞曲乐章、歌曲和性格小品的两段式（AB）和三段式（ABA）结构。",
+              "keyConcepts": [
+                "二段体 (AB)",
+                "三段体 (ABA)",
+                "圆弧二段体",
+                "从头反复形式",
+                "分节式与连续式"
+              ]
+            },
+            "es": {
+              "name": "Forma binaria y ternaria",
+              "description": "Analice las estructuras de dos partes (AB) y tres partes (ABA) que sustentan movimientos de danza, canciones y piezas de carácter desde el período barroco en adelante",
+              "keyConcepts": [
+                "forma binaria (AB)",
+                "forma ternaria (ABA)",
+                "binaria redondeada",
+                "forma da capo",
+                "seccional vs continua"
+              ]
+            },
+            "de": {
+              "name": "Zweiteilige und dreiteilige Form",
+              "description": "Analysieren Sie zweiteilige (AB) und dreiteilige (ABA) Strukturen, die Tanzsätzen, Liedern und Charakterstücken seit dem Barock zugrunde liegen",
+              "keyConcepts": [
+                "zweiteilige Form (AB)",
+                "dreiteilige Form (ABA)",
+                "abgerundete Zweiteiligkeit",
+                "Da-capo-Form",
+                "sektional vs. durchgehend"
+              ]
+            },
+            "fr": {
+              "name": "Forme binaire et ternaire",
+              "description": "Étudiez les formes binaire (AB) et ternaire (ABA) et leurs variantes",
+              "keyConcepts": [
+                "forme binaire (AB)",
+                "forme ternaire (ABA)",
+                "forme binaire arrondie",
+                "forme da capo",
+                "sectionnel vs continu"
+              ]
+            },
+            "ja": {
+              "name": "二部形式と三部形式",
+              "description": "AB形式とABA形式の構造と特徴を理解する",
+              "keyConcepts": [
+                "二部形式 (AB)",
+                "三部形式 (ABA)",
+                "ロンド付き二部形式",
+                "ダ・カーポ形式",
+                "区分形式と連続形式"
+              ]
+            },
+            "cs": {
+              "name": "Dvoudílná a třídílná forma",
+              "description": "Studujte binární (AB) a ternární (ABA) formu jako základní stavební principy hudební kompozice",
+              "keyConcepts": [
+                "dvoudílná forma (AB)",
+                "třídílná forma (ABA)",
+                "zaokrouhlená dvoudílná",
+                "forma da capo",
+                "úseková vs. nepřetržitá"
+              ]
+            },
+            "hi": {
+              "name": "बाइनरी और टर्नरी रूप",
+              "description": "बारोक युग से आगे नृत्य संगीत, गीतों और चरित्र नाटिकाओं का आधार बनने वाली द्विभागीय (AB) और त्रिभागीय (ABA) संरचनाओं का विश्लेषण करें",
+              "keyConcepts": [
+                "द्विखंडीय रूप (AB)",
+                "त्रिखंडीय रूप (ABA)",
+                "गोलाकार द्विखंडीय",
+                "दा काँपो रूप",
+                "खंडीय बनाम निरंतर"
+              ]
+            },
+            "ar": {
+              "name": "القالب الثنائي والثلاثي",
+              "description": "حلّل البنى ثنائية الأجزاء (AB) وثلاثية الأجزاء (ABA) التي تقوم عليها حركات الرقص والأغاني من عصر الباروك فصاعدًا",
+              "keyConcepts": [
+                "الشكل الثنائي (AB)",
+                "الشكل الثلاثي (ABA)",
+                "الثنائي المدوّر",
+                "شكل دا كابو",
+                "المقطعي مقابل المتواصل"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Binary form (AB)",
+            "Ternary form (ABA)",
+            "Rounded binary",
+            "Da capo form",
+            "Sectional vs continuous"
+          ]
+        },
+        {
+          "id": "sonata-form",
+          "translations": {
+            "en": {
+              "name": "Sonata Form",
+              "description": "Study the most important large-scale form in classical music: exposition with contrasting themes, development, and recapitulation with tonal resolution.",
+              "keyConcepts": [
+                "Exposition",
+                "Development",
+                "Recapitulation",
+                "First and second themes",
+                "Tonal contrast and resolution"
+              ]
+            },
+            "ru": {
+              "name": "Сонатная форма",
+              "description": "Изучите важнейшую крупную форму классической музыки: экспозицию с контрастными темами, разработку и репризу с тональным разрешением.",
+              "keyConcepts": [
+                "экспозиция",
+                "разработка",
+                "реприза",
+                "главная и побочная темы",
+                "тональный контраст и разрешение"
+              ]
+            },
+            "zh": {
+              "name": "奏鸣曲式",
+              "description": "学习古典音乐中最重要的大型曲式：包含对比主题的呈示部、展开部和实现调性回归的再现部。",
+              "keyConcepts": [
+                "呈示部",
+                "展开部",
+                "再现部",
+                "第一与第二主题",
+                "调性对比与解决"
+              ]
+            },
+            "es": {
+              "name": "Forma sonata",
+              "description": "Estudie la forma a gran escala más importante de la música clásica: exposición con temas contrastantes, desarrollo y recapitulación con resolución tonal",
+              "keyConcepts": [
+                "exposición",
+                "desarrollo",
+                "recapitulación",
+                "primer y segundo temas",
+                "contraste tonal y resolución"
+              ]
+            },
+            "de": {
+              "name": "Sonatenhauptsatzform",
+              "description": "Studieren Sie die bedeutendste Großform der klassischen Musik: Exposition mit kontrastierenden Themen, Durchführung und Reprise mit tonaler Auflösung",
+              "keyConcepts": [
+                "Exposition",
+                "Durchführung",
+                "Reprise",
+                "Haupt- und Seitenthema",
+                "tonaler Kontrast und Auflösung"
+              ]
+            },
+            "fr": {
+              "name": "Forme sonate",
+              "description": "Analysez la forme sonate avec ses sections d'exposition, développement et réexposition",
+              "keyConcepts": [
+                "exposition",
+                "développement",
+                "réexposition",
+                "premier et second thèmes",
+                "contraste tonal et résolution"
+              ]
+            },
+            "ja": {
+              "name": "ソナタ形式",
+              "description": "提示部・展開部・再現部からなるソナタ形式の構造を学ぶ",
+              "keyConcepts": [
+                "提示部",
+                "展開部",
+                "再現部",
+                "第一主題と第二主題",
+                "調性の対比と解決"
+              ]
+            },
+            "cs": {
+              "name": "Sonátová forma",
+              "description": "Prozkoumejte sonátovou formu s jejími třemi hlavními oddíly: expozicí, provedením a reprizou",
+              "keyConcepts": [
+                "expozice",
+                "provedení",
+                "repríza",
+                "první a druhé téma",
+                "tonální kontrast a rozřešení"
+              ]
+            },
+            "hi": {
+              "name": "सोनाटा रूप",
+              "description": "शास्त्रीय संगीत के सबसे महत्वपूर्ण बड़े पैमाने के रूप का अध्ययन करें: विषमता विषयों के साथ प्रदर्शनी, विकास, और स्वरीय समाधान के साथ पुनर्कथन",
+              "keyConcepts": [
+                "प्रदर्शन",
+                "विकास",
+                "पुनर्कथन",
+                "प्रथम और द्वितीय विषय",
+                "स्वराभास विषमता और समाधान"
+              ]
+            },
+            "ar": {
+              "name": "قالب السوناتا",
+              "description": "ادرس أهم قالب واسع النطاق في الموسيقى الكلاسيكية: العرض بموضوعات متباينة والتطوير وإعادة العرض مع الحل النغمي",
+              "keyConcepts": [
+                "العرض",
+                "التطوير",
+                "الإعادة",
+                "الموضوع الأول والثاني",
+                "التباين المقامي والحل"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "estimatedMinutes": 35,
+          "keyConcepts": [
+            "Exposition",
+            "Development",
+            "Recapitulation",
+            "First and second themes",
+            "Tonal contrast and resolution"
+          ]
+        },
+        {
+          "id": "rondo-theme-and-variations",
+          "translations": {
+            "en": {
+              "name": "Rondo & Theme and Variations",
+              "description": "Explore the rondo form with its recurring refrain (ABACA) and the theme-and-variations structure where a melody is transformed through successive creative reinterpretations.",
+              "keyConcepts": [
+                "Rondo form (ABACA)",
+                "Refrain and episodes",
+                "Theme and variations",
+                "Ornamental variation",
+                "Character variation"
+              ]
+            },
+            "ru": {
+              "name": "Рондо и тема с вариациями",
+              "description": "Изучите форму рондо с повторяющимся рефреном (ABACA) и структуру темы с вариациями, где мелодия преобразуется через последовательные творческие переосмысления.",
+              "keyConcepts": [
+                "форма рондо (ABACA)",
+                "рефрен и эпизоды",
+                "тема с вариациями",
+                "орнаментальная вариация",
+                "характерная вариация"
+              ]
+            },
+            "zh": {
+              "name": "回旋曲式与主题变奏",
+              "description": "探索带有反复叠句的回旋曲式（ABACA）和主题变奏结构，其中旋律通过连续的创造性再诠释不断变化。",
+              "keyConcepts": [
+                "回旋曲式 (ABACA)",
+                "叠部与插部",
+                "主题与变奏",
+                "装饰变奏",
+                "性格变奏"
+              ]
+            },
+            "es": {
+              "name": "Rondó y tema con variaciones",
+              "description": "Explore la forma rondó con su estribillo recurrente (ABACA) y la estructura de tema con variaciones donde una melodía se transforma mediante reinterpretaciones creativas sucesivas",
+              "keyConcepts": [
+                "forma rondó (ABACA)",
+                "estribillo y episodios",
+                "tema con variaciones",
+                "variación ornamental",
+                "variación de carácter"
+              ]
+            },
+            "de": {
+              "name": "Rondo und Thema mit Variationen",
+              "description": "Erforschen Sie die Rondoform mit ihrem wiederkehrenden Refrain (ABACA) und die Variationenform, in der eine Melodie durch aufeinanderfolgende kreative Neugestaltungen transformiert wird",
+              "keyConcepts": [
+                "Rondoform (ABACA)",
+                "Refrain und Episoden",
+                "Thema und Variationen",
+                "Ornamentalvariation",
+                "Charaktervariation"
+              ]
+            },
+            "fr": {
+              "name": "Rondo et thème et variations",
+              "description": "Explorez les formes rondo et thème et variations et leur structure récurrente",
+              "keyConcepts": [
+                "forme rondo (ABACA)",
+                "refrain et épisodes",
+                "thème et variations",
+                "variation ornementale",
+                "variation de caractère"
+              ]
+            },
+            "ja": {
+              "name": "ロンドと変奏曲",
+              "description": "ロンド形式（ABACA...）と主題と変奏の構造を理解する",
+              "keyConcepts": [
+                "ロンド形式 (ABACA)",
+                "主部と挿入部",
+                "主題と変奏",
+                "装飾的変奏",
+                "性格変奏"
+              ]
+            },
+            "cs": {
+              "name": "Rondo a variace na téma",
+              "description": "Studujte formu ronda a téma s variacemi jako důležité kompoziční principy",
+              "keyConcepts": [
+                "rondová forma (ABACA)",
+                "refrén a epizody",
+                "téma s variacemi",
+                "ornamentální variace",
+                "charakterová variace"
+              ]
+            },
+            "hi": {
+              "name": "रोंडो और थीम ऐंड वेरिएशंस",
+              "description": "आवर्ती परांत (ABACA) वाले रोंडो रूप और थीम-ऐंड-वेरिएशंस संरचना का अन्वेषण करें जहाँ एक धुन को क्रमिक रचनात्मक पुनर्व्याख्याओं के माध्यम से रूपांतरित किया जाता है",
+              "keyConcepts": [
+                "रोन्डो रूप (ABACA)",
+                "पुनरावृत्ति और प्रकरण",
+                "विषय और विविधताएँ",
+                "अलंकारिक विविधता",
+                "चरित्र विविधता"
+              ]
+            },
+            "ar": {
+              "name": "الروندو والموضوع والتنويعات",
+              "description": "استكشف قالب الروندو بلازمته المتكررة (ABACA) وبنية الموضوع والتنويعات حيث تتحول اللحن عبر إعادات تفسير إبداعية متتالية",
+              "keyConcepts": [
+                "شكل الروندو (ABACA)",
+                "اللازمة والمقاطع",
+                "الموضوع والتنويعات",
+                "التنويع الزخرفي",
+                "التنويع الشخصي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "estimatedMinutes": 30,
+          "keyConcepts": [
+            "Rondo form (ABACA)",
+            "Refrain and episodes",
+            "Theme and variations",
+            "Ornamental variation",
+            "Character variation"
+          ]
+        }
+      ]
+    }
+  ]
+}

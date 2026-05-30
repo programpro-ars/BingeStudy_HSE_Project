@@ -1,0 +1,4243 @@
+{
+  "id": "linear-algebra",
+  "translations": {
+    "en": {
+      "name": "Linear Algebra",
+      "description": "Master vectors, matrices, determinants, eigenvalues, and linear transformations in a rigorous undergraduate course"
+    },
+    "ru": {
+      "name": "Линейная алгебра",
+      "description": "Освойте векторы, матрицы, определители, собственные значения и линейные преобразования в строгом университетском курсе"
+    },
+    "zh": {
+      "name": "线性代数",
+      "description": "在严谨的本科课程中掌握向量、矩阵、行列式、特征值和线性变换"
+    },
+    "es": {
+      "name": "Álgebra lineal",
+      "description": "Domine vectores, matrices, determinantes, valores propios y transformaciones lineales en un riguroso curso universitario"
+    },
+    "de": {
+      "name": "Lineare Algebra",
+      "description": "Beherrschen Sie Vektoren, Matrizen, Determinanten, Eigenwerte und lineare Abbildungen in einem anspruchsvollen universitären Grundkurs"
+    },
+    "fr": {
+      "name": "Algèbre linéaire",
+      "description": "Maîtrisez les concepts fondamentaux de l'algèbre linéaire : vecteurs, matrices, déterminants, valeurs propres et transformations linéaires"
+    },
+    "ja": {
+      "name": "線形代数",
+      "description": "ベクトル、行列、行列式、固有値、線形変換を、厳密な大学学部レベルのコースで学ぶ"
+    },
+    "cs": {
+      "name": "Lineární algebra",
+      "description": "Osvojte si vektory, matice, determinanty, vlastní čísla a lineární zobrazení v náročném univerzitním kurzu"
+    },
+    "hi": {
+      "name": "रैखिक बीजगणित",
+      "description": "एक कठोर स्नातक पाठ्यक्रम में सदिशों, आव्यूहों, सारणिकों, अभिलाक्षणिक मानों और रैखिक रूपांतरणों में निपुणता प्राप्त करें"
+    },
+    "ar": {
+      "name": "الجبر الخطي",
+      "description": "أتقن المتجهات والمصفوفات والمحدّدات والقيم الذاتية والتحويلات الخطية في مقرر جامعي صارم"
+    }
+  },
+  "category": "Mathematics",
+  "iconEmoji": "🔢",
+  "iconImage": "assets/roadmaps/icons/linear-algebra.png",
+  "estimatedHours": 15,
+  "difficulty": "Intermediate",
+  "tags": [
+    "linear algebra",
+    "mathematics",
+    "vectors",
+    "matrices",
+    "eigenvalues",
+    "determinants",
+    "linear transformations",
+    "math",
+    "STEM"
+  ],
+  "sections": [
+    {
+      "id": "vectors-vector-spaces",
+      "translations": {
+        "en": {
+          "name": "Vectors & Vector Spaces",
+          "description": "Build a solid foundation in vectors, vector operations, and the abstract concept of vector spaces and subspaces"
+        },
+        "ru": {
+          "name": "Векторы и векторные пространства",
+          "description": "Заложите прочный фундамент в области векторов, векторных операций и абстрактного понятия векторных пространств и подпространств"
+        },
+        "zh": {
+          "name": "向量与向量空间",
+          "description": "在向量、向量运算以及向量空间与子空间的抽象概念方面打下坚实基础"
+        },
+        "es": {
+          "name": "Vectores y espacios vectoriales",
+          "description": "Construya una base sólida en vectores, operaciones vectoriales y el concepto abstracto de espacios y subespacios vectoriales"
+        },
+        "de": {
+          "name": "Vektoren und Vektorräume",
+          "description": "Bauen Sie ein solides Fundament in Vektoren, Vektoroperationen und dem abstrakten Konzept der Vektorräume und Unterräume auf"
+        },
+        "fr": {
+          "name": "Vecteurs et espaces vectoriels",
+          "description": "Étudiez les vecteurs, les opérations vectorielles et la structure des espaces vectoriels"
+        },
+        "ja": {
+          "name": "ベクトルとベクトル空間",
+          "description": "ベクトル、ベクトル演算、ベクトル空間と部分空間の抽象的な概念の基礎を築く"
+        },
+        "cs": {
+          "name": "Vektory a vektorové prostory",
+          "description": "Vybudujte si pevný základ v oblasti vektorů, vektorových operací a abstraktního pojmu vektorových prostorů a podprostorů"
+        },
+        "hi": {
+          "name": "सदिश और सदिश समष्टि",
+          "description": "सदिशों, सदिश संक्रियाओं और सदिश समष्टियों तथा उपसमष्टियों की अमूर्त अवधारणा में ठोस नींव बनाएँ"
+        },
+        "ar": {
+          "name": "المتجهات وفضاءات المتجهات",
+          "description": "ابنِ أساسًا متينًا في المتجهات وعملياتها والمفهوم المجرد لفضاءات المتجهات والفضاءات الجزئية"
+        }
+      },
+      "orderIndex": 0,
+      "subtopics": [
+        {
+          "id": "vectors-rn",
+          "translations": {
+            "en": {
+              "name": "Vectors in Rⁿ",
+              "description": "Define vectors in two and three dimensions, extend to Rⁿ, and perform addition, scalar multiplication, and geometric interpretation",
+              "keyConcepts": [
+                "vector definition",
+                "vector addition",
+                "scalar multiplication",
+                "magnitude",
+                "unit vectors"
+              ]
+            },
+            "ru": {
+              "name": "Векторы в Rⁿ",
+              "description": "Определите векторы на плоскости и в пространстве, обобщите на Rⁿ и выполняйте сложение, умножение на скаляр и геометрическую интерпретацию",
+              "keyConcepts": [
+                "определение вектора",
+                "сложение векторов",
+                "умножение на скаляр",
+                "модуль вектора",
+                "единичные векторы"
+              ]
+            },
+            "zh": {
+              "name": "Rⁿ 中的向量",
+              "description": "定义二维和三维向量，推广到 Rⁿ，并进行加法、标量乘法和几何解释",
+              "keyConcepts": [
+                "向量定义",
+                "向量加法",
+                "标量乘法",
+                "模",
+                "单位向量"
+              ]
+            },
+            "es": {
+              "name": "Vectores en Rⁿ",
+              "description": "Defina vectores en dos y tres dimensiones, extienda a Rⁿ y realice suma, multiplicación por escalar e interpretación geométrica",
+              "keyConcepts": [
+                "definición de vector",
+                "suma de vectores",
+                "multiplicación escalar",
+                "magnitud",
+                "vectores unitarios"
+              ]
+            },
+            "de": {
+              "name": "Vektoren im Rⁿ",
+              "description": "Definieren Sie Vektoren im n-dimensionalen Raum, führen Sie Vektoraddition und Skalarmultiplikation durch und visualisieren Sie geometrische Zusammenhänge in R² und R³",
+              "keyConcepts": [
+                "Vektordefinition",
+                "Vektoraddition",
+                "Skalarmultiplikation",
+                "Betrag",
+                "Einheitsvektoren"
+              ]
+            },
+            "fr": {
+              "name": "Vecteurs dans Rⁿ",
+              "description": "Explorez les vecteurs dans l'espace euclidien à n dimensions et les opérations fondamentales",
+              "keyConcepts": [
+                "définition de vecteur",
+                "addition de vecteurs",
+                "multiplication scalaire",
+                "norme",
+                "vecteurs unitaires"
+              ]
+            },
+            "ja": {
+              "name": "Rⁿのベクトル",
+              "description": "n次元ユークリッド空間におけるベクトルの定義と幾何学的解釈を学ぶ",
+              "keyConcepts": [
+                "ベクトルの定義",
+                "ベクトルの加法",
+                "スカラー倍",
+                "大きさ",
+                "単位ベクトル"
+              ]
+            },
+            "cs": {
+              "name": "Vektory v Rⁿ",
+              "description": "Definujte vektory ve dvou a třech rozměrech, zobecněte na Rⁿ a provádějte sčítání, násobení skalárem a geometrickou interpretaci",
+              "keyConcepts": [
+                "definice vektoru",
+                "sčítání vektorů",
+                "skalární násobení",
+                "velikost",
+                "jednotkové vektory"
+              ]
+            },
+            "hi": {
+              "name": "Rⁿ में सदिश",
+              "description": "दो और तीन विमाओं में सदिशों को परिभाषित करें, Rⁿ तक विस्तारित करें, और योग, अदिश गुणन और ज्यामितीय व्याख्या करें",
+              "keyConcepts": [
+                "सदिश परिभाषा",
+                "सदिश योग",
+                "अदिश गुणन",
+                "परिमाण",
+                "एकक सदिश"
+              ]
+            },
+            "ar": {
+              "name": "المتجهات في الفضاء Rⁿ",
+              "description": "فهم المتجهات في الفضاءات n-البعدية وعملياتها الأساسية من الجمع والضرب بعدد حقيقي",
+              "keyConcepts": [
+                "تعريف المتجه",
+                "جمع المتجهات",
+                "الضرب القياسي",
+                "المقدار",
+                "متجهات الوحدة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "vector definition",
+            "vector addition",
+            "scalar multiplication",
+            "magnitude",
+            "unit vectors"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "dot-cross-product",
+          "translations": {
+            "en": {
+              "name": "Dot Product & Cross Product",
+              "description": "Compute dot and cross products, understand orthogonality, projections, and the geometric meaning of each operation",
+              "keyConcepts": [
+                "dot product",
+                "cross product",
+                "orthogonality",
+                "vector projection",
+                "angle between vectors"
+              ]
+            },
+            "ru": {
+              "name": "Скалярное и векторное произведение",
+              "description": "Вычисляйте скалярное и векторное произведения, поймите ортогональность, проекции и геометрический смысл каждой операции",
+              "keyConcepts": [
+                "скалярное произведение",
+                "векторное произведение",
+                "ортогональность",
+                "проекция вектора",
+                "угол между векторами"
+              ]
+            },
+            "zh": {
+              "name": "点积与叉积",
+              "description": "计算点积和叉积，理解正交性、投影以及每种运算的几何意义",
+              "keyConcepts": [
+                "点积",
+                "叉积",
+                "正交性",
+                "向量投影",
+                "向量间夹角"
+              ]
+            },
+            "es": {
+              "name": "Producto punto y producto cruz",
+              "description": "Calcule productos punto y cruz, comprenda la ortogonalidad, las proyecciones y el significado geométrico de cada operación",
+              "keyConcepts": [
+                "producto escalar",
+                "producto vectorial",
+                "ortogonalidad",
+                "proyección vectorial",
+                "ángulo entre vectores"
+              ]
+            },
+            "de": {
+              "name": "Skalarprodukt und Kreuzprodukt",
+              "description": "Berechnen Sie Skalar- und Kreuzprodukte, bestimmen Sie Winkel und Flächen und verstehen Sie die geometrische Bedeutung dieser Operationen",
+              "keyConcepts": [
+                "Skalarprodukt",
+                "Kreuzprodukt",
+                "Orthogonalität",
+                "Vektorprojektion",
+                "Winkel zwischen Vektoren"
+              ]
+            },
+            "fr": {
+              "name": "Produit scalaire et produit vectoriel",
+              "description": "Calculez et interprétez géométriquement le produit scalaire et le produit vectoriel",
+              "keyConcepts": [
+                "produit scalaire",
+                "produit vectoriel",
+                "orthogonalité",
+                "projection vectorielle",
+                "angle entre vecteurs"
+              ]
+            },
+            "ja": {
+              "name": "内積と外積",
+              "description": "内積と外積の定義、計算方法、幾何学的意味を理解する",
+              "keyConcepts": [
+                "内積",
+                "外積",
+                "直交性",
+                "ベクトル射影",
+                "ベクトル間の角度"
+              ]
+            },
+            "cs": {
+              "name": "Skalární a vektorový součin",
+              "description": "Vypočtěte skalární a vektorový součin, pochopte ortogonalitu, projekce a geometrický význam každé operace",
+              "keyConcepts": [
+                "skalární součin",
+                "vektorový součin",
+                "ortogonalita",
+                "projekce vektoru",
+                "úhel mezi vektory"
+              ]
+            },
+            "hi": {
+              "name": "बिंदु गुणनफल और सदिश गुणनफल",
+              "description": "बिंदु और सदिश गुणनफलों की गणना करें, लंबत्व, प्रक्षेपण और प्रत्येक संक्रिया के ज्यामितीय अर्थ को समझें",
+              "keyConcepts": [
+                "अदिश गुणनफल",
+                "सदिश गुणनफल",
+                "लंबवत्ता",
+                "सदिश प्रक्षेप",
+                "सदिशों के बीच कोण"
+              ]
+            },
+            "ar": {
+              "name": "الجداء النقطي والجداء الاتجاهي",
+              "description": "حساب الجداء النقطي والاتجاهي وتطبيقاتهما في إيجاد الزوايا والمساحات والحجوم",
+              "keyConcepts": [
+                "الجداء النقطي",
+                "الجداء الاتجاهي",
+                "التعامد",
+                "إسقاط المتجه",
+                "الزاوية بين المتجهات"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "dot product",
+            "cross product",
+            "orthogonality",
+            "vector projection",
+            "angle between vectors"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "span-linear-independence",
+          "translations": {
+            "en": {
+              "name": "Span & Linear Independence",
+              "description": "Determine whether a set of vectors spans a space and test for linear independence and dependence",
+              "keyConcepts": [
+                "span",
+                "linear independence",
+                "linear dependence",
+                "linear combination",
+                "trivial solution"
+              ]
+            },
+            "ru": {
+              "name": "Линейная оболочка и линейная независимость",
+              "description": "Определите, порождает ли множество векторов пространство, и проверьте линейную независимость и зависимость",
+              "keyConcepts": [
+                "линейная оболочка",
+                "линейная независимость",
+                "линейная зависимость",
+                "линейная комбинация",
+                "тривиальное решение"
+              ]
+            },
+            "zh": {
+              "name": "张成与线性无关性",
+              "description": "判断一组向量是否张成一个空间，并检验线性无关性和线性相关性",
+              "keyConcepts": [
+                "张成空间",
+                "线性无关",
+                "线性相关",
+                "线性组合",
+                "平凡解"
+              ]
+            },
+            "es": {
+              "name": "Espacio generado e independencia lineal",
+              "description": "Determine si un conjunto de vectores genera un espacio y verifique la independencia y dependencia lineales",
+              "keyConcepts": [
+                "espacio generado",
+                "independencia lineal",
+                "dependencia lineal",
+                "combinación lineal",
+                "solución trivial"
+              ]
+            },
+            "de": {
+              "name": "Erzeugnis und lineare Unabhängigkeit",
+              "description": "Verstehen Sie, was es bedeutet, dass Vektoren einen Raum aufspannen, und bestimmen Sie, ob eine Menge von Vektoren linear unabhängig ist",
+              "keyConcepts": [
+                "Spann",
+                "lineare Unabhängigkeit",
+                "lineare Abhängigkeit",
+                "Linearkombination",
+                "triviale Lösung"
+              ]
+            },
+            "fr": {
+              "name": "Engendrement et indépendance linéaire",
+              "description": "Comprenez les notions d'engendrement d'un ensemble de vecteurs et d'indépendance linéaire",
+              "keyConcepts": [
+                "espace engendré",
+                "indépendance linéaire",
+                "dépendance linéaire",
+                "combinaison linéaire",
+                "solution triviale"
+              ]
+            },
+            "ja": {
+              "name": "生成空間と線形独立",
+              "description": "線形結合、生成空間、線形独立・従属の概念と判定法を学ぶ",
+              "keyConcepts": [
+                "生成空間",
+                "線形独立",
+                "線形従属",
+                "線形結合",
+                "自明な解"
+              ]
+            },
+            "cs": {
+              "name": "Lineární obal a lineární nezávislost",
+              "description": "Určete, zda množina vektorů generuje prostor, a testujte lineární nezávislost a závislost",
+              "keyConcepts": [
+                "lineární obal",
+                "lineární nezávislost",
+                "lineární závislost",
+                "lineární kombinace",
+                "triviální řešení"
+              ]
+            },
+            "hi": {
+              "name": "विस्तार और रैखिक स्वतंत्रता",
+              "description": "निर्धारित करें कि सदिशों का समुच्चय किसी समष्टि को विस्तारित करता है या नहीं और रैखिक स्वतंत्रता तथा निर्भरता का परीक्षण करें",
+              "keyConcepts": [
+                "विस्तार",
+                "रैखिक स्वतंत्रता",
+                "रैखिक आश्रयता",
+                "रैखिक संयोजन",
+                "तुच्छ हल"
+              ]
+            },
+            "ar": {
+              "name": "المدى والاستقلال الخطي",
+              "description": "فهم مفهوم المدى الخطي لمجموعة متجهات والتمييز بين المجموعات المستقلة والتابعة خطياً",
+              "keyConcepts": [
+                "الفضاء المولّد",
+                "الاستقلال الخطي",
+                "التبعية الخطية",
+                "التركيبة الخطية",
+                "الحل البديهي"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "span",
+            "linear independence",
+            "linear dependence",
+            "linear combination",
+            "trivial solution"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "basis-dimension",
+          "translations": {
+            "en": {
+              "name": "Basis & Dimension",
+              "description": "Understand the concept of a basis for a vector space, compute dimension, and work with coordinate vectors",
+              "keyConcepts": [
+                "basis",
+                "dimension",
+                "standard basis",
+                "coordinate vector",
+                "change of basis"
+              ]
+            },
+            "ru": {
+              "name": "Базис и размерность",
+              "description": "Поймите понятие базиса векторного пространства, вычисляйте размерность и работайте с координатными векторами",
+              "keyConcepts": [
+                "базис",
+                "размерность",
+                "стандартный базис",
+                "координатный вектор",
+                "замена базиса"
+              ]
+            },
+            "zh": {
+              "name": "基与维数",
+              "description": "理解向量空间基的概念，计算维数，并使用坐标向量",
+              "keyConcepts": [
+                "基",
+                "维数",
+                "标准基",
+                "坐标向量",
+                "基变换"
+              ]
+            },
+            "es": {
+              "name": "Base y dimensión",
+              "description": "Comprenda el concepto de base de un espacio vectorial, calcule la dimensión y trabaje con vectores coordenados",
+              "keyConcepts": [
+                "base",
+                "dimensión",
+                "base estándar",
+                "vector de coordenadas",
+                "cambio de base"
+              ]
+            },
+            "de": {
+              "name": "Basis und Dimension",
+              "description": "Definieren Sie Basis und Dimension eines Vektorraums und verstehen Sie, wie eine Basis ein Koordinatensystem für den Raum liefert",
+              "keyConcepts": [
+                "Basis",
+                "Dimension",
+                "Standardbasis",
+                "Koordinatenvektor",
+                "Basiswechsel"
+              ]
+            },
+            "fr": {
+              "name": "Base et dimension",
+              "description": "Étudiez les concepts de base d'un espace vectoriel et de dimension",
+              "keyConcepts": [
+                "base",
+                "dimension",
+                "base canonique",
+                "vecteur de coordonnées",
+                "changement de base"
+              ]
+            },
+            "ja": {
+              "name": "基底と次元",
+              "description": "ベクトル空間の基底の定義と次元の計算方法を学ぶ",
+              "keyConcepts": [
+                "基底",
+                "次元",
+                "標準基底",
+                "座標ベクトル",
+                "基底の変換"
+              ]
+            },
+            "cs": {
+              "name": "Báze a dimenze",
+              "description": "Pochopte pojem báze vektorového prostoru, vypočtěte dimenzi a pracujte se souřadnicovými vektory",
+              "keyConcepts": [
+                "báze",
+                "dimenze",
+                "standardní báze",
+                "souřadnicový vektor",
+                "změna báze"
+              ]
+            },
+            "hi": {
+              "name": "आधार और विमा",
+              "description": "सदिश समष्टि के लिए आधार की अवधारणा समझें, विमा की गणना करें, और निर्देशांक सदिशों के साथ कार्य करें",
+              "keyConcepts": [
+                "आधार",
+                "विमा",
+                "मानक आधार",
+                "निर्देशांक सदिश",
+                "आधार परिवर्तन"
+              ]
+            },
+            "ar": {
+              "name": "الأساس والبُعد",
+              "description": "فهم مفهوم الأساس لفضاء متجهي وحساب بُعده كعدد عناصر أي أساس",
+              "keyConcepts": [
+                "الأساس",
+                "البُعد",
+                "الأساس القياسي",
+                "متجه الإحداثيات",
+                "تغيير الأساس"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "basis",
+            "dimension",
+            "standard basis",
+            "coordinate vector",
+            "change of basis"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "subspaces",
+          "translations": {
+            "en": {
+              "name": "Subspaces",
+              "description": "Identify and verify subspaces, including the null space, column space, and row space of a matrix",
+              "keyConcepts": [
+                "subspace definition",
+                "null space",
+                "column space",
+                "row space",
+                "subspace test"
+              ]
+            },
+            "ru": {
+              "name": "Подпространства",
+              "description": "Определяйте и проверяйте подпространства, включая ядро, столбцовое и строковое пространства матрицы",
+              "keyConcepts": [
+                "определение подпространства",
+                "нуль-пространство",
+                "столбцовое пространство",
+                "строковое пространство",
+                "критерий подпространства"
+              ]
+            },
+            "zh": {
+              "name": "子空间",
+              "description": "识别和验证子空间，包括矩阵的零空间、列空间和行空间",
+              "keyConcepts": [
+                "子空间定义",
+                "零空间",
+                "列空间",
+                "行空间",
+                "子空间判定"
+              ]
+            },
+            "es": {
+              "name": "Subespacios",
+              "description": "Identifique y verifique subespacios, incluyendo el espacio nulo, el espacio columna y el espacio fila de una matriz",
+              "keyConcepts": [
+                "definición de subespacio",
+                "espacio nulo",
+                "espacio columna",
+                "espacio fila",
+                "prueba de subespacio"
+              ]
+            },
+            "de": {
+              "name": "Unterräume",
+              "description": "Identifizieren und überprüfen Sie Unterräume und verstehen Sie Spaltenraum, Nullraum und Zeilenraum einer Matrix als zentrale Unterräume",
+              "keyConcepts": [
+                "Unterraumdefinition",
+                "Nullraum",
+                "Spaltenraum",
+                "Zeilenraum",
+                "Unterraumtest"
+              ]
+            },
+            "fr": {
+              "name": "Sous-espaces",
+              "description": "Identifiez et analysez les sous-espaces vectoriels et leurs propriétés",
+              "keyConcepts": [
+                "définition de sous-espace",
+                "noyau",
+                "espace des colonnes",
+                "espace des lignes",
+                "test de sous-espace"
+              ]
+            },
+            "ja": {
+              "name": "部分空間",
+              "description": "ベクトル空間の部分空間の定義と判定法を理解する",
+              "keyConcepts": [
+                "部分空間の定義",
+                "零空間",
+                "列空間",
+                "行空間",
+                "部分空間の判定"
+              ]
+            },
+            "cs": {
+              "name": "Podprostory",
+              "description": "Identifikujte a ověřte podprostory, včetně jádra, sloupcového a řádkového prostoru matice",
+              "keyConcepts": [
+                "definice podprostoru",
+                "nulový prostor",
+                "sloupcový prostor",
+                "řádkový prostor",
+                "test podprostoru"
+              ]
+            },
+            "hi": {
+              "name": "उपसमष्टि",
+              "description": "उपसमष्टियों की पहचान करें और सत्यापित करें, जिसमें किसी आव्यूह की शून्य समष्टि, स्तंभ समष्टि और पंक्ति समष्टि शामिल हैं",
+              "keyConcepts": [
+                "उपसमष्टि परिभाषा",
+                "शून्य समष्टि",
+                "स्तंभ समष्टि",
+                "पंक्ति समष्टि",
+                "उपसमष्टि परीक्षण"
+              ]
+            },
+            "ar": {
+              "name": "الفضاءات الجزئية",
+              "description": "تعريف الفضاءات الجزئية والتحقق من شروطها وإيجاد أمثلة في فضاءات Rⁿ",
+              "keyConcepts": [
+                "تعريف الفضاء الجزئي",
+                "الفضاء الصفري",
+                "فضاء الأعمدة",
+                "فضاء الصفوف",
+                "اختبار الفضاء الجزئي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "subspace definition",
+            "null space",
+            "column space",
+            "row space",
+            "subspace test"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "matrices-matrix-operations",
+      "translations": {
+        "en": {
+          "name": "Matrices & Matrix Operations",
+          "description": "Master matrix arithmetic, special matrix types, and row reduction as a fundamental computational tool"
+        },
+        "ru": {
+          "name": "Матрицы и матричные операции",
+          "description": "Освойте матричную арифметику, специальные типы матриц и метод Гаусса как основной вычислительный инструмент"
+        },
+        "zh": {
+          "name": "矩阵与矩阵运算",
+          "description": "掌握矩阵运算、特殊矩阵类型以及行化简这一基本计算工具"
+        },
+        "es": {
+          "name": "Matrices y operaciones matriciales",
+          "description": "Domine la aritmética matricial, los tipos especiales de matrices y la reducción por filas como herramienta computacional fundamental"
+        },
+        "de": {
+          "name": "Matrizen und Matrizenoperationen",
+          "description": "Arbeiten Sie mit Matrizen als zentrale Objekte der linearen Algebra und beherrschen Sie Matrizenrechnung, spezielle Matrixtypen und Inversion"
+        },
+        "fr": {
+          "name": "Matrices et opérations matricielles",
+          "description": "Maîtrisez les opérations fondamentales sur les matrices et leurs propriétés algébriques"
+        },
+        "ja": {
+          "name": "行列と行列演算",
+          "description": "行列の加法・乗法、特殊行列、行基本変形、逆行列を学ぶ"
+        },
+        "cs": {
+          "name": "Matice a maticové operace",
+          "description": "Osvojte si maticovou aritmetiku, speciální typy matic a řádkovou redukci jako základní výpočetní nástroj"
+        },
+        "hi": {
+          "name": "आव्यूह और आव्यूह संक्रियाएँ",
+          "description": "आव्यूह अंकगणित, विशेष आव्यूह प्रकारों और एक मूलभूत संगणनात्मक उपकरण के रूप में पंक्ति संक्षेपण में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "المصفوفات وعملياتها",
+          "description": "دراسة المصفوفات وأنواعها الخاصة وعمليات الجمع والضرب والاختزال الصفي والمصفوفات العكسية"
+        }
+      },
+      "orderIndex": 1,
+      "subtopics": [
+        {
+          "id": "matrix-arithmetic",
+          "translations": {
+            "en": {
+              "name": "Matrix Addition & Multiplication",
+              "description": "Perform matrix addition, scalar multiplication, and matrix multiplication, and understand their properties and constraints",
+              "keyConcepts": [
+                "matrix addition",
+                "matrix multiplication",
+                "scalar multiplication",
+                "non-commutativity",
+                "conformable matrices"
+              ]
+            },
+            "ru": {
+              "name": "Сложение и умножение матриц",
+              "description": "Выполняйте сложение матриц, умножение на скаляр и матричное умножение, поймите их свойства и ограничения",
+              "keyConcepts": [
+                "сложение матриц",
+                "умножение матриц",
+                "умножение на скаляр",
+                "некоммутативность",
+                "согласованные матрицы"
+              ]
+            },
+            "zh": {
+              "name": "矩阵加法与乘法",
+              "description": "进行矩阵加法、标量乘法和矩阵乘法，理解其性质和约束条件",
+              "keyConcepts": [
+                "矩阵加法",
+                "矩阵乘法",
+                "标量乘法",
+                "非交换性",
+                "可相乘矩阵"
+              ]
+            },
+            "es": {
+              "name": "Suma y multiplicación de matrices",
+              "description": "Realice suma de matrices, multiplicación por escalar y multiplicación matricial, y comprenda sus propiedades y restricciones",
+              "keyConcepts": [
+                "suma de matrices",
+                "multiplicación de matrices",
+                "multiplicación escalar",
+                "no conmutatividad",
+                "matrices conformes"
+              ]
+            },
+            "de": {
+              "name": "Matrizenaddition und -multiplikation",
+              "description": "Führen Sie Addition, Skalarmultiplikation und Matrizenmultiplikation durch und verstehen Sie deren algebraische Eigenschaften und Einschränkungen",
+              "keyConcepts": [
+                "Matrizenaddition",
+                "Matrizenmultiplikation",
+                "Skalarmultiplikation",
+                "Nichtkommutativität",
+                "konforme Matrizen"
+              ]
+            },
+            "fr": {
+              "name": "Addition et multiplication de matrices",
+              "description": "Apprenez les règles de l'addition et de la multiplication matricielle et leurs propriétés",
+              "keyConcepts": [
+                "addition de matrices",
+                "multiplication de matrices",
+                "multiplication scalaire",
+                "non-commutativité",
+                "matrices conformes"
+              ]
+            },
+            "ja": {
+              "name": "行列の加法と乗法",
+              "description": "行列の加法、スカラー倍、行列の積の定義と計算を学ぶ",
+              "keyConcepts": [
+                "行列の加法",
+                "行列の乗法",
+                "スカラー倍",
+                "非可換性",
+                "積が定義できる行列"
+              ]
+            },
+            "cs": {
+              "name": "Sčítání a násobení matic",
+              "description": "Provádějte sčítání matic, násobení skalárem a násobení matic a pochopte jejich vlastnosti a omezení",
+              "keyConcepts": [
+                "sčítání matic",
+                "násobení matic",
+                "skalární násobení",
+                "nekomutativnost",
+                "konformní matice"
+              ]
+            },
+            "hi": {
+              "name": "आव्यूह योग और गुणन",
+              "description": "आव्यूह योग, अदिश गुणन और आव्यूह गुणन करें, और उनके गुणों तथा प्रतिबंधों को समझें",
+              "keyConcepts": [
+                "आव्यूह योग",
+                "आव्यूह गुणन",
+                "अदिश गुणन",
+                "अक्रमविनिमेयता",
+                "संगत आव्यूह"
+              ]
+            },
+            "ar": {
+              "name": "جمع المصفوفات وضربها",
+              "description": "إتقان عمليات جمع المصفوفات وضربها وخصائصها الجبرية والفروق عن ضرب الأعداد",
+              "keyConcepts": [
+                "جمع المصفوفات",
+                "ضرب المصفوفات",
+                "الضرب القياسي",
+                "عدم التبادلية",
+                "المصفوفات المتوافقة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "matrix addition",
+            "matrix multiplication",
+            "scalar multiplication",
+            "non-commutativity",
+            "conformable matrices"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "special-matrices",
+          "translations": {
+            "en": {
+              "name": "Special Matrix Types",
+              "description": "Identify and work with identity, diagonal, symmetric, triangular, and sparse matrices",
+              "keyConcepts": [
+                "identity matrix",
+                "diagonal matrix",
+                "symmetric matrix",
+                "triangular matrix",
+                "transpose"
+              ]
+            },
+            "ru": {
+              "name": "Специальные типы матриц",
+              "description": "Определяйте и работайте с единичными, диагональными, симметричными, треугольными и разреженными матрицами",
+              "keyConcepts": [
+                "единичная матрица",
+                "диагональная матрица",
+                "симметричная матрица",
+                "треугольная матрица",
+                "транспонирование"
+              ]
+            },
+            "zh": {
+              "name": "特殊矩阵类型",
+              "description": "识别并使用单位矩阵、对角矩阵、对称矩阵、三角矩阵和稀疏矩阵",
+              "keyConcepts": [
+                "单位矩阵",
+                "对角矩阵",
+                "对称矩阵",
+                "三角矩阵",
+                "转置"
+              ]
+            },
+            "es": {
+              "name": "Tipos especiales de matrices",
+              "description": "Identifique y trabaje con matrices identidad, diagonales, simétricas, triangulares y dispersas",
+              "keyConcepts": [
+                "matriz identidad",
+                "matriz diagonal",
+                "matriz simétrica",
+                "matriz triangular",
+                "transpuesta"
+              ]
+            },
+            "de": {
+              "name": "Spezielle Matrixtypen",
+              "description": "Identifizieren und arbeiten Sie mit symmetrischen, diagonalen, Dreiecks- und orthogonalen Matrizen und ihren besonderen Eigenschaften",
+              "keyConcepts": [
+                "Einheitsmatrix",
+                "Diagonalmatrix",
+                "symmetrische Matrix",
+                "Dreiecksmatrix",
+                "Transponierte"
+              ]
+            },
+            "fr": {
+              "name": "Types de matrices spéciales",
+              "description": "Découvrez les matrices identité, diagonales, symétriques, triangulaires et orthogonales",
+              "keyConcepts": [
+                "matrice identité",
+                "matrice diagonale",
+                "matrice symétrique",
+                "matrice triangulaire",
+                "transposée"
+              ]
+            },
+            "ja": {
+              "name": "特殊な行列の種類",
+              "description": "対称行列、対角行列、単位行列、直交行列などの性質を学ぶ",
+              "keyConcepts": [
+                "単位行列",
+                "対角行列",
+                "対称行列",
+                "三角行列",
+                "転置"
+              ]
+            },
+            "cs": {
+              "name": "Speciální typy matic",
+              "description": "Identifikujte a pracujte s jednotkovými, diagonálními, symetrickými, trojúhelníkovými a řídkými maticemi",
+              "keyConcepts": [
+                "jednotková matice",
+                "diagonální matice",
+                "symetrická matice",
+                "trojúhelníková matice",
+                "transpozice"
+              ]
+            },
+            "hi": {
+              "name": "विशेष आव्यूह प्रकार",
+              "description": "तत्समक, विकर्ण, सममित, त्रिभुजाकार और विरल आव्यूहों की पहचान करें और उनके साथ कार्य करें",
+              "keyConcepts": [
+                "तत्समक आव्यूह",
+                "विकर्ण आव्यूह",
+                "सममित आव्यूह",
+                "त्रिभुजाकार आव्यूह",
+                "परिवर्त"
+              ]
+            },
+            "ar": {
+              "name": "أنواع المصفوفات الخاصة",
+              "description": "دراسة المصفوفات الخاصة: المربعة والقطرية والوحدة والمتماثلة والمثلثية وخصائص كل منها",
+              "keyConcepts": [
+                "مصفوفة الوحدة",
+                "المصفوفة القطرية",
+                "المصفوفة المتماثلة",
+                "المصفوفة المثلثية",
+                "المنقولة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "identity matrix",
+            "diagonal matrix",
+            "symmetric matrix",
+            "triangular matrix",
+            "transpose"
+          ],
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "row-reduction",
+          "translations": {
+            "en": {
+              "name": "Row Reduction & Echelon Forms",
+              "description": "Transform matrices to row echelon and reduced row echelon form using elementary row operations",
+              "keyConcepts": [
+                "elementary row operations",
+                "row echelon form",
+                "reduced row echelon form",
+                "Gaussian elimination",
+                "pivot positions"
+              ]
+            },
+            "ru": {
+              "name": "Метод Гаусса и ступенчатые формы",
+              "description": "Приводите матрицы к ступенчатой и приведённой ступенчатой форме с помощью элементарных преобразований строк",
+              "keyConcepts": [
+                "элементарные строковые операции",
+                "ступенчатая форма",
+                "приведённая ступенчатая форма",
+                "метод Гаусса",
+                "ведущие позиции"
+              ]
+            },
+            "zh": {
+              "name": "行化简与阶梯形",
+              "description": "使用初等行变换将矩阵变换为行阶梯形和行最简阶梯形",
+              "keyConcepts": [
+                "初等行变换",
+                "行阶梯形",
+                "简化行阶梯形",
+                "高斯消元法",
+                "主元位置"
+              ]
+            },
+            "es": {
+              "name": "Reducción por filas y formas escalonadas",
+              "description": "Transforme matrices a la forma escalonada y escalonada reducida usando operaciones elementales de fila",
+              "keyConcepts": [
+                "operaciones elementales de fila",
+                "forma escalonada",
+                "forma escalonada reducida",
+                "eliminación de Gauss",
+                "posiciones pivote"
+              ]
+            },
+            "de": {
+              "name": "Zeilenreduktion und Stufenformen",
+              "description": "Beherrschen Sie die Zeilenreduktion zur Zeilenstufenform und reduzierten Zeilenstufenform als grundlegende Berechnungstechnik der linearen Algebra",
+              "keyConcepts": [
+                "elementare Zeilenumformungen",
+                "Zeilenstufenform",
+                "reduzierte Zeilenstufenform",
+                "Gauß-Elimination",
+                "Pivotpositionen"
+              ]
+            },
+            "fr": {
+              "name": "Réduction par lignes et formes échelonnées",
+              "description": "Appliquez les opérations élémentaires sur les lignes pour obtenir les formes échelonnée et échelonnée réduite",
+              "keyConcepts": [
+                "opérations élémentaires sur les lignes",
+                "forme échelonnée",
+                "forme échelonnée réduite",
+                "élimination de Gauss",
+                "positions de pivot"
+              ]
+            },
+            "ja": {
+              "name": "行基本変形と階段形",
+              "description": "行階段形と被約行階段形への変換の手順を学ぶ",
+              "keyConcepts": [
+                "行基本変形",
+                "行階段形",
+                "簡約行階段形",
+                "ガウスの消去法",
+                "ピボット位置"
+              ]
+            },
+            "cs": {
+              "name": "Řádková redukce a stupňové tvary",
+              "description": "Převeďte matice na řádkový stupňový a redukovaný řádkový stupňový tvar pomocí elementárních řádkových operací",
+              "keyConcepts": [
+                "elementární řádkové operace",
+                "řádkový stupňovitý tvar",
+                "redukovaný řádkový stupňovitý tvar",
+                "Gaussova eliminace",
+                "pivotní pozice"
+              ]
+            },
+            "hi": {
+              "name": "पंक्ति संक्षेपण और सोपान रूप",
+              "description": "प्रारंभिक पंक्ति संक्रियाओं का उपयोग करके आव्यूहों को पंक्ति सोपान और संक्षेपित पंक्ति सोपान रूप में रूपांतरित करें",
+              "keyConcepts": [
+                "प्रारंभिक पंक्ति संक्रियाएँ",
+                "पंक्ति सोपान रूप",
+                "लघुकृत पंक्ति सोपान रूप",
+                "गाउस विलोपन",
+                "धुरी स्थान"
+              ]
+            },
+            "ar": {
+              "name": "الاختزال الصفي والصيغ المدرّجة",
+              "description": "تطبيق العمليات الصفية الأولية لتحويل المصفوفات إلى الصيغة المدرّجة والمدرّجة المختزلة",
+              "keyConcepts": [
+                "العمليات الأولية على الصفوف",
+                "الشكل المدرّج",
+                "الشكل المدرّج المختزل",
+                "حذف غاوس",
+                "مواقع المحور"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "elementary row operations",
+            "row echelon form",
+            "reduced row echelon form",
+            "Gaussian elimination",
+            "pivot positions"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "matrix-inverse",
+          "translations": {
+            "en": {
+              "name": "Matrix Inverses",
+              "description": "Compute the inverse of a matrix using row reduction and the adjugate method, and understand invertibility conditions",
+              "keyConcepts": [
+                "invertible matrix",
+                "inverse computation",
+                "adjugate method",
+                "invertible matrix theorem",
+                "elementary matrices"
+              ]
+            },
+            "ru": {
+              "name": "Обратные матрицы",
+              "description": "Вычисляйте обратную матрицу методом Гаусса и методом присоединённой матрицы, поймите условия обратимости",
+              "keyConcepts": [
+                "обратимая матрица",
+                "вычисление обратной",
+                "метод союзной матрицы",
+                "теорема об обратимой матрице",
+                "элементарные матрицы"
+              ]
+            },
+            "zh": {
+              "name": "逆矩阵",
+              "description": "使用行化简法和伴随矩阵法计算矩阵的逆，理解可逆性条件",
+              "keyConcepts": [
+                "可逆矩阵",
+                "逆矩阵计算",
+                "伴随矩阵法",
+                "可逆矩阵定理",
+                "初等矩阵"
+              ]
+            },
+            "es": {
+              "name": "Matrices inversas",
+              "description": "Calcule la inversa de una matriz usando reducción por filas y el método de la adjunta, y comprenda las condiciones de invertibilidad",
+              "keyConcepts": [
+                "matriz invertible",
+                "cálculo de la inversa",
+                "método de la adjunta",
+                "teorema de la matriz invertible",
+                "matrices elementales"
+              ]
+            },
+            "de": {
+              "name": "Inverse Matrizen",
+              "description": "Berechnen Sie inverse Matrizen, verstehen Sie die Existenzbedingungen und verwenden Sie Inverse zur Lösung von Gleichungssystemen",
+              "keyConcepts": [
+                "invertierbare Matrix",
+                "Berechnung der Inversen",
+                "Adjunktenverfahren",
+                "Satz über invertierbare Matrizen",
+                "Elementarmatrizen"
+              ]
+            },
+            "fr": {
+              "name": "Matrices inverses",
+              "description": "Calculez l'inverse d'une matrice et comprenez ses conditions d'existence et ses applications",
+              "keyConcepts": [
+                "matrice inversible",
+                "calcul de l'inverse",
+                "méthode de la comatrice",
+                "théorème de la matrice inversible",
+                "matrices élémentaires"
+              ]
+            },
+            "ja": {
+              "name": "逆行列",
+              "description": "逆行列の定義、存在条件、掃き出し法による計算を学ぶ",
+              "keyConcepts": [
+                "正則行列",
+                "逆行列の計算",
+                "余因子法",
+                "正則行列の定理",
+                "基本行列"
+              ]
+            },
+            "cs": {
+              "name": "Inverzní matice",
+              "description": "Vypočtěte inverzní matici pomocí řádkové redukce a metody adjungované matice a pochopte podmínky invertibility",
+              "keyConcepts": [
+                "regulární matice",
+                "výpočet inverzní matice",
+                "metoda adjungované matice",
+                "věta o regulární matici",
+                "elementární matice"
+              ]
+            },
+            "hi": {
+              "name": "आव्यूह प्रतिलोम",
+              "description": "पंक्ति संक्षेपण और सहखंडज विधि का उपयोग करके आव्यूह के प्रतिलोम की गणना करें, और प्रतिलोमनीयता की शर्तें समझें",
+              "keyConcepts": [
+                "व्युत्क्रमणीय आव्यूह",
+                "प्रतिलोम गणना",
+                "सहायक आव्यूह विधि",
+                "व्युत्क्रमणीय आव्यूह प्रमेय",
+                "प्रारंभिक आव्यूह"
+              ]
+            },
+            "ar": {
+              "name": "المصفوفات العكسية",
+              "description": "حساب معكوس المصفوفة باستخدام طرق متعددة وفهم شروط وجوده وخصائصه",
+              "keyConcepts": [
+                "المصفوفة القابلة للعكس",
+                "حساب المعكوسة",
+                "طريقة المرافقة",
+                "نظرية المصفوفة القابلة للعكس",
+                "المصفوفات الأولية"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "invertible matrix",
+            "inverse computation",
+            "adjugate method",
+            "invertible matrix theorem",
+            "elementary matrices"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "systems-linear-equations",
+      "translations": {
+        "en": {
+          "name": "Systems of Linear Equations",
+          "description": "Solve systems of linear equations using matrix methods and analyze their solution sets geometrically and algebraically"
+        },
+        "ru": {
+          "name": "Системы линейных уравнений",
+          "description": "Решайте системы линейных уравнений матричными методами и анализируйте множества решений геометрически и алгебраически"
+        },
+        "zh": {
+          "name": "线性方程组",
+          "description": "用矩阵方法求解线性方程组，并从几何和代数角度分析其解集"
+        },
+        "es": {
+          "name": "Sistemas de ecuaciones lineales",
+          "description": "Resuelva sistemas de ecuaciones lineales usando métodos matriciales y analice sus conjuntos de soluciones geométrica y algebraicamente"
+        },
+        "de": {
+          "name": "Lineare Gleichungssysteme",
+          "description": "Lösen Sie Systeme linearer Gleichungen mit verschiedenen Methoden und verstehen Sie die geometrische Interpretation der Lösungsmengen"
+        },
+        "fr": {
+          "name": "Systèmes d'équations linéaires",
+          "description": "Résolvez des systèmes d'équations linéaires à l'aide de méthodes matricielles"
+        },
+        "ja": {
+          "name": "連立一次方程式",
+          "description": "ガウスの消去法、解集合、行列方程式、ランクと退化次数を学ぶ"
+        },
+        "cs": {
+          "name": "Soustavy lineárních rovnic",
+          "description": "Řešte soustavy lineárních rovnic maticovými metodami a analyzujte jejich množiny řešení geometricky i algebraicky"
+        },
+        "hi": {
+          "name": "रैखिक समीकरण निकाय",
+          "description": "आव्यूह विधियों का उपयोग करके रैखिक समीकरण निकायों को हल करें और उनके हल समुच्चयों का ज्यामितीय और बीजगणितीय विश्लेषण करें"
+        },
+        "ar": {
+          "name": "أنظمة المعادلات الخطية",
+          "description": "حل أنظمة المعادلات الخطية باستخدام الحذف الغاوسي والتمثيل المصفوفي وتحليل مجموعات الحلول"
+        }
+      },
+      "orderIndex": 2,
+      "subtopics": [
+        {
+          "id": "gaussian-elimination",
+          "translations": {
+            "en": {
+              "name": "Gaussian Elimination",
+              "description": "Solve systems of linear equations systematically using augmented matrices and Gaussian elimination with back substitution",
+              "keyConcepts": [
+                "augmented matrix",
+                "Gaussian elimination",
+                "back substitution",
+                "free variables",
+                "pivot columns"
+              ]
+            },
+            "ru": {
+              "name": "Метод Гаусса",
+              "description": "Систематически решайте системы линейных уравнений с помощью расширенных матриц и метода Гаусса с обратной подстановкой",
+              "keyConcepts": [
+                "расширенная матрица",
+                "метод Гаусса",
+                "обратная подстановка",
+                "свободные переменные",
+                "ведущие столбцы"
+              ]
+            },
+            "zh": {
+              "name": "高斯消元法",
+              "description": "使用增广矩阵和高斯消元法及回代法系统地求解线性方程组",
+              "keyConcepts": [
+                "增广矩阵",
+                "高斯消元法",
+                "回代",
+                "自由变量",
+                "主元列"
+              ]
+            },
+            "es": {
+              "name": "Eliminación gaussiana",
+              "description": "Resuelva sistemas de ecuaciones lineales sistemáticamente usando matrices aumentadas y eliminación gaussiana con sustitución regresiva",
+              "keyConcepts": [
+                "matriz aumentada",
+                "eliminación de Gauss",
+                "sustitución regresiva",
+                "variables libres",
+                "columnas pivote"
+              ]
+            },
+            "de": {
+              "name": "Gaußsches Eliminationsverfahren",
+              "description": "Beherrschen Sie das Gaußsche Eliminationsverfahren als systematische Methode zur Lösung linearer Gleichungssysteme durch Zeilenumformungen",
+              "keyConcepts": [
+                "erweiterte Matrix",
+                "Gauß-Elimination",
+                "Rückwärtseinsetzen",
+                "freie Variablen",
+                "Pivotspalten"
+              ]
+            },
+            "fr": {
+              "name": "Élimination de Gauss",
+              "description": "Appliquez la méthode d'élimination de Gauss pour résoudre des systèmes d'équations linéaires",
+              "keyConcepts": [
+                "matrice augmentée",
+                "élimination de Gauss",
+                "substitution rétrograde",
+                "variables libres",
+                "colonnes de pivot"
+              ]
+            },
+            "ja": {
+              "name": "ガウスの消去法",
+              "description": "拡大係数行列と行基本変形を用いた連立方程式の系統的な解法を学ぶ",
+              "keyConcepts": [
+                "拡大係数行列",
+                "ガウスの消去法",
+                "後退代入",
+                "自由変数",
+                "ピボット列"
+              ]
+            },
+            "cs": {
+              "name": "Gaussova eliminace",
+              "description": "Systematicky řešte soustavy lineárních rovnic pomocí rozšířených matic a Gaussovy eliminace se zpětnou substitucí",
+              "keyConcepts": [
+                "rozšířená matice",
+                "Gaussova eliminace",
+                "zpětná substituce",
+                "volné proměnné",
+                "pivotní sloupce"
+              ]
+            },
+            "hi": {
+              "name": "गाउसीय विलोपन",
+              "description": "संवर्धित आव्यूहों और पश्च-प्रतिस्थापन के साथ गाउसीय विलोपन का उपयोग करके रैखिक समीकरण निकायों को व्यवस्थित रूप से हल करें",
+              "keyConcepts": [
+                "विस्तारित आव्यूह",
+                "गाउस विलोपन",
+                "पश्च प्रतिस्थापन",
+                "मुक्त चर",
+                "धुरी स्तंभ"
+              ]
+            },
+            "ar": {
+              "name": "الحذف الغاوسي",
+              "description": "تطبيق خوارزمية الحذف الغاوسي والغاوسي-جوردان لحل أنظمة المعادلات الخطية بشكل منهجي",
+              "keyConcepts": [
+                "المصفوفة الموسّعة",
+                "حذف غاوس",
+                "التعويض العكسي",
+                "المتغيرات الحرة",
+                "أعمدة المحور"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "augmented matrix",
+            "Gaussian elimination",
+            "back substitution",
+            "free variables",
+            "pivot columns"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "solution-sets",
+          "translations": {
+            "en": {
+              "name": "Solution Sets & Parametric Form",
+              "description": "Classify systems as consistent or inconsistent, express solutions in parametric vector form, and interpret geometrically",
+              "keyConcepts": [
+                "consistent systems",
+                "inconsistent systems",
+                "parametric vector form",
+                "homogeneous systems",
+                "particular and general solutions"
+              ]
+            },
+            "ru": {
+              "name": "Множества решений и параметрическая форма",
+              "description": "Классифицируйте системы как совместные или несовместные, выражайте решения в параметрической векторной форме и интерпретируйте геометрически",
+              "keyConcepts": [
+                "совместные системы",
+                "несовместные системы",
+                "параметрическая векторная форма",
+                "однородные системы",
+                "частное и общее решения"
+              ]
+            },
+            "zh": {
+              "name": "解集与参数形式",
+              "description": "将方程组分类为相容或不相容，用参数向量形式表示解，并进行几何解释",
+              "keyConcepts": [
+                "相容系统",
+                "不相容系统",
+                "参数向量形式",
+                "齐次系统",
+                "特解与通解"
+              ]
+            },
+            "es": {
+              "name": "Conjuntos de soluciones y forma paramétrica",
+              "description": "Clasifique sistemas como compatibles o incompatibles, exprese soluciones en forma vectorial paramétrica e interprete geométricamente",
+              "keyConcepts": [
+                "sistemas consistentes",
+                "sistemas inconsistentes",
+                "forma vectorial paramétrica",
+                "sistemas homogéneos",
+                "soluciones particular y general"
+              ]
+            },
+            "de": {
+              "name": "Lösungsmengen und parametrische Darstellung",
+              "description": "Drücken Sie Lösungsmengen in parametrischer Vektorform aus und unterscheiden Sie zwischen eindeutigen, unendlich vielen und keinen Lösungen",
+              "keyConcepts": [
+                "konsistente Systeme",
+                "inkonsistente Systeme",
+                "parametrische Vektorform",
+                "homogene Systeme",
+                "partikuläre und allgemeine Lösung"
+              ]
+            },
+            "fr": {
+              "name": "Ensembles de solutions et forme paramétrique",
+              "description": "Décrivez les ensembles de solutions sous forme paramétrique et géométrique",
+              "keyConcepts": [
+                "systèmes compatibles",
+                "systèmes incompatibles",
+                "forme vectorielle paramétrique",
+                "systèmes homogènes",
+                "solutions particulière et générale"
+              ]
+            },
+            "ja": {
+              "name": "解集合とパラメータ表示",
+              "description": "自由変数を含む解のパラメータ表示と解集合の幾何学的解釈を学ぶ",
+              "keyConcepts": [
+                "矛盾のない系",
+                "矛盾する系",
+                "パラメトリックベクトル形式",
+                "同次系",
+                "特殊解と一般解"
+              ]
+            },
+            "cs": {
+              "name": "Množiny řešení a parametrický tvar",
+              "description": "Klasifikujte soustavy jako řešitelné nebo neřešitelné, vyjádřete řešení v parametrickém vektorovém tvaru a interpretujte geometricky",
+              "keyConcepts": [
+                "soustavy s řešením",
+                "soustavy bez řešení",
+                "parametrický vektorový tvar",
+                "homogenní soustavy",
+                "partikulární a obecné řešení"
+              ]
+            },
+            "hi": {
+              "name": "हल समुच्चय और प्राचलिक रूप",
+              "description": "निकायों को संगत या असंगत के रूप में वर्गीकृत करें, हल को प्राचलिक सदिश रूप में व्यक्त करें, और ज्यामितीय रूप से व्याख्या करें",
+              "keyConcepts": [
+                "संगत निकाय",
+                "असंगत निकाय",
+                "प्राचलिक सदिश रूप",
+                "समघातीय निकाय",
+                "विशिष्ट और सामान्य हल"
+              ]
+            },
+            "ar": {
+              "name": "مجموعات الحلول والصيغة البارامترية",
+              "description": "تمثيل مجموعات الحلول بالصيغة البارامترية والتمييز بين الأنظمة ذات الحل الوحيد واللانهائي وبدون حل",
+              "keyConcepts": [
+                "أنظمة متسقة",
+                "أنظمة غير متسقة",
+                "الصيغة المتجهية البارامترية",
+                "أنظمة متجانسة",
+                "الحلول الخاصة والعامة"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "consistent systems",
+            "inconsistent systems",
+            "parametric vector form",
+            "homogeneous systems",
+            "particular and general solutions"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "matrix-equations",
+          "translations": {
+            "en": {
+              "name": "Matrix Equations Ax = b",
+              "description": "Formulate linear systems as matrix equations and connect solvability to column space and matrix properties",
+              "keyConcepts": [
+                "matrix equation",
+                "existence of solutions",
+                "uniqueness of solutions",
+                "column space interpretation",
+                "Ax = b solvability"
+              ]
+            },
+            "ru": {
+              "name": "Матричные уравнения Ax = b",
+              "description": "Формулируйте линейные системы как матричные уравнения и связывайте разрешимость со столбцовым пространством и свойствами матрицы",
+              "keyConcepts": [
+                "матричное уравнение",
+                "существование решений",
+                "единственность решений",
+                "интерпретация через столбцовое пространство",
+                "разрешимость Ax = b"
+              ]
+            },
+            "zh": {
+              "name": "矩阵方程 Ax = b",
+              "description": "将线性方程组表述为矩阵方程，并将可解性与列空间和矩阵性质联系起来",
+              "keyConcepts": [
+                "矩阵方程",
+                "解的存在性",
+                "解的唯一性",
+                "列空间解释",
+                "Ax = b的可解性"
+              ]
+            },
+            "es": {
+              "name": "Ecuaciones matriciales Ax = b",
+              "description": "Formule sistemas lineales como ecuaciones matriciales y conecte la solubilidad con el espacio columna y las propiedades de la matriz",
+              "keyConcepts": [
+                "ecuación matricial",
+                "existencia de soluciones",
+                "unicidad de soluciones",
+                "interpretación del espacio columna",
+                "resolubilidad de Ax = b"
+              ]
+            },
+            "de": {
+              "name": "Matrizengleichungen Ax = b",
+              "description": "Formulieren Sie lineare Gleichungssysteme als Matrizengleichungen und verstehen Sie den Zusammenhang zwischen Lösbarkeit und Spaltenraum",
+              "keyConcepts": [
+                "Matrizengleichung",
+                "Existenz von Lösungen",
+                "Eindeutigkeit von Lösungen",
+                "Spaltenrauminterpretation",
+                "Lösbarkeit von Ax = b"
+              ]
+            },
+            "fr": {
+              "name": "Équations matricielles Ax = b",
+              "description": "Formulez et résolvez des systèmes linéaires sous forme d'équations matricielles",
+              "keyConcepts": [
+                "équation matricielle",
+                "existence des solutions",
+                "unicité des solutions",
+                "interprétation par l'espace des colonnes",
+                "solubilité de Ax = b"
+              ]
+            },
+            "ja": {
+              "name": "行列方程式 Ax = b",
+              "description": "行列方程式として連立方程式を定式化し、解の存在条件を分析する",
+              "keyConcepts": [
+                "行列方程式",
+                "解の存在",
+                "解の一意性",
+                "列空間による解釈",
+                "Ax = bの可解性"
+              ]
+            },
+            "cs": {
+              "name": "Maticové rovnice Ax = b",
+              "description": "Formulujte lineární soustavy jako maticové rovnice a spojte řešitelnost se sloupcovým prostorem a vlastnostmi matice",
+              "keyConcepts": [
+                "maticová rovnice",
+                "existence řešení",
+                "jednoznačnost řešení",
+                "interpretace sloupcovým prostorem",
+                "řešitelnost Ax = b"
+              ]
+            },
+            "hi": {
+              "name": "आव्यूह समीकरण Ax = b",
+              "description": "रैखिक निकायों को आव्यूह समीकरणों के रूप में सूत्रबद्ध करें और हल-योग्यता को स्तंभ समष्टि और आव्यूह गुणों से जोड़ें",
+              "keyConcepts": [
+                "आव्यूह समीकरण",
+                "हलों का अस्तित्व",
+                "हलों की अद्वितीयता",
+                "स्तंभ समष्टि व्याख्या",
+                "Ax = b की हल्यता"
+              ]
+            },
+            "ar": {
+              "name": "المعادلات المصفوفية Ax = b",
+              "description": "صياغة أنظمة المعادلات الخطية كمعادلات مصفوفية وفهم شروط وجود الحلول وعلاقتها بفضاء العمود",
+              "keyConcepts": [
+                "المعادلة المصفوفية",
+                "وجود الحلول",
+                "وحدانية الحلول",
+                "تفسير فضاء الأعمدة",
+                "قابلية حل Ax = b"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "matrix equation",
+            "existence of solutions",
+            "uniqueness of solutions",
+            "column space interpretation",
+            "Ax = b solvability"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "rank-nullity",
+          "translations": {
+            "en": {
+              "name": "Rank & Nullity",
+              "description": "Compute the rank and nullity of a matrix and apply the rank-nullity theorem to analyze solution spaces",
+              "keyConcepts": [
+                "rank",
+                "nullity",
+                "rank-nullity theorem",
+                "dimension of solution space",
+                "full rank"
+              ]
+            },
+            "ru": {
+              "name": "Ранг и дефект",
+              "description": "Вычисляйте ранг и дефект матрицы и применяйте теорему о ранге и дефекте для анализа пространств решений",
+              "keyConcepts": [
+                "ранг",
+                "дефект",
+                "теорема о ранге и дефекте",
+                "размерность пространства решений",
+                "полный ранг"
+              ]
+            },
+            "zh": {
+              "name": "秩与零度",
+              "description": "计算矩阵的秩和零度，并应用秩-零度定理分析解空间",
+              "keyConcepts": [
+                "秩",
+                "零度",
+                "秩-零度定理",
+                "解空间维数",
+                "满秩"
+              ]
+            },
+            "es": {
+              "name": "Rango y nulidad",
+              "description": "Calcule el rango y la nulidad de una matriz y aplique el teorema de rango-nulidad para analizar espacios de soluciones",
+              "keyConcepts": [
+                "rango",
+                "nulidad",
+                "teorema rango-nulidad",
+                "dimensión del espacio solución",
+                "rango completo"
+              ]
+            },
+            "de": {
+              "name": "Rang und Nullität",
+              "description": "Berechnen Sie Rang und Nullität einer Matrix und verstehen Sie den Dimensionssatz als fundamentalen Zusammenhang der linearen Algebra",
+              "keyConcepts": [
+                "Rang",
+                "Defekt",
+                "Rangsatz",
+                "Dimension des Lösungsraums",
+                "voller Rang"
+              ]
+            },
+            "fr": {
+              "name": "Rang et nullité",
+              "description": "Calculez le rang et la nullité d'une matrice et comprenez le théorème du rang",
+              "keyConcepts": [
+                "rang",
+                "nullité",
+                "théorème du rang",
+                "dimension de l'espace des solutions",
+                "rang plein"
+              ]
+            },
+            "ja": {
+              "name": "ランクと退化次数",
+              "description": "行列のランク、退化次数、次元定理を理解する",
+              "keyConcepts": [
+                "階数",
+                "退化次数",
+                "階数・退化次数の定理",
+                "解空間の次元",
+                "フルランク"
+              ]
+            },
+            "cs": {
+              "name": "Hodnost a nulita",
+              "description": "Vypočtěte hodnost a nulitu matice a aplikujte větu o hodnosti a nulitě pro analýzu prostorů řešení",
+              "keyConcepts": [
+                "hodnost",
+                "nulita",
+                "věta o hodnosti a nulitě",
+                "dimenze prostoru řešení",
+                "plná hodnost"
+              ]
+            },
+            "hi": {
+              "name": "कोटि और शून्यता",
+              "description": "आव्यूह की कोटि और शून्यता की गणना करें और हल समष्टियों के विश्लेषण के लिए कोटि-शून्यता प्रमेय लागू करें",
+              "keyConcepts": [
+                "कोटि",
+                "शून्यता",
+                "कोटि-शून्यता प्रमेय",
+                "हल समष्टि की विमा",
+                "पूर्ण कोटि"
+              ]
+            },
+            "ar": {
+              "name": "الرتبة والبعد الصفري",
+              "description": "حساب رتبة المصفوفة وبعدها الصفري وفهم نظرية البعد وعلاقتها بحلول الأنظمة الخطية",
+              "keyConcepts": [
+                "الرتبة",
+                "البُعد الصفري",
+                "نظرية الرتبة والعدمية",
+                "بُعد فضاء الحل",
+                "الرتبة الكاملة"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "rank",
+            "nullity",
+            "rank-nullity theorem",
+            "dimension of solution space",
+            "full rank"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "determinants",
+      "translations": {
+        "en": {
+          "name": "Determinants",
+          "description": "Compute and interpret determinants, explore their properties, and apply them to area, volume, and invertibility problems"
+        },
+        "ru": {
+          "name": "Определители",
+          "description": "Вычисляйте и интерпретируйте определители, исследуйте их свойства и применяйте их к задачам на площадь, объём и обратимость"
+        },
+        "zh": {
+          "name": "行列式",
+          "description": "计算和解释行列式，探索其性质，并将其应用于面积、体积和可逆性问题"
+        },
+        "es": {
+          "name": "Determinantes",
+          "description": "Calcule e interprete determinantes, explore sus propiedades y aplíquelos a problemas de área, volumen e invertibilidad"
+        },
+        "de": {
+          "name": "Determinanten",
+          "description": "Berechnen und interpretieren Sie Determinanten als Maß für Skalierung, Invertierbarkeit und orientiertes Volumen"
+        },
+        "fr": {
+          "name": "Déterminants",
+          "description": "Calculez les déterminants et comprenez leurs propriétés et applications"
+        },
+        "ja": {
+          "name": "行列式",
+          "description": "行列式の定義、計算法、性質、幾何学的意味を学ぶ"
+        },
+        "cs": {
+          "name": "Determinanty",
+          "description": "Vypočtěte a interpretujte determinanty, prozkoumejte jejich vlastnosti a aplikujte je na úlohy o obsahu, objemu a invertibilitě"
+        },
+        "hi": {
+          "name": "सारणिक",
+          "description": "सारणिकों की गणना करें और उनकी व्याख्या करें, उनके गुणों का अन्वेषण करें, और उन्हें क्षेत्रफल, आयतन और प्रतिलोमनीयता की समस्याओं पर लागू करें"
+        },
+        "ar": {
+          "name": "المحدّدات",
+          "description": "احسب المحدّدات وافهم خصائصها الجبرية ودلالاتها الهندسية والتطبيقية"
+        }
+      },
+      "orderIndex": 3,
+      "subtopics": [
+        {
+          "id": "determinant-computation",
+          "translations": {
+            "en": {
+              "name": "Computing Determinants",
+              "description": "Calculate determinants using cofactor expansion along rows and columns for 2x2 and larger matrices",
+              "keyConcepts": [
+                "cofactor expansion",
+                "2x2 determinant",
+                "3x3 determinant",
+                "minors",
+                "cofactors"
+              ]
+            },
+            "ru": {
+              "name": "Вычисление определителей",
+              "description": "Вычисляйте определители разложением по кофакторам вдоль строк и столбцов для матриц 2x2 и большего размера",
+              "keyConcepts": [
+                "разложение по кофакторам",
+                "определитель 2×2",
+                "определитель 3×3",
+                "миноры",
+                "алгебраические дополнения"
+              ]
+            },
+            "zh": {
+              "name": "行列式的计算",
+              "description": "使用按行或按列的余子式展开计算 2x2 及更大矩阵的行列式",
+              "keyConcepts": [
+                "余因子展开",
+                "2×2行列式",
+                "3×3行列式",
+                "余子式",
+                "代数余子式"
+              ]
+            },
+            "es": {
+              "name": "Cálculo de determinantes",
+              "description": "Calcule determinantes usando expansión por cofactores a lo largo de filas y columnas para matrices 2x2 y mayores",
+              "keyConcepts": [
+                "expansión por cofactores",
+                "determinante 2×2",
+                "determinante 3×3",
+                "menores",
+                "cofactores"
+              ]
+            },
+            "de": {
+              "name": "Berechnung von Determinanten",
+              "description": "Berechnen Sie Determinanten mithilfe der Kofaktorentwicklung und der Zeilenreduktion für Matrizen beliebiger Größe",
+              "keyConcepts": [
+                "Kofaktorentwicklung",
+                "2×2-Determinante",
+                "3×3-Determinante",
+                "Minoren",
+                "Kofaktoren"
+              ]
+            },
+            "fr": {
+              "name": "Calcul des déterminants",
+              "description": "Appliquez différentes méthodes pour calculer les déterminants de matrices de taille quelconque",
+              "keyConcepts": [
+                "développement par cofacteurs",
+                "déterminant 2×2",
+                "déterminant 3×3",
+                "mineurs",
+                "cofacteurs"
+              ]
+            },
+            "ja": {
+              "name": "行列式の計算",
+              "description": "余因子展開と行基本変形を用いた行列式の計算法を学ぶ",
+              "keyConcepts": [
+                "余因子展開",
+                "2×2行列式",
+                "3×3行列式",
+                "小行列式",
+                "余因子"
+              ]
+            },
+            "cs": {
+              "name": "Výpočet determinantů",
+              "description": "Vypočtěte determinanty rozvojem podle kofaktorů podél řádků a sloupců pro matice 2×2 a větší",
+              "keyConcepts": [
+                "rozvoj podle kofaktorů",
+                "determinant 2×2",
+                "determinant 3×3",
+                "minory",
+                "kofaktory"
+              ]
+            },
+            "hi": {
+              "name": "सारणिकों की गणना",
+              "description": "2x2 और बड़े आव्यूहों के लिए पंक्तियों और स्तंभों के सहखंडज प्रसार का उपयोग करके सारणिकों की गणना करें",
+              "keyConcepts": [
+                "सहखंडज प्रसार",
+                "2×2 सारणिक",
+                "3×3 सारणिक",
+                "उपसारणिक",
+                "सहखंडज"
+              ]
+            },
+            "ar": {
+              "name": "حساب المحددات",
+              "description": "حساب محددات المصفوفات باستخدام التمدد على الصفوف والأعمدة والعمليات الصفية",
+              "keyConcepts": [
+                "التوسيع بالعوامل المرافقة",
+                "محدد 2×2",
+                "محدد 3×3",
+                "المحددات الصغرى",
+                "العوامل المرافقة"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "cofactor expansion",
+            "2x2 determinant",
+            "3x3 determinant",
+            "minors",
+            "cofactors"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "determinant-properties",
+          "translations": {
+            "en": {
+              "name": "Properties of Determinants",
+              "description": "Apply row operation effects on determinants, use the multiplicative property, and compute determinants efficiently",
+              "keyConcepts": [
+                "row swap sign change",
+                "scalar multiple of row",
+                "det(AB) = det(A)det(B)",
+                "triangular matrix determinant",
+                "zero row property"
+              ]
+            },
+            "ru": {
+              "name": "Свойства определителей",
+              "description": "Применяйте влияние элементарных преобразований на определители, используйте мультипликативное свойство и вычисляйте определители эффективно",
+              "keyConcepts": [
+                "смена знака при перестановке строк",
+                "скалярное кратное строки",
+                "det(AB) = det(A)det(B)",
+                "определитель треугольной матрицы",
+                "свойство нулевой строки"
+              ]
+            },
+            "zh": {
+              "name": "行列式的性质",
+              "description": "应用行变换对行列式的影响，利用乘积性质，高效计算行列式",
+              "keyConcepts": [
+                "行交换变号",
+                "行的标量倍",
+                "det(AB) = det(A)det(B)",
+                "三角矩阵行列式",
+                "零行性质"
+              ]
+            },
+            "es": {
+              "name": "Propiedades de los determinantes",
+              "description": "Aplique los efectos de las operaciones de fila sobre determinantes, use la propiedad multiplicativa y calcule determinantes eficientemente",
+              "keyConcepts": [
+                "cambio de signo al intercambiar filas",
+                "múltiplo escalar de fila",
+                "det(AB) = det(A)det(B)",
+                "determinante de matriz triangular",
+                "propiedad de fila cero"
+              ]
+            },
+            "de": {
+              "name": "Eigenschaften von Determinanten",
+              "description": "Beherrschen Sie die Schlüsseleigenschaften von Determinanten und ihren Zusammenhang mit Invertierbarkeit, Zeilenoperationen und Matrizenprodukten",
+              "keyConcepts": [
+                "Vorzeichenwechsel beim Zeilentausch",
+                "Skalares Vielfaches einer Zeile",
+                "det(AB) = det(A)det(B)",
+                "Determinante einer Dreiecksmatrix",
+                "Nullzeileneigenschaft"
+              ]
+            },
+            "fr": {
+              "name": "Propriétés des déterminants",
+              "description": "Étudiez les propriétés algébriques des déterminants et leurs conséquences",
+              "keyConcepts": [
+                "changement de signe par échange de lignes",
+                "multiple scalaire d'une ligne",
+                "det(AB) = det(A)det(B)",
+                "déterminant d'une matrice triangulaire",
+                "propriété de la ligne nulle"
+              ]
+            },
+            "ja": {
+              "name": "行列式の性質",
+              "description": "行列式の乗法定理、転置、行列演算との関係を理解する",
+              "keyConcepts": [
+                "行の交換による符号反転",
+                "行のスカラー倍",
+                "det(AB) = det(A)det(B)",
+                "三角行列の行列式",
+                "零行の性質"
+              ]
+            },
+            "cs": {
+              "name": "Vlastnosti determinantů",
+              "description": "Aplikujte vliv řádkových operací na determinanty, využijte multiplikativní vlastnost a počítejte determinanty efektivně",
+              "keyConcepts": [
+                "změna znaménka při záměně řádků",
+                "skalární násobek řádku",
+                "det(AB) = det(A)det(B)",
+                "determinant trojúhelníkové matice",
+                "vlastnost nulového řádku"
+              ]
+            },
+            "hi": {
+              "name": "सारणिकों के गुण",
+              "description": "सारणिकों पर पंक्ति संक्रिया प्रभावों को लागू करें, गुणनात्मक गुण का उपयोग करें, और सारणिकों की कुशलतापूर्वक गणना करें",
+              "keyConcepts": [
+                "पंक्ति विनिमय से चिह्न बदलना",
+                "पंक्ति का अदिश गुणज",
+                "det(AB) = det(A)det(B)",
+                "त्रिभुजाकार आव्यूह सारणिक",
+                "शून्य पंक्ति गुणधर्म"
+              ]
+            },
+            "ar": {
+              "name": "خصائص المحددات",
+              "description": "دراسة خصائص المحددات الجبرية وعلاقتها بقابلية العكس والعمليات المصفوفية",
+              "keyConcepts": [
+                "تغيير الإشارة عند تبادل الصفوف",
+                "المضاعف القياسي للصف",
+                "det(AB) = det(A)det(B)",
+                "محدد المصفوفة المثلثية",
+                "خاصية الصف الصفري"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "row swap sign change",
+            "scalar multiple of row",
+            "det(AB) = det(A)det(B)",
+            "triangular matrix determinant",
+            "zero row property"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "cramers-rule",
+          "translations": {
+            "en": {
+              "name": "Cramer's Rule",
+              "description": "Solve square linear systems using Cramer's rule and understand when it is computationally practical",
+              "keyConcepts": [
+                "Cramer's rule",
+                "replacement column method",
+                "applicability conditions",
+                "2x2 and 3x3 systems",
+                "computational cost"
+              ]
+            },
+            "ru": {
+              "name": "Правило Крамера",
+              "description": "Решайте квадратные линейные системы с помощью правила Крамера и поймите, когда оно практически применимо",
+              "keyConcepts": [
+                "правило Крамера",
+                "метод замены столбца",
+                "условия применимости",
+                "системы 2×2 и 3×3",
+                "вычислительная сложность"
+              ]
+            },
+            "zh": {
+              "name": "克拉默法则",
+              "description": "使用克拉默法则求解方阵线性方程组，并了解其计算上的实用条件",
+              "keyConcepts": [
+                "克莱默法则",
+                "替换列法",
+                "适用条件",
+                "2×2和3×3系统",
+                "计算代价"
+              ]
+            },
+            "es": {
+              "name": "Regla de Cramer",
+              "description": "Resuelva sistemas lineales cuadrados usando la regla de Cramer y comprenda cuándo es computacionalmente práctica",
+              "keyConcepts": [
+                "regla de Cramer",
+                "método de columna de reemplazo",
+                "condiciones de aplicabilidad",
+                "sistemas 2×2 y 3×3",
+                "costo computacional"
+              ]
+            },
+            "de": {
+              "name": "Cramersche Regel",
+              "description": "Wenden Sie die Cramersche Regel an, um lineare Gleichungssysteme mithilfe von Determinanten zu lösen, und verstehen Sie deren praktische Grenzen",
+              "keyConcepts": [
+                "Cramersche Regel",
+                "Spaltenersetzungsmethode",
+                "Anwendbarkeitsbedingungen",
+                "2×2- und 3×3-Systeme",
+                "Rechenaufwand"
+              ]
+            },
+            "fr": {
+              "name": "Règle de Cramer",
+              "description": "Utilisez la règle de Cramer pour résoudre des systèmes d'équations linéaires à l'aide de déterminants",
+              "keyConcepts": [
+                "règle de Cramer",
+                "méthode de remplacement de colonne",
+                "conditions d'applicabilité",
+                "systèmes 2×2 et 3×3",
+                "coût de calcul"
+              ]
+            },
+            "ja": {
+              "name": "クラメルの公式",
+              "description": "行列式を用いた連立方程式の解法であるクラメルの公式を学ぶ",
+              "keyConcepts": [
+                "クラメルの公式",
+                "列の置換法",
+                "適用条件",
+                "2×2と3×3の系",
+                "計算コスト"
+              ]
+            },
+            "cs": {
+              "name": "Cramerovo pravidlo",
+              "description": "Řešte čtvercové lineární soustavy pomocí Cramerova pravidla a pochopte, kdy je výpočetně praktické",
+              "keyConcepts": [
+                "Cramerovo pravidlo",
+                "metoda nahrazení sloupce",
+                "podmínky použitelnosti",
+                "soustavy 2×2 a 3×3",
+                "výpočetní náročnost"
+              ]
+            },
+            "hi": {
+              "name": "क्रैमर का नियम",
+              "description": "क्रैमर के नियम का उपयोग करके वर्ग रैखिक निकायों को हल करें और समझें कि यह कब संगणनात्मक रूप से व्यावहारिक है",
+              "keyConcepts": [
+                "क्रेमर का नियम",
+                "स्तंभ प्रतिस्थापन विधि",
+                "प्रयोज्यता शर्तें",
+                "2×2 और 3×3 निकाय",
+                "गणनात्मक लागत"
+              ]
+            },
+            "ar": {
+              "name": "قاعدة كرامر",
+              "description": "تطبيق قاعدة كرامر لحل أنظمة المعادلات الخطية باستخدام المحددات وفهم حدودها العملية",
+              "keyConcepts": [
+                "قاعدة كرامر",
+                "طريقة استبدال العمود",
+                "شروط التطبيق",
+                "أنظمة 2×2 و3×3",
+                "التكلفة الحسابية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "Cramer's rule",
+            "replacement column method",
+            "applicability conditions",
+            "2x2 and 3x3 systems",
+            "computational cost"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "geometric-determinants",
+          "translations": {
+            "en": {
+              "name": "Geometric Interpretation of Determinants",
+              "description": "Interpret the determinant as a scaling factor for area and volume, and relate its sign to orientation",
+              "keyConcepts": [
+                "area of parallelogram",
+                "volume of parallelepiped",
+                "orientation",
+                "signed area",
+                "determinant as scaling factor"
+              ]
+            },
+            "ru": {
+              "name": "Геометрическая интерпретация определителей",
+              "description": "Интерпретируйте определитель как масштабный коэффициент для площади и объёма и связывайте его знак с ориентацией",
+              "keyConcepts": [
+                "площадь параллелограмма",
+                "объём параллелепипеда",
+                "ориентация",
+                "ориентированная площадь",
+                "определитель как коэффициент масштабирования"
+              ]
+            },
+            "zh": {
+              "name": "行列式的几何解释",
+              "description": "将行列式解释为面积和体积的缩放因子，并将其符号与方向联系起来",
+              "keyConcepts": [
+                "平行四边形面积",
+                "平行六面体体积",
+                "方向",
+                "有向面积",
+                "行列式作为缩放因子"
+              ]
+            },
+            "es": {
+              "name": "Interpretación geométrica de los determinantes",
+              "description": "Interprete el determinante como factor de escala para área y volumen, y relacione su signo con la orientación",
+              "keyConcepts": [
+                "área del paralelogramo",
+                "volumen del paralelepípedo",
+                "orientación",
+                "área con signo",
+                "determinante como factor de escala"
+              ]
+            },
+            "de": {
+              "name": "Geometrische Interpretation von Determinanten",
+              "description": "Interpretieren Sie Determinanten als orientierte Flächen und Volumina und verstehen Sie, wie lineare Abbildungen den Raum verzerren",
+              "keyConcepts": [
+                "Fläche des Parallelogramms",
+                "Volumen des Parallelepipeds",
+                "Orientierung",
+                "vorzeichenbehaftete Fläche",
+                "Determinante als Skalierungsfaktor"
+              ]
+            },
+            "fr": {
+              "name": "Interprétation géométrique des déterminants",
+              "description": "Comprenez la signification géométrique des déterminants en termes de volumes et d'orientations",
+              "keyConcepts": [
+                "aire du parallélogramme",
+                "volume du parallélépipède",
+                "orientation",
+                "aire signée",
+                "déterminant comme facteur d'échelle"
+              ]
+            },
+            "ja": {
+              "name": "行列式の幾何学的解釈",
+              "description": "行列式と面積・体積の関係、向きの変化を理解する",
+              "keyConcepts": [
+                "平行四辺形の面積",
+                "平行六面体の体積",
+                "向き",
+                "符号付き面積",
+                "行列式とスケーリング"
+              ]
+            },
+            "cs": {
+              "name": "Geometrická interpretace determinantů",
+              "description": "Interpretujte determinant jako měřítkový faktor pro obsah a objem a spojte jeho znaménko s orientací",
+              "keyConcepts": [
+                "plocha rovnoběžníku",
+                "objem rovnoběžnostěnu",
+                "orientace",
+                "orientovaná plocha",
+                "determinant jako měřítkový faktor"
+              ]
+            },
+            "hi": {
+              "name": "सारणिकों की ज्यामितीय व्याख्या",
+              "description": "सारणिक को क्षेत्रफल और आयतन के लिए स्केलिंग गुणक के रूप में व्याख्या करें, और इसके चिह्न को अभिविन्यास से संबद्ध करें",
+              "keyConcepts": [
+                "समांतर चतुर्भुज का क्षेत्रफल",
+                "समांतर षट्फलक का आयतन",
+                "अभिविन्यास",
+                "चिह्नित क्षेत्रफल",
+                "स्केलिंग कारक के रूप में सारणिक"
+              ]
+            },
+            "ar": {
+              "name": "التفسير الهندسي للمحدّدات",
+              "description": "افهم كيف تقيس المحدّدات الحجوم وتحدد اتجاه التحويلات الخطية هندسيًا",
+              "keyConcepts": [
+                "مساحة متوازي الأضلاع",
+                "حجم متوازي المستطيلات",
+                "الاتجاه",
+                "المساحة الموقعة",
+                "المحدد كعامل مقياس"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "area of parallelogram",
+            "volume of parallelepiped",
+            "orientation",
+            "signed area",
+            "determinant as scaling factor"
+          ],
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "eigenvalues-eigenvectors",
+      "translations": {
+        "en": {
+          "name": "Eigenvalues & Eigenvectors",
+          "description": "Find eigenvalues and eigenvectors, understand their significance, and apply diagonalization to matrix problems"
+        },
+        "ru": {
+          "name": "Собственные значения и собственные векторы",
+          "description": "Находите собственные значения и собственные векторы, поймите их значение и применяйте диагонализацию к матричным задачам"
+        },
+        "zh": {
+          "name": "特征值与特征向量",
+          "description": "求特征值和特征向量，理解其意义，并将对角化应用于矩阵问题"
+        },
+        "es": {
+          "name": "Valores y vectores propios",
+          "description": "Encuentre valores y vectores propios, comprenda su importancia y aplique la diagonalización a problemas matriciales"
+        },
+        "de": {
+          "name": "Eigenwerte und Eigenvektoren",
+          "description": "Finden Sie die Eigenwerte und Eigenvektoren von Matrizen — das Herzstück der Matrixanalysis mit breiten Anwendungen in Wissenschaft und Technik"
+        },
+        "fr": {
+          "name": "Valeurs propres et vecteurs propres",
+          "description": "Étudiez les valeurs propres et les vecteurs propres et leurs applications fondamentales"
+        },
+        "ja": {
+          "name": "固有値と固有ベクトル",
+          "description": "固有値問題の定義、固有方程式の解法、行列の対角化を学ぶ"
+        },
+        "cs": {
+          "name": "Vlastní čísla a vlastní vektory",
+          "description": "Najděte vlastní čísla a vlastní vektory, pochopte jejich význam a aplikujte diagonalizaci na maticové problémy"
+        },
+        "hi": {
+          "name": "अभिलाक्षणिक मान और अभिलाक्षणिक सदिश",
+          "description": "अभिलाक्षणिक मान और अभिलाक्षणिक सदिश ज्ञात करें, उनका महत्व समझें, और आव्यूह समस्याओं पर विकर्णीकरण लागू करें"
+        },
+        "ar": {
+          "name": "القيم الذاتية والمتجهات الذاتية",
+          "description": "أتقن حساب القيم والمتجهات الذاتية والتقطير ونظرية كايلي-هاملتون"
+        }
+      },
+      "orderIndex": 4,
+      "subtopics": [
+        {
+          "id": "eigenvalue-definition",
+          "translations": {
+            "en": {
+              "name": "Definition & Characteristic Equation",
+              "description": "Define eigenvalues and eigenvectors, derive the characteristic equation, and find eigenvalues from det(A - λI) = 0",
+              "keyConcepts": [
+                "eigenvalue",
+                "eigenvector",
+                "characteristic equation",
+                "characteristic polynomial",
+                "det(A - λI) = 0"
+              ]
+            },
+            "ru": {
+              "name": "Определение и характеристическое уравнение",
+              "description": "Определите собственные значения и собственные векторы, выведите характеристическое уравнение и найдите собственные значения из det(A - λI) = 0",
+              "keyConcepts": [
+                "собственное значение",
+                "собственный вектор",
+                "характеристическое уравнение",
+                "характеристический многочлен",
+                "det(A - λI) = 0"
+              ]
+            },
+            "zh": {
+              "name": "定义与特征方程",
+              "description": "定义特征值和特征向量，推导特征方程，通过 det(A - λI) = 0 求特征值",
+              "keyConcepts": [
+                "特征值",
+                "特征向量",
+                "特征方程",
+                "特征多项式",
+                "det(A - λI) = 0"
+              ]
+            },
+            "es": {
+              "name": "Definición y ecuación característica",
+              "description": "Defina valores y vectores propios, derive la ecuación característica y encuentre valores propios a partir de det(A - λI) = 0",
+              "keyConcepts": [
+                "valor propio",
+                "vector propio",
+                "ecuación característica",
+                "polinomio característico",
+                "det(A - λI) = 0"
+              ]
+            },
+            "de": {
+              "name": "Definition und charakteristisches Polynom",
+              "description": "Stellen Sie das charakteristische Polynom auf und lösen Sie es, um die Eigenwerte und zugehörigen Eigenräume einer Matrix zu bestimmen",
+              "keyConcepts": [
+                "Eigenwert",
+                "Eigenvektor",
+                "charakteristische Gleichung",
+                "charakteristisches Polynom",
+                "det(A - λI) = 0"
+              ]
+            },
+            "fr": {
+              "name": "Définition et équation caractéristique",
+              "description": "Comprenez la définition des valeurs propres et résolvez l'équation caractéristique",
+              "keyConcepts": [
+                "valeur propre",
+                "vecteur propre",
+                "équation caractéristique",
+                "polynôme caractéristique",
+                "det(A - λI) = 0"
+              ]
+            },
+            "ja": {
+              "name": "固有値の定義",
+              "description": "固有値と固有ベクトルの定義、固有方程式（特性方程式）の導出を学ぶ",
+              "keyConcepts": [
+                "固有値",
+                "固有ベクトル",
+                "固有方程式",
+                "固有多項式",
+                "det(A - λI) = 0"
+              ]
+            },
+            "cs": {
+              "name": "Definice a charakteristická rovnice",
+              "description": "Definujte vlastní čísla a vlastní vektory, odvoďte charakteristickou rovnici a najděte vlastní čísla z det(A − λI) = 0",
+              "keyConcepts": [
+                "vlastní číslo",
+                "vlastní vektor",
+                "charakteristická rovnice",
+                "charakteristický polynom",
+                "det(A - λI) = 0"
+              ]
+            },
+            "hi": {
+              "name": "परिभाषा और अभिलाक्षणिक समीकरण",
+              "description": "अभिलाक्षणिक मानों और अभिलाक्षणिक सदिशों को परिभाषित करें, अभिलाक्षणिक समीकरण व्युत्पन्न करें, और det(A - λI) = 0 से अभिलाक्षणिक मान ज्ञात करें",
+              "keyConcepts": [
+                "अभिलाक्षणिक मान",
+                "अभिलाक्षणिक सदिश",
+                "अभिलाक्षणिक समीकरण",
+                "अभिलाक्षणिक बहुपद",
+                "det(A - λI) = 0"
+              ]
+            },
+            "ar": {
+              "name": "التعريف والمعادلة المميزة",
+              "description": "تعريف القيم الذاتية والمتجهات الذاتية واشتقاق المعادلة المميزة وحلها لإيجاد القيم الذاتية",
+              "keyConcepts": [
+                "القيمة الذاتية",
+                "المتجه الذاتي",
+                "المعادلة المميزة",
+                "كثير الحدود المميز",
+                "det(A - λI) = 0"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "eigenvalue",
+            "eigenvector",
+            "characteristic equation",
+            "characteristic polynomial",
+            "det(A - λI) = 0"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "finding-eigenvectors",
+          "translations": {
+            "en": {
+              "name": "Finding Eigenvectors & Eigenspaces",
+              "description": "Compute eigenvectors by solving (A - λI)x = 0 and describe eigenspaces as subspaces of the domain",
+              "keyConcepts": [
+                "eigenspace",
+                "null space of (A - λI)",
+                "algebraic multiplicity",
+                "geometric multiplicity",
+                "eigenvalue spectrum"
+              ]
+            },
+            "ru": {
+              "name": "Нахождение собственных векторов и собственных подпространств",
+              "description": "Вычисляйте собственные векторы, решая (A - λI)x = 0, и описывайте собственные подпространства как подпространства области определения",
+              "keyConcepts": [
+                "собственное подпространство",
+                "нуль-пространство (A - λI)",
+                "алгебраическая кратность",
+                "геометрическая кратность",
+                "спектр собственных значений"
+              ]
+            },
+            "zh": {
+              "name": "求特征向量与特征空间",
+              "description": "通过求解 (A - λI)x = 0 计算特征向量，并将特征空间描述为定义域的子空间",
+              "keyConcepts": [
+                "特征空间",
+                "(A - λI)的零空间",
+                "代数重数",
+                "几何重数",
+                "特征值谱"
+              ]
+            },
+            "es": {
+              "name": "Cálculo de vectores propios y espacios propios",
+              "description": "Calcule vectores propios resolviendo (A - λI)x = 0 y describa los espacios propios como subespacios del dominio",
+              "keyConcepts": [
+                "espacio propio",
+                "espacio nulo de (A - λI)",
+                "multiplicidad algebraica",
+                "multiplicidad geométrica",
+                "espectro de valores propios"
+              ]
+            },
+            "de": {
+              "name": "Bestimmung von Eigenvektoren",
+              "description": "Berechnen Sie die zu jedem Eigenwert gehörenden Eigenvektoren und Eigenräume durch Lösung homogener Gleichungssysteme",
+              "keyConcepts": [
+                "Eigenraum",
+                "Nullraum von (A - λI)",
+                "algebraische Vielfachheit",
+                "geometrische Vielfachheit",
+                "Eigenwertspektrum"
+              ]
+            },
+            "fr": {
+              "name": "Recherche des vecteurs propres et espaces propres",
+              "description": "Calculez les vecteurs propres et déterminez les espaces propres associés",
+              "keyConcepts": [
+                "espace propre",
+                "noyau de (A - λI)",
+                "multiplicité algébrique",
+                "multiplicité géométrique",
+                "spectre des valeurs propres"
+              ]
+            },
+            "ja": {
+              "name": "固有ベクトルと固有空間の求め方",
+              "description": "固有値に対応する固有ベクトルと固有空間を計算する方法を学ぶ",
+              "keyConcepts": [
+                "固有空間",
+                "(A - λI)の零空間",
+                "代数的重複度",
+                "幾何学的重複度",
+                "固有値のスペクトル"
+              ]
+            },
+            "cs": {
+              "name": "Hledání vlastních vektorů a vlastních prostorů",
+              "description": "Vypočtěte vlastní vektory řešením (A − λI)x = 0 a popište vlastní prostory jako podprostory oboru definice",
+              "keyConcepts": [
+                "vlastní podprostor",
+                "nulový prostor (A - λI)",
+                "algebraická násobnost",
+                "geometrická násobnost",
+                "spektrum vlastních čísel"
+              ]
+            },
+            "hi": {
+              "name": "अभिलाक्षणिक सदिश और अभिलाक्षणिक समष्टि ज्ञात करना",
+              "description": "(A - λI)x = 0 हल करके अभिलाक्षणिक सदिशों की गणना करें और अभिलाक्षणिक समष्टियों को प्रांत की उपसमष्टियों के रूप में वर्णित करें",
+              "keyConcepts": [
+                "अभिलाक्षणिक समष्टि",
+                "(A - λI) की शून्य समष्टि",
+                "बीजगणितीय बहुलता",
+                "ज्यामितीय बहुलता",
+                "अभिलाक्षणिक मान स्पेक्ट्रम"
+              ]
+            },
+            "ar": {
+              "name": "إيجاد المتجهات والفضاءات الذاتية",
+              "description": "حساب المتجهات الذاتية المرتبطة بكل قيمة ذاتية وتحديد الفضاءات الذاتية",
+              "keyConcepts": [
+                "الفضاء الذاتي",
+                "الفضاء الصفري لـ (A - λI)",
+                "التعددية الجبرية",
+                "التعددية الهندسية",
+                "طيف القيم الذاتية"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "eigenspace",
+            "null space of (A - λI)",
+            "algebraic multiplicity",
+            "geometric multiplicity",
+            "eigenvalue spectrum"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "diagonalization",
+          "translations": {
+            "en": {
+              "name": "Diagonalization",
+              "description": "Determine whether a matrix is diagonalizable, construct the diagonalizing matrices P and D, and compute matrix powers",
+              "keyConcepts": [
+                "diagonalizable matrix",
+                "P and D matrices",
+                "matrix powers via diagonalization",
+                "diagonalizability criteria",
+                "similar matrices"
+              ]
+            },
+            "ru": {
+              "name": "Диагонализация",
+              "description": "Определите, диагонализуема ли матрица, постройте диагонализирующие матрицы P и D и вычислите степени матрицы",
+              "keyConcepts": [
+                "диагонализуемая матрица",
+                "матрицы P и D",
+                "степени матрицы через диагонализацию",
+                "критерий диагонализуемости",
+                "подобные матрицы"
+              ]
+            },
+            "zh": {
+              "name": "对角化",
+              "description": "判断矩阵是否可对角化，构造对角化矩阵 P 和 D，并计算矩阵幂",
+              "keyConcepts": [
+                "可对角化矩阵",
+                "P矩阵和D矩阵",
+                "通过对角化求矩阵幂",
+                "可对角化判据",
+                "相似矩阵"
+              ]
+            },
+            "es": {
+              "name": "Diagonalización",
+              "description": "Determine si una matriz es diagonalizable, construya las matrices diagonalizadoras P y D, y calcule potencias de matrices",
+              "keyConcepts": [
+                "matriz diagonalizable",
+                "matrices P y D",
+                "potencias de matrices por diagonalización",
+                "criterios de diagonalización",
+                "matrices semejantes"
+              ]
+            },
+            "de": {
+              "name": "Diagonalisierung",
+              "description": "Bestimmen Sie, ob eine Matrix diagonalisierbar ist, und führen Sie die Diagonalisierung durch Matrizenzerlegung durch",
+              "keyConcepts": [
+                "diagonalisierbare Matrix",
+                "Matrizen P und D",
+                "Matrixpotenzen durch Diagonalisierung",
+                "Diagonalisierbarkeitskriterien",
+                "ähnliche Matrizen"
+              ]
+            },
+            "fr": {
+              "name": "Diagonalisation",
+              "description": "Diagonalisez des matrices et comprenez les conditions et applications de la diagonalisation",
+              "keyConcepts": [
+                "matrice diagonalisable",
+                "matrices P et D",
+                "puissances de matrices par diagonalisation",
+                "critères de diagonalisabilité",
+                "matrices semblables"
+              ]
+            },
+            "ja": {
+              "name": "対角化",
+              "description": "行列の対角化可能性の条件と対角化の手順を学ぶ",
+              "keyConcepts": [
+                "対角化可能行列",
+                "行列PとD",
+                "対角化による行列の累乗",
+                "対角化可能性の条件",
+                "相似行列"
+              ]
+            },
+            "cs": {
+              "name": "Diagonalizace",
+              "description": "Určete, zda je matice diagonalizovatelná, sestavte diagonalizační matice P a D a vypočtěte mocniny matice",
+              "keyConcepts": [
+                "diagonalizovatelná matice",
+                "matice P a D",
+                "mocniny matice diagonalizací",
+                "kritéria diagonalizovatelnosti",
+                "podobné matice"
+              ]
+            },
+            "hi": {
+              "name": "विकर्णीकरण",
+              "description": "निर्धारित करें कि कोई आव्यूह विकर्णीकरणीय है या नहीं, विकर्णीकारक आव्यूह P और D का निर्माण करें, और आव्यूह घातांकों की गणना करें",
+              "keyConcepts": [
+                "विकर्णनीय आव्यूह",
+                "P और D आव्यूह",
+                "विकर्णन द्वारा आव्यूह घात",
+                "विकर्णनीयता मापदंड",
+                "समरूप आव्यूह"
+              ]
+            },
+            "ar": {
+              "name": "التقطير",
+              "description": "حدد متى يمكن تقطير مصفوفة وأنجز عملية التقطير وافهم تطبيقاتها في حساب قوى المصفوفات",
+              "keyConcepts": [
+                "المصفوفة القابلة للتقطير",
+                "المصفوفتان P وD",
+                "قوى المصفوفة بالتقطير",
+                "معايير القابلية للتقطير",
+                "المصفوفات المتشابهة"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "diagonalizable matrix",
+            "P and D matrices",
+            "matrix powers via diagonalization",
+            "diagonalizability criteria",
+            "similar matrices"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "applications-eigenvalues",
+          "translations": {
+            "en": {
+              "name": "Applications of Eigenvalues",
+              "description": "Apply eigenvalues to dynamical systems, Markov chains, population models, and the PageRank algorithm",
+              "keyConcepts": [
+                "discrete dynamical systems",
+                "Markov chains",
+                "steady-state vectors",
+                "dominant eigenvalue",
+                "population dynamics"
+              ]
+            },
+            "ru": {
+              "name": "Применения собственных значений",
+              "description": "Применяйте собственные значения к динамическим системам, цепям Маркова, моделям популяций и алгоритму PageRank",
+              "keyConcepts": [
+                "дискретные динамические системы",
+                "цепи Маркова",
+                "стационарные векторы",
+                "доминирующее собственное значение",
+                "динамика популяций"
+              ]
+            },
+            "zh": {
+              "name": "特征值的应用",
+              "description": "将特征值应用于动力系统、马尔可夫链、种群模型和 PageRank 算法",
+              "keyConcepts": [
+                "离散动力系统",
+                "马尔可夫链",
+                "稳态向量",
+                "主特征值",
+                "种群动力学"
+              ]
+            },
+            "es": {
+              "name": "Aplicaciones de los valores propios",
+              "description": "Aplique valores propios a sistemas dinámicos, cadenas de Markov, modelos poblacionales y el algoritmo PageRank",
+              "keyConcepts": [
+                "sistemas dinámicos discretos",
+                "cadenas de Markov",
+                "vectores de estado estable",
+                "valor propio dominante",
+                "dinámica de poblaciones"
+              ]
+            },
+            "de": {
+              "name": "Anwendungen von Eigenwerten",
+              "description": "Wenden Sie die Eigenwerttheorie auf Diagonalisierung, dynamische Systeme, Markow-Ketten und die Hauptkomponentenanalyse an",
+              "keyConcepts": [
+                "diskrete dynamische Systeme",
+                "Markov-Ketten",
+                "stationäre Vektoren",
+                "dominanter Eigenwert",
+                "Populationsdynamik"
+              ]
+            },
+            "fr": {
+              "name": "Applications des valeurs propres",
+              "description": "Découvrez les applications des valeurs propres en sciences, ingénierie et analyse de données",
+              "keyConcepts": [
+                "systèmes dynamiques discrets",
+                "chaînes de Markov",
+                "vecteurs stationnaires",
+                "valeur propre dominante",
+                "dynamique des populations"
+              ]
+            },
+            "ja": {
+              "name": "固有値の応用",
+              "description": "微分方程式、マルコフ連鎖、主成分分析などにおける固有値の応用を概観する",
+              "keyConcepts": [
+                "離散力学系",
+                "マルコフ連鎖",
+                "定常ベクトル",
+                "優位固有値",
+                "個体群動態"
+              ]
+            },
+            "cs": {
+              "name": "Aplikace vlastních čísel",
+              "description": "Aplikujte vlastní čísla na dynamické systémy, Markovovy řetězce, populační modely a algoritmus PageRank",
+              "keyConcepts": [
+                "diskrétní dynamické systémy",
+                "Markovovy řetězce",
+                "stacionární vektory",
+                "dominantní vlastní číslo",
+                "populační dynamika"
+              ]
+            },
+            "hi": {
+              "name": "अभिलाक्षणिक मानों के अनुप्रयोग",
+              "description": "अभिलाक्षणिक मानों को गतिशील प्रणालियों, मार्कोव श्रृंखलाओं, जनसंख्या प्रतिरूपों और पेजरैंक एल्गोरिथ्म पर लागू करें",
+              "keyConcepts": [
+                "विविक्त गतिकीय तंत्र",
+                "मार्कोव श्रृंखला",
+                "स्थिर अवस्था सदिश",
+                "प्रभावी अभिलाक्षणिक मान",
+                "जनसंख्या गतिकी"
+              ]
+            },
+            "ar": {
+              "name": "تطبيقات القيم الذاتية",
+              "description": "استكشاف تطبيقات القيم الذاتية في الأنظمة الديناميكية والمعادلات التفاضلية وتحليل البيانات",
+              "keyConcepts": [
+                "الأنظمة الديناميكية المنفصلة",
+                "سلاسل ماركوف",
+                "متجهات الحالة المستقرة",
+                "القيمة الذاتية المهيمنة",
+                "ديناميكا السكان"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "discrete dynamical systems",
+            "Markov chains",
+            "steady-state vectors",
+            "dominant eigenvalue",
+            "population dynamics"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "complex-eigenvalues",
+          "translations": {
+            "en": {
+              "name": "Complex Eigenvalues",
+              "description": "Handle matrices with complex eigenvalues and interpret their effect as rotations and scalings in the real plane",
+              "keyConcepts": [
+                "complex eigenvalues",
+                "conjugate pairs",
+                "rotation matrices",
+                "rotation-scaling decomposition",
+                "real canonical form"
+              ]
+            },
+            "ru": {
+              "name": "Комплексные собственные значения",
+              "description": "Работайте с матрицами с комплексными собственными значениями и интерпретируйте их действие как вращения и масштабирования в вещественной плоскости",
+              "keyConcepts": [
+                "комплексные собственные значения",
+                "сопряжённые пары",
+                "матрицы вращения",
+                "разложение вращения-масштабирования",
+                "вещественная каноническая форма"
+              ]
+            },
+            "zh": {
+              "name": "复特征值",
+              "description": "处理具有复特征值的矩阵，并将其效果解释为实平面中的旋转和缩放",
+              "keyConcepts": [
+                "复特征值",
+                "共轭对",
+                "旋转矩阵",
+                "旋转-缩放分解",
+                "实标准形"
+              ]
+            },
+            "es": {
+              "name": "Valores propios complejos",
+              "description": "Trabaje con matrices con valores propios complejos e interprete su efecto como rotaciones y escalamientos en el plano real",
+              "keyConcepts": [
+                "valores propios complejos",
+                "pares conjugados",
+                "matrices de rotación",
+                "descomposición rotación-escala",
+                "forma canónica real"
+              ]
+            },
+            "de": {
+              "name": "Komplexe Eigenwerte",
+              "description": "Arbeiten Sie mit komplexen Eigenwerten und Eigenvektoren und verstehen Sie die geometrische Interpretation als Drehstreckungen",
+              "keyConcepts": [
+                "komplexe Eigenwerte",
+                "konjugierte Paare",
+                "Rotationsmatrizen",
+                "Rotations-Skalierungs-Zerlegung",
+                "reelle kanonische Form"
+              ]
+            },
+            "fr": {
+              "name": "Valeurs propres complexes",
+              "description": "Traitez le cas des valeurs propres complexes et leur interprétation géométrique",
+              "keyConcepts": [
+                "valeurs propres complexes",
+                "paires conjuguées",
+                "matrices de rotation",
+                "décomposition rotation-homothétie",
+                "forme canonique réelle"
+              ]
+            },
+            "ja": {
+              "name": "複素固有値",
+              "description": "複素固有値と複素固有ベクトルの扱い方と回転への関連を理解する",
+              "keyConcepts": [
+                "複素固有値",
+                "共役対",
+                "回転行列",
+                "回転・スケーリング分解",
+                "実標準形"
+              ]
+            },
+            "cs": {
+              "name": "Komplexní vlastní čísla",
+              "description": "Pracujte s maticemi s komplexními vlastními čísly a interpretujte jejich účinek jako rotace a škálování v reálné rovině",
+              "keyConcepts": [
+                "komplexní vlastní čísla",
+                "sdružené páry",
+                "matice rotace",
+                "dekompozice rotace-škálování",
+                "reálný kanonický tvar"
+              ]
+            },
+            "hi": {
+              "name": "सम्मिश्र अभिलाक्षणिक मान",
+              "description": "सम्मिश्र अभिलाक्षणिक मानों वाले आव्यूहों को संभालें और वास्तविक तल में उनके प्रभाव को घूर्णन और स्केलिंग के रूप में व्याख्या करें",
+              "keyConcepts": [
+                "सम्मिश्र अभिलाक्षणिक मान",
+                "संयुग्मी युग्म",
+                "घूर्णन आव्यूह",
+                "घूर्णन-मापन अपघटन",
+                "वास्तविक प्रामाणिक रूप"
+              ]
+            },
+            "ar": {
+              "name": "القيم الذاتية المركّبة",
+              "description": "التعامل مع القيم الذاتية المركّبة وتفسيرها الهندسي كدوران وتمدد في المستوى",
+              "keyConcepts": [
+                "القيم الذاتية المركبة",
+                "الأزواج المترافقة",
+                "مصفوفات الدوران",
+                "تحليل الدوران والتحجيم",
+                "الشكل القانوني الحقيقي"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "complex eigenvalues",
+            "conjugate pairs",
+            "rotation matrices",
+            "rotation-scaling decomposition",
+            "real canonical form"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "linear-transformations",
+      "translations": {
+        "en": {
+          "name": "Linear Transformations",
+          "description": "Study linear maps between vector spaces, their matrix representations, and fundamental properties like kernel and image"
+        },
+        "ru": {
+          "name": "Линейные преобразования",
+          "description": "Изучите линейные отображения между векторными пространствами, их матричные представления и фундаментальные свойства — ядро и образ"
+        },
+        "zh": {
+          "name": "线性变换",
+          "description": "研究向量空间之间的线性映射、其矩阵表示以及核与像等基本性质"
+        },
+        "es": {
+          "name": "Transformaciones lineales",
+          "description": "Estudie las aplicaciones lineales entre espacios vectoriales, sus representaciones matriciales y propiedades fundamentales como el núcleo y la imagen"
+        },
+        "de": {
+          "name": "Lineare Abbildungen",
+          "description": "Verstehen Sie lineare Abbildungen als strukturerhaltende Funktionen zwischen Vektorräumen und verknüpfen Sie sie mit Matrizen"
+        },
+        "fr": {
+          "name": "Transformations linéaires",
+          "description": "Étudiez les transformations linéaires, leur représentation matricielle et leurs propriétés"
+        },
+        "ja": {
+          "name": "線形変換",
+          "description": "線形写像の定義、表現行列、核と像、座標変換を学ぶ"
+        },
+        "cs": {
+          "name": "Lineární zobrazení",
+          "description": "Studujte lineární zobrazení mezi vektorovými prostory, jejich maticové reprezentace a základní vlastnosti jako jádro a obraz"
+        },
+        "hi": {
+          "name": "रैखिक रूपांतरण",
+          "description": "सदिश समष्टियों के बीच रैखिक मानचित्रों, उनके आव्यूह निरूपणों और नाभिक तथा प्रतिबिंब जैसे मूलभूत गुणों का अध्ययन करें"
+        },
+        "ar": {
+          "name": "التحويلات الخطية",
+          "description": "ادرس الدوال الخطية بين فضاءات المتجهات وتمثيلها بالمصفوفات والنواة والصورة"
+        }
+      },
+      "orderIndex": 5,
+      "subtopics": [
+        {
+          "id": "linear-map-definition",
+          "translations": {
+            "en": {
+              "name": "Definition & Examples",
+              "description": "Define linear transformations, verify linearity properties, and explore standard examples including rotations, reflections, and projections",
+              "keyConcepts": [
+                "linear transformation definition",
+                "linearity properties",
+                "rotation",
+                "reflection",
+                "projection"
+              ]
+            },
+            "ru": {
+              "name": "Определение и примеры",
+              "description": "Определите линейные преобразования, проверьте свойства линейности и рассмотрите стандартные примеры: вращения, отражения и проекции",
+              "keyConcepts": [
+                "определение линейного преобразования",
+                "свойства линейности",
+                "вращение",
+                "отражение",
+                "проекция"
+              ]
+            },
+            "zh": {
+              "name": "定义与示例",
+              "description": "定义线性变换，验证线性性质，并探索标准示例，包括旋转、反射和投影",
+              "keyConcepts": [
+                "线性变换定义",
+                "线性性质",
+                "旋转",
+                "反射",
+                "投影"
+              ]
+            },
+            "es": {
+              "name": "Definición y ejemplos",
+              "description": "Defina transformaciones lineales, verifique las propiedades de linealidad y explore ejemplos estándar como rotaciones, reflexiones y proyecciones",
+              "keyConcepts": [
+                "definición de transformación lineal",
+                "propiedades de linealidad",
+                "rotación",
+                "reflexión",
+                "proyección"
+              ]
+            },
+            "de": {
+              "name": "Definition und Beispiele",
+              "description": "Definieren Sie lineare Abbildungen, überprüfen Sie die Linearitätseigenschaften und untersuchen Sie Beispiele wie Drehungen, Spiegelungen und Projektionen",
+              "keyConcepts": [
+                "Definition der linearen Abbildung",
+                "Linearitätseigenschaften",
+                "Rotation",
+                "Spiegelung",
+                "Projektion"
+              ]
+            },
+            "fr": {
+              "name": "Définition et exemples",
+              "description": "Comprenez la définition formelle des transformations linéaires à travers des exemples concrets",
+              "keyConcepts": [
+                "définition de transformation linéaire",
+                "propriétés de linéarité",
+                "rotation",
+                "réflexion",
+                "projection"
+              ]
+            },
+            "ja": {
+              "name": "定義と例",
+              "description": "線形変換の定義と、回転・射影・反射などの具体例を学ぶ",
+              "keyConcepts": [
+                "線形写像の定義",
+                "線形性の性質",
+                "回転",
+                "鏡映",
+                "射影"
+              ]
+            },
+            "cs": {
+              "name": "Definice a příklady",
+              "description": "Definujte lineární zobrazení, ověřte vlastnosti linearity a prozkoumejte standardní příklady včetně rotací, zrcadlení a projekcí",
+              "keyConcepts": [
+                "definice lineárního zobrazení",
+                "vlastnosti linearity",
+                "rotace",
+                "reflexe",
+                "projekce"
+              ]
+            },
+            "hi": {
+              "name": "परिभाषा और उदाहरण",
+              "description": "रैखिक रूपांतरणों को परिभाषित करें, रैखिकता गुणों का सत्यापन करें, और घूर्णन, परावर्तन और प्रक्षेपण सहित मानक उदाहरणों का अन्वेषण करें",
+              "keyConcepts": [
+                "रैखिक रूपांतरण परिभाषा",
+                "रैखिकता गुणधर्म",
+                "घूर्णन",
+                "परावर्तन",
+                "प्रक्षेप"
+              ]
+            },
+            "ar": {
+              "name": "التعريف والأمثلة",
+              "description": "تعريف التحويلات الخطية وخصائصها ودراسة أمثلة أساسية كالدوران والانعكاس والإسقاط",
+              "keyConcepts": [
+                "تعريف التحويل الخطي",
+                "خصائص الخطية",
+                "الدوران",
+                "الانعكاس",
+                "الإسقاط"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "linear transformation definition",
+            "linearity properties",
+            "rotation",
+            "reflection",
+            "projection"
+          ],
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "matrix-of-transformation",
+          "translations": {
+            "en": {
+              "name": "Matrix Representation",
+              "description": "Construct the standard matrix of a linear transformation and understand how basis choice affects the matrix",
+              "keyConcepts": [
+                "standard matrix",
+                "transformation matrix",
+                "image of basis vectors",
+                "change of basis matrix",
+                "matrix representation"
+              ]
+            },
+            "ru": {
+              "name": "Матричное представление",
+              "description": "Постройте стандартную матрицу линейного преобразования и поймите, как выбор базиса влияет на матрицу",
+              "keyConcepts": [
+                "стандартная матрица",
+                "матрица преобразования",
+                "образы базисных векторов",
+                "матрица перехода",
+                "матричное представление"
+              ]
+            },
+            "zh": {
+              "name": "矩阵表示",
+              "description": "构造线性变换的标准矩阵，并理解基的选择如何影响矩阵",
+              "keyConcepts": [
+                "标准矩阵",
+                "变换矩阵",
+                "基向量的像",
+                "基变换矩阵",
+                "矩阵表示"
+              ]
+            },
+            "es": {
+              "name": "Representación matricial",
+              "description": "Construya la matriz estándar de una transformación lineal y comprenda cómo la elección de base afecta la matriz",
+              "keyConcepts": [
+                "matriz estándar",
+                "matriz de transformación",
+                "imagen de vectores base",
+                "matriz de cambio de base",
+                "representación matricial"
+              ]
+            },
+            "de": {
+              "name": "Matrixdarstellung",
+              "description": "Stellen Sie lineare Abbildungen als Matrizen bezüglich gewählter Basen dar und verstehen Sie den Zusammenhang zwischen Abbildung und Matrix",
+              "keyConcepts": [
+                "Standardmatrix",
+                "Transformationsmatrix",
+                "Bilder der Basisvektoren",
+                "Basiswechselmatrix",
+                "Matrixdarstellung"
+              ]
+            },
+            "fr": {
+              "name": "Représentation matricielle",
+              "description": "Associez chaque transformation linéaire à sa matrice de représentation dans des bases données",
+              "keyConcepts": [
+                "matrice canonique",
+                "matrice de transformation",
+                "image des vecteurs de base",
+                "matrice de changement de base",
+                "représentation matricielle"
+              ]
+            },
+            "ja": {
+              "name": "変換の行列表現",
+              "description": "線形変換の行列表現と、基底の選択が行列に与える影響を理解する",
+              "keyConcepts": [
+                "標準行列",
+                "変換行列",
+                "基底ベクトルの像",
+                "基底変換行列",
+                "行列表現"
+              ]
+            },
+            "cs": {
+              "name": "Maticová reprezentace",
+              "description": "Sestavte standardní matici lineárního zobrazení a pochopte, jak volba báze ovlivňuje matici",
+              "keyConcepts": [
+                "standardní matice",
+                "transformační matice",
+                "obrazy bázových vektorů",
+                "matice přechodu",
+                "maticová reprezentace"
+              ]
+            },
+            "hi": {
+              "name": "आव्यूह निरूपण",
+              "description": "रैखिक रूपांतरण के मानक आव्यूह का निर्माण करें और समझें कि आधार का चयन आव्यूह को कैसे प्रभावित करता है",
+              "keyConcepts": [
+                "मानक आव्यूह",
+                "रूपांतरण आव्यूह",
+                "आधार सदिशों का प्रतिबिम्ब",
+                "आधार परिवर्तन आव्यूह",
+                "आव्यूह निरूपण"
+              ]
+            },
+            "ar": {
+              "name": "التمثيل المصفوفي",
+              "description": "إيجاد المصفوفة الممثلة لتحويل خطي بالنسبة لأساس معين وفهم تغيير الأساس",
+              "keyConcepts": [
+                "المصفوفة القياسية",
+                "مصفوفة التحويل",
+                "صور متجهات الأساس",
+                "مصفوفة تغيير الأساس",
+                "التمثيل المصفوفي"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "standard matrix",
+            "transformation matrix",
+            "image of basis vectors",
+            "change of basis matrix",
+            "matrix representation"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "kernel-image",
+          "translations": {
+            "en": {
+              "name": "Kernel & Image",
+              "description": "Compute the kernel and image of a linear transformation and relate them to injectivity and surjectivity",
+              "keyConcepts": [
+                "kernel",
+                "image",
+                "injective",
+                "surjective",
+                "dimension theorem for linear maps"
+              ]
+            },
+            "ru": {
+              "name": "Ядро и образ",
+              "description": "Вычисляйте ядро и образ линейного преобразования и связывайте их с инъективностью и сюръективностью",
+              "keyConcepts": [
+                "ядро",
+                "образ",
+                "инъективность",
+                "сюръективность",
+                "теорема о размерности для линейных отображений"
+              ]
+            },
+            "zh": {
+              "name": "核与像",
+              "description": "计算线性变换的核与像，并将其与单射性和满射性联系起来",
+              "keyConcepts": [
+                "核",
+                "像",
+                "单射",
+                "满射",
+                "线性映射的维数定理"
+              ]
+            },
+            "es": {
+              "name": "Núcleo e imagen",
+              "description": "Calcule el núcleo y la imagen de una transformación lineal y relaciónelos con la inyectividad y la sobreyectividad",
+              "keyConcepts": [
+                "núcleo",
+                "imagen",
+                "inyectiva",
+                "sobreyectiva",
+                "teorema de la dimensión para aplicaciones lineales"
+              ]
+            },
+            "de": {
+              "name": "Kern und Bild",
+              "description": "Berechnen Sie Kern und Bild linearer Abbildungen und verstehen Sie den Dimensionssatz als grundlegenden Zusammenhang",
+              "keyConcepts": [
+                "Kern",
+                "Bild",
+                "injektiv",
+                "surjektiv",
+                "Dimensionssatz für lineare Abbildungen"
+              ]
+            },
+            "fr": {
+              "name": "Noyau et image",
+              "description": "Déterminez le noyau et l'image d'une transformation linéaire et comprenez leur signification",
+              "keyConcepts": [
+                "noyau",
+                "image",
+                "injectif",
+                "surjectif",
+                "théorème de la dimension pour les applications linéaires"
+              ]
+            },
+            "ja": {
+              "name": "核と像",
+              "description": "線形変換の核（ヌル空間）と像（値域）の概念、次元定理を学ぶ",
+              "keyConcepts": [
+                "核",
+                "像",
+                "単射",
+                "全射",
+                "線形写像の次元定理"
+              ]
+            },
+            "cs": {
+              "name": "Jádro a obraz",
+              "description": "Vypočtěte jádro a obraz lineárního zobrazení a spojte je s injektivitou a surjektivitou",
+              "keyConcepts": [
+                "jádro",
+                "obraz",
+                "injektivní",
+                "surjektivní",
+                "věta o dimenzi lineárních zobrazení"
+              ]
+            },
+            "hi": {
+              "name": "नाभिक और प्रतिबिंब",
+              "description": "रैखिक रूपांतरण के नाभिक और प्रतिबिंब की गणना करें और उन्हें एकैकी तथा आच्छादक गुणों से संबद्ध करें",
+              "keyConcepts": [
+                "नाभिक",
+                "प्रतिबिम्ब",
+                "एकैकी",
+                "आच्छादक",
+                "रैखिक प्रतिचित्रणों का विमा प्रमेय"
+              ]
+            },
+            "ar": {
+              "name": "النواة والصورة",
+              "description": "حساب نواة وصورة التحويل الخطي وفهم نظرية البعد للتحويلات الخطية",
+              "keyConcepts": [
+                "النواة",
+                "الصورة",
+                "التباين",
+                "الإغمار",
+                "نظرية البُعد للتحويلات الخطية"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "kernel",
+            "image",
+            "injective",
+            "surjective",
+            "dimension theorem for linear maps"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "composition-inverse",
+          "translations": {
+            "en": {
+              "name": "Composition & Inverse Transformations",
+              "description": "Compose linear transformations via matrix multiplication and find inverse transformations when they exist",
+              "keyConcepts": [
+                "composition of transformations",
+                "matrix multiplication as composition",
+                "invertible transformation",
+                "isomorphism",
+                "bijective linear map"
+              ]
+            },
+            "ru": {
+              "name": "Композиция и обратные преобразования",
+              "description": "Составляйте композиции линейных преобразований через умножение матриц и находите обратные преобразования, когда они существуют",
+              "keyConcepts": [
+                "композиция преобразований",
+                "умножение матриц как композиция",
+                "обратимое преобразование",
+                "изоморфизм",
+                "биективное линейное отображение"
+              ]
+            },
+            "zh": {
+              "name": "复合与逆变换",
+              "description": "通过矩阵乘法复合线性变换，并在逆变换存在时求逆变换",
+              "keyConcepts": [
+                "变换的复合",
+                "矩阵乘法作为复合",
+                "可逆变换",
+                "同构",
+                "双射线性映射"
+              ]
+            },
+            "es": {
+              "name": "Composición y transformaciones inversas",
+              "description": "Componga transformaciones lineales mediante multiplicación matricial y encuentre transformaciones inversas cuando existan",
+              "keyConcepts": [
+                "composición de transformaciones",
+                "multiplicación matricial como composición",
+                "transformación invertible",
+                "isomorfismo",
+                "aplicación lineal biyectiva"
+              ]
+            },
+            "de": {
+              "name": "Verkettung und Umkehrabbildungen",
+              "description": "Verstehen Sie die Verkettung linearer Abbildungen als Matrizenmultiplikation und die Bedingungen für die Existenz von Umkehrabbildungen",
+              "keyConcepts": [
+                "Komposition von Abbildungen",
+                "Matrizenmultiplikation als Komposition",
+                "invertierbare Abbildung",
+                "Isomorphismus",
+                "bijektive lineare Abbildung"
+              ]
+            },
+            "fr": {
+              "name": "Composition et transformations inverses",
+              "description": "Composez des transformations linéaires et déterminez leurs inverses lorsqu'elles existent",
+              "keyConcepts": [
+                "composition de transformations",
+                "multiplication matricielle comme composition",
+                "transformation inversible",
+                "isomorphisme",
+                "application linéaire bijective"
+              ]
+            },
+            "ja": {
+              "name": "合成と逆変換",
+              "description": "線形変換の合成と逆変換の概念を理解し、行列表現との関係を学ぶ",
+              "keyConcepts": [
+                "写像の合成",
+                "行列の積としての合成",
+                "可逆変換",
+                "同型",
+                "全単射線形写像"
+              ]
+            },
+            "cs": {
+              "name": "Skládání a inverzní zobrazení",
+              "description": "Skládejte lineární zobrazení pomocí násobení matic a nalezněte inverzní zobrazení, pokud existují",
+              "keyConcepts": [
+                "skládání zobrazení",
+                "násobení matic jako skládání",
+                "invertibilní zobrazení",
+                "izomorfismus",
+                "bijektivní lineární zobrazení"
+              ]
+            },
+            "hi": {
+              "name": "संयोजन और प्रतिलोम रूपांतरण",
+              "description": "आव्यूह गुणन के माध्यम से रैखिक रूपांतरणों का संयोजन करें और जब संभव हो प्रतिलोम रूपांतरण ज्ञात करें",
+              "keyConcepts": [
+                "रूपांतरणों का संयोजन",
+                "संयोजन के रूप में आव्यूह गुणन",
+                "व्युत्क्रमणीय रूपांतरण",
+                "समाकारिता",
+                "द्वैकैकी रैखिक प्रतिचित्रण"
+              ]
+            },
+            "ar": {
+              "name": "تركيب التحويلات والتحويلات العكسية",
+              "description": "دراسة تركيب التحويلات الخطية وشروط وجود التحويل العكسي وعلاقته بقابلية عكس المصفوفة",
+              "keyConcepts": [
+                "تركيب التحويلات",
+                "ضرب المصفوفات كتركيب",
+                "التحويل القابل للعكس",
+                "التماثل",
+                "التطبيق الخطي التقابلي"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "composition of transformations",
+            "matrix multiplication as composition",
+            "invertible transformation",
+            "isomorphism",
+            "bijective linear map"
+          ],
+          "estimatedMinutes": 25
+        }
+      ]
+    },
+    {
+      "id": "inner-product-spaces",
+      "translations": {
+        "en": {
+          "name": "Inner Product Spaces",
+          "description": "Generalize the dot product to inner product spaces, study orthogonality, and master orthogonal projections and least squares"
+        },
+        "ru": {
+          "name": "Пространства с внутренним произведением",
+          "description": "Обобщите скалярное произведение на пространства с внутренним произведением, изучите ортогональность и освойте ортогональные проекции и метод наименьших квадратов"
+        },
+        "zh": {
+          "name": "内积空间",
+          "description": "将点积推广到内积空间，研究正交性，并掌握正交投影和最小二乘法"
+        },
+        "es": {
+          "name": "Espacios con producto interno",
+          "description": "Generalice el producto punto a espacios con producto interno, estudie la ortogonalidad y domine las proyecciones ortogonales y los mínimos cuadrados"
+        },
+        "de": {
+          "name": "Innenprodukträume",
+          "description": "Nutzen Sie Innenprodukte zur Definition von Länge, Winkel und Orthogonalität in allgemeinen Vektorräumen und wenden Sie diese auf Approximationsprobleme an"
+        },
+        "fr": {
+          "name": "Espaces à produit scalaire",
+          "description": "Explorez les espaces munis d'un produit scalaire et les concepts d'orthogonalité et de projection"
+        },
+        "ja": {
+          "name": "内積空間",
+          "description": "内積とノルム、直交性、直交射影、最小二乗法、対称行列のスペクトル定理を学ぶ"
+        },
+        "cs": {
+          "name": "Prostory se skalárním součinem",
+          "description": "Zobecněte skalární součin na prostory s vnitřním součinem, studujte ortogonalitu a osvojte si ortogonální projekce a metodu nejmenších čtverců"
+        },
+        "hi": {
+          "name": "आंतरिक गुणनफल समष्टि",
+          "description": "बिंदु गुणनफल को आंतरिक गुणनफल समष्टियों तक सामान्यीकृत करें, लंबत्व का अध्ययन करें, और लंबकोणीय प्रक्षेपण तथा न्यूनतम वर्ग में निपुणता प्राप्त करें"
+        },
+        "ar": {
+          "name": "فضاءات الجداء الداخلي",
+          "description": "دراسة فضاءات الجداء الداخلي والتعامد والإسقاطات المتعامدة والمصفوفات المتماثلة ونظرية الطيف"
+        }
+      },
+      "orderIndex": 6,
+      "subtopics": [
+        {
+          "id": "inner-products-norms",
+          "translations": {
+            "en": {
+              "name": "Inner Products & Norms",
+              "description": "Define inner products on general vector spaces, derive norms and distances, and verify inner product axioms",
+              "keyConcepts": [
+                "inner product axioms",
+                "norm",
+                "distance",
+                "Cauchy-Schwarz inequality",
+                "triangle inequality"
+              ]
+            },
+            "ru": {
+              "name": "Внутренние произведения и нормы",
+              "description": "Определите внутренние произведения на общих векторных пространствах, выведите нормы и расстояния, проверьте аксиомы внутреннего произведения",
+              "keyConcepts": [
+                "аксиомы скалярного произведения",
+                "норма",
+                "расстояние",
+                "неравенство Коши — Шварца",
+                "неравенство треугольника"
+              ]
+            },
+            "zh": {
+              "name": "内积与范数",
+              "description": "在一般向量空间上定义内积，推导范数和距离，验证内积公理",
+              "keyConcepts": [
+                "内积公理",
+                "范数",
+                "距离",
+                "柯西-施瓦茨不等式",
+                "三角不等式"
+              ]
+            },
+            "es": {
+              "name": "Productos internos y normas",
+              "description": "Defina productos internos en espacios vectoriales generales, derive normas y distancias, y verifique los axiomas del producto interno",
+              "keyConcepts": [
+                "axiomas del producto interno",
+                "norma",
+                "distancia",
+                "desigualdad de Cauchy-Schwarz",
+                "desigualdad del triángulo"
+              ]
+            },
+            "de": {
+              "name": "Innenprodukte und Normen",
+              "description": "Definieren Sie Innenprodukte auf allgemeinen Vektorräumen, leiten Sie Normen ab und arbeiten Sie mit der Cauchy-Schwarz-Ungleichung",
+              "keyConcepts": [
+                "Skalarproduktaxiome",
+                "Norm",
+                "Abstand",
+                "Cauchy-Schwarz-Ungleichung",
+                "Dreiecksungleichung"
+              ]
+            },
+            "fr": {
+              "name": "Produits scalaires et normes",
+              "description": "Définissez les produits scalaires et les normes associées dans les espaces vectoriels",
+              "keyConcepts": [
+                "axiomes du produit scalaire",
+                "norme",
+                "distance",
+                "inégalité de Cauchy-Schwarz",
+                "inégalité triangulaire"
+              ]
+            },
+            "ja": {
+              "name": "内積とノルム",
+              "description": "内積空間の定義、ノルム、コーシー・シュワルツの不等式を学ぶ",
+              "keyConcepts": [
+                "内積の公理",
+                "ノルム",
+                "距離",
+                "コーシー・シュワルツの不等式",
+                "三角不等式"
+              ]
+            },
+            "cs": {
+              "name": "Skalární součiny a normy",
+              "description": "Definujte skalární součiny na obecných vektorových prostorech, odvoďte normy a vzdálenosti a ověřte axiomy skalárního součinu",
+              "keyConcepts": [
+                "axiomy skalárního součinu",
+                "norma",
+                "vzdálenost",
+                "Cauchy-Schwarzova nerovnost",
+                "trojúhelníková nerovnost"
+              ]
+            },
+            "hi": {
+              "name": "आंतरिक गुणनफल और मानक",
+              "description": "सामान्य सदिश समष्टियों पर आंतरिक गुणनफल परिभाषित करें, मानक और दूरियाँ व्युत्पन्न करें, और आंतरिक गुणनफल स्वयंसिद्धों का सत्यापन करें",
+              "keyConcepts": [
+                "अंतर गुणनफल स्वयंसिद्ध",
+                "मानक",
+                "दूरी",
+                "कोशी-श्वार्ट्ज़ असमिका",
+                "त्रिभुज असमिका"
+              ]
+            },
+            "ar": {
+              "name": "الجداء الداخلي والمعايير",
+              "description": "تعريف الجداء الداخلي والمعيار المستحث منه وخصائصهما ومتباينة كوشي-شوارتز",
+              "keyConcepts": [
+                "بديهيات الجداء الداخلي",
+                "المعيار",
+                "المسافة",
+                "متباينة كوشي-شوارتز",
+                "متباينة المثلث"
+              ]
+            }
+          },
+          "orderIndex": 0,
+          "keyConcepts": [
+            "inner product axioms",
+            "norm",
+            "distance",
+            "Cauchy-Schwarz inequality",
+            "triangle inequality"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "orthogonality",
+          "translations": {
+            "en": {
+              "name": "Orthogonality & Orthonormal Bases",
+              "description": "Understand orthogonal and orthonormal sets, and construct orthonormal bases using the Gram-Schmidt process",
+              "keyConcepts": [
+                "orthogonal set",
+                "orthonormal set",
+                "Gram-Schmidt process",
+                "orthogonal complement",
+                "QR factorization"
+              ]
+            },
+            "ru": {
+              "name": "Ортогональность и ортонормированные базисы",
+              "description": "Поймите ортогональные и ортонормированные множества и постройте ортонормированные базисы с помощью процесса Грама — Шмидта",
+              "keyConcepts": [
+                "ортогональный набор",
+                "ортонормированный набор",
+                "процесс Грама — Шмидта",
+                "ортогональное дополнение",
+                "QR-разложение"
+              ]
+            },
+            "zh": {
+              "name": "正交性与标准正交基",
+              "description": "理解正交集和标准正交集，使用格拉姆-施密特过程构造标准正交基",
+              "keyConcepts": [
+                "正交集",
+                "标准正交集",
+                "格拉姆-施密特过程",
+                "正交补",
+                "QR分解"
+              ]
+            },
+            "es": {
+              "name": "Ortogonalidad y bases ortonormales",
+              "description": "Comprenda conjuntos ortogonales y ortonormales, y construya bases ortonormales usando el proceso de Gram-Schmidt",
+              "keyConcepts": [
+                "conjunto ortogonal",
+                "conjunto ortonormal",
+                "proceso de Gram-Schmidt",
+                "complemento ortogonal",
+                "factorización QR"
+              ]
+            },
+            "de": {
+              "name": "Orthogonalität und Orthonormalbasen",
+              "description": "Verstehen Sie Orthogonalität in Innenprodukträumen und konstruieren Sie orthonormale Basen mit dem Gram-Schmidt-Verfahren",
+              "keyConcepts": [
+                "Orthogonalmenge",
+                "Orthonormalmenge",
+                "Gram-Schmidt-Verfahren",
+                "orthogonales Komplement",
+                "QR-Zerlegung"
+              ]
+            },
+            "fr": {
+              "name": "Orthogonalité et bases orthonormées",
+              "description": "Étudiez l'orthogonalité et construisez des bases orthonormées par le procédé de Gram-Schmidt",
+              "keyConcepts": [
+                "ensemble orthogonal",
+                "ensemble orthonormal",
+                "procédé de Gram-Schmidt",
+                "complément orthogonal",
+                "factorisation QR"
+              ]
+            },
+            "ja": {
+              "name": "直交性と正規直交基底",
+              "description": "直交の概念、正規直交基底、グラム・シュミットの直交化法を学ぶ",
+              "keyConcepts": [
+                "直交集合",
+                "正規直交集合",
+                "グラム・シュミットの直交化法",
+                "直交補空間",
+                "QR分解"
+              ]
+            },
+            "cs": {
+              "name": "Ortogonalita a ortonormální báze",
+              "description": "Pochopte ortogonální a ortonormální množiny a sestavte ortonormální báze pomocí Gram-Schmidtova procesu",
+              "keyConcepts": [
+                "ortogonální množina",
+                "ortonormální množina",
+                "Gram-Schmidtův proces",
+                "ortogonální doplněk",
+                "QR rozklad"
+              ]
+            },
+            "hi": {
+              "name": "लंबत्व और लंबमानक आधार",
+              "description": "लंबकोणीय और लंबमानक समुच्चयों को समझें, और ग्राम-श्मिट प्रक्रिया का उपयोग करके लंबमानक आधार बनाएँ",
+              "keyConcepts": [
+                "लंबवत समुच्चय",
+                "मानक लंबवत समुच्चय",
+                "ग्राम-श्मिट प्रक्रिया",
+                "लंबवत पूरक",
+                "QR गुणनखंडन"
+              ]
+            },
+            "ar": {
+              "name": "التعامد والأسس المتعامدة المنظّمة",
+              "description": "فهم التعامد وبناء أسس متعامدة منظّمة باستخدام عملية غرام-شميت",
+              "keyConcepts": [
+                "المجموعة المتعامدة",
+                "المجموعة المتعامدة المعيارية",
+                "عملية غرام-شميت",
+                "المتمم المتعامد",
+                "تحليل QR"
+              ]
+            }
+          },
+          "orderIndex": 1,
+          "keyConcepts": [
+            "orthogonal set",
+            "orthonormal set",
+            "Gram-Schmidt process",
+            "orthogonal complement",
+            "QR factorization"
+          ],
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "orthogonal-projections",
+          "translations": {
+            "en": {
+              "name": "Orthogonal Projections",
+              "description": "Project vectors onto subspaces, decompose vectors into orthogonal components, and derive the projection matrix",
+              "keyConcepts": [
+                "orthogonal projection",
+                "projection matrix",
+                "orthogonal decomposition",
+                "best approximation",
+                "projection formula"
+              ]
+            },
+            "ru": {
+              "name": "Ортогональные проекции",
+              "description": "Проецируйте векторы на подпространства, разлагайте векторы на ортогональные компоненты и выводите матрицу проекции",
+              "keyConcepts": [
+                "ортогональная проекция",
+                "матрица проекции",
+                "ортогональное разложение",
+                "наилучшее приближение",
+                "формула проекции"
+              ]
+            },
+            "zh": {
+              "name": "正交投影",
+              "description": "将向量投影到子空间上，将向量分解为正交分量，并推导投影矩阵",
+              "keyConcepts": [
+                "正交投影",
+                "投影矩阵",
+                "正交分解",
+                "最佳逼近",
+                "投影公式"
+              ]
+            },
+            "es": {
+              "name": "Proyecciones ortogonales",
+              "description": "Proyecte vectores sobre subespacios, descomponga vectores en componentes ortogonales y derive la matriz de proyección",
+              "keyConcepts": [
+                "proyección ortogonal",
+                "matriz de proyección",
+                "descomposición ortogonal",
+                "mejor aproximación",
+                "fórmula de proyección"
+              ]
+            },
+            "de": {
+              "name": "Orthogonalprojektionen",
+              "description": "Projizieren Sie Vektoren orthogonal auf Unterräume und verstehen Sie die geometrische Bedeutung und praktischen Anwendungen",
+              "keyConcepts": [
+                "Orthogonalprojektion",
+                "Projektionsmatrix",
+                "Orthogonalzerlegung",
+                "beste Approximation",
+                "Projektionsformel"
+              ]
+            },
+            "fr": {
+              "name": "Projections orthogonales",
+              "description": "Calculez des projections orthogonales sur des sous-espaces et comprenez leurs applications",
+              "keyConcepts": [
+                "projection orthogonale",
+                "matrice de projection",
+                "décomposition orthogonale",
+                "meilleure approximation",
+                "formule de projection"
+              ]
+            },
+            "ja": {
+              "name": "直交射影",
+              "description": "直交射影の定義と計算方法を学び、応用に備える",
+              "keyConcepts": [
+                "直交射影",
+                "射影行列",
+                "直交分解",
+                "最良近似",
+                "射影の公式"
+              ]
+            },
+            "cs": {
+              "name": "Ortogonální projekce",
+              "description": "Promítejte vektory na podprostory, rozkládejte vektory na ortogonální složky a odvoďte projekční matici",
+              "keyConcepts": [
+                "ortogonální projekce",
+                "projekční matice",
+                "ortogonální rozklad",
+                "nejlepší aproximace",
+                "projekční vzorec"
+              ]
+            },
+            "hi": {
+              "name": "लंबकोणीय प्रक्षेपण",
+              "description": "सदिशों को उपसमष्टियों पर प्रक्षेपित करें, सदिशों को लंबकोणीय घटकों में विघटित करें, और प्रक्षेपण आव्यूह व्युत्पन्न करें",
+              "keyConcepts": [
+                "लंबवत प्रक्षेप",
+                "प्रक्षेप आव्यूह",
+                "लंबवत अपघटन",
+                "सर्वोत्तम सन्निकटन",
+                "प्रक्षेप सूत्र"
+              ]
+            },
+            "ar": {
+              "name": "الإسقاطات المتعامدة",
+              "description": "حساب الإسقاط المتعامد على فضاء جزئي وتطبيقه في حل مسائل المربعات الصغرى",
+              "keyConcepts": [
+                "الإسقاط المتعامد",
+                "مصفوفة الإسقاط",
+                "التحليل المتعامد",
+                "أفضل تقريب",
+                "صيغة الإسقاط"
+              ]
+            }
+          },
+          "orderIndex": 2,
+          "keyConcepts": [
+            "orthogonal projection",
+            "projection matrix",
+            "orthogonal decomposition",
+            "best approximation",
+            "projection formula"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "least-squares",
+          "translations": {
+            "en": {
+              "name": "Least Squares Approximation",
+              "description": "Solve overdetermined systems using least squares, derive the normal equations, and apply to data fitting problems",
+              "keyConcepts": [
+                "least squares solution",
+                "normal equations",
+                "AᵀAx = Aᵀb",
+                "data fitting",
+                "regression line"
+              ]
+            },
+            "ru": {
+              "name": "Метод наименьших квадратов",
+              "description": "Решайте переопределённые системы методом наименьших квадратов, выводите нормальные уравнения и применяйте их к задачам подбора данных",
+              "keyConcepts": [
+                "метод наименьших квадратов",
+                "нормальные уравнения",
+                "AᵀAx = Aᵀb",
+                "аппроксимация данных",
+                "линия регрессии"
+              ]
+            },
+            "zh": {
+              "name": "最小二乘近似",
+              "description": "使用最小二乘法求解超定方程组，推导法方程，并应用于数据拟合问题",
+              "keyConcepts": [
+                "最小二乘解",
+                "正规方程",
+                "AᵀAx = Aᵀb",
+                "数据拟合",
+                "回归直线"
+              ]
+            },
+            "es": {
+              "name": "Aproximación por mínimos cuadrados",
+              "description": "Resuelva sistemas sobredeterminados usando mínimos cuadrados, derive las ecuaciones normales y aplíquelos a problemas de ajuste de datos",
+              "keyConcepts": [
+                "solución de mínimos cuadrados",
+                "ecuaciones normales",
+                "AᵀAx = Aᵀb",
+                "ajuste de datos",
+                "recta de regresión"
+              ]
+            },
+            "de": {
+              "name": "Methode der kleinsten Quadrate",
+              "description": "Lösen Sie überbestimmte Gleichungssysteme optimal mithilfe der Methode der kleinsten Quadrate für Datenanpassung und Approximation",
+              "keyConcepts": [
+                "Methode der kleinsten Quadrate",
+                "Normalengleichungen",
+                "AᵀAx = Aᵀb",
+                "Datenanpassung",
+                "Regressionsgerade"
+              ]
+            },
+            "fr": {
+              "name": "Approximation par moindres carrés",
+              "description": "Appliquez la méthode des moindres carrés pour résoudre des systèmes surdéterminés",
+              "keyConcepts": [
+                "solution des moindres carrés",
+                "équations normales",
+                "AᵀAx = Aᵀb",
+                "ajustement de données",
+                "droite de régression"
+              ]
+            },
+            "ja": {
+              "name": "最小二乗近似",
+              "description": "過剰決定系の最小二乗解と回帰分析への応用を理解する",
+              "keyConcepts": [
+                "最小二乗解",
+                "正規方程式",
+                "AᵀAx = Aᵀb",
+                "データ当てはめ",
+                "回帰直線"
+              ]
+            },
+            "cs": {
+              "name": "Aproximace metodou nejmenších čtverců",
+              "description": "Řešte přeurčené soustavy metodou nejmenších čtverců, odvoďte normální rovnice a aplikujte na problémy prokládání dat",
+              "keyConcepts": [
+                "řešení nejmenších čtverců",
+                "normální rovnice",
+                "AᵀAx = Aᵀb",
+                "prokládání dat",
+                "regresní přímka"
+              ]
+            },
+            "hi": {
+              "name": "न्यूनतम वर्ग सन्निकटन",
+              "description": "न्यूनतम वर्गों का उपयोग करके अतिनिर्धारित निकायों को हल करें, सामान्य समीकरण व्युत्पन्न करें, और डेटा फ़िटिंग समस्याओं पर लागू करें",
+              "keyConcepts": [
+                "न्यूनतम वर्ग हल",
+                "सामान्य समीकरण",
+                "AᵀAx = Aᵀb",
+                "डेटा फिटिंग",
+                "प्रतीपगमन रेखा"
+              ]
+            },
+            "ar": {
+              "name": "تقريب المربعات الصغرى",
+              "description": "استخدم الإسقاط المتعامد لحل أنظمة المعادلات الزائدة التحديد بطريقة المربعات الصغرى",
+              "keyConcepts": [
+                "حل المربعات الصغرى",
+                "المعادلات العمودية",
+                "AᵀAx = Aᵀb",
+                "مطابقة البيانات",
+                "خط الانحدار"
+              ]
+            }
+          },
+          "orderIndex": 3,
+          "keyConcepts": [
+            "least squares solution",
+            "normal equations",
+            "AᵀAx = Aᵀb",
+            "data fitting",
+            "regression line"
+          ],
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "symmetric-matrices-svd",
+          "translations": {
+            "en": {
+              "name": "Symmetric Matrices & Spectral Theorem",
+              "description": "Study symmetric matrices, prove the spectral theorem, and understand orthogonal diagonalization",
+              "keyConcepts": [
+                "symmetric matrix",
+                "spectral theorem",
+                "orthogonal diagonalization",
+                "real eigenvalues of symmetric matrices",
+                "orthogonal matrix"
+              ]
+            },
+            "ru": {
+              "name": "Симметричные матрицы и спектральная теорема",
+              "description": "Изучите симметричные матрицы, докажите спектральную теорему и поймите ортогональную диагонализацию",
+              "keyConcepts": [
+                "симметричная матрица",
+                "спектральная теорема",
+                "ортогональная диагонализация",
+                "вещественные собственные значения симметричных матриц",
+                "ортогональная матрица"
+              ]
+            },
+            "zh": {
+              "name": "对称矩阵与谱定理",
+              "description": "研究对称矩阵，证明谱定理，并理解正交对角化",
+              "keyConcepts": [
+                "对称矩阵",
+                "谱定理",
+                "正交对角化",
+                "对称矩阵的实特征值",
+                "正交矩阵"
+              ]
+            },
+            "es": {
+              "name": "Matrices simétricas y teorema espectral",
+              "description": "Estudie las matrices simétricas, demuestre el teorema espectral y comprenda la diagonalización ortogonal",
+              "keyConcepts": [
+                "matriz simétrica",
+                "teorema espectral",
+                "diagonalización ortogonal",
+                "valores propios reales de matrices simétricas",
+                "matriz ortogonal"
+              ]
+            },
+            "de": {
+              "name": "Symmetrische Matrizen und Spektralsatz",
+              "description": "Verstehen Sie die Diagonalisierung symmetrischer Matrizen durch den Spektralsatz und lernen Sie die Singulärwertzerlegung als mächtiges Analysewerkzeug kennen",
+              "keyConcepts": [
+                "symmetrische Matrix",
+                "Spektralsatz",
+                "orthogonale Diagonalisierung",
+                "reelle Eigenwerte symmetrischer Matrizen",
+                "orthogonale Matrix"
+              ]
+            },
+            "fr": {
+              "name": "Matrices symétriques et théorème spectral",
+              "description": "Étudiez les propriétés des matrices symétriques et le théorème spectral",
+              "keyConcepts": [
+                "matrice symétrique",
+                "théorème spectral",
+                "diagonalisation orthogonale",
+                "valeurs propres réelles des matrices symétriques",
+                "matrice orthogonale"
+              ]
+            },
+            "ja": {
+              "name": "対称行列とスペクトル定理",
+              "description": "対称行列の性質、スペクトル定理、特異値分解の概要を学ぶ",
+              "keyConcepts": [
+                "対称行列",
+                "スペクトル定理",
+                "直交対角化",
+                "対称行列の実固有値",
+                "直交行列"
+              ]
+            },
+            "cs": {
+              "name": "Symetrické matice a spektrální věta",
+              "description": "Studujte symetrické matice, dokažte spektrální větu a pochopte ortogonální diagonalizaci",
+              "keyConcepts": [
+                "symetrická matice",
+                "spektrální věta",
+                "ortogonální diagonalizace",
+                "reálná vlastní čísla symetrických matic",
+                "ortogonální matice"
+              ]
+            },
+            "hi": {
+              "name": "सममित आव्यूह और वर्णक्रमीय प्रमेय",
+              "description": "सममित आव्यूहों का अध्ययन करें, वर्णक्रमीय प्रमेय सिद्ध करें, और लंबकोणीय विकर्णीकरण को समझें",
+              "keyConcepts": [
+                "सममित आव्यूह",
+                "वर्णक्रम प्रमेय",
+                "लंबवत विकर्णन",
+                "सममित आव्यूहों के वास्तविक अभिलाक्षणिक मान",
+                "लंबवत आव्यूह"
+              ]
+            },
+            "ar": {
+              "name": "المصفوفات المتماثلة ونظرية الطيف",
+              "description": "دراسة خصائص المصفوفات المتماثلة ونظرية الطيف والتفكيك الطيفي وتطبيقاته",
+              "keyConcepts": [
+                "المصفوفة المتماثلة",
+                "النظرية الطيفية",
+                "التقطير المتعامد",
+                "القيم الذاتية الحقيقية للمصفوفات المتماثلة",
+                "المصفوفة المتعامدة"
+              ]
+            }
+          },
+          "orderIndex": 4,
+          "keyConcepts": [
+            "symmetric matrix",
+            "spectral theorem",
+            "orthogonal diagonalization",
+            "real eigenvalues of symmetric matrices",
+            "orthogonal matrix"
+          ],
+          "estimatedMinutes": 30
+        }
+      ]
+    }
+  ]
+}
